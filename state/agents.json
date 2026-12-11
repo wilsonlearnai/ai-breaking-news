@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-12T03:26:59+08:00",
+ "generated_myt": "2026-12-12T03:27:07+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48857979939",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261212-0326-openai-says-gpt-6-3-astra-now-natively-u"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-11T22:02:49+08:00",
+   "status": "skipped",
+   "last_myt": "2026-12-12T03:27:07+08:00",
    "secs": null,
-   "action": "Telegram sent; IG auto-post off",
-   "story_id": "20261211-2201-supermarkets-banks-government-department"
+   "action": "Telegram sent; not posted (error)",
+   "story_id": "20261212-0326-openai-says-gpt-6-3-astra-now-natively-u"
   }
  },
  "history": [
-  {
-   "at": "2026-12-11T18:06:31+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 5 slides + caption (blend · Story mixes a ministerial statement, a blacklist concern, land facts and an open investigation. · 5 slides: hook, blacklist ba",
-   "secs": 21.4,
-   "story_id": "20261211-1805-us-blacklisted-msfusion-has-no-approval"
-  },
   {
    "at": "2026-12-11T18:06:32+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "error",
    "action": "POSTER_NO_PHOTO: poster has no usable photo and no hero number",
    "secs": 0.6,
+   "story_id": "20261212-0326-openai-says-gpt-6-3-astra-now-natively-u"
+  },
+  {
+   "at": "2026-12-12T03:27:07+08:00",
+   "agent": "publisher",
+   "status": "skipped",
+   "action": "Telegram sent; not posted (error)",
+   "secs": null,
    "story_id": "20261212-0326-openai-says-gpt-6-3-astra-now-natively-u"
   }
  ]
