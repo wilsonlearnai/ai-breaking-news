@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-11T18:07:35+08:00",
+ "generated_myt": "2026-12-11T18:07:45+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48760275139",
  "agents": {
   "scout": {
@@ -35,6 +35,13 @@
    "last_myt": "2026-12-11T18:07:35+08:00",
    "secs": 10.9,
    "action": "Held: slide 0 fact_check: Checker: number 2.632 not in sources; slide 0 fact_check: Checker: number 106 not in sources",
+   "story_id": "20261211-1805-us-blacklisted-msfusion-has-no-approval"
+  },
+  "publisher": {
+   "status": "held",
+   "last_myt": "2026-12-11T18:07:45+08:00",
+   "secs": null,
+   "action": "Telegram sent; not posted (held)",
    "story_id": "20261211-1805-us-blacklisted-msfusion-has-no-approval"
   }
  },
@@ -133,6 +140,14 @@
    "status": "held",
    "action": "Held: slide 0 fact_check: Checker: number 2.632 not in sources; slide 0 fact_check: Checker: number 106 not in sources",
    "secs": 10.9,
+   "story_id": "20261211-1805-us-blacklisted-msfusion-has-no-approval"
+  },
+  {
+   "at": "2026-12-11T18:07:45+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261211-1805-us-blacklisted-msfusion-has-no-approval"
   }
  ]
