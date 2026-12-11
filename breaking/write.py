@@ -94,6 +94,12 @@ Pick the arc that fits THIS story and say why in arc_reason (one short sentence)
 - "blend": mix these when the story needs it.
 Any arc: hook (who + number or action) -> how / mechanism -> who said what -> outcome / response / what's next. One new fact per slide. Teasers must be answered by the next slide from the sources: no opinion, no CTA, no advice to "你", no clickbait words.
 
+POST FORMAT (your call per story; set "format")
+- "poster": ONE announcement image, for a story that is one fact with one number and nothing to unpack (a salary cut, a funding round, a ban, a price, a launch date). "slides" then holds exactly ONE slide with layout "poster". Set arc to "numbers" and say in slide_plan_reason why one image is enough.
+  Poster slide: kicker (2-8 characters); headline = 2 to 3 lines separated by \n, each at most 8 Chinese characters or 14 Latin characters, with the key number or key phrase as its own LAST line inside [[ ]] so it prints huge (e.g. "Nvidia 把黄仁勋\n年薪减至\n[[US$1]]"); body = at most ONE short fact line (a number, date or who said it), or []; teaser ""; rows/cols/events []; face as for any slide (same rules); purpose "announcement".
+  Allegations can be posters, but the sub line (body) must then carry 指控 / 未证实 or 否认, and the face rules apply.
+- "carousel": 3-7 slides, for stories with sides, a timeline, several numbers or a mechanism to explain. Everything below about slides, arcs and teasers applies to carousels. When unsure, choose carousel.
+
 FORMAT
 - GOAL of every post: hook the reader on slide 1 and make them swipe to the last slide. The nature of the content decides the slide count, the arc and the copy.
 - SLIDE COUNT is your editorial call, story by story, between 3 and 7 slides (Wilson's rule of thumb: not less than 3, not more than 7). Every slide must have its own purpose (hook, key number, how it happened, who said what, the other side, what's still unknown, what happens next, Malaysia angle if sourced ...); a big purpose may span several slides, grouped however the story needs. Never pad to fill space and never cram two purposes into one slide. Write each slide's purpose in "purpose" (2-6 words, English or Chinese) and explain the count in one short sentence in slide_plan_reason.
@@ -120,19 +126,20 @@ FORMAT
 - is_allegation: true if any slide reports an accusation, allegation, lawsuit claim or unconfirmed report."""
 
 SCHEMA = {"type": "object", "additionalProperties": False,
-  "required": ["verdict", "skip_reason", "region", "is_allegation", "arc", "arc_reason", "slide_plan_reason", "slides", "caption_lines", "hashtags", "facts"],
+  "required": ["verdict", "skip_reason", "region", "is_allegation", "format", "arc", "arc_reason", "slide_plan_reason", "slides", "caption_lines", "hashtags", "facts"],
   "properties": {
     "verdict": {"type": "string", "enum": ["post", "skip"]},
     "skip_reason": {"type": "string"},
     "region": {"type": "string", "enum": ["MY", "GL"]},
     "is_allegation": {"type": "boolean"},
+    "format": {"type": "string", "enum": ["carousel", "poster"]},
     "arc": {"type": "string", "enum": ["ladder", "numbers", "clash", "blend"]},
     "arc_reason": {"type": "string"},
     "slide_plan_reason": {"type": "string"},
     "slides": {"type": "array", "items": {"type": "object", "additionalProperties": False,
         "required": ["purpose", "kicker", "layout", "headline", "size", "attr", "body", "rows", "cols", "events", "teaser", "face", "source"],
         "properties": {"purpose": {"type": "string"}, "kicker": {"type": "string"},
-                       "layout": {"type": "string", "enum": ["photo", "quote", "table", "versus", "timeline", "text"]},
+                       "layout": {"type": "string", "enum": ["photo", "quote", "table", "versus", "timeline", "text", "poster"]},
                        "headline": {"type": "string"}, "size": {"type": "integer"}, "attr": {"type": "string"},
                        "body": {"type": "array", "items": {"type": "string"}},
                        "rows": {"type": "array", "items": {"type": "object", "additionalProperties": False, "required": ["k", "v"],
@@ -200,7 +207,7 @@ def rewrite(out, rv):
 
 def save(out, data, usage):
     (out / "draft.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), "utf-8")
-    print(json.dumps({"verdict": data["verdict"], "skip_reason": data["skip_reason"], "slides": len(data["slides"]), "slide_plan_reason": data.get("slide_plan_reason", ""), "arc": data.get("arc", ""), "arc_reason": data.get("arc_reason", ""),
+    print(json.dumps({"verdict": data["verdict"], "skip_reason": data["skip_reason"], "slides": len(data["slides"]), "format": data.get("format", "carousel"), "slide_plan_reason": data.get("slide_plan_reason", ""), "arc": data.get("arc", ""), "arc_reason": data.get("arc_reason", ""),
                       **usage}, ensure_ascii=False))
 
 def ask_api(prompt):

@@ -93,6 +93,7 @@ The slide JSON the slides were rendered from is below (layout "text" means a tex
 - weak_hook: slide 1 does not make a reader want to swipe (no clear who + striking fact)
 - no_purpose: a slide that adds nothing new
 - no_payoff: the carousel does not build to a clear last slide
+If there is only ONE slide, it is a single announcement poster, not a carousel: judge it as one image (big headline with the key number last, one short sub line); do not report weak_hook for lack of swiping, no_payoff or no_purpose.
 Do NOT judge facts, opinions or wording style (another agent checks facts), and do not ask for analysis or opinion.
 severity "major" = must be fixed before posting (always: wrong_face, bad_photo, text_cut, blank_area, raw_english); "minor" = small polish. Each fix is one short instruction to the writer/designer.
 An empty issues list means the carousel is good.

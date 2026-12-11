@@ -39,7 +39,7 @@ def one(cl, out):
     d = json.loads((out / "draft.json").read_text("utf-8"))
     return {**res, "result": "ready" if v.returncode == 0 and rv.get("pass") is not False else "held",
             "checker": "OK" if v.returncode == 0 else v.stdout.strip()[:300],
-            "review": rv, "rewrites": rewrites, "slides": len(d["slides"]), "arc": d.get("arc", ""),
+            "review": rv, "rewrites": rewrites, "slides": len(d["slides"]), "format": d.get("format", "carousel"), "arc": d.get("arc", ""),
             "arc_reason": d.get("arc_reason", ""), "slide_plan_reason": d.get("slide_plan_reason", ""),
             "purposes": [s.get("purpose", "") for s in d["slides"]]}
 

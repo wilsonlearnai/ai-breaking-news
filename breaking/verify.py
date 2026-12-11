@@ -48,7 +48,15 @@ def main():
     src_nc = src.replace(",", "")
     problems = []
     if d["verdict"] != "post": problems.append(f"writer skipped: {d['skip_reason']}")
-    if not 3 <= len(d["slides"]) <= 7:  # writer decides the count; Wilson's range is 3 to 7
+    if d.get("format") == "poster":  # single announcement poster: exactly one slide
+        if len(d["slides"]) != 1 or d["slides"][0].get("layout") != "poster":
+            problems.append("poster format needs exactly 1 slide with layout poster")
+        else:
+            ps = d["slides"][0]; hl = [l for l in re.sub(r"\[\[|\]\]", "", ps["headline"]).split("\n") if l.strip()]
+            if not 2 <= len(hl) <= 3: problems.append("poster headline must be 2-3 lines")
+            if len(ps.get("body", [])) > 1: problems.append("poster has at most one sub line")
+            if ps.get("teaser"): problems.append("poster has no teaser")
+    elif not 3 <= len(d["slides"]) <= 7:  # carousel: the writer decides the count; Wilson's range is 3 to 7
         problems.append(f"{len(d['slides'])} slides")
     if d["slides"] and re.search(r"[?？]", d["slides"][0]["headline"]): problems.append("slide 1 headline is a question")
     if not cl.get("fast_lane") and sum(1 for s in cl["sources"] if s.get("rel", 1) >= 0.4) < 2:

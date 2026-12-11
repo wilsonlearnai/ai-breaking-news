@@ -49,6 +49,7 @@ body{{font-family:{SANS}}}
 .nophoto .row{{padding:34px 0}} .nophoto .row .v{{font-size:50px}} .nophoto .row .k{{font-size:38px}}
 .nophoto .col .i{{font-size:42px}} .nophoto .col .t{{font-size:40px}} .nophoto .b{{font-size:48px}}
 .nophoto .attr{{font-size:38px}}
+.pz .h{{line-height:1.16;letter-spacing:0;margin-top:30px}} .pz .h .g{{font-size:1.22em}} .pz .h .l:has(>.g:only-child){{font-size:1.75em;line-height:1.05}} .pz .b{{font-size:46px;color:#dfe5f1;margin-top:34px}}
 .qm{{font-family:Georgia,serif;font-size:320px;line-height:1;height:170px;color:var(--acc);text-align:center;margin-bottom:30px}}
 .nophoto .div{{margin:48px 0}} .nophoto .h{{margin-top:34px}}
 """
@@ -142,9 +143,9 @@ def esc(s): return html.escape(str(s), quote=False)
 
 def tidy(s):
     """Typographic clean-up for mixed CJK/Latin text: no spaces inside or around CJK quotes/punctuation."""
-    s = re.sub(r"\s*([“「『（])\s*", lambda m: m.group(1), s)
-    s = re.sub(r"\s*([”」』）])\s*", lambda m: m.group(1), s)
-    s = re.sub(r"\s*([，。、；：！？])\s*", r"\1", s)
+    s = re.sub(r"[ \t]*([“「『（])[ \t]*", lambda m: m.group(1), s)
+    s = re.sub(r"[ \t]*([”」』）])[ \t]*", lambda m: m.group(1), s)
+    s = re.sub(r"[ \t]*([，。、；：！？])[ \t]*", r"\1", s)
     return s.strip()
 
 def emw(t):
@@ -206,7 +207,7 @@ def frame(inner, i, n, meta, s, top_limit=0, bg=None):
 <div class="topscrim"></div>{top}
 {inner}
 <div class="cred"><span>{src}</span><span>{cred}</span></div>
-<div class="bar0"></div><div class="bar" style="width:{int(W*i/n)}px"></div>
+{'' if n == 1 else f'<div class="bar0"></div><div class="bar" style="width:{int(W*i/n)}px"></div>'}
 {FIT_JS}</body></html>"""
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>{font_faces()}{CSS}</style></head>
 <body data-top="{top_limit}" class="{'' if 'class="ph"' in (bg or '') else 'nophoto'}">{bg or '<div class="glow"></div>'}
@@ -244,6 +245,19 @@ def photo(s, i, n, meta):
     size = s.get("size", (104 if cover else 96) if THEME == "brand" else (92 if cover else 80))
     inner = f'<div class="stack">{head_block(s, size)}</div>'
     return frame(inner, i, n, meta, s, top_limit=(700 if has else 0), bg=bg)
+
+def poster(s, i, n, meta):
+    """Single announcement poster (one slide, n == 1): the big news only. One huge headline with the key
+    number in gold, at most one short sub line, kicker + date, photo credit. No teaser, no progress bar."""
+    s = dict(s, teaser=None, body=(s.get("body") or [])[:1])
+    has = bool(s.get("photo"))
+    if has:
+        bg = '<div class="glow"></div>' + photo_bg(s, 1350, 560)
+        bg += '<div class="fade" style="top:auto;bottom:0;height:820px;background:linear-gradient(to bottom,transparent,rgba(10,10,10,.93) 50%,#0a0a0a)"></div>'
+    else:
+        bg = '<div class="glow"></div><div class="lines"></div>'
+    inner = f'<div class="stack pz">{head_block(s, s.get("size", 132 if has else 150))}</div>'
+    return frame(inner, 1, 1, meta, s, top_limit=(640 if has else 0), bg=bg)
 
 def quote(s, i, n, meta):
     bg = '<div class="glow"></div><div class="lines"></div>'
@@ -289,7 +303,7 @@ def timeline(s, i, n, meta):
 def text(s, i, n, meta):
     return photo(dict(s, photo=None), i, n, meta)
 
-T = {"photo": photo, "quote": quote, "table": table, "versus": versus, "timeline": timeline, "text": text,
+T = {"poster": poster, "photo": photo, "quote": quote, "table": table, "versus": versus, "timeline": timeline, "text": text,
      "news": photo}  # "news" = v1 name
 
 def chrome():
