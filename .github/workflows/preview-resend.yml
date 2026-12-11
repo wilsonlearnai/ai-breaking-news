@@ -23,7 +23,8 @@ jobs:
         run: |
           F=$(git diff --name-only HEAD~1 HEAD -- 'dryrun-requests/resend-*.json' | tail -1)
           RUNS=$(python -c "import json,sys;print(' '.join(json.load(open('$F'))['runs']))")
-          python breaking/resend_previews.py $RUNS
+          ONLY=$(python -c "import json;print(json.load(open('$F')).get('only',''))")
+          python breaking/resend_previews.py $RUNS ${ONLY:+only=$ONLY}
           mkdir -p docs/previews/_resend && cp /tmp/tg_resend.log "docs/previews/_resend/$(basename $F .json).log"
           git config user.name "breaking-news-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
