@@ -1,6 +1,7 @@
 """Dry run of the whole storytelling chain on chosen stories, nothing posted or committed:
 feeds -> pick stories by pattern -> ✍️ Writer -> ✅ Checker -> 🎨 Designer -> 👀 Reviewer (1 rewrite) -> summary.
-usage: python breaking/dryrun.py <out_dir> [--hours 72] [--top N] "regex1" "regex2" ...
+usage: python breaking/dryrun.py <out_dir> [--hours 72] [--top N] [--skip dirA,dirB] "regex1" "regex2" ...
+--skip: folders of earlier dry runs; stories whose slug folder exists there are not run again.
 Each regex picks the best-scored story whose headline or source titles match it (case-insensitive).
 --top N also adds the N best multi-outlet stories not picked yet. Writes <out_dir>/<slug>/ and <out_dir>/summary.json."""
 import json, re, sys, subprocess, pathlib, datetime as dt
@@ -47,12 +48,16 @@ def main():
     outdir = pathlib.Path(a.pop(0))
     hours = float(a[a.index("--hours") + 1]) if "--hours" in a else 72
     top = int(a[a.index("--top") + 1]) if "--top" in a else 0
-    pats = [x for i, x in enumerate(a) if not x.startswith("--") and (i == 0 or a[i - 1] not in ("--hours", "--top"))]
+    skip = a[a.index("--skip") + 1].split(",") if "--skip" in a else []
+    pats = [x for i, x in enumerate(a) if not x.startswith("--") and (i == 0 or a[i - 1] not in ("--hours", "--top", "--skip"))]
+    slug_of = lambda c: re.sub(r"[^a-z0-9]+", "-", c["headline"].lower())[:40].strip("-")
+    done = {q.name for d in skip for q in pathlib.Path(d).glob("*") if q.is_dir()}
     now = dt.datetime.now(dt.timezone.utc)
     items = [i for i in watch.fetch_all() if (now - dt.datetime.fromisoformat(i["date"])).total_seconds() < hours * 3600]
     cl = [watch.score(c, now) for c in watch.cluster(items)]
     cl = [c for c in cl if c["tech"] >= 3 and any(s["readable"] for s in c["sources"])]
     cl.sort(key=lambda c: -c["score"])
+    cl = [c for c in cl if slug_of(c) not in done]
     picked = []
     for p in pats:
         m = next((c for c in cl if c not in picked and re.search(p, c["headline"] + " " + " ".join(s["title"] for s in c["sources"]), re.I)), None)
