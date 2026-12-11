@@ -76,8 +76,12 @@ def ahash(im):
 
 def article_photos(out, names):
     cands = []
+    bf = out / "bad_photos.json"  # photos the Reviewer rejected on an earlier render of this story
+    banned = set(json.loads(bf.read_text())) if bf.exists() else set()
     for o in json.loads((out / "og_images.json").read_text()):
         url = clean_url(o["url"]); text = url + " " + o.get("alt", "") + " " + o.get("caption", "")
+        if url in banned:
+            print("photo skipped (rejected by the Reviewer):", url[:80], file=sys.stderr); continue
         if COVER.search(text):
             continue  # magazine covers / front pages: their mastheads clash with our text
         try:

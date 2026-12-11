@@ -155,6 +155,15 @@ def main():
     keys = {(i["slide"], i["kind"]) for i in auto}
     issues = auto + [i for i in ai["issues"] if (i["slide"], i["kind"]) not in keys]
     ok = not any(i["severity"] == "major" for i in issues)
+    # photos the reviewer rejected (cropped logo, watermark, wrong subject) are never used again when the Designer re-renders
+    if (post / "post.json").exists():
+        rendered = json.loads((post / "post.json").read_text("utf-8"))["slides"]
+        bf = post / "bad_photos.json"
+        bad = set(json.loads(bf.read_text()) if bf.exists() else [])
+        for i in issues:
+            if i["kind"] == "bad_photo" and 1 <= i["slide"] <= len(rendered) and rendered[i["slide"] - 1].get("_src"):
+                bad.add(rendered[i["slide"] - 1]["_src"])
+        if bad: bf.write_text(json.dumps(sorted(bad)))
     (post / "review.json").write_text(json.dumps({"pass": ok, "summary": ai.get("summary", ""), "issues": issues, "by": by},
                                                  ensure_ascii=False, indent=1), "utf-8")
     major = [i for i in issues if i["severity"] == "major"]
