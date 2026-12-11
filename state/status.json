@@ -1,11 +1,11 @@
 {
- "generated_myt": "2026-12-11T16:00+08:00",
+ "generated_myt": "2026-12-11T16:55+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-11T16:00+08:00",
- "runs_24h": 27,
+ "last_run_myt": "2026-12-11T16:55+08:00",
+ "runs_24h": 38,
  "failed_runs_24h": 1,
- "avg_gap_min": 6.8,
+ "avg_gap_min": 6.2,
  "max_gap_min": 43.4,
  "stories_24h": {
   "error": 1,
