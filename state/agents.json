@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-11T20:27:27+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48782184272",
+ "generated_myt": "2026-12-11T20:31:24+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48782998546",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-11T20:26:01+08:00",
-   "secs": 14.0,
-   "action": "Picked: Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing (1 outlet(s), AI: funding 4/5)",
-   "story_id": "20261211-2025-nvidia-backed-nscale-signed-100-billion"
+   "last_myt": "2026-12-11T20:31:24+08:00",
+   "secs": 14.3,
+   "action": "26/26 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -333,6 +333,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261211-2025-nvidia-backed-nscale-signed-100-billion"
+  },
+  {
+   "at": "2026-12-11T20:31:24+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "26/26 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "secs": 14.3,
+   "story_id": null
   }
  ]
 }
