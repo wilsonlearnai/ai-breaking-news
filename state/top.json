@@ -1,17 +1,10 @@
 {
- "generated_myt": "2026-12-12T06:06+08:00",
+ "generated_myt": "2026-12-12T06:15+08:00",
  "top": [
   {
    "key": "6.3-astra-gpt-introducing",
    "headline": "Introducing GPT‑6.3 Astra",
-   "score": 39.9,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
-   "key": "ceo-huang-jensen-nvidia-resigns",
-   "headline": "Jensen Huang resigns as Nvidia CEO",
-   "score": 34,
+   "score": 39.7,
    "bar": 12,
    "outlets": 5
   },
@@ -35,6 +28,13 @@
    "score": 22,
    "bar": 12,
    "outlets": 2
+  },
+  {
+   "key": "concerns-diverted-nvidia-rolls-safeguards",
+   "headline": "Nvidia's Huang rolls out new safeguards after concerns over chips diverted to China",
+   "score": 21,
+   "bar": 12,
+   "outlets": 3
   }
  ]
 }
