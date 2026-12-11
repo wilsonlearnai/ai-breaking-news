@@ -33,5 +33,12 @@
   "audience_fit": 5,
   "reason": "Nvidia CEO's testimony to US lawmakers angers them amid chip smuggling admission to China.",
   "outlets": 1
+ },
+ "cyberattacks-every-gates-happening-proliferates": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Gates' warning is opinion/commentary, not a concrete new event.",
+  "outlets": 1
  }
 }
