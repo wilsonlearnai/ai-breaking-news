@@ -18,6 +18,12 @@ def _call(method, fields, files=()):
                                  headers={"Content-Type": f"multipart/form-data; boundary={b}"})
     return json.loads(urllib.request.urlopen(req, timeout=60).read())
 
+def _log(msg, text=""):
+    """Preview runs set TG_LOG so the outcome of each send is committed next to the slides (no Actions-log access needed)."""
+    f = os.environ.get("TG_LOG")
+    if f:
+        with open(f, "a", encoding="utf-8") as h: h.write(f"{msg} | {text[:60]!r}\n")
+
 def telegram(text, slides=(), buttons=()):
     """Never raises: an alert failure must not fail the pipeline. Returns True when Telegram accepted it.
     buttons: [(label, url), ...] shown as tap-to-open links under the message (under a short note after an album)."""
@@ -26,11 +32,16 @@ def telegram(text, slides=(), buttons=()):
         if os.environ.get(k): os.environ[k] = os.environ[k].strip()
     if not (os.environ.get("TG_TOKEN") and os.environ.get("TG_CHAT_ID")):
         print("telegram: TG_TOKEN/TG_CHAT_ID not set, skipped")
+        _log("SKIPPED: TG_TOKEN/TG_CHAT_ID not set", text)
         return False
     chat = os.environ["TG_CHAT_ID"]
     try:
         slides = [str(p) for p in slides][:10]
-        if slides:
+        if len(slides) == 1:  # sendMediaGroup needs 2+ items: a single poster goes as a plain photo
+            r = _call("sendPhoto", {"chat_id": chat, "caption": text[:1024]}, [("photo", slides[0])])
+            if kb and r.get("ok"):
+                r = _call("sendMessage", {"chat_id": chat, "text": "👆 " + text.splitlines()[0][:100], **kb})
+        elif slides:
             media = [{"type": "photo", "media": f"attach://s{i}"} for i in range(len(slides))]
             media[0]["caption"] = text[:1024]
             r = _call("sendMediaGroup", {"chat_id": chat, "media": json.dumps(media, ensure_ascii=False)},
@@ -47,8 +58,11 @@ def telegram(text, slides=(), buttons=()):
         try: detail = json.loads(ex.read()).get("description", "")
         except Exception: pass
         print("telegram failed:", type(ex).__name__, getattr(ex, "code", ""), detail, file=sys.stderr)
+        _log(f"FAILED {type(ex).__name__} {getattr(ex, 'code', '')} {detail}", text)
         return False
-    print("telegram:", "sent" if r.get("ok") else "API said: " + str(r.get("description"))[:200])
+    msg = "sent" if r.get("ok") else "API said: " + str(r.get("description"))[:200]
+    print("telegram:", msg)
+    _log(msg, text)
     return bool(r.get("ok"))
 
 if __name__ == "__main__":

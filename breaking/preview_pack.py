@@ -3,7 +3,8 @@ import sys, shutil, pathlib, json
 src, dst = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
 KEEP = ("slide*.jpg", "sheet.jpg", "draft.json", "review.json", "post.json", "caption.txt")
 shutil.rmtree(dst, ignore_errors=True); dst.mkdir(parents=True)
-if (src / "summary.json").exists(): shutil.copy(src / "summary.json", dst / "summary.json")
+for n in ("summary.json", "telegram.log"):
+    if (src / n).exists(): shutil.copy(src / n, dst / n)
 for d in sorted(p for p in src.iterdir() if p.is_dir()):
     (dst / d.name).mkdir()
     for pat in KEEP:

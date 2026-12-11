@@ -66,12 +66,14 @@ jobs:
       - name: Telegram - preview started
         continue-on-error: true
         env:
+          TG_LOG: /tmp/tg.log
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
           TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
         run: python breaking/tg.py "🧪 PREVIEW run '${{ steps.req.outputs.name }}' started (nothing will be posted)"
       - name: Run the chain
         env:
           PREVIEW_TG: "1"
+          TG_LOG: /tmp/tg.log
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
           TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
@@ -79,21 +81,23 @@ jobs:
         run: |
           mapfile -t P < <(python -c "import json;print('\n'.join(json.load(open('/tmp/pats.json'))))")
           timeout 2280 python breaking/dryrun.py /tmp/dry --hours "${{ steps.req.outputs.hours }}" --top "${{ steps.req.outputs.top }}" ${{ steps.req.outputs.fmt && format('--format {0}', steps.req.outputs.fmt) || '' }} "${P[@]}"
-      - name: Publish previews
-        if: always()
-        run: |
-          [ -d /tmp/dry ] || exit 0
-          python breaking/preview_pack.py /tmp/dry "docs/previews/${{ steps.req.outputs.name }}"
-          git config user.name "breaking-news-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/previews
-          git commit -qm "previews: ${{ steps.req.outputs.name }}" && git pull -q --rebase && git push -q
       - name: Telegram - preview finished
         if: always()
         continue-on-error: true
         env:
+          TG_LOG: /tmp/tg.log
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
           TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
         run: |
           N=$(python -c "import json;s=json.load(open('/tmp/dry/summary.json'));print(len(s), 'stories,', sum(1 for x in s if x.get('result')=='ready'), 'ready')" 2>/dev/null || echo "no results")
           python breaking/tg.py "🧪 PREVIEW run '${{ steps.req.outputs.name }}' finished: $N. Files: https://wilsonlearnai.github.io/ai-breaking-news/previews/${{ steps.req.outputs.name }}/summary.json"
+      - name: Publish previews
+        if: always()
+        run: |
+          [ -d /tmp/dry ] || exit 0
+          cp /tmp/tg.log /tmp/dry/telegram.log 2>/dev/null || true
+          python breaking/preview_pack.py /tmp/dry "docs/previews/${{ steps.req.outputs.name }}"
+          git config user.name "breaking-news-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/previews
+          git commit -qm "previews: ${{ steps.req.outputs.name }}" && git pull -q --rebase && git push -q
