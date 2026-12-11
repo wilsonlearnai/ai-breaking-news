@@ -97,6 +97,10 @@ for (const el of document.querySelectorAll('.fit')) {
   let fs = parseFloat(getComputedStyle(el).fontSize), min = +el.dataset.min || 30;
   const over = () => [...el.querySelectorAll('.l')].concat([el]).some(x => x.scrollWidth > el.clientWidth + 1);
   while (over() && fs > min) { fs -= 2; el.style.fontSize = fs + 'px'; }
+  if (over()) {  // still too wide at the minimum size: let lines wrap, balanced, instead of being cut off
+    for (const l of el.querySelectorAll('.l')) { l.style.whiteSpace = 'normal'; l.style.textWrap = 'balance'; }
+    el.style.whiteSpace = 'normal';
+  }
 }
 const st = document.querySelector('.stack'), lim = +(document.body.dataset.top || 0);
 if (st && lim) { let guard = 40;

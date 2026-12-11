@@ -41,6 +41,7 @@ def article_photos(out):
         try:
             im = fetch(o["url"])
             if im.width < 800 or flat_card(im): continue
+            if im.width / im.height < 0.9: continue  # portrait article images are mostly magazine covers / posters / infographics
             h = ahash(im)
             if any(bin(h ^ x).count("1") <= 6 for x in hashes): continue  # same photo, other outlet
             hashes.append(h)
