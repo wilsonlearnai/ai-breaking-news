@@ -1,0 +1,151 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": true,
+ "format": "carousel",
+ "arc": "blend",
+ "arc_reason": "A salary number first, then the figures, then the labelled allegations behind the resignation.",
+ "slide_plan_reason": "A poster cannot carry the labelled allegations in the sources, so 3 slides: the cut, the numbers, the background.",
+ "slides": [
+  {
+   "purpose": "hook",
+   "kicker": "发生什么事",
+   "layout": "photo",
+   "headline": "Nvidia CEO Huang\n年薪降至 [[US$1]]",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "据 8-K 文件",
+    "至 Fiscal 2028 结束"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Jensen_Huang",
+   "source": "TechCrunch / Lowyat.NET",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "key numbers",
+   "kicker": "关键数字",
+   "layout": "table",
+   "headline": "薪酬 [[数字]]",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [
+    {
+     "k": "原本底薪",
+     "v": "US$1.5M"
+    },
+    {
+     "k": "放弃 unvested 股票",
+     "v": "最高 US$189M"
+    },
+    {
+     "k": "Kress 现金津贴",
+     "v": "US$250,000"
+    }
+   ],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Lowyat.NET / TechCrunch / CNBC",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "background, allegations",
+   "kicker": "背景",
+   "layout": "versus",
+   "headline": "11月辞职\n后来 [[复职]]",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [
+    {
+     "title": "指控，未证实",
+     "items": [
+      "称情人是中国间谍",
+      "芯片被指用于武器"
+     ]
+    },
+    {
+     "title": "已知",
+     "items": [
+      "11月辞职",
+      "承认有婚外情",
+      "之后复职"
+     ]
+    }
+   ],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Engadget / Lowyat.NET",
+   "hero": "",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "据 Nvidia 提交的 8-K 文件，CEO Jensen Huang 的年薪降至 US$1，至 Fiscal 2028 结束。",
+  "他不会参与任何 cash incentive plan，也不会获得新的 equity awards。",
+  "Nvidia 确认他辞职时放弃最高 US$189M 的 unvested stock awards。",
+  "Engadget 称有指控其情人是中国间谍，未证实。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Nvidia",
+  "#JensenHuang",
+  "#科技新闻",
+  "#CEO"
+ ],
+ "facts": [
+  {
+   "claim": "Salary reduced to $1",
+   "verbatim": "the company announced that chief executive Jensen Huang’s salary would be reduced to $1 through the end of the fiscal year.",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+  },
+  {
+   "claim": "No cash incentive, through Fiscal 2028",
+   "verbatim": "he will not participate in any cash incentive plan, through the end of the Company’s fiscal year 2028, or Fiscal 2028",
+   "url": "https://www.lowyat.net/2026/411412/nvidia-reduces-jensen-huangs-salary-down-to-us1-through-2028/"
+  },
+  {
+   "claim": "Forfeited unvested stock up to US$189M",
+   "verbatim": "Huang will forfeit his unvested stock awards, worth upwards of US$189 million (~RM788 million), when he briefly resigned back in November.",
+   "url": "https://www.lowyat.net/2026/411412/nvidia-reduces-jensen-huangs-salary-down-to-us1-through-2028/"
+  },
+  {
+   "claim": "Base salary US$1.5M",
+   "verbatim": "Huang’s base salary was set at US$1.5 million (~RM6.26 million)",
+   "url": "https://www.lowyat.net/2026/411412/nvidia-reduces-jensen-huangs-salary-down-to-us1-through-2028/"
+  },
+  {
+   "claim": "Kress stipend $250,000 cash",
+   "verbatim": "Kress also received a stipend of $250,000 cash and an additional $20 million in stock grants.",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+  },
+  {
+   "claim": "Resigned after admitting affair, then reinstated",
+   "verbatim": "Huang resigned from his position as CEO of NVIDIA after admitting to having an affair with Alice Huang",
+   "url": "https://www.lowyat.net/2026/411412/nvidia-reduces-jensen-huangs-salary-down-to-us1-through-2028/"
+  },
+  {
+   "claim": "Spy fear and allegedly used in weapons",
+   "verbatim": "fears that one of his paramours was actually a Chinese spy that helped smuggle the company's chips into the country. These chips were allegedly used in weapons systems.",
+   "url": "https://www.engadget.com/2342311/nvidia-has-cut-jensen-huangs-annual-salary-to-1-until-2028/"
+  },
+  {
+   "claim": "Reinstated",
+   "verbatim": "His departure was short-lived, as two weeks later, he was reinstated back into the company.",
+   "url": "https://www.lowyat.net/2026/411412/nvidia-reduces-jensen-huangs-salary-down-to-us1-through-2028/"
+  }
+ ]
+}

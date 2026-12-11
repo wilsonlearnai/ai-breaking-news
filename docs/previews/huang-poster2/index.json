@@ -1,0 +1,18 @@
+{
+ "run": "huang-poster2",
+ "stories": [
+  {
+   "dir": "nvidia-has-reduced-ceo-jensen-huang-s-sa",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg",
+    "slide2.jpg",
+    "slide3.jpg"
+   ]
+  }
+ ]
+}
