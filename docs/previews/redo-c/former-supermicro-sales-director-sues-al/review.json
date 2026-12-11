@@ -1,0 +1,35 @@
+{
+ "pass": false,
+ "summary": "Slide 2 has a major problem: it uses a photo of an unrelated elderly man's face, not Joshua Brown. The other issues are minor. Slide 5 repeats the \"motion to dismiss pending\" line three times. Slide 3 has some redundancy. The slide 1 hook is weak and leaves a lot of empty space.",
+ "issues": [
+  {
+   "slide": 2,
+   "kind": "wrong_face",
+   "severity": "major",
+   "detail": "Slide 2 uses a large photo of an elderly man shouting, with a blurred logo behind. It is not Joshua Brown, who is the person the slide names, and it has no clear link to the story.",
+   "fix": "Remove this photo and use a text-only layout, or use a verified photo of Joshua Brown or the Supermicro building."
+  },
+  {
+   "slide": 5,
+   "kind": "repeated_text",
+   "severity": "minor",
+   "detail": "The headline, the sub line and the third item under 已证实 all say the same thing: the motion to dismiss is still pending (驳回动议仍待裁决 / 驳回动议待决).",
+   "fix": "Change the sub line to something new, for example a line about what happens next. Drop the repeated item from the 已证实 column."
+  },
+  {
+   "slide": 3,
+   "kind": "repeated_text",
+   "severity": "minor",
+   "detail": "The headline 原告指控/被告否认 repeats the column titles 'Brown 指控' and '被告回应'. The sub line 'Supermicro 拒绝置评' sits awkwardly next to the 被告回应 column, which lists the company's denials.",
+   "fix": "Fold the 拒绝置评 point into the 被告回应 column, or drop the sub line."
+  },
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "The hook names Supermicro but not the former director. It has no number or striking detail, such as the allegation about Nvidia hardware going to a Chinese university. The lower half of the slide is empty.",
+   "fix": "Add the striking fact to the headline or sub line, for example 'alleged Nvidia hardware sent to a Chinese university'. Move the text block lower or enlarge it so the slide looks filled."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

@@ -1,0 +1,28 @@
+{
+ "pass": true,
+ "summary": "The slides have no cut-off text and no raw English sentences, and no photos are expected. The only problems are minor: the cover hook is weak and has some empty space, and the last slide is a plain list without a closing line.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "The cover is a plain text card. The sub line 'Google DeepMind 发布' is weak, and the headline doesn't say why the news matters.",
+   "fix": "Put a striking fact in the sub line, for example the layer-splitting feature. Keep the 8K number prominent."
+  },
+  {
+   "slide": 1,
+   "kind": "blank_area",
+   "severity": "minor",
+   "detail": "The top and bottom of the cover are largely empty, so the text block looks small.",
+   "fix": "Enlarge the headline or vertically balance the text block."
+  },
+  {
+   "slide": 5,
+   "kind": "no_payoff",
+   "severity": "minor",
+   "detail": "The last slide is only a list of platforms. It has no closing takeaway or call to action.",
+   "fix": "Add a short closing line, such as which platform to try first or why the news matters."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

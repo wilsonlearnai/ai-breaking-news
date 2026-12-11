@@ -1,0 +1,94 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "kicker": "发生什么事",
+   "headline": "Nano Banana 3 推出\n图像可放大至[[8K]]",
+   "layout": "text",
+   "source": "Google DeepMind",
+   "body": [
+    "Google DeepMind 发布"
+   ]
+  },
+  {
+   "kicker": "新功能",
+   "headline": "可单独选取物体\n并拆分成[[图层]]",
+   "layout": "text",
+   "source": "Google DeepMind",
+   "body": [
+    "编辑时其余画面不变",
+    "可生成透明背景"
+   ]
+  },
+  {
+   "kicker": "关键数字",
+   "headline": "分辨率与\n[[输出]]规格",
+   "rows": [
+    [
+     "原生输出",
+     "1K / 2K"
+    ],
+    [
+     "放大至",
+     "4K / 8K"
+    ],
+    [
+     "SVG 输出",
+     "API / Google Flow"
+    ],
+    [
+     "透明背景",
+     "支持"
+    ],
+    [
+     "宽高比",
+     "可调整"
+    ]
+   ],
+   "layout": "table",
+   "source": "Google DeepMind"
+  },
+  {
+   "kicker": "来源标记",
+   "headline": "每张图都带\n[[SynthID]] 水印",
+   "layout": "text",
+   "source": "Google DeepMind",
+   "body": [
+    "并附 C2PA 凭证",
+    "可在 Gemini app 查来源"
+   ]
+  },
+  {
+   "kicker": "在哪里用",
+   "headline": "今天起在\n[[多个平台]]推出",
+   "rows": [
+    [
+     "应用",
+     "Gemini app"
+    ],
+    [
+     "开发者",
+     "Google AI Studio"
+    ],
+    [
+     "创意工具",
+     "Adobe / Figma"
+    ],
+    [
+     "创作",
+     "Google Flow"
+    ],
+    [
+     "搜索",
+     "Google Search"
+    ]
+   ],
+   "layout": "table",
+   "source": "Google AI blog / Google DeepMind"
+  }
+ ]
+}

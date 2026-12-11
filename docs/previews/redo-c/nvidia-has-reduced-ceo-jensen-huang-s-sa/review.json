@@ -1,0 +1,49 @@
+{
+ "pass": false,
+ "summary": "Slide 3 has a large empty lower half. Slides 2, 4 and 5 repeat text between headline and body. The ending on slide 5 is weak. Faces all appear to be Jensen Huang, and the cover face is flagged by the automatic check.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: slide 1: allegation story, face only allowed on a quote / response slide",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 3,
+   "kind": "blank_area",
+   "severity": "major",
+   "detail": "Text-only card: all content sits in the upper-middle and the bottom ~45% of the slide is empty, so it looks unfinished.",
+   "fix": "Fill the space: enlarge the number and text, vertically centre the content, or add a simple graphic or comparison (US$189M vs US$1)."
+  },
+  {
+   "slide": 4,
+   "kind": "repeated_text",
+   "severity": "minor",
+   "detail": "'指控，未证实' appears in the headline and again as the right column title, and the two column labels are small. The headline just repeats the column label.",
+   "fix": "Change the headline to something like '辞职背后的传闻' and keep the column titles."
+  },
+  {
+   "slide": 5,
+   "kind": "repeated_text",
+   "severity": "minor",
+   "detail": "'其他高层' appears in the kicker and again in the headline. 'Huang 年薪 US$1' repeats slides 1 and 2.",
+   "fix": "Change the kicker to '高层薪酬' and remove the Huang line from the sub line."
+  },
+  {
+   "slide": 5,
+   "kind": "no_payoff",
+   "severity": "minor",
+   "detail": "The last slide is a data table and ends without a closing takeaway, and the teaser question is missing. It does not clearly wrap up the story.",
+   "fix": "Add one short closing line, e.g. what the pay change means, or a follow/save call to action."
+  },
+  {
+   "slide": 2,
+   "kind": "repeated_text",
+   "severity": "minor",
+   "detail": "The headline 'US$1 年薪 不参与现金激励' repeats the table rows 新年薪 US$1 and 现金激励 不参与 directly below it.",
+   "fix": "Use a different headline, e.g. '薪酬条款一览', so the table adds the details."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

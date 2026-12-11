@@ -1,0 +1,100 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "kicker": "发生什么事",
+   "headline": "Google 全球推出\n[[minis]] 虚拟同事",
+   "teaser": "minis 有什么配置?",
+   "layout": "text",
+   "source": "CNBC",
+   "body": [
+    "Gemini agent 开始全球 rollout"
+   ]
+  },
+  {
+   "kicker": "minis 配置",
+   "headline": "每个 mini 都有\n[[公司 email]]",
+   "teaser": "它能看到什么?",
+   "layout": "text",
+   "source": "CNBC",
+   "body": [
+    "自己的公司 email",
+    "自己的日历",
+    "Google Drive 账号"
+   ]
+  },
+  {
+   "kicker": "Google 怎么说",
+   "headline": "「只能访问\n团队分享的\n内容」",
+   "attr": "— Jamie de Guerre，Google Cloud AI",
+   "teaser": "用哪些 AI model?",
+   "layout": "quote",
+   "source": "CNBC"
+  },
+  {
+   "kicker": "支持的 model",
+   "headline": "支持 [[Claude]]\n和 OpenAI model",
+   "teaser": "怎么收费?",
+   "layout": "text",
+   "source": "CNBC",
+   "body": [
+    "优化：Gemini 4 Neon",
+    "Anthropic Claude 已可用",
+    "OpenAI 下周 preview"
+   ]
+  },
+  {
+   "kicker": "收费方式",
+   "headline": "月费或\n[[按用量]]收费",
+   "teaser": "对手数据如何?",
+   "layout": "text",
+   "source": "CNBC",
+   "body": [
+    "单个 mini 不算额外 seat",
+    "预计本季度贡献 Cloud 收入"
+   ]
+  },
+  {
+   "kicker": "用户数据",
+   "headline": "11月新增手机用户\n[[33M vs 6M]]",
+   "teaser": "Pichai 怎么说?",
+   "cols": [
+    [
+     "ChatGPT",
+     [
+      "新增 33M",
+      "日活跃手机用户"
+     ]
+    ],
+    [
+     "Gemini",
+     [
+      "新增 6M",
+      "日活跃手机用户"
+     ]
+    ]
+   ],
+   "layout": "versus",
+   "source": "CNBC"
+  },
+  {
+   "kicker": "Pichai 怎么说",
+   "headline": "「agent 将是\n各产品的\n统一层」",
+   "attr": "— Sundar Pichai，Alphabet CEO",
+   "layout": "quote",
+   "source": "CNBC",
+   "photo": "/tmp/dry/google-looks-to-close-ai-agent-gap-with/face_SundarPichai.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Sundar_Pichai_-_2023_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "crop": [
+    100,
+    50,
+    15
+   ]
+  }
+ ]
+}

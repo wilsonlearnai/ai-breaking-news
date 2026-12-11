@@ -1,0 +1,131 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 马来西亚",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "kicker": "发生什么事",
+   "headline": "MITI：MSFusion\n无批准运营 [[data centre]]",
+   "layout": "photo",
+   "source": "Lowyat.NET",
+   "body": [
+    "Johor 地段规划 300 MW"
+   ],
+   "photo": "/tmp/dry/us-blacklisted-msfusion-has-no-approval/photo1.jpg",
+   "credit": "图片：Lowyat.NET",
+   "_src": "https://www.lowyat.net/wp-content/uploads/2026/12/MSFusion.webp",
+   "crop": [
+    100,
+    50,
+    30
+   ]
+  },
+  {
+   "kicker": "他怎么说",
+   "headline": "「MITI 认为\nMSFusion 无\n运营批准」",
+   "attr": "— Johari Abdul Ghani，贸易部长",
+   "layout": "quote",
+   "source": "Lowyat.NET"
+  },
+  {
+   "kicker": "美国黑名单",
+   "headline": "美国将 2 家大马公司\n列入[[贸易黑名单]]",
+   "layout": "text",
+   "source": "Lowyat.NET",
+   "body": [
+    "与 Megaspeed 有关联",
+    "美方担忧转运 NVIDIA chip",
+    "指控，未证实"
+   ],
+   "photo": "/tmp/dry/us-blacklisted-msfusion-has-no-approval/photo2.jpg",
+   "credit": "图片：Lowyat.NET",
+   "_src": "https://www.lowyat.net/wp-content/uploads/2026/11/MITI-Johari-Abdul-Ghani.webp"
+  },
+  {
+   "kicker": "Johor 地段",
+   "headline": "MSFusion 买下\n[[52 英亩]]地",
+   "rows": [
+    [
+     "购入时间",
+     "2025 年 8 月"
+    ],
+    [
+     "面积",
+     "52 英亩"
+    ],
+    [
+     "价格",
+     "RM263.2M"
+    ],
+    [
+     "规划电力",
+     "300 MW"
+    ]
+   ],
+   "layout": "table",
+   "source": "Lowyat.NET",
+   "photo": "/tmp/dry/us-blacklisted-msfusion-has-no-approval/photo2.jpg",
+   "credit": "图片：Lowyat.NET",
+   "_src": "https://www.lowyat.net/wp-content/uploads/2026/11/MITI-Johari-Abdul-Ghani.webp",
+   "crop": [
+    150,
+    50,
+    35
+   ]
+  },
+  {
+   "kicker": "现场情况",
+   "headline": "工地有[[半成品]]结构\n但无施工",
+   "cols": [
+    [
+     "Reuters 到访",
+     [
+      "有部分完工结构",
+      "当时无施工活动"
+     ]
+    ],
+    [
+     "Johor 地方当局",
+     [
+      "未下令停工",
+      "Lee Ting Han 表示"
+     ]
+    ]
+   ],
+   "layout": "versus",
+   "source": "Lowyat.NET",
+   "photo": "/tmp/dry/us-blacklisted-msfusion-has-no-approval/photo1.jpg",
+   "credit": "图片：Lowyat.NET",
+   "_src": "https://www.lowyat.net/wp-content/uploads/2026/12/MSFusion.webp",
+   "crop": [
+    150,
+    50,
+    35
+   ]
+  },
+  {
+   "kicker": "目前进展",
+   "headline": "Speedmatrix\n[[仍在调查]]",
+   "cols": [
+    [
+     "已证实",
+     [
+      "MITI：MSFusion 无批准",
+      "Speedmatrix 也在黑名单"
+     ]
+    ],
+    [
+     "还不知道",
+     [
+      "chip 是否被转运",
+      "若转运，是否合法"
+     ]
+    ]
+   ],
+   "layout": "versus",
+   "source": "Lowyat.NET"
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "carousel",
+ "arc": "ladder",
+ "arc_reason": "The story unfolds step by step: award, company value, Time's words, his words, then Anthropic's latest risk update.",
+ "slide_plan_reason": "5 slides: hook, key numbers, Time's quote, Amodei's quote, and the latest Anthropic risk update, each adding one new fact; only slide 1 uses a face photo.",
+ "slides": [
+  {
+   "purpose": "hook",
+   "kicker": "发生什么事",
+   "layout": "photo",
+   "headline": "Anthropic CEO 获选\nTIME [[2026 年度人物]]",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "去年选的是「AI 架构师」"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "他的公司现在值多少？",
+   "face": "Dario_Amodei",
+   "source": "BBC / The Guardian",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "key numbers",
+   "kicker": "关键数字",
+   "layout": "text",
+   "headline": "Anthropic 市值\n超过 [[US$1.5T]]",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "股价较 IPO 价高约 40%",
+    "Amodei 净资产超 US$27B"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "TIME 总编辑怎么说？",
+   "face": "",
+   "source": "BBC",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "Time editor quote",
+   "kicker": "TIME 怎么说",
+   "layout": "quote",
+   "headline": "「他仍然\n继续前进」",
+   "size": 100,
+   "attr": "— Sam Jacobs，TIME 总编辑",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "Amodei 自己怎么说？",
+   "face": "",
+   "source": "The Guardian",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "Amodei quote",
+   "kicker": "他怎么说",
+   "layout": "quote",
+   "headline": "「我们有责任\n小心谨慎\n把事情做对」",
+   "size": 100,
+   "attr": "— Dario Amodei，Anthropic CEO",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "Anthropic 有何更新？",
+   "face": "",
+   "source": "The Guardian",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "latest update",
+   "kicker": "最新动向",
+   "layout": "versus",
+   "headline": "Anthropic 更新\n[[风险评估]]",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [
+    {
+     "title": "自动化 AI 研究",
+     "items": [
+      "灾难性风险",
+      "「低」改为「不确定」"
+     ]
+    },
+    {
+     "title": "AI 违背人类意图",
+     "items": [
+      "风险较 8 月上升",
+      "仍列为「低」"
+     ]
+    }
+   ],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "BBC",
+   "hero": "",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "TIME 选出 Anthropic CEO Dario Amodei 为 2026 年度人物。",
+  "Anthropic 市值超过 US$1.5T，股价较 IPO 价高约 40%。",
+  "Anthropic 把自动化 AI 研究的灾难性风险评估由「低」上调为「不确定」。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Anthropic",
+  "#DarioAmodei",
+  "#TIME",
+  "#PersonOfTheYear",
+  "#Claude"
+ ],
+ "facts": [
+  {
+   "claim": "Time named Amodei 2026 Person of the Year",
+   "verbatim": "Time magazine has named Dario Amodei, the chief executive of artificial intelligence (AI) giant Anthropic, as its 2026 Person of the Year.",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Last year Time named the architects of AI",
+   "verbatim": "Last year, Time also heralded the technology as it named",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Market value above US$1.5T",
+   "verbatim": "with the firm now having a stock market value of more than $1.5tn (£1.16tn).",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Shares about 40% above IPO price",
+   "verbatim": "they are currently about 40% higher than their initial public offering (IPO) price",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Net worth above US$27B per Forbes",
+   "verbatim": "his net worth swelled to more than $27bn, according to the Forbes billionaires list.",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Jacobs quote",
+   "verbatim": "He recognizes that many worry the gains from AI will be shared only by the few, if any at all. He is forging ahead anyway,",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic"
+  },
+  {
+   "claim": "Sam Jacobs is Time's editor-in-chief",
+   "verbatim": "Sam Jacobs, Time’s editor-in-chief, wrote in a letter to readers.",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic"
+  },
+  {
+   "claim": "Amodei quote",
+   "verbatim": "We have a responsibility to be careful, and we have a responsibility to get this right",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic"
+  },
+  {
+   "claim": "Anthropic raised risk assessment from low to uncertain",
+   "verbatim": "Anthropic raised its assessment of catastrophic risks from automated AI research from \"low\" to \"uncertain\".",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Risk of AI acting against human intentions increased since August but still low",
+   "verbatim": "the risk of catastrophic harm from AI systems acting against human intentions has increased since a previous assessment in August",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  }
+ ]
+}

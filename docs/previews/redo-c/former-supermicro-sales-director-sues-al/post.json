@@ -1,0 +1,135 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "kicker": "发生什么事",
+   "headline": "前总监起诉 Supermicro\n指控示警后被[[开除]]",
+   "layout": "text",
+   "source": "CNBC",
+   "body": [
+    "指控，未证实"
+   ],
+   "photo": "/tmp/dry/former-supermicro-sales-director-sues-al/photo1.jpg",
+   "credit": "图片：CNBC",
+   "_src": "https://image.cnbcfm.com/api/v1/image/108073888-17338500512024-12-10t145431z_1319367412_rc2embam2lke_rtrmadp_0_reuters-next.jpeg?v=1733850408&w=1920&h=1080",
+   "crop": [
+    100,
+    50,
+    30
+   ]
+  },
+  {
+   "kicker": "他的指控",
+   "headline": "从[[示警]]到被炒\n约一个月",
+   "events": [
+    [
+     "June 2022",
+     "Joshua Brown 加入 Supermicro"
+    ],
+    [
+     "July 2023",
+     "他称公司内部备忘录提及向中国大学交付 Nvidia 硬件"
+    ],
+    [
+     "August 2023",
+     "他被解雇"
+    ],
+    [
+     "Oct. 7",
+     "在北卡罗来纳州夏洛特联邦法院提告"
+    ]
+   ],
+   "layout": "timeline",
+   "source": "CNBC",
+   "photo": "/tmp/dry/former-supermicro-sales-director-sues-al/photo1.jpg",
+   "credit": "图片：CNBC",
+   "_src": "https://image.cnbcfm.com/api/v1/image/108073888-17338500512024-12-10t145431z_1319367412_rc2embam2lke_rtrmadp_0_reuters-next.jpeg?v=1733850408&w=1920&h=1080",
+   "crop": [
+    150,
+    50,
+    35
+   ]
+  },
+  {
+   "kicker": "双方说法",
+   "headline": "原告[[指控]]\n被告否认",
+   "cols": [
+    [
+     "Brown 指控",
+     [
+      "示警后被开除",
+      "称绩效理由不成立",
+      "称遭残疾歧视"
+     ]
+    ],
+    [
+     "被告回应",
+     [
+      "称交易从未发生",
+      "Nov. 24 申请驳回",
+      "称绩效不达标"
+     ]
+    ]
+   ],
+   "layout": "versus",
+   "source": "CNBC",
+   "body": [
+    "Supermicro 拒绝置评"
+   ]
+  },
+  {
+   "kicker": "相关案件",
+   "headline": "另有[[刑事案]]\n与此诉讼不同",
+   "rows": [
+    [
+     "Liaw",
+     "3月被控，不认罪"
+    ],
+    [
+     "Shuwei Shao",
+     "Dec. 8 公开起诉"
+    ],
+    [
+     "起诉书",
+     "未指控售予该大学"
+    ],
+    [
+     "Supermicro",
+     "称从未是调查目标"
+    ]
+   ],
+   "layout": "table",
+   "source": "CNBC"
+  },
+  {
+   "kicker": "目前进展",
+   "headline": "驳回动议\n[[仍待裁决]]",
+   "cols": [
+    [
+     "已证实",
+     [
+      "Oct. 7 已提告",
+      "Dec. 8 被告提交答复",
+      "驳回动议待决"
+     ]
+    ],
+    [
+     "还不知道",
+     [
+      "芯片型号",
+      "接收的实验室或部门"
+     ]
+    ]
+   ],
+   "layout": "versus",
+   "source": "CNBC",
+   "body": [
+    "驳回动议仍待裁决"
+   ]
+  }
+ ]
+}

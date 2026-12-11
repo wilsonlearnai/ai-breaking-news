@@ -1,0 +1,63 @@
+{
+ "pass": false,
+ "summary": "The carousel has serious visual problems. The cover and slide 5 use a generic globe and logo graphic instead of a real photo. Slide 4 uses an unrelated face. Slides 2, 3 and 6 have large empty areas. The ending is also weak, and slide 1 has the raw English phrase 'data centre'.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The cover picture is a generic globe with a MSFusion logo/wordmark. It shows no real photo of the story, and the logo is the main visual.",
+   "fix": "Replace it with a relevant photo, such as the Johor site or the minister. Do not use a logo graphic as the cover image."
+  },
+  {
+   "slide": 4,
+   "kind": "wrong_face",
+   "severity": "major",
+   "detail": "The slide is about MSFusion's land purchase, but the background is a photo of a man in a crowd, apparently a politician. He is not named on the slide and has nothing to do with the land table.",
+   "fix": "Use a photo of the Johor site, or use a text/table layout with no face."
+  },
+  {
+   "slide": 5,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The site-visit slide uses the same globe and MSFusion logo graphic as the cover instead of a photo of the site. The logo is also reused as a filler picture.",
+   "fix": "Use a photo of the Johor site, or switch to a text-only layout."
+  },
+  {
+   "slide": 1,
+   "kind": "raw_english",
+   "severity": "minor",
+   "detail": "The headline uses the English phrase 'data centre' in the middle of the Chinese text.",
+   "fix": "Change it to 数据中心."
+  },
+  {
+   "slide": 2,
+   "kind": "blank_area",
+   "severity": "major",
+   "detail": "The quote card has a large empty top and bottom, with a small text block floating in the middle. The text is small, so the slide looks unfinished. It has no photo of the minister either.",
+   "fix": "Enlarge the quote text, or add a photo of Johari Abdul Ghani."
+  },
+  {
+   "slide": 3,
+   "kind": "blank_area",
+   "severity": "major",
+   "detail": "The lower 30% of the slide is empty, and the text block sits in the middle with a large dark gap above it.",
+   "fix": "Enlarge the text and centre it vertically, or add a visual."
+  },
+  {
+   "slide": 6,
+   "kind": "blank_area",
+   "severity": "minor",
+   "detail": "The top third and the bottom of the slide are empty. The content is small and sits in the middle.",
+   "fix": "Enlarge the columns, or add a relevant visual."
+  },
+  {
+   "slide": 6,
+   "kind": "no_payoff",
+   "severity": "minor",
+   "detail": "The last slide ends on what is still unknown, with no closing line or takeaway for the reader. The headline 'Speedmatrix 仍在调查' is also not clearly backed up by the content.",
+   "fix": "Add a one-line takeaway or 'what to watch next' as the closing line."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

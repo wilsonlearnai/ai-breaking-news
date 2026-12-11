@@ -1,0 +1,21 @@
+{
+ "pass": true,
+ "summary": "No major problems found. The text is not cut off, no English sentences were left untranslated, and the Pichai face on slide 7 looks right. Two minor polish points: the slide 1 hook is plain, and the slide 7 photo is cropped too tight.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "The hook names Google and minis but has no striking number or consequence. The lower third of the card is empty, so it looks plain.",
+   "fix": "Add a concrete hook line, e.g. what a mini can do like a real coworker, and enlarge the headline to fill the card."
+  },
+  {
+   "slide": 7,
+   "kind": "bad_photo",
+   "severity": "minor",
+   "detail": "The Pichai photo is cropped very tightly. The top of the head is cut off and the '7/7' page number sits on the photo.",
+   "fix": "Use a wider crop that shows the whole head, and move the page number onto a clean area."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

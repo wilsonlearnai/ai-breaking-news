@@ -1,0 +1,190 @@
+[
+ {
+  "headline": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+  "outlets": [
+   "CNBC"
+  ],
+  "dir": "former-supermicro-sales-director-sues-al",
+  "result": "held",
+  "checker": "HOLD:\n- fewer than 2 outlets clearly match the story\n- allegation story with fewer than 2 readable outlets",
+  "review": {
+   "pass": false,
+   "major": 1,
+   "minor": 3,
+   "why": "slide 2 wrong_face: Slide 2 uses a large photo of an elderly man shouting, with a blurred logo behind. It is not Joshua Brown, who is the person the slide names, and it has no clear link to the story."
+  },
+  "rewrites": 1,
+  "slides": 5,
+  "format": "carousel",
+  "arc": "clash",
+  "arc_reason": "这是一宗诉讼，原告指控与被告回应针锋相对。",
+  "slide_plan_reason": "5 张：指控、时间线、双方说法、相关案件背景、进展与未知，各有独立重点；无已核实的 Brown 照片，故封面与时间线用纯文字卡。",
+  "purposes": [
+   "hook",
+   "timeline of allegation",
+   "both sides",
+   "related criminal case",
+   "confirmed vs unknown"
+  ]
+ },
+ {
+  "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
+  "outlets": [
+   "The Guardian",
+   "BBC",
+   "The Star",
+   "The Edge Malaysia",
+   "Reuters",
+   "NST"
+  ],
+  "dir": "time-magazine-names-anthropic-ceo-dario",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 2,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 5,
+  "format": "carousel",
+  "arc": "ladder",
+  "arc_reason": "The story unfolds step by step: award, company value, Time's words, his words, then Anthropic's latest risk update.",
+  "slide_plan_reason": "5 slides: hook, key numbers, Time's quote, Amodei's quote, and the latest Anthropic risk update, each adding one new fact; only slide 1 uses a face photo.",
+  "purposes": [
+   "hook",
+   "key numbers",
+   "Time editor quote",
+   "Amodei quote",
+   "latest update"
+  ]
+ },
+ {
+  "headline": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+  "outlets": [
+   "TechCrunch",
+   "Lowyat.NET",
+   "Engadget",
+   "CNBC",
+   "NYT"
+  ],
+  "dir": "nvidia-has-reduced-ceo-jensen-huang-s-sa",
+  "result": "held",
+  "checker": "HOLD:\n- slide 1: allegation story, face only allowed on a quote / response slide",
+  "review": {
+   "pass": false,
+   "major": 2,
+   "minor": 4,
+   "why": "slide 1 fact_check: Checker: slide 1: allegation story, face only allowed on a quote / response slide; slide 3 blank_area: Text-only card: all content sits in the upper-middle and the bottom ~45% of the slide is empty, so it looks unfinished."
+  },
+  "rewrites": 1,
+  "slides": 5,
+  "format": "carousel",
+  "arc": "ladder",
+  "arc_reason": "Story unfolds step by step: salary cut, terms, forfeited stock, background allegations, then payouts to others.",
+  "slide_plan_reason": "5 slides: hook, terms, forfeited stock, background with allegations labelled, other executives' awards; each adds one new fact, and only the hook uses a photo.",
+  "purposes": [
+   "hook",
+   "key terms",
+   "forfeited stock",
+   "background, allegations",
+   "other executives"
+  ]
+ },
+ {
+  "headline": "US-blacklisted MSFusion has no approval to operate data centres, says Johari Ghani",
+  "outlets": [
+   "The Edge Malaysia",
+   "Reuters",
+   "NST",
+   "BusinessToday",
+   "Lowyat.NET"
+  ],
+  "dir": "us-blacklisted-msfusion-has-no-approval",
+  "result": "held",
+  "checker": "OK",
+  "review": {
+   "pass": false,
+   "major": 5,
+   "minor": 3,
+   "why": "slide 1 bad_photo: The cover picture is a generic globe with a MSFusion logo/wordmark. It shows no real photo of the story, and the logo is the main visual.; slide 4 wrong_face: The slide is about MSFusion's land purchase, but the background is a photo of a man in a crowd, apparently a politician. H"
+  },
+  "rewrites": 1,
+  "slides": 6,
+  "format": "carousel",
+  "arc": "blend",
+  "arc_reason": "Minister statement, then context, land numbers, site findings and what is confirmed versus unknown.",
+  "slide_plan_reason": "Six slides: hook, minister quote, US blacklist context, land numbers, site findings, confirmed vs unknown; each adds one new fact and most use text/card layouts so no unrelated photos appear.",
+  "purposes": [
+   "hook",
+   "minister quote",
+   "US blacklist context",
+   "land numbers",
+   "site visit and local response",
+   "confirmed vs unknown"
+  ]
+ },
+ {
+  "headline": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
+  "outlets": [
+   "VentureBeat",
+   "CNBC",
+   "The Star"
+  ],
+  "dir": "google-looks-to-close-ai-agent-gap-with",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 2,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 7,
+  "format": "carousel",
+  "arc": "ladder",
+  "arc_reason": "The launch unfolds step by step, from what minis get to pricing, user numbers and Pichai's closing quote.",
+  "slide_plan_reason": "Seven slides, each with one new fact: hook, access, quote, models, pricing, user numbers, Pichai quote as the closing fact.",
+  "purposes": [
+   "hook",
+   "what minis get",
+   "who said what",
+   "supported models",
+   "pricing and revenue",
+   "user numbers",
+   "Pichai quote"
+  ]
+ },
+ {
+  "headline": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+  "outlets": [
+   "Google AI blog",
+   "VentureBeat",
+   "Google DeepMind"
+  ],
+  "dir": "create-and-edit-images-in-search-with-na",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 3,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 5,
+  "format": "carousel",
+  "arc": "blend",
+  "arc_reason": "Product launch with features, specs and availability, so cards fit better than a step-by-step ladder.",
+  "slide_plan_reason": "Five slides, each a new fact: launch, editing features, output specs, watermark, availability; text and table cards replace the screenshot photos.",
+  "purposes": [
+   "hook",
+   "key editing features",
+   "key numbers",
+   "watermark",
+   "availability"
+  ]
+ }
+]

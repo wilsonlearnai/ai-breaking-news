@@ -1,0 +1,130 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "kicker": "发生什么事",
+   "headline": "Nvidia CEO 年薪\n降至 [[US$1]]",
+   "teaser": "条件还有什么?",
+   "layout": "photo",
+   "source": "TechCrunch / Lowyat.NET",
+   "body": [
+    "据 Nvidia 8-K 文件"
+   ],
+   "photo": "/tmp/dry/nvidia-has-reduced-ceo-jensen-huang-s-sa/face_JensenHuang.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "crop": [
+    100,
+    50,
+    15
+   ]
+  },
+  {
+   "kicker": "关键条款",
+   "headline": "[[US$1]] 年薪\n不参与现金激励",
+   "teaser": "辞职时他放弃多少?",
+   "rows": [
+    [
+     "新年薪",
+     "US$1"
+    ],
+    [
+     "原底薪",
+     "US$1.5M"
+    ],
+    [
+     "现金激励",
+     "不参与"
+    ],
+    [
+     "期限",
+     "至 Fiscal 2028 结束"
+    ]
+   ],
+   "layout": "table",
+   "source": "TechCrunch / Lowyat.NET / Engadget",
+   "photo": "/tmp/dry/nvidia-has-reduced-ceo-jensen-huang-s-sa/photo1.jpg",
+   "credit": "图片：Lowyat.NET",
+   "_src": "https://www.lowyat.net/wp-content/uploads/2025/08/Jensen-Huang-CEO-NVIDIA-August-2025-1.webp"
+  },
+  {
+   "kicker": "放弃股票",
+   "headline": "11 月辞职时\n放弃约 [[US$189M]]",
+   "teaser": "他为何辞职?",
+   "layout": "text",
+   "source": "Lowyat.NET / Engadget",
+   "body": [
+    "未归属的股票奖励"
+   ],
+   "photo": "/tmp/dry/nvidia-has-reduced-ceo-jensen-huang-s-sa/photo2.jpg",
+   "credit": "图片：Engadget",
+   "_src": "https://www.engadget.com/img/gallery/nvidia-has-cut-jensen-huangs-annual-salary-to-1-until-2028/l-intro-1796923075.jpg"
+  },
+  {
+   "kicker": "辞职背景",
+   "headline": "辞职原因\n[[指控，未证实]]",
+   "teaser": "其他高层获得什么?",
+   "cols": [
+    [
+     "已证实",
+     [
+      "Huang 承认婚外情",
+      "11 月辞职后复职"
+     ]
+    ],
+    [
+     "指控，未证实",
+     [
+      "情人疑为中国间谍",
+      "芯片疑被走私入中国"
+     ]
+    ]
+   ],
+   "layout": "versus",
+   "source": "Lowyat.NET / Engadget",
+   "photo": "/tmp/dry/nvidia-has-reduced-ceo-jensen-huang-s-sa/photo2.jpg",
+   "credit": "图片：Engadget",
+   "_src": "https://www.engadget.com/img/gallery/nvidia-has-cut-jensen-huangs-annual-salary-to-1-until-2028/l-intro-1796923075.jpg",
+   "crop": [
+    150,
+    50,
+    35
+   ]
+  },
+  {
+   "kicker": "其他高层",
+   "headline": "其他高层\n也有[[奖励]]",
+   "rows": [
+    [
+     "Colette Kress",
+     "现金 US$250,000"
+    ],
+    [
+     "Kress 股票",
+     "另获 US$20M"
+    ],
+    [
+     "4 位高层",
+     "股票共 US$15M"
+    ]
+   ],
+   "layout": "table",
+   "source": "TechCrunch",
+   "body": [
+    "Huang 年薪 US$1"
+   ],
+   "photo": "/tmp/dry/nvidia-has-reduced-ceo-jensen-huang-s-sa/photo1.jpg",
+   "credit": "图片：Lowyat.NET",
+   "_src": "https://www.lowyat.net/wp-content/uploads/2025/08/Jensen-Huang-CEO-NVIDIA-August-2025-1.webp",
+   "crop": [
+    150,
+    50,
+    35
+   ]
+  }
+ ]
+}

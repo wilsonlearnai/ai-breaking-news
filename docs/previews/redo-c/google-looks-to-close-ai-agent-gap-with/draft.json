@@ -1,0 +1,231 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "carousel",
+ "arc": "ladder",
+ "arc_reason": "The launch unfolds step by step, from what minis get to pricing, user numbers and Pichai's closing quote.",
+ "slide_plan_reason": "Seven slides, each with one new fact: hook, access, quote, models, pricing, user numbers, Pichai quote as the closing fact.",
+ "slides": [
+  {
+   "purpose": "hook",
+   "kicker": "发生什么事",
+   "layout": "photo",
+   "headline": "Google 全球推出\n[[minis]] 虚拟同事",
+   "size": 112,
+   "attr": "",
+   "body": [
+    "Gemini agent 开始全球 rollout"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "minis 有什么配置?",
+   "face": "Sundar_Pichai",
+   "source": "CNBC",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "what minis get",
+   "kicker": "minis 配置",
+   "layout": "text",
+   "headline": "每个 mini 都有\n[[公司 email]]",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "自己的公司 email",
+    "自己的日历",
+    "Google Drive 账号"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "它能看到什么?",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "who said what",
+   "kicker": "Google 怎么说",
+   "layout": "quote",
+   "headline": "「只能访问\n团队分享的\n内容」",
+   "size": 112,
+   "attr": "— Jamie de Guerre，Google Cloud AI",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "用哪些 AI model?",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "supported models",
+   "kicker": "支持的 model",
+   "layout": "text",
+   "headline": "支持 [[Claude]]\n和 OpenAI model",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "优化：Gemini 4 Neon",
+    "Anthropic Claude 已可用",
+    "OpenAI 下周 preview"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "怎么收费?",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "pricing and revenue",
+   "kicker": "收费方式",
+   "layout": "text",
+   "headline": "月费或\n[[按用量]]收费",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "单个 mini 不算额外 seat",
+    "预计本季度贡献 Cloud 收入"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "对手数据如何?",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "user numbers",
+   "kicker": "用户数据",
+   "layout": "versus",
+   "headline": "11月新增手机用户\n[[33M vs 6M]]",
+   "size": 88,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [
+    {
+     "title": "ChatGPT",
+     "items": [
+      "新增 33M",
+      "日活跃手机用户"
+     ]
+    },
+    {
+     "title": "Gemini",
+     "items": [
+      "新增 6M",
+      "日活跃手机用户"
+     ]
+    }
+   ],
+   "events": [],
+   "teaser": "Pichai 怎么说?",
+   "face": "",
+   "source": "CNBC（据 Bank of America、Sensor Tower）",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "Pichai quote",
+   "kicker": "Pichai 怎么说",
+   "layout": "quote",
+   "headline": "「agent 将是\n各产品的\n统一层」",
+   "size": 112,
+   "attr": "— Sundar Pichai，Alphabet CEO",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Sundar_Pichai",
+   "source": "CNBC",
+   "hero": "",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "Google 开始全球 rollout Gemini agent，并推出有自己公司 email、日历的「minis」虚拟同事。",
+  "minis 可在 Microsoft 365 和 Slack 使用，支持 OpenAI 和 Anthropic 的 model。",
+  "企业可按月费或用量付费，Google 预计本季度为 Cloud 带来收入。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Google",
+  "#Gemini",
+  "#AIagent",
+  "#Alphabet",
+  "#Anthropic",
+  "#OpenAI"
+ ],
+ "facts": [
+  {
+   "claim": "Global rollout and minis with own email, calendars",
+   "verbatim": "Google on Wednesday began a global rollout of its Gemini agent and introduced virtual co-workers with their own corporate email addresses, calendars and access to company software.",
+   "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+  },
+  {
+   "claim": "Works across Microsoft 365 and Slack; OpenAI and Anthropic support",
+   "verbatim": "The \"minis\" agents work across Microsoft 365 and Slack, and Google will support AI models from OpenAI and Anthropic alongside its own Gemini models.",
+   "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+  },
+  {
+   "claim": "Email, calendar, Drive; companies decide access",
+   "verbatim": "Google's team agents get their own corporate email addresses, calendars and Google Drive accounts, with companies determining what information they can access.",
+   "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+  },
+  {
+   "claim": "De Guerre quote",
+   "verbatim": "\"The team mini only has access to what we share with it as a team, just like we would share with maybe a new employee,\" de Guerre said.",
+   "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+  },
+  {
+   "claim": "De Guerre title",
+   "verbatim": "Jamie de Guerre, senior director of product management for Google Cloud AI, told CNBC in an interview ahead of the launch.",
+   "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+  },
+  {
+   "claim": "Gemini 4 Neon, Claude, OpenAI preview next week",
+   "verbatim": "The agent is optimized for Gemini 4 Neon, one of Google's latest high-performance AI models, but businesses can also use Anthropic's Claude, with OpenAI models entering preview next week.",
+   "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+  },
+  {
+   "claim": "Pricing",
+   "verbatim": "Businesses can pay for the technology through monthly subscriptions or based on usage. De Guerre said individual minis won't count as additional paid seats.",
+   "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+  },
+  {
+   "claim": "Cloud revenue this quarter",
+   "verbatim": "Google expects the new version to contribute to Cloud revenue in the current quarter",
+   "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+  },
+  {
+   "claim": "ChatGPT 33M vs Gemini 6M",
+   "verbatim": "Bank of America said Monday that ChatGPT added 33 million daily active mobile users in November, compared with 6 million for Gemini, citing Sensor Tower data.",
+   "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+  },
+  {
+   "claim": "Alphabet CEO Sundar Pichai",
+   "verbatim": "Alphabet CEO Sundar Pichai told analysts on the company's most recent earnings call",
+   "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+  },
+  {
+   "claim": "Pichai quote on agents",
+   "verbatim": "\"Agents will operate as a unifying layer across our products,\" Pichai told investors in late October.",
+   "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+  }
+ ]
+}

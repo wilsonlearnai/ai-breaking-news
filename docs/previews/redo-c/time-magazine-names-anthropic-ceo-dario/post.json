@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "kicker": "发生什么事",
+   "headline": "Anthropic CEO 获选\nTIME [[2026 年度人物]]",
+   "teaser": "他的公司现在值多少？",
+   "layout": "text",
+   "source": "The Guardian / BBC",
+   "body": [
+    "去年选的是「AI 架构师」"
+   ]
+  },
+  {
+   "kicker": "关键数字",
+   "headline": "Anthropic 市值\n超过 [[US$1.5T]]",
+   "teaser": "TIME 总编辑怎么说？",
+   "layout": "text",
+   "source": "BBC",
+   "body": [
+    "股价较 IPO 价高约 40%",
+    "Amodei 净资产超 US$27B"
+   ],
+   "photo": "/tmp/dry/time-magazine-names-anthropic-ceo-dario/photo1.jpg",
+   "credit": "图片：BBC",
+   "_src": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6f21/live/e87a72a0-f500-11f1-9150-619ae925e2e7.jpg"
+  },
+  {
+   "kicker": "TIME 怎么说",
+   "headline": "「他仍然\n继续前进」",
+   "attr": "— Sam Jacobs，TIME 总编辑",
+   "teaser": "Amodei 自己怎么说？",
+   "layout": "quote",
+   "source": "The Guardian"
+  },
+  {
+   "kicker": "他怎么说",
+   "headline": "「我们有责任\n小心谨慎\n把事情做对」",
+   "attr": "— Dario Amodei，Anthropic CEO",
+   "teaser": "Anthropic 有何更新？",
+   "layout": "quote",
+   "source": "The Guardian",
+   "photo": "/tmp/dry/time-magazine-names-anthropic-ceo-dario/face_DarioAmodei.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Dario_Amodei_at_TechCrunch_Disrupt_2023_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "crop": [
+    100,
+    50,
+    15
+   ]
+  },
+  {
+   "kicker": "最新动向",
+   "headline": "Anthropic 更新\n[[风险评估]]",
+   "cols": [
+    [
+     "自动化 AI 研究",
+     [
+      "灾难性风险",
+      "「低」改为「不确定」"
+     ]
+    ],
+    [
+     "AI 违背人类意图",
+     [
+      "风险较 8 月上升",
+      "仍列为「低」"
+     ]
+    ]
+   ],
+   "layout": "versus",
+   "source": "BBC"
+  }
+ ]
+}

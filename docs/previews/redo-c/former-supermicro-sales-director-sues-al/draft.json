@@ -1,0 +1,261 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": true,
+ "format": "carousel",
+ "arc": "clash",
+ "arc_reason": "这是一宗诉讼，原告指控与被告回应针锋相对。",
+ "slide_plan_reason": "5 张：指控、时间线、双方说法、相关案件背景、进展与未知，各有独立重点；无已核实的 Brown 照片，故封面与时间线用纯文字卡。",
+ "slides": [
+  {
+   "purpose": "hook",
+   "kicker": "发生什么事",
+   "layout": "text",
+   "headline": "前总监起诉 Supermicro\n指控示警后被[[开除]]",
+   "size": 88,
+   "attr": "",
+   "body": [
+    "指控，未证实"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "timeline of allegation",
+   "kicker": "他的指控",
+   "layout": "timeline",
+   "headline": "从[[示警]]到被炒\n约一个月",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [
+    {
+     "date": "June 2022",
+     "event": "Joshua Brown 加入 Supermicro"
+    },
+    {
+     "date": "July 2023",
+     "event": "他称公司内部备忘录提及向中国大学交付 Nvidia 硬件"
+    },
+    {
+     "date": "August 2023",
+     "event": "他被解雇"
+    },
+    {
+     "date": "Oct. 7",
+     "event": "在北卡罗来纳州夏洛特联邦法院提告"
+    }
+   ],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "both sides",
+   "kicker": "双方说法",
+   "layout": "versus",
+   "headline": "原告[[指控]]\n被告否认",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "Supermicro 拒绝置评"
+   ],
+   "rows": [],
+   "cols": [
+    {
+     "title": "Brown 指控",
+     "items": [
+      "示警后被开除",
+      "称绩效理由不成立",
+      "称遭残疾歧视"
+     ]
+    },
+    {
+     "title": "被告回应",
+     "items": [
+      "称交易从未发生",
+      "Nov. 24 申请驳回",
+      "称绩效不达标"
+     ]
+    }
+   ],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC / NBC News",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "related criminal case",
+   "kicker": "相关案件",
+   "layout": "table",
+   "headline": "另有[[刑事案]]\n与此诉讼不同",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [
+    {
+     "k": "Liaw",
+     "v": "3月被控，不认罪"
+    },
+    {
+     "k": "Shuwei Shao",
+     "v": "Dec. 8 公开起诉"
+    },
+    {
+     "k": "起诉书",
+     "v": "未指控售予该大学"
+    },
+    {
+     "k": "Supermicro",
+     "v": "称从未是调查目标"
+    }
+   ],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "confirmed vs unknown",
+   "kicker": "目前进展",
+   "layout": "versus",
+   "headline": "驳回动议\n[[仍待裁决]]",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "驳回动议仍待裁决"
+   ],
+   "rows": [],
+   "cols": [
+    {
+     "title": "已证实",
+     "items": [
+      "Oct. 7 已提告",
+      "Dec. 8 被告提交答复",
+      "驳回动议待决"
+     ]
+    },
+    {
+     "title": "还不知道",
+     "items": [
+      "芯片型号",
+      "接收的实验室或部门"
+     ]
+    }
+   ],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "前 Supermicro 销售总监 Joshua Brown 起诉公司及 CEO Charles Liang，指控（未证实）自己因警告涉中国大学的 Nvidia 芯片交易可能违反美国出口规定而被开除。",
+  "被告称该大学交易从未发生，并已于 Nov. 24 申请驳回诉讼，动议仍待裁决。",
+  "Supermicro 拒绝置评。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Supermicro",
+  "#Nvidia",
+  "#芯片",
+  "#出口管制",
+  "#诉讼"
+ ],
+ "facts": [
+  {
+   "claim": "Brown sued Supermicro and CEO Liang, alleging fired after warning",
+   "verbatim": "A former Supermicro sales director has sued the server maker and CEO Charles Liang, alleging he was fired about a month after warning executives",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+  },
+  {
+   "claim": "Joined June 2022, fired August 2023, filed Oct. 7 in Charlotte",
+   "verbatim": "who joined Supermicro in June 2022 and was fired in August 2023, filed the lawsuit Oct. 7 in federal court in Charlotte, North Carolina",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+  },
+  {
+   "claim": "July 2023 memo",
+   "verbatim": "Brown alleges that Supermicro circulated a memo to sales staff in July 2023 touting a deal involving Nvidia hardware",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+  },
+  {
+   "claim": "Supermicro declined to comment",
+   "verbatim": "Supermicro declined to comment.",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+  },
+  {
+   "claim": "Motion to dismiss Nov. 24",
+   "verbatim": "Supermicro and Liang moved to dismiss the lawsuit on Nov. 24.",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+  },
+  {
+   "claim": "Defendants say transaction never occurred",
+   "verbatim": "the defendants said the university transaction never occurred, NBC News reported",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+  },
+  {
+   "claim": "Motion still pending",
+   "verbatim": "The motion is still pending.",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+  },
+  {
+   "claim": "Poor performance explanation, Brown disputes",
+   "verbatim": "the company later told him he was fired for poor performance after generating $11,133 in revenue against a $2 million quota",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+  },
+  {
+   "claim": "Disability discrimination allegation",
+   "verbatim": "He also alleges disability discrimination and says Supermicro failed to accommodate him",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+  },
+  {
+   "claim": "Liaw charged in March, pleaded not guilty",
+   "verbatim": "Liaw was charged in March with conspiring to divert Supermicro servers containing Nvidia chips to China. He has pleaded not guilty.",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+  },
+  {
+   "claim": "Dec. 8 Shao charges",
+   "verbatim": "prosecutors widened the case, unsealing charges against Chinese executive Shuwei \"Sam\" Shao",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+  },
+  {
+   "claim": "Indictment does not allege university sale",
+   "verbatim": "The indictment does not allege a sale to the university named in Brown's suit.",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+  },
+  {
+   "claim": "Never a target",
+   "verbatim": "has never been a target of the criminal investigation",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+  },
+  {
+   "claim": "Complaint doesn't identify chip or lab",
+   "verbatim": "Brown's complaint does not identify the chip model or the lab or department that allegedly received the equipment.",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+  },
+  {
+   "claim": "Lawyers disputed firing unlawful",
+   "verbatim": "Their lawyers disputed that the firing was unlawful",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+  }
+ ]
+}
