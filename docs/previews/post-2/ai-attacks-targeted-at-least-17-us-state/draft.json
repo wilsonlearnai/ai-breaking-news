@@ -1,0 +1,49 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One headline number, 17 states, carries the whole story.",
+ "slide_plan_reason": "The story reduces to one fact with one number (17 states, at least 7 offline), so one image is enough.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "美国至少 17 州\n失业系统遭攻击\n至少 7 州下线",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Guardian / Washington Post / AP",
+   "hero": "17 个州",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "据 Washington Post 和 AP 报道，AI 攻击在过去 6 天打击了美国至少 17 个州的失业系统。",
+  "至少 7 个州已将 portal 下线。",
+  "US Department of Labor Office of Inspector General 表示已展开行动，与联邦及州伙伴协调。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#网络攻击",
+  "#cybersecurity",
+  "#美国",
+  "#失业保险"
+ ],
+ "facts": [
+  {
+   "claim": "AI attacks hit at least 17 US states' unemployment systems over six days; at least seven took portals offline",
+   "verbatim": "Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline",
+   "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems"
+  }
+ ]
+}

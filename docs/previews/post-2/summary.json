@@ -1,0 +1,107 @@
+[
+ {
+  "headline": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
+  "outlets": [
+   "The Guardian",
+   "Reuters"
+  ],
+  "dir": "uk-firm-nscale-halts-work-on-anthropic-d",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 1,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One announced pause is the single fact, so one poster is enough.",
+  "slide_plan_reason": "The story's core is one fact, Nscale pausing construction of the West Virginia data centre for Anthropic, so one image is enough.",
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "US-blacklisted MSFusion has no approval to operate data centres, says Johari Ghani",
+  "outlets": [
+   "The Edge Malaysia",
+   "Reuters",
+   "NST",
+   "BusinessToday",
+   "Lowyat.NET"
+  ],
+  "dir": "us-blacklisted-msfusion-has-no-approval",
+  "result": "held",
+  "checker": "OK",
+  "review": {
+   "pass": false,
+   "major": 1,
+   "minor": 1,
+   "why": "slide 1 bad_photo: The photo is a signboard with the 'SPEEDMATRIX' wordmark. The last letters are cut off at the right edge ('SPEEDMATRI…'). It is a different company's name from MSFusion, so it could confuse readers."
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One fact poster: the minister says MSFusion has no data centre approval.",
+  "slide_plan_reason": "The key fact is one statement from the trade minister, so one image is enough; no face is set so the logo photo is avoided and the hero keyword fills the top panel.",
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "How thirsty is ChatGPT? One query uses as much as 1ml water, and as much power as two minutes of TV, OpenAI says",
+  "outlets": [
+   "Malay Mail",
+   "OpenAI",
+   "Wired"
+  ],
+  "dir": "how-thirsty-is-chatgpt-one-query-uses-as",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One headline figure, 2.9Wh per average query, stands on its own.",
+  "slide_plan_reason": "The story is one fact with one number, so a single poster is enough.",
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "AI attacks targeted at least 17 US states’ unemployment systems",
+  "outlets": [
+   "The Guardian",
+   "Engadget",
+   "Reuters"
+  ],
+  "dir": "ai-attacks-targeted-at-least-17-us-state",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One headline number, 17 states, carries the whole story.",
+  "slide_plan_reason": "The story reduces to one fact with one number (17 states, at least 7 offline), so one image is enough.",
+  "purposes": [
+   "announcement"
+  ]
+ }
+]

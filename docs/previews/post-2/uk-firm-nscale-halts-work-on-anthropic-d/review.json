@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "Single poster. The photo is a relevant construction site, with no cut-off text or logos and no blank area. The only gap is the missing sub line, and the headline leaves 'data centre' in English.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "other",
+   "severity": "minor",
+   "detail": "The poster has only a headline. It has no short sub line to say what happened or why, and the headline does not end on a key fact. The hero text '暂停施工' from the JSON does not appear on the image.",
+   "fix": "Add one short Mandarin sub line under the headline. Replace 'data centre' with '数据中心' so the headline reads fully in Chinese."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

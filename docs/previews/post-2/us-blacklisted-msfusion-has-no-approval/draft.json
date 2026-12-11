@@ -1,0 +1,56 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "MY",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One fact poster: the minister says MSFusion has no data centre approval.",
+ "slide_plan_reason": "The key fact is one statement from the trade minister, so one image is enough; no face is set so the logo photo is avoided and the hero keyword fills the top panel.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "部长：MSFusion\n无批准营运\ndata centre",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Lowyat.NET / Reuters",
+   "hero": "无批准",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "贸易部长 Johari Abdul Ghani 表示，MSFusion 没有营运 data centre 的批准。",
+  "据 Reuters 引述，他以短讯表示，就 MITI 所知，MSFusion 无此批准。",
+  "MSFusion 是上月被美国列入贸易黑名单的两家大马公司之一。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#MSFusion",
+  "#DataCentre",
+  "#MITI",
+  "#Johor",
+  "#Malaysia",
+  "#马来西亚"
+ ],
+ "facts": [
+  {
+   "claim": "Trade minister Johari Abdul Ghani said MSFusion has no approval to operate data centres",
+   "verbatim": "Reuters cites trade minister Johari Abdul Ghani as saying in a text message that",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  },
+  {
+   "claim": "MSFusion has no approval to operate data centres",
+   "verbatim": "MSFusion has no approval to operate data centres",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  }
+ ]
+}

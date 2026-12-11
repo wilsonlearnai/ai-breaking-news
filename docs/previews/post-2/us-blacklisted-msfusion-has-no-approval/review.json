@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The poster has one major problem. The photo shows a cropped 'SPEEDMATRIX' signboard, with the logo cut off at the right edge, and it does not match the MSFusion story. The headline also has minor polish issues: 'data centre' is left in English and the hero word 无批准 is not highlighted.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The photo is a signboard with the 'SPEEDMATRIX' wordmark. The last letters are cut off at the right edge ('SPEEDMATRI…'). It is a different company's name from MSFusion, so it could confuse readers.",
+   "fix": "Replace it with a photo without a cropped logo or signage, such as a data centre interior or a generic server-room image. If the sign is kept, show the full wordmark."
+  },
+  {
+   "slide": 1,
+   "kind": "other",
+   "severity": "minor",
+   "detail": "The headline's last line is 'data centre' in English, so the key fact (无批准) is not last. The hero word 无批准 is not highlighted either.",
+   "fix": "Translate it as '数据中心' and highlight 无批准 in the accent colour. Consider ending the headline on the key point."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

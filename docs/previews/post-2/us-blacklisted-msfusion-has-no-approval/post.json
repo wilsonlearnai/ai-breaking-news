@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 马来西亚",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "部长：MSFusion\n无批准营运\ndata centre",
+   "hero": "无批准",
+   "layout": "poster",
+   "source": "Lowyat.NET",
+   "photo": "/tmp/dry/us-blacklisted-msfusion-has-no-approval/photo1.jpg",
+   "credit": "图片：Lowyat.NET",
+   "_src": "https://www.lowyat.net/wp-content/uploads/2026/11/speedmatrix-reuters-1.webp",
+   "crop": [
+    100,
+    50,
+    30
+   ]
+  }
+ ]
+}

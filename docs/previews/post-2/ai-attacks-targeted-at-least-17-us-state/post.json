@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "美国至少 17 州\n失业系统遭攻击\n至少 7 州下线",
+   "hero": "17 个州",
+   "layout": "poster",
+   "source": "The Guardian",
+   "photo": "/tmp/dry/ai-attacks-targeted-at-least-17-us-state/photo1.jpg",
+   "credit": "图片：The Guardian",
+   "_src": "https://i.guim.co.uk/img/media/697287ad65a94b018a7a6cbe5c3b567531f1426a/26_0_6405_5125/master/6405.jpg?width=700&dpr=2&s=none&crop=none",
+   "crop": [
+    100,
+    50,
+    30
+   ]
+  }
+ ]
+}

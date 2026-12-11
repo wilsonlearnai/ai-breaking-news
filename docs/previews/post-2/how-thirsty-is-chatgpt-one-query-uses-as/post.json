@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "OpenAI 公布\nChatGPT 每次查询\n平均耗电 2.9Wh",
+   "hero": "2.9Wh",
+   "layout": "poster",
+   "source": "Malay Mail / OpenAI",
+   "photo": "/tmp/dry/how-thirsty-is-chatgpt-one-query-uses-as/photo1.jpg",
+   "credit": "图片：Malay Mail",
+   "_src": "https://www.malaymail.com/malaymail/uploads/images/2026/12/10/378982.webp",
+   "crop": [
+    100,
+    50,
+    30
+   ]
+  }
+ ]
+}

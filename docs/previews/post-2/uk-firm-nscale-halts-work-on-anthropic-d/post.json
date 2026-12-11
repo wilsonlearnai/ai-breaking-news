@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Nscale 暂停\nAnthropic\ndata centre",
+   "hero": "暂停施工",
+   "layout": "poster",
+   "source": "The Guardian",
+   "photo": "/tmp/dry/uk-firm-nscale-halts-work-on-anthropic-d/photo1.jpg",
+   "credit": "图片：The Guardian",
+   "_src": "https://i.guim.co.uk/img/media/adeefe03f65ef1b76d30ae3d79a1069870df4925/277_0_6880_5504/master/6880.jpg?width=700&dpr=2&s=none&crop=none",
+   "crop": [
+    100,
+    50,
+    30
+   ]
+  }
+ ]
+}

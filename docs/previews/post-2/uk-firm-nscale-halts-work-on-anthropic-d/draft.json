@@ -1,0 +1,60 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One announced pause is the single fact, so one poster is enough.",
+ "slide_plan_reason": "The story's core is one fact, Nscale pausing construction of the West Virginia data centre for Anthropic, so one image is enough.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Nscale 暂停\nAnthropic\ndata centre",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Guardian / Reuters",
+   "hero": "暂停施工",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "Nscale 宣布暂停美国 West Virginia 的 data centre 施工",
+  "该 data centre 是为 Anthropic 兴建",
+  "Nscale 称项目融资预计在 2027 年第一季度完成",
+  "完成后施工将恢复并加快"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Nscale",
+  "#Anthropic",
+  "#Nvidia",
+  "#DataCentre"
+ ],
+ "facts": [
+  {
+   "claim": "Nscale, backed by Nvidia, will temporarily pause work on a West Virginia datacentre cluster",
+   "verbatim": "Nscale, which is backed by the chip firm Nvidia , said it would “temporarily pause” work on a huge datacentre cluster in the hills of West Virginia.",
+   "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
+  },
+  {
+   "claim": "The datacentre was to be built for Anthropic",
+   "verbatim": "The datacentre was to be built for Anthropic, which in August said it would spend up to $45bn using the site to power its AI models.",
+   "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
+  },
+  {
+   "claim": "Construction resumes after financing closes, expected in Q1 2027",
+   "verbatim": "“Project construction will resume and accelerate after the project financing is closed, which is expected to be in the first quarter of 2027,” it said.",
+   "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
+  }
+ ]
+}
