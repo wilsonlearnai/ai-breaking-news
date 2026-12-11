@@ -15,20 +15,19 @@
    "pass": false,
    "major": 1,
    "minor": 1,
-   "why": "slide 1 other: All Chinese characters render as empty tofu boxes on every slide (headline, kicker, body, source labels). Only the Latin text and numbers are readable, so the carousel can't be read as rendered. This includes the slide 1 hook."
+   "why": "slide 4 blank_area: The quote card's content sits in the upper half. The bottom 35–40% of the slide is empty, so it looks unfinished."
   },
   "rewrites": 1,
-  "slides": 5,
+  "slides": 4,
   "format": "carousel",
   "arc": "blend",
-  "arc_reason": "One filing with several separate facts (salary, forfeited stock, Kress pay, risk note), so no single ladder or number chain fits.",
-  "slide_plan_reason": "Five slides: hook, filing terms, forfeited stock, Kress's pay, and the filing's risk note, each a new fact; only slide 1 uses a photo.",
+  "arc_reason": "Filing story with a hook, key numbers, a side payment and a filing statement, so no single arc fits.",
+  "slide_plan_reason": "Four slides: hook, what he gives up, Kress payment, filing statement; each adds one new fact and the structured layouts fill the card.",
   "purposes": [
    "hook",
-   "what the filing changes",
-   "forfeited stock",
-   "Kress pay",
-   "risk note in filings"
+   "key numbers",
+   "interim CEO pay",
+   "filing statement"
   ]
  }
 ]

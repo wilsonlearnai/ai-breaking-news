@@ -5,18 +5,18 @@
  "is_allegation": false,
  "format": "carousel",
  "arc": "blend",
- "arc_reason": "One filing with several separate facts (salary, forfeited stock, Kress pay, risk note), so no single ladder or number chain fits.",
- "slide_plan_reason": "Five slides: hook, filing terms, forfeited stock, Kress's pay, and the filing's risk note, each a new fact; only slide 1 uses a photo.",
+ "arc_reason": "Filing story with a hook, key numbers, a side payment and a filing statement, so no single arc fits.",
+ "slide_plan_reason": "Four slides: hook, what he gives up, Kress payment, filing statement; each adds one new fact and the structured layouts fill the card.",
  "slides": [
   {
    "purpose": "hook",
    "kicker": "发生什么事",
    "layout": "photo",
-   "headline": "Nvidia CEO 黄仁勋\n年薪降至 [[US$1]]",
+   "headline": "Nvidia 将 Jensen Huang\n年薪降至 [[US$1]]",
    "size": 100,
    "attr": "",
    "body": [
-    "期限到 Fiscal 2028 结束"
+    "直到 Fiscal 2028 结束"
    ],
    "rows": [],
    "cols": [],
@@ -28,17 +28,21 @@
    "sub": ""
   },
   {
-   "purpose": "what the filing changes",
-   "kicker": "文件内容",
+   "purpose": "key numbers",
+   "kicker": "关键数字",
    "layout": "table",
-   "headline": "8-K 文件\n[[三项]]变动",
+   "headline": "Huang 放弃\n最高 [[US$189M]]",
    "size": 100,
    "attr": "",
    "body": [],
    "rows": [
     {
-     "k": "年度底薪",
-     "v": "US$1"
+     "k": "原底薪",
+     "v": "US$1.5M"
+    },
+    {
+     "k": "放弃未归属股票",
+     "v": "最高 US$189M"
     },
     {
      "k": "现金奖励计划",
@@ -46,54 +50,39 @@
     },
     {
      "k": "新股权奖励",
-     "v": "Fiscal 2028 不获发"
-    },
-    {
-     "k": "原底薪",
-     "v": "US$1.5M"
+     "v": "2027 年 3 月不获"
     }
    ],
    "cols": [],
    "events": [],
    "teaser": "",
    "face": "",
-   "source": "TechCrunch / Lowyat.NET",
+   "source": "Lowyat.NET / CNBC / TechCrunch",
    "hero": "",
    "sub": ""
   },
   {
-   "purpose": "forfeited stock",
-   "kicker": "关键数字",
-   "layout": "text",
-   "headline": "辞职时放弃\n最多 [[US$189M]]",
-   "size": 112,
-   "attr": "",
-   "body": [
-    "未归属股票奖励",
-    "原薪酬组合超 US$36M"
-   ],
-   "rows": [],
-   "cols": [],
-   "events": [],
-   "teaser": "",
-   "face": "",
-   "source": "CNBC / Lowyat.NET",
-   "hero": "",
-   "sub": ""
-  },
-  {
-   "purpose": "Kress pay",
+   "purpose": "interim CEO pay",
    "kicker": "代理 CEO",
-   "layout": "text",
-   "headline": "Colette Kress\n另获 [[US$250,000]]",
-   "size": 112,
+   "layout": "table",
+   "headline": "Colette Kress\n获 [[US$250,000]]",
+   "size": 100,
    "attr": "",
-   "body": [
-    "任代理 CEO 期间",
-    "现金津贴 US$250,000",
-    "另获股票 US$20M"
+   "body": [],
+   "rows": [
+    {
+     "k": "职位",
+     "v": "代理 CEO"
+    },
+    {
+     "k": "现金津贴",
+     "v": "US$250,000"
+    },
+    {
+     "k": "额外股票",
+     "v": "US$20M"
+    }
    ],
-   "rows": [],
    "cols": [],
    "events": [],
    "teaser": "",
@@ -103,16 +92,13 @@
    "sub": ""
   },
   {
-   "purpose": "risk note in filings",
-   "kicker": "文件提示",
-   "layout": "text",
-   "headline": "Nvidia 称审查业务\n[[或有其他事项]]浮现",
+   "purpose": "filing statement",
+   "kicker": "文件内容",
+   "layout": "quote",
+   "headline": "「更多事项\n可能会浮出水面」",
    "size": 100,
-   "attr": "",
-   "body": [
-    "据 NYT 报道",
-    "Nvidia 正受 chip 走私审视"
-   ],
+   "attr": "— Nvidia 文件，据 NYT",
+   "body": [],
    "rows": [],
    "cols": [],
    "events": [],
@@ -124,54 +110,48 @@
   }
  ],
  "caption_lines": [
-  "Nvidia 在 8-K 文件中宣布，CEO 黄仁勋年薪降至 US$1，直到 Fiscal 2028 结束。",
-  "他不参与现金奖励计划，Fiscal 2028 也不获发新股权奖励。",
-  "CNBC：他辞职时放弃最多 US$189M 未归属股票奖励。",
-  "代理 CEO Colette Kress 另获 US$250,000 现金津贴和 US$20M 股票。"
+  "Nvidia 在 8-K 文件中宣布，CEO Jensen Huang 年薪降至 US$1，直到 Fiscal 2028 结束。",
+  "据 Lowyat.NET，他原底薪 US$1.5M，并放弃最高 US$189M 未归属股票。",
+  "代理 CEO Colette Kress 获 US$250,000 现金和 US$20M 股票。",
+  "据 NYT，Nvidia 文件称在审查业务时“更多事项可能浮出水面”。"
  ],
  "hashtags": [
   "#AI",
   "#AInews",
   "#Nvidia",
   "#JensenHuang",
-  "#黄仁勋",
   "#chip",
-  "#科技新闻"
+  "#CEO"
  ],
  "facts": [
   {
-   "claim": "Salary cut to $1 through end of fiscal year",
+   "claim": "Salary reduced to $1 through end of fiscal 2028, in 8-K",
    "verbatim": "the company announced that chief executive Jensen Huang’s salary would be reduced to $1 through the end of the fiscal year.",
    "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
   },
   {
-   "claim": "No cash incentive plan, no new equity awards in Fiscal 2028 process expected March 2027",
+   "claim": "Fiscal 2028 end, no cash incentive, no new equity awards March 2027",
    "verbatim": "he will not participate in any cash incentive plan, through the end of the Company’s fiscal year 2028, or Fiscal 2028, nor receive any new equity awards during the Fiscal 2028 annual executive compensation process expected in March 2027.",
    "url": "https://www.lowyat.net/2026/411412/nvidia-reduces-jensen-huangs-salary-down-to-us1-through-2028/"
   },
   {
-   "claim": "Previous base salary US$1.5 million; package would have exceeded US$36 million",
-   "verbatim": "Huang’s base salary was set at US$1.5 million (~RM6.26 million), while his compensation package would have exceeded US$36 million (~RM150 million).",
+   "claim": "Base salary US$1.5M",
+   "verbatim": "Huang’s base salary was set at US$1.5 million (~RM6.26 million)",
    "url": "https://www.lowyat.net/2026/411412/nvidia-reduces-jensen-huangs-salary-down-to-us1-through-2028/"
   },
   {
-   "claim": "Forfeited up to $189 million unvested stock when he resigned",
+   "claim": "Forfeited up to US$189M unvested stock awards on resigning",
    "verbatim": "Nvidia CEO Jensen Huang forfeited up to $189 million in unvested stock awards when he resigned.",
    "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html"
   },
   {
-   "claim": "Kress interim CEO received $250,000 cash and $20 million stock grants",
+   "claim": "Kress interim CEO, US$250,000 cash and US$20M stock",
    "verbatim": "For her service as interim CEO during Huang’s brief dethronement, Kress also received a stipend of $250,000 cash and an additional $20 million in stock grants.",
    "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
   },
   {
-   "claim": "Nvidia said additional matters may come to light as it reviews its business",
+   "claim": "Filing says additional matters may come to light as it reviews its business",
    "verbatim": "said “additional matters may come to light” as it reviews its business.",
-   "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html"
-  },
-  {
-   "claim": "Scrutiny over chip smuggling to China",
-   "verbatim": "which has been under scrutiny over U.S. national security and chip smuggling to China",
    "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html"
   }
  ]
