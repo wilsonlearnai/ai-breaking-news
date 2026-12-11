@@ -66,7 +66,7 @@ def read(url):
     txt = "\n".join(t for t in txt if len(t) > 40 and re.search(r"[.!?\"”’)]$", t))
     return txt[:MAX_ARTICLE_CHARS], images(page)
 
-FORCE = os.environ.get("FORCE_FORMAT", "")  # preview runs only: Wilson asked to see this story in a given format
+FORCE = os.environ.get("FORCE_FORMAT", "poster")  # Wilson, 11 Dec: single posters only, no carousels (set FORCE_FORMAT=carousel to bring them back)  # preview runs only: Wilson asked to see this story in a given format
 SYSTEM = """You write breaking AI-news Instagram carousels for a Malaysian audience, in Malaysian Mandarin (Simplified Chinese) with English terms mixed in the way Malaysians speak (AI, chip, data centre, cloud, IPO, CEO, model, company and product names stay in English).
 
 HARD RULES (never break):
