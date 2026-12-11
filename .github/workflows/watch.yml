@@ -12,6 +12,10 @@ on:
         description: "Never post to Instagram on this run"
         type: boolean
         default: true
+      wa_test:
+        description: "Only send a WhatsApp test message, then stop"
+        type: boolean
+        default: false
 permissions:
   contents: write
   issues: write
@@ -19,7 +23,17 @@ concurrency:
   group: breaking-news
   cancel-in-progress: false
 jobs:
+  wa-test:
+    if: inputs.wa_test == true
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          WA_PHONE: ${{ secrets.WA_PHONE }}
+          WA_APIKEY: ${{ secrets.WA_APIKEY }}
+        run: python breaking/wa.py "AI 快讯 test - WhatsApp alerts are working ✅"
   tick:
+    if: inputs.wa_test != true
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -33,6 +47,7 @@ jobs:
       - id: run
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           MAX_PER_DAY: ${{ vars.MAX_PER_DAY || '6' }}
           MIN_GAP_MIN: ${{ vars.MIN_GAP_MIN || '45' }}
         run: python breaking/run.py ${{ inputs.force_top && '--force-top' || '' }}
@@ -69,4 +84,6 @@ jobs:
           WHY: ${{ steps.run.outputs.why }}
           LINK: ${{ steps.ig.outputs.link }}
           SHA: ${{ steps.save.outputs.sha }}
+          WA_PHONE: ${{ secrets.WA_PHONE }}
+          WA_APIKEY: ${{ secrets.WA_APIKEY }}
         run: python breaking/notify.py

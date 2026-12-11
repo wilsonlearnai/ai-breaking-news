@@ -1,6 +1,8 @@
 """Open a GitHub issue for each new story so Wilson gets a phone/email alert with the slides.
-env: STATUS DIR HEADLINE WHY LINK SHA GITHUB_REPOSITORY GH_TOKEN"""
+Also sends a short WhatsApp to Wilson via CallMeBot when WA_PHONE + WA_APIKEY are set.
+env: STATUS DIR HEADLINE WHY LINK SHA GITHUB_REPOSITORY GH_TOKEN [WA_PHONE WA_APIKEY]"""
 import os, json, pathlib, subprocess
+from wa import whatsapp
 
 e = os.environ.get
 st, d = e("STATUS"), e("DIR")
@@ -18,4 +20,13 @@ if root and root.exists():
     lines += ["", "**Outlets**"] + [f"- {s['outlet']}: [{s['title']}]({s['url']})" for s in cl["sources"]]
     lines += ["", f"Files: https://github.com/{e('GITHUB_REPOSITORY')}/tree/main/{d}"]
 title = f"{icon.split(' ',1)[1] if ' ' in icon else icon}: {e('HEADLINE','')[:90]}"
-subprocess.run(["gh", "issue", "create", "--title", title, "--body", "\n".join(lines)], check=True)
+url = subprocess.run(["gh", "issue", "create", "--title", title, "--body", "\n".join(lines)],
+                     check=True, capture_output=True, text=True).stdout.strip().splitlines()[-1]
+print(url)
+
+if st in ("ready", "held", "error"):
+    wa = [f"*{icon}*", e("HEADLINE", "")[:150]]
+    if e("LINK"): wa.append(f"IG: {e('LINK')}")
+    if e("WHY") and st != "ready": wa.append(f"Reason: {e('WHY')[:200]}")
+    wa.append(f"Slides + caption: {url}")
+    whatsapp("\n".join(wa))

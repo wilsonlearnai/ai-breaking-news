@@ -3,7 +3,7 @@ Writes the result for the workflow to $GITHUB_OUTPUT: post_dir, status (none|rea
 Rate limits are code: MAX_PER_DAY posts per Malaysia day, MIN_GAP_MIN minutes apart.
 usage: python breaking/run.py [--force-top]   (--force-top: ignore seen/limits, for testing)
 """
-import json, os, re, sys, pathlib, subprocess, datetime as dt
+import shutil, json, os, re, sys, pathlib, subprocess, datetime as dt
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 STATE = ROOT / "state"; STATE.mkdir(exist_ok=True)
@@ -44,6 +44,9 @@ def main():
     fonts = None  # CJK fonts for the renderer; install in parallel with the writer on CI runners
     if os.environ.get("CI") and "CJK" not in subprocess.run(["fc-list"], capture_output=True, text=True).stdout:
         fonts = subprocess.Popen("sudo apt-get -qq update && sudo apt-get -qq install -y fonts-noto-cjk >/dev/null", shell=True)
+    if os.environ.get("CI") and not os.environ.get("ANTHROPIC_API_KEY") and not shutil.which("claude"):
+        # subscription mode: writer calls the Claude Code CLI (CLAUDE_CODE_OAUTH_TOKEN); install only when a story is found
+        subprocess.run("npm install -g --silent @anthropic-ai/claude-code@latest", shell=True)
     w = py(ROOT / "breaking/write.py", out / "cluster.json", out); print(w.stdout, w.stderr, file=sys.stderr)
     if w.returncode: why = (w.stderr.strip().splitlines() or ["write failed"])[-1]
     elif json.loads(w.stdout.strip().splitlines()[-1])["verdict"] == "skip":

@@ -23,9 +23,15 @@ Limits (repo variables): `MAX_PER_DAY` (default 6), `MIN_GAP_MIN` (default 45).
 ## Settings → Secrets and variables → Actions
 | Name | Kind | What |
 |---|---|---|
-| `ANTHROPIC_API_KEY` | secret | Claude API key for the writer |
+| `CLAUDE_CODE_OAUTH_TOKEN` | secret | writer runs on your Claude subscription: make it with `claude setup-token` on your laptop |
+| `ANTHROPIC_API_KEY` | secret (optional) | only if you'd rather pay per call; when set it is used instead of the subscription |
+| `WA_PHONE` | secret | your WhatsApp number, international format, e.g. +60123456789 |
+| `WA_APIKEY` | secret | key the CallMeBot WhatsApp bot sends you |
 | `IG_TOKEN` | secret | long-lived token for @news_beyondai |
 | `IG_USER_ID` | secret (optional) | IG business account id |
 | `AUTO_POST` | variable | `on` to post automatically; anything else = alert only |
 
 Kill switch: set `AUTO_POST` to `off`, or disable the workflow in the Actions tab.
+
+## WhatsApp alerts
+Each ready / held / error story sends a short WhatsApp (via the free CallMeBot API, text only) with the headline and a link to the GitHub issue that shows the slides and caption. Test it: Actions → breaking-news → Run workflow → tick **wa_test**.

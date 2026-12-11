@@ -55,10 +55,14 @@ def main():
     d = json.loads((out / "draft.json").read_text("utf-8"))
     arts = json.loads((out / "sources.json").read_text("utf-8"))
     ph = photos(out)
+    read_outlets = [a["outlet"] for a in arts if not a["text"].startswith("(headline only)")]
+    def credit_src(txt):  # slides credit only outlets whose full article was read
+        keep = [o for o in read_outlets if o.lower() in txt.lower()]
+        return " / ".join(keep or read_outlets)
     now = dt.datetime.now(dt.timezone(dt.timedelta(hours=8)))
     slides = []
     for i, s in enumerate(d["slides"]):
-        sl = {"type": "news", "headline": s["headline"], "size": fit(s["headline"], s["size"]), "source": s["source"],
+        sl = {"type": "news", "headline": s["headline"], "size": fit(s["headline"], s["size"]), "source": credit_src(s["source"]),
               "art": {"kind": "chip"}}
         if s["attr"]: sl["attr"] = s["attr"]
         if s["body"]: sl["body"] = s["body"][:3]
