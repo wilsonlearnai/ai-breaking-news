@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-11T21:01+08:00",
+ "generated_myt": "2026-12-11T21:06+08:00",
  "top": [
   {
-   "key": "amodei-anthropic-magazine-names-person",
+   "key": "amodei-anthropic-dario-magazine-person",
    "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
    "score": 44,
    "bar": 12,
@@ -32,7 +32,7 @@
   {
    "key": "cyberattacks-global-supercharging",
    "headline": "How AI Could Be Supercharging Global Cyberattacks",
-   "score": 19.0,
+   "score": 18.9,
    "bar": 12,
    "outlets": 2
   }
