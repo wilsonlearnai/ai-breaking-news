@@ -1,6 +1,13 @@
 {
- "generated_myt": "2026-12-12T03:26+08:00",
+ "generated_myt": "2026-12-12T03:31+08:00",
  "top": [
+  {
+   "key": "ceo-huang-jensen-nvidia-resigns",
+   "headline": "Jensen Huang resigns as Nvidia CEO",
+   "score": 34,
+   "bar": 12,
+   "outlets": 5
+  },
   {
    "key": "amodei-anthropic-magazine-names-person",
    "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
@@ -12,13 +19,6 @@
    "key": "controls-gatekeeper-huang-nvidia-world",
    "headline": "Huang’s New Chip Controls Turn Nvidia Into World’s AI Gatekeeper",
    "score": 28,
-   "bar": 12,
-   "outlets": 3
-  },
-  {
-   "key": "astra-natively-openai-understands-video",
-   "headline": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-   "score": 23.6,
    "bar": 12,
    "outlets": 3
   },

@@ -1,0 +1,64 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One announcement with one number, so a single poster is enough.",
+ "slide_plan_reason": "The story is one launch with one usage figure, so one image is enough.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "OpenAI 推出\nGPT-6.3\n用量增至 3 倍",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Sam_Altman",
+   "source": "CNBC",
+   "hero": "3x",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "OpenAI 周五宣布最新 AI model GPT-6.3 Astra。",
+  "据 OpenAI,ChatGPT Plus、Pro 和 Business 用户的用量是 GPT-6.2 Astra 的 3 倍,无额外费用。",
+  "模型在 ChatGPT 和 Codex 向 Plus、Pro、Business、Edu、Enterprise 用户推出。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#OpenAI",
+  "#ChatGPT",
+  "#GPT63",
+  "#Codex"
+ ],
+ "facts": [
+  {
+   "claim": "OpenAI announced GPT-6.3 Astra on Friday",
+   "verbatim": "OpenAI on Friday announced its latest artificial intelligence model, GPT-6.3 Astra",
+   "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+  },
+  {
+   "claim": "Three times more usage for Plus, Pro, Business users",
+   "verbatim": "ChatGPT Plus, Pro and Business users will get three times more usage with GPT-6.3 Astra than they did with GPT-6.2 Astra for no extra cost, OpenAI said.",
+   "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+  },
+  {
+   "claim": "Rollout to ChatGPT and Codex users",
+   "verbatim": "GPT-6.3 Astra is rolling out within its ChatGPT chatbot and Codex coding assistant for all of its Plus, Pro, Business, Edu and Enterprise users on Friday.",
+   "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+  },
+  {
+   "claim": "Sam Altman is OpenAI CEO",
+   "verbatim": "OpenAI CEO Sam Altman told reporters during a briefing on Friday.",
+   "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+  }
+ ]
+}

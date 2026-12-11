@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-12T03:27:07+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48857979939",
+ "generated_myt": "2026-12-12T03:32:09+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48858903615",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-12T03:26:26+08:00",
-   "secs": 21.0,
-   "action": "Picked: OpenAI says GPT-6.3 Astra now natively understands video and audio (3 outlet(s), AI: launch 5/5)",
-   "story_id": "20261212-0326-openai-says-gpt-6-3-astra-now-natively-u"
+   "last_myt": "2026-12-12T03:31:39+08:00",
+   "secs": 19.0,
+   "action": "Picked: OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model (1 outlet(s), AI: launch 5/5)",
+   "story_id": "20261212-0331-openai-announces-gpt-6-3-astra-after-luk"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-12T03:26:59+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261212-0326-openai-says-gpt-6-3-astra-now-natively-u"
+   "last_myt": "2026-12-12T03:31:51+08:00",
+   "secs": 12.5,
+   "action": "Wrote 1 poster + caption (numbers · One announcement with one number, so a single poster is enough. · The story is one launch with one usage figure, so one imag",
+   "story_id": "20261212-0331-openai-announces-gpt-6-3-astra-after-luk"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-12T03:26:38+08:00",
+   "last_myt": "2026-12-12T03:31:51+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261212-0326-openai-says-gpt-6-3-astra-now-natively-u"
+   "story_id": "20261212-0331-openai-announces-gpt-6-3-astra-after-luk"
   },
   "designer": {
-   "status": "error",
-   "last_myt": "2026-12-12T03:26:59+08:00",
-   "secs": 0.6,
-   "action": "POSTER_NO_PHOTO: poster has no usable photo and no hero number",
-   "story_id": "20261212-0326-openai-says-gpt-6-3-astra-now-natively-u"
+   "status": "ok",
+   "last_myt": "2026-12-12T03:32:05+08:00",
+   "secs": 13.7,
+   "action": "Rendered 1 slides",
+   "story_id": "20261212-0331-openai-announces-gpt-6-3-astra-after-luk"
   },
   "reviewer": {
-   "status": "held",
-   "last_myt": "2026-12-12T03:26:48+08:00",
-   "secs": 7.1,
-   "action": "Sent back to Writer: slide 1 bad_photo: The picture is a screenshot of a title card with the text \"Introducing GPT-6.3 Astra\" on a dark globe",
-   "story_id": "20261212-0326-openai-says-gpt-6-3-astra-now-natively-u"
+   "status": "ok",
+   "last_myt": "2026-12-12T03:32:09+08:00",
+   "secs": 3.9,
+   "action": "Looks good",
+   "story_id": "20261212-0331-openai-announces-gpt-6-3-astra-after-luk"
   },
   "publisher": {
    "status": "skipped",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-11T18:06:32+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - slide 1: allegation story, face only allowed on a quote / response slide",
-   "secs": 0.0,
-   "story_id": "20261211-1805-us-blacklisted-msfusion-has-no-approval"
-  },
-  {
-   "at": "2026-12-11T18:06:52+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 5 slides",
-   "secs": 20.9,
-   "story_id": "20261211-1805-us-blacklisted-msfusion-has-no-approval"
-  },
-  {
-   "at": "2026-12-11T18:07:01+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 fact_check: Checker: slide 1: allegation story, face only allowed on a quote / response slide; slide 3 text_cut:",
-   "secs": 8.6,
-   "story_id": "20261211-1805-us-blacklisted-msfusion-has-no-approval"
-  },
-  {
-   "at": "2026-12-11T18:07:20+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261211-1805-us-blacklisted-msfusion-has-no-approval"
-  },
-  {
-   "at": "2026-12-11T18:07:20+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - number 2.632 not in sources - number 106 not in sources",
-   "secs": 0.0,
-   "story_id": "20261211-1805-us-blacklisted-msfusion-has-no-approval"
-  },
   {
    "at": "2026-12-11T18:07:35+08:00",
    "agent": "reviewer",
@@ -525,6 +485,46 @@
    "action": "Telegram sent; not posted (error)",
    "secs": null,
    "story_id": "20261212-0326-openai-says-gpt-6-3-astra-now-natively-u"
+  },
+  {
+   "at": "2026-12-12T03:31:39+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model (1 outlet(s), AI: launch 5/5)",
+   "secs": 19.0,
+   "story_id": "20261212-0331-openai-announces-gpt-6-3-astra-after-luk"
+  },
+  {
+   "at": "2026-12-12T03:31:51+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · One announcement with one number, so a single poster is enough. · The story is one launch with one usage figure, so one imag",
+   "secs": 12.5,
+   "story_id": "20261212-0331-openai-announces-gpt-6-3-astra-after-luk"
+  },
+  {
+   "at": "2026-12-12T03:31:51+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261212-0331-openai-announces-gpt-6-3-astra-after-luk"
+  },
+  {
+   "at": "2026-12-12T03:32:05+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 13.7,
+   "story_id": "20261212-0331-openai-announces-gpt-6-3-astra-after-luk"
+  },
+  {
+   "at": "2026-12-12T03:32:09+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.9,
+   "story_id": "20261212-0331-openai-announces-gpt-6-3-astra-after-luk"
   }
  ]
 }

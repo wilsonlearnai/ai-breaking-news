@@ -1,0 +1,33 @@
+{
+ "key": "announces-lukewarm-openai-previous-reception",
+ "score": 15.5,
+ "outlets": 1,
+ "tech": 4,
+ "my": false,
+ "age_h": 0.5,
+ "headline": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+ "first_seen": "2026-12-11T19:00:01+00:00",
+ "sources": [
+  {
+   "outlet": "CNBC",
+   "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+   "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+   "date": "2026-12-11T19:00:01+00:00",
+   "summary": "OpenAI's latest release lands roughly a month after the launch of GPT-6.2 Astra, which disappointed users.",
+   "image_url": "",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 5,
+  "reason": "OpenAI launched new flagship model GPT-6.3 Astra 30 minutes ago; major global headline.",
+  "outlets": 1
+ }
+}
