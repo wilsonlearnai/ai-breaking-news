@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-12T04:02:27+08:00",
+ "generated_myt": "2026-12-12T04:02:33+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48864223271",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261212-0401-introducing-gpt-6-3-astra"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-12T03:32:16+08:00",
+   "status": "held",
+   "last_myt": "2026-12-12T04:02:33+08:00",
    "secs": null,
-   "action": "Telegram sent; IG auto-post off",
-   "story_id": "20261212-0331-openai-announces-gpt-6-3-astra-after-luk"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261212-0401-introducing-gpt-6-3-astra"
   }
  },
  "history": [
-  {
-   "at": "2026-12-11T19:22:04+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261211-1920-huang-testimony-angers-us-lawmakers-desp"
-  },
   {
    "at": "2026-12-11T19:22:04+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "Held: slide 1 bad_photo: The picture is a video title-card still with embedded English text, 'Introducing GPT-6.3 Astra'. It reads as a screenshot",
    "secs": 6.0,
+   "story_id": "20261212-0401-introducing-gpt-6-3-astra"
+  },
+  {
+   "at": "2026-12-12T04:02:33+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261212-0401-introducing-gpt-6-3-astra"
   }
  ]
