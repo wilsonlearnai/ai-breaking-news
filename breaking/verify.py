@@ -90,7 +90,7 @@ def main():
     if d["is_allegation"] and (cl.get("fast_lane") or (len(full) < 2 and cl["outlets"] < 3)):
         problems.append("allegation story with fewer than 2 readable outlets")
     # 6. banned
-    low = text.lower()
+    low = re.sub(r"「[^」]*」", " ", text).lower()  # words inside a quoted statement are the speaker's, not our call to action
     problems += [f"banned phrase: {b}" for b in BANNED if re.search(re.escape(b.lower()) + ("(?!值|总值)" if b == "目标价" else ""), low)]
     (out / "verify.json").write_text(json.dumps({"ok": not problems, "problems": problems}, ensure_ascii=False, indent=1), "utf-8")
     print("OK" if not problems else "HOLD:\n- " + "\n- ".join(problems))

@@ -46,6 +46,11 @@ body{{font-family:{SANS}}}
 .row .v{{font-size:42px;font-weight:700}} .row .k{{font-size:34px;width:auto;min-width:150px;max-width:300px}}
 .col{{border-top:2px solid #26324d}} .col .i{{font-size:36px;font-weight:500}} .col .t{{font-size:34px}}
 .div i{{background:var(--acc)!important;height:3px;width:120px}} .div b{{display:none}}
+.nophoto .row{{padding:34px 0}} .nophoto .row .v{{font-size:50px}} .nophoto .row .k{{font-size:38px}}
+.nophoto .col .i{{font-size:42px}} .nophoto .col .t{{font-size:40px}} .nophoto .b{{font-size:48px}}
+.nophoto .attr{{font-size:38px}}
+.qm{{font-family:Georgia,serif;font-size:320px;line-height:1;height:170px;color:var(--acc);text-align:center;margin-bottom:30px}}
+.nophoto .div{{margin:48px 0}} .nophoto .h{{margin-top:34px}}
 """
 
 CSS = f"""
@@ -111,6 +116,14 @@ if (st && lim) { let guard = 40;
   while (st.getBoundingClientRect().top < lim && guard--) {
     for (const el of st.querySelectorAll('.fit')) el.style.fontSize = (parseFloat(getComputedStyle(el).fontSize) * 0.96) + 'px';
   } }
+if (st && document.body.classList.contains('nophoto')) {  // text card: shrink until the centred stack fits its box
+  const spill = () => { const b = st.getBoundingClientRect(), k = [...st.children];
+    return k.length && (k[0].getBoundingClientRect().top < b.top - 1 || k[k.length-1].getBoundingClientRect().bottom > b.bottom + 1); };
+  let guard = 40;
+  while (spill() && guard--) {
+    for (const el of st.querySelectorAll('.fit,.row .k,.col .t')) el.style.fontSize = (parseFloat(getComputedStyle(el).fontSize) * 0.95) + 'px';
+    for (const r of st.querySelectorAll('.row')) r.style.padding = (parseFloat(getComputedStyle(r).paddingTop) * 0.9) + 'px 0';
+  } }
 </script>"""
 
 def font_faces():
@@ -164,6 +177,13 @@ def photo_bg(s, height, fade_from):
     path = (BASE / p) if (BASE / p).exists() else pathlib.Path(p)
     zoom, x, y = s.get("crop", [100, 50, 30])  # zoom %, focus x %, focus y %  (y as "-140px" = lift a full-size photo)
     url = path.resolve().as_uri()
+    if s.get("fit") == "contain":  # screenshot / product graphic: whole image on a blurred fill, text never cropped
+        return (f'<div style="position:absolute;left:0;right:0;top:0;height:{height}px;overflow:hidden">'
+                f'<div class="ph" style="inset:-60px;height:auto;background:url(\'{url}\') center/cover;filter:blur(40px) brightness(.45)"></div>'
+                f'<div class="ph" style="top:{150 if height > 700 else 110}px;left:60px;right:60px;height:{min(fade_from, height - 200)}px;'
+                f'background:url(\'{url}\') center top/contain no-repeat"></div></div>'
+                f'<div class="fade" style="height:{height+2}px;background:linear-gradient(to bottom,rgba({BG},0) 0px,'
+                f'rgba({BG},0) {fade_from}px,rgb({BG}) {height}px)"></div>')
     if isinstance(y, str):
         img = f'background-image:url(\'{url}\');background-size:{zoom}% auto;background-position:{x}% {y}'
     else:
@@ -223,7 +243,9 @@ def quote(s, i, n, meta):
     bg = '<div class="glow"></div><div class="lines"></div>'
     if s.get("photo"): bg = '<div class="glow"></div>' + photo_bg(s, 640, 200)
     kick = f'<div style="text-align:center"><div class="kick" style="border:none;padding:0;color:{GOLD}">{esc(s.get("kicker",""))}</div></div>' if s.get("kicker") else ""
-    hd = f'<div class="h fit" data-min="54" style="font-size:{s.get("size", 86)}px;text-align:center">{rich(s["headline"], True)}</div>'
+    big = not s.get("photo")  # no photo band: a big quote mark + bigger type fill the frame
+    if big and THEME == "brand": kick = '<div class="qm">“</div>' + kick
+    hd = (f'<div class="h fit" data-min="54" style="font-size:{s.get("size", 104 if big else 86)}px;text-align:center">{rich(s["headline"], True)}</div>')
     div = '<div class="div"><i></i><b></b><i></i></div>'
     attr = f'<div class="attr" style="text-align:center;margin-top:0">{esc(tidy(s["attr"]))}</div>' if s.get("attr") else ""
     body = "".join(f'<span class="l">{rich(b)}</span>' for b in s.get("body", []))
@@ -241,7 +263,7 @@ def table(s, i, n, meta):
     rows = f'<div style="margin-top:40px">{rows}<div class="rule"></div></div>'
     has = bool(s.get("photo"))
     bg = ('<div class="glow"></div>' + photo_bg(s, 760, 300)) if has else '<div class="glow"></div><div class="lines"></div>'
-    inner = f'<div class="stack">{head_block(s, s.get("size", 80), rows)}</div>'
+    inner = f'<div class="stack">{head_block(s, s.get("size", 80 if has else 96), rows)}</div>'
     return frame(inner, i, n, meta, s, top_limit=(430 if has else 0), bg=bg)
 
 def versus(s, i, n, meta):
@@ -251,7 +273,7 @@ def versus(s, i, n, meta):
     cols = f'<div class="cols">{col(lt, li, GOLD)}{col(rt, ri, "#a9a9a9")}</div>'
     has = bool(s.get("photo"))
     bg = ('<div class="glow"></div>' + photo_bg(s, 760, 300)) if has else '<div class="glow"></div><div class="lines"></div>'
-    inner = f'<div class="stack">{head_block(s, s.get("size", 80), cols)}</div>'
+    inner = f'<div class="stack">{head_block(s, s.get("size", 80 if has else 96), cols)}</div>'
     return frame(inner, i, n, meta, s, top_limit=(430 if has else 0), bg=bg)
 
 def timeline(s, i, n, meta):

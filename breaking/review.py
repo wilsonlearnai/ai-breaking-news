@@ -1,6 +1,7 @@
 """👀 Reviewer: looks at the rendered slides like a reader would, after the Designer.
 1. Code checks first (free, same answer every run): empty areas on each slide JPG, raw English sentences,
-   text repeated across slides or slide-1 body repeating the headline.
+   text repeated across slides or slide-1 body repeating the headline. Fixable ✅ Checker problems (verify.json) join too,
+   so one rewrite fixes both.
 2. One Claude call (subscription CLI, Read tool on one contact sheet of all slides + the slide JSON)
    judges what code can't: cut/overflowing words, wrong or irrelevant face, magazine covers or logos used as photos,
    weak hook, slide without a clear purpose, story that doesn't build to a payoff.
@@ -132,6 +133,14 @@ def main():
     jpgs = sorted(post.glob("slide*.jpg"), key=lambda p: int(re.sub(r"\D", "", p.stem) or 0))
     if not jpgs: print("no slides to review"); sys.exit(1)
     auto = code_checks(d, jpgs)
+    # ✅ Checker problems the Writer can fix (wrong face, banned phrase, number not in sources...) go into the same
+    # one rewrite; source problems (too few outlets) can't be fixed by rewriting, so they stay with the Checker.
+    vf = post / "verify.json"
+    for prob in (json.loads(vf.read_text("utf-8")).get("problems", []) if vf.exists() else []):
+        if re.search(r"outlet|readable", prob): continue
+        m = re.match(r"slide (\d+):", prob)
+        auto.append({"slide": int(m.group(1)) if m else 0, "kind": "fact_check", "severity": "major",
+                     "detail": "Checker: " + prob, "fix": "change the slide so this rule passes, using only the sources"})
     contact_sheet(jpgs, post / "sheet.jpg")
     by = "code+" + MODEL
     try:

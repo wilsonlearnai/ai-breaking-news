@@ -4,7 +4,7 @@ that already passed the code filter. The model returns small JSON per story; fix
 Model: Claude Haiku via the subscription CLI (or API key if ANTHROPIC_API_KEY is set)."""
 import os, json, shutil, subprocess, tempfile, pathlib
 
-MODEL = "claude-haiku-5-5"
+MODEL = "claude-sonnet-5-5"
 TYPES = ["launch", "deal", "policy", "legal", "funding", "research", "people", "security", "analysis", "market", "pr"]
 BAD_TYPES = {"analysis", "market", "pr"}
 

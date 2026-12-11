@@ -10,7 +10,7 @@ import json, os, re, sys, time, html, shutil, subprocess, tempfile, pathlib, dat
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/130 Safari/537.36"}
-MODEL = "claude-opus-5-5"
+MODEL = "claude-sonnet-5-5"
 MAX_ARTICLE_CHARS = 7000
 
 BAD_IMG = re.compile(r"\.(svg|gif)(\?|$)|logo|icon|avatar|sprite|badge|placeholder|data:", re.I)

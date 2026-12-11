@@ -12,6 +12,18 @@ v2 (design-v2, 11 Dec 2026):
 - article photos: logo/flat graphic cards are rejected by a colour test;
   near-duplicates (same photo, other outlet) are dropped by an average hash.
 - a photo reused on a second slide gets a different crop instead of the old chip art.
+
+fix5 (11 Dec 2026, from the dry-run Reviewer notes):
+- people photos: an article photo that shows a face (OpenCV; without OpenCV: whose alt names
+  someone) is kept only if its alt/caption/url names a person of this story (face fields +
+  names the articles mention 3+ times). Stops "Matthew Prince (Cloudflare CEO)" landing on a Huang slide.
+- BBC og:image "branded_news" has a BBC NEWS bar burnt in: use the clean "standard" rendition.
+- screenshots / product graphics (png, "screenshot", light UI background) are shown whole
+  (fit=contain over a blurred fill) instead of being cropped through their text.
+- an old upload (/YYYY/MM/ in the url, 75+ days) is usually a related-article image: kept only
+  if it shows a person of this story.
+- a photo of X never sits on a slide that names another story person Y but not X.
+- a quote slide whose attribution names a person we already have a Wikipedia face for reuses it.
 """
 import json, io, os, re, sys, pathlib, subprocess, urllib.request, urllib.parse, datetime as dt
 from PIL import Image
@@ -21,7 +33,33 @@ UA = {"User-Agent": "ai-breaking-news/1.0 (news carousel renderer)"}
 KICK = {"MY": "AI 快讯 · 马来西亚", "GL": "AI 快讯 · 全球"}
 HANDLE = os.environ.get("IG_HANDLE", "@news_beyondai")
 COVER = re.compile(r"\b(cover|magazine|front[ -]page)\b|封面|杂志", re.I)
+TITLES = {"Executive", "Officer", "Financial", "Counsel", "President", "General", "Minister", "Secretary",
+          "Director", "Chairman", "Founder", "Court", "House", "Street", "Valley", "Kingdom", "States", "Times"}
 REUSE_CROPS = [[150, 50, 35], [170, 30, 40], [170, 70, 40]]
+try:
+    import cv2, numpy as np
+    _FACES = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
+except Exception:  # optional: without OpenCV only the alt-text rule applies
+    _FACES = None
+
+def n_faces(im):
+    if _FACES is None: return 0
+    s = 800 / max(im.size); g = np.array(im.resize((int(im.width * s), int(im.height * s))).convert("L"))
+    return len(_FACES.detectMultiScale(g, 1.1, 6, minSize=(48, 48)))
+
+def clean_url(u):
+    return re.sub(r"(ichef\.bbci\.co\.uk/ace/)branded_news/", r"\1standard/", u)  # no burnt-in BBC NEWS bar
+
+def is_graphic(im, url):
+    """Screenshots / product graphics: show the whole image, never crop through their text."""
+    if re.search(r"screenshot|screen-shot|\.png(\?|$)", url, re.I): return True
+    g = im.convert("L").resize((100, 100)); px = g.load()
+    edge = [px[x, y] for x in range(100) for y in range(100) if x < 6 or x > 93 or y < 6 or y > 93]
+    return sum(edge) / len(edge) > 215  # light UI / white card background
+
+def person_ok(text, names):
+    t = re.sub(r"[-_]", " ", text)
+    return any(re.search(rf"\b{re.escape(n)}", t, re.I) for n in names)
 
 def fetch(url):
     return Image.open(io.BytesIO(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=25).read())).convert("RGB")
@@ -36,22 +74,37 @@ def ahash(im):
     g = im.resize((8, 8)).convert("L"); px = list(g.getdata()); m = sum(px) / 64
     return sum(1 << i for i, p in enumerate(px) if p > m)
 
-def article_photos(out):
-    got, hashes = [], []
+def article_photos(out, names):
+    cands = []
     for o in json.loads((out / "og_images.json").read_text()):
-        if COVER.search(o["url"] + " " + o.get("alt", "") + " " + o.get("caption", "")):
+        url = clean_url(o["url"]); text = url + " " + o.get("alt", "") + " " + o.get("caption", "")
+        if COVER.search(text):
             continue  # magazine covers / front pages: their mastheads clash with our text
         try:
-            im = fetch(o["url"])
+            im = fetch(url)
             if im.width < 800 or flat_card(im): continue
             if im.width / im.height < 0.9: continue  # portrait article images are mostly magazine covers / posters / infographics
             h = ahash(im)
-            if any(bin(h ^ x).count("1") <= 6 for x in hashes): continue  # same photo, other outlet
-            hashes.append(h)
-            p = out / f"photo{len(got)+1}.jpg"; im.save(p, quality=90)
-            got.append({"path": str(p), "credit": f"图片：{o['outlet']}", "_src": o["url"]})
+            dup = next((c for c in cands if bin(h ^ c["h"]).count("1") <= 6), None)
+            if dup: dup["text"] += " " + text; continue  # same photo, other outlet: keep its caption words
+            cands.append({"im": im, "h": h, "text": text, "url": url, "outlet": o["outlet"],
+                          "named": bool(re.search(r"\b[A-Z][a-z]+ [A-Z][a-z]+\b", o.get("alt", "")))})
         except Exception as e:
             print("photo failed", o["url"][:80], e, file=sys.stderr)
+    got = []
+    for c in cands:
+        people = n_faces(c["im"]) > 0 if _FACES is not None else c["named"]  # no OpenCV: trust alt text only
+        if people and not person_ok(c["text"], names):
+            print("photo skipped (person not in this story):", c["url"][:80], file=sys.stderr); continue
+        who = {n for n in names if person_ok(c["text"], {n})} if people else set()
+        m = re.search(r"/(20\d\d)/(\d\d)/", c["url"])  # wp-content style upload date
+        if m and not who and (dt.date.today() - dt.date(int(m[1]), int(m[2]), 1)).days > 75:
+            print("photo skipped (old upload, not a person of this story):", c["url"][:80], file=sys.stderr); continue
+        p = out / f"photo{len(got)+1}.jpg"; c["im"].save(p, quality=90)
+        ph = {"path": str(p), "credit": f"图片：{c['outlet']}", "_src": c["url"],
+              "who": who}
+        if is_graphic(c["im"], c["url"]): ph["fit"] = "contain"
+        got.append(ph)
     return got
 
 def face_photo(title, out, src_txt):
@@ -73,12 +126,22 @@ def face_photo(title, out, src_txt):
     except Exception as e:
         print("face failed", title, e, file=sys.stderr); return None
 
+def slide_txt(s):
+    return " ".join([s.get("headline", ""), s.get("attr", ""), *s.get("body", []),
+                     *(f'{r["k"]} {r["v"]}' for r in s.get("rows") or [])])
+
 def main():
     out = pathlib.Path(sys.argv[1]).resolve()
     d = json.loads((out / "draft.json").read_text("utf-8"))
     arts = json.loads((out / "sources.json").read_text("utf-8"))
     src_txt = " ".join(a["title"] + " " + a["text"] for a in arts)
-    pool = article_photos(out)
+    # people of this story: writer's face fields + names the articles mention 3+ times
+    names = {f.split("_")[-1] for f in (s.get("face") for s in d["slides"]) if f}
+    pairs = re.findall(r"\b[A-Z][a-z]+ [A-Z][a-z]{2,}\b", " ".join(a["text"] for a in arts))
+    names |= {m.split()[-1] for m in set(pairs) if pairs.count(m) >= 3}  # named 3+ times in the articles
+    anyone = names | {m.split()[-1] for m in pairs} - TITLES  # anyone the articles name, for the slide check
+    pool = article_photos(out, names)
+    faces = {}  # surname -> fetched Wikipedia face, reused on that person's quote slide
     read_outlets = [a["outlet"] for a in arts if not a["text"].startswith("(headline only)")]
     def credit_src(txt):  # slides credit only outlets whose full article was read
         keep = [o for o in read_outlets if o.lower() in (txt or "").lower()]
@@ -97,18 +160,28 @@ def main():
             lay = "text"  # missing data for that card: fall back to a text card
         sl.update(layout=lay, source=credit_src(s.get("source")))
         if s.get("body"): sl["body"] = s["body"][:3]
-        ph = face_photo(s["face"], out, src_txt) if s.get("face") else None
+        ph = None
+        if s.get("face"):
+            ph = faces.get(s["face"]) or face_photo(s["face"], out, src_txt)
+            if ph: faces[s["face"]] = ph
+        elif lay == "quote":  # the speaker's own face, if we already have it
+            ph = next((f for t, f in faces.items() if t.split("_")[-1].lower() in (s.get("attr") or "").lower()), None)
         if not ph and lay != "quote":  # text slides get a photo too when one is left: an all-text slide looks empty
             if nxt < len(pool): ph = pool[nxt]; nxt += 1
             elif pool:  # reuse with a different crop rather than a generic graphic
                 ph = pool[i % len(pool)]
+        if ph and ph.get("who"):  # a photo of X never sits on a slide that names Y but not X
+            here = {m for m in anyone if re.search(rf"\b{re.escape(m)}\b", slide_txt(s), re.I)}
+            if here and not (ph["who"] & here): ph = None
         # quote/text cards stay text-only unless the writer named a relevant face; no face is ever forced in
         if ph and not ph.get("face") and used.get(ph["path"], 0) >= 2:
             ph = None  # long stories: a photo appears at most twice; extra slides become clean text/table cards
         if ph:
             n = used.get(ph["path"], 0); used[ph["path"]] = n + 1
             sl.update(photo=ph["path"], credit=ph["credit"], _src=ph["_src"])
-            if n: sl["crop"] = REUSE_CROPS[(n - 1) % len(REUSE_CROPS)]
+            if ph.get("fit"): sl["fit"] = ph["fit"]
+            elif n and ph.get("face"): sl["crop"] = [100, 50, 22]
+            elif n: sl["crop"] = REUSE_CROPS[(n - 1) % len(REUSE_CROPS)]
             elif ph.get("face"): sl["crop"] = [100, 50, 15]
             elif i == 0: sl["crop"] = [100, 50, 30]
         elif lay == "photo":
