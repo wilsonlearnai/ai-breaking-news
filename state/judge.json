@@ -82,5 +82,12 @@
   "audience_fit": 3,
   "reason": "Investigative feature on pollution from Musk's datacenter turbines; no concrete new event stated.",
   "outlets": 1
+ },
+ "hacker-kleinman-lucky-might-passport": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Opinion column by BBC tech editor about a hacker and AI; no new event.",
+  "outlets": 1
  }
 }
