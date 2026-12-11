@@ -78,7 +78,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
           mapfile -t P < <(python -c "import json;print('\n'.join(json.load(open('/tmp/pats.json'))))")
-          python breaking/dryrun.py /tmp/dry --hours "${{ steps.req.outputs.hours }}" --top "${{ steps.req.outputs.top }}" ${{ steps.req.outputs.fmt && format('--format {0}', steps.req.outputs.fmt) || '' }} "${P[@]}"
+          timeout 2280 python breaking/dryrun.py /tmp/dry --hours "${{ steps.req.outputs.hours }}" --top "${{ steps.req.outputs.top }}" ${{ steps.req.outputs.fmt && format('--format {0}', steps.req.outputs.fmt) || '' }} "${P[@]}"
       - name: Publish previews
         if: always()
         run: |
