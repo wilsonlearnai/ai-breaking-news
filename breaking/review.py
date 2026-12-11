@@ -89,12 +89,12 @@ The slide JSON the slides were rendered from is below (layout "text" means a tex
 - raw_english: an English sentence that should have been translated (names, product terms and short labels are fine)
 - repeated_text: the same fact or line said twice
 - wrong_face: a face that is not the person named on that slide, or a face that has nothing to do with the slide
-- bad_photo: a magazine cover, logo, screenshot of text, or a photo unrelated to the story used as the picture
+- bad_photo: a magazine cover, logo or wordmark (especially cut off or cropped, e.g. "MEGASPEE"), screenshot of text, watermark, or a photo unrelated to the story used as the picture. Always severity "major" for the cover (slide 1) or when a word/logo is cut off.
 - weak_hook: slide 1 does not make a reader want to swipe (no clear who + striking fact)
 - no_purpose: a slide that adds nothing new
 - no_payoff: the carousel does not build to a clear last slide
 Do NOT judge facts, opinions or wording style (another agent checks facts), and do not ask for analysis or opinion.
-severity "major" = must be fixed before posting; "minor" = small polish. Each fix is one short instruction to the writer/designer.
+severity "major" = must be fixed before posting (always: wrong_face, bad_photo, text_cut, blank_area, raw_english); "minor" = small polish. Each fix is one short instruction to the writer/designer.
 An empty issues list means the carousel is good.
 
 Automatic measurements already found (confirm or ignore, don't repeat them as new issues): {auto}
