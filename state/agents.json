@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-11T20:27:20+08:00",
+ "generated_myt": "2026-12-11T20:27:27+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48782184272",
  "agents": {
   "scout": {
@@ -39,10 +39,10 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-11T19:22:24+08:00",
+   "last_myt": "2026-12-11T20:27:27+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261211-1920-huang-testimony-angers-us-lawmakers-desp"
+   "story_id": "20261211-2025-nvidia-backed-nscale-signed-100-billion"
   }
  },
  "history": [
@@ -324,6 +324,14 @@
    "status": "held",
    "action": "Held: slide 1 fact_check: Checker: slide 1: allegation story, face only allowed on a quote / response slide",
    "secs": 7.1,
+   "story_id": "20261211-2025-nvidia-backed-nscale-signed-100-billion"
+  },
+  {
+   "at": "2026-12-11T20:27:27+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261211-2025-nvidia-backed-nscale-signed-100-billion"
   }
  ]
