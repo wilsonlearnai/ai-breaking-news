@@ -52,11 +52,11 @@ def main():
     if wf.get("state") != "active":
         problems["disabled"] = f"The watcher workflow is {wf.get('state')}. Turn it back on: Actions → breaking-news → Enable workflow."
     rs = runs(24)
-    tick = [r for r in rs if r["event"] == "schedule"]
+    tick = [r for r in rs if r["event"] in ("schedule", "workflow_dispatch")]  # dispatch = cron-job.org timer (and manual tests)
     ok = [r for r in tick if r["conclusion"] == "success"]
     if not ok or ts(ok[0]["created_at"]) < now - dt.timedelta(hours=STALL_H):
         last = ts(ok[0]["created_at"]).astimezone(MYT).strftime("%d %b %H:%M") if ok else "none in 24h"
-        problems["stalled"] = f"No successful watcher run in {STALL_H}h (last: {last} MYT). GitHub may have paused the schedule."
+        problems["stalled"] = f"No successful watcher run in {STALL_H}h (last: {last} MYT). Check the cron-job.org timer and GitHub Actions."
     failed_1h = [r for r in tick if r["conclusion"] == "failure" and ts(r["created_at"]) > now - dt.timedelta(hours=1)]
     if len(failed_1h) >= 3:
         problems["failing"] = f"{len(failed_1h)} watcher runs failed in the last hour. Latest: {failed_1h[0]['html_url']}"

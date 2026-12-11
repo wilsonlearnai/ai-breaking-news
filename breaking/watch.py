@@ -73,7 +73,10 @@ JOIN_MAX, JOIN_AVG = 0.5, 0.4   # clustering: best match and average match neede
 def hits(table, blob): return sum(w for k, w in table.items() if re.search(k, blob, 0 if k in CASE else re.I))
 
 def get(url):
-    return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20).read()
+    raw = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20).read()
+    if raw[:2] == b"\x1f\x8b":  # some servers (e.g. DeepMind) send gzip even when not asked
+        import gzip; raw = gzip.decompress(raw)
+    return raw.lstrip(b"\xef\xbb\xbf \r\n\t")  # BOM / leading whitespace breaks the XML parser
 
 def parse(outlet, raw):
     track, weight, readable, _ = FEEDS[outlet]
@@ -218,17 +221,41 @@ def main():
         return
     seen = [] if "--ignore-seen" in sys.argv else (json.loads((STATE / "seen.json").read_text()) if (STATE / "seen.json").exists() else [])
     test = "--ignore-seen" in sys.argv  # test mode: take the best multi-outlet story even below the "big" bar
+    cands = candidates(cl, [k["key"] for k in seen], test)
+    print(json.dumps(cands, ensure_ascii=False))
+    if not cands: print("no big new story", file=sys.stderr)
+
+def candidates(cl, seen_keys, test=False, limit=8):
+    """Stories that pass the code filter, in priority order (global first, then score). Lanes:
+    multi  = 2+ independent outlets, fresh (WINDOW_H) and score >= bar
+    single = 1 report from a top source (weight 2: wires, BBC/Guardian/CNBC, official newsrooms), <= 2h old,
+             score >= 11 -- only posted if the AI judge says it's breaking (old_fast = the code-only fallback rule)"""
+    out = []
     for c in cl:
         bar = MIN_SCORE_MY if c["my"] else MIN_SCORE
-        fast = c["outlets"] < MIN_OUTLETS and any(s["outlet"] in TRUSTED for s in c["sources"]) \
-            and c["age_h"] <= FAST_MAX_AGE_H and re.search(NEWSY, c["headline"], re.I) and not re.search(ROUTINE, c["headline"], re.I)
-        if c["outlets"] < MIN_OUTLETS and not fast: continue
-        if fast and not test and c["score"] < 8 + 3: continue   # trusted source (4*2) + a big name/keyword
-        if not fast and not test and (c["age_h"] > WINDOW_H or c["score"] < bar): continue
-        c["fast_lane"] = bool(fast)
+        if c["outlets"] >= MIN_OUTLETS:
+            if not test and (c["age_h"] > WINDOW_H or c["score"] < bar): continue
+            lane = "multi"
+        else:
+            if test or c["age_h"] > FAST_MAX_AGE_H or c["score"] < 11: continue
+            if not any(FEEDS.get(s["outlet"], (0, 1))[1] >= 2 for s in c["sources"]): continue
+            lane = "single"
         if not any(s["readable"] for s in c["sources"]): continue
-        if any(similar_key(c["key"], k["key"]) for k in seen): continue
-        print(json.dumps(c, ensure_ascii=False)); return
-    print("no big new story", file=sys.stderr)
+        if any(similar_key(c["key"], k) for k in seen_keys): continue
+        c["lane"], c["bar"] = lane, bar
+        c["old_fast"] = lane == "single" and any(s["outlet"] in TRUSTED for s in c["sources"]) \
+            and bool(re.search(NEWSY, c["headline"], re.I)) and not re.search(ROUTINE, c["headline"], re.I)
+        c["fast_lane"] = lane == "single"
+        out.append(c)
+        if len(out) >= limit: break
+    return out
+
+def choose(cands, judged):
+    """Final pick. With the judge: fixed rules on its verdict. Judge failed: old code-only rules (fail open)."""
+    from judge import approve
+    for c in cands:
+        if judged and approve(c, c.get("judge")): return c
+        if not judged and (c["lane"] == "multi" or c["old_fast"]): return c
+    return None
 
 if __name__ == "__main__": main()

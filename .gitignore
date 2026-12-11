@@ -3,3 +3,5 @@ __pycache__/
 *.html
 !docs/index.html
 .activity/
+backtest.json
+backtest_judge_cache.json

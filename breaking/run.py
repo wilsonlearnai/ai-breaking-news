@@ -20,6 +20,34 @@ def emit(**kv):
 def py(*a):
     return subprocess.run([sys.executable, *map(str, a)], capture_output=True, text=True)
 
+def ensure_cli():
+    # subscription mode: judge + writer call the Claude Code CLI (CLAUDE_CODE_OAUTH_TOKEN); install only when needed
+    if os.environ.get("CI") and not os.environ.get("ANTHROPIC_API_KEY") and not shutil.which("claude"):
+        subprocess.run("npm install -g --silent @anthropic-ai/claude-code@latest", shell=True)
+
+def pick(cands, force=False):
+    """AI judge (one cheap batched Haiku call, new stories only, verdicts cached in state/judge.json),
+    then fixed rules choose. Judge error -> old code-only rules (fail open). Verdicts go to .activity/ for the log."""
+    sys.path.insert(0, str(ROOT / "breaking"))
+    import judge, watch
+    jf = STATE / "judge.json"
+    cache = json.loads(jf.read_text("utf-8")) if jf.exists() else {}
+    before = json.dumps(cache, sort_keys=True)
+    try:
+        judge.judge(cands, cache, watch.similar_key, ensure_cli); judged = True
+    except Exception as e:
+        print(f"judge failed, using code-only rules: {e}", file=sys.stderr); judged = False
+    if json.dumps(cache, sort_keys=True) != before:
+        jf.write_text(json.dumps(dict(list(cache.items())[-300:]), ensure_ascii=False, indent=1), "utf-8")
+    c = cands[0] if force else watch.choose(cands, judged)
+    act = ROOT / ".activity"; act.mkdir(exist_ok=True)
+    (act / "judge.json").write_text(json.dumps({"at": dt.datetime.now(dt.timezone.utc).isoformat(), "judged": judged,
+        "picked": c["key"] if c else None,
+        "cands": [{"key": x["key"], "headline": x["headline"], "lane": x["lane"], "outlets": x["outlets"],
+                   "judge": x.get("judge"), "ok": judge.approve(x, x.get("judge")) if judged else None} for x in cands]},
+        ensure_ascii=False), "utf-8")
+    return c
+
 def main():
     force = "--force-top" in sys.argv
     now = dt.datetime.now(MYT)
@@ -30,8 +58,10 @@ def main():
         if made and (now - dt.datetime.fromisoformat(made[-1]["at"])).total_seconds() < MIN_GAP_MIN * 60: return emit(status="none", reason="gap")
     r = py(ROOT / "breaking/watch.py", *(["--ignore-seen"] if force else []))
     print(r.stderr, file=sys.stderr)
-    if not r.stdout.strip(): return emit(status="none")
-    cl = json.loads(r.stdout)
+    cands = json.loads(r.stdout) if r.stdout.strip() else []
+    if not cands: return emit(status="none")
+    cl = pick(cands, force)
+    if not cl: return emit(status="none", reason="judge: nothing breaking")
     slug = re.sub(r"[^a-z0-9]+", "-", cl["headline"].lower())[:40].strip("-")
     pid = f"{now:%Y%m%d-%H%M}-{slug}"
     out = ROOT / "posts" / pid; out.mkdir(parents=True)
@@ -41,12 +71,10 @@ def main():
     seen = (seen + [{"key": cl["key"], "headline": cl["headline"], "at": now.isoformat(timespec="minutes")}])[-300:]
     (STATE / "seen.json").write_text(json.dumps(seen, ensure_ascii=False, indent=1), "utf-8")
     status, why = "error", ""
+    ensure_cli()
     fonts = None  # CJK fonts for the renderer; install in parallel with the writer on CI runners
     if os.environ.get("CI") and "CJK" not in subprocess.run(["fc-list"], capture_output=True, text=True).stdout:
         fonts = subprocess.Popen("sudo apt-get -qq update && sudo apt-get -qq install -y fonts-noto-cjk >/dev/null", shell=True)
-    if os.environ.get("CI") and not os.environ.get("ANTHROPIC_API_KEY") and not shutil.which("claude"):
-        # subscription mode: writer calls the Claude Code CLI (CLAUDE_CODE_OAUTH_TOKEN); install only when a story is found
-        subprocess.run("npm install -g --silent @anthropic-ai/claude-code@latest", shell=True)
     w = py(ROOT / "breaking/write.py", out / "cluster.json", out); print(w.stdout, w.stderr, file=sys.stderr)
     if w.returncode: why = (w.stderr.strip().splitlines() or ["write failed"])[-1]
     elif json.loads(w.stdout.strip().splitlines()[-1])["verdict"] == "skip":

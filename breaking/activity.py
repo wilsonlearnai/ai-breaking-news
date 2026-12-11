@@ -18,6 +18,10 @@ def main():
     mem = json.loads((D / "mem.json").read_text()) if (D / "mem.json").exists() else {"urls": [], "last_sent": None}
     snap = json.loads((D / "now.json").read_text("utf-8")) if (D / "now.json").exists() else None
     if snap and (now - dt.datetime.fromisoformat(snap["at"])).total_seconds() > 900: snap = None  # stale file from cache
+    jd = json.loads((D / "judge.json").read_text("utf-8")) if (D / "judge.json").exists() else None
+    if jd and (now - dt.datetime.fromisoformat(jd["at"])).total_seconds() > 900: jd = None
+    jk = set(mem.get("jk", []))
+    jnew = [x for x in (jd or {}).get("cands", []) if x["key"] not in jk or x["key"] == jd.get("picked")]
     st = os.environ.get("STATUS") or "none"
     known = set(mem["urls"])
     new = [s for s in (snap or {}).get("stories", []) if not set(s["urls"]) <= known]
@@ -26,7 +30,7 @@ def main():
                 "skipped": "⚪ writer skipped it", "error": "🔴 error",
                 }.get(st, "no big new story" if snap else "check skipped (daily cap / gap)")
     since = (now - dt.datetime.fromisoformat(mem["last_sent"])).total_seconds() / 60 if mem["last_sent"] else 1e9
-    if new or st != "none" or since >= HEARTBEAT_MIN:
+    if new or jnew or st != "none" or since >= HEARTBEAT_MIN:
         t = now.astimezone(MYT).strftime("%H:%M")
         lines = [f"🔎 {t} check · " + (f"{snap['feeds'] - len(snap['fails'])}/{snap['feeds']} feeds ok" if snap else "no fetch")]
         if snap and snap["fails"]: lines.append("Failed: " + ", ".join(snap["fails"]))
@@ -38,14 +42,21 @@ def main():
                 lines.append(f"{mark} score {s['score']:g}/{s['bar']} ({src}) {s['headline'][:90]}")
         elif first_run and snap:
             lines.append(f"Activity log started: tracking {len(snap['stories'])} current AI stories.")
-        else:
+        elif not jnew:
             lines.append("Nothing new since last check (heartbeat).")
+        if jnew:
+            lines.append("🤖 AI judge" + ("" if jd["judged"] else " unavailable, used code rules") + ":")
+            for x in jnew[:SHOW]:
+                j = x.get("judge")
+                if j: lines.append(f"{'✅' if x['ok'] else '✖️'} {j['type']} · fit {j['audience_fit']}/5 · {x['outlets']} outlet(s) · {x['headline'][:80]} ({j['reason'][:80]})")
+                else: lines.append(f"· {x['headline'][:80]} (no verdict)")
         lines.append("Decision: " + decision + (f" — {os.environ.get('HEADLINE','')[:80]}" if st != "none" else ""))
         chat = os.environ.get("TG_LOG_CHAT_ID") or os.environ.get("TG_CHAT_ID")
         if chat: os.environ["TG_CHAT_ID"] = chat
         if telegram("\n".join(lines)): mem["last_sent"] = now.isoformat()
     if snap:
         mem["urls"] = (mem["urls"] + [u for s in snap["stories"] for u in s["urls"] if u not in known])[-3000:]
+    if jd: mem["jk"] = (mem.get("jk", []) + [x["key"] for x in jd["cands"] if x["key"] not in jk])[-500:]
     (D / "mem.json").write_text(json.dumps(mem))
 
 if __name__ == "__main__": main()
