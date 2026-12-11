@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-11T14:30+08:00",
+ "generated_myt": "2026-12-11T14:35+08:00",
  "top": [
   {
    "key": "amodei-anthropic-dario-magazine-person",
@@ -9,6 +9,13 @@
    "outlets": 6
   },
   {
+   "key": "computing-gatekeeper-nvidia-turning-world",
+   "headline": "Huang Is Turning Nvidia Into World’s Gatekeeper of AI Computing",
+   "score": 32,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
    "key": "huang-jensen-nvidia-reduced-salary",
    "headline": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
    "score": 30,
@@ -16,23 +23,16 @@
    "outlets": 5
   },
   {
-   "key": "anthropic-backed-center-funding-nscale",
-   "headline": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
-   "score": 26,
+   "key": "anthropic-assessment-catastrophic-criticizes-leaders",
+   "headline": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders",
+   "score": 24,
    "bar": 12,
    "outlets": 3
   },
   {
-   "key": "before-britain-publishes-safety-standards",
-   "headline": "Britain publishes draft AI safety standards before G20 talks",
-   "score": 19,
-   "bar": 12,
-   "outlets": 3
-  },
-  {
-   "key": "alleged-jensen-nvidia-potential-scandal",
-   "headline": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-   "score": 18,
+   "key": "anthropic-datacentre-financing-nscale-pressures",
+   "headline": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
+   "score": 22,
    "bar": 12,
    "outlets": 2
   }
