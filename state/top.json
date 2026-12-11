@@ -1,19 +1,12 @@
 {
- "generated_myt": "2026-12-11T19:30+08:00",
+ "generated_myt": "2026-12-11T19:35+08:00",
  "top": [
   {
-   "key": "amodei-anthropic-dario-magazine-person",
+   "key": "amodei-anthropic-magazine-names-person",
    "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
    "score": 44,
    "bar": 12,
    "outlets": 6
-  },
-  {
-   "key": "anthropic-center-funding-nscale-nvidia",
-   "headline": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
-   "score": 26,
-   "bar": 12,
-   "outlets": 3
   },
   {
    "key": "anthropic-assessment-catastrophic-criticizes-leaders",
@@ -21,6 +14,13 @@
    "score": 23,
    "bar": 12,
    "outlets": 3
+  },
+  {
+   "key": "anthropic-datacentre-financing-nscale-pressures",
+   "headline": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
+   "score": 22,
+   "bar": 12,
+   "outlets": 2
   },
   {
    "key": "china-first-mainland-openai-subsidiary",
