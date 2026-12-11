@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-12T04:06:10+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48865061098",
+ "generated_myt": "2026-12-12T04:32:01+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48869508548",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-12T04:06:10+08:00",
-   "secs": 9.3,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "status": "ok",
+   "last_myt": "2026-12-12T04:32:01+08:00",
+   "secs": 26.0,
+   "action": "26/26 feeds ok · no story above the bar",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-11T19:22:10+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 7 slides",
-   "secs": 6.4,
-   "story_id": "20261211-1920-huang-testimony-angers-us-lawmakers-desp"
-  },
   {
    "at": "2026-12-11T19:22:17+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "skipped",
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 9.3,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-12T04:32:01+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "26/26 feeds ok · no story above the bar",
+   "secs": 26.0,
    "story_id": null
   }
  ]
