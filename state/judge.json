@@ -68,5 +68,12 @@
   "audience_fit": 4,
   "reason": "Week of AI-enabled cyber attacks hit Australian supermarkets, banks, government; official blames criminal gangs' AI.",
   "outlets": 1
+ },
+ "country-focused-gottheimer-jensen-nvidia": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Lawmaker's critical comment on Nvidia export compliance; opinion, no concrete new event reported.",
+  "outlets": 1
  }
 }
