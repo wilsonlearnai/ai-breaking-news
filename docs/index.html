@@ -142,13 +142,12 @@ async function raw(path) {
 
 function suggestions(runs, wf, log, status) {
   const out = [], now = Date.now();
-  const sched = runs.filter(r => r.event === "schedule");
+  const sched = runs; // cron-job.org starts runs as workflow_dispatch, so every run counts as a check
   const okRuns = sched.filter(r => r.conclusion === "success");
   const lastOk = okRuns[0] ? new Date(okRuns[0].created_at) : null;
   if (wf && wf !== "active") out.push(["bad", "The watcher is switched off (" + wf + "). Open Actions → breaking-news → Enable workflow."]);
   const anyOk = runs.find(r => r.conclusion === "success");
-  if (!sched.length) out.push([anyOk && now - new Date(anyOk.created_at) < 2*3600e3 ? "warn" : "bad", "GitHub has not started the automatic 5-minute timer yet (only manual runs so far). New repos can take up to an hour. If none by " + myt((anyOk ? new Date(anyOk.created_at) : new Date()).getTime() + 2*3600e3) + " MYT, make any small commit to wake it."]);
-  else if (!lastOk || now - lastOk > 2*3600e3) out.push(["bad", "No successful automatic check for over 2 hours. GitHub may have paused the schedule. Open Actions and run breaking-news manually once."]);
+  if (!anyOk || now - new Date(anyOk.created_at) > 30*60e3) out.push(["bad", "No successful check for over 30 minutes. Check that the cron-job.org job is still enabled, or run breaking-news manually in Actions."]);
   const fail1h = sched.filter(r => r.conclusion === "failure" && now - new Date(r.created_at) < 3600e3);
   if (fail1h.length >= 3) out.push(["bad", fail1h.length + " checks failed in the last hour. Open the newest red square to see the error."]);
   else if (fail1h.length) out.push(["warn", fail1h.length + " failed check in the last hour. One-off failures are normal; watch for repeats."]);
@@ -167,7 +166,7 @@ function suggestions(runs, wf, log, status) {
 
 function render(runs, log, status) {
   const now = Date.now();
-  const sched = runs.filter(r => r.event === "schedule");
+  const sched = runs; // cron-job.org starts runs as workflow_dispatch, so every run counts as a check
   const running = runs.find(r => r.status === "in_progress" || r.status === "queued");
   const lastOk = runs.find(r => r.conclusion === "success");
   const sugg = suggestions(runs, wfState, log, status);
@@ -185,7 +184,7 @@ function render(runs, log, status) {
     return "<a class='" + esc(k) + "' href='" + esc(r.html_url) + "' title='" + esc(myt(r.created_at) + " MYT · " + k + " · " + dur + " · " + r.event) + "'></a>";
   }).join("");
 
-  const base = sched.length >= 2 ? sched : runs;
+  const base = runs;
   const t = base.map(r => new Date(r.created_at)).sort((a,b) => a - b);
   const gaps = t.slice(1).map((d,i) => (d - t[i]) / 60000);
   const done = base.filter(r => r.status === "completed");
