@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The carousel has a clear hook and builds to a last slide on the risk update. Slide 3 has a large empty lower half, and slide 2's photo is grainy. In the sheet I was given, all Chinese text shows as empty boxes (tofu) while Latin text renders. I could not tell whether that comes from the preview or from a missing CJK font in the actual render, so I did not list it as an issue. Check that the final export renders the Chinese text properly.",
+ "issues": [
+  {
+   "slide": 3,
+   "kind": "blank_area",
+   "severity": "major",
+   "detail": "Text-only quote card. The quote sits in the upper-middle and the bottom ~40% of the slide is empty, so it looks unfinished.",
+   "fix": "Centre the quote block vertically, or enlarge the quote text. Alternatively add a relevant TIME-related visual or a key takeaway line to fill the lower half."
+  },
+  {
+   "slide": 2,
+   "kind": "bad_photo",
+   "severity": "minor",
+   "detail": "The background photo is grainy and pixelated, with a purple noise texture. It looks like a low-resolution upscale.",
+   "fix": "Use a higher-resolution photo of Amodei, or darken or blur the background more."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

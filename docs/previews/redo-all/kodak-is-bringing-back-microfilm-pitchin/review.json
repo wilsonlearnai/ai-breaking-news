@@ -1,0 +1,42 @@
+{
+ "pass": false,
+ "summary": "The carousel is not ready to post. Chinese text renders as boxes on every slide because of a missing font, the cover has a large empty area, and slide 3 uses a logo sign as its photo. There are also minor repeated-text and legibility issues.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "other",
+   "severity": "major",
+   "detail": "All Chinese characters render as empty boxes (tofu) because the font is missing. Kicker, headline, body, tag and source are unreadable. The same happens on slides 2 and 3.",
+   "fix": "Embed a CJK font (e.g. Noto Sans SC) and re-render all slides."
+  },
+  {
+   "slide": 1,
+   "kind": "blank_area",
+   "severity": "major",
+   "detail": "The bottom third of the cover is empty dark space. The slide looks unfinished, and there is no photo or visual.",
+   "fix": "Add a relevant visual (e.g. microfilm reel), or enlarge the text and rebalance the layout so the space is filled."
+  },
+  {
+   "slide": 3,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is a lit KODAK logo sign. It is a brand logo, not an image related to the story (a market exit or availability).",
+   "fix": "Use a photo of microfilm or an archive instead of the logo sign."
+  },
+  {
+   "slide": 3,
+   "kind": "repeated_text",
+   "severity": "minor",
+   "detail": "There are two near-identical 'Kodak 称 无需…' rows (software update and hardware migration).",
+   "fix": "Merge them into one row, e.g. 'Kodak 称：无需软件更新或硬件迁移'."
+  },
+  {
+   "slide": 2,
+   "kind": "other",
+   "severity": "minor",
+   "detail": "The kicker and headline sit over the busy photo, where the slides and cards behind them reduce legibility.",
+   "fix": "Darken the gradient behind the headline, or move the photo up."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

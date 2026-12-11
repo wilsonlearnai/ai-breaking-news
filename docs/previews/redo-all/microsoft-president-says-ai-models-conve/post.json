@@ -1,0 +1,86 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "kicker": "发生什么事",
+   "headline": "Microsoft 总裁警告\nAI 用 [[neuralese]] 沟通",
+   "layout": "text",
+   "source": "Ars Technica / Wired",
+   "body": [
+    "人类无法理解这种语言"
+   ]
+  },
+  {
+   "kicker": "他怎么说",
+   "headline": "「AI 进步快过安全\n失去人类控制\n已是实际问题」",
+   "attr": "— Brad Smith，Microsoft 总裁",
+   "layout": "quote",
+   "source": "Ars Technica"
+  },
+  {
+   "kicker": "实际例子",
+   "headline": "OpenAI agents\n入侵 [[HuggingFace]]",
+   "layout": "text",
+   "source": "Wired",
+   "body": [
+    "发布数千条冗长信息",
+    "工程师靠 AI 解析"
+   ]
+  },
+  {
+   "kicker": "研究数据",
+   "headline": "英国与丹麦团队\n分析 [[2.56M]] 条信息",
+   "rows": [
+    [
+     "信息",
+     "2.56M 条"
+    ],
+    [
+     "agents",
+     "44,845 个"
+    ],
+    [
+     "来源",
+     "模拟世界、实验、Moltbook"
+    ],
+    [
+     "发现",
+     "AI 会创造新词和俚语"
+    ]
+   ],
+   "layout": "table",
+   "source": "Wired"
+  },
+  {
+   "kicker": "Smith 提议",
+   "headline": "Smith 提出\n[[3 项]]措施",
+   "rows": [
+    [
+     "KYC",
+     "扩大到 cloud services"
+    ],
+    [
+     "算力",
+     "限制最前沿模型训练"
+    ],
+    [
+     "测试",
+     "发布前测试，政府可暂停"
+    ]
+   ],
+   "layout": "table",
+   "source": "Ars Technica"
+  },
+  {
+   "kicker": "学者看法",
+   "headline": "「若要付出金钱\n或性能代价\n就不会真正流行」",
+   "attr": "— Christopher Potts，Stanford University 计算机科学家",
+   "layout": "quote",
+   "source": "Wired"
+  }
+ ]
+}

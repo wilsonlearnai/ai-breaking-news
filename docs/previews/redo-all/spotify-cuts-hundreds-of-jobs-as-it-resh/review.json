@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The carousel is not ready to post. Every Chinese character renders as a tofu box because the CJK font is missing, so only Latin text and numbers are readable. Slide 6 repeats the slide 2 attribution, as the automatic check found. I judged the layout from the shapes alone because the text can't be read.",
+ "issues": [
+  {
+   "slide": 6,
+   "kind": "repeated_text",
+   "severity": "major",
+   "detail": "same line as slide 2: — Alex Norström 与 Gustav Söderström，co-CEO",
+   "fix": "replace it with a new fact"
+  },
+  {
+   "slide": 1,
+   "kind": "other",
+   "severity": "major",
+   "detail": "All Chinese text renders as empty boxes (missing CJK font) on every slide, so the carousel is unreadable. This includes the cover headline, kickers, body text and table values. Only Latin text and numbers show.",
+   "fix": "Embed or install a CJK font (e.g. Noto Sans CJK SC) in the renderer and re-export all slides."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

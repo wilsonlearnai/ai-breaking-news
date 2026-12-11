@@ -1,0 +1,260 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": true,
+ "format": "carousel",
+ "arc": "blend",
+ "arc_reason": "Filing story mixes a hook, scope table, allegation, timeline and numbers.",
+ "slide_plan_reason": "Six slides: hook, scope, allegation, delay timeline, sales and stock numbers, pay; each adds one new fact.",
+ "slides": [
+  {
+   "purpose": "hook",
+   "kicker": "发生什么事",
+   "layout": "photo",
+   "headline": "Nvidia 10-Q 披露\n[[3 个]]机构正在调查",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "据 Nvidia 提交的文件"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "investigation scope",
+   "kicker": "调查范围",
+   "layout": "table",
+   "headline": "调查[[涉及什么]]",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [
+    {
+     "k": "涉及",
+     "v": "各类客户关系"
+    },
+    {
+     "k": "涉及",
+     "v": "出口管制合规"
+    },
+    {
+     "k": "涉及",
+     "v": "Huang 的关系与行为"
+    },
+    {
+     "k": "DOJ、Commerce",
+     "v": "Megaspeed 相关事项"
+    },
+    {
+     "k": "另有",
+     "v": "董事会的决定"
+    }
+   ],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "allegation on Megaspeed",
+   "kicker": "指控，未证实",
+   "layout": "text",
+   "headline": "Megaspeed 被指控\n[[走私 chip]] 到中国",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "Megaspeed 是 Nvidia 客户",
+    "指控，未证实"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "delay timeline",
+   "kicker": "为何延迟",
+   "layout": "timeline",
+   "headline": "10-Q 为何\n[[延迟]]提交",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [
+    {
+     "date": "Nov. 17",
+     "event": "Nvidia 发布财报，Huang 几天前已辞职"
+    },
+    {
+     "date": "Nov. 23",
+     "event": "Huang 复职 CEO"
+    },
+    {
+     "date": "Friday",
+     "event": "Nvidia 称发现 material weaknesses，申请延期 5 天"
+    },
+    {
+     "date": "Wednesday",
+     "event": "Nvidia 提交 10-Q"
+    }
+   ],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "key numbers",
+   "kicker": "关键数字",
+   "layout": "table",
+   "headline": "股价自 10 月纪录\n下跌 [[44%]]",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [
+    {
+     "k": "延迟提交",
+     "v": "2006 年 9 月以来首次"
+    },
+    {
+     "k": "美国销售",
+     "v": "US$72.9B"
+    },
+    {
+     "k": "中国（含香港）和台湾",
+     "v": "US$41.35B，占 36%"
+    }
+   ],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "pay disclosures",
+   "kicker": "8-K 文件",
+   "layout": "table",
+   "headline": "Huang 复职后\n薪水 [[US$1]]",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [
+    {
+     "k": "4 名高管",
+     "v": "各获 US$15M 股权"
+    },
+    {
+     "k": "包括",
+     "v": "CFO Colette Kress"
+    },
+    {
+     "k": "包括",
+     "v": "Tim Teter（general counsel）"
+    }
+   ],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "Nvidia 提交延迟的 10-Q，披露 SEC、DOJ 和 Commerce 正在调查",
+  "调查涉及客户关系、出口管制合规及 Jensen Huang 的关系与行为",
+  "Megaspeed 被指控走私 chip 到中国（指控，未证实）",
+  "股价自 10 月纪录已下跌 44%"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Nvidia",
+  "#JensenHuang",
+  "#SEC",
+  "#Megaspeed",
+  "#chip"
+ ],
+ "facts": [
+  {
+   "claim": "SEC, DOJ and Commerce investigating; scope",
+   "verbatim": "it's under investigation by the Securities and Exchange Commission, Department of Justice, and Commerce Department, which are looking into ties to various customers, export control compliance and CEO Jensen Huang's relationships and actions.",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+  },
+  {
+   "claim": "Megaspeed matters and board decisions",
+   "verbatim": "Entities including the DOJ and Commerce are looking into \"matters related to Megaspeed,\" and other matters, including the board's decisions.",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+  },
+  {
+   "claim": "Megaspeed alleged to have smuggled chips; Nvidia customer",
+   "verbatim": "an executive for Megaspeed, an Nvidia customer that is alleged to have smuggled chips to China",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+  },
+  {
+   "claim": "Nov. 17 earnings, Huang resigned earlier",
+   "verbatim": "Nvidia's earnings were on Nov. 17 , days after Huang had resigned",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+  },
+  {
+   "claim": "Huang reinstated Nov. 23",
+   "verbatim": "Huang was reinstated on Nov. 23, and CFO Colette Kress told a banking conference a week later",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+  },
+  {
+   "claim": "Friday extension, material weaknesses",
+   "verbatim": "on Friday, Nvidia said it needed a five-day extension in a late-filing notice to the SEC because the company had identified \"material weaknesses\"",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+  },
+  {
+   "claim": "Filed on Wednesday",
+   "verbatim": "Nvidia on Wednesday filed its delayed 10-Q report with the Securities and Exchange Commission.",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+  },
+  {
+   "claim": "Stock down 44% since October record",
+   "verbatim": "It has plunged 44% since reaching a record in October, and has lost almost all of its gains that followed Huang's return as CEO on Nov. 23.",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+  },
+  {
+   "claim": "First late filing since September 2006",
+   "verbatim": "It was the first time Nvidia has failed to submit its quarterly filing on time since September 2006",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+  },
+  {
+   "claim": "China/Taiwan revenue",
+   "verbatim": "Between China, including Hong Kong, and Taiwan, revenue in that region totaled $41.35 billion in the quarter, or 36% of overall sales.",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+  },
+  {
+   "claim": "US sales",
+   "verbatim": "The U.S. was Nvidia's biggest market during the quarter, with $72.9 billion in sales.",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+  },
+  {
+   "claim": "Huang $1 salary; four executives $15 million equity",
+   "verbatim": "after Huang was reinstated, he would take a $1 salary. The report also said that four senior executives, including CFO Colette Kress and general counsel Tim Teter, would each receive $15 million in equity awards.",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+  }
+ ]
+}

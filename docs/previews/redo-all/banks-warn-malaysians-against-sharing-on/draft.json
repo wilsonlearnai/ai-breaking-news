@@ -1,0 +1,197 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "MY",
+ "is_allegation": false,
+ "format": "carousel",
+ "arc": "blend",
+ "arc_reason": "Warning story needs the notice, the tools named, the risk and the official steps, not a single thread.",
+ "slide_plan_reason": "5 slides: hook, who is warned against, the three AI tools, the risk, the advised steps.",
+ "slides": [
+  {
+   "purpose": "hook",
+   "kicker": "发生什么事",
+   "layout": "photo",
+   "headline": "ABM 与 AIBIM 警告\n勿把银行资料给 [[AI]]",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "联合声明今日发布"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Lowyat.NET / The Star / NST / The Edge Malaysia",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "who is warned against",
+   "kicker": "点名对象",
+   "layout": "text",
+   "headline": "勿向 [[AI agents]]\n[[chatbots]] 提供资料",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "包括 browser extension",
+    "以及各类应用"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Lowyat.NET",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "AI tools named",
+   "kicker": "AI 工具",
+   "layout": "table",
+   "headline": "3 款 [[AI]] 工具\n可代用户操作",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [
+    {
+     "k": "ChatGPT agent",
+     "v": "点击按钮、填表"
+    },
+    {
+     "k": "Gemini in Chrome",
+     "v": "auto-browse 功能"
+    },
+    {
+     "k": "Claude in Chrome",
+     "v": "用现有 session 填表"
+    }
+   ],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Lowyat.NET",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "the risk",
+   "kicker": "风险",
+   "layout": "text",
+   "headline": "让 AI 登入账户\n可能被 [[未经授权]] 访问",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "也可能出现",
+    "未经授权的交易"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Lowyat.NET",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "advised steps",
+   "kicker": "银行建议",
+   "layout": "table",
+   "headline": "银行公会\n列出 [[3 项]] 做法",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [
+    {
+     "k": "登入",
+     "v": "仅用银行官方 app 或网站"
+    },
+    {
+     "k": "有可疑",
+     "v": "通过官方渠道联系银行"
+    },
+    {
+     "k": "疑被骗",
+     "v": "致电 NSRC 997"
+    }
+   ],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Lowyat.NET",
+   "hero": "",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "ABM 与 AIBIM 发表联合声明，提醒客户勿向 AI agents、chatbots、browser extensions 和应用提供银行资料。",
+  "两大公会指，让 AI agent 登入账户或代办交易，可能导致未经授权的访问和交易。",
+  "客户应只通过银行官方 app 或网站使用 online banking；疑被骗可致电 NSRC 997。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Malaysia",
+  "#马来西亚",
+  "#OnlineBanking",
+  "#AIAgent",
+  "#ABM"
+ ],
+ "facts": [
+  {
+   "claim": "ABM and AIBIM urge Malaysians to keep credentials secure from AI apps",
+   "verbatim": "are urging Malaysians to keep their online banking credentials secure, including from artificial intelligence (AI) applications",
+   "url": "https://www.lowyat.net/2026/411397/banks-credentials-ai-apps-warning/"
+  },
+  {
+   "claim": "Joint statement shared today",
+   "verbatim": "In a joint statement shared today, both associations stressed that customers should never share their online banking usernames",
+   "url": "https://www.lowyat.net/2026/411397/banks-credentials-ai-apps-warning/"
+  },
+  {
+   "claim": "Cautioning against giving credentials to AI agents, chatbots, extensions and applications",
+   "verbatim": "cautioning customers against providing banking credentials or other bank-related information to AI agents, chatbots, browser extensions and applications",
+   "url": "https://www.lowyat.net/2026/411397/banks-credentials-ai-apps-warning/"
+  },
+  {
+   "claim": "ChatGPT agent can click buttons and fill in forms",
+   "verbatim": "OpenAI’s ChatGPT agent and cloud browser can navigate websites, click buttons, fill in forms and perform tasks on supported websites",
+   "url": "https://www.lowyat.net/2026/411397/banks-credentials-ai-apps-warning/"
+  },
+  {
+   "claim": "Gemini auto-browse in Chrome",
+   "verbatim": "Google’s Gemini also offers an auto-browse feature in Chrome that can interact with websites, including services where users are already logged in",
+   "url": "https://www.lowyat.net/2026/411397/banks-credentials-ai-apps-warning/"
+  },
+  {
+   "claim": "Claude in Chrome uses existing browser session",
+   "verbatim": "Anthropic’s Claude in Chrome can read webpages, click links, type and fill in forms using an existing browser session",
+   "url": "https://www.lowyat.net/2026/411397/banks-credentials-ai-apps-warning/"
+  },
+  {
+   "claim": "Risk of unauthorised access and transactions",
+   "verbatim": "allowing an AI agent to log into online banking accounts or carry out transactions on a customer’s behalf could expose them to unauthorised access and transactions",
+   "url": "https://www.lowyat.net/2026/411397/banks-credentials-ai-apps-warning/"
+  },
+  {
+   "claim": "Use official apps or websites only",
+   "verbatim": "advise customers to access online banking services only through their respective banks’ official applications or websites",
+   "url": "https://www.lowyat.net/2026/411397/banks-credentials-ai-apps-warning/"
+  },
+  {
+   "claim": "Contact banks via official channels if suspicious",
+   "verbatim": "contact their banks immediately through official channels if they notice suspicious activity or suspect that their banking credentials have been compromised",
+   "url": "https://www.lowyat.net/2026/411397/banks-credentials-ai-apps-warning/"
+  },
+  {
+   "claim": "NSRC 997 hotline",
+   "verbatim": "Customers who suspect they have fallen victim to a scam can also contact the National Scam Response Centre (NSRC) through its 997 hotline",
+   "url": "https://www.lowyat.net/2026/411397/banks-credentials-ai-apps-warning/"
+  }
+ ]
+}

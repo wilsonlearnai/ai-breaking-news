@@ -1,0 +1,112 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "kicker": "发生什么事",
+   "headline": "Google 推出 [[minis]]\n有公司电邮的 AI 同事",
+   "layout": "text",
+   "source": "CNBC",
+   "body": [
+    "Gemini agent 全球推出"
+   ]
+  },
+  {
+   "kicker": "minis 是什么",
+   "headline": "minis 有自己的\n[[电邮]]和日历",
+   "rows": [
+    [
+     "电邮",
+     "公司电邮地址"
+    ],
+    [
+     "日历",
+     "自己的日历"
+    ],
+    [
+     "存储",
+     "Google Drive 账户"
+    ],
+    [
+     "软件",
+     "可用公司软件"
+    ]
+   ],
+   "layout": "table",
+   "source": "CNBC"
+  },
+  {
+   "kicker": "权限",
+   "headline": "「team mini 只能接触\n我们与团队共享的内容」",
+   "attr": "— Jamie de Guerre，Google Cloud AI 产品管理高级总监",
+   "layout": "quote",
+   "source": "CNBC"
+  },
+  {
+   "kicker": "支持的模型",
+   "headline": "除了 Gemini\n也支持 [[Claude]]",
+   "rows": [
+    [
+     "优化模型",
+     "Gemini 4 Neon"
+    ],
+    [
+     "Anthropic",
+     "Claude 可用"
+    ],
+    [
+     "OpenAI",
+     "下周 preview"
+    ],
+    [
+     "运作平台",
+     "Microsoft 365、Slack"
+    ]
+   ],
+   "layout": "table",
+   "source": "CNBC"
+  },
+  {
+   "kicker": "收费方式",
+   "headline": "个别 minis\n[[不算]]额外付费席位",
+   "rows": [
+    [
+     "收费",
+     "月费或按用量"
+    ],
+    [
+     "个别 minis",
+     "不算额外席位"
+    ],
+    [
+     "Cloud 营收",
+     "本季度预计贡献"
+    ],
+    [
+     "数据权限",
+     "由公司决定"
+    ]
+   ],
+   "layout": "table",
+   "source": "CNBC"
+  },
+  {
+   "kicker": "Pichai 怎么说",
+   "headline": "「Agents 将成为\n贯穿我们产品的统一层」",
+   "attr": "— Sundar Pichai，Alphabet CEO",
+   "layout": "quote",
+   "source": "CNBC",
+   "photo": "/tmp/dry/google-looks-to-close-ai-agent-gap-with/face_SundarPichai.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Sundar_Pichai_-_2023_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "crop": [
+    100,
+    50,
+    15
+   ]
+  }
+ ]
+}

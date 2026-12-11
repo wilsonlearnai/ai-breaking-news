@@ -1,0 +1,76 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "kicker": "发生什么事",
+   "headline": "Meta 将限制 Instinct\n[[12月14日]]起用 WhatsApp",
+   "layout": "text",
+   "source": "Engadget",
+   "body": [
+    "据创办人 Noah Shinn"
+   ]
+  },
+  {
+   "kicker": "Meta 说法",
+   "headline": "「通用型 AI 助手\n不得使用\nWhatsApp Business API」",
+   "attr": "— Meta 发言人",
+   "layout": "quote",
+   "source": "Engadget"
+  },
+  {
+   "kicker": "哪些地区",
+   "headline": "Instinct 在 [[3 个地区]]\n仍可用",
+   "cols": [
+    [
+     "仍可用",
+     [
+      "欧洲",
+      "巴西",
+      "土耳其"
+     ]
+    ],
+    [
+     "受限制",
+     [
+      "美国",
+      "大多数其他国家"
+     ]
+    ]
+   ],
+   "layout": "versus",
+   "source": "Engadget"
+  },
+  {
+   "kicker": "监管压力",
+   "headline": "英国反垄断机构\n[[宣布调查]] Meta",
+   "layout": "text",
+   "source": "Engadget",
+   "body": [
+    "调查是否违反竞争法",
+    "欧盟委员会今年稍早",
+    "已下令开放第三方 chatbot"
+   ]
+  },
+  {
+   "kicker": "Instinct 背景",
+   "headline": "Instinct 称有\n[[数百万]]活跃用户",
+   "layout": "text",
+   "source": "Engadget",
+   "body": [
+    "已推出首个 Android app",
+    "iOS 版为 early access"
+   ]
+  },
+  {
+   "kicker": "创办人回应",
+   "headline": "「可继续在其他渠道\n使用 Instinct，\n记忆与任务随你转移」",
+   "attr": "— Noah Shinn，Instinct 创办人",
+   "layout": "quote",
+   "source": "Engadget"
+  }
+ ]
+}

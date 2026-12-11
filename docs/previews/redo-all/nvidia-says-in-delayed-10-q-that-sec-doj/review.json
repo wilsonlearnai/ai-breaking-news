@@ -1,0 +1,42 @@
+{
+ "pass": false,
+ "summary": "The main blocker is that all Chinese characters render as tofu boxes, so the carousel is unreadable until the font is fixed. Slide 3 also has a large blank lower half and repeats '指控，未证实' in both the kicker and the body. Slide 4 has a cramped Friday row and some empty space at the bottom. The face photos on slides 1 and 2 match Huang, who is named on those slides.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "other",
+   "severity": "major",
+   "detail": "All Chinese text renders as empty tofu boxes (kicker, headline, body, source). Only the Latin text and numbers show. Readers would see no readable hook. This affects every slide.",
+   "fix": "Embed or load a CJK font (e.g. Noto Sans CJK SC) in the renderer and re-export all slides."
+  },
+  {
+   "slide": 3,
+   "kind": "blank_area",
+   "severity": "major",
+   "detail": "The text-only card has content only in the upper half. The lower ~45% is empty, so the slide looks unfinished.",
+   "fix": "Vertically centre the content, enlarge the type, or add a supporting element such as a big 'unproven' stamp."
+  },
+  {
+   "slide": 3,
+   "kind": "repeated_text",
+   "severity": "major",
+   "detail": "'指控，未证实' appears both as the kicker and as the second body line.",
+   "fix": "Remove one. Keep the kicker, and replace the body line with a new fact or drop it."
+  },
+  {
+   "slide": 4,
+   "kind": "text_cut",
+   "severity": "minor",
+   "detail": "The Friday row uses smaller text than the other rows and runs right up to the edge of the row. It looks crammed and may overflow.",
+   "fix": "Shorten the Friday event text so it fits at the same font size as the other rows."
+  },
+  {
+   "slide": 4,
+   "kind": "blank_area",
+   "severity": "minor",
+   "detail": "The bottom ~20% of the timeline slide is empty and the content sits high.",
+   "fix": "Re-balance the vertical spacing or increase the row spacing."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

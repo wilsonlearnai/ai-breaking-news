@@ -1,0 +1,542 @@
+[
+ {
+  "headline": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+  "outlets": [
+   "CNBC"
+  ],
+  "dir": "nvidia-says-in-delayed-10-q-that-sec-doj",
+  "result": "held",
+  "checker": "HOLD:\n- fewer than 2 outlets clearly match the story\n- allegation story with fewer than 2 readable outlets",
+  "review": {
+   "pass": false,
+   "major": 3,
+   "minor": 2,
+   "why": "slide 1 other: All Chinese text renders as empty tofu boxes (kicker, headline, body, source). Only the Latin text and numbers show. Readers would see no readable hook. This affects every slide.; slide 3 blank_area: The text-only card has content only in the upper half. The lower ~45% is empty, so th"
+  },
+  "rewrites": 1,
+  "slides": 6,
+  "format": "carousel",
+  "arc": "blend",
+  "arc_reason": "Filing story mixes a hook, scope table, allegation, timeline and numbers.",
+  "slide_plan_reason": "Six slides: hook, scope, allegation, delay timeline, sales and stock numbers, pay; each adds one new fact.",
+  "purposes": [
+   "hook",
+   "investigation scope",
+   "allegation on Megaspeed",
+   "delay timeline",
+   "key numbers",
+   "pay disclosures"
+  ]
+ },
+ {
+  "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
+  "outlets": [
+   "The Guardian",
+   "BBC",
+   "The Star",
+   "The Edge Malaysia",
+   "Reuters",
+   "NST"
+  ],
+  "dir": "time-magazine-names-anthropic-ceo-dario",
+  "result": "held",
+  "checker": "OK",
+  "review": {
+   "pass": false,
+   "major": 1,
+   "minor": 1,
+   "why": "slide 3 blank_area: Text-only quote card. The quote sits in the upper-middle and the bottom ~40% of the slide is empty, so it looks unfinished."
+  },
+  "rewrites": 1,
+  "slides": 5,
+  "format": "carousel",
+  "arc": "blend",
+  "arc_reason": "Story mixes a headline event, key numbers, two quotes and a sourced risk update, so no single arc fits.",
+  "slide_plan_reason": "Five slides: hook, valuation numbers, TIME's citation, Amodei's own words, and Anthropic's risk update, each a new fact.",
+  "purposes": [
+   "hook",
+   "key numbers",
+   "TIME citation",
+   "Amodei quote",
+   "risk update"
+  ]
+ },
+ {
+  "headline": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
+  "outlets": [
+   "VentureBeat",
+   "CNBC",
+   "The Star"
+  ],
+  "dir": "google-looks-to-close-ai-agent-gap-with",
+  "result": "held",
+  "checker": "OK",
+  "review": {
+   "pass": false,
+   "major": 1,
+   "minor": 2,
+   "why": "slide 1 other: On every slide the Chinese characters render as empty boxes (tofu). Only the Latin text and numbers are readable, so the carousel can't be read. The CJK font is missing or not embedded in the render."
+  },
+  "rewrites": 1,
+  "slides": 6,
+  "format": "carousel",
+  "arc": "blend",
+  "arc_reason": "产品发布先讲功能，再讲权限、模型、收费，最后以 Pichai 的话收尾。",
+  "slide_plan_reason": "6 张：发布、minis 功能、权限引述、模型支持、收费营收、Pichai 引述，每张一个新事实，结尾回到 agent 主线。",
+  "purposes": [
+   "hook",
+   "minis 功能",
+   "访问权限引述",
+   "模型支持",
+   "收费与营收",
+   "Pichai 引述"
+  ]
+ },
+ {
+  "headline": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+  "outlets": [
+   "Google AI blog",
+   "VentureBeat",
+   "Google DeepMind"
+  ],
+  "dir": "create-and-edit-images-in-search-with-na",
+  "result": "held",
+  "checker": "OK",
+  "review": {
+   "pass": false,
+   "major": 2,
+   "minor": 3,
+   "why": "slide 1 other: All Chinese text on every slide (kickers, headlines, table labels, source line) renders as empty boxes (tofu). Only the English and digits are readable.; slide 2 bad_photo: The picture is the same product promo card with the 'Nano Banana 3' wordmark that slide 1 uses. It is shrunk to "
+  },
+  "rewrites": 1,
+  "slides": 4,
+  "format": "carousel",
+  "arc": "blend",
+  "arc_reason": "Product launch: hook, features, availability, then watermark detail, no dispute or timeline.",
+  "slide_plan_reason": "Four slides: launch, new features, where to use it, and the watermark each carry a distinct fact set; slides 3 and 4 now use filled table cards.",
+  "purposes": [
+   "hook",
+   "new features",
+   "availability",
+   "watermark"
+  ]
+ },
+ {
+  "headline": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+  "outlets": [
+   "TechCrunch",
+   "Lowyat.NET",
+   "Engadget",
+   "CNBC",
+   "NYT"
+  ],
+  "dir": "nvidia-has-reduced-ceo-jensen-huang-s-sa",
+  "result": "held",
+  "checker": "HOLD:\n- slide 1: allegation story, face only allowed on a quote / response slide\n- slide 5: allegation story, face only allowed on a quote / response slide",
+  "review": {
+   "pass": false,
+   "major": 3,
+   "minor": 2,
+   "why": "slide 1 fact_check: Checker: slide 1: allegation story, face only allowed on a quote / response slide; slide 5 fact_check: Checker: slide 5: allegation story, face only allowed on a quote / response slide; slide 3 blank_area: Text-only card: the text sits in the middle and the lower ~40% and the top"
+  },
+  "rewrites": 1,
+  "slides": 5,
+  "format": "carousel",
+  "arc": "blend",
+  "arc_reason": "Number-led pay story, with one labelled allegation slide for the resignation background.",
+  "slide_plan_reason": "Five slides: hook, terms, resignation background (labelled allegation), forfeited awards, Kress payment; each adds one new fact.",
+  "purposes": [
+   "hook",
+   "terms of cut",
+   "resignation background",
+   "forfeited awards",
+   "Kress payment"
+  ]
+ },
+ {
+  "headline": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
+  "outlets": [
+   "The Guardian",
+   "Reuters"
+  ],
+  "dir": "uk-firm-nscale-halts-work-on-anthropic-d",
+  "result": "held",
+  "checker": "OK",
+  "review": {
+   "pass": false,
+   "major": 1,
+   "minor": 1,
+   "why": "slide 1 other: Every Chinese character on the sheet is drawn as an empty box (tofu). This covers the headline, kicker, body, source line and top label. The CJK font is missing in the render, so the cover and all other slides are unreadable."
+  },
+  "rewrites": 1,
+  "slides": 5,
+  "format": "carousel",
+  "arc": "blend",
+  "arc_reason": "Hook, company statement, financing timeline, Nvidia numbers, then the Microsoft contract.",
+  "slide_plan_reason": "5 slides, each with a new fact: hook, statement, financing timeline, Nvidia loan, Microsoft contract.",
+  "purposes": [
+   "hook",
+   "company statement",
+   "financing timeline",
+   "Nvidia financing",
+   "Microsoft contract"
+  ]
+ },
+ {
+  "headline": "US-blacklisted MSFusion has no approval to operate data centres, says Johari Ghani",
+  "outlets": [
+   "The Edge Malaysia",
+   "Reuters",
+   "NST",
+   "BusinessToday",
+   "Lowyat.NET"
+  ],
+  "dir": "us-blacklisted-msfusion-has-no-approval",
+  "result": "held",
+  "checker": "OK",
+  "review": {
+   "pass": false,
+   "major": 2,
+   "minor": 2,
+   "why": "slide 1 other: All Chinese text renders as empty boxes (missing CJK font). Headline, kicker, sub line, source and tag are unreadable. This affects every slide, but it matters most on the cover.; slide 1 weak_hook: The cover has a vague kicker and a headline built around the obscure name 'MSFusion', "
+  },
+  "rewrites": 1,
+  "slides": 6,
+  "format": "carousel",
+  "arc": "blend",
+  "arc_reason": "Hook, official quote, background, numbers, two-sided site facts and an open probe need different card types.",
+  "slide_plan_reason": "Six slides: hook, minister quote, US blacklist context, Johor land numbers, site status from two sides, Speedmatrix probe; each adds a new fact.",
+  "purposes": [
+   "hook",
+   "minister quote",
+   "US blacklist context",
+   "Johor land numbers",
+   "site status both sides",
+   "Speedmatrix probe"
+  ]
+ },
+ {
+  "headline": "How thirsty is ChatGPT? One query uses as much as 1ml water, and as much power as two minutes of TV, OpenAI says",
+  "outlets": [
+   "Malay Mail",
+   "OpenAI",
+   "Wired"
+  ],
+  "dir": "how-thirsty-is-chatgpt-one-query-uses-as",
+  "result": "held",
+  "checker": "OK",
+  "review": {
+   "pass": false,
+   "major": 1,
+   "minor": 1,
+   "why": "slide 1 other: Every Chinese character renders as an empty box (missing CJK font). Only the Latin letters and numbers are readable, so the headline, kicker, body text and source label can't be read. The same fault is on all 5 slides."
+  },
+  "rewrites": 1,
+  "slides": 5,
+  "format": "carousel",
+  "arc": "blend",
+  "arc_reason": "Number-led study with a median vs 90th percentile contrast, an expert quote and limits, so a mix of cards fits.",
+  "slide_plan_reason": "Five slides: hook, key numbers, median vs 90th percentile, expert quote, what changed and what is still missing; all text-based cards to avoid screenshot or logo photos.",
+  "purposes": [
+   "hook",
+   "key numbers",
+   "median vs 90th percentile",
+   "expert quote",
+   "changes and limits"
+  ]
+ },
+ {
+  "headline": "AI attacks targeted at least 17 US states’ unemployment systems",
+  "outlets": [
+   "The Guardian",
+   "Engadget",
+   "Reuters"
+  ],
+  "dir": "ai-attacks-targeted-at-least-17-us-state",
+  "result": "held",
+  "checker": "OK",
+  "review": {
+   "pass": false,
+   "major": 1,
+   "minor": 1,
+   "why": "slide 1 other: All Chinese text on every slide (headlines, body, kickers, quote, source labels) renders as empty boxes (tofu). The CJK font is missing or not embedded in the render, so the carousel is unreadable. Latin text and numbers (17, AI, DoorDash, Wes Moore) display fine."
+  },
+  "rewrites": 1,
+  "slides": 5,
+  "format": "carousel",
+  "arc": "blend",
+  "arc_reason": "Number-led hook, then details, an official quote and a confirmed vs unknown card.",
+  "slide_plan_reason": "5 slides: hook, offline states, what officials saw, official quote, confirmed vs unknown; each adds a new fact.",
+  "purposes": [
+   "hook",
+   "offline states",
+   "what officials saw",
+   "official quote",
+   "confirmed vs unknown"
+  ]
+ },
+ {
+  "headline": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
+  "outlets": [
+   "NYT",
+   "TechCrunch"
+  ],
+  "dir": "nvidia-s-stock-erases-gains-since-jensen",
+  "result": "held",
+  "checker": "OK",
+  "review": {
+   "pass": false,
+   "major": 3,
+   "minor": 1,
+   "why": "slide 1 other: On every slide, all Chinese characters render as empty boxes (tofu). Only the English words and numbers are readable, including the headline, kicker, body, and source labels. The carousel can't be read as rendered. The slide 1 hook is unreadable.; slide 3 blank_area: The text-only car"
+  },
+  "rewrites": 1,
+  "slides": 5,
+  "format": "carousel",
+  "arc": "blend",
+  "arc_reason": "Starts with the number, then a table, then separate new risks and pressures, so no single arc fits.",
+  "slide_plan_reason": "Five slides: hook, key numbers, filing risks, Nscale pause, Congress scrutiny; each adds one new fact. The reported problem is a font rendering fault, so the copy is kept and only simplified (plain punctuation).",
+  "purposes": [
+   "hook",
+   "key numbers",
+   "filing risks",
+   "partner pause",
+   "Congress scrutiny"
+  ]
+ },
+ {
+  "headline": "Banks Warn Malaysians Against Sharing Online Banking Credentials With AI Apps",
+  "outlets": [
+   "Lowyat.NET",
+   "The Star",
+   "NST",
+   "The Edge Malaysia"
+  ],
+  "dir": "banks-warn-malaysians-against-sharing-on",
+  "result": "held",
+  "checker": "OK",
+  "review": {
+   "pass": false,
+   "major": 5,
+   "minor": 2,
+   "why": "slide 1 other: All Chinese characters render as empty tofu boxes (headline, kicker, body, source, top-right tag). Only Latin text and numbers are readable. The hook is unreadable.; slide 2 other: Chinese text shows as tofu boxes. Only 'AI agents', 'chatbots' and 'browser extension' are legible.; sli"
+  },
+  "rewrites": 1,
+  "slides": 5,
+  "format": "carousel",
+  "arc": "blend",
+  "arc_reason": "Warning story needs the notice, the tools named, the risk and the official steps, not a single thread.",
+  "slide_plan_reason": "5 slides: hook, who is warned against, the three AI tools, the risk, the advised steps.",
+  "purposes": [
+   "hook",
+   "who is warned against",
+   "AI tools named",
+   "the risk",
+   "advised steps"
+  ]
+ },
+ {
+  "headline": "Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says",
+  "outlets": [
+   "Engadget"
+  ],
+  "dir": "meta-is-banning-a-muse-rival-from-whatsa",
+  "result": "held",
+  "checker": "HOLD:\n- fewer than 2 outlets clearly match the story",
+  "review": {
+   "pass": false,
+   "major": 6,
+   "minor": 0,
+   "why": "slide 1 other: All Chinese text renders as empty tofu boxes (missing CJK font). The headline, kicker, body and source line are unreadable, so the hook does not work. The same fault is on every slide.; slide 3 other: The headline, column titles and country names (欧洲, 巴西, 土耳其, 美国) show as boxes, so th"
+  },
+  "rewrites": 1,
+  "slides": 6,
+  "format": "carousel",
+  "arc": "blend",
+  "arc_reason": "Story mixes a dated action, a company statement, regulator scrutiny and the startup's response.",
+  "slide_plan_reason": "6 slides: hook, Meta's rule, countries, regulator scrutiny, Instinct's user base, founder's closing quote; each adds a new fact.",
+  "purposes": [
+   "hook",
+   "Meta statement",
+   "which countries",
+   "regulator scrutiny",
+   "Instinct user base",
+   "founder quote closing"
+  ]
+ },
+ {
+  "headline": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+  "outlets": [
+   "CNBC"
+  ],
+  "dir": "former-supermicro-sales-director-sues-al",
+  "result": "held",
+  "checker": "HOLD:\n- fewer than 2 outlets clearly match the story\n- allegation story with fewer than 2 readable outlets",
+  "review": {
+   "pass": false,
+   "major": 2,
+   "minor": 2,
+   "why": "slide 1 wrong_face: The cover photo is a close-up of an older man with glasses, shouting. The story is about Brown, the former sales director, and nothing shows this is him. It looks like a stock or press photo of someone else. A blurred red logo is also visible behind his head.; slide 1 text_cut: O"
+  },
+  "rewrites": 1,
+  "slides": 5,
+  "format": "carousel",
+  "arc": "clash",
+  "arc_reason": "这是一宗诉讼，先有指控，再有被告回应，最后交代未决事项。",
+  "slide_plan_reason": "5 张：钩子、指控内容、时间线、双方说法、尚未定论，各有独立目的。",
+  "purposes": [
+   "hook",
+   "what he alleges",
+   "timeline",
+   "both sides",
+   "still unresolved"
+  ]
+ },
+ {
+  "headline": "Nvidia's Huang rolls out new safeguards after concerns over chips diverted to China",
+  "outlets": [
+   "NST",
+   "Engadget",
+   "BBC"
+  ],
+  "dir": "nvidia-s-huang-rolls-out-new-safeguards",
+  "result": "held",
+  "checker": "OK",
+  "review": {
+   "pass": false,
+   "major": 2,
+   "minor": 2,
+   "why": "slide 0 other: In the sheet, nearly all Chinese text shows as empty boxes (tofu): headlines, kickers, table values, quotes and source lines. The render font has no CJK glyphs, so the slides are unreadable. This affects every slide, including the cover hook.; slide 4 blank_area: Text-only card. The t"
+  },
+  "rewrites": 1,
+  "slides": 6,
+  "format": "carousel",
+  "arc": "blend",
+  "arc_reason": "Story moves from plan to mechanism to quote, then the allegation context, lawmaker reaction and next steps.",
+  "slide_plan_reason": "6 slides: hook, new framework, Huang quote, Megaspeed/Malaysia context, lawmaker reaction, next steps; each adds one new fact.",
+  "purposes": [
+   "hook",
+   "new framework details",
+   "Huang quote",
+   "Megaspeed and Malaysia context",
+   "lawmaker reaction",
+   "what happens next"
+  ]
+ },
+ {
+  "headline": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+  "outlets": [
+   "Wired",
+   "BBC"
+  ],
+  "dir": "nvidia-cuts-jensen-huang-s-pay-to-1-and",
+  "result": "held",
+  "checker": "OK",
+  "review": {
+   "pass": false,
+   "major": 1,
+   "minor": 1,
+   "why": "slide 1 other: On every slide, all Chinese text renders as empty boxes (missing CJK font), so headlines, body text, kickers and table values are unreadable. Only the Latin text and numbers show. I could not check the Chinese wording or whether the hook works."
+  },
+  "rewrites": 1,
+  "slides": 5,
+  "format": "carousel",
+  "arc": "blend",
+  "arc_reason": "Story mixes a pay-cut number, a company warning, probes and disputed allegations, so no single arc fits.",
+  "slide_plan_reason": "5 slides: hook, warning quote, probes, allegations vs denial, what's next; each adds a new fact.",
+  "purposes": [
+   "hook",
+   "company warning",
+   "probes",
+   "allegations vs denial",
+   "what's next"
+  ]
+ },
+ {
+  "headline": "Spotify cuts hundreds of jobs as it reshapes operations amid AI push",
+  "outlets": [
+   "The Guardian",
+   "The Star"
+  ],
+  "dir": "spotify-cuts-hundreds-of-jobs-as-it-resh",
+  "result": "held",
+  "checker": "OK",
+  "review": {
+   "pass": false,
+   "major": 2,
+   "minor": 0,
+   "why": "slide 6 repeated_text: same line as slide 2: — Alex Norström 与 Gustav Söderström，co-CEO; slide 1 other: All Chinese text renders as empty boxes (missing CJK font) on every slide, so the carousel is unreadable. This includes the cover headline, kickers, body text and table values. Only Latin text and"
+  },
+  "rewrites": 1,
+  "slides": 6,
+  "format": "carousel",
+  "arc": "blend",
+  "arc_reason": "Layoff story mixes numbers, restructuring details and co-CEO quotes, ending on their stated reason.",
+  "slide_plan_reason": "6 slides: hook, industry quote, 2027 roles, office changes, October forecast, closing co-CEO quote; each adds one new fact.",
+  "purposes": [
+   "hook",
+   "industry quote",
+   "2027 roles",
+   "office changes",
+   "October forecast",
+   "closing quote"
+  ]
+ },
+ {
+  "headline": "Microsoft president says AI models converse using \"language\" humans don't understand",
+  "outlets": [
+   "Ars Technica",
+   "Wired"
+  ],
+  "dir": "microsoft-president-says-ai-models-conve",
+  "result": "held",
+  "checker": "OK",
+  "review": {
+   "pass": false,
+   "major": 6,
+   "minor": 0,
+   "why": "slide 1 other: All Chinese text renders as empty boxes (tofu), so the headline, kicker, body and source line are unreadable. Only the Latin text and numbers show. The font used for rendering has no CJK glyphs. Slide 1 is the cover, so the hook is lost.; slide 2 other: The quote and the Chinese part "
+  },
+  "rewrites": 1,
+  "slides": 6,
+  "format": "carousel",
+  "arc": "blend",
+  "arc_reason": "Story mixes a warning, examples, proposals and an outside view, so no single arc fits.",
+  "slide_plan_reason": "6 slides: hook, Smith quote, HuggingFace example, research numbers, Smith's proposals, and a researcher's view each add a new fact.",
+  "purposes": [
+   "hook",
+   "official quote",
+   "example: HuggingFace",
+   "research numbers",
+   "Smith's proposals",
+   "researcher view"
+  ]
+ },
+ {
+  "headline": "Kodak is bringing back microfilm, pitching it as a defense against cyberattacks",
+  "outlets": [
+   "Engadget",
+   "Lowyat.NET"
+  ],
+  "dir": "kodak-is-bringing-back-microfilm-pitchin",
+  "result": "held",
+  "checker": "OK",
+  "review": {
+   "pass": false,
+   "major": 3,
+   "minor": 2,
+   "why": "slide 1 other: All Chinese characters render as empty boxes (tofu) because the font is missing. Kicker, headline, body, tag and source are unreadable. The same happens on slides 2 and 3.; slide 1 blank_area: The bottom third of the cover is empty dark space. The slide looks unfinished, and there is "
+  },
+  "rewrites": 1,
+  "slides": 3,
+  "format": "carousel",
+  "arc": "blend",
+  "arc_reason": "Product announcement with a key number, a product list and availability details, so no teaser chain is needed.",
+  "slide_plan_reason": "Three slides: the announcement, the product range, and the market background and availability, each with its own new facts.",
+  "purposes": [
+   "hook",
+   "product range",
+   "market background and availability"
+  ]
+ }
+]

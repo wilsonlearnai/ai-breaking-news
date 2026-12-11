@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The sheet cannot be signed off. All Chinese glyphs render as tofu boxes, so no text can be read or checked. Slide 4's face is a plausible Jensen Huang photo, and the cards have no obvious overflow, but the denial column on slide 4 is too small. Fix the font and re-review.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "other",
+   "severity": "major",
+   "detail": "On every slide, all Chinese text renders as empty boxes (missing CJK font), so headlines, body text, kickers and table values are unreadable. Only the Latin text and numbers show. I could not check the Chinese wording or whether the hook works.",
+   "fix": "Embed or install a Chinese font (e.g. Noto Sans CJK SC) in the renderer, re-render all slides, and re-check the layout."
+  },
+  {
+   "slide": 4,
+   "kind": "text_cut",
+   "severity": "minor",
+   "detail": "The 否认 column text is much smaller than the 指控 column text and looks cramped next to it.",
+   "fix": "Use the same font size in both columns, or shorten the denial line so it fits at the normal size."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

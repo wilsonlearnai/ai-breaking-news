@@ -1,0 +1,229 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "carousel",
+ "arc": "blend",
+ "arc_reason": "产品发布先讲功能，再讲权限、模型、收费，最后以 Pichai 的话收尾。",
+ "slide_plan_reason": "6 张：发布、minis 功能、权限引述、模型支持、收费营收、Pichai 引述，每张一个新事实，结尾回到 agent 主线。",
+ "slides": [
+  {
+   "purpose": "hook",
+   "kicker": "发生什么事",
+   "layout": "photo",
+   "headline": "Google 推出 [[minis]]\n有公司电邮的 AI 同事",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "Gemini agent 全球推出"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Sundar_Pichai",
+   "source": "CNBC",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "minis 功能",
+   "kicker": "minis 是什么",
+   "layout": "table",
+   "headline": "minis 有自己的\n[[电邮]]和日历",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [
+    {
+     "k": "电邮",
+     "v": "公司电邮地址"
+    },
+    {
+     "k": "日历",
+     "v": "自己的日历"
+    },
+    {
+     "k": "存储",
+     "v": "Google Drive 账户"
+    },
+    {
+     "k": "软件",
+     "v": "可用公司软件"
+    }
+   ],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "访问权限引述",
+   "kicker": "权限",
+   "layout": "quote",
+   "headline": "「team mini 只能接触\n我们与团队共享的内容」",
+   "size": 100,
+   "attr": "— Jamie de Guerre，Google Cloud AI 产品管理高级总监",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "模型支持",
+   "kicker": "支持的模型",
+   "layout": "table",
+   "headline": "除了 Gemini\n也支持 [[Claude]]",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [
+    {
+     "k": "优化模型",
+     "v": "Gemini 4 Neon"
+    },
+    {
+     "k": "Anthropic",
+     "v": "Claude 可用"
+    },
+    {
+     "k": "OpenAI",
+     "v": "下周 preview"
+    },
+    {
+     "k": "运作平台",
+     "v": "Microsoft 365、Slack"
+    }
+   ],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "收费与营收",
+   "kicker": "收费方式",
+   "layout": "table",
+   "headline": "个别 minis\n[[不算]]额外付费席位",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [
+    {
+     "k": "收费",
+     "v": "月费或按用量"
+    },
+    {
+     "k": "个别 minis",
+     "v": "不算额外席位"
+    },
+    {
+     "k": "Cloud 营收",
+     "v": "本季度预计贡献"
+    },
+    {
+     "k": "数据权限",
+     "v": "由公司决定"
+    }
+   ],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "Pichai 引述",
+   "kicker": "Pichai 怎么说",
+   "layout": "quote",
+   "headline": "「Agents 将成为\n贯穿我们产品的统一层」",
+   "size": 100,
+   "attr": "— Sundar Pichai，Alphabet CEO",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Sundar_Pichai",
+   "source": "CNBC",
+   "hero": "",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "Google 全球推出 Gemini agent，并推出 minis 虚拟同事。",
+  "minis 有自己的公司电邮、日历和 Google Drive 账户。",
+  "除 Gemini 4 Neon 外也可用 Claude，OpenAI 模型下周 preview。",
+  "据 CNBC 报道。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Google",
+  "#Gemini",
+  "#AIagent",
+  "#Alphabet",
+  "#GoogleCloud"
+ ],
+ "facts": [
+  {
+   "claim": "全球推出 Gemini agent 与 minis，有公司电邮、日历",
+   "verbatim": "Google on Wednesday began a global rollout of its Gemini agent and introduced virtual co-workers with their own corporate email addresses, calendars and access to company software.",
+   "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+  },
+  {
+   "claim": "Google Drive 账户；公司决定可访问信息",
+   "verbatim": "Google's team agents get their own corporate email addresses, calendars and Google Drive accounts, with companies determining what information they can access.",
+   "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+  },
+  {
+   "claim": "de Guerre 引述",
+   "verbatim": "\"The team mini only has access to what we share with it as a team, just like we would share with maybe a new employee,\" de Guerre said.",
+   "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+  },
+  {
+   "claim": "de Guerre 职称",
+   "verbatim": "Jamie de Guerre, senior director of product management for Google Cloud AI, told CNBC in an interview ahead of the launch.",
+   "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+  },
+  {
+   "claim": "模型支持",
+   "verbatim": "The agent is optimized for Gemini 4 Neon, one of Google's latest high-performance AI models, but businesses can also use Anthropic's Claude, with OpenAI models entering preview next week.",
+   "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+  },
+  {
+   "claim": "运作平台",
+   "verbatim": "The \"minis\" agents work across Microsoft 365 and Slack, and Google will support AI models from OpenAI and Anthropic alongside its own Gemini models.",
+   "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+  },
+  {
+   "claim": "收费方式",
+   "verbatim": "Businesses can pay for the technology through monthly subscriptions or based on usage. De Guerre said individual minis won't count as additional paid seats.",
+   "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+  },
+  {
+   "claim": "Cloud 营收贡献",
+   "verbatim": "Google expects the new version to contribute to Cloud revenue in the current quarter",
+   "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+  },
+  {
+   "claim": "Pichai 引述",
+   "verbatim": "\"Agents will operate as a unifying layer across our products,\" Pichai told investors in late October.",
+   "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+  }
+ ]
+}

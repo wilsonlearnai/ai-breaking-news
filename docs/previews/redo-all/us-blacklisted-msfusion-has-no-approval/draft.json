@@ -1,0 +1,223 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "MY",
+ "is_allegation": true,
+ "format": "carousel",
+ "arc": "blend",
+ "arc_reason": "Hook, official quote, background, numbers, two-sided site facts and an open probe need different card types.",
+ "slide_plan_reason": "Six slides: hook, minister quote, US blacklist context, Johor land numbers, site status from two sides, Speedmatrix probe; each adds a new fact.",
+ "slides": [
+  {
+   "purpose": "hook",
+   "kicker": "发生什么事",
+   "layout": "text",
+   "headline": "MSFusion 无批准\n运营 [[data centres]]",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "Megaspeed 关联公司"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / Lowyat.NET",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "minister quote",
+   "kicker": "部长说",
+   "layout": "quote",
+   "headline": "「就 MITI 而言\nMSFusion 没有批准\n运营 data centres」",
+   "size": 100,
+   "attr": "— Johari Abdul Ghani，贸易部长",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Johari_Abdul_Ghani",
+   "source": "Reuters / Lowyat.NET",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "US blacklist context",
+   "kicker": "背景",
+   "layout": "text",
+   "headline": "美国上月将 [[2 家]]\n大马公司列入黑名单",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "与 Megaspeed 有关联",
+    "涉转运 NVIDIA chip",
+    "指控，未证实"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Lowyat.NET",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "Johor land numbers",
+   "kicker": "柔佛地段",
+   "layout": "table",
+   "headline": "Johor 地段 [[52 acres]]",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [
+    {
+     "k": "购入时间",
+     "v": "August 2025"
+    },
+    {
+     "k": "土地价格",
+     "v": "RM263.2M"
+    },
+    {
+     "k": "规划电力",
+     "v": "300 MW"
+    },
+    {
+     "k": "用水分配",
+     "v": "约 1.06M 公升/日"
+    }
+   ],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / The Star / W.Media",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "site status both sides",
+   "kicker": "现场情况",
+   "layout": "versus",
+   "headline": "工地有结构\n但没有施工",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [
+    {
+     "title": "Reuters 实地",
+     "items": [
+      "有部分完工结构",
+      "当时没有施工活动"
+     ]
+    },
+    {
+     "title": "Johor 官员",
+     "items": [
+      "Lee Ting Han 表示",
+      "当局未下令停工"
+     ]
+    }
+   ],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / Lowyat.NET",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "Speedmatrix probe",
+   "kicker": "调查中",
+   "layout": "text",
+   "headline": "另一家 [[Speedmatrix]]\nMITI 仍在调查",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "查 AI chip 是否转运",
+    "若有，是否合法"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Lowyat.NET",
+   "hero": "",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "贸易部长 Johari Abdul Ghani 据 Reuters 称，MSFusion 无批准运营 data centres。",
+  "MSFusion 与 Speedmatrix 上月被美国列入贸易黑名单。",
+  "MSFusion 在 Johor 购入 52 acres 土地，规划电力 300 MW。",
+  "MITI 仍在调查 Speedmatrix 带入的 AI chip。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#MSFusion",
+  "#Megaspeed",
+  "#NVIDIA",
+  "#DataCentre",
+  "#Johor",
+  "#Malaysia"
+ ],
+ "facts": [
+  {
+   "claim": "Johari: MSFusion has no approval to operate data centres",
+   "verbatim": "as far as [MITI] is concerned, MSFusion has no approval to operate data centres",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  },
+  {
+   "claim": "Johari is trade minister",
+   "verbatim": "Reuters cites trade minister Johari Abdul Ghani as saying in a text message",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  },
+  {
+   "claim": "US blacklisted two Malaysian Megaspeed-linked companies over chip diversion concerns",
+   "verbatim": "the US government added two Malaysian companies linked to Megaspeed to its trade blacklist over concerns that they were involved in diverting NVIDIA AI chips to restricted markets",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  },
+  {
+   "claim": "52 acres bought August 2025, 300 MW planned",
+   "verbatim": "began developing a major data centre campus in Johor after buying 52 acres of land in August 2025, with a planned power allocation of 300 MW",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  },
+  {
+   "claim": "Land price RM263.2 million",
+   "verbatim": "was bought from one Crescendo Development for RM263.2 million",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  },
+  {
+   "claim": "Water allocation about 1.06 million litres a day",
+   "verbatim": "the land has already obtained both power and water allocation, the latter being about 1.06 million litres a day",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  },
+  {
+   "claim": "Reuters saw partially completed structures but no construction",
+   "verbatim": "there were partially completed structures at the site during a visit by the outlet earlier in the week, though there was no construction activity at the time of the visit",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  },
+  {
+   "claim": "Lee Ting Han is deputy chair of Johor committee",
+   "verbatim": "Lee Ting Han, the deputy chair of Johor’s data centre development coordination committee, as saying",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  },
+  {
+   "claim": "Authorities have not ordered stop",
+   "verbatim": "local authorities have not ordered construction at the site to stop",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  },
+  {
+   "claim": "MITI still investigating Speedmatrix chips",
+   "verbatim": "MITI said that it is still investigating whether any AI chips that the company brought into the country got diverted elsewhere, and if so, whether they complied with the law",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  }
+ ]
+}

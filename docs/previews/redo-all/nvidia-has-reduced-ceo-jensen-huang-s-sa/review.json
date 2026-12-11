@@ -1,0 +1,42 @@
+{
+ "pass": false,
+ "summary": "In the sheet I was given, every Chinese character renders as a tofu box (□). If the final export looks the same, it is a blocking font problem. I could not read the Chinese text, so I did not judge it. Confirm the CJK font is embedded in the real render. The faces fit their slides: Jensen Huang on slides 1, 2 and 4, and Colette Kress on slide 5. Slide 3 has a large blank area. Slides 2 and 4 each repeat a number in both the headline and the table. The two automatic fact_check flags are not repeated here.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: slide 1: allegation story, face only allowed on a quote / response slide",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 5,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: slide 5: allegation story, face only allowed on a quote / response slide",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 3,
+   "kind": "blank_area",
+   "severity": "major",
+   "detail": "Text-only card: the text sits in the middle and the lower ~40% and the top are empty, so the slide looks unfinished.",
+   "fix": "Enlarge the text or centre it vertically, or add a key-fact block so the card is filled."
+  },
+  {
+   "slide": 2,
+   "kind": "repeated_text",
+   "severity": "minor",
+   "detail": "The headline says it drops to US$1, and the first table row repeats 新年薪 US$1.",
+   "fix": "Remove the 新年薪 row or give it a different fact."
+  },
+  {
+   "slide": 4,
+   "kind": "repeated_text",
+   "severity": "minor",
+   "detail": "The headline says about US$189M, and the first table row repeats 放弃金额 约 US$189M.",
+   "fix": "Drop the repeated row and keep the content and time rows."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

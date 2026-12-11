@@ -1,0 +1,231 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "carousel",
+ "arc": "blend",
+ "arc_reason": "Number-led study with a median vs 90th percentile contrast, an expert quote and limits, so a mix of cards fits.",
+ "slide_plan_reason": "Five slides: hook, key numbers, median vs 90th percentile, expert quote, what changed and what is still missing; all text-based cards to avoid screenshot or logo photos.",
+ "slides": [
+  {
+   "purpose": "hook",
+   "kicker": "发生什么事",
+   "layout": "text",
+   "headline": "OpenAI 公布 ChatGPT\n每次平均耗电 [[2.9Wh]]",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "相当于 2 分钟多的电视"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "OpenAI / Malay Mail",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "key numbers",
+   "kicker": "关键数字",
+   "layout": "table",
+   "headline": "每次 query\n[[平均]]用量",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [
+    {
+     "k": "耗电",
+     "v": "2.9Wh"
+    },
+    {
+     "k": "数据中心用水",
+     "v": "0.97ml"
+    },
+    {
+     "k": "发电用水（仅美国）",
+     "v": "11ml"
+    },
+    {
+     "k": "碳排放",
+     "v": "1.5g CO₂e"
+    }
+   ],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "OpenAI",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "median vs 90th percentile",
+   "kicker": "中位数 vs P90",
+   "layout": "versus",
+   "headline": "少数大型 query\n拉高[[平均值]]",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [
+    {
+     "title": "中位数",
+     "items": [
+      "耗电 0.33Wh",
+      "用水 0.002ml"
+     ]
+    },
+    {
+     "title": "第 90 百分位",
+     "items": [
+      "耗电 2.7Wh",
+      "用水 1.0ml"
+     ]
+    }
+   ],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "OpenAI / Wired",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "expert quote",
+   "kicker": "专家怎么说",
+   "layout": "quote",
+   "headline": "「迄今 AI 模型开发商\n中最全面的披露」",
+   "size": 112,
+   "attr": "— Sasha Luccioni，Sustainable AI Group 联合创办人",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Malay Mail / AFP",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "changes and limits",
+   "kicker": "变化与局限",
+   "layout": "versus",
+   "headline": "耗电降 [[27%]]\n但整体数据未公布",
+   "size": 96,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [
+    {
+     "title": "3 月至 7 月",
+     "items": [
+      "平均耗电降 27%",
+      "数据中心用水降 49%"
+     ]
+    },
+    {
+     "title": "局限",
+     "items": [
+      "样本略超 1/4",
+      "未公布整体用水"
+     ]
+    }
+   ],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "OpenAI / Wired",
+   "hero": "",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "OpenAI 公布首份 ChatGPT 能源与用水详细研究。",
+  "平均每次 query 耗电 2.9Wh，数据中心用水 0.97ml，发电用水 11ml（仅美国）。",
+  "OpenAI 称 3 月至 7 月平均耗电降 27%，数据中心用水降 49%。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#OpenAI",
+  "#ChatGPT",
+  "#DataCentre",
+  "#Sustainability"
+ ],
+ "facts": [
+  {
+   "claim": "Average electricity per query 2.9Wh, little over two minutes TV",
+   "verbatim": "Average: 2.9 watt-hours, a little over two minutes of TV.",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+  },
+  {
+   "claim": "Average data centre water 0.97ml",
+   "verbatim": "Average: 0.97 milliliters, about a fifth of a teaspoon.",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+  },
+  {
+   "claim": "Average grid water 11ml",
+   "verbatim": "Average: 11 milliliters, a little over two teaspoons.",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+  },
+  {
+   "claim": "Grid water US-only",
+   "verbatim": "Grid water and emissions are U.S.-only.",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+  },
+  {
+   "claim": "Average carbon 1.5g",
+   "verbatim": "Average: 1.5 grams, about 20 feet of driving.",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+  },
+  {
+   "claim": "Median electricity 0.33Wh",
+   "verbatim": "Median: 0.33 watt-hours, about as much as a TV uses in 15 seconds.",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+  },
+  {
+   "claim": "Median water 0.002ml",
+   "verbatim": "Median: 0.002 milliliters, a drop about the size of a sesame seed.",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+  },
+  {
+   "claim": "90th percentile electricity 2.7Wh",
+   "verbatim": "90th percentile: 2.7 watt-hours, about two minutes of TV.",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+  },
+  {
+   "claim": "90th percentile water 1.0ml",
+   "verbatim": "90th percentile: 1.0 milliliter, also about a fifth of a teaspoon.",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+  },
+  {
+   "claim": "Efficiency drop March to July",
+   "verbatim": "From March to July, average electricity per query fell 27% and average water at the data center fell 49%",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+  },
+  {
+   "claim": "Sample covers about a quarter of capacity",
+   "verbatim": "Our data covers just over a quarter of our inference capacity.",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+  },
+  {
+   "claim": "Overall water and carbon not released",
+   "verbatim": "The company has not to date released any figures about its overall water use or carbon emissions",
+   "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/"
+  },
+  {
+   "claim": "Luccioni quote",
+   "verbatim": "the most comprehensive disclosure of any AI model developer to date.",
+   "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/10/how-thirsty-is-chatgpt-one-query-uses-as-much-as-1ml-water-and-as-much-power-as-two-minutes-of-tv-openai-says/246673"
+  },
+  {
+   "claim": "Luccioni role",
+   "verbatim": "Sasha Luccioni, co-founder of the research firm Sustainable AI Group",
+   "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/10/how-thirsty-is-chatgpt-one-query-uses-as-much-as-1ml-water-and-as-much-power-as-two-minutes-of-tv-openai-says/246673"
+  }
+ ]
+}

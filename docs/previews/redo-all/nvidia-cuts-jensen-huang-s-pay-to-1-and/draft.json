@@ -1,0 +1,200 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": true,
+ "format": "carousel",
+ "arc": "blend",
+ "arc_reason": "Story mixes a pay-cut number, a company warning, probes and disputed allegations, so no single arc fits.",
+ "slide_plan_reason": "5 slides: hook, warning quote, probes, allegations vs denial, what's next; each adds a new fact.",
+ "slides": [
+  {
+   "purpose": "hook",
+   "kicker": "发生什么事",
+   "layout": "photo",
+   "headline": "Nvidia 将 Huang\n底薪降至 [[US$1]]",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "至 2028 年 1 月无现金奖励"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Wired / BBC",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "company warning",
+   "kicker": "公司警告",
+   "layout": "quote",
+   "headline": "「出口管制合规事项\n的潜在罚款与处罚\n有合理可能，且可能重大」",
+   "size": 88,
+   "attr": "— Nvidia，向 SEC 提交的文件",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Wired",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "probes",
+   "kicker": "多方调查",
+   "layout": "table",
+   "headline": "Nvidia 被 [[多方]] 调查",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [
+    {
+     "k": "调查方",
+     "v": "SEC、司法部、商务部"
+    },
+    {
+     "k": "地方",
+     "v": "多个州当局"
+    },
+    {
+     "k": "传票",
+     "v": "2025 年 12 月 大陪审团"
+    },
+    {
+     "k": "涉及",
+     "v": "Megaspeed"
+    }
+   ],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Wired",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "allegations vs denial",
+   "kicker": "指控与否认",
+   "layout": "versus",
+   "headline": "Megaspeed [[指控]] 未证实",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [
+    {
+     "title": "指控，未证实",
+     "items": [
+      "Megaspeed 被指转运 chip 到中国",
+      "Alice Huang 被指为中国情报人员"
+     ]
+    },
+    {
+     "title": "否认",
+     "items": [
+      "Huang 称不认为 Megaspeed 曾转运 chip 到中国实体"
+     ]
+    }
+   ],
+   "events": [],
+   "teaser": "",
+   "face": "Jensen_Huang",
+   "source": "Wired / BBC",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "what's next",
+   "kicker": "下一步",
+   "layout": "text",
+   "headline": "[[8 起]]股东诉讼\n刚开始",
+   "size": 112,
+   "attr": "",
+   "body": [
+    "Huang 将出席闭门听证会",
+    "众议院情报委员会"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Wired",
+   "hero": "",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "Nvidia 将 CEO Jensen Huang 底薪降至 US$1，至 2028 年 1 月无现金奖励。",
+  "Nvidia 向 SEC 提交的文件称，出口管制相关罚款“有合理可能”。",
+  "Megaspeed 被指转运 chip 到中国（指控，未证实）；Huang 称不认为有此事（否认）。",
+  "Huang 将出席众议院情报委员会闭门听证会。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Nvidia",
+  "#JensenHuang",
+  "#Megaspeed",
+  "#ExportControls",
+  "#Chip"
+ ],
+ "facts": [
+  {
+   "claim": "Base salary cut to $1",
+   "verbatim": "reduced Huang’s annual base salary to $1 from $2 million",
+   "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/"
+  },
+  {
+   "claim": "No cash incentive through January 2028",
+   "verbatim": "he won’t participate in any cash incentive plans through January 2028",
+   "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/"
+  },
+  {
+   "claim": "Nvidia fines warning quote",
+   "verbatim": "We believe potential fines and penalties related to this export control compliance matter are reasonably possible and could be material,",
+   "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/"
+  },
+  {
+   "claim": "Investigating bodies",
+   "verbatim": "it is being investigated by the SEC, the Justice and Commerce Departments, and multiple state authorities",
+   "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/"
+  },
+  {
+   "claim": "Grand jury subpoena December 2025 re Megaspeed",
+   "verbatim": "federal prosecutors in Northern California served the company with a grand jury subpoena in December 2025",
+   "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/"
+  },
+  {
+   "claim": "Megaspeed accused of diverting chips",
+   "verbatim": "Megaspeed has been accused of diverting Nvidia chips to China",
+   "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/"
+  },
+  {
+   "claim": "Alice Huang alleged intelligence asset",
+   "verbatim": "who is alleged to have been a foreign intelligence asset for China",
+   "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Huang denial re Megaspeed",
+   "verbatim": "he did not believe Megaspeed had ever diverted Nvidia chips to entities in China",
+   "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Closed-door House Intelligence hearing",
+   "verbatim": "Huang will return to Capitol Hill, this time to testify in a closed-door, classified hearing of the House Intelligence Committee.",
+   "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/"
+  },
+  {
+   "claim": "Eight shareholder lawsuits",
+   "verbatim": "Eight shareholder lawsuits stemming from the recent scandals are just ramping up.",
+   "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/"
+  }
+ ]
+}

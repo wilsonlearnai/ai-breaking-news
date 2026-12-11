@@ -1,0 +1,136 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "kicker": "发生什么事",
+   "headline": "Nvidia 10-Q 披露\n[[3 个]]机构正在调查",
+   "layout": "photo",
+   "source": "CNBC",
+   "body": [
+    "据 Nvidia 提交的文件"
+   ],
+   "photo": "/tmp/dry/nvidia-says-in-delayed-10-q-that-sec-doj/photo1.jpg",
+   "credit": "图片：CNBC",
+   "_src": "https://image.cnbcfm.com/api/v1/image/108564935-1796858112778-108564935-1796413863981-gettyimages-2307483550-nvidia_banking_TW_061_120326.jpeg?v=1796859056&w=1920&h=1080",
+   "crop": [
+    100,
+    50,
+    30
+   ]
+  },
+  {
+   "kicker": "调查范围",
+   "headline": "调查[[涉及什么]]",
+   "rows": [
+    [
+     "涉及",
+     "各类客户关系"
+    ],
+    [
+     "涉及",
+     "出口管制合规"
+    ],
+    [
+     "涉及",
+     "Huang 的关系与行为"
+    ],
+    [
+     "DOJ、Commerce",
+     "Megaspeed 相关事项"
+    ],
+    [
+     "另有",
+     "董事会的决定"
+    ]
+   ],
+   "layout": "table",
+   "source": "CNBC",
+   "photo": "/tmp/dry/nvidia-says-in-delayed-10-q-that-sec-doj/photo1.jpg",
+   "credit": "图片：CNBC",
+   "_src": "https://image.cnbcfm.com/api/v1/image/108564935-1796858112778-108564935-1796413863981-gettyimages-2307483550-nvidia_banking_TW_061_120326.jpeg?v=1796859056&w=1920&h=1080",
+   "crop": [
+    150,
+    50,
+    35
+   ]
+  },
+  {
+   "kicker": "指控，未证实",
+   "headline": "Megaspeed 被指控\n[[走私 chip]] 到中国",
+   "layout": "text",
+   "source": "CNBC",
+   "body": [
+    "Megaspeed 是 Nvidia 客户",
+    "指控，未证实"
+   ]
+  },
+  {
+   "kicker": "为何延迟",
+   "headline": "10-Q 为何\n[[延迟]]提交",
+   "events": [
+    [
+     "Nov. 17",
+     "Nvidia 发布财报，Huang 几天前已辞职"
+    ],
+    [
+     "Nov. 23",
+     "Huang 复职 CEO"
+    ],
+    [
+     "Friday",
+     "Nvidia 称发现 material weaknesses，申请延期 5 天"
+    ],
+    [
+     "Wednesday",
+     "Nvidia 提交 10-Q"
+    ]
+   ],
+   "layout": "timeline",
+   "source": "CNBC"
+  },
+  {
+   "kicker": "关键数字",
+   "headline": "股价自 10 月纪录\n下跌 [[44%]]",
+   "rows": [
+    [
+     "延迟提交",
+     "2006 年 9 月以来首次"
+    ],
+    [
+     "美国销售",
+     "US$72.9B"
+    ],
+    [
+     "中国（含香港）和台湾",
+     "US$41.35B，占 36%"
+    ]
+   ],
+   "layout": "table",
+   "source": "CNBC"
+  },
+  {
+   "kicker": "8-K 文件",
+   "headline": "Huang 复职后\n薪水 [[US$1]]",
+   "rows": [
+    [
+     "4 名高管",
+     "各获 US$15M 股权"
+    ],
+    [
+     "包括",
+     "CFO Colette Kress"
+    ],
+    [
+     "包括",
+     "Tim Teter（general counsel）"
+    ]
+   ],
+   "layout": "table",
+   "source": "CNBC"
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "kicker": "发生什么事",
+   "headline": "Google 推出 [[Nano Banana 3]]\n图像可放大至 [[8K]]",
+   "layout": "photo",
+   "source": "Google DeepMind",
+   "body": [
+    "据 Google DeepMind 声明"
+   ],
+   "photo": "/tmp/dry/create-and-edit-images-in-search-with-na/photo1.jpg",
+   "credit": "图片：Google DeepMind",
+   "_src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
+   "fit": "contain"
+  },
+  {
+   "kicker": "新功能",
+   "headline": "[[4 项]] 编辑功能",
+   "rows": [
+    [
+     "隔离物体",
+     "只改单一物体"
+    ],
+    [
+     "分图层",
+     "背景、物体、文字"
+    ],
+    [
+     "透明背景",
+     "可做贴纸、icon"
+    ],
+    [
+     "放大",
+     "最高 8K"
+    ]
+   ],
+   "layout": "table",
+   "source": "Google DeepMind",
+   "photo": "/tmp/dry/create-and-edit-images-in-search-with-na/photo1.jpg",
+   "credit": "图片：Google DeepMind",
+   "_src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
+   "fit": "contain"
+  },
+  {
+   "kicker": "哪里可用",
+   "headline": "即日起在\n[[Gemini app]] 等推出",
+   "rows": [
+    [
+     "Google",
+     "Gemini app"
+    ],
+    [
+     "Google",
+     "Google Flow"
+    ],
+    [
+     "开发者",
+     "Gemini API"
+    ],
+    [
+     "创作工具",
+     "Adobe、Figma"
+    ],
+    [
+     "Search",
+     "18 岁以上登入用户"
+    ]
+   ],
+   "layout": "table",
+   "source": "Google AI blog / Google DeepMind"
+  },
+  {
+   "kicker": "来源标记",
+   "headline": "每张图都带\n[[SynthID]] 水印",
+   "rows": [
+    [
+     "水印",
+     "SynthID"
+    ],
+    [
+     "标准",
+     "C2PA Content Credentials"
+    ],
+    [
+     "可查看",
+     "图像来源和编辑记录"
+    ],
+    [
+     "检查处",
+     "Gemini app、Google Search"
+    ],
+    [
+     "检查处",
+     "Gemini in Chrome"
+    ]
+   ],
+   "layout": "table",
+   "source": "Google DeepMind"
+  }
+ ]
+}

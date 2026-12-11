@@ -1,0 +1,56 @@
+{
+ "pass": false,
+ "summary": "Not ready to post. Every Chinese character renders as a tofu box because the CJK font is missing, so the carousel is unreadable. The cover photo (a hand holding a card) fits the story. Slides 2 and 4 are sparse, which is minor. Re-render with a CJK font, then re-check the layout.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "other",
+   "severity": "major",
+   "detail": "All Chinese characters render as empty tofu boxes (headline, kicker, body, source, top-right tag). Only Latin text and numbers are readable. The hook is unreadable.",
+   "fix": "Embed a CJK font (e.g. Noto Sans CJK SC) in the renderer and re-export every slide."
+  },
+  {
+   "slide": 2,
+   "kind": "other",
+   "severity": "major",
+   "detail": "Chinese text shows as tofu boxes. Only 'AI agents', 'chatbots' and 'browser extension' are legible.",
+   "fix": "Fix the CJK font and re-render."
+  },
+  {
+   "slide": 3,
+   "kind": "other",
+   "severity": "major",
+   "detail": "Chinese headline, kicker and table values show as tofu boxes. Only the English tool names are readable.",
+   "fix": "Fix the CJK font and re-render."
+  },
+  {
+   "slide": 4,
+   "kind": "other",
+   "severity": "major",
+   "detail": "Chinese text, including the highlighted phrase, shows as tofu boxes.",
+   "fix": "Fix the CJK font and re-render."
+  },
+  {
+   "slide": 5,
+   "kind": "other",
+   "severity": "major",
+   "detail": "Chinese text shows as tofu boxes. The final advice slide is unreadable apart from 'app' and 'NSRC 997'.",
+   "fix": "Fix the CJK font and re-render."
+  },
+  {
+   "slide": 2,
+   "kind": "blank_area",
+   "severity": "minor",
+   "detail": "The text-only card has a large empty dark area above and below a small text block, so it looks sparse.",
+   "fix": "Use larger text or add a simple icon or graphic to fill the card."
+  },
+  {
+   "slide": 4,
+   "kind": "blank_area",
+   "severity": "minor",
+   "detail": "The text-only card has a large empty dark area above and below a small text block, so it looks sparse.",
+   "fix": "Use larger text or add a simple icon or graphic to fill the card."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

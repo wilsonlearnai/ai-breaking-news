@@ -1,0 +1,49 @@
+{
+ "pass": false,
+ "summary": "Every slide has the same major rendering failure. All Chinese characters show as empty boxes because the CJK font is missing, so the carousel is unreadable and must be re-rendered. Layout, structure and flow look fine apart from the long attribution line on slide 6.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "other",
+   "severity": "major",
+   "detail": "All Chinese text renders as empty boxes (tofu), so the headline, kicker, body and source line are unreadable. Only the Latin text and numbers show. The font used for rendering has no CJK glyphs. Slide 1 is the cover, so the hook is lost.",
+   "fix": "Embed or install a CJK font (e.g. Noto Sans CJK SC) in the renderer and re-render every slide."
+  },
+  {
+   "slide": 2,
+   "kind": "other",
+   "severity": "major",
+   "detail": "The quote and the Chinese part of the attribution render as boxes. Only 'AI', 'Brad Smith' and 'Microsoft' are readable.",
+   "fix": "Re-render with a CJK-capable font."
+  },
+  {
+   "slide": 3,
+   "kind": "other",
+   "severity": "major",
+   "detail": "The Chinese headline, body and kicker render as boxes.",
+   "fix": "Re-render with a CJK-capable font."
+  },
+  {
+   "slide": 4,
+   "kind": "other",
+   "severity": "major",
+   "detail": "The table keys and values and the headline render as boxes, so the research numbers cannot be read.",
+   "fix": "Re-render with a CJK-capable font."
+  },
+  {
+   "slide": 5,
+   "kind": "other",
+   "severity": "major",
+   "detail": "The proposal rows and headline render as boxes. Only 'KYC' and 'cloud services' are readable.",
+   "fix": "Re-render with a CJK-capable font."
+  },
+  {
+   "slide": 6,
+   "kind": "other",
+   "severity": "major",
+   "detail": "The quote and the Chinese part of the attribution render as boxes. The long attribution line also runs almost edge to edge, wider than the other slides' text margins.",
+   "fix": "Re-render with a CJK font and shorten the attribution or wrap it onto two lines."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

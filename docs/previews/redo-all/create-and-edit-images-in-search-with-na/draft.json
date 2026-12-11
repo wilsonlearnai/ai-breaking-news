@@ -1,0 +1,218 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "carousel",
+ "arc": "blend",
+ "arc_reason": "Product launch: hook, features, availability, then watermark detail, no dispute or timeline.",
+ "slide_plan_reason": "Four slides: launch, new features, where to use it, and the watermark each carry a distinct fact set; slides 3 and 4 now use filled table cards.",
+ "slides": [
+  {
+   "purpose": "hook",
+   "kicker": "发生什么事",
+   "layout": "photo",
+   "headline": "Google 推出 [[Nano Banana 3]]\n图像可放大至 [[8K]]",
+   "size": 88,
+   "attr": "",
+   "body": [
+    "据 Google DeepMind 声明"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Google DeepMind",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "new features",
+   "kicker": "新功能",
+   "layout": "table",
+   "headline": "[[4 项]] 编辑功能",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [
+    {
+     "k": "隔离物体",
+     "v": "只改单一物体"
+    },
+    {
+     "k": "分图层",
+     "v": "背景、物体、文字"
+    },
+    {
+     "k": "透明背景",
+     "v": "可做贴纸、icon"
+    },
+    {
+     "k": "放大",
+     "v": "最高 8K"
+    }
+   ],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Google DeepMind",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "availability",
+   "kicker": "哪里可用",
+   "layout": "table",
+   "headline": "即日起在\n[[Gemini app]] 等推出",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [
+    {
+     "k": "Google",
+     "v": "Gemini app"
+    },
+    {
+     "k": "Google",
+     "v": "Google Flow"
+    },
+    {
+     "k": "开发者",
+     "v": "Gemini API"
+    },
+    {
+     "k": "创作工具",
+     "v": "Adobe、Figma"
+    },
+    {
+     "k": "Search",
+     "v": "18 岁以上登入用户"
+    }
+   ],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Google DeepMind / Google AI blog",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "watermark",
+   "kicker": "来源标记",
+   "layout": "table",
+   "headline": "每张图都带\n[[SynthID]] 水印",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [
+    {
+     "k": "水印",
+     "v": "SynthID"
+    },
+    {
+     "k": "标准",
+     "v": "C2PA Content Credentials"
+    },
+    {
+     "k": "可查看",
+     "v": "图像来源和编辑记录"
+    },
+    {
+     "k": "检查处",
+     "v": "Gemini app、Google Search"
+    },
+    {
+     "k": "检查处",
+     "v": "Gemini in Chrome"
+    }
+   ],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Google DeepMind",
+   "hero": "",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "Google DeepMind 宣布推出 Nano Banana 3 图像模型",
+  "可隔离物体、分图层、做透明背景，并放大至 8K",
+  "即日起在 Gemini app、Google AI Studio、Adobe 和 Figma 提供",
+  "每张图带 SynthID 水印和 C2PA Content Credentials"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Google",
+  "#NanoBanana3",
+  "#Gemini",
+  "#GoogleDeepMind",
+  "#图像生成"
+ ],
+ "facts": [
+  {
+   "claim": "Nano Banana 3 introduced by Google DeepMind",
+   "verbatim": "We’re introducing Nano Banana 3, our newest image model designed to give you precise control over your visual creations.",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+  },
+  {
+   "claim": "Upscaling up to 8K",
+   "verbatim": "The model delivers better subject consistency across multi-turn prompts and supports image upscaling up to 8K.",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+  },
+  {
+   "claim": "Isolate single objects",
+   "verbatim": "Pick out any object in an image and edit it while the rest of the scene stays intact.",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+  },
+  {
+   "claim": "Layers and transparent backgrounds",
+   "verbatim": "You can now isolate objects, split images into editable layers, adjust colors, and create transparent backgrounds.",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+  },
+  {
+   "claim": "Layers: background, objects, text",
+   "verbatim": "Prompt a flat image into separate layers: the background, the objects, and the text.",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+  },
+  {
+   "claim": "Stickers and icons on transparent backgrounds",
+   "verbatim": "Create stickers, icons, and assets on transparent backgrounds, or pull subjects out of existing images.",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+  },
+  {
+   "claim": "Availability today",
+   "verbatim": "You can try Nano Banana 3 starting today in the Gemini app, Google AI Studio, and creative tools like Adobe and Figma.",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+  },
+  {
+   "claim": "Gemini app, Flow, API",
+   "verbatim": "You can try Nano Banana 3 today in the Gemini app, Google Flow, and the Gemini API.",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+  },
+  {
+   "claim": "Search availability",
+   "verbatim": "Image creation and editing in Search is available to signed-in users 18 or older, in all supported AI Mode locations and languages .",
+   "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+  },
+  {
+   "claim": "SynthID and C2PA",
+   "verbatim": "Every image generated or edited with Nano Banana 3 carries our imperceptible SynthID watermark and C2PA Content Credentials",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+  },
+  {
+   "claim": "Origin and edit history visible",
+   "verbatim": "making it possible to see a visual’s origin and edit history.",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+  },
+  {
+   "claim": "Where to check origin",
+   "verbatim": "You can check image origin directly in the Gemini app, Google Search, and Gemini in Chrome",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+  }
+ ]
+}

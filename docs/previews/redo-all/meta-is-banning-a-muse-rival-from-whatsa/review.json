@@ -1,0 +1,49 @@
+{
+ "pass": false,
+ "summary": "Not ready to post. Every Chinese character on all 6 slides renders as a tofu box because the CJK font is missing, so the carousel is unreadable. The layout, spacing and structure look fine. Re-render with a proper CJK font and review it again.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "other",
+   "severity": "major",
+   "detail": "All Chinese text renders as empty tofu boxes (missing CJK font). The headline, kicker, body and source line are unreadable, so the hook does not work. The same fault is on every slide.",
+   "fix": "Embed or install a CJK font (e.g. Noto Sans CJK SC) in the renderer, then re-render and check that no tofu boxes remain."
+  },
+  {
+   "slide": 3,
+   "kind": "other",
+   "severity": "major",
+   "detail": "The headline, column titles and country names (欧洲, 巴西, 土耳其, 美国) show as boxes, so the comparison cannot be read.",
+   "fix": "Fix the CJK font and re-render."
+  },
+  {
+   "slide": 4,
+   "kind": "other",
+   "severity": "major",
+   "detail": "The headline and body lines are all boxes. Only 'Meta' and 'chatbot' are readable.",
+   "fix": "Fix the CJK font and re-render."
+  },
+  {
+   "slide": 2,
+   "kind": "other",
+   "severity": "major",
+   "detail": "The quote, kicker and attribution are boxes. The key Meta statement is unreadable.",
+   "fix": "Fix the CJK font and re-render."
+  },
+  {
+   "slide": 6,
+   "kind": "other",
+   "severity": "major",
+   "detail": "The closing quote and attribution are boxes, so the final slide delivers no payoff.",
+   "fix": "Fix the CJK font and re-render."
+  },
+  {
+   "slide": 5,
+   "kind": "other",
+   "severity": "major",
+   "detail": "The headline and body are mostly boxes.",
+   "fix": "Fix the CJK font and re-render."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

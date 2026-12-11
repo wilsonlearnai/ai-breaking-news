@@ -1,0 +1,181 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": true,
+ "format": "carousel",
+ "arc": "blend",
+ "arc_reason": "Number-led hook, then details, an official quote and a confirmed vs unknown card.",
+ "slide_plan_reason": "5 slides: hook, offline states, what officials saw, official quote, confirmed vs unknown; each adds a new fact.",
+ "slides": [
+  {
+   "purpose": "hook",
+   "kicker": "发生什么事",
+   "layout": "photo",
+   "headline": "至少 [[17]] 州失业系统\n据报遭 AI 攻击",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "过去 6 天内接连受袭"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Guardian / Engadget",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "offline states",
+   "kicker": "关键数字",
+   "layout": "text",
+   "headline": "[[7]] 个州\n系统完全下线",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "德州、新泽西、堪萨斯",
+    "威斯康星、马里兰",
+    "密苏里、宾夕法尼亚"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Engadget",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "what officials saw",
+   "kicker": "异常情况",
+   "layout": "text",
+   "headline": "已故者申请激增\n[[银行资料]]被改",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "据一名受影响州官员",
+    "攻击自周五开始"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Guardian / AP",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "official quote",
+   "kicker": "州长回应",
+   "layout": "quote",
+   "headline": "「我们正采取一切\n预防措施，确保\n系统安全」",
+   "size": 100,
+   "attr": "— Wes Moore，马里兰州长",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Wes_Moore",
+   "source": "Engadget",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "confirmed vs unknown",
+   "kicker": "目前进展",
+   "layout": "versus",
+   "headline": "[[已证实]]与未知",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [
+    {
+     "title": "已证实",
+     "items": [
+      "劳工部展开调查",
+      "马里兰周二晚下线"
+     ]
+    },
+    {
+     "title": "还不知道",
+     "items": [
+      "攻击动机",
+      "与 DoorDash 有无关联"
+     ]
+    }
+   ],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Engadget",
+   "hero": "",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "据 Washington Post 和 AP 报道，至少 17 个美国州的失业保险系统遭攻击，至少 7 个州关闭网站。",
+  "一名受影响州的官员称，已故者的申请激增，claimants 的 email 和银行资料被大量更改。",
+  "US Department of Labor 已展开调查，动机仍不清楚。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Cybersecurity",
+  "#USA",
+  "#Unemployment",
+  "#CyberAttack"
+ ],
+ "facts": [
+  {
+   "claim": "17 states hit, at least 7 offline, AI attacks, over six days",
+   "verbatim": "Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline",
+   "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems"
+  },
+  {
+   "claim": "Seven states offline",
+   "verbatim": "As of this writing, the absolute shutdown has impacted Texas, New Jersey, Kansas, Wisconsin, Maryland, Missouri and Pennsylvania.",
+   "url": "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/"
+  },
+  {
+   "claim": "Deceased claims and banking changes",
+   "verbatim": "spikes in unemployment insurance claims from deceased people and an unusual number of changes to claimants’ email and banking information",
+   "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems"
+  },
+  {
+   "claim": "Attacks began on Friday",
+   "verbatim": "about the attacks, which began on Friday",
+   "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems"
+  },
+  {
+   "claim": "Moore quote",
+   "verbatim": "We're taking every precaution to keep our system secure.",
+   "url": "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/"
+  },
+  {
+   "claim": "Maryland systems down Tuesday evening",
+   "verbatim": "its systems were taken down on Tuesday evening and that the state is investigating the situation",
+   "url": "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/"
+  },
+  {
+   "claim": "Labor Dept investigation",
+   "verbatim": "The US Labor Department, however, is acknowledging the issue and says it has launched an official investigation.",
+   "url": "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/"
+  },
+  {
+   "claim": "Motive unknown",
+   "verbatim": "though the full picture remains unclear. We don't even have a motive yet.",
+   "url": "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/"
+  },
+  {
+   "claim": "DoorDash connection unknown",
+   "verbatim": "We don't know if there's any connection between these recent incidents and what's happening to state-run unemployment programs.",
+   "url": "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/"
+  }
+ ]
+}

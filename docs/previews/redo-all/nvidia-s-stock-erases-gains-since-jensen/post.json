@@ -1,0 +1,84 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "kicker": "发生什么事",
+   "headline": "Nvidia 股价单日跌 [[5.5%]]\nHuang 回归涨幅吐尽",
+   "layout": "photo",
+   "source": "TechCrunch",
+   "body": [
+    "收于 US$125.57"
+   ],
+   "photo": "/tmp/dry/nvidia-s-stock-erases-gains-since-jensen/face_JensenHuang.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "crop": [
+    100,
+    50,
+    15
+   ]
+  },
+  {
+   "kicker": "关键数字",
+   "headline": "回到 Huang [[复任前]]\n的水平",
+   "rows": [
+    [
+     "收盘价",
+     "US$125.57"
+    ],
+    [
+     "单日跌幅",
+     "5.5%"
+    ],
+    [
+     "高于复任前",
+     "仅 4 cents"
+    ],
+    [
+     "Huang 复任 CEO",
+     "11月23日"
+    ],
+    [
+     "复任时增加市值",
+     "近 US$1T"
+    ]
+   ],
+   "layout": "table",
+   "source": "TechCrunch"
+  },
+  {
+   "kicker": "新风险",
+   "headline": "周三 filing 列出\n[[新风险]]",
+   "layout": "text",
+   "source": "TechCrunch",
+   "body": [
+    "包括出口规则罚款",
+    "罚款可能属重大"
+   ]
+  },
+  {
+   "kicker": "合作伙伴",
+   "headline": "Nscale 暂停\nWest Virginia [[data centre]]",
+   "layout": "text",
+   "source": "TechCrunch",
+   "body": [
+    "本周宣布，先处理融资",
+    "neocloud 公司融资遇困难"
+   ]
+  },
+  {
+   "kicker": "国会",
+   "headline": "国会加强审查\n[[Huang]] 和 Nvidia",
+   "layout": "text",
+   "source": "TechCrunch",
+   "body": [
+    "NYT 报道股价承压",
+    "公司交出延迟的 filing"
+   ]
+  }
+ ]
+}

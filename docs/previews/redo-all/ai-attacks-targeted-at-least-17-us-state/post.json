@@ -1,0 +1,95 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "kicker": "发生什么事",
+   "headline": "至少 [[17]] 州失业系统\n据报遭 AI 攻击",
+   "layout": "photo",
+   "source": "The Guardian / Engadget",
+   "body": [
+    "过去 6 天内接连受袭"
+   ],
+   "photo": "/tmp/dry/ai-attacks-targeted-at-least-17-us-state/photo1.jpg",
+   "credit": "图片：The Guardian",
+   "_src": "https://i.guim.co.uk/img/media/697287ad65a94b018a7a6cbe5c3b567531f1426a/26_0_6405_5125/master/6405.jpg?width=700&dpr=2&s=none&crop=none",
+   "crop": [
+    100,
+    50,
+    30
+   ]
+  },
+  {
+   "kicker": "关键数字",
+   "headline": "[[7]] 个州\n系统完全下线",
+   "layout": "text",
+   "source": "Engadget",
+   "body": [
+    "德州、新泽西、堪萨斯",
+    "威斯康星、马里兰",
+    "密苏里、宾夕法尼亚"
+   ],
+   "photo": "/tmp/dry/ai-attacks-targeted-at-least-17-us-state/photo2.jpg",
+   "credit": "图片：Engadget",
+   "_src": "https://www.engadget.com/img/gallery/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/l-intro-1796929801.jpg"
+  },
+  {
+   "kicker": "异常情况",
+   "headline": "已故者申请激增\n[[银行资料]]被改",
+   "layout": "text",
+   "source": "The Guardian",
+   "body": [
+    "据一名受影响州官员",
+    "攻击自周五开始"
+   ],
+   "photo": "/tmp/dry/ai-attacks-targeted-at-least-17-us-state/photo1.jpg",
+   "credit": "图片：The Guardian",
+   "_src": "https://i.guim.co.uk/img/media/697287ad65a94b018a7a6cbe5c3b567531f1426a/26_0_6405_5125/master/6405.jpg?width=700&dpr=2&s=none&crop=none",
+   "crop": [
+    150,
+    50,
+    35
+   ]
+  },
+  {
+   "kicker": "州长回应",
+   "headline": "「我们正采取一切\n预防措施，确保\n系统安全」",
+   "attr": "— Wes Moore，马里兰州长",
+   "layout": "quote",
+   "source": "Engadget",
+   "photo": "/tmp/dry/ai-attacks-targeted-at-least-17-us-state/face_WesMoore.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Wes_Moore_Official_Governor_Portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "crop": [
+    100,
+    50,
+    15
+   ]
+  },
+  {
+   "kicker": "目前进展",
+   "headline": "[[已证实]]与未知",
+   "cols": [
+    [
+     "已证实",
+     [
+      "劳工部展开调查",
+      "马里兰周二晚下线"
+     ]
+    ],
+    [
+     "还不知道",
+     [
+      "攻击动机",
+      "与 DoorDash 有无关联"
+     ]
+    ]
+   ],
+   "layout": "versus",
+   "source": "Engadget"
+  }
+ ]
+}

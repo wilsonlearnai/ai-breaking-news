@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The carousel can't go out yet. All Chinese text renders as tofu boxes on every slide because the CJK font is missing. Fix the font and re-render. Then recheck the slide 4 attribution line, which is very wide and may overflow.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "other",
+   "severity": "major",
+   "detail": "Every Chinese character renders as an empty box (missing CJK font). Only the Latin letters and numbers are readable, so the headline, kicker, body text and source label can't be read. The same fault is on all 5 slides.",
+   "fix": "Embed or install a Chinese font (e.g. Noto Sans CJK SC) in the renderer, then re-render all slides and check that no boxes remain."
+  },
+  {
+   "slide": 4,
+   "kind": "text_cut",
+   "severity": "minor",
+   "detail": "The attribution line runs almost edge to edge, with very small side margins. It may overflow once the real Chinese font is applied.",
+   "fix": "Break the attribution onto two lines or reduce its size so it keeps a normal side margin."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

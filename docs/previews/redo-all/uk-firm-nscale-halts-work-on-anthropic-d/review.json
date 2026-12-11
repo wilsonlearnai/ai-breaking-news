@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The carousel can't go out as rendered. All Chinese text appears as empty boxes because the CJK font is missing, so no slide is readable. Slide 4 also repeats the US$1B loan in both the headline and the first table row. Once the font is fixed, re-check every slide for text cut-off.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "other",
+   "severity": "major",
+   "detail": "Every Chinese character on the sheet is drawn as an empty box (tofu). This covers the headline, kicker, body, source line and top label. The CJK font is missing in the render, so the cover and all other slides are unreadable.",
+   "fix": "Embed a CJK font (e.g. Noto Sans CJK SC) in the renderer and re-render all slides. Check that no boxes remain."
+  },
+  {
+   "slide": 4,
+   "kind": "repeated_text",
+   "severity": "minor",
+   "detail": "The headline says Nvidia agreed to a US$1B loan, and the first table row (9月: 同意 US$1B 贷款) says the same thing again.",
+   "fix": "Change the headline to a different point, such as the second US$1B not having arrived. Or drop the first row."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

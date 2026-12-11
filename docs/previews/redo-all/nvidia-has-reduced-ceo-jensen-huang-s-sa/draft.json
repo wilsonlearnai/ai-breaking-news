@@ -1,0 +1,198 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": true,
+ "format": "carousel",
+ "arc": "blend",
+ "arc_reason": "Number-led pay story, with one labelled allegation slide for the resignation background.",
+ "slide_plan_reason": "Five slides: hook, terms, resignation background (labelled allegation), forfeited awards, Kress payment; each adds one new fact.",
+ "slides": [
+  {
+   "purpose": "hook",
+   "kicker": "发生什么事",
+   "layout": "photo",
+   "headline": "Nvidia 将 Jensen Huang\n年薪降至 [[US$1]]",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "据 8-K 文件披露"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Jensen_Huang",
+   "source": "TechCrunch / Lowyat.NET",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "terms of cut",
+   "kicker": "新安排",
+   "layout": "table",
+   "headline": "原底薪 [[US$1.5M]]\n降至 US$1",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [
+    {
+     "k": "新年薪",
+     "v": "US$1"
+    },
+    {
+     "k": "现金奖励",
+     "v": "不参与"
+    },
+    {
+     "k": "新股权奖励",
+     "v": "Fiscal 2028 不获发"
+    },
+    {
+     "k": "期限",
+     "v": "至 Fiscal 2028 结束"
+    }
+   ],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "TechCrunch / Lowyat.NET",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "resignation background",
+   "kicker": "背景",
+   "layout": "text",
+   "headline": "11月辞职\n[[12 天]]后复职",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "据 Engadget 报道",
+    "因婚外情辞职",
+    "指控，未证实：",
+    "疑情人为中国间谍"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Engadget / Lowyat.NET",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "forfeited awards",
+   "kicker": "关键数字",
+   "layout": "table",
+   "headline": "辞职时放弃\n约 [[US$189M]]",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [
+    {
+     "k": "放弃金额",
+     "v": "约 US$189M"
+    },
+    {
+     "k": "内容",
+     "v": "尚未归属的股票奖励"
+    },
+    {
+     "k": "时间",
+     "v": "11月辞职时"
+    }
+   ],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Engadget / Lowyat.NET / CNBC",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "Kress payment",
+   "kicker": "其他高层",
+   "layout": "photo",
+   "headline": "Colette Kress\n另获 [[US$250,000]]",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "任临时 CEO 期间",
+    "另有 US$20M 股票"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Colette_Kress",
+   "source": "TechCrunch",
+   "hero": "",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "Nvidia 据 8-K 文件披露，CEO Jensen Huang 年薪降至 US$1，至 Fiscal 2028 结束。",
+  "他不参与 cash incentive plan，Fiscal 2028 也不获新股权奖励。",
+  "据 Engadget，他11月辞职，12 天后复职；疑情人为中国间谍一说为指控，未证实。",
+  "他辞职时放弃约 US$189M 尚未归属股票奖励；Colette Kress 任临时 CEO 期间获 US$250,000 现金及 US$20M 股票。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Nvidia",
+  "#JensenHuang",
+  "#NvidiaCEO",
+  "#科技新闻"
+ ],
+ "facts": [
+  {
+   "claim": "Salary cut to $1 via 8-K",
+   "verbatim": "the company announced that chief executive Jensen Huang’s salary would be reduced to $1 through the end of the fiscal year.",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+  },
+  {
+   "claim": "8-K filing",
+   "verbatim": "In a new 8-K notice filed after the closing bell on Wednesday",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+  },
+  {
+   "claim": "No cash incentive, no new equity awards through Fiscal 2028",
+   "verbatim": "he will not participate in any cash incentive plan, through the end of the Company’s fiscal year 2028, or Fiscal 2028, nor receive any new equity awards",
+   "url": "https://www.lowyat.net/2026/411412/nvidia-reduces-jensen-huangs-salary-down-to-us1-through-2028/"
+  },
+  {
+   "claim": "Base salary was US$1.5M",
+   "verbatim": "Huang’s base salary was set at US$1.5 million",
+   "url": "https://www.lowyat.net/2026/411412/nvidia-reduces-jensen-huangs-salary-down-to-us1-through-2028/"
+  },
+  {
+   "claim": "Resigned over affairs and fears about a Chinese spy (allegation)",
+   "verbatim": "He resigned as NVIDIA's CEO last month over his extramarital affairs and fears that one of his paramours was actually a Chinese spy",
+   "url": "https://www.engadget.com/2342311/nvidia-has-cut-jensen-huangs-annual-salary-to-1-until-2028/"
+  },
+  {
+   "claim": "Reinstated 12 days later",
+   "verbatim": "However, he was reinstated just 12 days later",
+   "url": "https://www.engadget.com/2342311/nvidia-has-cut-jensen-huangs-annual-salary-to-1-until-2028/"
+  },
+  {
+   "claim": "Forfeited about $189M unvested equity",
+   "verbatim": "the executive had to forfeit unvested equity awards totaling around $189 million",
+   "url": "https://www.engadget.com/2342311/nvidia-has-cut-jensen-huangs-annual-salary-to-1-until-2028/"
+  },
+  {
+   "claim": "Huang briefly resigned in November",
+   "verbatim": "worth upwards of US$189 million (~RM788 million), when he briefly resigned back in November",
+   "url": "https://www.lowyat.net/2026/411412/nvidia-reduces-jensen-huangs-salary-down-to-us1-through-2028/"
+  },
+  {
+   "claim": "Kress interim CEO payment",
+   "verbatim": "For her service as interim CEO during Huang’s brief dethronement, Kress also received a stipend of $250,000 cash and an additional $20 million in stock grants.",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+  }
+ ]
+}

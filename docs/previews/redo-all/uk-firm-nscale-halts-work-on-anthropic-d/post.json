@@ -1,0 +1,74 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "kicker": "发生什么事",
+   "headline": "Nscale 暂停施工\nAnthropic [[US$45B]] 项目",
+   "layout": "text",
+   "source": "The Guardian",
+   "body": [
+    "West Virginia 数据中心"
+   ]
+  },
+  {
+   "kicker": "公司声明",
+   "headline": "「管理式缩减施工，\n以便处理项目融资」",
+   "attr": "— Nscale，公司声明",
+   "layout": "quote",
+   "source": "The Guardian"
+  },
+  {
+   "kicker": "融资时间",
+   "headline": "融资预计\n[[2027 年第一季度]]完成",
+   "layout": "text",
+   "source": "The Guardian",
+   "body": [
+    "Nscale：融资完成后",
+    "施工将恢复并加速"
+   ]
+  },
+  {
+   "kicker": "Nvidia 贷款",
+   "headline": "Nvidia 同意\n[[US$1B]] 贷款",
+   "rows": [
+    [
+     "9月",
+     "同意 US$1B 贷款"
+    ],
+    [
+     "预期",
+     "再获 US$1B"
+    ],
+    [
+     "现状",
+     "第二笔未到位"
+    ],
+    [
+     "持股",
+     "Nvidia 逾 5%"
+    ],
+    [
+     "文件",
+     "11月提交 SEC"
+    ]
+   ],
+   "layout": "table",
+   "source": "The Guardian"
+  },
+  {
+   "kicker": "另一项目",
+   "headline": "Microsoft 取消\nEssex [[supercomputer]] 租约",
+   "layout": "text",
+   "source": "The Guardian",
+   "body": [
+    "Nscale 在 Essex 兴建",
+    "预计成本逾 £1B",
+    "目前没有主要客户"
+   ]
+  }
+ ]
+}

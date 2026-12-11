@@ -1,0 +1,35 @@
+{
+ "pass": false,
+ "summary": "The cover has a weak hook. Every Chinese character renders as an empty box, so no slide can be posted until the font is fixed. The text cards are sparse, and the table slide has some untranslated English. The carousel does end on a reasonable final slide, the Speedmatrix probe.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "other",
+   "severity": "major",
+   "detail": "All Chinese text renders as empty boxes (missing CJK font). Headline, kicker, sub line, source and tag are unreadable. This affects every slide, but it matters most on the cover.",
+   "fix": "Embed a CJK font (e.g. Noto Sans CJK SC) in the renderer and re-export all slides."
+  },
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "major",
+   "detail": "The cover has a vague kicker and a headline built around the obscure name 'MSFusion', with only 'Megaspeed 关联公司' beneath it. It names no striking who or fact, such as a minister or a Malaysian data-centre scandal. The top and bottom thirds of the slide are empty.",
+   "fix": "Rewrite the hook around the minister and the stakes, e.g. 'Minister: Megaspeed-linked MSFusion is not approved to run data centres'. Make the headline larger and fill the empty space."
+  },
+  {
+   "slide": 4,
+   "kind": "raw_english",
+   "severity": "minor",
+   "detail": "The table mixes English into the Chinese rows ('August 2025', 'Johor 地段 52 acres'). This is inconsistent with the rest of the Chinese copy.",
+   "fix": "Use '2025年8月' and '52 英亩'."
+  },
+  {
+   "slide": 3,
+   "kind": "blank_area",
+   "severity": "minor",
+   "detail": "The text sits in the middle and the bottom ~40% of the slide is empty. This also happens on slides 2, 5 and 6, and the text-only cards look unfinished.",
+   "fix": "Enlarge the body text or vertically balance the layout. Add a big number or icon."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

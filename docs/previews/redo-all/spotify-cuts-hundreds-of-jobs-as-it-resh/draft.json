@@ -1,0 +1,188 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "carousel",
+ "arc": "blend",
+ "arc_reason": "Layoff story mixes numbers, restructuring details and co-CEO quotes, ending on their stated reason.",
+ "slide_plan_reason": "6 slides: hook, industry quote, 2027 roles, office changes, October forecast, closing co-CEO quote; each adds one new fact.",
+ "slides": [
+  {
+   "purpose": "hook",
+   "kicker": "发生什么事",
+   "layout": "photo",
+   "headline": "Spotify 裁员 [[5%]]\n约 [[400]] 名员工",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "Spotify 周三宣布重组"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Guardian",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "industry quote",
+   "kicker": "他们怎么说",
+   "layout": "quote",
+   "headline": "「我们的行业正经历\n自盗版和转向移动以来\n最大的转变」",
+   "size": 88,
+   "attr": "— Alex Norström 与 Gustav Söderström，co-CEO",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Guardian",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "2027 roles",
+   "kicker": "关键数字",
+   "layout": "text",
+   "headline": "部分国家提议调整\n2027 年或影响约 [[250]] 职位",
+   "size": 88,
+   "attr": "",
+   "body": [
+    "Spotify 称有此提议"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Guardian",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "office changes",
+   "kicker": "重组细节",
+   "layout": "table",
+   "headline": "办公室与\n团队调整",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [
+    {
+     "k": "荷兰",
+     "v": "关闭办公室"
+    },
+    {
+     "k": "德国",
+     "v": "缩减工程团队"
+    },
+    {
+     "k": "集中城市",
+     "v": "Stockholm、London 等"
+    }
+   ],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Guardian",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "October forecast",
+   "kicker": "此前预测",
+   "layout": "text",
+   "headline": "10 月预计 Q4\n新增 [[10M]] 订阅用户",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "利润预测高于 Wall Street 预估"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Guardian",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "closing quote",
+   "kicker": "他们为何现在行动",
+   "layout": "quote",
+   "headline": "「正因为业务强劲，\n我们现在行动」",
+   "size": 100,
+   "attr": "— Alex Norström 与 Gustav Söderström，co-CEO",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Guardian",
+   "hero": "",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "Spotify 宣布裁员 5%，约 400 名员工。",
+  "部分国家提议的调整，2027 年可能影响约 250 个职位。",
+  "Spotify 将关闭荷兰办公室，并缩减德国工程团队。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Spotify",
+  "#裁员",
+  "#科技新闻",
+  "#音乐流媒体"
+ ],
+ "facts": [
+  {
+   "claim": "5% workforce, about 400 employees",
+   "verbatim": "it was trimming 5% of its workforce, or about 400 ⁠employees, in a restructuring",
+   "url": "https://www.theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy"
+  },
+  {
+   "claim": "250 roles in 2027",
+   "verbatim": "could affect about 250 roles in 2027",
+   "url": "https://www.theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy"
+  },
+  {
+   "claim": "Netherlands office closed, Germany engineering reduced",
+   "verbatim": "Spotify will ​close its office in the Netherlands ‌and reduce its engineering ‌footprint in Germany",
+   "url": "https://www.theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy"
+  },
+  {
+   "claim": "Cities",
+   "verbatim": "talent will be concentrated in cities ‌such as Stockholm, London, São Paulo, New York, Singapore and Los Angeles",
+   "url": "https://www.theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy"
+  },
+  {
+   "claim": "co-CEO quote",
+   "verbatim": "“Our industry is going through its biggest shift since piracy ⁠and the move to mobile,” they said.",
+   "url": "https://www.theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy"
+  },
+  {
+   "claim": "October forecast and 10M subscribers",
+   "verbatim": "It expected to ‌add 10 million net ​new subscribers in ​the fourth quarter, it said at the time.",
+   "url": "https://www.theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy"
+  },
+  {
+   "claim": "profit forecast above estimates",
+   "verbatim": "Spotify in October ​forecast fourth-quarter profit above Wall Street ​estimates",
+   "url": "https://www.theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy"
+  },
+  {
+   "claim": "closing co-CEO quote",
+   "verbatim": "“That strength is why we are acting now,” the co-CEOs said.",
+   "url": "https://www.theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy"
+  }
+ ]
+}

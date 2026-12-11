@@ -1,0 +1,35 @@
+{
+ "pass": false,
+ "summary": "Main problem: Chinese glyphs don't render (tofu boxes) on every slide, so the carousel isn't postable until the font is fixed. Slide 4 has big empty areas. Slides 3 and 5 have minor layout polish issues.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "other",
+   "severity": "major",
+   "detail": "In the sheet, nearly all Chinese text shows as empty boxes (tofu): headlines, kickers, table values, quotes and source lines. The render font has no CJK glyphs, so the slides are unreadable. This affects every slide, including the cover hook.",
+   "fix": "Embed a CJK font (e.g. Noto Sans CJK SC) in the renderer and re-export all slides."
+  },
+  {
+   "slide": 4,
+   "kind": "blank_area",
+   "severity": "major",
+   "detail": "Text-only card. The text block is small and sits in the upper-middle. The bottom ~50% and the top ~35% are empty, so it looks unfinished.",
+   "fix": "Enlarge the text and centre it vertically, or add a key stat or visual element to fill the card."
+  },
+  {
+   "slide": 3,
+   "kind": "bad_photo",
+   "severity": "minor",
+   "detail": "The face is cropped tightly and fades out at the nose and mouth, so only the forehead and eyes show. The photo looks dark and murky behind the quote.",
+   "fix": "Use a wider, brighter crop of Huang with the full face visible."
+  },
+  {
+   "slide": 5,
+   "kind": "blank_area",
+   "severity": "minor",
+   "detail": "The quote sits in the middle with large empty space above and below. The large quote mark and the small text look sparse.",
+   "fix": "Enlarge the quote text and tighten the layout."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

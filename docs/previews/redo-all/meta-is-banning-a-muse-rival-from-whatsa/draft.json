@@ -1,0 +1,201 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "carousel",
+ "arc": "blend",
+ "arc_reason": "Story mixes a dated action, a company statement, regulator scrutiny and the startup's response.",
+ "slide_plan_reason": "6 slides: hook, Meta's rule, countries, regulator scrutiny, Instinct's user base, founder's closing quote; each adds a new fact.",
+ "slides": [
+  {
+   "purpose": "hook",
+   "kicker": "发生什么事",
+   "layout": "photo",
+   "headline": "Meta 将限制 Instinct\n[[12月14日]]起用 WhatsApp",
+   "size": 88,
+   "attr": "",
+   "body": [
+    "据创办人 Noah Shinn"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Engadget",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "Meta statement",
+   "kicker": "Meta 说法",
+   "layout": "quote",
+   "headline": "「通用型 AI 助手\n不得使用\nWhatsApp Business API」",
+   "size": 88,
+   "attr": "— Meta 发言人",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Engadget",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "which countries",
+   "kicker": "哪些地区",
+   "layout": "versus",
+   "headline": "Instinct 在 [[3 个地区]]\n仍可用",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [
+    {
+     "title": "仍可用",
+     "items": [
+      "欧洲",
+      "巴西",
+      "土耳其"
+     ]
+    },
+    {
+     "title": "受限制",
+     "items": [
+      "美国",
+      "大多数其他国家"
+     ]
+    }
+   ],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Engadget",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "regulator scrutiny",
+   "kicker": "监管压力",
+   "layout": "text",
+   "headline": "英国反垄断机构\n[[宣布调查]] Meta",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "调查是否违反竞争法",
+    "欧盟委员会今年稍早",
+    "已下令开放第三方 chatbot"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Engadget",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "Instinct user base",
+   "kicker": "Instinct 背景",
+   "layout": "text",
+   "headline": "Instinct 称有\n[[数百万]]活跃用户",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "已推出首个 Android app",
+    "iOS 版为 early access"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Engadget",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "founder quote closing",
+   "kicker": "创办人回应",
+   "layout": "quote",
+   "headline": "「可继续在其他渠道\n使用 Instinct，\n记忆与任务随你转移」",
+   "size": 88,
+   "attr": "— Noah Shinn，Instinct 创办人",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Engadget",
+   "hero": "",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "据创办人 Noah Shinn，Meta 将从 12月14日起限制 Instinct 使用 WhatsApp。",
+  "Instinct 在欧洲、巴西和土耳其仍可用。",
+  "Meta 发言人称通用型 AI 助手不得使用 WhatsApp Business API。",
+  "英国反垄断机构已宣布调查 Meta 阻止对手 AI agent 的做法。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Meta",
+  "#WhatsApp",
+  "#Instinct",
+  "#Antitrust",
+  "#科技新闻"
+ ],
+ "facts": [
+  {
+   "claim": "Meta restricting from December 14, per founder Noah Shinn",
+   "verbatim": "On December 14, Meta is restricting how personal assistants can use WhatsApp,",
+   "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"
+  },
+  {
+   "claim": "Instinct remains available in Europe, Brazil, Turkey",
+   "verbatim": "Instinct will remain available on WhatsApp in Europe, Brazil, and Turkey.",
+   "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"
+  },
+  {
+   "claim": "Blocked in most countries",
+   "verbatim": "Meta is blocking a rival AI agent from WhatsApp in most countries",
+   "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"
+  },
+  {
+   "claim": "Meta spokesperson statement",
+   "verbatim": "General purpose AI assistants are not permitted to use the WhatsApp Business API,",
+   "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"
+  },
+  {
+   "claim": "EC order",
+   "verbatim": "The European Commission ordered Meta to allow third-party AI chatbots on WhatsApp earlier this year",
+   "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"
+  },
+  {
+   "claim": "UK regulator investigation",
+   "verbatim": "the UK's antitrust regulator announced an investigation into whether Meta's decision to block rival agents violates competition laws",
+   "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"
+  },
+  {
+   "claim": "Instinct millions of users",
+   "verbatim": "The startup has said it has \"millions\" of active users.",
+   "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"
+  },
+  {
+   "claim": "Android app and iOS early access",
+   "verbatim": "the company just released its first standalone app for Android (an iOS version is in \"early access\")",
+   "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"
+  },
+  {
+   "claim": "Shinn quote: continue on other channels",
+   "verbatim": "You can continue using Instinct on any of the other channels with your memory, connected accounts, and ongoing tasks moving with you,",
+   "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"
+  }
+ ]
+}

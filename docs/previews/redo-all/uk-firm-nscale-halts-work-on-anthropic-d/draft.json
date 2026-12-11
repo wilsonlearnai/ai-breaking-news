@@ -1,0 +1,184 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "carousel",
+ "arc": "blend",
+ "arc_reason": "Hook, company statement, financing timeline, Nvidia numbers, then the Microsoft contract.",
+ "slide_plan_reason": "5 slides, each with a new fact: hook, statement, financing timeline, Nvidia loan, Microsoft contract.",
+ "slides": [
+  {
+   "purpose": "hook",
+   "kicker": "发生什么事",
+   "layout": "photo",
+   "headline": "Nscale 暂停施工\nAnthropic [[US$45B]] 项目",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "West Virginia 数据中心"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Guardian / Reuters",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "company statement",
+   "kicker": "公司声明",
+   "layout": "quote",
+   "headline": "「管理式缩减施工，\n以便处理项目融资」",
+   "size": 100,
+   "attr": "— Nscale，公司声明",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Guardian",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "financing timeline",
+   "kicker": "融资时间",
+   "layout": "text",
+   "headline": "融资预计\n[[2027 年第一季度]]完成",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "Nscale：融资完成后",
+    "施工将恢复并加速"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Guardian",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "Nvidia financing",
+   "kicker": "Nvidia 贷款",
+   "layout": "table",
+   "headline": "Nvidia 同意\n[[US$1B]] 贷款",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [
+    {
+     "k": "9月",
+     "v": "同意 US$1B 贷款"
+    },
+    {
+     "k": "预期",
+     "v": "再获 US$1B"
+    },
+    {
+     "k": "现状",
+     "v": "第二笔未到位"
+    },
+    {
+     "k": "持股",
+     "v": "Nvidia 逾 5%"
+    },
+    {
+     "k": "文件",
+     "v": "11月提交 SEC"
+    }
+   ],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Guardian",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "Microsoft contract",
+   "kicker": "另一项目",
+   "layout": "text",
+   "headline": "Microsoft 取消\nEssex [[supercomputer]] 租约",
+   "size": 88,
+   "attr": "",
+   "body": [
+    "Nscale 在 Essex 兴建",
+    "预计成本逾 £1B",
+    "目前没有主要客户"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Guardian",
+   "hero": "",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "Nvidia 支持的 Nscale 暂停 West Virginia 数据中心施工",
+  "该数据中心为 Anthropic 而建，Anthropic 8月称最多投入 US$45B",
+  "Nscale 称项目融资预计 2027 年第一季度完成",
+  "Nscale 另一项目 Essex，Microsoft 已取消租约"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Nscale",
+  "#Anthropic",
+  "#Nvidia",
+  "#datacentre",
+  "#Microsoft"
+ ],
+ "facts": [
+  {
+   "claim": "Nscale halted work on West Virginia datacentre, Nvidia-backed",
+   "verbatim": "said it would “temporarily pause” work on a huge datacentre cluster in the hills of West Virginia",
+   "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
+  },
+  {
+   "claim": "Anthropic US$45B",
+   "verbatim": "which in August said it would spend up to $45bn using the site to power its AI models",
+   "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
+  },
+  {
+   "claim": "Nscale statement quote",
+   "verbatim": "it was doing a “managed ramp-down” of construction at the site in order to give the company time to “address project financing”",
+   "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
+  },
+  {
+   "claim": "Financing expected Q1 2027",
+   "verbatim": "Project construction will resume and accelerate after the project financing is closed, which is expected to be in the first quarter of 2027",
+   "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
+  },
+  {
+   "claim": "Nvidia loan US$1B and further US$1B not materialised, November SEC filing",
+   "verbatim": "In a November filing with the US Securities and Exchange Commission, Nscale said it had agreed to a $1bn loan from Nvidia in September, and was anticipating a further $1bn. The second sum has not materialised",
+   "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
+  },
+  {
+   "claim": "Nvidia holds over 5%",
+   "verbatim": "Nscale has said the chipmaker holds over 5% of its shares since last October",
+   "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
+  },
+  {
+   "claim": "Microsoft dropped Essex contract",
+   "verbatim": "Microsoft was dropping its contract to rent capacity from a “supercomputer” Nscale was building in Essex",
+   "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
+  },
+  {
+   "claim": "Essex project cost over £1bn",
+   "verbatim": "Nscale remains on the hook to build a development projected to cost more than £1bn without a major client",
+   "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
+  }
+ ]
+}

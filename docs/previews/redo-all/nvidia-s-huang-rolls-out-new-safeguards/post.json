@@ -1,0 +1,110 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 马来西亚",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "kicker": "发生什么事",
+   "headline": "Huang 向国会承诺\nNvidia 保留[[系统所有权]]",
+   "layout": "photo",
+   "source": "Engadget / BBC",
+   "body": [
+    "众议院情报委员会闭门作证"
+   ],
+   "photo": "/tmp/dry/nvidia-s-huang-rolls-out-new-safeguards/photo1.jpg",
+   "credit": "图片：Engadget",
+   "_src": "https://www.engadget.com/img/gallery/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/l-intro-1796939373.jpg",
+   "crop": [
+    100,
+    50,
+    30
+   ]
+  },
+  {
+   "kicker": "新框架",
+   "headline": "Nvidia 的[[新做法]]",
+   "rows": [
+    [
+     "所有权",
+     "Nvidia 保留系统所有权"
+    ],
+    [
+     "追踪",
+     "Fleet Intelligence"
+    ],
+    [
+     "核查",
+     "验证每个 GPU 位置与身份"
+    ],
+    [
+     "检查",
+     "定期现场检查"
+    ]
+   ],
+   "layout": "table",
+   "source": "Engadget"
+  },
+  {
+   "kicker": "他怎么说",
+   "headline": "「云服务商不能转售\n不属于它的系统」",
+   "attr": "— Jensen Huang，Nvidia CEO",
+   "layout": "quote",
+   "source": "Engadget",
+   "photo": "/tmp/dry/nvidia-s-huang-rolls-out-new-safeguards/face_JensenHuang.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "crop": [
+    100,
+    50,
+    15
+   ]
+  },
+  {
+   "kicker": "背景",
+   "headline": "Megaspeed 与 [[Malaysia]]",
+   "layout": "text",
+   "source": "BBC",
+   "body": [
+    "美国自 2024 年调查",
+    "指控，未证实：协助运芯片",
+    "Nvidia 称 Malaysia 查无证据"
+   ],
+   "photo": "/tmp/dry/nvidia-s-huang-rolls-out-new-safeguards/photo1.jpg",
+   "credit": "图片：Engadget",
+   "_src": "https://www.engadget.com/img/gallery/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/l-intro-1796939373.jpg",
+   "crop": [
+    150,
+    50,
+    35
+   ]
+  },
+  {
+   "kicker": "议员反应",
+   "headline": "「引出的问题\n比答案更多」",
+   "attr": "— Ami Bera，民主党众议员",
+   "layout": "quote",
+   "source": "BBC",
+   "body": [
+    "两党议员均表示不满"
+   ]
+  },
+  {
+   "kicker": "下一步",
+   "headline": "国会审查[[将升级]]",
+   "rows": [
+    [
+     "下周",
+     "Howard Lutnick 赴参议院银行委员会作证"
+    ],
+    [
+     "明年",
+     "议员考虑向董事会发传票"
+    ]
+   ],
+   "layout": "table",
+   "source": "BBC"
+  }
+ ]
+}

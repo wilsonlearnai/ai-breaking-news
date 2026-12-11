@@ -1,0 +1,88 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "kicker": "发生什么事",
+   "headline": "Nvidia 将 Huang\n底薪降至 [[US$1]]",
+   "layout": "text",
+   "source": "Wired / BBC",
+   "body": [
+    "至 2028 年 1 月无现金奖励"
+   ]
+  },
+  {
+   "kicker": "公司警告",
+   "headline": "「出口管制合规事项\n的潜在罚款与处罚\n有合理可能，且可能重大」",
+   "attr": "— Nvidia，向 SEC 提交的文件",
+   "layout": "quote",
+   "source": "Wired"
+  },
+  {
+   "kicker": "多方调查",
+   "headline": "Nvidia 被 [[多方]] 调查",
+   "rows": [
+    [
+     "调查方",
+     "SEC、司法部、商务部"
+    ],
+    [
+     "地方",
+     "多个州当局"
+    ],
+    [
+     "传票",
+     "2025 年 12 月 大陪审团"
+    ],
+    [
+     "涉及",
+     "Megaspeed"
+    ]
+   ],
+   "layout": "table",
+   "source": "Wired"
+  },
+  {
+   "kicker": "指控与否认",
+   "headline": "Megaspeed [[指控]] 未证实",
+   "cols": [
+    [
+     "指控，未证实",
+     [
+      "Megaspeed 被指转运 chip 到中国",
+      "Alice Huang 被指为中国情报人员"
+     ]
+    ],
+    [
+     "否认",
+     [
+      "Huang 称不认为 Megaspeed 曾转运 chip 到中国实体"
+     ]
+    ]
+   ],
+   "layout": "versus",
+   "source": "Wired / BBC",
+   "photo": "/tmp/dry/nvidia-cuts-jensen-huang-s-pay-to-1-and/face_JensenHuang.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "crop": [
+    100,
+    50,
+    15
+   ]
+  },
+  {
+   "kicker": "下一步",
+   "headline": "[[8 起]]股东诉讼\n刚开始",
+   "layout": "text",
+   "source": "Wired",
+   "body": [
+    "Huang 将出席闭门听证会",
+    "众议院情报委员会"
+   ]
+  }
+ ]
+}

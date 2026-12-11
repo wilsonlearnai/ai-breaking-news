@@ -1,0 +1,35 @@
+{
+ "pass": false,
+ "summary": "The slide 1 face (Jensen Huang) fits the story. However, every Chinese character renders as a box, so the carousel is unreadable as rendered. Text-only slides 3 to 5 also leave big empty areas.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "other",
+   "severity": "major",
+   "detail": "On every slide, all Chinese characters render as empty boxes (tofu). Only the English words and numbers are readable, including the headline, kicker, body, and source labels. The carousel can't be read as rendered. The slide 1 hook is unreadable.",
+   "fix": "Embed or install a CJK font (e.g. Noto Sans CJK SC) in the renderer, then re-render all slides and recheck for cut-off text."
+  },
+  {
+   "slide": 3,
+   "kind": "blank_area",
+   "severity": "major",
+   "detail": "The text-only card has a small block of text in the middle. The top third and the bottom 40% are empty, so it looks unfinished.",
+   "fix": "Enlarge the headline and body text, or add content such as a key figure or icon, so the card fills its space."
+  },
+  {
+   "slide": 5,
+   "kind": "blank_area",
+   "severity": "major",
+   "detail": "The last slide has a small text block with a large empty area above and below it. It looks unfinished and doesn't land as a closing slide.",
+   "fix": "Enlarge the text and add a clear closing line or takeaway so the final slide fills the card and feels like the end."
+  },
+  {
+   "slide": 4,
+   "kind": "blank_area",
+   "severity": "minor",
+   "detail": "The text sits in the upper-middle, and the bottom 35% of the card is empty.",
+   "fix": "Enlarge the text or centre the block vertically."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

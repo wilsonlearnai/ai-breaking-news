@@ -1,0 +1,150 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "carousel",
+ "arc": "blend",
+ "arc_reason": "Product announcement with a key number, a product list and availability details, so no teaser chain is needed.",
+ "slide_plan_reason": "Three slides: the announcement, the product range, and the market background and availability, each with its own new facts.",
+ "slides": [
+  {
+   "purpose": "hook",
+   "kicker": "发生什么事",
+   "layout": "text",
+   "headline": "Kodak 重启 microfilm\n称可保存 [[500 年]]",
+   "size": 112,
+   "attr": "",
+   "body": [
+    "目的：防范 cyberattack",
+    "与数据丢失"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Engadget / Lowyat.NET",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "product range",
+   "kicker": "产品",
+   "layout": "table",
+   "headline": "Kodak 推出\n[[全系列]] microfilm",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [
+    {
+     "k": "底片",
+     "v": "camera negative film"
+    },
+    {
+     "k": "复制",
+     "v": "duplicating film，2 种"
+    },
+    {
+     "k": "存档",
+     "v": "document archiving film"
+    },
+    {
+     "k": "尺寸",
+     "v": "16mm 与 35mm"
+    }
+   ],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Engadget / Lowyat.NET",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "market background and availability",
+   "kicker": "背景",
+   "layout": "table",
+   "headline": "最后一家大型供应商\n[[两年前]]退出市场",
+   "size": 88,
+   "attr": "",
+   "body": [],
+   "rows": [
+    {
+     "k": "开售",
+     "v": "2027 年起，全球"
+    },
+    {
+     "k": "经销",
+     "v": "英国 Genus"
+    },
+    {
+     "k": "Kodak 称",
+     "v": "无需 software update"
+    },
+    {
+     "k": "Kodak 称",
+     "v": "无需 hardware migration"
+    }
+   ],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Lowyat.NET / Engadget",
+   "hero": "",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "Kodak 宣布重启 microfilm 生产，称产品可保存 500 年",
+  "产品包括 camera negative film、duplicating film、document archiving film",
+  "2027 年起经英国 Genus 发售"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Kodak",
+  "#Microfilm",
+  "#Cybersecurity",
+  "#科技新闻"
+ ],
+ "facts": [
+  {
+   "claim": "Kodak returning to microfilm manufacturing to protect against cyberattacks and data loss",
+   "verbatim": "to microfilm manufacturing as organisations adopt hybrid strategies that pair analogue and digital storage to further protect their digital archives against cyberattacks and data loss",
+   "url": "https://www.lowyat.net/2026/411422/kodak-brings-back-microfilm-storage/"
+  },
+  {
+   "claim": "500 years",
+   "verbatim": "made to last 500 years when processed and stored to archival standards",
+   "url": "https://www.lowyat.net/2026/411422/kodak-brings-back-microfilm-storage/"
+  },
+  {
+   "claim": "Product types and worldwide",
+   "verbatim": "plans to start offering camera negative film, duplicating film and document archiving film worldwide next year",
+   "url": "https://www.engadget.com/2342480/kodak-is-bringing-back-microfilm-pitching-it-as-a-defense-against-cyberattacks/"
+  },
+  {
+   "claim": "Two duplicating types, 16mm and 35mm",
+   "verbatim": "two types of duplicating microfilm, in both 16mm and 35mm sizes",
+   "url": "https://www.lowyat.net/2026/411422/kodak-brings-back-microfilm-storage/"
+  },
+  {
+   "claim": "2027 start and Genus UK-based distributor",
+   "verbatim": "will be available starting in 2027 through its exclusive distribution partner, the UK-based Genus",
+   "url": "https://www.lowyat.net/2026/411422/kodak-brings-back-microfilm-storage/"
+  },
+  {
+   "claim": "no software updates or hardware migrations",
+   "verbatim": "won’t become obsolete as systems change and requires no software updates, hardware migrations, or constant power consumption",
+   "url": "https://www.lowyat.net/2026/411422/kodak-brings-back-microfilm-storage/"
+  },
+  {
+   "claim": "Last major provider left two years ago",
+   "verbatim": "the last major microfilm provider left the market two years ago",
+   "url": "https://www.engadget.com/2342480/kodak-is-bringing-back-microfilm-pitching-it-as-a-defense-against-cyberattacks/"
+  }
+ ]
+}

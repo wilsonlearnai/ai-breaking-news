@@ -1,0 +1,93 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "kicker": "发生什么事",
+   "headline": "OpenAI 公布 ChatGPT\n每次平均耗电 [[2.9Wh]]",
+   "layout": "text",
+   "source": "Malay Mail / OpenAI",
+   "body": [
+    "相当于 2 分钟多的电视"
+   ]
+  },
+  {
+   "kicker": "关键数字",
+   "headline": "每次 query\n[[平均]]用量",
+   "rows": [
+    [
+     "耗电",
+     "2.9Wh"
+    ],
+    [
+     "数据中心用水",
+     "0.97ml"
+    ],
+    [
+     "发电用水（仅美国）",
+     "11ml"
+    ],
+    [
+     "碳排放",
+     "1.5g CO₂e"
+    ]
+   ],
+   "layout": "table",
+   "source": "OpenAI"
+  },
+  {
+   "kicker": "中位数 vs P90",
+   "headline": "少数大型 query\n拉高[[平均值]]",
+   "cols": [
+    [
+     "中位数",
+     [
+      "耗电 0.33Wh",
+      "用水 0.002ml"
+     ]
+    ],
+    [
+     "第 90 百分位",
+     [
+      "耗电 2.7Wh",
+      "用水 1.0ml"
+     ]
+    ]
+   ],
+   "layout": "versus",
+   "source": "OpenAI / Wired"
+  },
+  {
+   "kicker": "专家怎么说",
+   "headline": "「迄今 AI 模型开发商\n中最全面的披露」",
+   "attr": "— Sasha Luccioni，Sustainable AI Group 联合创办人",
+   "layout": "quote",
+   "source": "Malay Mail"
+  },
+  {
+   "kicker": "变化与局限",
+   "headline": "耗电降 [[27%]]\n但整体数据未公布",
+   "cols": [
+    [
+     "3 月至 7 月",
+     [
+      "平均耗电降 27%",
+      "数据中心用水降 49%"
+     ]
+    ],
+    [
+     "局限",
+     [
+      "样本略超 1/4",
+      "未公布整体用水"
+     ]
+    ]
+   ],
+   "layout": "versus",
+   "source": "OpenAI / Wired"
+  }
+ ]
+}

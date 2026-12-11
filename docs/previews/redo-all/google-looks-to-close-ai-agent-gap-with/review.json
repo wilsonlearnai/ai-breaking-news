@@ -1,0 +1,28 @@
+{
+ "pass": false,
+ "summary": "Every Chinese character renders as a box, which blocks posting. Fix the font and re-render. Minor: slide 5 repeats its headline fact in a table row, and slide 3 has an empty bottom third. The Pichai photo on slide 6 matches the name.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "other",
+   "severity": "major",
+   "detail": "On every slide the Chinese characters render as empty boxes (tofu). Only the Latin text and numbers are readable, so the carousel can't be read. The CJK font is missing or not embedded in the render.",
+   "fix": "Use a font that includes Chinese glyphs (e.g. Noto Sans CJK SC) and re-render all slides."
+  },
+  {
+   "slide": 5,
+   "kind": "repeated_text",
+   "severity": "minor",
+   "detail": "The headline says individual minis don't count as extra paid seats, and the table row 个别 minis / 不算额外席位 says the same thing again.",
+   "fix": "Change that row to a new fact (e.g. what counts as a seat) or drop it."
+  },
+  {
+   "slide": 3,
+   "kind": "blank_area",
+   "severity": "minor",
+   "detail": "The quote sits in the upper-middle and the bottom third of the card is empty.",
+   "fix": "Centre the quote block vertically or enlarge the quote text."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

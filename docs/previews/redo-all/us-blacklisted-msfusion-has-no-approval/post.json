@@ -1,0 +1,108 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 马来西亚",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "kicker": "发生什么事",
+   "headline": "MSFusion 无批准\n运营 [[data centres]]",
+   "layout": "text",
+   "source": "Lowyat.NET",
+   "body": [
+    "Megaspeed 关联公司"
+   ],
+   "photo": "/tmp/dry/us-blacklisted-msfusion-has-no-approval/photo1.jpg",
+   "credit": "图片：Lowyat.NET",
+   "_src": "https://www.lowyat.net/wp-content/uploads/2026/12/MSFusion.webp",
+   "crop": [
+    100,
+    50,
+    30
+   ]
+  },
+  {
+   "kicker": "部长说",
+   "headline": "「就 MITI 而言\nMSFusion 没有批准\n运营 data centres」",
+   "attr": "— Johari Abdul Ghani，贸易部长",
+   "layout": "quote",
+   "source": "Lowyat.NET"
+  },
+  {
+   "kicker": "背景",
+   "headline": "美国上月将 [[2 家]]\n大马公司列入黑名单",
+   "layout": "text",
+   "source": "Lowyat.NET",
+   "body": [
+    "与 Megaspeed 有关联",
+    "涉转运 NVIDIA chip",
+    "指控，未证实"
+   ],
+   "photo": "/tmp/dry/us-blacklisted-msfusion-has-no-approval/photo1.jpg",
+   "credit": "图片：Lowyat.NET",
+   "_src": "https://www.lowyat.net/wp-content/uploads/2026/12/MSFusion.webp",
+   "crop": [
+    150,
+    50,
+    35
+   ]
+  },
+  {
+   "kicker": "柔佛地段",
+   "headline": "Johor 地段 [[52 acres]]",
+   "rows": [
+    [
+     "购入时间",
+     "August 2025"
+    ],
+    [
+     "土地价格",
+     "RM263.2M"
+    ],
+    [
+     "规划电力",
+     "300 MW"
+    ],
+    [
+     "用水分配",
+     "约 1.06M 公升/日"
+    ]
+   ],
+   "layout": "table",
+   "source": "Lowyat.NET"
+  },
+  {
+   "kicker": "现场情况",
+   "headline": "工地有结构\n但没有施工",
+   "cols": [
+    [
+     "Reuters 实地",
+     [
+      "有部分完工结构",
+      "当时没有施工活动"
+     ]
+    ],
+    [
+     "Johor 官员",
+     [
+      "Lee Ting Han 表示",
+      "当局未下令停工"
+     ]
+    ]
+   ],
+   "layout": "versus",
+   "source": "Lowyat.NET"
+  },
+  {
+   "kicker": "调查中",
+   "headline": "另一家 [[Speedmatrix]]\nMITI 仍在调查",
+   "layout": "text",
+   "source": "Lowyat.NET",
+   "body": [
+    "查 AI chip 是否转运",
+    "若有，是否合法"
+   ]
+  }
+ ]
+}

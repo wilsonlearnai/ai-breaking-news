@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The layout is mostly sound: the photo cover, the correct Wes Moore face on slide 4, and the build from hook to quote to confirmed-vs-unknown. The blocking problem is that every Chinese character renders as a tofu box, so no slide can be read. Re-render with a CJK font and recheck all slides. Minor: the cover's building sign is tight against the top edge.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "other",
+   "severity": "major",
+   "detail": "All Chinese text on every slide (headlines, body, kickers, quote, source labels) renders as empty boxes (tofu). The CJK font is missing or not embedded in the render, so the carousel is unreadable. Latin text and numbers (17, AI, DoorDash, Wes Moore) display fine.",
+   "fix": "Re-render with a CJK font installed and embedded (e.g. Noto Sans CJK SC), then check that all Chinese characters display on all 5 slides."
+  },
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "minor",
+   "detail": "The cover photo shows the 'DEPARTMENT OF LABOR BUILDING' sign tight against the top edge, and it looks slightly clipped.",
+   "fix": "Shift or crop the photo so the sign sits fully inside the frame, or choose a looser crop."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

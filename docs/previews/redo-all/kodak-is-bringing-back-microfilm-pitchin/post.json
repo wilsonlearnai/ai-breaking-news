@@ -1,0 +1,86 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "kicker": "发生什么事",
+   "headline": "Kodak 重启 microfilm\n称可保存 [[500 年]]",
+   "layout": "text",
+   "source": "Engadget / Lowyat.NET",
+   "body": [
+    "目的：防范 cyberattack",
+    "与数据丢失"
+   ],
+   "photo": "/tmp/dry/kodak-is-bringing-back-microfilm-pitchin/photo1.jpg",
+   "credit": "图片：Engadget",
+   "_src": "https://www.engadget.com/img/gallery/kodak-is-bringing-back-microfilm-pitching-it-as-a-defense-against-cyberattacks/l-intro-1796927527.jpg",
+   "crop": [
+    100,
+    50,
+    30
+   ]
+  },
+  {
+   "kicker": "产品",
+   "headline": "Kodak 推出\n[[全系列]] microfilm",
+   "rows": [
+    [
+     "底片",
+     "camera negative film"
+    ],
+    [
+     "复制",
+     "duplicating film，2 种"
+    ],
+    [
+     "存档",
+     "document archiving film"
+    ],
+    [
+     "尺寸",
+     "16mm 与 35mm"
+    ]
+   ],
+   "layout": "table",
+   "source": "Engadget / Lowyat.NET",
+   "photo": "/tmp/dry/kodak-is-bringing-back-microfilm-pitchin/photo2.jpg",
+   "credit": "图片：Lowyat.NET",
+   "_src": "https://www.lowyat.net/wp-content/uploads/2026/11/Kodak-SlideTag-3.webp"
+  },
+  {
+   "kicker": "背景",
+   "headline": "最后一家大型供应商\n[[两年前]]退出市场",
+   "rows": [
+    [
+     "开售",
+     "2027 年起，全球"
+    ],
+    [
+     "经销",
+     "英国 Genus"
+    ],
+    [
+     "Kodak 称",
+     "无需 software update"
+    ],
+    [
+     "Kodak 称",
+     "无需 hardware migration"
+    ]
+   ],
+   "layout": "table",
+   "source": "Engadget / Lowyat.NET",
+   "photo": "/tmp/dry/kodak-is-bringing-back-microfilm-pitchin/photo1.jpg",
+   "credit": "图片：Engadget",
+   "_src": "https://www.engadget.com/img/gallery/kodak-is-bringing-back-microfilm-pitching-it-as-a-defense-against-cyberattacks/l-intro-1796927527.jpg",
+   "crop": [
+    150,
+    50,
+    35
+   ]
+  }
+ ]
+}

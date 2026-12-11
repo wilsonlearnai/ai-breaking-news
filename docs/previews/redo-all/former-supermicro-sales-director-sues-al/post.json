@@ -1,0 +1,114 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "kicker": "发生什么事",
+   "headline": "前销售总监 [[指控]]\nSupermicro 开除他",
+   "layout": "photo",
+   "source": "CNBC",
+   "body": [
+    "指控，未证实",
+    "警告约一个月后被开除"
+   ],
+   "photo": "/tmp/dry/former-supermicro-sales-director-sues-al/photo1.jpg",
+   "credit": "图片：CNBC",
+   "_src": "https://image.cnbcfm.com/api/v1/image/108073888-17338500512024-12-10t145431z_1319367412_rc2embam2lke_rtrmadp_0_reuters-next.jpeg?v=1733850408&w=1920&h=1080",
+   "crop": [
+    100,
+    50,
+    30
+   ]
+  },
+  {
+   "kicker": "他指控",
+   "headline": "2023年7月备忘\n称 Nvidia 硬件已交付",
+   "layout": "text",
+   "source": "CNBC",
+   "body": [
+    "Brown 回信警告",
+    "称联邦规定禁止销售",
+    "抄送 Liang、Liaw"
+   ],
+   "photo": "/tmp/dry/former-supermicro-sales-director-sues-al/photo1.jpg",
+   "credit": "图片：CNBC",
+   "_src": "https://image.cnbcfm.com/api/v1/image/108073888-17338500512024-12-10t145431z_1319367412_rc2embam2lke_rtrmadp_0_reuters-next.jpeg?v=1733850408&w=1920&h=1080",
+   "crop": [
+    150,
+    50,
+    35
+   ]
+  },
+  {
+   "kicker": "时间线",
+   "headline": "从入职到 [[起诉]]",
+   "events": [
+    [
+     "June 2022",
+     "Brown 加入 Supermicro"
+    ],
+    [
+     "July 2023",
+     "备忘发给销售团队"
+    ],
+    [
+     "August 2023",
+     "Brown 被解雇"
+    ],
+    [
+     "Oct. 7",
+     "在 Charlotte 联邦法院起诉"
+    ]
+   ],
+   "layout": "timeline",
+   "source": "CNBC"
+  },
+  {
+   "kicker": "双方说法",
+   "headline": "解雇原因\n[[各执一词]]",
+   "cols": [
+    [
+     "Brown 指控",
+     [
+      "称因警告而被解雇",
+      "称公司限制他用销售工具"
+     ]
+    ],
+    [
+     "被告回应",
+     [
+      "称他业绩差",
+      "称该交易从未发生"
+     ]
+    ]
+   ],
+   "layout": "versus",
+   "source": "CNBC"
+  },
+  {
+   "kicker": "目前状况",
+   "headline": "诉讼 [[尚无定论]]",
+   "cols": [
+    [
+     "已知",
+     [
+      "Nov. 24 被告申请驳回",
+      "Supermicro 拒绝置评"
+     ]
+    ],
+    [
+     "未决",
+     [
+      "驳回申请仍未决",
+      "指控未经法庭证实"
+     ]
+    ]
+   ],
+   "layout": "versus",
+   "source": "CNBC"
+  }
+ ]
+}

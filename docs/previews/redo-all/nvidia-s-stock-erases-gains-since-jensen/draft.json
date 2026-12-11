@@ -1,0 +1,176 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "carousel",
+ "arc": "blend",
+ "arc_reason": "Starts with the number, then a table, then separate new risks and pressures, so no single arc fits.",
+ "slide_plan_reason": "Five slides: hook, key numbers, filing risks, Nscale pause, Congress scrutiny; each adds one new fact. The reported problem is a font rendering fault, so the copy is kept and only simplified (plain punctuation).",
+ "slides": [
+  {
+   "purpose": "hook",
+   "kicker": "发生什么事",
+   "layout": "photo",
+   "headline": "Nvidia 股价单日跌 [[5.5%]]\nHuang 回归涨幅吐尽",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "收于 US$125.57"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Jensen_Huang",
+   "source": "TechCrunch",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "key numbers",
+   "kicker": "关键数字",
+   "layout": "table",
+   "headline": "回到 Huang [[复任前]]\n的水平",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [
+    {
+     "k": "收盘价",
+     "v": "US$125.57"
+    },
+    {
+     "k": "单日跌幅",
+     "v": "5.5%"
+    },
+    {
+     "k": "高于复任前",
+     "v": "仅 4 cents"
+    },
+    {
+     "k": "Huang 复任 CEO",
+     "v": "11月23日"
+    },
+    {
+     "k": "复任时增加市值",
+     "v": "近 US$1T"
+    }
+   ],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "TechCrunch",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "filing risks",
+   "kicker": "新风险",
+   "layout": "text",
+   "headline": "周三 filing 列出\n[[新风险]]",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "包括出口规则罚款",
+    "罚款可能属重大"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "TechCrunch / NYT",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "partner pause",
+   "kicker": "合作伙伴",
+   "layout": "text",
+   "headline": "Nscale 暂停\nWest Virginia [[data centre]]",
+   "size": 88,
+   "attr": "",
+   "body": [
+    "本周宣布，先处理融资",
+    "neocloud 公司融资遇困难"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "TechCrunch",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "Congress scrutiny",
+   "kicker": "国会",
+   "layout": "text",
+   "headline": "国会加强审查\n[[Huang]] 和 Nvidia",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "NYT 报道股价承压",
+    "公司交出延迟的 filing"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "NYT / TechCrunch",
+   "hero": "",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "Nvidia 股价最新收于 US$125.57，下跌 5.5%，仅比 Huang 11月23日复任 CEO 前高出 4 cents。",
+  "Huang 复任时，股价涨幅为公司增加近 US$1T 市值。",
+  "周三 filing 列出新风险，包括可能属重大的出口规则罚款。",
+  "Nscale 暂停 West Virginia data centre 工程，国会加强审查。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Nvidia",
+  "#JensenHuang",
+  "#chip",
+  "#datacentre",
+  "#股市"
+ ],
+ "facts": [
+  {
+   "claim": "Closing price, 5.5% drop, 4 cents above pre-return level, return date Nov. 23",
+   "verbatim": "Nvidia’s stock closed Thursday at $125.57, down 5.5% and just 4 cents above where it sat before Huang returned as CEO on Nov. 23.",
+   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+  },
+  {
+   "claim": "Rally added nearly $1 trillion",
+   "verbatim": "The rally that added nearly $1 trillion in value upon his reinstatement has all but vanished.",
+   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+  },
+  {
+   "claim": "Filing risks incl. export-rule fines",
+   "verbatim": "A filing on Wednesday laid out fresh risks , including possible fines tied to export rules that could be material.",
+   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+  },
+  {
+   "claim": "Neocloud partners trouble raising money",
+   "verbatim": "its “neocloud” partners, newer companies that rent out AI computing power, have already had trouble raising money.",
+   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+  },
+  {
+   "claim": "Nscale pausing West Virginia data center",
+   "verbatim": "One, Nscale, said this week it will pause work on a major West Virginia data center while it figures out its financing situation.",
+   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+  },
+  {
+   "claim": "Congress scrutiny and delayed filing",
+   "verbatim": "The company’s share price has faced pressure as Congress stepped up scrutiny of Mr. Huang and the company released a delayed financial filing detailing new and daunting risks.",
+   "url": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html"
+  }
+ ]
+}

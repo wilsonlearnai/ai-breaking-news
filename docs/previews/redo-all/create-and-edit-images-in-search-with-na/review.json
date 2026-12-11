@@ -1,0 +1,42 @@
+{
+ "pass": false,
+ "summary": "The carousel has a major render failure: all Chinese text shows as tofu boxes. Slide 2 reuses the slide 1 promo image at small size with a blank gap. There are also minor repeated labels on slides 3 and 4.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "other",
+   "severity": "major",
+   "detail": "All Chinese text on every slide (kickers, headlines, table labels, source line) renders as empty boxes (tofu). Only the English and digits are readable.",
+   "fix": "Embed a CJK font (e.g. Noto Sans SC) in the renderer and re-render all slides."
+  },
+  {
+   "slide": 2,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is the same product promo card with the 'Nano Banana 3' wordmark that slide 1 uses. It is shrunk to a small box, and a large dark gap sits between it and the title.",
+   "fix": "Use a different relevant visual, or drop the photo and use a text-only layout. Do not reuse the slide 1 image."
+  },
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "minor",
+   "detail": "The hero image is a branded promo graphic with a big 'Nano Banana 3' wordmark, not a news photo.",
+   "fix": "Prefer a cropped product output image without the wordmark, or keep the image only if the wordmark is fully visible."
+  },
+  {
+   "slide": 3,
+   "kind": "repeated_text",
+   "severity": "minor",
+   "detail": "The first two rows both use the label 'Google', and the headline already says Gemini app, which is repeated in row 1.",
+   "fix": "Merge the first two rows, or relabel them as 'App' and 'Flow'."
+  },
+  {
+   "slide": 4,
+   "kind": "repeated_text",
+   "severity": "minor",
+   "detail": "The label '检查处' appears twice, and the 'SynthID' row repeats the headline.",
+   "fix": "Merge the two 检查处 rows into one, and drop or replace the SynthID row."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

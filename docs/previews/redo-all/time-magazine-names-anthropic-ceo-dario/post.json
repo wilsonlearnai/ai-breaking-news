@@ -1,0 +1,86 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "kicker": "发生什么事",
+   "headline": "Anthropic CEO 获选\nTIME [[2026 年度人物]]",
+   "layout": "photo",
+   "source": "The Guardian / BBC",
+   "body": [
+    "Dario Amodei 是创办人"
+   ],
+   "photo": "/tmp/dry/time-magazine-names-anthropic-ceo-dario/face_DarioAmodei.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Dario_Amodei_at_TechCrunch_Disrupt_2023_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "crop": [
+    100,
+    50,
+    15
+   ]
+  },
+  {
+   "kicker": "关键数字",
+   "headline": "Anthropic 上市后\n市值超 [[US$1.5T]]",
+   "rows": [
+    [
+     "上市时间",
+     "11 月"
+    ],
+    [
+     "市值",
+     "超 US$1.5T"
+    ],
+    [
+     "较 IPO 价",
+     "高约 40%"
+    ],
+    [
+     "Amodei 净资产",
+     "超 US$27B（Forbes）"
+    ]
+   ],
+   "layout": "table",
+   "source": "BBC",
+   "photo": "/tmp/dry/time-magazine-names-anthropic-ceo-dario/photo1.jpg",
+   "credit": "图片：BBC",
+   "_src": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6f21/live/e87a72a0-f500-11f1-9150-619ae925e2e7.jpg"
+  },
+  {
+   "kicker": "TIME 怎么说",
+   "headline": "「开创新形态的智能\n道出新时代的\n承诺与风险」",
+   "attr": "— Sam Jacobs，TIME 总编辑",
+   "layout": "quote",
+   "source": "The Guardian"
+  },
+  {
+   "kicker": "他怎么说",
+   "headline": "「这是更复杂、\n更难预测的技术」",
+   "attr": "— Dario Amodei，Anthropic CEO",
+   "layout": "quote",
+   "source": "BBC",
+   "photo": "/tmp/dry/time-magazine-names-anthropic-ceo-dario/face_DarioAmodei.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Dario_Amodei_at_TechCrunch_Disrupt_2023_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "crop": [
+    100,
+    50,
+    22
+   ]
+  },
+  {
+   "kicker": "风险评估",
+   "headline": "Anthropic 上调评估\n[[低]] 改为 [[不确定]]",
+   "layout": "text",
+   "source": "BBC",
+   "body": [
+    "指自动化 AI 研究风险",
+    "另一风险自 8 月上升",
+    "该风险仍列为「低」"
+   ]
+  }
+ ]
+}

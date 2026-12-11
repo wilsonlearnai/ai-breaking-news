@@ -1,0 +1,70 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "kicker": "发生什么事",
+   "headline": "Spotify 裁员 [[5%]]\n约 [[400]] 名员工",
+   "layout": "text",
+   "source": "The Guardian",
+   "body": [
+    "Spotify 周三宣布重组"
+   ]
+  },
+  {
+   "kicker": "他们怎么说",
+   "headline": "「我们的行业正经历\n自盗版和转向移动以来\n最大的转变」",
+   "attr": "— Alex Norström 与 Gustav Söderström，co-CEO",
+   "layout": "quote",
+   "source": "The Guardian"
+  },
+  {
+   "kicker": "关键数字",
+   "headline": "部分国家提议调整\n2027 年或影响约 [[250]] 职位",
+   "layout": "text",
+   "source": "The Guardian",
+   "body": [
+    "Spotify 称有此提议"
+   ]
+  },
+  {
+   "kicker": "重组细节",
+   "headline": "办公室与\n团队调整",
+   "rows": [
+    [
+     "荷兰",
+     "关闭办公室"
+    ],
+    [
+     "德国",
+     "缩减工程团队"
+    ],
+    [
+     "集中城市",
+     "Stockholm、London 等"
+    ]
+   ],
+   "layout": "table",
+   "source": "The Guardian"
+  },
+  {
+   "kicker": "此前预测",
+   "headline": "10 月预计 Q4\n新增 [[10M]] 订阅用户",
+   "layout": "text",
+   "source": "The Guardian",
+   "body": [
+    "利润预测高于 Wall Street 预估"
+   ]
+  },
+  {
+   "kicker": "他们为何现在行动",
+   "headline": "「正因为业务强劲，\n我们现在行动」",
+   "attr": "— Alex Norström 与 Gustav Söderström，co-CEO",
+   "layout": "quote",
+   "source": "The Guardian"
+  }
+ ]
+}
