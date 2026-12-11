@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-11T22:02:43+08:00",
+ "generated_myt": "2026-12-11T22:02:49+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48797747480",
  "agents": {
   "scout": {
@@ -38,11 +38,11 @@
    "story_id": "20261211-2201-supermarkets-banks-government-department"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-11T20:27:27+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-11T22:02:49+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261211-2025-nvidia-backed-nscale-signed-100-billion"
+   "action": "Telegram sent; IG auto-post off",
+   "story_id": "20261211-2201-supermarkets-banks-government-department"
   }
  },
  "history": [
@@ -404,6 +404,14 @@
    "status": "ok",
    "action": "Fixed after 1 rewrite",
    "secs": 5.5,
+   "story_id": "20261211-2201-supermarkets-banks-government-department"
+  },
+  {
+   "at": "2026-12-11T22:02:49+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; IG auto-post off",
+   "secs": null,
    "story_id": "20261211-2201-supermarkets-banks-government-department"
   }
  ]
