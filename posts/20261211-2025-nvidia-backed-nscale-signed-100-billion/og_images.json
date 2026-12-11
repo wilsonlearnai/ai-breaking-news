@@ -1,0 +1,18 @@
+[
+ {
+  "outlet": "CNBC",
+  "url": "https://image.cnbcfm.com/api/v1/image/108365083-1789755531776-gettyimages-2266843677-NVIDIA_GTC.jpeg?v=1789755572&w=1920&h=1080"
+ },
+ {
+  "outlet": "CNBC",
+  "url": "https://image.cnbcfm.com/api/v1/image/108195427-1757328127126-Xpeng_Robot_with_Car.jpg?v=1757328442&w=680&h=680&ffmt=webp&vtcrop=y",
+  "alt": "Xpeng says its own chip now powers every car it sells \u2014 and eyes sales to rival robot, EV makers",
+  "caption": ""
+ },
+ {
+  "outlet": "CNBC",
+  "url": "https://image.cnbcfm.com/api/v1/image/108560064-TD_XPeng_Web00_35_18_01Still002.jpg?v=1795782550&w=473&h=473&ffmt=webp&vtcrop=y",
+  "alt": "Robots, chips, EVs: China\u2019s Xpeng lays out its AI strategy",
+  "caption": ""
+ }
+]

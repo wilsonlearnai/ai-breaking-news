@@ -1,0 +1,49 @@
+{
+ "pass": false,
+ "summary": "The carousel is clean: no text is cut off, no photos are used, and no faces appear. The remaining problems are minor. Slide 3 repeats its headline numbers in the table, and slides 1 and 2 have empty lower areas. Slide 5 ends on a table with no closing takeaway. The automatic fact_check about a face on slide 1 does not apply, because slide 1 has no photo.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: slide 1: allegation story, face only allowed on a quote / response slide",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 3,
+   "kind": "repeated_text",
+   "severity": "minor",
+   "detail": "The headline already gives 合约总值 US$105.8B and 列为活跃 US$6.4B. The table rows then repeat the same two figures.",
+   "fix": "Replace the repeated rows with new details, or shorten the headline so the numbers appear once."
+  },
+  {
+   "slide": 1,
+   "kind": "blank_area",
+   "severity": "minor",
+   "detail": "The bottom third of the hook slide is empty. The only body line is the short 'West Virginia' location, so the card looks sparse.",
+   "fix": "Add a short sub line that gives the stakes, or enlarge the headline to fill the space."
+  },
+  {
+   "slide": 2,
+   "kind": "blank_area",
+   "severity": "minor",
+   "detail": "The lower part of the card is empty beneath the three-row table.",
+   "fix": "Vertically centre the content, or add one more row or a takeaway line."
+  },
+  {
+   "slide": 5,
+   "kind": "no_payoff",
+   "severity": "minor",
+   "detail": "The last slide is another table of measures. It has no closing takeaway, and the story ends flatly.",
+   "fix": "End with one clear closing line, such as what to watch next, so the carousel lands on a conclusion."
+  },
+  {
+   "slide": 1,
+   "kind": "raw_english",
+   "severity": "minor",
+   "detail": "'地点：West Virginia' leaves the place name in English. It is a proper noun, so this is acceptable, but a Chinese form would read more naturally.",
+   "fix": "Write 西弗吉尼亚州 (West Virginia)."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

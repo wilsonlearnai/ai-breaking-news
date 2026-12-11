@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-11T19:51:31+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48776777587",
+ "generated_myt": "2026-12-11T20:27:20+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48782184272",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-11T19:51:31+08:00",
-   "secs": 19.4,
-   "action": "26/26 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-11T20:26:01+08:00",
+   "secs": 14.0,
+   "action": "Picked: Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing (1 outlet(s), AI: funding 4/5)",
+   "story_id": "20261211-2025-nvidia-backed-nscale-signed-100-billion"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-11T19:22:04+08:00",
+   "last_myt": "2026-12-11T20:27:08+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261211-1920-huang-testimony-angers-us-lawmakers-desp"
+   "story_id": "20261211-2025-nvidia-backed-nscale-signed-100-billion"
   },
   "checker": {
    "status": "held",
-   "last_myt": "2026-12-11T19:22:04+08:00",
+   "last_myt": "2026-12-11T20:27:08+08:00",
    "secs": 0.0,
-   "action": "Held: HOLD: - allegation story with fewer than 2 readable outlets",
-   "story_id": "20261211-1920-huang-testimony-angers-us-lawmakers-desp"
+   "action": "Held: HOLD: - slide 1: allegation story, face only allowed on a quote / response slide - allegation story with fewer than 2 readable outlets",
+   "story_id": "20261211-2025-nvidia-backed-nscale-signed-100-billion"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-11T19:22:10+08:00",
-   "secs": 6.4,
-   "action": "Rendered 7 slides",
-   "story_id": "20261211-1920-huang-testimony-angers-us-lawmakers-desp"
+   "last_myt": "2026-12-11T20:26:34+08:00",
+   "secs": 6.9,
+   "action": "Rendered 5 slides",
+   "story_id": "20261211-2025-nvidia-backed-nscale-signed-100-billion"
   },
   "reviewer": {
    "status": "held",
-   "last_myt": "2026-12-11T19:22:17+08:00",
-   "secs": 6.6,
-   "action": "Held: slide 4 blank_area: The lower half of slide 4 is empty below the two short columns. It looks unfinished.; slide 1 bad_photo: The cover face",
-   "story_id": "20261211-1920-huang-testimony-angers-us-lawmakers-desp"
+   "last_myt": "2026-12-11T20:27:20+08:00",
+   "secs": 7.1,
+   "action": "Held: slide 1 fact_check: Checker: slide 1: allegation story, face only allowed on a quote / response slide",
+   "story_id": "20261211-2025-nvidia-backed-nscale-signed-100-billion"
   },
   "publisher": {
    "status": "held",
@@ -261,6 +261,70 @@
    "action": "26/26 feeds ok · 2 candidate(s), AI judge: none breaking",
    "secs": 19.4,
    "story_id": null
+  },
+  {
+   "at": "2026-12-11T20:26:01+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing (1 outlet(s), AI: funding 4/5)",
+   "secs": 14.0,
+   "story_id": "20261211-2025-nvidia-backed-nscale-signed-100-billion"
+  },
+  {
+   "at": "2026-12-11T20:26:27+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 5 slides + caption (blend · Story moves from pause to numbers to a report and denial, then cost measures. · Five slides: hook, project detail, contract nu",
+   "secs": 26.7,
+   "story_id": "20261211-2025-nvidia-backed-nscale-signed-100-billion"
+  },
+  {
+   "at": "2026-12-11T20:26:27+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - allegation story with fewer than 2 readable outlets",
+   "secs": 0.0,
+   "story_id": "20261211-2025-nvidia-backed-nscale-signed-100-billion"
+  },
+  {
+   "at": "2026-12-11T20:26:34+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 5 slides",
+   "secs": 6.9,
+   "story_id": "20261211-2025-nvidia-backed-nscale-signed-100-billion"
+  },
+  {
+   "at": "2026-12-11T20:26:44+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The cover photo is a close-up of the Nscale wordmark, and it is cropped at the left edge so it reads",
+   "secs": 9.3,
+   "story_id": "20261211-2025-nvidia-backed-nscale-signed-100-billion"
+  },
+  {
+   "at": "2026-12-11T20:27:08+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261211-2025-nvidia-backed-nscale-signed-100-billion"
+  },
+  {
+   "at": "2026-12-11T20:27:08+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - slide 1: allegation story, face only allowed on a quote / response slide - allegation story with fewer than 2 readable outlets",
+   "secs": 0.0,
+   "story_id": "20261211-2025-nvidia-backed-nscale-signed-100-billion"
+  },
+  {
+   "at": "2026-12-11T20:27:20+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Held: slide 1 fact_check: Checker: slide 1: allegation story, face only allowed on a quote / response slide",
+   "secs": 7.1,
+   "story_id": "20261211-2025-nvidia-backed-nscale-signed-100-billion"
   }
  ]
 }

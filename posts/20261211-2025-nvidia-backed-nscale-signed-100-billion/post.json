@@ -1,0 +1,102 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "kicker": "发生什么事",
+   "headline": "签下逾 [[US$100B]] 合约\nNscale 暂停旗舰园区",
+   "layout": "text",
+   "source": "CNBC",
+   "body": [
+    "地点：West Virginia"
+   ]
+  },
+  {
+   "kicker": "园区详情",
+   "headline": "Anthropic 租约\n最高 [[US$44.6B]]",
+   "rows": [
+    [
+     "园区",
+     "Monarch Compute Campus"
+    ],
+    [
+     "规模",
+     "8 gigawatt"
+    ],
+    [
+     "计划复工",
+     "明年初"
+    ]
+   ],
+   "layout": "table",
+   "source": "CNBC"
+  },
+  {
+   "kicker": "关键数字",
+   "headline": "合约总值 [[US$105.8B]]\n列为活跃仅 [[US$6.4B]]",
+   "rows": [
+    [
+     "文件",
+     "11 月 12 日 IPO 文件"
+    ],
+    [
+     "合约总值",
+     "US$105.8B"
+    ],
+    [
+     "列为活跃",
+     "US$6.4B"
+    ]
+   ],
+   "layout": "table",
+   "source": "CNBC"
+  },
+  {
+   "kicker": "报道与否认",
+   "headline": "FT 报道董事会谈融资\nNscale [[否认]]出售",
+   "cols": [
+    [
+     "FT 报道",
+     [
+      "董事会将谈融资",
+      "含过桥融资、Nvidia 担保",
+      "知情人：出售属最后手段"
+     ]
+    ],
+    [
+     "Nscale 否认",
+     [
+      "称出售园区说法不实",
+      "称暂停只是暂时",
+      "称仍专注美国基建"
+     ]
+    ]
+   ],
+   "layout": "versus",
+   "source": "CNBC"
+  },
+  {
+   "kicker": "其他动作",
+   "headline": "Nscale 收紧开支\n融资预计 [[2027 Q1]] 完成",
+   "rows": [
+    [
+     "IPO",
+     "推迟至 2027"
+    ],
+    [
+     "Anyscale 收购",
+     "取消，US$1.65B"
+    ],
+    [
+     "融资完成后",
+     "施工「恢复并加速」"
+    ]
+   ],
+   "layout": "table",
+   "source": "CNBC"
+  }
+ ]
+}

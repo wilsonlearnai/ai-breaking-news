@@ -47,5 +47,19 @@
   "audience_fit": 2,
   "reason": "Opinion piece arguing for tech CEO accountability; no concrete new event reported.",
   "outlets": 1
+ },
+ "backed-billion-financing-scrambling-signed": {
+  "breaking": true,
+  "type": "funding",
+  "audience_fit": 4,
+  "reason": "Nscale paused West Virginia AI campus construction while seeking financing despite $100B deals.",
+  "outlets": 1
+ },
+ "global-month-multi-plunges-stocks": {
+  "breaking": false,
+  "type": "market",
+  "audience_fit": 3,
+  "reason": "Stock and oil price moves amid AI trade jitters; market recap, not concrete event.",
+  "outlets": 1
  }
 }

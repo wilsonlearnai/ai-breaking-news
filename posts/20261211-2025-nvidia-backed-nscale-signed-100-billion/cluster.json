@@ -1,0 +1,33 @@
+{
+ "key": "backed-billion-financing-scrambling-signed",
+ "score": 15.7,
+ "outlets": 1,
+ "tech": 6,
+ "my": false,
+ "age_h": 0.3,
+ "headline": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+ "first_seen": "2026-12-11T12:05:24+00:00",
+ "sources": [
+  {
+   "outlet": "CNBC",
+   "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+   "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+   "date": "2026-12-11T12:05:24+00:00",
+   "summary": "Nscale paused construction at its flagship West Virginia AI campus as it seeks financing.",
+   "image_url": "",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "funding",
+  "audience_fit": 4,
+  "reason": "Nscale paused West Virginia AI campus construction while seeking financing despite $100B deals.",
+  "outlets": 1
+ }
+}

@@ -1,0 +1,240 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": true,
+ "format": "carousel",
+ "arc": "blend",
+ "arc_reason": "Story moves from pause to numbers to a report and denial, then cost measures.",
+ "slide_plan_reason": "Five slides: hook, project detail, contract numbers, report vs denial, other measures; each adds a new fact.",
+ "slides": [
+  {
+   "purpose": "hook",
+   "kicker": "发生什么事",
+   "layout": "photo",
+   "headline": "签下逾 [[US$100B]] 合约\nNscale 暂停旗舰园区",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "地点：West Virginia"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "project detail",
+   "kicker": "Monarch 园区",
+   "layout": "table",
+   "headline": "Monarch 园区\n[[8 gigawatt]]",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [
+    {
+     "k": "规模",
+     "v": "8 gigawatt"
+    },
+    {
+     "k": "Anthropic 租约",
+     "v": "最高 US$44.6B"
+    },
+    {
+     "k": "计划复工",
+     "v": "明年初"
+    },
+    {
+     "k": "融资预计完成",
+     "v": "2027 年第一季"
+    }
+   ],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "key numbers",
+   "kicker": "关键数字",
+   "layout": "table",
+   "headline": "合约总值 [[US$105.8B]]\n列为活跃仅 [[US$6.4B]]",
+   "size": 88,
+   "attr": "",
+   "body": [],
+   "rows": [
+    {
+     "k": "文件",
+     "v": "Nov. 12 IPO filing"
+    },
+    {
+     "k": "合约总值",
+     "v": "US$105.8B"
+    },
+    {
+     "k": "列为 active",
+     "v": "US$6.4B"
+    }
+   ],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "report vs denial",
+   "kicker": "报道与否认",
+   "layout": "versus",
+   "headline": "FT 报道董事会谈融资\nNscale [[否认]]出售",
+   "size": 88,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [
+    {
+     "title": "FT 报道",
+     "items": [
+      "董事会将谈融资",
+      "含过桥融资",
+      "含 Nvidia 信用担保"
+     ]
+    },
+    {
+     "title": "Nscale 否认",
+     "items": [
+      "称出售园区说法「false」",
+      "施工暂停属暂时"
+     ]
+    }
+   ],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC / Financial Times",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "other measures",
+   "kicker": "其他动作",
+   "layout": "table",
+   "headline": "IPO 推迟\n并取消 [[US$1.65B]] 收购",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [
+    {
+     "k": "IPO",
+     "v": "推迟至 2027"
+    },
+    {
+     "k": "Anyscale 收购",
+     "v": "取消，US$1.65B"
+    },
+    {
+     "k": "招聘",
+     "v": "AI 基建外放缓"
+    }
+   ],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "Nscale 暂停 West Virginia 的 Monarch Compute Campus 建设，等待完成全部项目融资。",
+  "公司已签下逾 US$100B 长期合约，IPO filing 列出的总值为 US$105.8B，其中 US$6.4B 列为 active。",
+  "FT 报道董事会将讨论融资选项；Nscale 否认出售园区。",
+  "Nscale 预计融资在 2027 年第一季完成，IPO 推迟至 2027。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Nscale",
+  "#Nvidia",
+  "#Anthropic",
+  "#DataCentre",
+  "#IPO"
+ ],
+ "facts": [
+  {
+   "claim": "Nscale paused Monarch construction",
+   "verbatim": "Nvidia-backed Nscale has temporarily paused construction at its Monarch Compute Campus in West Virginia while it works to secure full project financing.",
+   "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html"
+  },
+  {
+   "claim": "Over $100B deals signed",
+   "verbatim": "The company has signed more than $100 billion in long-term deals",
+   "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html"
+  },
+  {
+   "claim": "8 GW and Anthropic lease",
+   "verbatim": "is a massive 8 gigawatt project. Anthropic has agreed to lease capacity in a deal worth up to $44.6 billion.",
+   "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html"
+  },
+  {
+   "claim": "Restart early next year",
+   "verbatim": "Nscale hopes to restart construction early next year, once financing is secured.",
+   "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html"
+  },
+  {
+   "claim": "Financing expected Q1 2027",
+   "verbatim": "after financing for the project is closed, which it expects in the first quarter of 2027.",
+   "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html"
+  },
+  {
+   "claim": "IPO filing contract value",
+   "verbatim": "While Nscale's Nov. 12 IPO filing put the total value of its long-term customer contracts at $105.8 billion",
+   "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html"
+  },
+  {
+   "claim": "Only $6.4B active",
+   "verbatim": "it has classified just $6.4 billion of that as \"active.\"",
+   "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html"
+  },
+  {
+   "claim": "FT report on board talks",
+   "verbatim": "is set to hold talks on financing options, including bridge financing and a new credit backstop with Nvidia, the Financial Times reported on Thursday.",
+   "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html"
+  },
+  {
+   "claim": "Nscale denies selling",
+   "verbatim": "Nscale said that the suggestion that it was selling the site is \"false.\"",
+   "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html"
+  },
+  {
+   "claim": "Pause is temporary",
+   "verbatim": "while we have initiated a temporary pause of construction as we finalize full project financing",
+   "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html"
+  },
+  {
+   "claim": "IPO pushed to 2027",
+   "verbatim": "Nscale has pushed its IPO back to 2027.",
+   "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html"
+  },
+  {
+   "claim": "Anyscale deal cancelled",
+   "verbatim": "Nscale also canceled a $1.65 billion deal to acquire software company Anyscale.",
+   "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html"
+  },
+  {
+   "claim": "Hiring slowed",
+   "verbatim": "slow down hiring across the business except in AI infrastructure and data center construction roles, a person familiar with the matter told CNBC.",
+   "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html"
+  }
+ ]
+}
