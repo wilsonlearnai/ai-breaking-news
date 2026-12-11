@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-11T19:22:24+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48772118463",
+ "generated_myt": "2026-12-11T19:25:39+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48772885594",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-11T19:20:50+08:00",
-   "secs": 14.9,
-   "action": "Picked: Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales (1 outlet(s), AI: policy 5/5)",
-   "story_id": "20261211-1920-huang-testimony-angers-us-lawmakers-desp"
+   "last_myt": "2026-12-11T19:25:39+08:00",
+   "secs": 8.5,
+   "action": "26/26 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -245,6 +245,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261211-1920-huang-testimony-angers-us-lawmakers-desp"
+  },
+  {
+   "at": "2026-12-11T19:25:39+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "26/26 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "secs": 8.5,
+   "story_id": null
   }
  ]
 }
