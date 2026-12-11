@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 全球"
+ },
+ "slides": [
+  {
+   "type": "news",
+   "headline": "[[Dario Amodei]]\n获选 TIME\n[[2026 年度人物]]",
+   "size": 100,
+   "source": "The Guardian / BBC",
+   "art": {
+    "kind": "chip"
+   },
+   "photo": "posts/20261211-1317-time-magazine-names-anthropic-ceo-dario/photo1.jpg",
+   "credit": "图片：The Guardian",
+   "_src": "https://i.guim.co.uk/img/media/746a59a410d2a1dc17654ed41220244c61f00c66/0_43_903_722/master/903.jpg?width=700&dpr=2&s=none&crop=none"
+  },
+  {
+   "type": "news",
+   "headline": "TIME：他开创\n新形态智能",
+   "size": 100,
+   "source": "The Guardian",
+   "art": {
+    "kind": "chip"
+   },
+   "attr": "— Sam Jacobs，TIME 总编辑",
+   "body": [
+    "Anthropic CEO 兼创办人",
+    "旗下 chatbot：Claude",
+    "“引领划时代的竞赛”"
+   ],
+   "photo": "posts/20261211-1317-time-magazine-names-anthropic-ceo-dario/photo2.jpg",
+   "credit": "图片：BBC",
+   "_src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6f21/live/e87a72a0-f500-11f1-9150-619ae925e2e7.jpg"
+  },
+  {
+   "type": "news",
+   "headline": "Anthropic 市值\n超过 US$1.5T",
+   "size": 88,
+   "source": "BBC",
+   "art": {
+    "kind": "chip"
+   },
+   "body": [
+    "11月起在股市交易",
+    "股价比 IPO 价高约 40%",
+    "Forbes：身家超 US$27B"
+   ],
+   "photo": "posts/20261211-1317-time-magazine-names-anthropic-ceo-dario/photo3.jpg",
+   "credit": "图片：BBC",
+   "_src": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6f21/live/e87a72a0-f500-11f1-9150-619ae925e2e7.jpg.webp"
+  },
+  {
+   "type": "news",
+   "headline": "去年 TIME 选\n“AI 架构师”",
+   "size": 100,
+   "source": "BBC",
+   "art": {
+    "kind": "chip"
+   },
+   "body": [
+    "名单已包括 Amodei",
+    "还有 Jensen Huang、Musk 等",
+    "今年只选他一人"
+   ],
+   "teaser": "CBS 专访将于周日播出",
+   "photo": "posts/20261211-1317-time-magazine-names-anthropic-ceo-dario/photo4.jpg",
+   "credit": "图片：BBC",
+   "_src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c855/live/1070d070-f500-11f1-8195-9b194497d3ab.png.webp"
+  }
+ ]
+}

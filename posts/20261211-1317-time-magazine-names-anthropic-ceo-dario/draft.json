@@ -1,0 +1,118 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "slides": [
+  {
+   "headline": "[[Dario Amodei]]\n获选 TIME\n[[2026 年度人物]]",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "teaser": "",
+   "source": "The Guardian / BBC"
+  },
+  {
+   "headline": "TIME：他开创\n新形态智能",
+   "size": 100,
+   "attr": "— Sam Jacobs，TIME 总编辑",
+   "body": [
+    "Anthropic CEO 兼创办人",
+    "旗下 chatbot：Claude",
+    "“引领划时代的竞赛”"
+   ],
+   "teaser": "",
+   "source": "The Guardian"
+  },
+  {
+   "headline": "Anthropic 市值\n超过 US$1.5T",
+   "size": 88,
+   "attr": "",
+   "body": [
+    "11月起在股市交易",
+    "股价比 IPO 价高约 40%",
+    "Forbes：身家超 US$27B"
+   ],
+   "teaser": "",
+   "source": "BBC"
+  },
+  {
+   "headline": "去年 TIME 选\n“AI 架构师”",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "名单已包括 Amodei",
+    "还有 Jensen Huang、Musk 等",
+    "今年只选他一人"
+   ],
+   "teaser": "CBS 专访将于周日播出",
+   "source": "BBC"
+  }
+ ],
+ "caption_lines": [
+  "TIME 杂志选出 Anthropic CEO Dario Amodei 为 2026 年度人物。",
+  "TIME 总编辑 Sam Jacobs：表扬他开创新形态智能、说出 AI 时代的希望与风险。",
+  "据 BBC，Anthropic 11月上市，目前市值超过 US$1.5T；Forbes 指 Amodei 身家超 US$27B。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Anthropic",
+  "#DarioAmodei",
+  "#Claude",
+  "#TIME",
+  "#PersonOfTheYear"
+ ],
+ "facts": [
+  {
+   "claim": "Time named Dario Amodei, Anthropic CEO, its 2026 Person of the Year",
+   "verbatim": "Time magazine has named Dario Amodei, the chief executive of artificial intelligence (AI) giant Anthropic, as its 2026 Person of the Year.",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Amodei is Anthropic CEO and founder",
+   "verbatim": "Time magazine has named Anthropic CEO and founder Dario Amodei its “Person of the Year”",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic"
+  },
+  {
+   "claim": "Sam Jacobs quote on pioneering a new form of intelligence and epoch-defining race",
+   "verbatim": "“For pioneering a new form of intelligence, for giving voice to the promise and the risks of this new age, and for leading an epoch-­defining race, Dario Amodei is TIME’s 2026 Person of the Year,” Sam Jacobs, Time’s editor-in-chief",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic"
+  },
+  {
+   "claim": "Anthropic operates Claude",
+   "verbatim": "Anthropic, which operates the chatbot Claude, is the world’s leading AI startup.",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic"
+  },
+  {
+   "claim": "Shares began trading in November",
+   "verbatim": "In November, Anthropic became one of the most valuable public companies in the world after its shares began trading on the stock market.",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Shares about 40% above IPO price, market value more than US$1.5T",
+   "verbatim": "they are currently about 40% higher than their initial public offering (IPO) price, with the firm now having a stock market value of more than $1.5tn",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Net worth more than US$27B per Forbes",
+   "verbatim": "his net worth swelled to more than $27bn, according to the Forbes billionaires list.",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Last year Time named the architects of AI",
+   "verbatim": "Last year, Time also heralded the technology as it named \" the architects of AI \" as its Person of the Year, rather than recognising one individual.",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "List included Amodei, Jensen Huang, Musk",
+   "verbatim": "Along with Amodei, that list included Nvidia boss Jensen Huang, Meta's Mark Zuckerberg, X owner Elon Musk and AI \"godmother\" Fei-Fei Li.",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "CBS interview due to be broadcast on Sunday",
+   "verbatim": "In an interview due to be broaddcast on Sunday, Amodei criticised tech industry leaders",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  }
+ ]
+}

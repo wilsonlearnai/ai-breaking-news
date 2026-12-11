@@ -5,5 +5,12 @@
   "status": "error",
   "headline": "Banks Warn Malaysians Against Sharing Online Banking Credentials With AI Apps",
   "why": "claude CLI failed: :0},\"inference_geo\":\"\",\"iterations\":[],\"speed\":\"standard\",\"fallback_credit\":null},\"modelUsage\":{},\"permission_denials\":[],\"terminal_reason\":\"api_error\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\""
+ },
+ {
+  "id": "20261211-1317-time-magazine-names-anthropic-ceo-dario",
+  "at": "2026-12-11T13:17+08:00",
+  "status": "held",
+  "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
+  "why": "HOLD: - number 11 not in sources - number 11 not in sources "
  }
 ]
