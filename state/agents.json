@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-11T18:07:45+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48760275139",
+ "generated_myt": "2026-12-11T18:10:47+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48761081751",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-11T18:06:05+08:00",
-   "secs": 18.9,
-   "action": "Picked: US-blacklisted MSFusion has no approval to operate data centres, says Johari Ghani (5 outlet(s), AI: policy 5/5)",
-   "story_id": "20261211-1805-us-blacklisted-msfusion-has-no-approval"
+   "last_myt": "2026-12-11T18:10:47+08:00",
+   "secs": 8.6,
+   "action": "26/26 feeds ok · no story above the bar",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -149,6 +149,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261211-1805-us-blacklisted-msfusion-has-no-approval"
+  },
+  {
+   "at": "2026-12-11T18:10:47+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "26/26 feeds ok · no story above the bar",
+   "secs": 8.6,
+   "story_id": null
   }
  ]
 }
