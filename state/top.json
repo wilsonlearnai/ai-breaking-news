@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-11T19:35+08:00",
+ "generated_myt": "2026-12-11T19:40+08:00",
  "top": [
   {
-   "key": "amodei-anthropic-magazine-names-person",
+   "key": "amodei-anthropic-dario-magazine-person",
    "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
    "score": 44,
    "bar": 12,
@@ -23,18 +23,18 @@
    "outlets": 2
   },
   {
-   "key": "china-first-mainland-openai-subsidiary",
-   "headline": "OpenAI sets up first mainland China subsidiary",
-   "score": 19.9,
-   "bar": 12,
-   "outlets": 2
-  },
-  {
-   "key": "before-britain-publishes-safety-standards",
-   "headline": "Britain publishes draft AI safety standards before G20 talks",
-   "score": 19,
+   "key": "annual-jensen-nvidia-salary-until",
+   "headline": "NVIDIA has cut Jensen Huang's annual salary to $1 until 2028",
+   "score": 22,
    "bar": 12,
    "outlets": 3
+  },
+  {
+   "key": "china-first-mainland-openai-subsidiary",
+   "headline": "OpenAI sets up first mainland China subsidiary",
+   "score": 19.8,
+   "bar": 12,
+   "outlets": 2
   }
  ]
 }
