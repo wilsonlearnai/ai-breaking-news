@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "This is a single poster. The layout is clean and the headline is not cut off. The one problem is the background image, which is a title-card screenshot with English text baked in.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is a video title-card still with embedded English text, 'Introducing GPT-6.3 Astra'. It reads as a screenshot of text and competes with the headline. The text is small and sits in the middle of a mostly dark image.",
+   "fix": "Use a clean photo or product visual without embedded text, or crop out the 'Introducing GPT-6.3 Astra' line."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

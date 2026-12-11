@@ -1,0 +1,73 @@
+{
+ "key": "6.3-astra-gpt-introducing",
+ "score": 42.0,
+ "outlets": 5,
+ "tech": 7,
+ "my": false,
+ "age_h": 1.0,
+ "headline": "Introducing GPT‑6.3 Astra",
+ "first_seen": "2026-12-11T19:00:00+00:00",
+ "sources": [
+  {
+   "outlet": "OpenAI",
+   "title": "Introducing GPT‑6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "date": "2026-12-11T19:00:00+00:00",
+   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.77
+  },
+  {
+   "outlet": "The Verge",
+   "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "date": "2026-12-11T19:00:00+00:00",
+   "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.6
+  },
+  {
+   "outlet": "CNBC",
+   "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+   "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+   "date": "2026-12-11T19:00:01+00:00",
+   "summary": "OpenAI's latest release lands roughly a month after the launch of GPT-6.2 Astra, which disappointed users.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.58
+  },
+  {
+   "outlet": "VentureBeat",
+   "title": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+   "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
+   "date": "2026-12-11T19:04:15+00:00",
+   "summary": "OpenAI announced the release of GPT-6.3 Astra today, rolling out a major flagship upgrade across ChatGPT, Codex, and the OpenAI application programming interface (API) barely three weeks after its predecessor drew unusually harsh criticism from developers and enterprise power users. Read more",
+   "image_url": "https://images.ctfassets.net/jdtwqhzvc2n1/15KzHgEpg5K6OdWZsUIQZ3/9646a5fd7d2a3bb62e710e2d405c7f17/Emerald_Command_Bridge_Under_Stellar_Watch.png?w=1200&q=80",
+   "readable": true,
+   "rel": 0.56
+  },
+  {
+   "outlet": "Reuters",
+   "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
+   "date": "2026-12-11T19:50:14+00:00",
+   "summary": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.52
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 5,
+  "reason": "OpenAI launched new flagship GPT-6.3 Astra an hour ago; widely covered by major outlets.",
+  "outlets": 5
+ }
+}

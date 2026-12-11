@@ -117,5 +117,12 @@
   "audience_fit": 5,
   "reason": "OpenAI launched new flagship model GPT-6.3 Astra 30 minutes ago; major global headline.",
   "outlets": 1
+ },
+ "6.3-astra-gpt-introducing": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 5,
+  "reason": "OpenAI launched new flagship GPT-6.3 Astra an hour ago; widely covered by major outlets.",
+  "outlets": 5
  }
 }

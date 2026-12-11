@@ -1,0 +1,54 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One launch fact, so a single poster is enough.",
+ "slide_plan_reason": "The story is one announcement: GPT-6.3 Astra can perceive sound and motion directly for the first time, so one image is enough. No face is set, so the poster uses a text hero instead of a logo photo.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "OpenAI 称新模型\n首次直接感知\n声音与动作",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC / The Verge",
+   "hero": "声音与动作",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "OpenAI 宣布 GPT-6.3 Astra",
+  "OpenAI 称，新模型首次可直接感知声音与动作",
+  "据 CNBC，模型已在 ChatGPT 和 Codex 向 Plus、Pro、Business、Edu、Enterprise 用户推出"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#OpenAI",
+  "#GPT",
+  "#ChatGPT",
+  "#Codex"
+ ],
+ "facts": [
+  {
+   "claim": "OpenAI says GPT-6.3 Astra can perceive sound and motion directly for the first time",
+   "verbatim": "OpenAI said its latest model can perceive sound and motion directly for the first time, allowing it to make sense of audio, speech and action together.",
+   "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+  },
+  {
+   "claim": "Rollout in ChatGPT and Codex for paid tiers",
+   "verbatim": "OpenAI said GPT-6.3 Astra is rolling out within its ChatGPT chatbot and Codex coding assistant for all of its Plus, Pro, Business, Edu and Enterprise users on Friday.",
+   "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+  }
+ ]
+}
