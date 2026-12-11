@@ -1,0 +1,77 @@
+name: preview-dryrun
+# Cloud preview run: Writer -> Checker -> Designer -> Reviewer on chosen stories. Nothing is posted.
+# Start it by pushing dryrun-requests/<name>.json, or by hand in the Actions tab.
+on:
+  push:
+    branches: [main]
+    paths: ["dryrun-requests/*.json"]
+  workflow_dispatch:
+    inputs:
+      patterns:
+        description: "Headline words (regex), several separated by |||"
+        default: ""
+      top:
+        description: "Also take the N best multi-outlet stories"
+        default: "2"
+      hours:
+        description: "Look back this many hours"
+        default: "72"
+      run_name:
+        description: "Folder name under docs/previews/"
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: preview-dryrun
+  cancel-in-progress: false
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip, cache-dependency-path: requirements.txt }
+      - run: pip install -q -r requirements.txt
+      - run: npm install -g @anthropic-ai/claude-code@latest
+        continue-on-error: true
+      - name: Read the request
+        id: req
+        env:
+          IN_PATTERNS: ${{ inputs.patterns }}
+          IN_TOP: ${{ inputs.top }}
+          IN_HOURS: ${{ inputs.hours }}
+          IN_NAME: ${{ inputs.run_name }}
+        run: |
+          python - <<'PY'
+          import json, os, subprocess, pathlib, re, datetime as dt
+          if os.environ.get("IN_TOP") is not None and os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch":
+              pats = [p.strip() for p in os.environ["IN_PATTERNS"].split("|||") if p.strip()]
+              top, hours = int(os.environ["IN_TOP"] or 0), float(os.environ["IN_HOURS"] or 72)
+              name = os.environ["IN_NAME"] or dt.datetime.utcnow().strftime("run-%m%d-%H%M")
+          else:
+              f = subprocess.run(["git","diff","--name-only","HEAD~1","HEAD","--","dryrun-requests/*.json"],capture_output=True,text=True).stdout.split()
+              f = pathlib.Path(f[-1]); r = json.loads(f.read_text("utf-8"))
+              pats, top, hours, name = r.get("patterns", []), int(r.get("top", 0)), float(r.get("hours", 72)), f.stem
+          name = re.sub(r"[^A-Za-z0-9_-]+", "-", name)
+          with open(os.environ["GITHUB_OUTPUT"], "a") as o:
+              o.write(f"name={name}\ntop={top}\nhours={hours}\n")
+          json.dump(pats, open("/tmp/pats.json", "w"))
+          PY
+      - name: Run the chain
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          mapfile -t P < <(python -c "import json;print('\n'.join(json.load(open('/tmp/pats.json'))))")
+          python breaking/dryrun.py /tmp/dry --hours "${{ steps.req.outputs.hours }}" --top "${{ steps.req.outputs.top }}" "${P[@]}"
+      - name: Publish previews
+        if: always()
+        run: |
+          [ -d /tmp/dry ] || exit 0
+          python breaking/preview_pack.py /tmp/dry "docs/previews/${{ steps.req.outputs.name }}"
+          git config user.name "breaking-news-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/previews
+          git commit -qm "previews: ${{ steps.req.outputs.name }}" && git pull -q --rebase && git push -q
