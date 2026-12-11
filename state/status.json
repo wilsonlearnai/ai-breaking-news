@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-11T17:50+08:00",
+ "generated_myt": "2026-12-11T18:45+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-11T17:50+08:00",
- "runs_24h": 49,
+ "last_run_myt": "2026-12-11T18:45+08:00",
+ "runs_24h": 60,
  "failed_runs_24h": 1,
- "avg_gap_min": 6.0,
+ "avg_gap_min": 5.8,
  "max_gap_min": 43.4,
  "stories_24h": {
   "error": 1,
-  "held": 1
+  "held": 2
  },
  "stories": [
   {
@@ -23,6 +23,12 @@
    "status": "held",
    "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
    "why": "HOLD: - number 11 not in sources - number 11 not in sources "
+  },
+  {
+   "at": "2026-12-11T18:05+08:00",
+   "status": "held",
+   "headline": "US-blacklisted MSFusion has no approval to operate data centres, says Johari Ghani",
+   "why": "HOLD: - number 2.632 not in sources - number 106 not in sources | Reviewer: slide 0 fact_check: Checker: number 2.632 not in sources; slide 0 fact_check: Checker: number 106 not in sources"
   }
  ],
  "failing_feeds": {},
