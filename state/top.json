@@ -1,10 +1,17 @@
 {
- "generated_myt": "2026-12-11T23:21+08:00",
+ "generated_myt": "2026-12-11T23:25+08:00",
  "top": [
   {
    "key": "amodei-anthropic-dario-magazine-person",
    "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
    "score": 30,
+   "bar": 12,
+   "outlets": 3
+  },
+  {
+   "key": "compute-gatekeeper-global-nvidia-turning",
+   "headline": "Huang Is Turning Nvidia Into Global Gatekeeper of AI Compute",
+   "score": 26,
    "bar": 12,
    "outlets": 3
   },
@@ -23,18 +30,11 @@
    "outlets": 2
   },
   {
-   "key": "anthropic-commission-questions-replies-spokesperson",
-   "headline": "Anthropic, OpenAI filed replies to EU's questions, Commission spokesperson says",
-   "score": 18.9,
+   "key": "concerns-diverted-huang-nvidia-safeguards",
+   "headline": "Nvidia's Huang rolls out new safeguards after concerns over chips diverted to China",
+   "score": 21,
    "bar": 12,
-   "outlets": 2
-  },
-  {
-   "key": "criticizes-huang-reinstate-trump-unusual",
-   "headline": "Bill Gates Criticizes ‘Unusual’ Trump Push to Reinstate Huang",
-   "score": 18.8,
-   "bar": 12,
-   "outlets": 1
+   "outlets": 3
   }
  ]
 }
