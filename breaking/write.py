@@ -11,6 +11,9 @@ import json, os, re, sys, time, html, shutil, subprocess, tempfile, pathlib, dat
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/130 Safari/537.36"}
 MODEL = "claude-sonnet-5-5"
+
+def force_note():
+    return (f"\n\nFORMAT OVERRIDE: the editor asked for format \"{FORCE}\" on this story. Use it. If the story truly cannot work in that format under the rules above, set verdict skip and explain in skip_reason." if FORCE in ("poster", "carousel") else "")
 MAX_ARTICLE_CHARS = 7000
 
 BAD_IMG = re.compile(r"\.(svg|gif)(\?|$)|logo|icon|avatar|sprite|badge|placeholder|data:", re.I)
@@ -63,6 +66,7 @@ def read(url):
     txt = "\n".join(t for t in txt if len(t) > 40 and re.search(r"[.!?\"”’)]$", t))
     return txt[:MAX_ARTICLE_CHARS], images(page)
 
+FORCE = os.environ.get("FORCE_FORMAT", "")  # preview runs only: Wilson asked to see this story in a given format
 SYSTEM = """You write breaking AI-news Instagram carousels for a Malaysian audience, in Malaysian Mandarin (Simplified Chinese) with English terms mixed in the way Malaysians speak (AI, chip, data centre, cloud, IPO, CEO, model, company and product names stay in English).
 
 HARD RULES (never break):
@@ -219,7 +223,7 @@ def ask_api(prompt):
         model=MODEL, max_tokens=16000,
         betas=["server-side-fallback-2026-07-01"], fallbacks="default",
         output_config={"effort": "medium", "format": {"type": "json_schema", "schema": SCHEMA}},
-        system=SYSTEM, messages=[{"role": "user", "content": prompt}])
+        system=SYSTEM + force_note(), messages=[{"role": "user", "content": prompt}])
     if resp.stop_reason == "refusal":
         raise SystemExit("model declined")
     data = json.loads(next(b.text for b in resp.content if b.type == "text"))
@@ -244,7 +248,7 @@ def ask_subscription(prompt):
         if attempt: time.sleep((20, 60)[attempt - 1])
         with tempfile.TemporaryDirectory() as tmp:
             sp = pathlib.Path(tmp) / "system.txt"
-            sp.write_text(SYSTEM, "utf-8")
+            sp.write_text(SYSTEM + force_note(), "utf-8")
             try:
                 r = subprocess.run([exe, "-p", "--output-format", "json", "--model", MODEL, "--max-turns", "3",
                                     "--tools", "", "--system-prompt-file", str(sp),

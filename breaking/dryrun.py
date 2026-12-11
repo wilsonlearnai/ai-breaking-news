@@ -61,8 +61,9 @@ def main():
     outdir = pathlib.Path(a.pop(0))
     hours = float(a[a.index("--hours") + 1]) if "--hours" in a else 72
     top = int(a[a.index("--top") + 1]) if "--top" in a else 0
+    if "--format" in a: os.environ["FORCE_FORMAT"] = a[a.index("--format") + 1]
     skip = a[a.index("--skip") + 1].split(",") if "--skip" in a else []
-    pats = [x for i, x in enumerate(a) if not x.startswith("--") and (i == 0 or a[i - 1] not in ("--hours", "--top", "--skip"))]
+    pats = [x for i, x in enumerate(a) if not x.startswith("--") and (i == 0 or a[i - 1] not in ("--hours", "--top", "--skip", "--format"))]
     slug_of = lambda c: re.sub(r"[^a-z0-9]+", "-", c["headline"].lower())[:40].strip("-")
     done = {q.name for d in skip for q in pathlib.Path(d).glob("*") if q.is_dir()}
     now = dt.datetime.now(dt.timezone.utc)

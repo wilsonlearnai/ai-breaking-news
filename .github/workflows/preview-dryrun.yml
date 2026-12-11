@@ -56,7 +56,7 @@ jobs:
               pats, top, hours, name = r.get("patterns", []), int(r.get("top", 0)), float(r.get("hours", 72)), f.stem
           name = re.sub(r"[^A-Za-z0-9_-]+", "-", name)
           with open(os.environ["GITHUB_OUTPUT"], "a") as o:
-              o.write(f"name={name}\ntop={top}\nhours={hours}\n")
+              o.write(f"name={name}\ntop={top}\nhours={hours}\nfmt={r.get('format', '') if os.environ.get('GITHUB_EVENT_NAME') != 'workflow_dispatch' else ''}\n")
           json.dump(pats, open("/tmp/pats.json", "w"))
           PY
       - name: Telegram - preview started
@@ -74,7 +74,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
           mapfile -t P < <(python -c "import json;print('\n'.join(json.load(open('/tmp/pats.json'))))")
-          python breaking/dryrun.py /tmp/dry --hours "${{ steps.req.outputs.hours }}" --top "${{ steps.req.outputs.top }}" "${P[@]}"
+          python breaking/dryrun.py /tmp/dry --hours "${{ steps.req.outputs.hours }}" --top "${{ steps.req.outputs.top }}" ${{ steps.req.outputs.fmt && format('--format {0}', steps.req.outputs.fmt) || '' }} "${P[@]}"
       - name: Publish previews
         if: always()
         run: |
