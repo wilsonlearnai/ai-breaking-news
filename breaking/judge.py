@@ -10,7 +10,7 @@ BAD_TYPES = {"analysis", "market", "pr"}
 
 SYSTEM = """You screen AI/tech news for an Instagram account that posts BREAKING AI news to a Malaysian audience (Mandarin-speaking, follows AI, tech, chips, data centres, big tech companies).
 For each candidate story (headline + short summaries) decide:
-- breaking: true only if it reports a concrete NEW event in the last day (a launch, deal, ruling, investigation, filing, funding round, resignation, ban, outage, major research result). false for opinion, explainers, features, profiles, reviews, "how X uses Y", customer stories, recaps, stock-price moves, previews, or marketing.
+- breaking: true only if it reports a concrete NEW event in the last day (a launch, deal, ruling, investigation, filing, funding round, resignation, ban, outage, major research result). false if the text shows the event itself happened more than ~2 days ago (an older event that outlets are still writing about, a recap, a follow-up, an anniversary, "last month", an older date) even if the articles are fresh; false for opinion, explainers, features, profiles, reviews, "how X uses Y", customer stories, recaps, stock-price moves, previews, or marketing.
 - type: one of launch, deal, policy, legal, funding, research, people, security, analysis, market, pr. Use "pr" for company marketing / customer stories / events, "market" for share-price or analyst moves, "analysis" for opinion/features/explainers.
 - audience_fit 1-5: how much Malaysian AI/tech followers would care. 5 = global headline everyone talks about (major model launch, big-tech deal, landmark ruling) or a significant Malaysia story; 3 = solid industry news; 1 = niche.
 - reason: max 15 words.
