@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-12T04:32:01+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48869508548",
+ "generated_myt": "2026-12-12T05:51:15+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48883177526",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-12T04:32:01+08:00",
-   "secs": 26.0,
-   "action": "26/26 feeds ok · no story above the bar",
+   "last_myt": "2026-12-12T05:51:15+08:00",
+   "secs": 19.5,
+   "action": "26/26 feeds ok · 1 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-11T19:22:17+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Held: slide 4 blank_area: The lower half of slide 4 is empty below the two short columns. It looks unfinished.; slide 1 bad_photo: The cover face",
-   "secs": 6.6,
-   "story_id": "20261211-1920-huang-testimony-angers-us-lawmakers-desp"
-  },
   {
    "at": "2026-12-11T19:22:24+08:00",
    "agent": "publisher",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "26/26 feeds ok · no story above the bar",
    "secs": 26.0,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-12T05:51:15+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "26/26 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "secs": 19.5,
    "story_id": null
   }
  ]

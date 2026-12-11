@@ -124,5 +124,12 @@
   "audience_fit": 5,
   "reason": "OpenAI launched new flagship GPT-6.3 Astra an hour ago; widely covered by major outlets.",
   "outlets": 5
+ },
+ "clearance.-jensen-possible-security-unsure": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Follow-up analysis questioning Huang's testimony; not a concrete new event itself.",
+  "outlets": 1
  }
 }
