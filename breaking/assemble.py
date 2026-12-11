@@ -163,7 +163,9 @@ def main():
         ph = None
         if s.get("face"):
             ph = faces.get(s["face"]) or face_photo(s["face"], out, src_txt)
-            if ph: faces[s["face"]] = ph
+            if ph:
+                ph = dict(ph, who={s["face"].split("_")[-1]})  # so the "photo of X on a slide about Y" rule below covers faces too
+                faces[s["face"]] = ph
         elif lay == "quote":  # the speaker's own face, if we already have it
             ph = next((f for t, f in faces.items() if t.split("_")[-1].lower() in (s.get("attr") or "").lower()), None)
         if not ph and lay != "quote":  # text slides get a photo too when one is left: an all-text slide looks empty
