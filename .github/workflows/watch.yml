@@ -19,6 +19,7 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: read
 concurrency:
   group: breaking-news
   cancel-in-progress: false
@@ -152,6 +153,21 @@ jobs:
         with:
           path: .activity
           key: activity-${{ github.run_id }}
+      - name: 🩺 Watchdog (hourly; GitHub's own hourly timer never fires)
+        if: always() && inputs.wa_test != true
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+        run: |
+          if python breaking/health_due.py; then
+            python breaking/health.py
+            git add state/health.json state/status.json 2>/dev/null || true
+            if ! git diff --cached --quiet; then
+              git commit -qm "health: status" && git pull -q --rebase && git push -q
+            fi
+          fi
       - name: Alert if this run broke
         if: failure()
         env:
