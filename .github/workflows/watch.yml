@@ -34,8 +34,8 @@ jobs:
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
           TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
         run: |
-          python breaking/tg.py "AI 快讯 test - Telegram alerts are working ✅" || true
-          python breaking/wa.py "AI 快讯 test - WhatsApp alerts are working ✅" || true
+          python breaking/tg.py "AI 快讯 test - Telegram alerts are working ✅"
+          if [ -n "$WA_PHONE" ]; then python breaking/wa.py "AI 快讯 test - WhatsApp alerts are working ✅"; fi
   tick:
     if: inputs.wa_test != true
     runs-on: ubuntu-latest

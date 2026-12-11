@@ -20,6 +20,8 @@ def _call(method, fields, files=()):
 
 def telegram(text, slides=()):
     """Never raises: an alert failure must not fail the pipeline. Returns True when Telegram accepted it."""
+    for k in ("TG_TOKEN", "TG_CHAT_ID"):  # tolerate spaces/newlines pasted into the secret
+        if os.environ.get(k): os.environ[k] = os.environ[k].strip()
     if not (os.environ.get("TG_TOKEN") and os.environ.get("TG_CHAT_ID")):
         print("telegram: TG_TOKEN/TG_CHAT_ID not set, skipped")
         return False
@@ -36,8 +38,11 @@ def telegram(text, slides=()):
         else:
             r = _call("sendMessage", {"chat_id": chat, "text": text[:4096], "disable_web_page_preview": "true"})
     except Exception as ex:
-        # never print the URL: it contains the token
-        print("telegram failed:", type(ex).__name__, getattr(ex, "code", ""), file=sys.stderr)
+        # never print the URL: it contains the token. Telegram's error body (e.g. "chat not found") is safe.
+        detail = ""
+        try: detail = json.loads(ex.read()).get("description", "")
+        except Exception: pass
+        print("telegram failed:", type(ex).__name__, getattr(ex, "code", ""), detail, file=sys.stderr)
         return False
     print("telegram:", "sent" if r.get("ok") else "API said: " + str(r.get("description"))[:200])
     return bool(r.get("ok"))
