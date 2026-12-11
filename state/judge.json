@@ -89,5 +89,12 @@
   "audience_fit": 2,
   "reason": "Opinion column by BBC tech editor about a hacker and AI; no new event.",
   "outlets": 1
+ },
+ "ethical-exposed-highlight-increasingly-looking": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Profile/feature on an ethical hacker; no concrete new event reported.",
+  "outlets": 1
  }
 }
