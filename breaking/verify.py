@@ -28,6 +28,12 @@ def numbers(s):
         if s[m.end():m.end()+2].lstrip()[:1] == "月" and n.isdigit() and 1 <= int(n) <= 12:
             out.append(f"M{int(n)}")  # "11月" / "11 月" = November: checked as a month name, not a digit
             continue
+        unit = {"万": 1e4, "亿": 1e8}.get(s[m.end():m.end() + 1])
+        if unit:  # Chinese units: "2.632亿" = 263.2 million, "106万" = 1.06 million; the source writes it in millions / billions
+            v = float(n) * unit
+            alts = {f"{v / d:.6f}".rstrip("0").rstrip(".") for d in (1e3, 1e6, 1e9)} | {f"{v:.0f}", n}
+            out.append("U" + "|".join(sorted(alts)))
+            continue
         if len(n) == 1 and n in "123456789" and not re.match(r"[%BMK亿万]", s[m.end():m.end()+1] or " "):
             continue  # single digits like "1 个" are too noisy to check reliably
         out.append(n)
@@ -80,6 +86,10 @@ def main():
             name = MONTHS[int(n[1:]) - 1]
             if name not in src and name[:3] + " " not in src and name[:3] + "." not in src:
                 problems.append(f"month {name} not in sources")
+            continue
+        if n.startswith("U"):  # unit-converted number: any of its source spellings is enough
+            if not any(a and a in src_nc for a in n[1:].split("|")):
+                problems.append(f"number {n[1:].split('|')[-1]} (with 万/亿) not in sources")
             continue
         if n not in src_nc and n.rstrip("0").rstrip(".") not in src_nc:
             problems.append(f"number {n} not in sources")
