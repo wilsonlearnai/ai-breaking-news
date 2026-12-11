@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-11T22:02:49+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48797747480",
+ "generated_myt": "2026-12-11T22:05:52+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48798584928",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-11T22:01:55+08:00",
-   "secs": 43.5,
-   "action": "Picked: Supermarkets, banks, government departments: Australia reels from a week of relentless cyb (1 outlet(s), AI: security 4/5)",
-   "story_id": "20261211-2201-supermarkets-banks-government-department"
+   "status": "skipped",
+   "last_myt": "2026-12-11T22:05:52+08:00",
+   "secs": 0.0,
+   "action": "Waiting: last carousel under 45 min ago",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -413,6 +413,14 @@
    "action": "Telegram sent; IG auto-post off",
    "secs": null,
    "story_id": "20261211-2201-supermarkets-banks-government-department"
+  },
+  {
+   "at": "2026-12-11T22:05:52+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last carousel under 45 min ago",
+   "secs": 0.0,
+   "story_id": null
   }
  ]
 }
