@@ -75,5 +75,12 @@
   "audience_fit": 3,
   "reason": "Lawmaker's critical comment on Nvidia export compliance; opinion, no concrete new event reported.",
   "outlets": 1
+ },
+ "datacenter-pollution-produce-tennessee-visible": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Investigative feature on pollution from Musk's datacenter turbines; no concrete new event stated.",
+  "outlets": 1
  }
 }
