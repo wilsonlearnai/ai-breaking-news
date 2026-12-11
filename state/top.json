@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-11T20:16+08:00",
+ "generated_myt": "2026-12-11T20:20+08:00",
  "top": [
   {
    "key": "amodei-anthropic-dario-magazine-person",
@@ -23,7 +23,7 @@
    "outlets": 2
   },
   {
-   "key": "annual-huang-jensen-nvidia-salary",
+   "key": "annual-jensen-nvidia-salary-until",
    "headline": "NVIDIA has cut Jensen Huang's annual salary to $1 until 2028",
    "score": 22,
    "bar": 12,
@@ -32,7 +32,7 @@
   {
    "key": "china-first-mainland-openai-subsidiary",
    "headline": "OpenAI sets up first mainland China subsidiary",
-   "score": 19.2,
+   "score": 19.1,
    "bar": 12,
    "outlets": 2
   }
