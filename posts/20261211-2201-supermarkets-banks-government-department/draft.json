@@ -1,0 +1,66 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One headline number, the 14M Woolworths customers affected, carries the story.",
+ "slide_plan_reason": "The Woolworths breach is one fact with one number, so a single poster is enough; hero number leads and no other company is shown.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Woolworths\n遭网络攻击\n最多 14M 客户",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Guardian",
+   "hero": "14M",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "澳洲超市 Woolworths 遭网络攻击，最多 14M 客户受影响",
+  "外泄数据包括姓名、地址、email、电话号码、出生日期和 loyalty card 号码",
+  "Woolworths 暂停线上服务超过 4 天",
+  "据 The Guardian"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Woolworths",
+  "#网络攻击",
+  "#Cybersecurity",
+  "#Australia",
+  "#DataBreach"
+ ],
+ "facts": [
+  {
+   "claim": "Up to 14 million customers affected by the Woolworths hack",
+   "verbatim": "Up to 14 million customers have been affected by the Woolworths hack",
+   "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks"
+  },
+  {
+   "claim": "Woolworths is a supermarket giant hit by a cyber-attack",
+   "verbatim": "including the supermarket giant Woolworths",
+   "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks"
+  },
+  {
+   "claim": "Data included names, addresses, emails, phone numbers, dates of birth and loyalty card numbers",
+   "verbatim": "data including names, addresses, emails, phone numbers, dates of birth and loyalty card numbers breached",
+   "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks"
+  },
+  {
+   "claim": "Online services suspended for more than four days",
+   "verbatim": "has forced the retailer to suspend online services for more than four days in the busy Christmas period",
+   "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks"
+  }
+ ]
+}

@@ -61,5 +61,12 @@
   "audience_fit": 3,
   "reason": "Stock and oil price moves amid AI trade jitters; market recap, not concrete event.",
   "outlets": 1
+ },
+ "australia-departments-government-relentless-supermarkets": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Week of AI-enabled cyber attacks hit Australian supermarkets, banks, government; official blames criminal gangs' AI.",
+  "outlets": 1
  }
 }
