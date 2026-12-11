@@ -6,7 +6,7 @@ usage: python breaking/write.py <cluster.json> <outdir>
 needs: ANTHROPIC_API_KEY (API billing), or else the Claude Code CLI signed in with a
        Claude subscription (CLAUDE_CODE_OAUTH_TOKEN from `claude setup-token` on CI).
 """
-import json, os, re, sys, html, shutil, subprocess, tempfile, pathlib, datetime as dt, urllib.request
+import json, os, re, sys, time, html, shutil, subprocess, tempfile, pathlib, datetime as dt, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/130 Safari/537.36"}
@@ -154,21 +154,38 @@ def ask_api(prompt):
     data = json.loads(next(b.text for b in resp.content if b.type == "text"))
     return data, {"backend": "api", "in_tokens": resp.usage.input_tokens, "out_tokens": resp.usage.output_tokens}
 
+def cli_error(r):
+    """Short, readable reason from a failed `claude -p --output-format json` run."""
+    try:
+        o = json.loads(r.stdout)
+        return f"{o.get('terminal_reason') or o.get('subtype') or 'error'}: {str(o.get('result') or '')[:300]}"
+    except Exception:
+        return (r.stderr or r.stdout or "no output")[-300:]
+
 def ask_subscription(prompt):
     """Claude Code CLI in print mode: uses the signed-in Claude subscription
     (or CLAUDE_CODE_OAUTH_TOKEN). No tools, run in an empty folder, schema-checked JSON."""
     exe = shutil.which("claude") or shutil.which("claude.cmd") or shutil.which("claude.exe")
     if not exe:
         raise SystemExit("no ANTHROPIC_API_KEY and no claude CLI found")
-    with tempfile.TemporaryDirectory() as tmp:
-        sp = pathlib.Path(tmp) / "system.txt"
-        sp.write_text(SYSTEM, "utf-8")
-        r = subprocess.run([exe, "-p", "--output-format", "json", "--model", MODEL, "--max-turns", "3",
-                            "--tools", "", "--system-prompt-file", str(sp),
-                            "--json-schema", json.dumps(SCHEMA, ensure_ascii=False)],
-                           input=prompt, capture_output=True, text=True, encoding="utf-8", cwd=tmp, timeout=600)
-    if r.returncode:
-        raise SystemExit(f"claude CLI failed: {r.stderr[-800:] or r.stdout[-800:]}")
+    why = ""
+    for attempt in range(3):  # temporary API errors (overload, rate limit) get 2 retries: 20s, then 60s later
+        if attempt: time.sleep((20, 60)[attempt - 1])
+        with tempfile.TemporaryDirectory() as tmp:
+            sp = pathlib.Path(tmp) / "system.txt"
+            sp.write_text(SYSTEM, "utf-8")
+            try:
+                r = subprocess.run([exe, "-p", "--output-format", "json", "--model", MODEL, "--max-turns", "3",
+                                    "--tools", "", "--system-prompt-file", str(sp),
+                                    "--json-schema", json.dumps(SCHEMA, ensure_ascii=False)],
+                                   input=prompt, capture_output=True, text=True, encoding="utf-8", cwd=tmp, timeout=600)
+            except subprocess.TimeoutExpired:
+                why = "timed out after 10 min"; continue
+        if not r.returncode: break
+        why = cli_error(r)
+        print(f"claude CLI attempt {attempt + 1} failed: {why}", file=sys.stderr)
+    else:
+        raise SystemExit(f"claude CLI failed (3 tries): {why}")
     out = json.loads(r.stdout)
     data = out.get("structured_output")
     if not isinstance(data, dict):

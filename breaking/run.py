@@ -106,6 +106,20 @@ def scout(force):
                          shell=True, start_new_session=True)
     return ctx(found=True, pid=pid, at=now.isoformat(timespec="minutes"), headline=cl["headline"], status="error", why="")
 
+def retry_later(out):
+    """API/CLI outage, not a story problem: un-mark the story as seen so a later check tries it again (max 2 more times)."""
+    key = json.loads((out / "cluster.json").read_text("utf-8"))["key"]
+    rp = STATE / "retry.json"
+    tries = json.loads(rp.read_text()) if rp.exists() else {}
+    tries[key] = tries.get(key, 0) + 1
+    if tries[key] > 2:
+        return " (gave up after 3 checks)"
+    sp = STATE / "seen.json"
+    seen = [e for e in json.loads(sp.read_text()) if e["key"] != key]
+    sp.write_text(json.dumps(seen, ensure_ascii=False, indent=1), "utf-8")
+    rp.write_text(json.dumps(dict(list(tries.items())[-50:]), indent=1), "utf-8")
+    return " (will retry at the next check)"
+
 def writer():
     """✍️ Writer: Claude Opus writes the slides + caption from the saved sources."""
     import agents
@@ -114,6 +128,8 @@ def writer():
     w = py(ROOT / "breaking/write.py", out / "cluster.json", out); print(w.stdout, w.stderr, file=sys.stderr)
     if w.returncode:
         why = last_line(w, "write failed")
+        if "CLI failed" in why or "timed out" in why:
+            why += retry_later(out)
         agents.record("writer", "error", why, time.time() - t0, c["pid"]); emit(ok="false")
         return ctx(stage_ok=False, status="error", why=why)
     res = json.loads(w.stdout.strip().splitlines()[-1])
