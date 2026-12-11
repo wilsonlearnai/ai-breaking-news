@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-12T03:32:09+08:00",
+ "generated_myt": "2026-12-12T03:32:16+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48858903615",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261212-0331-openai-announces-gpt-6-3-astra-after-luk"
   },
   "publisher": {
-   "status": "skipped",
-   "last_myt": "2026-12-12T03:27:07+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-12T03:32:16+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (error)",
-   "story_id": "20261212-0326-openai-says-gpt-6-3-astra-now-natively-u"
+   "action": "Telegram sent; IG auto-post off",
+   "story_id": "20261212-0331-openai-announces-gpt-6-3-astra-after-luk"
   }
  },
  "history": [
-  {
-   "at": "2026-12-11T18:07:35+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Held: slide 0 fact_check: Checker: number 2.632 not in sources; slide 0 fact_check: Checker: number 106 not in sources",
-   "secs": 10.9,
-   "story_id": "20261211-1805-us-blacklisted-msfusion-has-no-approval"
-  },
   {
    "at": "2026-12-11T18:07:45+08:00",
    "agent": "publisher",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 3.9,
+   "story_id": "20261212-0331-openai-announces-gpt-6-3-astra-after-luk"
+  },
+  {
+   "at": "2026-12-12T03:32:16+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; IG auto-post off",
+   "secs": null,
    "story_id": "20261212-0331-openai-announces-gpt-6-3-astra-after-luk"
   }
  ]
