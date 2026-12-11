@@ -96,5 +96,12 @@
   "audience_fit": 2,
   "reason": "Profile/feature on an ethical hacker; no concrete new event reported.",
   "outlets": 1
+ },
+ "before-checking-deployed-letters-risks": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Letters to the editor; opinion responding to articles, no new concrete event.",
+  "outlets": 1
  }
 }
