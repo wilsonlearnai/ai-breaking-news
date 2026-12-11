@@ -124,11 +124,34 @@ def parse_html(outlet, raw):
 
 FAILS = {}  # outlet -> error of the last fetch_all() (read by health.py)
 
+def get_gn(urls):
+    """Google News searches (Reuters, NST, BusinessToday, Star, Edge) all hit news.google.com, which answers
+    HTTP 429 when several arrive at once from a GitHub runner. Fetch them one after another, spaced out,
+    and back off (5s, then 15s) on 429. Returns {url: bytes or Exception}."""
+    import time, urllib.error
+    res = {}
+    for n, u in enumerate(urls):
+        if n: time.sleep(1.5)
+        for wait in (0, 5, 15):
+            if wait: time.sleep(wait)
+            try: res[u] = get(u); break
+            except urllib.error.HTTPError as e:
+                res[u] = e
+                if e.code != 429: break
+            except Exception as e: res[u] = e; break
+    return res
+
 def fetch_all():
     items, log = [], []
     FAILS.clear()
+    gn = [f[3] for f in FEEDS.values() if f[3].startswith(GN)]
     with cf.ThreadPoolExecutor(12) as ex:
-        futs = {ex.submit(get, f[3].removeprefix("html:")): o for o, f in FEEDS.items()}
+        gn_fut = ex.submit(get_gn, gn)  # one worker for all Google News searches, the rest in parallel
+        def via_gn(u):
+            r = gn_fut.result()[u]
+            if isinstance(r, Exception): raise r
+            return r
+        futs = {ex.submit(via_gn if f[3].startswith(GN) else get, f[3].removeprefix("html:")): o for o, f in FEEDS.items()}
         for fu in cf.as_completed(futs):
             o = futs[fu]
             try:

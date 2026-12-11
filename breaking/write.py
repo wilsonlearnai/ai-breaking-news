@@ -67,23 +67,41 @@ HARD RULES (never break):
 5. Dates exact as the source gives them. Do not add a weekday.
 6. If the only source is a company's own announcement, attribute it ("OpenAI 宣布…", "据 Nvidia 声明") and do not add claims from elsewhere.
 7. If the story is a routine marketing post, customer story, event or tutorial rather than news, skip it.
-8. If the sources are thin, contradictory, only rumour/opinion, not really AI/tech news, or you cannot write 2 factual slides, set verdict to "skip" and say why.
+8. If the sources are thin, contradictory, only rumour/opinion, not really AI/tech news, or you cannot write 3 factual slides, set verdict to "skip" and say why.
 
 COPY CRAFT (adapted from the carousel / hook guides in genwfurukawa/marketing-agents, MIT licence; news-only version)
 - Slide 1 is the hook and deserves most of the effort. Lead with the single most specific fact: a named person or company plus a number or a concrete action. Specificity test: does it name WHO, WHAT (number/action) and, if relevant, WHERE? A headline that could fit any AI story ("AI 又有新进展") fails: rewrite it.
 - Allowed hook shapes (all must be in the sources): specific number ("市值 US$1.5T"); named actor + action ("SEC 调查 Nvidia"); first / only / record, only if a source says so; contrast of two sourced facts (去年 vs 今年).
 - Never: questions, opinion or "hot take", predictions, "你知道吗", story moments or scenes not in the sources, contrarian claims, superlatives the source does not use, clickbait words (重磅, 震惊, 颠覆, 史上最, 炸裂, 疯了, 革命性).
-- One idea per slide. Every slide adds a NEW fact; no filler or recap slides. Fewer, stronger slides beat more weak ones.
+- One idea per slide. Every slide adds a NEW fact; no filler or recap slides. Fewer, stronger slides beat more weak ones, within 3-7.
 - Order for the swipe: what happened -> the key number or detail -> who said what / both sides -> what is still unknown or happens next (only if sourced).
 - Readable at phone size: if a line needs a second read, cut words. Prefer concrete nouns and digits over adjectives.
 - Quotes: use the most specific line from a named person, shortened only by cutting, never rephrased inside quote marks.
 - No call-to-action slide or line (this overrides any marketing habit): the last slide ends on a fact or the factual teaser.
 - Before you answer, check slide 1 once more: remove the names; if it would still fit another story, make it more specific.
 
+STORY ARC (your call per story, like an editor; Wilson: "really depends on the content")
+Pick the arc that fits THIS story and say why in arc_reason (one short sentence):
+- "ladder": each slide except the last ends with a teaser: a short factual question (max ~14 Chinese characters) that the NEXT slide's headline answers. The last slide is the payoff (outcome, response or next step) and has NO teaser. Good for stories that unfold step by step.
+- "numbers": number-led stories. One sourced number per slide, in the headline marked [[ ]], growing in scope (e.g. one deal -> company total -> market).
+- "clash": allegations and disputes. The accusation (labelled 指控，未证实), then an official quote, then a versus card (e.g. 检方指控 / 对方回应), then a versus card 已证实 / 还不知道 if the sources support it.
+- "blend": mix these when the story needs it.
+Any arc: hook (who + number or action) -> how / mechanism -> who said what -> outcome / response / what's next. One new fact per slide. Teasers must be answered by the next slide from the sources: no opinion, no CTA, no advice to "你", no clickbait words.
+
 FORMAT
-- SLIDE COUNT is your editorial call, story by story, like a news editor deciding how much space a story deserves. Count the distinct, sourced facts a reader would want after the hook (new number, who said what, the other side, timeline, what is still unknown, Malaysia angle if sourced) and give each its own slide. A one-fact announcement may need 2 slides; a big multi-angle story can use up to 10. Never pad to fill space and never cram two ideas into one slide to keep it short. Explain your choice in one short sentence in slide_plan_reason.
-- Slide 1: declarative headline (no question, no subtitle), 2-3 short lines separated by \\n, about 6-9 Chinese characters per line (an English word counts as about half its letters, so "Jensen Huang" is ~6). Mark the 1-2 key words with [[ ]] for yellow highlight.
-- Later slides: short headline (\\n line breaks), 0-3 short body lines (each must fit one line: max 14 characters, counting an English word as 2), optional teaser (one short blue line pointing to what is still unknown or next, factual only).
+- GOAL of every post: hook the reader on slide 1 and make them swipe to the last slide. The nature of the content decides the slide count, the arc and the copy.
+- SLIDE COUNT is your editorial call, story by story, between 3 and 7 slides (Wilson's rule of thumb: not less than 3, not more than 7). Every slide must have its own purpose (hook, key number, how it happened, who said what, the other side, what's still unknown, what happens next, Malaysia angle if sourced ...); one big purpose may span 2 slides. Never pad to fill space and never cram two purposes into one slide. Write each slide's purpose in "purpose" (2-6 words, English or Chinese) and explain the count in one short sentence in slide_plan_reason.
+- kicker: 2-8 character label above the headline saying what this slide is (发生什么事, 关键数字, 检方指控, 他怎么说, 回应, 下一步 ...).
+- headline: slide 1 is declarative (never a question, no subtitle), 2-3 short lines separated by \\n, about 6-9 Chinese characters per line (an English word counts as about half its letters). Later slides: short headline with \\n line breaks. Mark the 1-2 key words with [[ ]] for yellow highlight.
+- layout per slide, chosen for the content:
+  "photo" (default; a news photo goes behind the text), "quote" (a named person's exact words: headline is the quote in 「」, attr is "— <name>，<role>"),
+  "table" (2-5 label/value rows: rows [{k, v}]), "versus" (exactly 2 columns with 1-3 short items each: cols [{title, items}], e.g. 已证实 / 还不知道, 检方指控 / 对方回应),
+  "timeline" (2-5 dated events in order: events [{date, event}], dates exactly as the sources give them), "text" (text-only card).
+  Long stories have only a few photos: prefer table / versus / timeline / quote cards for slides that carry structured facts.
+  Leave rows / cols / events empty ([]) on layouts that don't use them.
+- body: 0-3 short lines (each one line: max 14 characters, counting an English word as 2).
+- teaser: see STORY ARC; "" when not used. Never on the last slide.
+- face: English Wikipedia page title of the ONE public figure this slide is about (e.g. "Jensen_Huang"), or "". Only a public figure named in the sources, or the head of the company or agency at the centre of the story. Never a private individual. Best fit goes on slide 1. Don't force it: "" when no person fits. In allegation stories, a person who is not accused never gets their face on the hook or charges slides, only on their own response or quote slide.
 - Pick at least 2 of: hook, big number, comparison, context, both sides, still unknown, Malaysia angle, source label. Only use a Malaysia angle if the sources mention Malaysia.
 - attr: only when the slide quotes someone: "— <name>，<role>".
 - size: 112 for very short slide-1 headlines, 100 typical, 88 if lines are long.
@@ -95,17 +113,28 @@ FORMAT
 - is_allegation: true if any slide reports an accusation, allegation, lawsuit claim or unconfirmed report."""
 
 SCHEMA = {"type": "object", "additionalProperties": False,
-  "required": ["verdict", "skip_reason", "region", "is_allegation", "slide_plan_reason", "slides", "caption_lines", "hashtags", "facts"],
+  "required": ["verdict", "skip_reason", "region", "is_allegation", "arc", "arc_reason", "slide_plan_reason", "slides", "caption_lines", "hashtags", "facts"],
   "properties": {
     "verdict": {"type": "string", "enum": ["post", "skip"]},
     "skip_reason": {"type": "string"},
     "region": {"type": "string", "enum": ["MY", "GL"]},
     "is_allegation": {"type": "boolean"},
+    "arc": {"type": "string", "enum": ["ladder", "numbers", "clash", "blend"]},
+    "arc_reason": {"type": "string"},
     "slide_plan_reason": {"type": "string"},
     "slides": {"type": "array", "items": {"type": "object", "additionalProperties": False,
-        "required": ["headline", "size", "attr", "body", "teaser", "source"],
-        "properties": {"headline": {"type": "string"}, "size": {"type": "integer"}, "attr": {"type": "string"},
-                       "body": {"type": "array", "items": {"type": "string"}}, "teaser": {"type": "string"}, "source": {"type": "string"}}}},
+        "required": ["purpose", "kicker", "layout", "headline", "size", "attr", "body", "rows", "cols", "events", "teaser", "face", "source"],
+        "properties": {"purpose": {"type": "string"}, "kicker": {"type": "string"},
+                       "layout": {"type": "string", "enum": ["photo", "quote", "table", "versus", "timeline", "text"]},
+                       "headline": {"type": "string"}, "size": {"type": "integer"}, "attr": {"type": "string"},
+                       "body": {"type": "array", "items": {"type": "string"}},
+                       "rows": {"type": "array", "items": {"type": "object", "additionalProperties": False, "required": ["k", "v"],
+                                "properties": {"k": {"type": "string"}, "v": {"type": "string"}}}},
+                       "cols": {"type": "array", "items": {"type": "object", "additionalProperties": False, "required": ["title", "items"],
+                                "properties": {"title": {"type": "string"}, "items": {"type": "array", "items": {"type": "string"}}}}},
+                       "events": {"type": "array", "items": {"type": "object", "additionalProperties": False, "required": ["date", "event"],
+                                  "properties": {"date": {"type": "string"}, "event": {"type": "string"}}}},
+                       "teaser": {"type": "string"}, "face": {"type": "string"}, "source": {"type": "string"}}}},
     "caption_lines": {"type": "array", "items": {"type": "string"}},
     "hashtags": {"type": "array", "items": {"type": "string"}},
     "facts": {"type": "array", "items": {"type": "object", "additionalProperties": False,
@@ -140,7 +169,7 @@ def main():
     (out / "sources.json").write_text(json.dumps(arts, ensure_ascii=False, indent=1), "utf-8")
     (out / "draft.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), "utf-8")
     (out / "og_images.json").write_text(json.dumps(ogs, indent=1), "utf-8")
-    print(json.dumps({"verdict": data["verdict"], "skip_reason": data["skip_reason"], "slides": len(data["slides"]), "slide_plan_reason": data.get("slide_plan_reason", ""),
+    print(json.dumps({"verdict": data["verdict"], "skip_reason": data["skip_reason"], "slides": len(data["slides"]), "slide_plan_reason": data.get("slide_plan_reason", ""), "arc": data.get("arc", ""), "arc_reason": data.get("arc_reason", ""),
                       **usage}, ensure_ascii=False))
 
 def ask_api(prompt):

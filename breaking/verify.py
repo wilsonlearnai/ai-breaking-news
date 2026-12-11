@@ -1,12 +1,14 @@
 """Fixed-rule fact gate. No AI. Exit 0 = safe to auto-post, exit 2 = hold for Wilson.
 
 Checks
- 1. verdict == post, 2-10 slides (count chosen by the writer), slide 1 has no question mark.
+ 1. verdict == post, 3-7 slides (count chosen by the writer), slide 1 has no question mark.
  2. Every 'verbatim' fact fragment really appears in the fetched article text.
  3. Every number on the slides / caption appears in the source text.
  4. Two independent outlets in the cluster (Wilson's 2-outlet rule).
  5. Allegation handling: if sources use allegation words, slides must carry 指控 / 否认 / 称 labels.
  6. Banned words (opinion / CTA / investment framing).
+ 7. Story arc: no teaser on the last slide; table/versus/timeline cards have their data; faces are named in the
+    sources, and in allegation stories appear only on a quote / response slide.
 usage: python breaking/verify.py <outdir> <cluster.json>
 """
 import json, re, sys, pathlib
@@ -40,7 +42,7 @@ def main():
     src_nc = src.replace(",", "")
     problems = []
     if d["verdict"] != "post": problems.append(f"writer skipped: {d['skip_reason']}")
-    if not 2 <= len(d["slides"]) <= 10:  # writer decides the count; 2 = smallest IG carousel, 10 = Telegram album limit
+    if not 3 <= len(d["slides"]) <= 7:  # writer decides the count; Wilson's range is 3 to 7
         problems.append(f"{len(d['slides'])} slides")
     if d["slides"] and re.search(r"[?？]", d["slides"][0]["headline"]): problems.append("slide 1 headline is a question")
     if not cl.get("fast_lane") and sum(1 for s in cl["sources"] if s.get("rel", 1) >= 0.4) < 2:
@@ -53,7 +55,25 @@ def main():
         v = norm(f["verbatim"]).strip(" .")
         if len(v) < 15 or v not in src: problems.append(f"fact not found verbatim: {f['verbatim'][:80]}")
     # 3. numbers
-    text = " ".join(s["headline"] + " " + s["attr"] + " " + " ".join(s["body"]) + " " + s["teaser"] for s in d["slides"]) + " " + " ".join(d["caption_lines"])
+    def slide_text(s):  # every word the reader sees on the slide, including table / versus / timeline cards
+        parts = [s.get("kicker", ""), s["headline"], s.get("attr", ""), " ".join(s.get("body", [])), s.get("teaser", "")]
+        parts += [r["k"] + " " + r["v"] for r in s.get("rows", [])]
+        parts += [c["title"] + " " + " ".join(c["items"]) for c in s.get("cols", [])]
+        parts += [e["date"] + " " + e["event"] for e in s.get("events", [])]
+        return " ".join(parts)
+    text = " ".join(slide_text(s) for s in d["slides"]) + " " + " ".join(d["caption_lines"])
+    # story-arc / layout rules
+    if d["slides"] and d["slides"][-1].get("teaser"): problems.append("last slide has a teaser (nothing answers it)")
+    for i, s in enumerate(d["slides"], 1):
+        lay = s.get("layout", "photo")
+        if lay == "versus" and len(s.get("cols", [])) != 2: problems.append(f"slide {i}: versus card needs exactly 2 columns")
+        if lay == "table" and not s.get("rows"): problems.append(f"slide {i}: table card has no rows")
+        if lay == "timeline" and not s.get("events"): problems.append(f"slide {i}: timeline card has no events")
+        if s.get("face"):
+            surname = s["face"].replace("_", " ").split()[-1].lower()
+            if surname not in src: problems.append(f"slide {i}: face {s['face']} is not named in the sources")
+            if d["is_allegation"] and not (lay == "quote" or s.get("attr") or re.search(r"回应|声明|否认|表示", s.get("kicker", ""))):
+                problems.append(f"slide {i}: allegation story, face only allowed on a quote / response slide")
     MONTHS = "january february march april may june july august september october november december".split()
     for n in numbers(text):
         if n.startswith("M"):
