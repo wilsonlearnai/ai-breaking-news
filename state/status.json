@@ -1,15 +1,16 @@
 {
- "generated_myt": "2026-12-11T21:38+08:00",
+ "generated_myt": "2026-12-11T22:35+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-11T21:35+08:00",
- "runs_24h": 94,
+ "last_run_myt": "2026-12-11T22:35+08:00",
+ "runs_24h": 106,
  "failed_runs_24h": 1,
- "avg_gap_min": 5.5,
+ "avg_gap_min": 5.4,
  "max_gap_min": 43.4,
  "stories_24h": {
   "error": 1,
-  "held": 4
+  "held": 4,
+  "ready": 1
  },
  "stories": [
   {
@@ -41,6 +42,12 @@
    "status": "held",
    "headline": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
    "why": "HOLD: - slide 1: allegation story, face only allowed on a quote / response slide - allegation story with fewer than 2 readable outlets | Reviewer: slide 1 fact_check: Checker: slide 1: allegation story, face only allowed on a quote / response slide"
+  },
+  {
+   "at": "2026-12-11T22:01+08:00",
+   "status": "ready",
+   "headline": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber attacks",
+   "why": ""
   }
  ],
  "failing_feeds": {},
