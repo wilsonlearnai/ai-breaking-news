@@ -49,7 +49,6 @@ body{{font-family:{SANS}}}
 .nophoto .row{{padding:34px 0}} .nophoto .row .v{{font-size:50px}} .nophoto .row .k{{font-size:38px}}
 .nophoto .col .i{{font-size:42px}} .nophoto .col .t{{font-size:40px}} .nophoto .b{{font-size:48px}}
 .nophoto .attr{{font-size:38px}}
-.pz .h{{line-height:1.16;letter-spacing:0;margin-top:30px}} .pz .h .g{{font-size:1.22em}} .pz .h .l:has(>.g:only-child){{font-size:1.75em;line-height:1.05}} .pz .b{{font-size:46px;color:#dfe5f1;margin-top:34px}}
 .qm{{font-family:Georgia,serif;font-size:320px;line-height:1;height:170px;color:var(--acc);text-align:center;margin-bottom:30px}}
 .nophoto .div{{margin:48px 0}} .nophoto .h{{margin-top:34px}}
 """
@@ -246,18 +245,51 @@ def photo(s, i, n, meta):
     inner = f'<div class="stack">{head_block(s, size)}</div>'
     return frame(inner, i, n, meta, s, top_limit=(700 if has else 0), bg=bg)
 
+def poster_caps(t):
+    """Latin words to caps for the poster headline, but never a token touching a digit (2.9Wh, US$2.5B, 8K stay as written)."""
+    return re.sub(r"(?<![\d.$A-Za-z])[A-Za-z]+(?![\d.A-Za-z])", lambda m: m.group(0).upper(), t)
+
 def poster(s, i, n, meta):
-    """Single announcement poster (one slide, n == 1): the big news only. One huge headline with the key
-    number in gold, at most one short sub line, kicker + date, photo credit. No teaser, no progress bar."""
-    s = dict(s, teaser=None, body=(s.get("body") or [])[:1])
-    has = bool(s.get("photo"))
-    if has:
-        bg = '<div class="glow"></div>' + photo_bg(s, 1350, 560)
-        bg += '<div class="fade" style="top:auto;bottom:0;height:820px;background:linear-gradient(to bottom,transparent,rgba(10,10,10,.93) 50%,#0a0a0a)"></div>'
+    """Single announcement poster (one slide), news-wire style: face-first full-bleed photo with a warm orange glow,
+    fading into a solid black band with a big bold white caps headline, red date tag, small own logo, small credits.
+    No photo: warm glow panel with an optional big hero number (s["hero"]) instead of a picture."""
+    H = 930  # photo height; the black band starts under it
+    p = s.get("photo")
+    if p:
+        pic = photo_bg(s, H, H)
+        glow = ('<div style="position:absolute;left:0;right:0;top:0;height:%dpx;mix-blend-mode:multiply;'
+                'background:linear-gradient(to bottom,#f08a2e 0%%,rgba(240,138,46,.55) 38%%,rgba(240,138,46,0) 78%%)"></div>' % H)
     else:
-        bg = '<div class="glow"></div><div class="lines"></div>'
-    inner = f'<div class="stack pz">{head_block(s, s.get("size", 132 if has else 150))}</div>'
-    return frame(inner, 1, 1, meta, s, top_limit=(640 if has else 0), bg=bg)
+        hero = f'<div class="hero fit" data-min="90">{rich(s["hero"])}</div>' if s.get("hero") else '<div class="mark">AI<br>快讯</div>'
+        pic = (f'<div style="position:absolute;left:0;right:0;top:0;height:{H}px;overflow:hidden;'
+               'background:radial-gradient(900px 760px at 50% 0%,#d27a22 0%,#6a3511 48%,#150a03 100%)"></div>'
+               f'<div class="herowrap">{hero}</div>')
+        glow = ""
+    fade = f'<div style="position:absolute;left:0;right:0;top:{H-330}px;height:340px;background:linear-gradient(to bottom,rgba(0,0,0,0),#000 92%)"></div>'
+    head = poster_caps(s["headline"])
+    sub = f'<div class="psub">{esc(tidy(s["sub"]))}</div>' if s.get("sub") else ""
+    cred = " ".join(x for x in (f'来源：{esc(s["source"])}' if s.get("source") else "", esc(s["credit"]) if p and s.get("credit") else "") if x)
+    return f"""<!doctype html><html><head><meta charset="utf-8"><style>{font_faces()}{CSS}{BRAND_CSS}
+html,body{{background:#000}}
+.band{{position:absolute;left:0;right:0;top:{H}px;bottom:0;background:#000}}
+.ph2{{position:absolute;left:46px;right:46px;top:{H+34}px;bottom:86px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}}
+.ph2 .h{{font-weight:900;font-size:100px;line-height:1.08;letter-spacing:.5px;color:#fff;margin:0;width:100%}}
+.ph2 .h .l{{display:block;white-space:nowrap}} .ph2 .h .g{{color:#fff}}
+.psub{{font-size:32px;font-weight:600;color:#cfd6e4;margin-top:16px;line-height:1.3}}
+.dt{{position:absolute;left:40px;top:{H-62}px;background:#c8222a;color:#fff;font-style:italic;font-weight:800;font-size:27px;padding:6px 18px;letter-spacing:.5px}}
+.lg{{position:absolute;right:42px;top:44px;text-align:center;color:#111;background:#ffc93c;padding:8px 16px 6px;border-radius:6px;box-shadow:0 2px 14px rgba(0,0,0,.45)}}
+.lg b{{display:block;font-size:40px;font-weight:900;line-height:1.05;letter-spacing:1px}} .lg i{{display:block;font-style:normal;font-size:19px;font-weight:700;letter-spacing:2px;border-top:2px solid #111;margin-top:4px;padding-top:3px}}
+.pcred{{position:absolute;left:46px;right:46px;bottom:26px;text-align:center;font-size:20px;color:#8d96a8}}
+.herowrap{{position:absolute;left:60px;right:60px;top:240px;height:560px;display:flex;align-items:center;justify-content:center}}
+.hero{{max-width:100%;min-width:0;font-weight:900;font-size:300px;color:#fff;line-height:1;white-space:nowrap;text-shadow:0 6px 40px rgba(0,0,0,.45)}}
+.mark{{font-weight:900;font-size:230px;line-height:.95;color:rgba(255,255,255,.14);text-align:center;letter-spacing:6px}}
+</style></head><body data-top="0">
+{pic}{glow}{fade}<div class="band"></div>
+<div class="lg"><b>AI 快讯</b><i>{esc(meta["kicker"].split("·")[-1].strip())}</i></div>
+<div class="dt">{esc(meta["date"])}</div>
+<div class="ph2"><div class="h fit" data-min="50"{' style="font-size:88px"' if sub else ""}>{rich(head, True)}</div>{sub}</div>
+<div class="pcred">{cred}</div>
+{FIT_JS}</body></html>"""
 
 def quote(s, i, n, meta):
     bg = '<div class="glow"></div><div class="lines"></div>'

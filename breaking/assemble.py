@@ -155,7 +155,7 @@ def main():
     nxt = 0  # next unused article photo
     for i, s in enumerate(d["slides"]):
         lay = s.get("layout") or "photo"
-        sl = {k: s[k] for k in ("kicker", "headline", "attr", "teaser") if s.get(k)}
+        sl = {k: s[k] for k in ("kicker", "headline", "attr", "teaser", "hero", "sub") if s.get(k)}
         # writer JSON uses objects (strict schema); build.py takes pairs
         if s.get("rows"): sl["rows"] = [[r["k"], r["v"]] for r in s["rows"]]
         if s.get("events"): sl["events"] = [[e["date"], e["event"]] for e in s["events"]]
@@ -192,6 +192,8 @@ def main():
             elif i == 0: sl["crop"] = [100, 50, 30]
         elif lay == "photo":
             sl["layout"] = "text"
+        if lay == "poster" and not ph and not s.get("hero"):
+            print("POSTER_NO_PHOTO: poster has no usable photo and no hero number", file=sys.stderr); sys.exit(3)
         slides.append(sl)
     post = {"meta": {"date": now.strftime("%d %b %Y").upper(), "kicker": KICK[d["region"]], "handle": HANDLE},
             "slides": slides}
