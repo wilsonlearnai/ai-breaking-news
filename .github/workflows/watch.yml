@@ -48,6 +48,13 @@ jobs:
           cache: pip
           cache-dependency-path: requirements.txt
       - run: pip install -q -r requirements.txt
+      - name: Restore activity-log memory
+        if: vars.ACTIVITY_LOG != 'off'
+        uses: actions/cache/restore@v4
+        with:
+          path: .activity
+          key: activity-${{ github.run_id }}
+          restore-keys: activity-
       - id: run
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -93,6 +100,23 @@ jobs:
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
           TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
         run: python breaking/notify.py
+      - name: Activity log (every check, code only; set repo variable ACTIVITY_LOG=off to stop)
+        if: always() && vars.ACTIVITY_LOG != 'off' && steps.run.outcome != 'skipped'
+        continue-on-error: true
+        env:
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+          TG_LOG_CHAT_ID: ${{ secrets.TG_LOG_CHAT_ID }}
+          STATUS: ${{ steps.run.outputs.status }}
+          HEADLINE: ${{ steps.run.outputs.headline }}
+        run: python breaking/activity.py
+      - name: Save activity-log memory
+        if: always() && vars.ACTIVITY_LOG != 'off'
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: .activity
+          key: activity-${{ github.run_id }}
       - name: Alert if this run broke
         if: failure()
         env:
