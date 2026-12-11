@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-11T19:51+08:00",
+ "generated_myt": "2026-12-11T20:04+08:00",
  "top": [
   {
-   "key": "amodei-anthropic-magazine-names-person",
+   "key": "amodei-anthropic-dario-magazine-person",
    "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
    "score": 44,
    "bar": 12,
@@ -23,7 +23,7 @@
    "outlets": 2
   },
   {
-   "key": "annual-jensen-nvidia-salary-until",
+   "key": "annual-huang-jensen-nvidia-salary",
    "headline": "NVIDIA has cut Jensen Huang's annual salary to $1 until 2028",
    "score": 22,
    "bar": 12,
@@ -32,7 +32,7 @@
   {
    "key": "china-first-mainland-openai-subsidiary",
    "headline": "OpenAI sets up first mainland China subsidiary",
-   "score": 19.6,
+   "score": 19.4,
    "bar": 12,
    "outlets": 2
   }

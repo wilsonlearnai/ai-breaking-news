@@ -40,5 +40,12 @@
   "audience_fit": 3,
   "reason": "Gates' warning is opinion/commentary, not a concrete new event.",
   "outlets": 1
+ },
+ "billionaire-ceos-rules-set-tech": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Opinion piece arguing for tech CEO accountability; no concrete new event reported.",
+  "outlets": 1
  }
 }
