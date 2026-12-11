@@ -1,0 +1,54 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One stock-price fact with one number, so a single poster fits.",
+ "slide_plan_reason": "The story's one standalone fact is the 5.5% drop to US$125.57, so one image is enough.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Nvidia 股价\n单日跌 5.5%\n回到复出前水平",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Jensen_Huang",
+   "source": "TechCrunch",
+   "hero": "",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "Nvidia 股价周四收在 US$125.57，下跌 5.5%。",
+  "只比 Jensen Huang 11月23日 复任 CEO 前高 4 cents。",
+  "据 TechCrunch，复出后新增近 US$1T 市值的涨幅几乎消失。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Nvidia",
+  "#JensenHuang",
+  "#股市",
+  "#科技新闻"
+ ],
+ "facts": [
+  {
+   "claim": "Nvidia closed Thursday at $125.57, down 5.5%, just 4 cents above the price before Huang returned as CEO on Nov. 23",
+   "verbatim": "Nvidia’s stock closed Thursday at $125.57, down 5.5% and just 4 cents above where it sat before Huang returned as CEO on Nov. 23.",
+   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+  },
+  {
+   "claim": "The rally that added nearly $1 trillion has all but vanished",
+   "verbatim": "The rally that added nearly $1 trillion in value upon his reinstatement has all but vanished.",
+   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+  }
+ ]
+}

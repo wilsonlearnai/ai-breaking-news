@@ -1,0 +1,21 @@
+{
+ "pass": true,
+ "summary": "The single poster is mostly clean. Text is not cut off, the photo is usable, and there is no logo or cover problem. There are two minor problems: 指控 is repeated in the headline and sub line, and the 'Oct. 7' hero date from the JSON does not appear (the badge shows 11 DEC 2026).",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "repeated_text",
+   "severity": "minor",
+   "detail": "The headline already says 指控 (alleges), and the sub line starts with 指控 again, so the word is repeated.",
+   "fix": "Change the sub line to something new, such as 'Oct. 7 提起诉讼，公司尚未回应'. Alternatively keep only '未证实'."
+  },
+  {
+   "slide": 1,
+   "kind": "other",
+   "severity": "minor",
+   "detail": "The JSON hero is 'Oct. 7', but the poster shows the badge '11 DEC 2026'. The date is small and the headline has no key number or date at the end. The 'Oct. 7' key detail is missing from the poster.",
+   "fix": "Make the key date or figure the last, biggest part of the headline, or put the lawsuit date 'Oct. 7' in the badge."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

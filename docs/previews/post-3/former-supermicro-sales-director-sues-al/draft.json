@@ -1,0 +1,65 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": true,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One lawsuit fact stands alone as a single announcement image.",
+ "slide_plan_reason": "The core is one fact, a former sales director suing Supermicro, so one poster with a date hero and no face is enough.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "前销售总监起诉\nSupermicro\n指控因示警被炒",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "Oct. 7",
+   "sub": "指控，未证实"
+  }
+ ],
+ "caption_lines": [
+  "Supermicro 前销售总监 Joshua Brown 于 Oct. 7 起诉公司及 CEO Charles Liang。",
+  "他指控自己在就涉及 Nvidia 芯片与中国大学的交易示警约一个月后被解雇（指控，未证实）。",
+  "Supermicro 和 Liang 已于 Nov. 24 申请驳回诉讼，该动议仍待裁决。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Supermicro",
+  "#Nvidia",
+  "#芯片",
+  "#出口管制",
+  "#诉讼"
+ ],
+ "facts": [
+  {
+   "claim": "Former sales director sued Supermicro and CEO Charles Liang, alleging he was fired after warning about a deal",
+   "verbatim": "has sued the server maker and CEO Charles Liang, alleging he was fired about a month after warning executives",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+  },
+  {
+   "claim": "Joshua Brown filed the suit Oct. 7",
+   "verbatim": "filed the lawsuit Oct. 7 in federal court in Charlotte, North Carolina, and requested a jury trial",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+  },
+  {
+   "claim": "Defendants moved to dismiss Nov. 24",
+   "verbatim": "Supermicro and Liang moved to dismiss the lawsuit on Nov. 24.",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+  },
+  {
+   "claim": "Motion still pending",
+   "verbatim": "The motion is still pending.",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "verdict": "skip",
+ "skip_reason": "The story is a single warning from ABM and AIBIM. It has no face of a public figure and no headline number to put on a poster. The only number is the 997 NSRC hotline, which is a side detail and not the main fact. A poster needs a face or a hero number, so a poster would be misleading or empty. The sources are also thin: The Star, NST and The Edge are headlines only.",
+ "region": "MY",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "No poster possible, so skipped.",
+ "slide_plan_reason": "Skipped: no face or hero number available for a poster.",
+ "slides": [],
+ "caption_lines": [],
+ "hashtags": [],
+ "facts": []
+}

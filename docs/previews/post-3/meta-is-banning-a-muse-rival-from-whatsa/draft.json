@@ -1,0 +1,65 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One dated restriction is the single fact, so one poster is enough.",
+ "slide_plan_reason": "The story is one dated restriction (12月14日) with nothing that needs unpacking, so one image is enough.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Meta 12月14日\n限制 Instinct\n用 WhatsApp",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Mark_Zuckerberg",
+   "source": "Engadget",
+   "hero": "",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "据 Instinct 创办人 Noah Shinn 在 X 的帖文，Meta 将于 12月14日限制个人助理使用 WhatsApp。",
+  "Instinct 将继续在欧洲、Brazil 和 Turkey 的 WhatsApp 提供服务。",
+  "Meta 发言人说，general purpose AI assistants 不获准使用 WhatsApp Business API。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Meta",
+  "#WhatsApp",
+  "#Instinct",
+  "#Muse",
+  "#科技新闻"
+ ],
+ "facts": [
+  {
+   "claim": "Meta restricts personal assistants on WhatsApp from December 14, per Instinct founder",
+   "verbatim": "On December 14, Meta is restricting how personal assistants can use WhatsApp,",
+   "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"
+  },
+  {
+   "claim": "Instinct stays on WhatsApp in Europe, Brazil and Turkey",
+   "verbatim": "Instinct will remain available on WhatsApp in Europe, Brazil, and Turkey.",
+   "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"
+  },
+  {
+   "claim": "Meta spokesperson on WhatsApp Business API",
+   "verbatim": "General purpose AI assistants are not permitted to use the WhatsApp Business API,",
+   "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"
+  },
+  {
+   "claim": "Founder is Noah Shinn",
+   "verbatim": "Meta is blocking a rival AI agent from WhatsApp in most countries, according to its founder, Noah Shinn.",
+   "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+[
+ {
+  "headline": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
+  "outlets": [
+   "NYT",
+   "TechCrunch"
+  ],
+  "dir": "nvidia-s-stock-erases-gains-since-jensen",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One stock-price fact with one number, so a single poster fits.",
+  "slide_plan_reason": "The story's one standalone fact is the 5.5% drop to US$125.57, so one image is enough.",
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Banks Warn Malaysians Against Sharing Online Banking Credentials With AI Apps",
+  "outlets": [
+   "Lowyat.NET",
+   "The Star",
+   "NST",
+   "The Edge Malaysia"
+  ],
+  "dir": "banks-warn-malaysians-against-sharing-on",
+  "result": "skipped",
+  "why": "The story is a single warning from ABM and AIBIM. It has no face of a public figure and no headline number to put on a poster. The only number is the 997 NSRC hotline, which is a side detail and not the main fact. A poster needs a face or a hero number, so a poster would be misleading or empty. The sources are also thin: The Star, NST and The Edge are headlines only."
+ },
+ {
+  "headline": "Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says",
+  "outlets": [
+   "Engadget"
+  ],
+  "dir": "meta-is-banning-a-muse-rival-from-whatsa",
+  "result": "render error",
+  "why": "face skipped (not in sources): Mark Zuckerberg\nPOSTER_NO_PHOTO: poster has no usable photo and no hero number"
+ },
+ {
+  "headline": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+  "outlets": [
+   "CNBC"
+  ],
+  "dir": "former-supermicro-sales-director-sues-al",
+  "result": "held",
+  "checker": "HOLD:\n- fewer than 2 outlets clearly match the story\n- allegation story with fewer than 2 readable outlets",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 2,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One lawsuit fact stands alone as a single announcement image.",
+  "slide_plan_reason": "The core is one fact, a former sales director suing Supermicro, so one poster with a date hero and no face is enough.",
+  "purposes": [
+   "announcement"
+  ]
+ }
+]
