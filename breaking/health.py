@@ -85,6 +85,8 @@ def main():
     status = {
         "generated_myt": my.isoformat(timespec="minutes"),
         "workflow_state": wf.get("state"),
+        "runs_1h": sum(1 for r in tick if ts(r["created_at"]) > now - dt.timedelta(hours=1)),
+        "last_run_myt": ts(tick[0]["created_at"]).astimezone(MYT).isoformat(timespec="minutes") if tick else None,
         "runs_24h": len(tick), "failed_runs_24h": sum(1 for r in tick if r["conclusion"] == "failure"),
         "avg_gap_min": round(sum(gaps) / len(gaps), 1) if gaps else None,
         "max_gap_min": round(max(gaps), 1) if gaps else None,

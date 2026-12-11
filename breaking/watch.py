@@ -38,14 +38,14 @@ FEEDS = {
     "Ars Technica":    ("GL", 1, True,  "https://feeds.arstechnica.com/arstechnica/technology-lab"),
     "Engadget":        ("GL", 1, True,  "https://www.engadget.com/rss.xml"),
     "Wired":           ("GL", 1, True,  "https://www.wired.com/feed/tag/ai/latest/rss"),
-    "VentureBeat":     ("GL", 1, True,  "https://venturebeat.com/category/ai/feed/"),
+    "VentureBeat":     ("GL", 1, True,  "https://feeds.feedburner.com/venturebeat/SZYF"),
     # Official newsrooms (authoritative for their own news; fast lane)
     "OpenAI":          ("GL", 2, True,  "https://openai.com/news/rss.xml"),
     "Anthropic":       ("GL", 2, True,  "html:https://www.anthropic.com/news"),               # no RSS: page is read
     "Google AI blog":  ("GL", 2, True,  "https://blog.google/technology/ai/rss/"),
     "Google DeepMind": ("GL", 2, True,  "https://deepmind.google/blog/rss.xml"),
     "NVIDIA":          ("GL", 2, True,  "https://nvidianews.nvidia.com/releases.xml"),
-    "Microsoft":       ("GL", 2, True,  "https://blogs.microsoft.com/ai/feed/"),
+    "Microsoft":       ("GL", 2, True,  "https://news.microsoft.com/source/tag/ai/feed/"),
     "Meta":            ("GL", 2, True,  "https://about.fb.com/news/feed/"),                   # AI items only (TECH filter)
 }
 # Fast lane (Wilson, 10 Dec): one report is enough from an official newsroom or a wire service.
@@ -194,6 +194,14 @@ def write_activity(cl, now):
     top = [{"headline": c["headline"], "score": c["score"], "bar": MIN_SCORE_MY if c["my"] else MIN_SCORE,
             "outlets": c["outlets"], "my": c["my"], "age_h": c["age_h"],
             "urls": [x["url"] for x in c["sources"]]} for c in cl[:40]]
+    # public top-5 for the monitor; rewritten only when the set of top stories changes (keeps commits rare)
+    t5 = [{"key": c["key"], "headline": c["headline"], "score": c["score"],
+           "bar": MIN_SCORE_MY if c["my"] else MIN_SCORE, "outlets": c["outlets"]} for c in cl[:5]]
+    tf = STATE / "top.json"
+    old = json.loads(tf.read_text("utf-8")).get("top", []) if tf.exists() else None
+    if old is None or [x["key"] for x in old] != [x["key"] for x in t5]:
+        tf.write_text(json.dumps({"generated_myt": now.astimezone(dt.timezone(dt.timedelta(hours=8))).isoformat(timespec="minutes"),
+                                  "top": t5}, ensure_ascii=False, indent=1), "utf-8")
     (d / "now.json").write_text(json.dumps({"at": now.isoformat(), "feeds": len(FEEDS), "fails": dict(FAILS),
                                             "stories": top}, ensure_ascii=False), "utf-8")
 
