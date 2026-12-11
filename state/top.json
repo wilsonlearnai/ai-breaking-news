@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-11T20:35+08:00",
+ "generated_myt": "2026-12-11T20:40+08:00",
  "top": [
   {
    "key": "amodei-anthropic-magazine-names-person",
@@ -23,18 +23,18 @@
    "outlets": 2
   },
   {
-   "key": "annual-jensen-nvidia-salary-until",
+   "key": "annual-huang-jensen-nvidia-salary",
    "headline": "NVIDIA has cut Jensen Huang's annual salary to $1 until 2028",
    "score": 22,
    "bar": 12,
    "outlets": 3
   },
   {
-   "key": "before-britain-publishes-safety-standards",
-   "headline": "Britain publishes draft AI safety standards before G20 talks",
-   "score": 19,
+   "key": "cyberattacks-global-supercharging",
+   "headline": "How AI Could Be Supercharging Global Cyberattacks",
+   "score": 19.3,
    "bar": 12,
-   "outlets": 3
+   "outlets": 2
   }
  ]
 }
