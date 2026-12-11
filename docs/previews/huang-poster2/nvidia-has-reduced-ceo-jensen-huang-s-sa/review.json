@@ -1,6 +1,6 @@
 {
  "pass": true,
- "summary": "Single announcement poster. The headline is large and ends on the key number (US$1). The face is a plausible match for Jensen Huang, and the source line is small but readable. No text is cut off, no area is blank, and there are no stray logos or watermarks. No issues found.",
+ "summary": "Single-slide poster. The headline is large and clear, with the key number \"US$1\" last. The face matches Jensen Huang, nothing is cut off or overlapping, and there are no blank areas, raw English sentences or watermarks. No problems found.",
  "issues": [],
  "by": "code+claude-sonnet-5-5"
 }

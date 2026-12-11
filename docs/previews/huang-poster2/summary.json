@@ -21,8 +21,8 @@
   "slides": 1,
   "format": "poster",
   "arc": "numbers",
-  "arc_reason": "One number, the US$1 salary, is the whole story.",
-  "slide_plan_reason": "The story is one fact with one number (Huang's salary cut to US$1), so one image is enough. The headline attributes it to Nvidia's own filing.",
+  "arc_reason": "One number, US$1, is the whole story.",
+  "slide_plan_reason": "The story is one company-filed fact with one number (salary cut to US$1), so one poster image is enough; the poster carries no accusation, so only the filing's own terms are stated and attributed.",
   "purposes": [
    "announcement"
   ]

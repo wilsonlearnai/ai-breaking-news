@@ -5,14 +5,14 @@
  "is_allegation": false,
  "format": "poster",
  "arc": "numbers",
- "arc_reason": "One number, the US$1 salary, is the whole story.",
- "slide_plan_reason": "The story is one fact with one number (Huang's salary cut to US$1), so one image is enough. The headline attributes it to Nvidia's own filing.",
+ "arc_reason": "One number, US$1, is the whole story.",
+ "slide_plan_reason": "The story is one company-filed fact with one number (salary cut to US$1), so one poster image is enough; the poster carries no accusation, so only the filing's own terms are stated and attributed.",
  "slides": [
   {
    "purpose": "announcement",
    "kicker": "",
    "layout": "poster",
-   "headline": "Nvidia 称\nHuang 年薪降至\nUS$1",
+   "headline": "据 Nvidia 8-K\nJensen Huang\n年薪降至 US$1",
    "size": 100,
    "attr": "",
    "body": [],
@@ -21,40 +21,35 @@
    "events": [],
    "teaser": "",
    "face": "Jensen_Huang",
-   "source": "TechCrunch / Lowyat.NET",
+   "source": "TechCrunch",
    "hero": "",
    "sub": ""
   }
  ],
  "caption_lines": [
-  "据 Nvidia 的 8-K 文件，CEO Jensen Huang 的年薪降至 US$1",
-  "期限至 Fiscal 2028 财年结束",
-  "他也不会参与任何 cash incentive plan",
-  "Fiscal 2028 的新 equity awards 预计 2027 年 3 月处理"
+  "据 Nvidia 提交的 8-K 文件，CEO Jensen Huang 的年薪降至 US$1",
+  "该安排至 Fiscal 2028 年底",
+  "文件称他不参与任何 cash incentive plan",
+  "Fiscal 2028 的新 equity awards 也不会获得"
  ],
  "hashtags": [
   "#AI",
   "#AInews",
   "#Nvidia",
   "#JensenHuang",
-  "#NvidiaCEO",
-  "#科技新闻"
+  "#CEO",
+  "#Tech"
  ],
  "facts": [
   {
-   "claim": "Nvidia 8-K says Huang's salary is reduced to $1 through end of fiscal year",
+   "claim": "Nvidia filed an 8-K announcing Jensen Huang's salary reduced to $1 through end of fiscal year",
    "verbatim": "the company announced that chief executive Jensen Huang’s salary would be reduced to $1 through the end of the fiscal year.",
    "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
   },
   {
-   "claim": "No cash incentive plan participation",
-   "verbatim": "to reduce his annual base salary to $1 (after deductions for amounts necessary to cover employee benefit contributions), and that he will not participate in any cash incentive plan",
+   "claim": "No cash incentive plan and no new equity awards through Fiscal 2028",
+   "verbatim": "he will not participate in any cash incentive plan, through the end of the Company’s fiscal year 2028, or Fiscal 2028",
    "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
-  },
-  {
-   "claim": "Period ends at fiscal year 2028 and new equity awards process expected in March 2027",
-   "verbatim": "through the end of the Company’s fiscal year 2028, or Fiscal 2028, nor receive any new equity awards during the Fiscal 2028 annual executive compensation process expected in March 2027.",
-   "url": "https://www.lowyat.net/2026/411412/nvidia-reduces-jensen-huangs-salary-down-to-us1-through-2028/"
   }
  ]
 }
