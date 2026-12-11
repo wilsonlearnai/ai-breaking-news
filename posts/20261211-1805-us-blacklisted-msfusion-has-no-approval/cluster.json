@@ -1,0 +1,73 @@
+{
+ "key": "approval-blacklisted-centres-msfusion-operate",
+ "score": 30,
+ "outlets": 5,
+ "tech": 10,
+ "my": true,
+ "age_h": 4.7,
+ "headline": "US-blacklisted MSFusion has no approval to operate data centres, says Johari Ghani",
+ "first_seen": "2026-12-11T05:25:43+00:00",
+ "sources": [
+  {
+   "outlet": "The Edge Malaysia",
+   "title": "US-blacklisted MSFusion has no approval to operate data centres, says Johari Ghani",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oWERSYW1pZWs5TG9JZVlCd2E4UHIzbG1PYlVrRmdNaHBxUURXbG9kZUkweXhTanFWYnpDbWZUa3pHU2FLR0xEV1lieFVCNE5R?oc=5",
+   "date": "2026-12-11T05:48:36+00:00",
+   "summary": "US-blacklisted MSFusion has no approval to operate data centres, says Johari Ghani The Edge Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.94
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Malaysia says US-blacklisted MSFusion has no approval to operate data centres",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUmlkS0EzY3FGbGt0MzZxMmtvS2JMNUtGOTdFYnFKQjh0UHhBZkFxUlA1a3ZIbzZiVHR3NlphR1R3VXlpek1HSjBNMTB5Z3lSVnZfZ3hsTmNqMGxRSmlQTkxocGxMUF9jYlRlY25FZU8zWlZaUzU2YXF1TVNyLXM1NE1XVVBpNXRXblhEaTJFWUpnQ2R1QUp5azlpNV9ZWUtBN3k5YzVyc3dIcHN2X0JiOEhqdWdteDJhY0wyTkVWcUw0WG1od0tqYw?oc=5",
+   "date": "2026-12-11T05:25:43+00:00",
+   "summary": "Malaysia says US-blacklisted MSFusion has no approval to operate data centres Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.89
+  },
+  {
+   "outlet": "NST",
+   "title": "Malaysia says US-blacklisted MSFusion has no approval to operate data centres",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZFo5Y1VHS2pBa1dQVTI4b1VQY0c3NkhyeG5mRXJMMDR1VHlhc09MZ3huLUN4aUNtcWdTeGstaVZ6RGJaeXZmb1RlcnJfZ1ZWYklZdHl2SmFuSmlSaTRpRzNScnV0NUZYRS1uNVhlem9BcVNxek1xLU9laHMzMURGeUl4MjJRY0FIUzFGSi1EZHB4Q1EwQWZVQW5wQUM1Nkp0dk5FWmxGZTNvZXoxTzBKN2c2MGdITm9ueUpEOVc0OWREb1RY0gHEAUFVX3lxTE5kWjljVUdLakFrV1BVMjhvVVBjRzc2SHJ4bmZFckwwNHVUeWFzT0xneG4tQ3hpQ21xZ1N4ay1pVnpEYlp5dmZvVGVycl9nVlZiSVl0eXZKYW5KaVJpNGlHM1JydXQ1RlhFLW41WGV6b0FxU3F6TXEtT2VoczMxREZ5SXgyMlFjQUhTMUZKLURkcHhDUTBBZlVBbnBBQzU2SnR2TkVabEZlM29lejFPMEo3ZzYwZ0hOb255SkQ5VzQ5ZERvVFg?oc=5",
+   "date": "2026-12-11T06:07:49+00:00",
+   "summary": "Malaysia says US-blacklisted MSFusion has no approval to operate data centres NST Online",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.89
+  },
+  {
+   "outlet": "BusinessToday",
+   "title": "MSFusion Has No Approval To Operate Data Centres In Malaysia, Says Johari",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSU43TGhiN0I0WDZrX3VhYzV1OEJyT1Q0TXZBZW1xOGlFeUFJMHVKRnVSUjlieXFZZE5YUzU3b3gtczZidnBqQWp1ZndPa2NBRk4tSjVQZWcyWDVqRU96bUJGUXAwTnhFaWFzX1VKa3gtX1VWN0dhTzlNVmIzRTBlM0djS1FBdHZKTVhwOHVhLVRiNmRTcWY1X0FxOXEtbVFMcU9LR1oyN2JCSDZ0UVRHcUJsd19QT003?oc=5",
+   "date": "2026-12-11T06:22:02+00:00",
+   "summary": "MSFusion Has No Approval To Operate Data Centres In Malaysia, Says Johari BusinessToday Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.85
+  },
+  {
+   "outlet": "Lowyat.NET",
+   "title": "MITI: MSFusion Has No Approval To Operate Data Centres",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/",
+   "date": "2026-12-11T10:04:04+00:00",
+   "summary": "Last month, the US government added two Malaysian companies linked to Megaspeed to its trade blacklist over concerns that they were involved in diverting NVIDIA AI chips to restricted markets. The Ministry of Investment, Trade and Industry (MITI) even warned data centre operators against hosting the affected companies. One of the two is MSFusion, which […] The post MITI: MSFusion Has No Approval To Operate Data Centres appeared first on Lowyat.NET .",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.77
+  }
+ ],
+ "lane": "multi",
+ "bar": 8,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 5,
+  "reason": "Malaysian minister says US-blacklisted MSFusion lacks approval for data centres; multiple outlets, 4.7 hours old.",
+  "outlets": 5
+ }
+}

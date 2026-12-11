@@ -12,5 +12,12 @@
   "audience_fit": 2,
   "reason": "Explainer on quantum computers and encryption threats; not a new event.",
   "outlets": 1
+ },
+ "approval-blacklisted-centres-msfusion-operate": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 5,
+  "reason": "Malaysian minister says US-blacklisted MSFusion lacks approval for data centres; multiple outlets, 4.7 hours old.",
+  "outlets": 5
  }
 }

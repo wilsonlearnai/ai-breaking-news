@@ -12,5 +12,12 @@
   "status": "held",
   "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
   "why": "HOLD: - number 11 not in sources - number 11 not in sources "
+ },
+ {
+  "id": "20261211-1805-us-blacklisted-msfusion-has-no-approval",
+  "at": "2026-12-11T18:05+08:00",
+  "status": "held",
+  "headline": "US-blacklisted MSFusion has no approval to operate data centres, says Johari Ghani",
+  "why": "HOLD: - number 2.632 not in sources - number 106 not in sources | Reviewer: slide 0 fact_check: Checker: number 2.632 not in sources; slide 0 fact_check: Checker: number 106 not in sources"
  }
 ]

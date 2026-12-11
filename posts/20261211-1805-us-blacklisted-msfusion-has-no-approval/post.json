@@ -1,0 +1,101 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 马来西亚",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "kicker": "发生什么事",
+   "headline": "美国黑名单 [[MSFusion]]\n大马：无批准营运",
+   "layout": "photo",
+   "source": "Lowyat.NET",
+   "body": [
+    "美方指涉转运 NVIDIA AI chip",
+    "指控，未证实"
+   ],
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261211-1805-us-blacklisted-msfusion-has-no-approval/photo1.jpg",
+   "credit": "图片：Lowyat.NET",
+   "_src": "https://www.lowyat.net/wp-content/uploads/2026/12/MSFusion.webp",
+   "crop": [
+    100,
+    50,
+    30
+   ]
+  },
+  {
+   "kicker": "部长说",
+   "headline": "「就 MITI 所知，\nMSFusion [[无批准]]\n营运 data centre」",
+   "attr": "— Johari Abdul Ghani，贸工部长",
+   "layout": "quote",
+   "source": "Lowyat.NET"
+  },
+  {
+   "kicker": "柔佛土地",
+   "headline": "柔佛 [[52 acres]] 地",
+   "rows": [
+    [
+     "购地时间",
+     "2025年8月"
+    ],
+    [
+     "地点",
+     "Kota Tinggi"
+    ],
+    [
+     "地价",
+     "RM2.632亿"
+    ],
+    [
+     "计划电力",
+     "300 MW"
+    ],
+    [
+     "每日水源",
+     "约106万公升"
+    ]
+   ],
+   "layout": "table",
+   "source": "Lowyat.NET"
+  },
+  {
+   "kicker": "实地情况",
+   "headline": "工地有[[未完成]]建筑\n但无施工",
+   "layout": "text",
+   "source": "Lowyat.NET",
+   "body": [
+    "Reuters 走访：有部分完成建筑",
+    "当时无施工活动",
+    "柔佛当局未下令停工"
+   ],
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261211-1805-us-blacklisted-msfusion-has-no-approval/photo3.jpg",
+   "credit": "图片：Lowyat.NET",
+   "_src": "https://www.lowyat.net/wp-content/uploads/2026/11/speedmatrix-reuters-1.webp"
+  },
+  {
+   "kicker": "调查中",
+   "headline": "Speedmatrix\n[[仍在调查]]",
+   "cols": [
+    [
+     "已证实",
+     [
+      "MSFusion 无批准",
+      "当局未下令停工"
+     ]
+    ],
+    [
+     "还不知道",
+     [
+      "AI chip 是否转运",
+      "是否符合法律"
+     ]
+    ]
+   ],
+   "layout": "versus",
+   "source": "Lowyat.NET",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261211-1805-us-blacklisted-msfusion-has-no-approval/photo2.jpg",
+   "credit": "图片：Lowyat.NET",
+   "_src": "https://www.lowyat.net/wp-content/uploads/2026/11/MITI-Johari-Abdul-Ghani.webp"
+  }
+ ]
+}

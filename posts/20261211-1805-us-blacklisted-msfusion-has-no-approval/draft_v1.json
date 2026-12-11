@@ -1,0 +1,198 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "MY",
+ "is_allegation": true,
+ "arc": "blend",
+ "arc_reason": "Story mixes a ministerial statement, a blacklist concern, land facts and an open investigation.",
+ "slide_plan_reason": "5 slides: hook, blacklist background, land details, site visit, unresolved Speedmatrix probe.",
+ "slides": [
+  {
+   "purpose": "hook",
+   "kicker": "发生什么事",
+   "layout": "photo",
+   "headline": "贸工部长：MSFusion\n[[无批准]]营运 data centre",
+   "size": 88,
+   "attr": "",
+   "body": [
+    "MSFusion 被美国列入黑名单"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Johari_Abdul_Ghani",
+   "source": "Lowyat.NET / Reuters"
+  },
+  {
+   "purpose": "blacklist background",
+   "kicker": "黑名单",
+   "layout": "text",
+   "headline": "美国列入 [[2 家]]\n大马公司",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "与 Megaspeed 有关联",
+    "涉嫌转运 NVIDIA AI chip",
+    "指控，未证实"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Lowyat.NET"
+  },
+  {
+   "purpose": "land details",
+   "kicker": "柔佛土地",
+   "layout": "table",
+   "headline": "柔佛 [[52 英亩]]地",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [
+    {
+     "k": "购地时间",
+     "v": "2025年8月"
+    },
+    {
+     "k": "地点",
+     "v": "Kota Tinggi"
+    },
+    {
+     "k": "地价",
+     "v": "RM263.2 million"
+    },
+    {
+     "k": "计划电力",
+     "v": "300 MW"
+    },
+    {
+     "k": "每日水源",
+     "v": "约 1.06 million 公升"
+    }
+   ],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / The Star / W.Media"
+  },
+  {
+   "purpose": "site visit",
+   "kicker": "实地情况",
+   "layout": "versus",
+   "headline": "工地有[[未完成]]建筑",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [
+    {
+     "title": "Reuters 实地走访",
+     "items": [
+      "有部分完成的建筑",
+      "当时无施工活动"
+     ]
+    },
+    {
+     "title": "柔佛当局",
+     "items": [
+      "未下令停工"
+     ]
+    }
+   ],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Lowyat.NET / Reuters"
+  },
+  {
+   "purpose": "Speedmatrix still unknown",
+   "kicker": "调查中",
+   "layout": "text",
+   "headline": "Speedmatrix\n[[调查仍在进行]]",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "MITI 查 AI chip 是否转运",
+    "也查是否符合法律"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Lowyat.NET"
+  }
+ ],
+ "caption_lines": [
+  "贸工部长 Johari Abdul Ghani：MSFusion 无批准营运 data centre",
+  "MSFusion 于 2025年8月购入柔佛 52 acres 土地，计划电力 300 MW",
+  "Reuters 走访时见部分完成的建筑，无施工活动",
+  "MITI 仍在调查 Speedmatrix"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#MSFusion",
+  "#Megaspeed",
+  "#DataCentre",
+  "#NVIDIA",
+  "#Malaysia",
+  "#马来西亚"
+ ],
+ "facts": [
+  {
+   "claim": "Johari says MSFusion has no approval",
+   "verbatim": "as far as [MITI] is concerned, MSFusion has no approval to operate data centres",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  },
+  {
+   "claim": "Johari is trade minister, quoted by Reuters",
+   "verbatim": "Reuters cites trade minister Johari Abdul Ghani as saying in a text message that",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  },
+  {
+   "claim": "US blacklisted two Malaysian companies over alleged chip diversion concerns",
+   "verbatim": "the US government added two Malaysian companies linked to Megaspeed to its trade blacklist over concerns that they were involved in diverting NVIDIA AI chips to restricted markets",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  },
+  {
+   "claim": "52 acres, August 2025, 300 MW",
+   "verbatim": "the company began developing a major data centre campus in Johor after buying 52 acres of land in August 2025, with a planned power allocation of 300 MW",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  },
+  {
+   "claim": "Land price RM263.2 million, Kota Tinggi",
+   "verbatim": "was bought from one Crescendo Development for RM263.2 million",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  },
+  {
+   "claim": "Kota Tinggi location",
+   "verbatim": "located in Bandar Cemerlang Industrial Park, Kota Tinggi",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  },
+  {
+   "claim": "Water allocation 1.06 million litres a day",
+   "verbatim": "the land has already obtained both power and water allocation, the latter being about 1.06 million litres a day",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  },
+  {
+   "claim": "Site visit findings",
+   "verbatim": "there were partially completed structures at the site during a visit by the outlet earlier in the week, though there was no construction activity at the time of the visit",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  },
+  {
+   "claim": "Authorities have not ordered stop",
+   "verbatim": "local authorities have not ordered construction at the site to stop",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  },
+  {
+   "claim": "Speedmatrix probe ongoing",
+   "verbatim": "MITI said that it is still investigating whether any AI chips that the company brought into the country got diverted elsewhere, and if so, whether they complied with the law",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  }
+ ]
+}

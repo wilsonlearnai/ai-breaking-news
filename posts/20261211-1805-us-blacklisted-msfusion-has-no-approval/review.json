@@ -1,0 +1,42 @@
+{
+ "pass": false,
+ "summary": "The carousel is mostly fine. The hook is clear, nothing is cut off, and it builds to a confirmed-versus-unknown last slide. I found only minor polish issues: the last slide repeats earlier facts, its photo shows someone the slide doesn't name, and the quote card has an empty lower half. I didn't re-flag the two automatic fact-check measurements.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: number 2.632 not in sources",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: number 106 not in sources",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 5,
+   "kind": "repeated_text",
+   "severity": "minor",
+   "detail": "The \"已证实\" column repeats facts already given on earlier slides. \"MSFusion 无批准\" is on slides 1 and 2. \"当局未下令停工\" is on slide 4. The last slide adds little new beyond the unknowns.",
+   "fix": "Shorten the confirmed column, or add something new such as who is investigating or what happens next."
+  },
+  {
+   "slide": 5,
+   "kind": "wrong_face",
+   "severity": "minor",
+   "detail": "The photo shows a man in a white shirt surrounded by reporters, who looks like the minister from slide 2. Slide 5 is about the Speedmatrix investigation and names no one, so the face has no stated link to the slide.",
+   "fix": "Use a photo that fits Speedmatrix or the investigation, or add a caption naming the person."
+  },
+  {
+   "slide": 2,
+   "kind": "blank_area",
+   "severity": "minor",
+   "detail": "The quote card has its content in the upper-middle and a large empty dark area below. There is no photo, although slide 5 later shows the minister.",
+   "fix": "Centre the quote vertically or enlarge it, or add the minister's photo here."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

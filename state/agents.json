@@ -1,13 +1,41 @@
 {
- "generated_myt": "2026-12-11T16:05:44+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48741707081",
+ "generated_myt": "2026-12-11T18:07:35+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48760275139",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-11T16:05:44+08:00",
-   "secs": 14.6,
-   "action": "26/26 feeds ok · no story above the bar",
-   "story_id": null
+   "last_myt": "2026-12-11T18:06:05+08:00",
+   "secs": 18.9,
+   "action": "Picked: US-blacklisted MSFusion has no approval to operate data centres, says Johari Ghani (5 outlet(s), AI: policy 5/5)",
+   "story_id": "20261211-1805-us-blacklisted-msfusion-has-no-approval"
+  },
+  "writer": {
+   "status": "ok",
+   "last_myt": "2026-12-11T18:07:20+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261211-1805-us-blacklisted-msfusion-has-no-approval"
+  },
+  "checker": {
+   "status": "held",
+   "last_myt": "2026-12-11T18:07:20+08:00",
+   "secs": 0.0,
+   "action": "Held: HOLD: - number 2.632 not in sources - number 106 not in sources",
+   "story_id": "20261211-1805-us-blacklisted-msfusion-has-no-approval"
+  },
+  "designer": {
+   "status": "ok",
+   "last_myt": "2026-12-11T18:06:52+08:00",
+   "secs": 20.9,
+   "action": "Rendered 5 slides",
+   "story_id": "20261211-1805-us-blacklisted-msfusion-has-no-approval"
+  },
+  "reviewer": {
+   "status": "held",
+   "last_myt": "2026-12-11T18:07:35+08:00",
+   "secs": 10.9,
+   "action": "Held: slide 0 fact_check: Checker: number 2.632 not in sources; slide 0 fact_check: Checker: number 106 not in sources",
+   "story_id": "20261211-1805-us-blacklisted-msfusion-has-no-approval"
   }
  },
  "history": [
@@ -42,6 +70,70 @@
    "action": "26/26 feeds ok · no story above the bar",
    "secs": 14.6,
    "story_id": null
+  },
+  {
+   "at": "2026-12-11T18:06:05+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: US-blacklisted MSFusion has no approval to operate data centres, says Johari Ghani (5 outlet(s), AI: policy 5/5)",
+   "secs": 18.9,
+   "story_id": "20261211-1805-us-blacklisted-msfusion-has-no-approval"
+  },
+  {
+   "at": "2026-12-11T18:06:31+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 5 slides + caption (blend · Story mixes a ministerial statement, a blacklist concern, land facts and an open investigation. · 5 slides: hook, blacklist ba",
+   "secs": 21.4,
+   "story_id": "20261211-1805-us-blacklisted-msfusion-has-no-approval"
+  },
+  {
+   "at": "2026-12-11T18:06:32+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - slide 1: allegation story, face only allowed on a quote / response slide",
+   "secs": 0.0,
+   "story_id": "20261211-1805-us-blacklisted-msfusion-has-no-approval"
+  },
+  {
+   "at": "2026-12-11T18:06:52+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 5 slides",
+   "secs": 20.9,
+   "story_id": "20261211-1805-us-blacklisted-msfusion-has-no-approval"
+  },
+  {
+   "at": "2026-12-11T18:07:01+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 fact_check: Checker: slide 1: allegation story, face only allowed on a quote / response slide; slide 3 text_cut:",
+   "secs": 8.6,
+   "story_id": "20261211-1805-us-blacklisted-msfusion-has-no-approval"
+  },
+  {
+   "at": "2026-12-11T18:07:20+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261211-1805-us-blacklisted-msfusion-has-no-approval"
+  },
+  {
+   "at": "2026-12-11T18:07:20+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - number 2.632 not in sources - number 106 not in sources",
+   "secs": 0.0,
+   "story_id": "20261211-1805-us-blacklisted-msfusion-has-no-approval"
+  },
+  {
+   "at": "2026-12-11T18:07:35+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Held: slide 0 fact_check: Checker: number 2.632 not in sources; slide 0 fact_check: Checker: number 106 not in sources",
+   "secs": 10.9,
+   "story_id": "20261211-1805-us-blacklisted-msfusion-has-no-approval"
   }
  ]
 }
