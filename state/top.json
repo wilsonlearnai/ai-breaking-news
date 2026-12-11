@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-11T21:16+08:00",
+ "generated_myt": "2026-12-11T21:54+08:00",
  "top": [
   {
    "key": "amodei-anthropic-magazine-names-person",
@@ -23,18 +23,18 @@
    "outlets": 2
   },
   {
+   "key": "anthropic-commission-questions-replies-spokesperson",
+   "headline": "Anthropic, OpenAI filed replies to EU's questions, Commission spokesperson says",
+   "score": 20.3,
+   "bar": 12,
+   "outlets": 2
+  },
+  {
    "key": "before-britain-publishes-safety-standards",
    "headline": "Britain publishes draft AI safety standards before G20 talks",
    "score": 19,
    "bar": 12,
    "outlets": 3
-  },
-  {
-   "key": "cyberattacks-global-supercharging",
-   "headline": "How AI Could Be Supercharging Global Cyberattacks",
-   "score": 18.7,
-   "bar": 12,
-   "outlets": 2
   }
  ]
 }
