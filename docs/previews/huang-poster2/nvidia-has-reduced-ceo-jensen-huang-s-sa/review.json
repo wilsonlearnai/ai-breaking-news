@@ -1,56 +1,6 @@
 {
- "pass": false,
- "summary": "The carousel is not ready to post. Every Chinese character renders as a box because the CJK font is missing. Slide 2 has large empty areas and a wrapped label, slide 3 repeats facts, and the ending is weak.",
- "issues": [
-  {
-   "slide": 1,
-   "kind": "fact_check",
-   "severity": "major",
-   "detail": "Checker: slide 1: allegation story, face only allowed on a quote / response slide",
-   "fix": "change the slide so this rule passes, using only the sources"
-  },
-  {
-   "slide": 1,
-   "kind": "other",
-   "severity": "major",
-   "detail": "All Chinese text renders as empty boxes (missing CJK font) in the kicker, headline, body and source. The slide is unreadable.",
-   "fix": "Embed a CJK font (e.g. Noto Sans CJK SC) and re-render all slides."
-  },
-  {
-   "slide": 2,
-   "kind": "text_cut",
-   "severity": "major",
-   "detail": "The Chinese text is shown as boxes. The row label '放弃 unvested 股票' wraps so that a single character sits alone on a second line.",
-   "fix": "Fix the font, and widen the label column or shorten the label so it fits on one line."
-  },
-  {
-   "slide": 2,
-   "kind": "blank_area",
-   "severity": "major",
-   "detail": "The top third above the kicker and the bottom area below the table are empty. The slide has no photo and looks unfinished.",
-   "fix": "Enlarge the table and numbers, centre them vertically, or add a relevant visual."
-  },
-  {
-   "slide": 3,
-   "kind": "repeated_text",
-   "severity": "minor",
-   "detail": "The headline '11月辞职 后来复职' is repeated by the '已知' column items '11月辞职' and '之后复职'.",
-   "fix": "Change the headline or the column so the same facts are not said twice."
-  },
-  {
-   "slide": 3,
-   "kind": "text_cut",
-   "severity": "major",
-   "detail": "The Chinese text is shown as boxes (missing font), so the versus columns cannot be read.",
-   "fix": "Fix the font and re-render."
-  },
-  {
-   "slide": 3,
-   "kind": "no_payoff",
-   "severity": "minor",
-   "detail": "The last slide is a background and allegations slide. It does not close with a clear takeaway about what happens next.",
-   "fix": "End with a short closing line that states the outcome, e.g. the pay cut remains until Fiscal 2028."
-  }
- ],
+ "pass": true,
+ "summary": "Single announcement poster. The headline is large and ends on the key number (US$1). The face is a plausible match for Jensen Huang, and the source line is small but readable. No text is cut off, no area is blank, and there are no stray logos or watermarks. No issues found.",
+ "issues": [],
  "by": "code+claude-sonnet-5-5"
 }

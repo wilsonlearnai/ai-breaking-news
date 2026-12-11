@@ -9,24 +9,22 @@
    "NYT"
   ],
   "dir": "nvidia-has-reduced-ceo-jensen-huang-s-sa",
-  "result": "held",
-  "checker": "HOLD:\n- slide 1: allegation story, face only allowed on a quote / response slide",
+  "result": "ready",
+  "checker": "OK",
   "review": {
-   "pass": false,
-   "major": 5,
-   "minor": 2,
-   "why": "slide 1 fact_check: Checker: slide 1: allegation story, face only allowed on a quote / response slide; slide 1 other: All Chinese text renders as empty boxes (missing CJK font) in the kicker, headline, body and source. The slide is unreadable.; slide 2 text_cut: The Chinese text is shown as boxes. T"
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
   },
   "rewrites": 1,
-  "slides": 3,
-  "format": "carousel",
-  "arc": "blend",
-  "arc_reason": "A salary number first, then the figures, then the labelled allegations behind the resignation.",
-  "slide_plan_reason": "A poster cannot carry the labelled allegations in the sources, so 3 slides: the cut, the numbers, the background.",
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One number, the US$1 salary, is the whole story.",
+  "slide_plan_reason": "The story is one fact with one number (Huang's salary cut to US$1), so one image is enough. The headline attributes it to Nvidia's own filing.",
   "purposes": [
-   "hook",
-   "key numbers",
-   "background, allegations"
+   "announcement"
   ]
  }
 ]

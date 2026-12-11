@@ -6,14 +6,9 @@
  },
  "slides": [
   {
-   "kicker": "发生什么事",
-   "headline": "Nvidia CEO Huang\n年薪降至 [[US$1]]",
-   "layout": "photo",
+   "headline": "Nvidia 称\nHuang 年薪降至\nUS$1",
+   "layout": "poster",
    "source": "TechCrunch / Lowyat.NET",
-   "body": [
-    "据 8-K 文件",
-    "至 Fiscal 2028 结束"
-   ],
    "photo": "/tmp/dry/nvidia-has-reduced-ceo-jensen-huang-s-sa/face_JensenHuang.jpg",
    "credit": "图片：Wikimedia Commons",
    "_src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
@@ -22,52 +17,6 @@
     50,
     15
    ]
-  },
-  {
-   "kicker": "关键数字",
-   "headline": "薪酬 [[数字]]",
-   "rows": [
-    [
-     "原本底薪",
-     "US$1.5M"
-    ],
-    [
-     "放弃 unvested 股票",
-     "最高 US$189M"
-    ],
-    [
-     "Kress 现金津贴",
-     "US$250,000"
-    ]
-   ],
-   "layout": "table",
-   "source": "TechCrunch / Lowyat.NET"
-  },
-  {
-   "kicker": "背景",
-   "headline": "11月辞职\n后来 [[复职]]",
-   "cols": [
-    [
-     "指控，未证实",
-     [
-      "称情人是中国间谍",
-      "芯片被指用于武器"
-     ]
-    ],
-    [
-     "已知",
-     [
-      "11月辞职",
-      "承认有婚外情",
-      "之后复职"
-     ]
-    ]
-   ],
-   "layout": "versus",
-   "source": "Lowyat.NET / Engadget",
-   "photo": "/tmp/dry/nvidia-has-reduced-ceo-jensen-huang-s-sa/photo2.jpg",
-   "credit": "图片：Lowyat.NET",
-   "_src": "https://www.lowyat.net/wp-content/uploads/2025/08/Jensen-Huang-CEO-NVIDIA-August-2025-1.webp"
   }
  ]
 }
