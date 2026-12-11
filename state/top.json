@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-11T15:20+08:00",
+ "generated_myt": "2026-12-11T15:25+08:00",
  "top": [
   {
    "key": "amodei-anthropic-magazine-names-person",
@@ -9,25 +9,18 @@
    "outlets": 6
   },
   {
-   "key": "computing-gatekeeper-huang-nvidia-turning",
+   "key": "huang-jensen-nvidia-reduced-salary",
+   "headline": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+   "score": 38,
+   "bar": 12,
+   "outlets": 6
+  },
+  {
+   "key": "computing-gatekeeper-nvidia-turning-world",
    "headline": "Huang Is Turning Nvidia Into World’s Gatekeeper of AI Computing",
    "score": 32,
    "bar": 12,
    "outlets": 4
-  },
-  {
-   "key": "huang-jensen-nvidia-reduced-salary",
-   "headline": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-   "score": 26,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "anthropic-backed-center-funding-nscale",
-   "headline": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
-   "score": 26,
-   "bar": 12,
-   "outlets": 3
   },
   {
    "key": "anthropic-assessment-catastrophic-criticizes-leaders",
@@ -35,6 +28,13 @@
    "score": 23,
    "bar": 12,
    "outlets": 3
+  },
+  {
+   "key": "anthropic-datacentre-financing-nscale-pressures",
+   "headline": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
+   "score": 22,
+   "bar": 12,
+   "outlets": 2
   }
  ]
 }
