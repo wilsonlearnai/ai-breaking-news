@@ -79,7 +79,7 @@ def main():
     (out / "caption.txt").write_text(cap, "utf-8")
     env = dict(os.environ, OUT=str(out))
     subprocess.run([sys.executable, str(ROOT / "build.py"), str(out / "post.json")], check=True, env=env)
-    pngs = sorted(out.glob("slide*.png")); n = len(pngs)
+    pngs = sorted(out.glob("slide*.png"), key=lambda p: int(re.sub(r"\D", "", p.stem) or 0)); n = len(pngs)
     for p in pngs:
         im = Image.open(p)
         assert im.size == (1080, 1350), f"{p.name} is {im.size}"

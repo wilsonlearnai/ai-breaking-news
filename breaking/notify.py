@@ -1,7 +1,7 @@
 """Open a GitHub issue for each new story so Wilson gets a phone/email alert with the slides.
 Also sends a Telegram alert with the slides (TG_TOKEN + TG_CHAT_ID) and/or a WhatsApp text via CallMeBot (WA_PHONE + WA_APIKEY).
 env: STATUS DIR HEADLINE WHY LINK SHA GITHUB_REPOSITORY GH_TOKEN [WA_PHONE WA_APIKEY]"""
-import os, json, pathlib, subprocess
+import os, json, pathlib, subprocess, re
 from wa import whatsapp
 from tg import telegram
 
@@ -15,7 +15,7 @@ lines = [f"**{icon}**", ""]
 if e("LINK"): lines += [f"Instagram: {e('LINK')}", ""]
 if e("WHY"): lines += [f"Reason: {e('WHY')}", ""]
 if root and root.exists():
-    for p in sorted(root.glob("slide*.jpg")): lines.append(f"![{p.stem}]({raw}/{p.name})")
+    for p in sorted(root.glob("slide*.jpg"), key=lambda p: int(re.sub(r"\D", "", p.stem) or 0)): lines.append(f"![{p.stem}]({raw}/{p.name})")
     if (root / "caption.txt").exists(): lines += ["", "**Caption**", "```", (root / "caption.txt").read_text("utf-8"), "```"]
     cl = json.loads((root / "cluster.json").read_text("utf-8"))
     lines += ["", "**Outlets**"] + [f"- {s['outlet']}: [{s['title']}]({s['url']})" for s in cl["sources"]]
@@ -39,6 +39,6 @@ if st in ("ready", "held", "error"):
     if e("LINK"): buttons.append(("📱 Open on Instagram", e("LINK")))
     buttons += [("📊 Agents dashboard", f"https://{owner}.github.io/{name}/" if repo else ""),
                 ("📂 Files", f"https://github.com/{repo}/tree/main/{d}" if repo and d else "")]
-    ok = telegram(tg, sorted(root.glob("slide*.jpg")) if root and root.exists() else [], buttons)
+    ok = telegram(tg, sorted(root.glob("slide*.jpg"), key=lambda p: int(re.sub(r"\D", "", p.stem) or 0)) if root and root.exists() else [], buttons)
     pathlib.Path(".run").mkdir(exist_ok=True)
     pathlib.Path(".run/notified.json").write_text(json.dumps({"telegram": ok, "issue": url}))

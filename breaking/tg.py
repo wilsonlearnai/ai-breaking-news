@@ -2,7 +2,7 @@
 env: TG_TOKEN (from @BotFather), TG_CHAT_ID (your id, from @userinfobot)
 test: python breaking/tg.py "hello"            (text only)
       python breaking/tg.py --album <post_dir>  (send that post's slides)"""
-import os, sys, json, uuid, pathlib, urllib.request
+import os, sys, json, uuid, pathlib, urllib.request, re
 
 def _call(method, fields, files=()):
     token = os.environ["TG_TOKEN"]
@@ -55,7 +55,7 @@ if __name__ == "__main__":
     if sys.argv[1:2] == ["--album"]:
         d = pathlib.Path(sys.argv[2])
         cap = (d / "caption.txt").read_text("utf-8") if (d / "caption.txt").exists() else d.name
-        ok = telegram("🧪 TEST\n" + cap, sorted(d.glob("slide*.jpg")))
+        ok = telegram("🧪 TEST\n" + cap, sorted(d.glob("slide*.jpg"), key=lambda p: int(re.sub(r"\D", "", p.stem) or 0)))
     else:
         ok = telegram(" ".join(sys.argv[1:]) or "AI 快讯 alert test ✅")
     sys.exit(0 if ok else 1)

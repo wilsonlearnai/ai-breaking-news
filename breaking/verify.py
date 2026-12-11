@@ -1,7 +1,7 @@
 """Fixed-rule fact gate. No AI. Exit 0 = safe to auto-post, exit 2 = hold for Wilson.
 
 Checks
- 1. verdict == post, 2-4 slides, slide 1 has no question mark.
+ 1. verdict == post, 2-10 slides (count chosen by the writer), slide 1 has no question mark.
  2. Every 'verbatim' fact fragment really appears in the fetched article text.
  3. Every number on the slides / caption appears in the source text.
  4. Two independent outlets in the cluster (Wilson's 2-outlet rule).
@@ -40,7 +40,8 @@ def main():
     src_nc = src.replace(",", "")
     problems = []
     if d["verdict"] != "post": problems.append(f"writer skipped: {d['skip_reason']}")
-    if not 2 <= len(d["slides"]) <= 4: problems.append(f"{len(d['slides'])} slides")
+    if not 2 <= len(d["slides"]) <= 10:  # writer decides the count; 2 = smallest IG carousel, 10 = Telegram album limit
+        problems.append(f"{len(d['slides'])} slides")
     if d["slides"] and re.search(r"[?？]", d["slides"][0]["headline"]): problems.append("slide 1 headline is a question")
     if not cl.get("fast_lane") and sum(1 for s in cl["sources"] if s.get("rel", 1) >= 0.4) < 2:
         problems.append("fewer than 2 outlets clearly match the story")

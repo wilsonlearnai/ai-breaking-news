@@ -5,7 +5,7 @@ usage: python breaking/publish.py <outdir> [--dry]
 env:   IG_TOKEN (secret), IG_USER_ID (optional), GITHUB_REPOSITORY, PUBLISH_SHA
 Writes <outdir>/posted.json; refuses to post twice or to any account but @news_beyondai.
 """
-import json, os, sys, time, pathlib, urllib.request, urllib.parse, urllib.error
+import json, os, sys, time, pathlib, urllib.request, urllib.parse, urllib.error, re
 
 ACCOUNT = "news_beyondai"
 VER = "v25.0"
@@ -42,7 +42,7 @@ def main():
     out = pathlib.Path(sys.argv[1]).resolve(); dry = "--dry" in sys.argv
     log = out / "posted.json"
     if log.exists(): raise SystemExit("already posted")
-    jpgs = sorted(out.glob("slide*.jpg")); cap = (out / "caption.txt").read_text("utf-8").strip()
+    jpgs = sorted(out.glob("slide*.jpg"), key=lambda p: int(re.sub(r"\D", "", p.stem) or 0)); cap = (out / "caption.txt").read_text("utf-8").strip()
     if not 2 <= len(jpgs) <= 10: raise SystemExit(f"need 2-10 slides, found {len(jpgs)}")
     uid = account(); print(f"@{ACCOUNT} ok, {len(jpgs)} slides")
     if dry: print("dry run, stopping"); return

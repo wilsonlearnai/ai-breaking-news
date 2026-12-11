@@ -138,7 +138,8 @@ def writer():
         return ctx(stage_ok=False, status="skipped", why=res["skip_reason"])
     d = json.loads((out / "draft.json").read_text("utf-8")) if (out / "draft.json").exists() else {}
     n = len(d.get("slides", [])) or "the"
-    agents.record("writer", "ok", f"Wrote {n} slides + caption", time.time() - t0, c["pid"]); emit(ok="true")
+    why_n = (res.get("slide_plan_reason") or "")[:140]
+    agents.record("writer", "ok", f"Wrote {n} slides + caption" + (f" ({why_n})" if why_n else ""), time.time() - t0, c["pid"]); emit(ok="true")
     return ctx(stage_ok=True)
 
 def checker():
