@@ -34,6 +34,10 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip, cache-dependency-path: requirements.txt }
       - run: pip install -q -r requirements.txt
+      - name: Chinese fonts (serif + sans, all weights)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk fonts-noto-cjk-extra
+          fc-cache -f; fc-list | grep -ci "Noto Serif CJK SC" || echo "WARNING: no Noto Serif CJK SC"
       - run: npm install -g @anthropic-ai/claude-code@latest
         continue-on-error: true
       - name: Read the request

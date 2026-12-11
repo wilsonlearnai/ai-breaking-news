@@ -86,7 +86,7 @@ COPY CRAFT (adapted from the carousel / hook guides in genwfurukawa/marketing-ag
 - One idea per slide. Every slide adds a NEW fact; no filler or recap slides. Fewer, stronger slides beat more weak ones, within 3-7.
 - Order for the swipe: what happened -> the key number or detail -> who said what / both sides -> what is still unknown or happens next (only if sourced).
 - Readable at phone size: if a line needs a second read, cut words. Prefer concrete nouns and digits over adjectives.
-- Quotes: use the most specific line from a named person. On the slide, give a faithful Chinese translation of the verbatim English words (cut, never add meaning), max 3 lines of about 14 Chinese characters; the English original goes in facts. No raw English sentences or phrases on slides (only names and terms like AI, chip, CEO stay English); translate quoted titles too, e.g. 去年 TIME 选的是「AI 架构师」.
+- Quotes: use the most specific line from a named person. On the slide, give a faithful Chinese translation of the verbatim English words (cut, never add meaning), up to 3 lines separated by \\n, each at most 6 Chinese characters or 12 Latin characters (short lines let the type grow); the English original goes in facts. No raw English sentences or phrases on slides (only names and terms like AI, chip, CEO stay English); translate quoted titles too, e.g. 去年 TIME 选的是「AI 架构师」.
 - No call-to-action slide or line (this overrides any marketing habit): the last slide ends on a fact or the factual teaser.
 - Before you answer, check slide 1 once more: remove the names; if it would still fit another story, make it more specific.
 

@@ -48,9 +48,9 @@ body{{font-family:{SANS}}}
 .div i{{background:var(--acc)!important;height:3px;width:120px}} .div b{{display:none}}
 .nophoto .row{{padding:34px 0}} .nophoto .row .v{{font-size:50px}} .nophoto .row .k{{font-size:38px}}
 .nophoto .col .i{{font-size:42px}} .nophoto .col .t{{font-size:40px}} .nophoto .b{{font-size:48px}}
-.nophoto .attr{{font-size:38px}}
-.qm{{font-family:Georgia,serif;font-size:320px;line-height:1;height:170px;color:var(--acc);text-align:center;margin-bottom:30px}}
-.nophoto .div{{margin:48px 0}} .nophoto .h{{margin-top:34px}}
+.nophoto .attr{{font-size:44px}}
+.qm{{font-family:Georgia,serif;font-size:420px;line-height:1;height:230px;color:var(--acc);text-align:center;margin-bottom:30px}}
+.nophoto .div{{margin:72px 0}} .nophoto .h{{margin-top:34px}}
 """
 
 CSS = f"""
@@ -291,13 +291,18 @@ html,body{{background:#000}}
 <div class="pcred">{cred}</div>
 {FIT_JS}</body></html>"""
 
+def qsize(t):
+    """Text-only quote card: the shorter the quote, the bigger the type, so the card fills the frame."""
+    n = len(re.sub(r"\[\[|\]\]|\s", "", t))
+    return 176 if n <= 12 else 150 if n <= 20 else 126 if n <= 32 else 108
+
 def quote(s, i, n, meta):
     bg = '<div class="glow"></div><div class="lines"></div>'
     if s.get("photo"): bg = '<div class="glow"></div>' + photo_bg(s, 640, 200)
     kick = f'<div style="text-align:center"><div class="kick" style="border:none;padding:0;color:{GOLD}">{esc(s.get("kicker",""))}</div></div>' if s.get("kicker") else ""
     big = not s.get("photo")  # no photo band: a big quote mark + bigger type fill the frame
     if big and THEME == "brand": kick = '<div class="qm">“</div>' + kick
-    hd = (f'<div class="h fit" data-min="54" style="font-size:{s.get("size", 104 if big else 86)}px;text-align:center">{rich(s["headline"], True)}</div>')
+    hd = (f'<div class="h fit" data-min="54" style="font-size:{s.get("size", qsize(s["headline"]) if big else 86)}px;text-align:center">{rich(s["headline"], True)}</div>')
     div = '<div class="div"><i></i><b></b><i></i></div>'
     attr = f'<div class="attr" style="text-align:center;margin-top:0">{attr_html(s["attr"])}</div>' if s.get("attr") else ""
     body = "".join(f'<span class="l">{rich(b)}</span>' for b in s.get("body", []))

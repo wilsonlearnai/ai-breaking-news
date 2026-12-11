@@ -49,6 +49,10 @@ jobs:
           cache: pip
           cache-dependency-path: requirements.txt
       - run: pip install -q -r requirements.txt
+      - name: Chinese fonts (serif + sans, all weights)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk fonts-noto-cjk-extra
+          fc-cache -f; fc-list | grep -ci "Noto Serif CJK SC" || echo "WARNING: no Noto Serif CJK SC"
       - name: Restore activity-log memory
         if: vars.ACTIVITY_LOG != 'off'
         uses: actions/cache/restore@v4
