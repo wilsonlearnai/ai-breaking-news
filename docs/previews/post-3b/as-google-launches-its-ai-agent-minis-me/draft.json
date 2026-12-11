@@ -1,0 +1,59 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One announcement with one key number.",
+ "slide_plan_reason": "The story is one fact (Muse arrives on Messenger, 10M+ users), so one poster is enough. The face is removed so the hero figure fills the top panel instead of an unreliable photo.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Muse 登陆\nMessenger\n用户逾 10M",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "TechCrunch",
+   "hero": "10M+",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "Meta 宣布 AI agent Muse 登陆 Messenger，包括独立 Messenger app 和 Facebook。",
+  "Muse 已在 Instagram DMs 和 WhatsApp 上线。",
+  "Meta 称 Muse 目前有超过 10M 用户。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Meta",
+  "#Muse",
+  "#Messenger",
+  "#AIagent"
+ ],
+ "facts": [
+  {
+   "claim": "Meta announced Muse is coming to Messenger and Facebook",
+   "verbatim": "Meta’s AI agent Muse is now coming to Messenger chats, both directly in the stand-alone Messenger app and on Facebook, the company announced on Monday.",
+   "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+  },
+  {
+   "claim": "Meta says more than 10 million users use Muse",
+   "verbatim": "Meta says that more than 10 million users currently use Muse, with the most popular activity so far being shopping",
+   "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+  },
+  {
+   "claim": "Muse already on WhatsApp and Instagram DMs",
+   "verbatim": "After arriving in Instagram DMs last month",
+   "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+  }
+ ]
+}

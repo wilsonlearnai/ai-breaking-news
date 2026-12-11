@@ -1,0 +1,61 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "MY",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One joint warning from the banking associations, so a single poster fits.",
+ "slide_plan_reason": "The story is one fact, a joint ABM and AIBIM warning, with nothing more to unpack, so one image is enough.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "ABM 与 AIBIM\n警告勿向 AI 应用\n提供网银凭证",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Lowyat.NET",
+   "hero": "勿分享",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "ABM 与 AIBIM 联合声明，呼吁马来西亚民众保管好网银凭证，包括不向 AI 应用提供。",
+  "两个公会提醒客户，勿向 AI agents、chatbots、browser extensions 和应用提供银行凭证或其他银行相关资料。",
+  "如怀疑成为骗案受害者，可致电 National Scam Response Centre (NSRC) 997 热线。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Malaysia",
+  "#马来西亚",
+  "#ABM",
+  "#AIBIM",
+  "#网银安全",
+  "#AIagent"
+ ],
+ "facts": [
+  {
+   "claim": "ABM and AIBIM urge Malaysians to keep online banking credentials secure, including from AI applications",
+   "verbatim": "The Association of Banks in Malaysia (ABM) and Association of Islamic Banking and Financial Institutions Malaysia (AIBIM) are urging Malaysians to keep their online banking credentials secure, including from artificial intelligence (AI) applications.",
+   "url": "https://www.lowyat.net/2026/411397/banks-credentials-ai-apps-warning/"
+  },
+  {
+   "claim": "They caution against giving banking credentials to AI agents, chatbots, browser extensions and applications",
+   "verbatim": "ABM and AIBIM are also cautioning customers against providing banking credentials or other bank-related information to AI agents, chatbots, browser extensions and applications.",
+   "url": "https://www.lowyat.net/2026/411397/banks-credentials-ai-apps-warning/"
+  },
+  {
+   "claim": "NSRC 997 hotline for suspected scam victims",
+   "verbatim": "Customers who suspect they have fallen victim to a scam can also contact the National Scam Response Centre (NSRC) through its 997 hotline.",
+   "url": "https://www.lowyat.net/2026/411397/banks-credentials-ai-apps-warning/"
+  }
+ ]
+}

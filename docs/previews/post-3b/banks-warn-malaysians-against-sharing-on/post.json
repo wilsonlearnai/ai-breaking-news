@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 马来西亚",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "ABM 与 AIBIM\n警告勿向 AI 应用\n提供网银凭证",
+   "hero": "勿分享",
+   "layout": "poster",
+   "source": "Lowyat.NET",
+   "photo": "/tmp/dry/banks-warn-malaysians-against-sharing-on/photo1.jpg",
+   "credit": "图片：Lowyat.NET",
+   "_src": "https://www.lowyat.net/wp-content/uploads/2026/11/e-commerce-online-shopping-1.webp",
+   "crop": [
+    100,
+    50,
+    30
+   ]
+  }
+ ]
+}

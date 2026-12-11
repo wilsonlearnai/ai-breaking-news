@@ -1,0 +1,65 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": true,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One allegation with one core fact, so a single poster fits.",
+ "slide_plan_reason": "The story's headline fact is one lawsuit claim, so one image is enough.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "前销售总监\n起诉 Supermicro\n指控因示警被解雇",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "Supermicro",
+   "sub": "指控，未证实"
+  }
+ ],
+ "caption_lines": [
+  "前 Supermicro 销售总监 Joshua Brown 起诉公司及 CEO Charles Liang。",
+  "他指控自己警告 Nvidia chip 与中国大学的交易可能违反美国出口规定，约一个月后被解雇（指控，未证实）。",
+  "Supermicro 拒绝置评；被告已在 Nov. 24 申请驳回诉讼。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Supermicro",
+  "#Nvidia",
+  "#Chip",
+  "#出口管制",
+  "#诉讼"
+ ],
+ "facts": [
+  {
+   "claim": "Former sales director sued Supermicro and CEO Charles Liang, alleging he was fired about a month after warning about Nvidia chips deal with Chinese university",
+   "verbatim": "A former Supermicro sales director has sued the server maker and CEO Charles Liang, alleging he was fired about a month after warning executives that a deal involving Nvidia chips and a Chinese university could violate U.S. export rules.",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+  },
+  {
+   "claim": "Supermicro declined to comment",
+   "verbatim": "Supermicro declined to comment.",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+  },
+  {
+   "claim": "Motion to dismiss filed Nov. 24",
+   "verbatim": "Supermicro and Liang moved to dismiss the lawsuit on Nov. 24.",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+  },
+  {
+   "claim": "Joshua Brown name",
+   "verbatim": "Joshua Brown, who joined Supermicro in June 2022 and was fired in August 2023, filed the lawsuit Oct. 7",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+  }
+ ]
+}
