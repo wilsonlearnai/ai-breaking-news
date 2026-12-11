@@ -25,6 +25,8 @@ Limits (repo variables): `MAX_PER_DAY` (default 6), `MIN_GAP_MIN` (default 45).
 |---|---|---|
 | `CLAUDE_CODE_OAUTH_TOKEN` | secret | writer runs on your Claude subscription: make it with `claude setup-token` on your laptop |
 | `ANTHROPIC_API_KEY` | secret (optional) | only if you'd rather pay per call; when set it is used instead of the subscription |
+| `TG_TOKEN` | secret | Telegram bot token from @BotFather |
+| `TG_CHAT_ID` | secret | your Telegram id (message @userinfobot) |
 | `WA_PHONE` | secret | your WhatsApp number, international format, e.g. +60123456789 |
 | `WA_APIKEY` | secret | key the CallMeBot WhatsApp bot sends you |
 | `IG_TOKEN` | secret | long-lived token for @news_beyondai |
@@ -33,5 +35,5 @@ Limits (repo variables): `MAX_PER_DAY` (default 6), `MIN_GAP_MIN` (default 45).
 
 Kill switch: set `AUTO_POST` to `off`, or disable the workflow in the Actions tab.
 
-## WhatsApp alerts
-Each ready / held / error story sends a short WhatsApp (via the free CallMeBot API, text only) with the headline and a link to the GitHub issue that shows the slides and caption. Test it: Actions → breaking-news → Run workflow → tick **wa_test**.
+## Phone alerts
+Each ready / held / error story is sent to Telegram (the slides as an album + headline, status, caption, issue link) and, if set up, a WhatsApp text via CallMeBot. Test: Actions → breaking-news → Run workflow → tick **wa_test**.

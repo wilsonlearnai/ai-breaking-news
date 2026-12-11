@@ -13,7 +13,7 @@ on:
         type: boolean
         default: true
       wa_test:
-        description: "Only send a WhatsApp test message, then stop"
+        description: "Only send a test alert (Telegram / WhatsApp), then stop"
         type: boolean
         default: false
 permissions:
@@ -31,7 +31,11 @@ jobs:
       - env:
           WA_PHONE: ${{ secrets.WA_PHONE }}
           WA_APIKEY: ${{ secrets.WA_APIKEY }}
-        run: python breaking/wa.py "AI 快讯 test - WhatsApp alerts are working ✅"
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+        run: |
+          python breaking/tg.py "AI 快讯 test - Telegram alerts are working ✅" || true
+          python breaking/wa.py "AI 快讯 test - WhatsApp alerts are working ✅" || true
   tick:
     if: inputs.wa_test != true
     runs-on: ubuntu-latest
@@ -86,4 +90,6 @@ jobs:
           SHA: ${{ steps.save.outputs.sha }}
           WA_PHONE: ${{ secrets.WA_PHONE }}
           WA_APIKEY: ${{ secrets.WA_APIKEY }}
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
         run: python breaking/notify.py

@@ -1,0 +1,52 @@
+"""Telegram alert to Wilson: the slides as an album, with headline, status and caption.
+env: TG_TOKEN (from @BotFather), TG_CHAT_ID (your id, from @userinfobot)
+test: python breaking/tg.py "hello"            (text only)
+      python breaking/tg.py --album <post_dir>  (send that post's slides)"""
+import os, sys, json, uuid, pathlib, urllib.request
+
+def _call(method, fields, files=()):
+    token = os.environ["TG_TOKEN"]
+    b = uuid.uuid4().hex
+    body = b""
+    for k, v in fields.items():
+        body += f'--{b}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode()
+    for name, path in files:
+        body += (f'--{b}\r\nContent-Disposition: form-data; name="{name}"; filename="{pathlib.Path(path).name}"\r\n'
+                 f"Content-Type: image/jpeg\r\n\r\n").encode() + pathlib.Path(path).read_bytes() + b"\r\n"
+    body += f"--{b}--\r\n".encode()
+    req = urllib.request.Request(f"https://api.telegram.org/bot{token}/{method}", data=body,
+                                 headers={"Content-Type": f"multipart/form-data; boundary={b}"})
+    return json.loads(urllib.request.urlopen(req, timeout=60).read())
+
+def telegram(text, slides=()):
+    """Never raises: an alert failure must not fail the pipeline. Returns True when Telegram accepted it."""
+    if not (os.environ.get("TG_TOKEN") and os.environ.get("TG_CHAT_ID")):
+        print("telegram: TG_TOKEN/TG_CHAT_ID not set, skipped")
+        return False
+    chat = os.environ["TG_CHAT_ID"]
+    try:
+        slides = [str(p) for p in slides][:10]
+        if slides:
+            media = [{"type": "photo", "media": f"attach://s{i}"} for i in range(len(slides))]
+            media[0]["caption"] = text[:1024]
+            r = _call("sendMediaGroup", {"chat_id": chat, "media": json.dumps(media, ensure_ascii=False)},
+                      [(f"s{i}", p) for i, p in enumerate(slides)])
+            if len(text) > 1024 and r.get("ok"):
+                r = _call("sendMessage", {"chat_id": chat, "text": text[1024:4096]})
+        else:
+            r = _call("sendMessage", {"chat_id": chat, "text": text[:4096], "disable_web_page_preview": "true"})
+    except Exception as ex:
+        # never print the URL: it contains the token
+        print("telegram failed:", type(ex).__name__, getattr(ex, "code", ""), file=sys.stderr)
+        return False
+    print("telegram:", "sent" if r.get("ok") else "API said: " + str(r.get("description"))[:200])
+    return bool(r.get("ok"))
+
+if __name__ == "__main__":
+    if sys.argv[1:2] == ["--album"]:
+        d = pathlib.Path(sys.argv[2])
+        cap = (d / "caption.txt").read_text("utf-8") if (d / "caption.txt").exists() else d.name
+        ok = telegram("🧪 TEST\n" + cap, sorted(d.glob("slide*.jpg")))
+    else:
+        ok = telegram(" ".join(sys.argv[1:]) or "AI 快讯 alert test ✅")
+    sys.exit(0 if ok else 1)

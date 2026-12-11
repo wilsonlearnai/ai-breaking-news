@@ -1,8 +1,9 @@
 """Open a GitHub issue for each new story so Wilson gets a phone/email alert with the slides.
-Also sends a short WhatsApp to Wilson via CallMeBot when WA_PHONE + WA_APIKEY are set.
+Also sends a Telegram alert with the slides (TG_TOKEN + TG_CHAT_ID) and/or a WhatsApp text via CallMeBot (WA_PHONE + WA_APIKEY).
 env: STATUS DIR HEADLINE WHY LINK SHA GITHUB_REPOSITORY GH_TOKEN [WA_PHONE WA_APIKEY]"""
 import os, json, pathlib, subprocess
 from wa import whatsapp
+from tg import telegram
 
 e = os.environ.get
 st, d = e("STATUS"), e("DIR")
@@ -30,3 +31,6 @@ if st in ("ready", "held", "error"):
     if e("WHY") and st != "ready": wa.append(f"Reason: {e('WHY')[:200]}")
     wa.append(f"Slides + caption: {url}")
     whatsapp("\n".join(wa))
+    cap = (root / "caption.txt").read_text("utf-8") if root and (root / "caption.txt").exists() else ""
+    tg = "\n".join(wa) + ("\n\n" + cap if cap else "")
+    telegram(tg, sorted(root.glob("slide*.jpg")) if root and root.exists() else [])

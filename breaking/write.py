@@ -23,11 +23,15 @@ def images(page):
     found = []
     for fig in re.findall(r"(?is)<(?:figure|picture)\b.*?</(?:figure|picture)>", page)[:8]:
         best, bw = "", 0
-        for ss in re.findall(r'srcset=["\']([^"\']+)', fig):
+        for ss in re.findall(r'srcset=["\'](https?:[^"\']+|//[^"\']+)', fig, re.I):
             for part in html.unescape(ss).split(","):
                 bits = part.split()
-                if len(bits) == 2 and bits[1].endswith("w") and bits[1][:-1].isdigit() and int(bits[1][:-1]) > bw:
-                    best, bw = bits[0], int(bits[1][:-1])
+                w = int(bits[1][:-1]) if len(bits) == 2 and bits[1].endswith("w") and bits[1][:-1].isdigit() else 0
+                if len(bits) == 1:  # no width tag (e.g. the Guardian): read width= x dpr= from the URL
+                    mw, md = re.search(r"[?&]width=(\d+)", bits[0]), re.search(r"[?&]dpr=(\d+)", bits[0])
+                    w = int(mw.group(1)) * (int(md.group(1)) if md else 1) if mw else 1
+                if w > bw:
+                    best, bw = bits[0], w
         if not best:
             m = re.search(r'<img[^>]+src=["\']([^"\']+)', fig)
             best = html.unescape(m.group(1)) if m else ""
