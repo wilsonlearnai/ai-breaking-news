@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-12T04:02:33+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48864223271",
+ "generated_myt": "2026-12-12T04:06:10+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48865061098",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-12T04:01:46+08:00",
-   "secs": 20.1,
-   "action": "Picked: Introducing GPT‑6.3 Astra (5 outlet(s), AI: launch 5/5)",
-   "story_id": "20261212-0401-introducing-gpt-6-3-astra"
+   "status": "skipped",
+   "last_myt": "2026-12-12T04:06:10+08:00",
+   "secs": 9.3,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-11T19:22:04+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - allegation story with fewer than 2 readable outlets",
-   "secs": 0.0,
-   "story_id": "20261211-1920-huang-testimony-angers-us-lawmakers-desp"
-  },
   {
    "at": "2026-12-11T19:22:10+08:00",
    "agent": "designer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261212-0401-introducing-gpt-6-3-astra"
+  },
+  {
+   "at": "2026-12-12T04:06:10+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 9.3,
+   "story_id": null
   }
  ]
 }
