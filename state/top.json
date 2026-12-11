@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-11T16:15+08:00",
+ "generated_myt": "2026-12-11T16:20+08:00",
  "top": [
   {
-   "key": "amodei-anthropic-magazine-names-person",
+   "key": "amodei-anthropic-dario-magazine-person",
    "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
    "score": 44,
    "bar": 12,
@@ -16,14 +16,7 @@
    "outlets": 6
   },
   {
-   "key": "computing-gatekeeper-nvidia-turning-world",
-   "headline": "Huang Is Turning Nvidia Into World’s Gatekeeper of AI Computing",
-   "score": 32,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "anthropic-center-funding-nscale-nvidia",
+   "key": "anthropic-backed-center-crunch-funding",
    "headline": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
    "score": 26,
    "bar": 12,
@@ -33,6 +26,13 @@
    "key": "anthropic-assessment-catastrophic-criticizes-leaders",
    "headline": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders",
    "score": 23,
+   "bar": 12,
+   "outlets": 3
+  },
+  {
+   "key": "before-britain-publishes-safety-standards",
+   "headline": "Britain publishes draft AI safety standards before G20 talks",
+   "score": 19,
    "bar": 12,
    "outlets": 3
   }
