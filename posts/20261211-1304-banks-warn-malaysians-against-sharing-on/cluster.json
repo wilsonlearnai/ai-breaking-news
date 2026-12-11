@@ -1,0 +1,43 @@
+{
+ "key": "against-banking-credentials-malaysians-sharing",
+ "score": 16.9,
+ "outlets": 3,
+ "tech": 3,
+ "my": true,
+ "age_h": 3.1,
+ "headline": "Banks Warn Malaysians Against Sharing Online Banking Credentials With AI Apps",
+ "first_seen": "2026-12-11T02:00:00+00:00",
+ "sources": [
+  {
+   "outlet": "Lowyat.NET",
+   "title": "Banks Warn Malaysians Against Sharing Online Banking Credentials With AI Apps",
+   "url": "https://www.lowyat.net/2026/411397/banks-credentials-ai-apps-warning/",
+   "date": "2026-12-11T04:38:10+00:00",
+   "summary": "The Association of Banks in Malaysia (ABM) and Association of Islamic Banking and Financial Institutions Malaysia (AIBIM) are urging Malaysians to keep their online banking credentials secure, including from artificial intelligence (AI) applications. The reminder comes amid rising cyber threats and increased online banking and shopping activity towards the year-end period. In a joint statement […] The post Banks Warn Malaysians Against Sharing Online Banking Credentials With AI Apps appeared fir",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.79
+  },
+  {
+   "outlet": "The Star",
+   "title": "Banks warn customers against sharing banking credentials with AI apps",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU1JRM2tpemN0dlo1OXdkVlB6UkVnNHp2emNXOWEzNjFoQ0NnSHhxNzFCaXVGZU1VMVJ4OFMzUTFDTjZNTW9DRVUtbXpybWgyXzlSTlBWMS1HUmFJV0dDRXZQU0h5a2hmUUlVVmZIV1RCckxFOFlKWE9WX2xYQWl6MFNMNnlBYVdqeVVBV29ubkJQdFdwX2dnMUlVR3lKQjRfZUFpTmt0Y2o5aElnLXNTcTBOZ3FNNHRCTjI3cmtVYS1IaWpYeXdQYVF3?oc=5",
+   "date": "2026-12-11T02:00:00+00:00",
+   "summary": "Banks warn customers against sharing banking credentials with AI apps The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.68
+  },
+  {
+   "outlet": "The Edge Malaysia",
+   "title": "Banks urge Malaysians to keep banking credentials away from AI apps",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45bzRCSE4xY3RPU0ZJNHhYVFRCZGg0Z19IMnZiZW9hRFducHo5MU1UcFRuY2VHRDE5MHVFcjZLVWR2SXZUMUg5anpUaEc3anFK?oc=5",
+   "date": "2026-12-11T04:43:51+00:00",
+   "summary": "Banks urge Malaysians to keep banking credentials away from AI apps The Edge Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.6
+  }
+ ],
+ "fast_lane": false
+}
