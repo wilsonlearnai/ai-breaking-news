@@ -127,17 +127,17 @@ FAILS = {}  # outlet -> error of the last fetch_all() (read by health.py)
 def get_gn(urls):
     """Google News searches (Reuters, NST, BusinessToday, Star, Edge) all hit news.google.com, which answers
     HTTP 429 when several arrive at once from a GitHub runner. Fetch them one after another, spaced out,
-    and back off (5s, then 15s) on 429. Returns {url: bytes or Exception}."""
+    and back off (4s, 12s, 25s) on 429/503. Returns {url: bytes or Exception}."""
     import time, urllib.error
     res = {}
     for n, u in enumerate(urls):
         if n: time.sleep(1.5)
-        for wait in (0, 5, 15):
+        for wait in (0, 4, 12, 25):
             if wait: time.sleep(wait)
             try: res[u] = get(u); break
             except urllib.error.HTTPError as e:
                 res[u] = e
-                if e.code != 429: break
+                if e.code not in (429, 500, 502, 503, 504): break  # busy/overloaded: back off and retry
             except Exception as e: res[u] = e; break
     return res
 

@@ -9,6 +9,7 @@ import shutil, json, os, re, sys, time, pathlib, subprocess, datetime as dt
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 STATE = ROOT / "state"; STATE.mkdir(exist_ok=True)
 MAX_PER_DAY = int(os.environ.get("MAX_PER_DAY", "6"))
+GAP_BYPASS_SCORE = int(os.environ.get("GAP_BYPASS_SCORE", "30"))
 MIN_GAP_MIN = int(os.environ.get("MIN_GAP_MIN", "45"))
 MYT = dt.timezone(dt.timedelta(hours=8))
 
@@ -67,19 +68,24 @@ def scout(force):
     now = dt.datetime.now(MYT)
     log = json.loads((STATE / "log.json").read_text()) if (STATE / "log.json").exists() else []
     made = [e for e in log if e["status"] in ("ready", "posted")]
+    gap_wait = False
     if not force:
         if sum(1 for e in made if e["at"][:10] == now.date().isoformat()) >= MAX_PER_DAY:
             agents.record("scout", "skipped", f"Daily cap reached ({MAX_PER_DAY} carousels today)", time.time() - t0)
             return ctx(found=False, reason="daily cap")
         if made and (now - dt.datetime.fromisoformat(made[-1]["at"])).total_seconds() < MIN_GAP_MIN * 60:
-            agents.record("scout", "skipped", f"Waiting: last carousel under {MIN_GAP_MIN} min ago", time.time() - t0)
-            return ctx(found=False, reason="gap")
+            gap_wait = True  # decided after the feed check: a clearly bigger story skips the wait
     r = py(ROOT / "breaking/watch.py", *(["--ignore-seen"] if force else []))
     print(r.stderr, file=sys.stderr)
     if r.returncode:
         agents.record("scout", "error", "Feed check failed: " + last_line(r, "watch.py error"), time.time() - t0)
         raise SystemExit(r.returncode)
     cands = json.loads(r.stdout) if r.stdout.strip() else []
+    if gap_wait:  # inside the min-gap window only a really big story (score >= GAP_BYPASS_SCORE) goes through: breaking news must not wait
+        cands = [c for c in cands if c.get("score", 0) >= GAP_BYPASS_SCORE]
+        if not cands:
+            agents.record("scout", "skipped", f"Waiting: last post under {MIN_GAP_MIN} min ago, nothing big enough to skip the wait", time.time() - t0)
+            return ctx(found=False, reason="gap")
     snap = json.loads((ROOT / ".activity" / "now.json").read_text("utf-8")) if (ROOT / ".activity" / "now.json").exists() else {}
     feeds = f"{snap['feeds'] - len(snap['fails'])}/{snap['feeds']} feeds ok" if snap else "feeds checked"
     if not cands:

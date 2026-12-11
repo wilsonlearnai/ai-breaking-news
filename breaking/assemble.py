@@ -192,8 +192,10 @@ def main():
             elif i == 0: sl["crop"] = [100, 50, 30]
         elif lay == "photo":
             sl["layout"] = "text"
-        if lay == "poster" and not ph and not s.get("hero"):
-            print("POSTER_NO_PHOTO: poster has no usable photo and no hero number", file=sys.stderr); sys.exit(3)
+        if lay == "poster" and not ph and not s.get("hero"):  # no photo, no hero from the Writer: use the first figure/model name in the headline, else the brand panel
+            m = re.search(r"[A-Za-z$]*[-]?[A-Za-z]*\d[\w.,%$+-]*", re.sub(r"\[\[|\]\]", "", s.get("headline", "")))
+            if m: sl["hero"] = m.group(0).strip("-")
+            print(f"POSTER_NO_PHOTO: no usable photo, hero={sl.get('hero') or 'brand panel'}", file=sys.stderr)
         slides.append(sl)
     post = {"meta": {"date": now.strftime("%d %b %Y").upper(), "kicker": KICK[d["region"]], "handle": HANDLE},
             "slides": slides}
