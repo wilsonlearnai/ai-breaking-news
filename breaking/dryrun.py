@@ -8,7 +8,20 @@ import json, re, sys, subprocess, pathlib, datetime as dt
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "breaking"))
-import watch
+import watch, os
+from tg import telegram
+
+def tg_preview(s, out):
+    """PREVIEW album to Telegram, labelled so it can't be mistaken for a live alert. Never raises."""
+    if os.environ.get("PREVIEW_TG") != "1": return
+    rv = s.get("review") or {}
+    verdict = {"ready": "READY", "held": "HELD"}.get(s.get("result"), (s.get("result") or "?").upper())
+    why = "; ".join((str(i.get("kind",""))+": "+str(i.get("detail",""))[:70]) for i in (rv.get("issues") or [])[:2]) or str(s.get("checker", ""))[:120]
+    txt = (f"🧪 PREVIEW - not posted\n{s['headline'][:120]}\n"
+           f"{s.get('format','')} · {s.get('slides','?')} slide(s) · arc {s.get('arc','')} · {verdict}" + (f"\nReviewer: {rv.get('summary','')[:200]}" if rv.get("summary") else "") +
+           (f"\n{why}" if verdict != "READY" and why else ""))
+    jpgs = sorted(out.glob("slide*.jpg"), key=lambda q: int(re.sub(r"\D", "", q.stem) or 0))
+    telegram(txt, jpgs)
 
 def py(*a):
     r = subprocess.run([sys.executable, *map(str, a)], capture_output=True, text=True, encoding="utf-8")
@@ -73,6 +86,7 @@ def main():
         except Exception as e:
             summary.append({"headline": c["headline"], "dir": slug, "result": "error", "why": str(e)[:300]})
         print(json.dumps(summary[-1], ensure_ascii=False)[:600], file=sys.stderr)
+        tg_preview(summary[-1], outdir / slug)
         (outdir / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1), "utf-8")
     print(json.dumps([{k: s.get(k) for k in ("dir", "result", "slides", "arc", "rewrites")} for s in summary], ensure_ascii=False))
 
