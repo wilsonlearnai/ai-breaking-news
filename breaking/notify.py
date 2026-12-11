@@ -1,0 +1,21 @@
+"""Open a GitHub issue for each new story so Wilson gets a phone/email alert with the slides.
+env: STATUS DIR HEADLINE WHY LINK SHA GITHUB_REPOSITORY GH_TOKEN"""
+import os, json, pathlib, subprocess
+
+e = os.environ.get
+st, d = e("STATUS"), e("DIR")
+icon = {"ready": "🟢 Posted" if e("LINK") else "🟡 Ready to post", "held": "🟠 Held (failed fact check)",
+        "skipped": "⚪ Skipped by writer", "error": "🔴 Error"}.get(st, st)
+raw = f"https://raw.githubusercontent.com/{e('GITHUB_REPOSITORY')}/{e('SHA')}/{d}"
+root = pathlib.Path(d) if d else None
+lines = [f"**{icon}**", ""]
+if e("LINK"): lines += [f"Instagram: {e('LINK')}", ""]
+if e("WHY"): lines += [f"Reason: {e('WHY')}", ""]
+if root and root.exists():
+    for p in sorted(root.glob("slide*.jpg")): lines.append(f"![{p.stem}]({raw}/{p.name})")
+    if (root / "caption.txt").exists(): lines += ["", "**Caption**", "```", (root / "caption.txt").read_text("utf-8"), "```"]
+    cl = json.loads((root / "cluster.json").read_text("utf-8"))
+    lines += ["", "**Outlets**"] + [f"- {s['outlet']}: [{s['title']}]({s['url']})" for s in cl["sources"]]
+    lines += ["", f"Files: https://github.com/{e('GITHUB_REPOSITORY')}/tree/main/{d}"]
+title = f"{icon.split(' ',1)[1] if ' ' in icon else icon}: {e('HEADLINE','')[:90]}"
+subprocess.run(["gh", "issue", "create", "--title", title, "--body", "\n".join(lines)], check=True)

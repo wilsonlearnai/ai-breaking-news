@@ -1,0 +1,110 @@
+"""Turn one story cluster (from watch.py) into a post: reads the open articles,
+asks Claude for the Mandarin slides as strict JSON, and saves post.json + facts.
+The model only writes; verify.py checks it with fixed rules afterwards.
+
+usage: python breaking/write.py <cluster.json> <outdir>
+needs: ANTHROPIC_API_KEY
+"""
+import json, re, sys, html, pathlib, datetime as dt, urllib.request
+import anthropic
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/130 Safari/537.36"}
+MODEL = "claude-opus-5-5"
+MAX_ARTICLE_CHARS = 7000
+
+def read(url):
+    """Open article text (no paywall bypass: we only call outlets marked readable)."""
+    page = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=25).read().decode("utf-8", "replace")
+    og = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', page) or \
+         re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image', page)
+    body = re.sub(r"(?is)<(script|style|nav|footer|header|aside|form|figure)\b.*?</\1>", " ", page)
+    paras = re.findall(r"(?is)<(?:p|h2|h3|li|blockquote)\b[^>]*>(.*?)</(?:p|h2|h3|li|blockquote)>", body)
+    txt = [" ".join(html.unescape(re.sub("<[^>]+>", " ", p)).split()) for p in paras]
+    # keep real sentences only: drops "related stories" headline lists, captions and nav text
+    txt = "\n".join(t for t in txt if len(t) > 40 and re.search(r"[.!?\"”’)]$", t))
+    return txt[:MAX_ARTICLE_CHARS], (html.unescape(og.group(1)) if og else "")
+
+SYSTEM = """You write breaking AI-news Instagram carousels for a Malaysian audience, in Malaysian Mandarin (Simplified Chinese) with English terms mixed in the way Malaysians speak (AI, chip, data centre, cloud, IPO, CEO, model, company and product names stay in English).
+
+HARD RULES (never break):
+1. PURE NEWS. Only facts stated in the SOURCE ARTICLES given to you. No analysis, opinion, analogy, advice, prediction, stock/investment framing, call to action, or "follow us".
+2. Never invent anything. Every number, name, date and quote must come from the sources. If the sources don't say it, leave it out.
+3. Allegations/accusations/lawsuit claims are labelled 指控，未证实 (or 指控 in a headline); denials are 否认. Never state an allegation as fact. Say who claims what.
+4. Numbers as digits. Currency exact: US$ for dollars, RM for ringgit; never convert. Use B for billion, M for million (US$6.6B).
+5. Dates exact as the source gives them. Do not add a weekday.
+6. If the only source is a company's own announcement, attribute it ("OpenAI 宣布…", "据 Nvidia 声明") and do not add claims from elsewhere.
+7. If the story is a routine marketing post, customer story, event or tutorial rather than news, skip it.
+8. If the sources are thin, contradictory, only rumour/opinion, not really AI/tech news, or you cannot write 2 factual slides, set verdict to "skip" and say why.
+
+FORMAT
+- 2 to 4 slides. Slide 1: declarative headline (no question, no subtitle), 2-3 short lines separated by \\n, about 6-9 Chinese characters per line (an English word counts as about half its letters, so "Jensen Huang" is ~6). Mark the 1-2 key words with [[ ]] for yellow highlight.
+- Slides 2-4: short headline (\\n line breaks), 0-3 short body lines (max ~18 Chinese characters each), optional teaser (one short blue line pointing to what is still unknown or next, factual only).
+- Pick at least 2 of: hook, big number, comparison, context, both sides, still unknown, Malaysia angle, source label. Only use a Malaysia angle if the sources mention Malaysia.
+- attr: only when the slide quotes someone: "— <name>，<role>".
+- size: 112 for very short slide-1 headlines, 100 typical, 88 if lines are long.
+- source: the outlet name(s) the slide's facts come from, e.g. "Reuters / CNBC".
+- caption_lines: 2-4 short lines restating the facts (same language mix), no opinion.
+- hashtags: 5-8, e.g. #AI #AInews plus topic tags, each starting with #. Add #Malaysia / #马来西亚 only if the sources mention Malaysia.
+- facts: for EVERY number, name and claim you used, copy the exact supporting sentence fragment VERBATIM from a source article (8-40 words, unchanged English) and its URL. This is checked by code; a fragment that is not verbatim makes the post fail.
+- region: "MY" if the story is about Malaysia, else "GL".
+- is_allegation: true if any slide reports an accusation, allegation, lawsuit claim or unconfirmed report."""
+
+SCHEMA = {"type": "object", "additionalProperties": False,
+  "required": ["verdict", "skip_reason", "region", "is_allegation", "slides", "caption_lines", "hashtags", "facts"],
+  "properties": {
+    "verdict": {"type": "string", "enum": ["post", "skip"]},
+    "skip_reason": {"type": "string"},
+    "region": {"type": "string", "enum": ["MY", "GL"]},
+    "is_allegation": {"type": "boolean"},
+    "slides": {"type": "array", "items": {"type": "object", "additionalProperties": False,
+        "required": ["headline", "size", "attr", "body", "teaser", "source"],
+        "properties": {"headline": {"type": "string"}, "size": {"type": "integer"}, "attr": {"type": "string"},
+                       "body": {"type": "array", "items": {"type": "string"}}, "teaser": {"type": "string"}, "source": {"type": "string"}}}},
+    "caption_lines": {"type": "array", "items": {"type": "string"}},
+    "hashtags": {"type": "array", "items": {"type": "string"}},
+    "facts": {"type": "array", "items": {"type": "object", "additionalProperties": False,
+        "required": ["claim", "verbatim", "url"],
+        "properties": {"claim": {"type": "string"}, "verbatim": {"type": "string"}, "url": {"type": "string"}}}}}}
+
+def main():
+    cluster = json.loads(pathlib.Path(sys.argv[1]).read_text("utf-8"))
+    out = pathlib.Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
+    arts, ogs = [], []
+    MIN_REL = 0.4  # only articles that clearly match the story's main headline give facts and photos
+    for s in sorted(cluster["sources"], key=lambda s: (not s["readable"], -s.get("rel", 1))):
+        if s.get("rel", 1) < MIN_REL and s["outlet"] not in ("Reuters", "Bloomberg", "NYT"):
+            continue  # weak match: drop entirely
+        if s["readable"] and s.get("rel", 1) >= MIN_REL and sum(1 for a in arts if not a["text"].startswith("(headline only)")) < 3:
+            try:
+                txt, og = read(s["url"])
+                if len(txt) > 400:
+                    arts.append({"outlet": s["outlet"], "url": s["url"], "title": s["title"], "text": txt})
+                    if og: ogs.append({"outlet": s["outlet"], "url": og})
+                    continue
+            except Exception as e:
+                print("read failed", s["outlet"], e, file=sys.stderr)
+        # headline-only corroboration (paywalled or unreadable): title + feed summary
+        arts.append({"outlet": s["outlet"], "url": s["url"], "title": s["title"], "text": "(headline only) " + s["summary"]})
+    if not any(not a["text"].startswith("(headline only)") for a in arts):
+        raise SystemExit("no readable article text")
+    src = "\n\n".join(f"=== SOURCE {n}: {a['outlet']} ===\nURL: {a['url']}\nTITLE: {a['title']}\n{a['text']}" for n, a in enumerate(arts, 1))
+    today = dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).strftime("%d %b %Y").upper()
+    client = anthropic.Anthropic()
+    resp = client.beta.messages.create(
+        model=MODEL, max_tokens=16000,
+        betas=["server-side-fallback-2026-07-01"], fallbacks="default",
+        output_config={"effort": "medium", "format": {"type": "json_schema", "schema": SCHEMA}},
+        system=SYSTEM,
+        messages=[{"role": "user", "content": f"Today in Malaysia: {today}.\n\nSOURCE ARTICLES:\n\n{src}\n\nWrite the carousel JSON."}])
+    if resp.stop_reason == "refusal":
+        raise SystemExit("model declined")
+    data = json.loads(next(b.text for b in resp.content if b.type == "text"))
+    (out / "sources.json").write_text(json.dumps(arts, ensure_ascii=False, indent=1), "utf-8")
+    (out / "draft.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), "utf-8")
+    (out / "og_images.json").write_text(json.dumps(ogs, indent=1), "utf-8")
+    u = resp.usage
+    print(json.dumps({"verdict": data["verdict"], "skip_reason": data["skip_reason"], "slides": len(data["slides"]),
+                      "in_tokens": u.input_tokens, "out_tokens": u.output_tokens}, ensure_ascii=False))
+
+if __name__ == "__main__": main()

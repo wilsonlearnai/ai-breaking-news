@@ -1,0 +1,72 @@
+name: breaking-news
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+    inputs:
+      force_top:
+        description: "Test: take the top multi-outlet story even if not 'big' / already seen"
+        type: boolean
+        default: false
+      dry:
+        description: "Never post to Instagram on this run"
+        type: boolean
+        default: true
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: breaking-news
+  cancel-in-progress: false
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: pip install -q -r requirements.txt
+      - id: run
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MAX_PER_DAY: ${{ vars.MAX_PER_DAY || '6' }}
+          MIN_GAP_MIN: ${{ vars.MIN_GAP_MIN || '45' }}
+        run: python breaking/run.py ${{ inputs.force_top && '--force-top' || '' }}
+      - name: Save state and post files (only when something changed)
+        run: |
+          git config user.name "breaking-news-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state posts
+          if ! git diff --cached --quiet; then
+            git commit -qm "${{ steps.run.outputs.status || 'state' }}: ${{ steps.run.outputs.post_dir }}"
+            git push -q
+          fi
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+        id: save
+      - name: Post to Instagram
+        id: ig
+        if: steps.run.outputs.status == 'ready' && vars.AUTO_POST == 'on' && inputs.dry != true
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          PUBLISH_SHA: ${{ steps.save.outputs.sha }}
+        run: |
+          python breaking/publish.py "${{ steps.run.outputs.post_dir }}"
+          git add "${{ steps.run.outputs.post_dir }}/posted.json"
+          git commit -qm "posted: ${{ steps.run.outputs.post_dir }}" && git push -q
+          echo "link=$(python -c "import json;print(json.load(open('${{ steps.run.outputs.post_dir }}/posted.json'))['permalink'])")" >> "$GITHUB_OUTPUT"
+      - name: Notify (GitHub issue = phone/email alert)
+        if: always() && steps.run.outputs.status != 'none' && steps.run.outputs.status != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          STATUS: ${{ steps.run.outputs.status }}
+          DIR: ${{ steps.run.outputs.post_dir }}
+          HEADLINE: ${{ steps.run.outputs.headline }}
+          WHY: ${{ steps.run.outputs.why }}
+          LINK: ${{ steps.ig.outputs.link }}
+          SHA: ${{ steps.save.outputs.sha }}
+        run: python breaking/notify.py

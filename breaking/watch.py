@@ -1,0 +1,213 @@
+"""Breaking-news watcher. Pure code, no AI.
+Pulls feeds, clusters the same story across outlets, scores it, and prints the
+best NEW story that passes the "big news" gate as JSON (or nothing).
+
+usage: python breaking/watch.py [--all]     (--all prints every cluster, for tuning)
+State: state/seen.json (cluster keys already handled).
+"""
+import json, re, sys, html, math, pathlib, datetime as dt, urllib.request, concurrent.futures as cf
+import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+STATE = ROOT / "state"; STATE.mkdir(exist_ok=True)
+UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/130 Safari/537.36"}
+GN = "https://news.google.com/rss/search?hl=en-MY&gl=MY&ceid=MY:en&q="
+
+# outlet: (track, weight, readable, url).  readable=False -> paywalled/redirect: headline counts as corroboration only.
+FEEDS = {
+    # Tech / AI sections only (Wilson, 10 Dec). Malaysian general papers use their tech feed, or a Google News
+    # site search limited to AI / chips / data centres (headline + link only, counts as corroboration).
+    # Malaysia
+    "Lowyat.NET":      ("MY", 1, True,  "https://www.lowyat.net/feed/"),                      # tech site
+    "SoyaCincau":      ("MY", 1, True,  "https://soyacincau.com/feed/"),                      # tech site
+    "Malay Mail":      ("MY", 1, True,  "https://www.malaymail.com/feed/rss/tech-gadgets"),  # tech section
+    "NST":             ("MY", 1, False, GN + "site:nst.com.my+(AI+OR+chip+OR+%22data+centre%22)+when:1d"),
+    "BusinessToday":   ("MY", 1, False, GN + "site:businesstoday.com.my+(AI+OR+chip+OR+%22data+centre%22)+when:1d"),
+    "The Star":        ("MY", 1, False, GN + "site:thestar.com.my+(AI+OR+chip+OR+%22data+centre%22)+when:1d"),
+    "The Edge Malaysia": ("MY", 1, False, GN + "site:theedgemalaysia.com+(AI+OR+chip+OR+%22data+centre%22)+when:1d"),
+    # Global tech / AI sections
+    "Reuters":         ("GL", 2, False, GN + "site:reuters.com+(AI+OR+chip+OR+Nvidia+OR+OpenAI+OR+Anthropic)+when:1d"),
+    "Bloomberg":       ("GL", 2, False, "https://feeds.bloomberg.com/technology/news.rss"),
+    "NYT":             ("GL", 2, False, "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"),
+    "BBC":             ("GL", 2, True,  "https://feeds.bbci.co.uk/news/technology/rss.xml"),
+    "The Guardian":    ("GL", 2, True,  "https://www.theguardian.com/technology/artificialintelligenceai/rss"),
+    "CNBC":            ("GL", 2, True,  "https://www.cnbc.com/id/19854910/device/rss/rss.html"),
+    "TechCrunch":      ("GL", 1, True,  "https://techcrunch.com/category/artificial-intelligence/feed/"),
+    "The Verge":       ("GL", 1, True,  "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"),
+    "Ars Technica":    ("GL", 1, True,  "https://feeds.arstechnica.com/arstechnica/technology-lab"),
+    "Engadget":        ("GL", 1, True,  "https://www.engadget.com/rss.xml"),
+    "Wired":           ("GL", 1, True,  "https://www.wired.com/feed/tag/ai/latest/rss"),
+    "VentureBeat":     ("GL", 1, True,  "https://venturebeat.com/category/ai/feed/"),
+    # Official newsrooms (authoritative for their own news; fast lane)
+    "OpenAI":          ("GL", 2, True,  "https://openai.com/news/rss.xml"),
+    "Anthropic":       ("GL", 2, True,  "html:https://www.anthropic.com/news"),               # no RSS: page is read
+    "Google AI blog":  ("GL", 2, True,  "https://blog.google/technology/ai/rss/"),
+    "Google DeepMind": ("GL", 2, True,  "https://deepmind.google/blog/rss.xml"),
+    "NVIDIA":          ("GL", 2, True,  "https://nvidianews.nvidia.com/releases.xml"),
+    "Microsoft":       ("GL", 2, True,  "https://blogs.microsoft.com/ai/feed/"),
+    "Meta":            ("GL", 2, True,  "https://about.fb.com/news/feed/"),                   # AI items only (TECH filter)
+}
+# Fast lane (Wilson, 10 Dec): one report is enough from an official newsroom or a wire service.
+TRUSTED = {"OpenAI", "Anthropic", "Google AI blog", "Google DeepMind", "NVIDIA", "Microsoft", "Meta", "Reuters"}
+FAST_MAX_AGE_H = 2      # fast lane only for fresh items
+NEWSY = r"launch|introduc|announc|releas|unveil|rolls? out|now available|GPT-?\d|gemini \d|llama \d|model|acqui|merger|invest|billion|partnership|deal|price|ban|lawsuit|sues|resign|appoint|ceo|export|outage|breach"
+ROUTINE = r"customer|case study|how .{0,40} uses|webinar|podcast|recap|tips|guide to|best practices|event|livestream|hackathon|community|spotlight|story of"
+TECH = {r"\bAI\b": 3, r"artificial intelligence": 3, r"\bchips?\b": 2, r"semiconductor": 2, r"data ?cent(er|re)s?": 2,
+        r"\bGPU": 2, r"\bLLM": 2, r"chatbot": 2, r"\bmodel\b": 1, r"openai|chatgpt|anthropic|claude|gemini|deepmind|nvidia|copilot|grok|xai\b|mistral|deepseek|llama": 3}
+BIG = {r"openai|chatgpt": 3, r"anthropic|claude": 3, r"nvidia": 3, r"google|gemini|deepmind": 2, r"microsoft": 2,
+       r"\bmeta\b": 2, r"apple": 2, r"musk|xai\b|grok": 2, r"deepseek": 2, r"altman|amodei|huang|pichai|nadella|zuckerberg": 2,
+       r"billion|\$\d|IPO|acqui|lawsuit|sues|ban|banned|export control|launch|releases?|unveil|outage|hack|breach|resign|fired|ceo": 1,
+       r"malaysia|johor|anwar|putrajaya|MITI|MIDA|MDEC": 3}
+CASE = {r"\bAI\b", r"\bLLM", r"\bGPU", r"IPO", r"MITI|MIDA|MDEC"}
+STOP = set("the a an of to in on for and with by at from is are as its it be new says said will has have over after into than "
+           "about more what how why who this that their they you your can could would just now amid report reports up out not".split())
+
+# Gate (tune here; all deterministic)
+WINDOW_H = 6           # only stories first seen in the last N hours
+MIN_OUTLETS = 2        # independent outlets reporting it (Wilson's 2-outlet rule)
+MIN_SCORE = 12         # total score to count as "big"
+MIN_SCORE_MY = 8       # Malaysia stories: lower bar (fewer outlets cover local news)
+JOIN_MAX, JOIN_AVG = 0.5, 0.4   # clustering: best match and average match needed to join a story
+
+def hits(table, blob): return sum(w for k, w in table.items() if re.search(k, blob, 0 if k in CASE else re.I))
+
+def get(url):
+    return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20).read()
+
+def parse(outlet, raw):
+    track, weight, readable, _ = FEEDS[outlet]
+    A = "{http://www.w3.org/2005/Atom}"; M = "{http://search.yahoo.com/mrss/}"
+    root = ET.fromstring(raw); out = []
+    for it in root.findall(".//item") or root.findall(f".//{A}entry"):
+        g = lambda *t: next(((x.text or x.get("href") or "").strip() for x in (it.find(k) for k in t) if x is not None and (x.text or x.get("href"))), "")
+        title = html.unescape(g("title", A + "title"))
+        title = re.sub(r"\s+-\s+[A-Za-z .]+$", "", title) if "news.google" in FEEDS[outlet][3] else title
+        link = g("link", A + "link")
+        d = g("pubDate", A + "published", A + "updated", "{http://purl.org/dc/elements/1.1/}date")
+        try: date = parsedate_to_datetime(d)
+        except Exception:
+            try: date = dt.datetime.fromisoformat(d.replace("Z", "+00:00"))
+            except Exception: continue
+        if date.tzinfo is None: date = date.replace(tzinfo=dt.timezone.utc)
+        summ = " ".join(re.sub("<[^>]+>", " ", html.unescape(g("description", A + "summary"))).split())[:500]
+        img = next((x.get("url") for x in (it.find(M + "content"), it.find(M + "thumbnail"), it.find("enclosure")) if x is not None and x.get("url")), "")
+        out.append(dict(title=title.strip(), outlet=outlet, track=track, weight=weight, readable=readable and "news.google" not in link,
+                        url=link, date=date.astimezone(dt.timezone.utc).isoformat(), summary=summ, image_url=img))
+    return out
+
+def toks(t):
+    t = re.sub(r"[’']s\b", "", t.lower())
+    return {w for w in re.findall(r"[a-z0-9$%.]+", t) if w not in STOP and len(w) > 2}
+
+def parse_html(outlet, raw):
+    """Newsroom page with no RSS (Anthropic). Takes article links + titles; the time is when we first saw the
+    link (state/html_seen.json). On the very first run everything is marked old, so nothing fires on old news."""
+    page = raw.decode("utf-8", "replace"); base = re.match(r"https://[^/]+", FEEDS[outlet][3][5:]).group()
+    seenf = STATE / "html_seen.json"
+    first_run = not seenf.exists()
+    seen = json.loads(seenf.read_text()) if seenf.exists() else {}
+    now = dt.datetime.now(dt.timezone.utc).isoformat(); out = []
+    for href, inner in re.findall(r'<a[^>]+href="((?:https://www\.anthropic\.com)?/(?:news/[^"#?]+|claude-[^"#?/]+))"[^>]*>(.*?)</a>', page, re.S):
+        url = href if href.startswith("http") else base + href
+        text = " ".join(html.unescape(re.sub("<[^>]+>", " ", inner)).split())
+        title = re.split(r"\s(?:Announcements|Product|Policy|Research|Company|Societal Impacts|Economic Research)\s|\s[A-Z][a-z]{2} \d{1,2}, \d{4}", text)[0].strip()
+        if len(title) < 15 or url in (o["url"] for o in out): continue
+        if url not in seen: seen[url] = "1970-01-01T00:00:00+00:00" if first_run else now
+        out.append(dict(title=title, outlet=outlet, track="GL", weight=FEEDS[outlet][1], readable=True, url=url,
+                        date=seen[url], summary="", image_url=""))
+    seenf.write_text(json.dumps(dict(list(seen.items())[-400:]), indent=0))
+    return out
+
+def fetch_all():
+    items, log = [], []
+    with cf.ThreadPoolExecutor(12) as ex:
+        futs = {ex.submit(get, f[3].removeprefix("html:")): o for o, f in FEEDS.items()}
+        for fu in cf.as_completed(futs):
+            o = futs[fu]
+            try:
+                got = (parse_html if FEEDS[o][3].startswith("html:") else parse)(o, fu.result())
+                items += got; log.append(f"{o}:{len(got)}")
+            except Exception as e: log.append(f"{o}:FAIL({str(e)[:40]})")
+    print(" ".join(sorted(log)), file=sys.stderr)
+    return items
+
+def cluster(items):
+    """Average-linkage clustering on IDF-weighted token overlap. Titles must share >=2 rare-ish words
+    (stops one shared name like 'Nvidia' or 'Trump' from pulling unrelated pieces in)."""
+    df = {}
+    for i in items:
+        i["_t"] = toks(i["title"]); i["_b"] = i["_t"] | toks(i["summary"][:200])
+        for w in i["_b"]: df[w] = df.get(w, 0) + 1
+    N = len(items) or 1
+    idf = lambda w: math.log(N / df.get(w, 1))
+    def sim(a, b):
+        if len(a["_t"] & b["_t"]) < 2: return 0
+        sh = a["_t"] & b["_b"] | a["_b"] & b["_t"]
+        return sum(idf(w) for w in sh) / max(1e-9, min(sum(idf(w) for w in a["_t"]), sum(idf(w) for w in b["_t"])))
+    items.sort(key=lambda i: i["date"])
+    clusters = []
+    for i in items:
+        cand = [(sum(sim(i, j) for j in c) / len(c), max(sim(i, j) for j in c), c) for c in clusters]
+        cand = [x for x in cand if x[1] >= JOIN_MAX and x[0] >= JOIN_AVG]
+        if cand: max(cand, key=lambda x: x[0])[2].append(i)
+        else: clusters.append([i])
+    merged = True  # second pass: merge clusters whose items clearly match (same story split by arrival order)
+    while merged:
+        merged = False
+        for a in range(len(clusters)):
+            for b in range(a + 1, len(clusters)):
+                ca, cb = clusters[a], clusters[b]
+                avg = sum(sim(x, y) for x in ca for y in cb) / (len(ca) * len(cb))
+                if avg >= JOIN_AVG and max(sim(x, y) for x in ca for y in cb) >= JOIN_MAX:
+                    ca.extend(cb); del clusters[b]; merged = True; break
+            if merged: break
+    for c in clusters:  # relevance of each item = average similarity to the rest of its story
+        for i in c: i["rel"] = round(sum(sim(i, j) for j in c if j is not i) / max(1, len(c) - 1), 2) if len(c) > 1 else 1.0
+    return clusters
+
+def score(c, now):
+    by = {}
+    for i in sorted(c, key=lambda i: -i["rel"]): by.setdefault(i["outlet"], i)  # best-matching item per outlet
+    outlets = list(by.values())
+    blob = " ".join(i["title"] + " " + i["summary"][:200] for i in outlets)
+    first = min(dt.datetime.fromisoformat(i["date"]) for i in c)
+    age_h = (now - first).total_seconds() / 3600
+    blob_my = re.sub(r"the edge malaysia|malay mail|malaysiakini|new straits times|the star malaysia", " ", blob, flags=re.I)
+    my = bool(re.search(r"malaysia|johor|penang|putrajaya|selangor|kuala lumpur|anwar|MITI|MIDA|MDEC", blob_my, re.I))
+    s = 4 * sum(i["weight"] for i in outlets) + min(hits(BIG, blob), 8) + max(0, 4 - age_h)
+    lead = max(outlets, key=lambda i: (i["rel"], i["weight"]))  # most central item names the story
+    key = "-".join(sorted(sorted(lead["_t"], key=len, reverse=True)[:5]))
+    return dict(key=key, score=round(s, 1), outlets=len(outlets), tech=hits(TECH, blob), my=my, age_h=round(age_h, 1),
+                headline=lead["title"], first_seen=first.isoformat(),
+                sources=[{k: i[k] for k in ("outlet", "title", "url", "date", "summary", "image_url", "readable", "rel")}
+                         for i in sorted(outlets, key=lambda i: -i["rel"])])
+
+def similar_key(a, b): return len(set(a.split("-")) & set(b.split("-"))) >= 3
+
+def main():
+    now = dt.datetime.now(dt.timezone.utc)
+    items = [i for i in fetch_all() if (now - dt.datetime.fromisoformat(i["date"])).total_seconds() < 36 * 3600]
+    cl = [score(c, now) for c in cluster(items)]
+    cl = [c for c in cl if c["tech"] >= 3]
+    cl.sort(key=lambda c: (c["my"], -c["score"]))  # big global news first, then Malaysia (Wilson, 10 Dec)
+    if "--all" in sys.argv:
+        for c in cl[:25]:
+            print(f"[{c['score']:>5}] {c['outlets']}o {'MY' if c['my'] else 'GL'} {c['age_h']:>4}h  {c['headline'][:90]}  <- {', '.join(s['outlet'] for s in c['sources'])}")
+        return
+    seen = [] if "--ignore-seen" in sys.argv else (json.loads((STATE / "seen.json").read_text()) if (STATE / "seen.json").exists() else [])
+    test = "--ignore-seen" in sys.argv  # test mode: take the best multi-outlet story even below the "big" bar
+    for c in cl:
+        bar = MIN_SCORE_MY if c["my"] else MIN_SCORE
+        fast = c["outlets"] < MIN_OUTLETS and any(s["outlet"] in TRUSTED for s in c["sources"]) \
+            and c["age_h"] <= FAST_MAX_AGE_H and re.search(NEWSY, c["headline"], re.I) and not re.search(ROUTINE, c["headline"], re.I)
+        if c["outlets"] < MIN_OUTLETS and not fast: continue
+        if fast and not test and c["score"] < 8 + 3: continue   # trusted source (4*2) + a big name/keyword
+        if not fast and not test and (c["age_h"] > WINDOW_H or c["score"] < bar): continue
+        c["fast_lane"] = bool(fast)
+        if not any(s["readable"] for s in c["sources"]): continue
+        if any(similar_key(c["key"], k["key"]) for k in seen): continue
+        print(json.dumps(c, ensure_ascii=False)); return
+    print("no big new story", file=sys.stderr)
+
+if __name__ == "__main__": main()
