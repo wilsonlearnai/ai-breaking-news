@@ -1,0 +1,95 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "kicker": "发生什么事",
+   "headline": "Nvidia CEO 黄仁勋\n年薪降至 [[US$1]]",
+   "layout": "photo",
+   "source": "TechCrunch / Lowyat.NET",
+   "body": [
+    "期限到 Fiscal 2028 结束"
+   ],
+   "photo": "/tmp/dry/nvidia-has-reduced-ceo-jensen-huang-s-sa/face_JensenHuang.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "crop": [
+    100,
+    50,
+    15
+   ]
+  },
+  {
+   "kicker": "文件内容",
+   "headline": "8-K 文件\n[[三项]]变动",
+   "rows": [
+    [
+     "年度底薪",
+     "US$1"
+    ],
+    [
+     "现金奖励计划",
+     "不参与"
+    ],
+    [
+     "新股权奖励",
+     "Fiscal 2028 不获发"
+    ],
+    [
+     "原底薪",
+     "US$1.5M"
+    ]
+   ],
+   "layout": "table",
+   "source": "TechCrunch / Lowyat.NET",
+   "photo": "/tmp/dry/nvidia-has-reduced-ceo-jensen-huang-s-sa/photo1.jpg",
+   "credit": "图片：Lowyat.NET",
+   "_src": "https://www.lowyat.net/wp-content/uploads/2025/08/Jensen-Huang-CEO-NVIDIA-August-2025-1.webp"
+  },
+  {
+   "kicker": "关键数字",
+   "headline": "辞职时放弃\n最多 [[US$189M]]",
+   "layout": "text",
+   "source": "Lowyat.NET",
+   "body": [
+    "未归属股票奖励",
+    "原薪酬组合超 US$36M"
+   ],
+   "photo": "/tmp/dry/nvidia-has-reduced-ceo-jensen-huang-s-sa/photo2.jpg",
+   "credit": "图片：Engadget",
+   "_src": "https://www.engadget.com/img/gallery/nvidia-has-cut-jensen-huangs-annual-salary-to-1-until-2028/l-intro-1796923075.jpg"
+  },
+  {
+   "kicker": "代理 CEO",
+   "headline": "Colette Kress\n另获 [[US$250,000]]",
+   "layout": "text",
+   "source": "TechCrunch",
+   "body": [
+    "任代理 CEO 期间",
+    "现金津贴 US$250,000",
+    "另获股票 US$20M"
+   ]
+  },
+  {
+   "kicker": "文件提示",
+   "headline": "Nvidia 称审查业务\n[[或有其他事项]]浮现",
+   "layout": "text",
+   "source": "TechCrunch / Lowyat.NET / Engadget",
+   "body": [
+    "据 NYT 报道",
+    "Nvidia 正受 chip 走私审视"
+   ],
+   "photo": "/tmp/dry/nvidia-has-reduced-ceo-jensen-huang-s-sa/photo1.jpg",
+   "credit": "图片：Lowyat.NET",
+   "_src": "https://www.lowyat.net/wp-content/uploads/2025/08/Jensen-Huang-CEO-NVIDIA-August-2025-1.webp",
+   "crop": [
+    150,
+    50,
+    35
+   ]
+  }
+ ]
+}

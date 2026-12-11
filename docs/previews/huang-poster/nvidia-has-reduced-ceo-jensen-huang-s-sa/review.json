@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The layout is fine and the faces on slides 1 and 2 look like Jensen Huang. However, every Chinese character renders as a tofu box, so the slides are unreadable until the CJK font is fixed. The ending on slide 5 is also weak.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "other",
+   "severity": "major",
+   "detail": "All Chinese characters render as empty tofu boxes on every slide (headline, kicker, body, source labels). Only the Latin text and numbers are readable, so the carousel can't be read as rendered. This includes the slide 1 hook.",
+   "fix": "Embed a CJK font (e.g. Noto Sans CJK SC) in the renderer and re-export all slides."
+  },
+  {
+   "slide": 5,
+   "kind": "no_payoff",
+   "severity": "minor",
+   "detail": "The carousel ends on a vague risk note with no clear closing takeaway. It reads as a trailing aside rather than a final slide.",
+   "fix": "Make slide 5 a clear wrap-up that ties back to the US$1 salary, or add a short closing line."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
