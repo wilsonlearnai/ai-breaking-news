@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The poster is mostly fine. The headline is clear and nothing is cut off or untranslated. The image is relevant (Google app icons), so there is no bad_photo or wrong_face issue. The only polish is the missing sub line and the small, soft hero image.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "other",
+   "severity": "minor",
+   "detail": "The poster has no short sub line under the headline. The hero image is a small, soft, blurry product graphic that floats in the upper half, with a dim empty band beneath it.",
+   "fix": "Add one short Chinese sub line under the headline. Enlarge the hero image or use a sharper one so it fills the space above the date tag."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

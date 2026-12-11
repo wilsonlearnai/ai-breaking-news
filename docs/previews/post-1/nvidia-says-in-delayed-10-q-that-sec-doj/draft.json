@@ -1,0 +1,60 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One disclosed fact, so a single poster is enough.",
+ "slide_plan_reason": "The key fact, Nvidia's 10-Q disclosing investigations by US agencies, stands alone as one image.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Nvidia 披露\n正受调查\nSEC、DOJ",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Jensen_Huang",
+   "source": "据 Nvidia 10-Q 文件 / CNBC",
+   "hero": "SEC + DOJ",
+   "sub": "据 10-Q：涉出口管制合规"
+  }
+ ],
+ "caption_lines": [
+  "Nvidia 周三提交延迟的 10-Q 报告",
+  "文件披露 SEC、DOJ 和 Commerce Department 正在调查 Nvidia",
+  "调查涉及客户关系、export control compliance 和 CEO Jensen Huang 的关系与行为"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Nvidia",
+  "#JensenHuang",
+  "#SEC",
+  "#DOJ",
+  "#chip"
+ ],
+ "facts": [
+  {
+   "claim": "Nvidia disclosed in its delayed 10-Q that it is under investigation by the SEC, DOJ and Commerce Department",
+   "verbatim": "disclosed in the report that it's under investigation by the Securities and Exchange Commission, Department of Justice, and Commerce Department",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+  },
+  {
+   "claim": "Investigations look into customer ties, export control compliance and Huang's relationships and actions",
+   "verbatim": "which are looking into ties to various customers, export control compliance and CEO Jensen Huang's relationships and actions",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+  },
+  {
+   "claim": "Nvidia filed the delayed 10-Q on Wednesday",
+   "verbatim": "Nvidia filed its delayed 10-Q on Wednesday",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+  }
+ ]
+}

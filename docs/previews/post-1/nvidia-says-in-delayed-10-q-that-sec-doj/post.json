@@ -1,0 +1,24 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Nvidia 披露\n正受调查\nSEC、DOJ",
+   "hero": "SEC + DOJ",
+   "sub": "据 10-Q：涉出口管制合规",
+   "layout": "poster",
+   "source": "CNBC",
+   "photo": "/tmp/dry/nvidia-says-in-delayed-10-q-that-sec-doj/face_JensenHuang.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "crop": [
+    100,
+    50,
+    15
+   ]
+  }
+ ]
+}

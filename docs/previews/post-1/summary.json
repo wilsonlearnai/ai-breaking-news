@@ -1,0 +1,105 @@
+[
+ {
+  "headline": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+  "outlets": [
+   "CNBC"
+  ],
+  "dir": "nvidia-says-in-delayed-10-q-that-sec-doj",
+  "result": "held",
+  "checker": "HOLD:\n- fewer than 2 outlets clearly match the story\n- sources contain allegation language but slides carry no 指控/否认/称 label",
+  "review": {
+   "pass": false,
+   "major": 1,
+   "minor": 0,
+   "why": "slide 0 fact_check: Checker: sources contain allegation language but slides carry no 指控/否认/称 label"
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One disclosed fact, so a single poster is enough.",
+  "slide_plan_reason": "The key fact, Nvidia's 10-Q disclosing investigations by US agencies, stands alone as one image.",
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
+  "outlets": [
+   "The Guardian",
+   "BBC",
+   "NST",
+   "Reuters"
+  ],
+  "dir": "time-magazine-names-anthropic-ceo-dario",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One announcement fact, so a single poster is enough.",
+  "slide_plan_reason": "The story is one fact (Time's 2026 Person of the Year), so one image is enough.",
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
+  "outlets": [
+   "VentureBeat",
+   "CNBC",
+   "The Star"
+  ],
+  "dir": "google-looks-to-close-ai-agent-gap-with",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 1,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One announcement fact, so a single poster is enough.",
+  "slide_plan_reason": "The story reduces to one fact: Google's global rollout of its Gemini agent and \"minis\", so one image is enough.",
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+  "outlets": [
+   "Google AI blog",
+   "VentureBeat",
+   "Google DeepMind"
+  ],
+  "dir": "create-and-edit-images-in-search-with-na",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One launch fact with one number (8K upscaling), so a single poster is enough.",
+  "slide_plan_reason": "The story is one launch with one headline figure (8K upscaling), so one image is enough.",
+  "purposes": [
+   "announcement"
+  ]
+ }
+]

@@ -1,0 +1,60 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One launch fact with one number (8K upscaling), so a single poster is enough.",
+ "slide_plan_reason": "The story is one launch with one headline figure (8K upscaling), so one image is enough.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "DeepMind 发布\n新图像模型\n可放大至 8K",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Google DeepMind / VentureBeat",
+   "hero": "8K",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "Google DeepMind 发布图像模型 Nano Banana 3",
+  "据 Google DeepMind，模型支持 image upscaling 最高 8K",
+  "可在 Gemini app、Google Flow 和 Gemini API 使用"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Google",
+  "#GoogleDeepMind",
+  "#NanoBanana3",
+  "#Gemini",
+  "#ImageAI"
+ ],
+ "facts": [
+  {
+   "claim": "Nano Banana 3 supports image upscaling up to 8K",
+   "verbatim": "The model delivers better subject consistency across multi-turn prompts and supports image upscaling up to 8K.",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+  },
+  {
+   "claim": "Google DeepMind released Nano Banana 3",
+   "verbatim": "Google DeepMind today released Nano Banana 3, its most precise AI image generation and editing model to date",
+   "url": "https://venturebeat.com/technology/googles-nano-banana-3-is-here-and-now-lets-you-spot-edit-ai-images-upscale-to-8k-and-export-svgs-via-api"
+  },
+  {
+   "claim": "Available in Gemini app, Google Flow and Gemini API",
+   "verbatim": "You can try Nano Banana 3 today in the Gemini app, Google Flow, and the Gemini API.",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+  }
+ ]
+}

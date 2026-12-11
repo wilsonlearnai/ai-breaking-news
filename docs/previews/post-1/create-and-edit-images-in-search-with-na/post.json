@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "DeepMind 发布\n新图像模型\n可放大至 8K",
+   "hero": "8K",
+   "layout": "poster",
+   "source": "Google DeepMind",
+   "photo": "/tmp/dry/create-and-edit-images-in-search-with-na/photo1.jpg",
+   "credit": "图片：Google DeepMind",
+   "_src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
+   "fit": "contain"
+  }
+ ]
+}

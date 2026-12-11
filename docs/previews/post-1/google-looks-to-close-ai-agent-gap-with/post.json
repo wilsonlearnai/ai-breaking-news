@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Google 开始\n全球推出\nGemini agent",
+   "hero": "minis",
+   "layout": "poster",
+   "source": "CNBC",
+   "photo": "/tmp/dry/google-looks-to-close-ai-agent-gap-with/photo1.jpg",
+   "credit": "图片：CNBC",
+   "_src": "https://image.cnbcfm.com/api/v1/image/108566851-1796772507061-28390___WS___Events___GeminiWork_-__Sobi_1_Sizzle___Thumbnai_2436x1200_Option_3.png?v=1796837733&w=1920&h=1080",
+   "fit": "contain"
+  }
+ ]
+}

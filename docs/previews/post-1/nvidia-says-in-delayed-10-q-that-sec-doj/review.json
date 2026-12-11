@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The single poster is clean. The headline is large and ends on \"SEC、DOJ\", and there is one short sub line. The face appears to be Jensen Huang, which matches the slide. No text is cut off, there is no blank area, and no wordmark or cover is used as the photo. I did not judge the automatic fact-check flag about allegation labels, since facts are checked by another agent.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: sources contain allegation language but slides carry no 指控/否认/称 label",
+   "fix": "change the slide so this rule passes, using only the sources"
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

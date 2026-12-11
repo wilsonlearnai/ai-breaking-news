@@ -1,0 +1,60 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One announcement fact, so a single poster is enough.",
+ "slide_plan_reason": "The story is one fact (Time's 2026 Person of the Year), so one image is enough.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Dario Amodei\n获选 TIME\n2026 年度人物",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Dario_Amodei",
+   "source": "BBC / The Guardian",
+   "hero": "年度人物",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "Anthropic CEO Dario Amodei 获 TIME 选为 2026 年度人物。",
+  "TIME 总编辑 Sam Jacobs 在致读者信中点名他。",
+  "据 BBC，Anthropic 市值超过 US$1.5T。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Anthropic",
+  "#DarioAmodei",
+  "#TIME",
+  "#PersonOfTheYear",
+  "#Claude"
+ ],
+ "facts": [
+  {
+   "claim": "Time named Dario Amodei, Anthropic CEO, its 2026 Person of the Year",
+   "verbatim": "Time magazine has named Dario Amodei, the chief executive of artificial intelligence (AI) giant Anthropic, as its 2026 Person of the Year.",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Sam Jacobs is Time's editor-in-chief",
+   "verbatim": "Sam Jacobs, Time’s editor-in-chief, wrote in a letter to readers.",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic"
+  },
+  {
+   "claim": "Anthropic market value above US$1.5T",
+   "verbatim": "with the firm now having a stock market value of more than $1.5tn (£1.16tn).",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  }
+ ]
+}
