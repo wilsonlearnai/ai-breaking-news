@@ -1,0 +1,35 @@
+{
+ "pass": false,
+ "summary": "Slide 4 has a large blank area, and slides 1 and 3 use awkwardly cropped face photos. Slide 4's content is also confusing. The rest looks fine.",
+ "issues": [
+  {
+   "slide": 4,
+   "kind": "blank_area",
+   "severity": "major",
+   "detail": "The lower half of slide 4 is empty below the two short columns. It looks unfinished.",
+   "fix": "Fill the space: add more items to the columns, enlarge the text, or add a relevant visual."
+  },
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The cover face is cropped at the left edge, so only half the face shows. It is also tinted gray and sits behind a green stock-chart graphic. It reads as an awkward crop, not a clear portrait of Huang.",
+   "fix": "Use a clean, fully framed photo of Jensen Huang on the cover, with the face centered and not cut off."
+  },
+  {
+   "slide": 3,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The face is again cropped at the left edge and overlaps the green chart graphic. It is a repeat of the cover photo style. The photo has little to do with the ownership table.",
+   "fix": "Use a clean, uncropped image. Or make slide 3 a text-only layout."
+  },
+  {
+   "slide": 4,
+   "kind": "no_payoff",
+   "severity": "minor",
+   "detail": "The headline says Huang apologized for an affair and equipment. The slide never explains what the apology was about, and the columns only cover the spy allegation and China's denial. The slide is confusing.",
+   "fix": "Add one short line saying what Huang apologized for, so the headline matches the columns."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

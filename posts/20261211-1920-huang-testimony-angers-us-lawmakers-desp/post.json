@@ -1,0 +1,135 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "kicker": "发生什么事",
+   "headline": "Nvidia CEO Huang\n一周多内[[3 次]]面对国会",
+   "layout": "photo",
+   "source": "BBC",
+   "body": [
+    "共和、民主两党议员都不满"
+   ],
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261211-1920-huang-testimony-angers-us-lawmakers-desp/photo1.jpg",
+   "credit": "图片：BBC",
+   "_src": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5d2f/live/43a0cc00-ed64-11f1-99b6-a35a62fa4264.png.webp",
+   "crop": [
+    100,
+    50,
+    30
+   ]
+  },
+  {
+   "kicker": "他怎么说",
+   "headline": "「我们正大幅改变\n做生意的方式\n以阻止转运」",
+   "attr": "— Jensen Huang，Nvidia CEO",
+   "layout": "quote",
+   "source": "BBC",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261211-1920-huang-testimony-angers-us-lawmakers-desp/face_JensenHuang.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "crop": [
+    100,
+    50,
+    15
+   ]
+  },
+  {
+   "kicker": "新模式",
+   "headline": "海外 AI 系统\n[[保留所有权]]",
+   "rows": [
+    [
+     "所有权",
+     "Nvidia 保留至使用寿命结束"
+    ],
+    [
+     "监控",
+     "掌握系统位置和使用者"
+    ],
+    [
+     "情报",
+     "与美国政府共享"
+    ]
+   ],
+   "layout": "table",
+   "source": "BBC",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261211-1920-huang-testimony-angers-us-lawmakers-desp/photo1.jpg",
+   "credit": "图片：BBC",
+   "_src": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5d2f/live/43a0cc00-ed64-11f1-99b6-a35a62fa4264.png.webp",
+   "crop": [
+    150,
+    50,
+    35
+   ]
+  },
+  {
+   "kicker": "道歉与否认",
+   "headline": "Huang 为[[婚外情]]\n和设备道歉",
+   "cols": [
+    [
+     "指控，未证实",
+     [
+      "被疑为中国情报人员"
+     ]
+    ],
+    [
+     "否认",
+     [
+      "中国否认她是间谍"
+     ]
+    ]
+   ],
+   "layout": "versus",
+   "source": "BBC"
+  },
+  {
+   "kicker": "议员反应",
+   "headline": "「这份工作有时\n让人反胃\n今天就是那样的一天」",
+   "attr": "— Pat Fallon，共和党众议员",
+   "layout": "quote",
+   "source": "BBC",
+   "body": [
+    "他质疑是犯罪还是疏忽"
+   ]
+  },
+  {
+   "kicker": "马来西亚",
+   "headline": "美方调查\n[[Megaspeed]]",
+   "rows": [
+    [
+     "起始",
+     "自 2024 年"
+    ],
+    [
+     "身份",
+     "东南亚最大 Nvidia chip 买家"
+    ],
+    [
+     "马来西亚",
+     "Nvidia 员工实地查看，称无证据"
+    ]
+   ],
+   "layout": "table",
+   "source": "BBC"
+  },
+  {
+   "kicker": "下一步",
+   "headline": "国会审查\n[[持续加强]]",
+   "rows": [
+    [
+     "下周",
+     "Lutnick 到参议院银行委员会作证"
+    ],
+    [
+     "明年",
+     "议员考虑向董事会发传票"
+    ]
+   ],
+   "layout": "table",
+   "source": "BBC"
+  }
+ ]
+}

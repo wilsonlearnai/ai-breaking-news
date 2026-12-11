@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-11T19:01:07+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48768967800",
+ "generated_myt": "2026-12-11T19:22:17+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48772118463",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-11T19:01:07+08:00",
-   "secs": 15.0,
-   "action": "26/26 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-11T19:20:50+08:00",
+   "secs": 14.9,
+   "action": "Picked: Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales (1 outlet(s), AI: policy 5/5)",
+   "story_id": "20261211-1920-huang-testimony-angers-us-lawmakers-desp"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-11T18:07:20+08:00",
+   "last_myt": "2026-12-11T19:22:04+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261211-1805-us-blacklisted-msfusion-has-no-approval"
+   "story_id": "20261211-1920-huang-testimony-angers-us-lawmakers-desp"
   },
   "checker": {
    "status": "held",
-   "last_myt": "2026-12-11T18:07:20+08:00",
+   "last_myt": "2026-12-11T19:22:04+08:00",
    "secs": 0.0,
-   "action": "Held: HOLD: - number 2.632 not in sources - number 106 not in sources",
-   "story_id": "20261211-1805-us-blacklisted-msfusion-has-no-approval"
+   "action": "Held: HOLD: - allegation story with fewer than 2 readable outlets",
+   "story_id": "20261211-1920-huang-testimony-angers-us-lawmakers-desp"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-11T18:06:52+08:00",
-   "secs": 20.9,
-   "action": "Rendered 5 slides",
-   "story_id": "20261211-1805-us-blacklisted-msfusion-has-no-approval"
+   "last_myt": "2026-12-11T19:22:10+08:00",
+   "secs": 6.4,
+   "action": "Rendered 7 slides",
+   "story_id": "20261211-1920-huang-testimony-angers-us-lawmakers-desp"
   },
   "reviewer": {
    "status": "held",
-   "last_myt": "2026-12-11T18:07:35+08:00",
-   "secs": 10.9,
-   "action": "Held: slide 0 fact_check: Checker: number 2.632 not in sources; slide 0 fact_check: Checker: number 106 not in sources",
-   "story_id": "20261211-1805-us-blacklisted-msfusion-has-no-approval"
+   "last_myt": "2026-12-11T19:22:17+08:00",
+   "secs": 6.6,
+   "action": "Held: slide 4 blank_area: The lower half of slide 4 is empty below the two short columns. It looks unfinished.; slide 1 bad_photo: The cover face",
+   "story_id": "20261211-1920-huang-testimony-angers-us-lawmakers-desp"
   },
   "publisher": {
    "status": "held",
@@ -165,6 +165,78 @@
    "action": "26/26 feeds ok · 1 candidate(s), AI judge: none breaking",
    "secs": 15.0,
    "story_id": null
+  },
+  {
+   "at": "2026-12-11T19:20:50+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales (1 outlet(s), AI: policy 5/5)",
+   "secs": 14.9,
+   "story_id": "20261211-1920-huang-testimony-angers-us-lawmakers-desp"
+  },
+  {
+   "at": "2026-12-11T19:21:26+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 6 slides + caption (blend · The story mixes a policy change, an apology, a denied allegation and next steps, so no single arc fi · 6 slides: hook, new mod",
+   "secs": 30.4,
+   "story_id": "20261211-1920-huang-testimony-angers-us-lawmakers-desp"
+  },
+  {
+   "at": "2026-12-11T19:21:26+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - slide 1: allegation story, face only allowed on a quote / response slide - allegation story with fewer than 2 readable outlets",
+   "secs": 0.0,
+   "story_id": "20261211-1920-huang-testimony-angers-us-lawmakers-desp"
+  },
+  {
+   "at": "2026-12-11T19:21:35+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 6 slides",
+   "secs": 8.9,
+   "story_id": "20261211-1920-huang-testimony-angers-us-lawmakers-desp"
+  },
+  {
+   "at": "2026-12-11T19:21:41+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 fact_check: Checker: slide 1: allegation story, face only allowed on a quote / response slide; slide 4 blank_are",
+   "secs": 5.8,
+   "story_id": "20261211-1920-huang-testimony-angers-us-lawmakers-desp"
+  },
+  {
+   "at": "2026-12-11T19:22:04+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261211-1920-huang-testimony-angers-us-lawmakers-desp"
+  },
+  {
+   "at": "2026-12-11T19:22:04+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - allegation story with fewer than 2 readable outlets",
+   "secs": 0.0,
+   "story_id": "20261211-1920-huang-testimony-angers-us-lawmakers-desp"
+  },
+  {
+   "at": "2026-12-11T19:22:10+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 7 slides",
+   "secs": 6.4,
+   "story_id": "20261211-1920-huang-testimony-angers-us-lawmakers-desp"
+  },
+  {
+   "at": "2026-12-11T19:22:17+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Held: slide 4 blank_area: The lower half of slide 4 is empty below the two short columns. It looks unfinished.; slide 1 bad_photo: The cover face",
+   "secs": 6.6,
+   "story_id": "20261211-1920-huang-testimony-angers-us-lawmakers-desp"
   }
  ]
 }

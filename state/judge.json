@@ -26,5 +26,12 @@
   "audience_fit": 2,
   "reason": "Opinion column on AI and income inequality; no concrete new event.",
   "outlets": 1
+ },
+ "angers-despite-lawmakers-overhaul-testimony": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 5,
+  "reason": "Nvidia CEO's testimony to US lawmakers angers them amid chip smuggling admission to China.",
+  "outlets": 1
  }
 }

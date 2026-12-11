@@ -1,0 +1,33 @@
+{
+ "key": "angers-despite-lawmakers-overhaul-testimony",
+ "score": 16.9,
+ "outlets": 1,
+ "tech": 8,
+ "my": false,
+ "age_h": 0.1,
+ "headline": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+ "first_seen": "2026-12-11T11:15:53+00:00",
+ "sources": [
+  {
+   "outlet": "BBC",
+   "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+   "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-11T11:15:53+00:00",
+   "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 5,
+  "reason": "Nvidia CEO's testimony to US lawmakers angers them amid chip smuggling admission to China.",
+  "outlets": 1
+ }
+}
