@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-12T03:20+08:00",
+ "generated_myt": "2026-12-12T03:26+08:00",
  "top": [
   {
    "key": "amodei-anthropic-magazine-names-person",
@@ -16,6 +16,13 @@
    "outlets": 3
   },
   {
+   "key": "astra-natively-openai-understands-video",
+   "headline": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "score": 23.6,
+   "bar": 12,
+   "outlets": 3
+  },
+  {
    "key": "anthropic-assessment-catastrophic-criticizes-leaders",
    "headline": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders",
    "score": 23,
@@ -28,13 +35,6 @@
    "score": 22,
    "bar": 12,
    "outlets": 2
-  },
-  {
-   "key": "chips-concerns-diverted-nvidia-safeguards",
-   "headline": "Nvidia's Huang rolls out new safeguards after concerns over chips diverted to China",
-   "score": 21,
-   "bar": 12,
-   "outlets": 3
   }
  ]
 }

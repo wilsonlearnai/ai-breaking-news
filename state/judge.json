@@ -103,5 +103,12 @@
   "audience_fit": 2,
   "reason": "Letters to the editor; opinion responding to articles, no new concrete event.",
   "outlets": 1
+ },
+ "astra-natively-openai-understands-video": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 5,
+  "reason": "OpenAI launched new flagship GPT-6.3 Astra with native video/audio understanding, covered by major outlets.",
+  "outlets": 3
  }
 }

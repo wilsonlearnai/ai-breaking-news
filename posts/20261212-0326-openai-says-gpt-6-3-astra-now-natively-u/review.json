@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "This single poster has one major problem. The picture is a text-bearing screenshot (\"Introducing GPT-6.3 Astra\") on a mostly black background, and the named face (Sam Altman) is absent. The headline text is not cut off. The headline-emphasis point is minor polish.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is a screenshot of a title card with the text \"Introducing GPT-6.3 Astra\" on a dark globe. It repeats the headline, it is mostly black, and the in-image text looks like a screenshot. It is not a real photo of the story, and the named face (Sam Altman) is absent.",
+   "fix": "Replace it with a clean photo without embedded text, such as a clear portrait of Sam Altman or a plain product visual. Crop out any text and the black bars."
+  },
+  {
+   "slide": 1,
+   "kind": "other",
+   "severity": "minor",
+   "detail": "The headline ends on the feature phrase, not the key number or name. The model name \"GPT-6.3 Astra\" sits in the middle line.",
+   "fix": "Optionally reorder or emphasise the key name or number (e.g. highlight GPT-6.3 in colour) so it stands out."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

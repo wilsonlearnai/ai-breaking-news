@@ -1,0 +1,60 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One announcement with one headline fact, so a single poster is enough.",
+ "slide_plan_reason": "The story is one launch with one key fact (native audio and video perception), so one image is enough.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "OpenAI 发布\n原生理解音视频\nGPT-6.3 Astra",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Sam_Altman",
+   "source": "CNBC / The Verge",
+   "hero": "",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "OpenAI 宣布推出最新 AI model GPT-6.3 Astra",
+  "OpenAI 称，这个 model 首次能直接感知声音和动作",
+  "GPT-6.3 Astra 已在 ChatGPT 和 Codex 向 Plus、Pro、Business、Edu 和 Enterprise 用户推出"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#OpenAI",
+  "#GPT63Astra",
+  "#ChatGPT",
+  "#Codex",
+  "#科技新闻"
+ ],
+ "facts": [
+  {
+   "claim": "OpenAI says GPT-6.3 Astra can perceive sound and motion directly for the first time",
+   "verbatim": "OpenAI said its latest model can perceive sound and motion directly for the first time, allowing it to make sense of audio, speech and action together.",
+   "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+  },
+  {
+   "claim": "OpenAI announced GPT-6.3 Astra",
+   "verbatim": "OpenAI announced its latest AI model, GPT-6.3 Astra, which excels at coding, professional work and visual design.",
+   "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+  },
+  {
+   "claim": "Sam Altman is OpenAI CEO",
+   "verbatim": "OpenAI CEO Sam Altman told reporters during a briefing on Friday.",
+   "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+  }
+ ]
+}

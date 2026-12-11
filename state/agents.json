@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-12T03:16:09+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48856201318",
+ "generated_myt": "2026-12-12T03:26:59+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48857979939",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-12T03:16:09+08:00",
-   "secs": 9.0,
-   "action": "26/26 feeds ok · no story above the bar",
-   "story_id": null
+   "last_myt": "2026-12-12T03:26:26+08:00",
+   "secs": 21.0,
+   "action": "Picked: OpenAI says GPT-6.3 Astra now natively understands video and audio (3 outlet(s), AI: launch 5/5)",
+   "story_id": "20261212-0326-openai-says-gpt-6-3-astra-now-natively-u"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-11T22:02:36+08:00",
+   "last_myt": "2026-12-12T03:26:59+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261211-2201-supermarkets-banks-government-department"
+   "story_id": "20261212-0326-openai-says-gpt-6-3-astra-now-natively-u"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-11T22:02:07+08:00",
+   "last_myt": "2026-12-12T03:26:38+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261211-2201-supermarkets-banks-government-department"
+   "story_id": "20261212-0326-openai-says-gpt-6-3-astra-now-natively-u"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-11T22:02:17+08:00",
-   "secs": 10.7,
-   "action": "Rendered 1 slides",
-   "story_id": "20261211-2201-supermarkets-banks-government-department"
+   "status": "error",
+   "last_myt": "2026-12-12T03:26:59+08:00",
+   "secs": 0.6,
+   "action": "POSTER_NO_PHOTO: poster has no usable photo and no hero number",
+   "story_id": "20261212-0326-openai-says-gpt-6-3-astra-now-natively-u"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-11T22:02:43+08:00",
-   "secs": 5.5,
-   "action": "Fixed after 1 rewrite",
-   "story_id": "20261211-2201-supermarkets-banks-government-department"
+   "status": "held",
+   "last_myt": "2026-12-12T03:26:48+08:00",
+   "secs": 7.1,
+   "action": "Sent back to Writer: slide 1 bad_photo: The picture is a screenshot of a title card with the text \"Introducing GPT-6.3 Astra\" on a dark globe",
+   "story_id": "20261212-0326-openai-says-gpt-6-3-astra-now-natively-u"
   },
   "publisher": {
    "status": "ok",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-11T14:45:38+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "26/26 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 2.5,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-11T15:01:01+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "23/26 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 1.8,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-11T15:05:27+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "26/26 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 2.2,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-11T16:05:44+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "26/26 feeds ok · no story above the bar",
-   "secs": 14.6,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-11T18:06:05+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: US-blacklisted MSFusion has no approval to operate data centres, says Johari Ghani (5 outlet(s), AI: policy 5/5)",
-   "secs": 18.9,
-   "story_id": "20261211-1805-us-blacklisted-msfusion-has-no-approval"
-  },
   {
    "at": "2026-12-11T18:06:31+08:00",
    "agent": "writer",
@@ -509,6 +469,62 @@
    "action": "26/26 feeds ok · no story above the bar",
    "secs": 9.0,
    "story_id": null
+  },
+  {
+   "at": "2026-12-12T03:26:26+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: OpenAI says GPT-6.3 Astra now natively understands video and audio (3 outlet(s), AI: launch 5/5)",
+   "secs": 21.0,
+   "story_id": "20261212-0326-openai-says-gpt-6-3-astra-now-natively-u"
+  },
+  {
+   "at": "2026-12-12T03:26:38+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · One announcement with one headline fact, so a single poster is enough. · The story is one launch with one key fact (native a",
+   "secs": 11.4,
+   "story_id": "20261212-0326-openai-says-gpt-6-3-astra-now-natively-u"
+  },
+  {
+   "at": "2026-12-12T03:26:38+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261212-0326-openai-says-gpt-6-3-astra-now-natively-u"
+  },
+  {
+   "at": "2026-12-12T03:26:41+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 3.2,
+   "story_id": "20261212-0326-openai-says-gpt-6-3-astra-now-natively-u"
+  },
+  {
+   "at": "2026-12-12T03:26:48+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The picture is a screenshot of a title card with the text \"Introducing GPT-6.3 Astra\" on a dark globe",
+   "secs": 7.1,
+   "story_id": "20261212-0326-openai-says-gpt-6-3-astra-now-natively-u"
+  },
+  {
+   "at": "2026-12-12T03:26:59+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261212-0326-openai-says-gpt-6-3-astra-now-natively-u"
+  },
+  {
+   "at": "2026-12-12T03:26:59+08:00",
+   "agent": "designer",
+   "status": "error",
+   "action": "POSTER_NO_PHOTO: poster has no usable photo and no hero number",
+   "secs": 0.6,
+   "story_id": "20261212-0326-openai-says-gpt-6-3-astra-now-natively-u"
   }
  ]
 }
