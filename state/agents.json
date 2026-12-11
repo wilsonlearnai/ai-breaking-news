@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-11T19:22:17+08:00",
+ "generated_myt": "2026-12-11T19:22:24+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48772118463",
  "agents": {
   "scout": {
@@ -39,10 +39,10 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-11T18:07:45+08:00",
+   "last_myt": "2026-12-11T19:22:24+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261211-1805-us-blacklisted-msfusion-has-no-approval"
+   "story_id": "20261211-1920-huang-testimony-angers-us-lawmakers-desp"
   }
  },
  "history": [
@@ -236,6 +236,14 @@
    "status": "held",
    "action": "Held: slide 4 blank_area: The lower half of slide 4 is empty below the two short columns. It looks unfinished.; slide 1 bad_photo: The cover face",
    "secs": 6.6,
+   "story_id": "20261211-1920-huang-testimony-angers-us-lawmakers-desp"
+  },
+  {
+   "at": "2026-12-11T19:22:24+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261211-1920-huang-testimony-angers-us-lawmakers-desp"
   }
  ]
