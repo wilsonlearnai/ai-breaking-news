@@ -1,16 +1,16 @@
 {
- "generated_myt": "2026-12-12T03:11+08:00",
+ "generated_myt": "2026-12-12T04:06+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-12T03:10+08:00",
- "runs_24h": 161,
+ "last_run_myt": "2026-12-12T04:05+08:00",
+ "runs_24h": 172,
  "failed_runs_24h": 1,
  "avg_gap_min": 5.3,
  "max_gap_min": 43.4,
  "stories_24h": {
-  "error": 1,
-  "held": 4,
-  "ready": 1
+  "error": 2,
+  "held": 5,
+  "ready": 2
  },
  "stories": [
   {
@@ -48,14 +48,26 @@
    "status": "ready",
    "headline": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber attacks",
    "why": ""
+  },
+  {
+   "at": "2026-12-12T03:26+08:00",
+   "status": "error",
+   "headline": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "why": "POSTER_NO_PHOTO: poster has no usable photo and no hero number"
+  },
+  {
+   "at": "2026-12-12T03:31+08:00",
+   "status": "ready",
+   "headline": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+   "why": ""
+  },
+  {
+   "at": "2026-12-12T04:01+08:00",
+   "status": "held",
+   "headline": "Introducing GPT‑6.3 Astra",
+   "why": "Reviewer: slide 1 bad_photo: The picture is a video title-card still with embedded English text, 'Introducing GPT-6.3 Astra'. It reads as a screenshot of text and competes with the headline. The text is small and sits in the middle of a mostly dark image."
   }
  ],
- "failing_feeds": {
-  "NST": "HTTP Error 503: Service Unavailable",
-  "The Edge Malaysia": "HTTP Error 503: Service Unavailable",
-  "Reuters": "HTTP Error 503: Service Unavailable",
-  "The Star": "HTTP Error 503: Service Unavailable",
-  "BusinessToday": "HTTP Error 503: Service Unavailable"
- },
+ "failing_feeds": {},
  "open_problems": {}
 }
