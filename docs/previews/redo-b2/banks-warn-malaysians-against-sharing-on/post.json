@@ -1,0 +1,94 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 马来西亚",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "kicker": "发生什么事",
+   "headline": "ABM 与 AIBIM 警告\n勿向 [[AI 应用]] 提供银行资料",
+   "layout": "photo",
+   "source": "Lowyat.NET",
+   "body": [
+    "联合声明"
+   ],
+   "photo": "/tmp/dry/banks-warn-malaysians-against-sharing-on/photo1.jpg",
+   "credit": "图片：Lowyat.NET",
+   "_src": "https://www.lowyat.net/wp-content/uploads/2026/11/e-commerce-online-shopping-1.webp",
+   "crop": [
+    100,
+    50,
+    30
+   ]
+  },
+  {
+   "kicker": "银行声明",
+   "headline": "用户名、密码、PIN、OTP\n[[不可与任何人分享]]",
+   "layout": "text",
+   "source": "Lowyat.NET",
+   "body": [
+    "包括 AI agent",
+    "chatbot",
+    "browser extension"
+   ],
+   "photo": "/tmp/dry/banks-warn-malaysians-against-sharing-on/photo1.jpg",
+   "credit": "图片：Lowyat.NET",
+   "_src": "https://www.lowyat.net/wp-content/uploads/2026/11/e-commerce-online-shopping-1.webp",
+   "crop": [
+    150,
+    50,
+    35
+   ]
+  },
+  {
+   "kicker": "点名的工具",
+   "headline": "[[3 款]] AI 工具\n可在网站代用户操作",
+   "rows": [
+    [
+     "ChatGPT agent",
+     "浏览、点击、填表"
+    ],
+    [
+     "Gemini",
+     "Chrome auto-browse"
+    ],
+    [
+     "Claude in Chrome",
+     "读网页、填表"
+    ]
+   ],
+   "layout": "table",
+   "source": "Lowyat.NET"
+  },
+  {
+   "kicker": "风险",
+   "headline": "让 AI 登录账户或交易\n可能导致[[未经授权]]访问",
+   "layout": "text",
+   "source": "Lowyat.NET",
+   "body": [
+    "ABM 与 AIBIM 指出"
+   ]
+  },
+  {
+   "kicker": "建议",
+   "headline": "两协会的[[建议]]",
+   "rows": [
+    [
+     "登录方式",
+     "仅用银行官方 app 或网站"
+    ],
+    [
+     "可疑情况",
+     "通过官方渠道联络银行"
+    ],
+    [
+     "NSRC 热线",
+     "997"
+    ]
+   ],
+   "layout": "table",
+   "source": "Lowyat.NET"
+  }
+ ]
+}

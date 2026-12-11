@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "date": "11 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "kicker": "发生什么事",
+   "headline": "Meta 将禁 [[Instinct]]\n使用 WhatsApp",
+   "layout": "text",
+   "source": "Engadget",
+   "body": [
+    "12月14日起生效"
+   ]
+  },
+  {
+   "kicker": "创办人说",
+   "headline": "「12月14日\nMeta 限制\nAI 助理」",
+   "attr": "— Noah Shinn，Instinct 创办人",
+   "layout": "quote",
+   "source": "Engadget"
+  },
+  {
+   "kicker": "例外地区",
+   "headline": "仍可用的 [[地区]]",
+   "rows": [
+    [
+     "欧洲",
+     "仍可用"
+    ],
+    [
+     "巴西",
+     "仍可用"
+    ],
+    [
+     "土耳其",
+     "仍可用"
+    ]
+   ],
+   "layout": "table",
+   "source": "Engadget"
+  },
+  {
+   "kicker": "Meta 回应",
+   "headline": "「通用 AI 助理\n不获准使用\nBusiness API」",
+   "attr": "— Meta 发言人",
+   "layout": "quote",
+   "source": "Engadget"
+  },
+  {
+   "kicker": "监管动向",
+   "headline": "[[监管机构]]\n已介入",
+   "cols": [
+    [
+     "监管机构",
+     [
+      "欧盟委员会下令开放",
+      "英国调查是否违规"
+     ]
+    ],
+    [
+     "Meta 回应",
+     [
+      "称监管机构假设有误"
+     ]
+    ]
+   ],
+   "layout": "versus",
+   "source": "Engadget"
+  }
+ ]
+}

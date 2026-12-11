@@ -1,0 +1,35 @@
+{
+ "pass": true,
+ "summary": "The carousel is mostly clean, with no cut text and no wrong faces. The cover photo (a hand holding a card) is relevant. Remaining problems are minor: a weak hook built on acronyms, slide 4 overlapping slide 2, some empty space on slides 2 and 4, and a low-key final call to action.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "Headline names two acronyms (ABM, AIBIM) that a general reader won't recognise, with no striking fact. The sub line '联合声明' adds little.",
+   "fix": "Spell out the banks' associations in Chinese, e.g. '银行公会警告：别把银行密码交给 AI'. Make the sub line a concrete fact."
+  },
+  {
+   "slide": 4,
+   "kind": "no_purpose",
+   "severity": "minor",
+   "detail": "Slide 4 largely repeats slide 2's warning about AI handling logins and bank details. Its only new content is 'unauthorised access'. The lower half of the slide is empty.",
+   "fix": "Merge the risk into slide 2 or slide 3, or add a concrete consequence to this slide so it stands on its own."
+  },
+  {
+   "slide": 2,
+   "kind": "blank_area",
+   "severity": "minor",
+   "detail": "The text sits in the middle and the bottom third is empty. The 3 body lines are plain English terms that read like a list with no lead-in.",
+   "fix": "Enlarge the text or add a lead-in like '包括使用：' before the tool list."
+  },
+  {
+   "slide": 5,
+   "kind": "no_payoff",
+   "severity": "minor",
+   "detail": "The last slide is a plain advice table. The hotline 997 is the call to action, but it is small and sits at the bottom of the table.",
+   "fix": "Make the 997 hotline the biggest, highlighted line on the last slide."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

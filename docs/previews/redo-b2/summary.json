@@ -1,0 +1,61 @@
+[
+ {
+  "headline": "Banks Warn Malaysians Against Sharing Online Banking Credentials With AI Apps",
+  "outlets": [
+   "Lowyat.NET",
+   "The Star",
+   "NST",
+   "The Edge Malaysia"
+  ],
+  "dir": "banks-warn-malaysians-against-sharing-on",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 4,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 5,
+  "format": "carousel",
+  "arc": "blend",
+  "arc_reason": "The story mixes a statement, named AI tools and the risk, so a fixed ladder does not fit.",
+  "slide_plan_reason": "Five slides: hook, the warning, the named AI tools, the stated risk, and the associations' advice, each with one new fact.",
+  "purposes": [
+   "hook",
+   "the warning",
+   "named AI tools",
+   "the risk",
+   "advice and hotline"
+  ]
+ },
+ {
+  "headline": "Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says",
+  "outlets": [
+   "Engadget"
+  ],
+  "dir": "meta-is-banning-a-muse-rival-from-whatsa",
+  "result": "held",
+  "checker": "HOLD:\n- fewer than 2 outlets clearly match the story",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 4,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 5,
+  "format": "carousel",
+  "arc": "blend",
+  "arc_reason": "Announcement, quotes from both sides and regulator context need mixed card types.",
+  "slide_plan_reason": "5 slides: hook, founder quote, Meta quote, regulators, Instinct's response.",
+  "purposes": [
+   "hook",
+   "founder quote",
+   "exceptions",
+   "Meta statement",
+   "regulators"
+  ]
+ }
+]

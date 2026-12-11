@@ -1,0 +1,35 @@
+{
+ "pass": true,
+ "summary": "The slides render cleanly with no cut text or wrong images, but there are minor issues. Slides 2 and 3 repeat information, slide 1's hook is thin, and slide 5 has no clear closing takeaway.",
+ "issues": [
+  {
+   "slide": 3,
+   "kind": "repeated_text",
+   "severity": "minor",
+   "detail": "Three rows all say '仍可用', so the same status is repeated three times and the table adds little.",
+   "fix": "Merge into one line, e.g. '欧洲、巴西、土耳其仍可用', or add a different detail for each region."
+  },
+  {
+   "slide": 2,
+   "kind": "repeated_text",
+   "severity": "minor",
+   "detail": "The founder quote repeats the date and restriction already given on slide 1 and adds no new information.",
+   "fix": "Use a real founder quote with new content (his reaction or plan), or drop the slide."
+  },
+  {
+   "slide": 5,
+   "kind": "no_payoff",
+   "severity": "minor",
+   "detail": "The last slide is a small two-column list with a large empty lower half. It does not close the story with a clear takeaway, such as what users should do or what happens next.",
+   "fix": "End with a clear takeaway line, such as the impact on users or the next step, and fill the lower space."
+  },
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "Slide 1 does not say who Instinct is or why it matters, and there is no striking fact beyond the ban itself.",
+   "fix": "Add a short descriptor for Instinct (e.g. 'AI 助理') or a striking detail so readers know why to swipe."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

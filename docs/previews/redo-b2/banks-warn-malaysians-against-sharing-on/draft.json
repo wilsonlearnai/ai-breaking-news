@@ -1,0 +1,199 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "MY",
+ "is_allegation": false,
+ "format": "carousel",
+ "arc": "blend",
+ "arc_reason": "The story mixes a statement, named AI tools and the risk, so a fixed ladder does not fit.",
+ "slide_plan_reason": "Five slides: hook, the warning, the named AI tools, the stated risk, and the associations' advice, each with one new fact.",
+ "slides": [
+  {
+   "purpose": "hook",
+   "kicker": "发生什么事",
+   "layout": "photo",
+   "headline": "ABM 与 AIBIM 警告\n勿向 [[AI 应用]] 提供银行资料",
+   "size": 100,
+   "attr": "",
+   "body": [
+    "联合声明"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Lowyat.NET / The Star / NST / The Edge Malaysia",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "the warning",
+   "kicker": "银行声明",
+   "layout": "text",
+   "headline": "用户名、密码、PIN、OTP\n[[不可与任何人分享]]",
+   "size": 88,
+   "attr": "",
+   "body": [
+    "包括 AI agent",
+    "chatbot",
+    "browser extension"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Lowyat.NET",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "named AI tools",
+   "kicker": "点名的工具",
+   "layout": "table",
+   "headline": "[[3 款]] AI 工具\n可在网站代用户操作",
+   "size": 88,
+   "attr": "",
+   "body": [],
+   "rows": [
+    {
+     "k": "ChatGPT agent",
+     "v": "浏览、点击、填表"
+    },
+    {
+     "k": "Gemini",
+     "v": "Chrome auto-browse"
+    },
+    {
+     "k": "Claude in Chrome",
+     "v": "读网页、填表"
+    }
+   ],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Lowyat.NET",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "the risk",
+   "kicker": "风险",
+   "layout": "text",
+   "headline": "让 AI 登录账户或交易\n可能导致[[未经授权]]访问",
+   "size": 88,
+   "attr": "",
+   "body": [
+    "ABM 与 AIBIM 指出"
+   ],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Lowyat.NET",
+   "hero": "",
+   "sub": ""
+  },
+  {
+   "purpose": "advice and hotline",
+   "kicker": "建议",
+   "layout": "table",
+   "headline": "两协会的[[建议]]",
+   "size": 88,
+   "attr": "",
+   "body": [],
+   "rows": [
+    {
+     "k": "登录方式",
+     "v": "仅用银行官方 app 或网站"
+    },
+    {
+     "k": "可疑情况",
+     "v": "通过官方渠道联络银行"
+    },
+    {
+     "k": "NSRC 热线",
+     "v": "997"
+    }
+   ],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Lowyat.NET",
+   "hero": "",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "ABM 与 AIBIM 发表联合声明，呼吁勿向 AI agent、chatbot、browser extension 和应用提供银行资料。",
+  "声明提到 ChatGPT agent、Gemini 的 Chrome auto-browse 和 Claude in Chrome。",
+  "两协会称，让 AI agent 登录账户或交易可能导致未经授权访问和交易。",
+  "怀疑被骗者可联络 NSRC 997 热线。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Malaysia",
+  "#马来西亚",
+  "#ABM",
+  "#AIBIM",
+  "#OnlineBanking",
+  "#AIagent"
+ ],
+ "facts": [
+  {
+   "claim": "ABM and AIBIM urge Malaysians to keep credentials secure including from AI apps",
+   "verbatim": "The Association of Banks in Malaysia (ABM) and Association of Islamic Banking and Financial Institutions Malaysia (AIBIM) are urging Malaysians to keep their online banking credentials secure, including from artificial intelligence (AI) applications.",
+   "url": "https://www.lowyat.net/2026/411397/banks-credentials-ai-apps-warning/"
+  },
+  {
+   "claim": "Never share usernames, passwords, PINs, OTPs with anyone",
+   "verbatim": "customers should never share their online banking usernames, passwords, PINs or one-time passwords (OTPs) with anyone.",
+   "url": "https://www.lowyat.net/2026/411397/banks-credentials-ai-apps-warning/"
+  },
+  {
+   "claim": "Caution against giving credentials to AI agents, chatbots, extensions and apps",
+   "verbatim": "cautioning customers against providing banking credentials or other bank-related information to AI agents, chatbots, browser extensions and applications.",
+   "url": "https://www.lowyat.net/2026/411397/banks-credentials-ai-apps-warning/"
+  },
+  {
+   "claim": "ChatGPT agent capabilities",
+   "verbatim": "OpenAI’s ChatGPT agent and cloud browser can navigate websites, click buttons, fill in forms and perform tasks on supported websites, including those requiring users to sign in.",
+   "url": "https://www.lowyat.net/2026/411397/banks-credentials-ai-apps-warning/"
+  },
+  {
+   "claim": "Gemini auto-browse in Chrome",
+   "verbatim": "Google’s Gemini also offers an auto-browse feature in Chrome that can interact with websites, including services where users are already logged in.",
+   "url": "https://www.lowyat.net/2026/411397/banks-credentials-ai-apps-warning/"
+  },
+  {
+   "claim": "Claude in Chrome capabilities",
+   "verbatim": "Anthropic’s Claude in Chrome can read webpages, click links, type and fill in forms using an existing browser session.",
+   "url": "https://www.lowyat.net/2026/411397/banks-credentials-ai-apps-warning/"
+  },
+  {
+   "claim": "Risk of unauthorised access and transactions",
+   "verbatim": "allowing an AI agent to log into online banking accounts or carry out transactions on a customer’s behalf could expose them to unauthorised access and transactions.",
+   "url": "https://www.lowyat.net/2026/411397/banks-credentials-ai-apps-warning/"
+  },
+  {
+   "claim": "Advice to use official apps or websites",
+   "verbatim": "the associations advise customers to access online banking services only through their respective banks’ official applications or websites.",
+   "url": "https://www.lowyat.net/2026/411397/banks-credentials-ai-apps-warning/"
+  },
+  {
+   "claim": "Contact banks through official channels if suspicious",
+   "verbatim": "They should also contact their banks immediately through official channels if they notice suspicious activity or suspect that their banking credentials have been compromised.",
+   "url": "https://www.lowyat.net/2026/411397/banks-credentials-ai-apps-warning/"
+  },
+  {
+   "claim": "NSRC 997 hotline",
+   "verbatim": "Customers who suspect they have fallen victim to a scam can also contact the National Scam Response Centre (NSRC) through its 997 hotline.",
+   "url": "https://www.lowyat.net/2026/411397/banks-credentials-ai-apps-warning/"
+  }
+ ]
+}
