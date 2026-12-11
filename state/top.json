@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-11T14:35+08:00",
+ "generated_myt": "2026-12-11T14:40+08:00",
  "top": [
   {
-   "key": "amodei-anthropic-dario-magazine-person",
+   "key": "amodei-anthropic-magazine-names-person",
    "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
    "score": 44,
    "bar": 12,
@@ -18,9 +18,9 @@
   {
    "key": "huang-jensen-nvidia-reduced-salary",
    "headline": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-   "score": 30,
+   "score": 26,
    "bar": 12,
-   "outlets": 5
+   "outlets": 4
   },
   {
    "key": "anthropic-assessment-catastrophic-criticizes-leaders",
