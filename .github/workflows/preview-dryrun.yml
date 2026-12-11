@@ -4,7 +4,7 @@ name: preview-dryrun
 on:
   push:
     branches: [main]
-    paths: ["dryrun-requests/*.json"]
+    paths: ["dryrun-requests/*.json", "!dryrun-requests/resend-*.json"]
   workflow_dispatch:
     inputs:
       patterns:

@@ -1,0 +1,31 @@
+name: preview-resend
+# Resend finished previews to Telegram. Push dryrun-requests/resend-<name>.json: {"runs": ["redo-c","redo-b2"]}
+on:
+  push:
+    branches: [main]
+    paths: ["dryrun-requests/resend-*.json"]
+permissions:
+  contents: write
+jobs:
+  resend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Send
+        env:
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+          TG_LOG: /tmp/tg_resend.log
+        run: |
+          F=$(git diff --name-only HEAD~1 HEAD -- 'dryrun-requests/resend-*.json' | tail -1)
+          RUNS=$(python -c "import json,sys;print(' '.join(json.load(open('$F'))['runs']))")
+          python breaking/resend_previews.py $RUNS
+          mkdir -p docs/previews/_resend && cp /tmp/tg_resend.log "docs/previews/_resend/$(basename $F .json).log"
+          git config user.name "breaking-news-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/previews/_resend
+          git commit -qm "resend log: $F" && git pull -q --rebase && git push -q
