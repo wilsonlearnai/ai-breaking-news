@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-12T03:46+08:00",
+ "generated_myt": "2026-12-12T03:50+08:00",
  "top": [
   {
    "key": "amodei-anthropic-magazine-names-person",
@@ -9,7 +9,7 @@
    "outlets": 3
   },
   {
-   "key": "astra-natively-openai-understands-video",
+   "key": "audio-natively-openai-understands-video",
    "headline": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
    "score": 23.2,
    "bar": 12,
@@ -30,7 +30,7 @@
    "outlets": 2
   },
   {
-   "key": "concerns-diverted-nvidia-rolls-safeguards",
+   "key": "chips-concerns-diverted-nvidia-safeguards",
    "headline": "Nvidia's Huang rolls out new safeguards after concerns over chips diverted to China",
    "score": 21,
    "bar": 12,
