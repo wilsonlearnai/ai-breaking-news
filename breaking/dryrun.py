@@ -78,17 +78,24 @@ def main():
         print(f"{p!r}: {m['headline'][:90] if m else 'NOT FOUND'}", file=sys.stderr)
         if m: picked.append(m)
     picked += [c for c in cl if c not in picked and c["outlets"] >= 2][:top]
-    summary = []
-    for c in picked:
+    from concurrent.futures import ThreadPoolExecutor
+    workers = int(os.environ.get("DRY_WORKERS", "3"))  # stories are independent: write/check/render/review them side by side
+
+    def run_one(c):
         slug = re.sub(r"[^a-z0-9]+", "-", c["headline"].lower())[:40].strip("-")
         print("writing:", c["headline"][:90], file=sys.stderr)
         try:
-            summary.append(one(c, outdir / slug))
+            r = one(c, outdir / slug)
         except Exception as e:
-            summary.append({"headline": c["headline"], "dir": slug, "result": "error", "why": str(e)[:300]})
-        print(json.dumps(summary[-1], ensure_ascii=False)[:600], file=sys.stderr)
-        tg_preview(summary[-1], outdir / slug)
-        (outdir / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1), "utf-8")
+            r = {"headline": c["headline"], "dir": slug, "result": "error", "why": str(e)[:300]}
+        print(json.dumps(r, ensure_ascii=False)[:600], file=sys.stderr)
+        tg_preview(r, outdir / slug)
+        return r
+    summary = []
+    with ThreadPoolExecutor(max_workers=workers) as ex:
+        for r in ex.map(run_one, picked):  # results come back in order, as each finishes
+            summary.append(r)
+            (outdir / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1), "utf-8")
     print(json.dumps([{k: s.get(k) for k in ("dir", "result", "slides", "arc", "rewrites")} for s in summary], ensure_ascii=False))
 
 if __name__ == "__main__": main()
