@@ -62,7 +62,7 @@ jobs:
           git add state posts
           if ! git diff --cached --quiet; then
             git commit -qm "${{ steps.run.outputs.status || 'state' }}: ${{ steps.run.outputs.post_dir }}"
-            git push -q
+            git pull -q --rebase && git push -q
           fi
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
         id: save
@@ -76,7 +76,7 @@ jobs:
         run: |
           python breaking/publish.py "${{ steps.run.outputs.post_dir }}"
           git add "${{ steps.run.outputs.post_dir }}/posted.json"
-          git commit -qm "posted: ${{ steps.run.outputs.post_dir }}" && git push -q
+          git commit -qm "posted: ${{ steps.run.outputs.post_dir }}" && git pull -q --rebase && git push -q
           echo "link=$(python -c "import json;print(json.load(open('${{ steps.run.outputs.post_dir }}/posted.json'))['permalink'])")" >> "$GITHUB_OUTPUT"
       - name: Notify (GitHub issue = phone/email alert)
         if: always() && steps.run.outputs.status != 'none' && steps.run.outputs.status != ''
@@ -93,3 +93,9 @@ jobs:
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
           TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
         run: python breaking/notify.py
+      - name: Alert if this run broke
+        if: failure()
+        env:
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+        run: python breaking/tg.py "🔴 AI 快讯 watcher run failed - log ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
