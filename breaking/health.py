@@ -3,8 +3,8 @@ Alerts on Telegram when:
   - the watcher workflow is disabled
   - no successful watcher run in the last STALL_H hours
   - 3+ failed watcher runs in the last hour
-At DAILY_HOUR_MYT it also sends a short daily report and writes state/status.json
-(public, read by the daily Claude review): runs, failures, stories by status, cron delay, dead feeds.
+Every run writes state/status.json (public, read by the dashboard and the daily Claude review):
+runs, failures, stories by status, cron delay, dead feeds. At DAILY_HOUR_MYT it also sends a short daily report.
 Repeated alerts are muted: the same problem is re-sent at most every REMIND_H hours (state/health.json).
 env: GITHUB_TOKEN GITHUB_REPOSITORY TG_TOKEN TG_CHAT_ID [FORCE_DAILY=1]"""
 import os, io, sys, json, pathlib, contextlib, urllib.request, datetime as dt
@@ -39,16 +39,10 @@ def runs(hours):
 def feeds():
     """Which feeds fail right now (same fetch code as the watcher)."""
     import watch
-    buf = io.StringIO()
-    with contextlib.redirect_stderr(buf):
+    with contextlib.redirect_stderr(io.StringIO()):
         try: watch.fetch_all()
         except Exception as e: return {"(all)": str(e)[:80]}
-    bad = {}
-    for part in buf.getvalue().split():
-        if ":FAIL(" in part:
-            o, why = part.split(":FAIL(", 1)
-            bad[o] = why.rstrip(")")
-    return bad
+    return dict(watch.FAILS)
 
 def main():
     hs_path = STATE / "health.json"
@@ -79,34 +73,34 @@ def main():
         del sent[k]
     hs["alerts"] = sent
 
-    # daily report + public status.json
+    # public status.json every run; Telegram daily report once a day
     my = now.astimezone(MYT)
+    log = json.loads((STATE / "log.json").read_text()) if (STATE / "log.json").exists() else []
+    day = [e for e in log if e["at"] >= (my - dt.timedelta(hours=24)).isoformat(timespec="minutes")]
+    by = {}
+    for e in day: by[e["status"]] = by.get(e["status"], 0) + 1
+    starts = sorted(ts(r["created_at"]) for r in tick)
+    gaps = [(b - a).total_seconds() / 60 for a, b in zip(starts, starts[1:])]
+    bad = feeds()
+    status = {
+        "generated_myt": my.isoformat(timespec="minutes"),
+        "workflow_state": wf.get("state"),
+        "runs_24h": len(tick), "failed_runs_24h": sum(1 for r in tick if r["conclusion"] == "failure"),
+        "avg_gap_min": round(sum(gaps) / len(gaps), 1) if gaps else None,
+        "max_gap_min": round(max(gaps), 1) if gaps else None,
+        "stories_24h": by,
+        "stories": [{k: e.get(k) for k in ("at", "status", "headline", "why")} for e in day],
+        "failing_feeds": bad,
+        "open_problems": problems,
+    }
+    (STATE / "status.json").write_text(json.dumps(status, ensure_ascii=False, indent=1), "utf-8")
     if os.environ.get("FORCE_DAILY") or (my.hour == DAILY_HOUR_MYT and hs.get("daily") != my.date().isoformat()):
-        log = json.loads((STATE / "log.json").read_text()) if (STATE / "log.json").exists() else []
-        day = [e for e in log if e["at"] >= (my - dt.timedelta(hours=24)).isoformat(timespec="minutes")]
-        by = {}
-        for e in day: by[e["status"]] = by.get(e["status"], 0) + 1
-        starts = sorted(ts(r["created_at"]) for r in tick)
-        gaps = [(b - a).total_seconds() / 60 for a, b in zip(starts, starts[1:])]
-        bad = feeds()
-        status = {
-            "generated_myt": my.isoformat(timespec="minutes"),
-            "workflow_state": wf.get("state"),
-            "runs_24h": len(tick), "failed_runs_24h": sum(1 for r in tick if r["conclusion"] == "failure"),
-            "avg_gap_min": round(sum(gaps) / len(gaps), 1) if gaps else None,
-            "max_gap_min": round(max(gaps), 1) if gaps else None,
-            "stories_24h": by,
-            "stories": [{k: e.get(k) for k in ("at", "status", "headline", "why")} for e in day],
-            "failing_feeds": bad,
-            "open_problems": problems,
-        }
-        (STATE / "status.json").write_text(json.dumps(status, ensure_ascii=False, indent=1), "utf-8")
         lines = [f"📊 AI 快讯 daily report ({my:%d %b})",
                  "✅ All OK" if not problems else "⚠️ " + "; ".join(problems),
                  f"Runs 24h: {len(tick)} ({status['failed_runs_24h']} failed), avg every {status['avg_gap_min']} min, longest gap {status['max_gap_min']} min",
                  "Stories 24h: " + (", ".join(f"{k} {v}" for k, v in by.items()) or "none")]
         lines += [f"• {e['status']}: {e['headline'][:70]}" for e in day[-6:]]
-        if bad: lines.append("Feeds failing now: " + ", ".join(f"{o} ({w[:25]})" for o, w in bad.items()))
+        if bad: lines.append("Feeds failing now: " + ", ".join(f"{o} ({w[:40]})" for o, w in bad.items()))
         telegram("\n".join(lines))
         hs["daily"] = my.date().isoformat()
     hs_path.write_text(json.dumps(hs, indent=1))

@@ -23,6 +23,9 @@ def numbers(s):
     out = []
     for m in re.finditer(r"\d[\d,]*(?:\.\d+)?", s):
         n = m.group().replace(",", "")
+        if s[m.end():m.end()+1] == "月" and n.isdigit() and 1 <= int(n) <= 12:
+            out.append(f"M{int(n)}")  # "11月" = November: checked as a month name, not a digit
+            continue
         if len(n) == 1 and n in "123456789" and not re.match(r"[%BMK亿万]", s[m.end():m.end()+1] or " "):
             continue  # single digits like "1 个" are too noisy to check reliably
         out.append(n)
@@ -50,7 +53,13 @@ def main():
         if len(v) < 15 or v not in src: problems.append(f"fact not found verbatim: {f['verbatim'][:80]}")
     # 3. numbers
     text = " ".join(s["headline"] + " " + s["attr"] + " " + " ".join(s["body"]) + " " + s["teaser"] for s in d["slides"]) + " " + " ".join(d["caption_lines"])
+    MONTHS = "january february march april may june july august september october november december".split()
     for n in numbers(text):
+        if n.startswith("M"):
+            name = MONTHS[int(n[1:]) - 1]
+            if name not in src and name[:3] + " " not in src and name[:3] + "." not in src:
+                problems.append(f"month {name} not in sources")
+            continue
         if n not in src_nc and n.rstrip("0").rstrip(".") not in src_nc:
             problems.append(f"number {n} not in sources")
     # 5. allegations

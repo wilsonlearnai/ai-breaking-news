@@ -119,8 +119,11 @@ def parse_html(outlet, raw):
     seenf.write_text(json.dumps(dict(list(seen.items())[-400:]), indent=0))
     return out
 
+FAILS = {}  # outlet -> error of the last fetch_all() (read by health.py)
+
 def fetch_all():
     items, log = [], []
+    FAILS.clear()
     with cf.ThreadPoolExecutor(12) as ex:
         futs = {ex.submit(get, f[3].removeprefix("html:")): o for o, f in FEEDS.items()}
         for fu in cf.as_completed(futs):
@@ -128,7 +131,7 @@ def fetch_all():
             try:
                 got = (parse_html if FEEDS[o][3].startswith("html:") else parse)(o, fu.result())
                 items += got; log.append(f"{o}:{len(got)}")
-            except Exception as e: log.append(f"{o}:FAIL({str(e)[:40]})")
+            except Exception as e: log.append(f"{o}:FAIL({str(e)[:40]})"); FAILS[o] = str(e)[:80]
     print(" ".join(sorted(log)), file=sys.stderr)
     return items
 
@@ -185,12 +188,22 @@ def score(c, now):
 
 def similar_key(a, b): return len(set(a.split("-")) & set(b.split("-"))) >= 3
 
+def write_activity(cl, now):
+    """Snapshot of this check for activity.py (Telegram activity log). Not committed (.activity/ is gitignored)."""
+    d = ROOT / ".activity"; d.mkdir(exist_ok=True)
+    top = [{"headline": c["headline"], "score": c["score"], "bar": MIN_SCORE_MY if c["my"] else MIN_SCORE,
+            "outlets": c["outlets"], "my": c["my"], "age_h": c["age_h"],
+            "urls": [x["url"] for x in c["sources"]]} for c in cl[:40]]
+    (d / "now.json").write_text(json.dumps({"at": now.isoformat(), "feeds": len(FEEDS), "fails": dict(FAILS),
+                                            "stories": top}, ensure_ascii=False), "utf-8")
+
 def main():
     now = dt.datetime.now(dt.timezone.utc)
     items = [i for i in fetch_all() if (now - dt.datetime.fromisoformat(i["date"])).total_seconds() < 36 * 3600]
     cl = [score(c, now) for c in cluster(items)]
     cl = [c for c in cl if c["tech"] >= 3]
     cl.sort(key=lambda c: (c["my"], -c["score"]))  # big global news first, then Malaysia (Wilson, 10 Dec)
+    write_activity(cl, now)
     if "--all" in sys.argv:
         for c in cl[:25]:
             print(f"[{c['score']:>5}] {c['outlets']}o {'MY' if c['my'] else 'GL'} {c['age_h']:>4}h  {c['headline'][:90]}  <- {', '.join(s['outlet'] for s in c['sources'])}")

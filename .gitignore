@@ -1,3 +1,5 @@
 __pycache__/
 .env
 *.html
+!docs/index.html
+.activity/

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 快讯 monitor</title>
+<meta name="description" content="Live status of the AI 快讯 breaking-news watcher: runs, stories caught, problems and suggested fixes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm control-room status board, read at a glance on a phone
+   IDEA: a station departure board — one big verdict, then the tick strip of every check
+   PICTURE: the run strip (each square = one watcher check) + the live "checking now" pulse
+   COLOUR: deep ink ground, one signal green, amber for waiting, red for faults
+   LAYOUT: verdict band, run strip, stats row, stories list, health + suggestions */
+:root{--bg:#0e1214;--panel:#161c1f;--line:#26302f;--ink:#e8eeec;--mute:#8d9a97;--ok:#2fd08a;--warn:#f2b33d;--bad:#ff5a5f;--run:#4aa8ff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,"Noto Sans SC",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:20px max(4vw,14px) 48px}
+header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+h1{font-size:20px;margin:0;font-weight:700}
+.small{font-size:13px;color:var(--mute)}
+.verdict{margin:16px 0;padding:22px;border-radius:14px;background:var(--panel);border-left:6px solid var(--mute)}
+.verdict.ok{border-color:var(--ok)}.verdict.warn{border-color:var(--warn)}.verdict.bad{border-color:var(--bad)}
+.verdict h2{margin:0 0 6px;font-size:clamp(24px,5vw,36px);line-height:1.1}
+.now{display:flex;align-items:center;gap:10px;margin-top:8px}
+.dot{width:12px;height:12px;border-radius:50%;background:var(--mute);flex:none}
+.dot.live{background:var(--run);animation:p 1.2s infinite}
+@keyframes p{0%{box-shadow:0 0 0 0 #4aa8ff99}100%{box-shadow:0 0 0 12px #4aa8ff00}}
+@media(prefers-reduced-motion:reduce){.dot.live{animation:none}}
+section{margin-top:22px}
+h3{font-size:15px;margin:0 0 10px;color:var(--mute);font-weight:600}
+.strip{display:flex;flex-wrap:wrap;gap:4px}
+.strip a{width:14px;height:22px;border-radius:3px;background:var(--mute);display:block}
+.strip .success{background:var(--ok)}.strip .failure{background:var(--bad)}.strip .cancelled,.strip .skipped{background:#55605d}
+.strip .in_progress,.strip .queued{background:var(--run)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.stat{background:var(--panel);border-radius:10px;padding:12px 14px}
+.stat b{display:block;font-size:26px;line-height:1.2;font-variant-numeric:tabular-nums}
+.story{display:grid;grid-template-columns:88px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.story img{width:88px;height:110px;object-fit:cover;border-radius:6px;background:var(--panel)}
+.story .ph{width:88px;height:110px;border-radius:6px;background:var(--panel);display:grid;place-items:center;color:var(--mute);font-size:12px}
+.chip{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:99px;margin-right:6px;color:#0e1214;background:var(--mute)}
+.chip.ready,.chip.posted{background:var(--ok)}.chip.held{background:var(--warn)}.chip.error{background:var(--bad)}
+.why{font-size:13px;color:var(--mute);overflow-wrap:anywhere;margin-top:2px}
+.box{background:var(--panel);border-radius:10px;padding:14px 16px}
+.box ul{margin:6px 0 0;padding-left:20px}.box li{margin:4px 0}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+button{font:inherit;font-size:14px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 14px;min-height:44px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid var(--run);outline-offset:2px}
+.err{color:var(--bad)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>AI 快讯 watcher monitor</h1>
+  <span class="small" id="upd">Loading…</span>
+</header>
+
+<div class="verdict" id="verdict"><h2>Checking…</h2><div class="small">Reading GitHub</div></div>
+
+<section>
+  <h3>Every watcher check, newest first (tap a square to open that run)</h3>
+  <div class="strip" id="strip"></div>
+  <div class="small" style="margin-top:6px">Green = OK, red = failed, blue = running now, grey = cancelled</div>
+</section>
+
+<section class="stats" id="stats"></section>
+
+<section class="cols">
+  <div class="box"><h3>What needs attention</h3><div id="sugg"></div></div>
+  <div class="box"><h3>Watchdog report</h3><div id="health" class="small">No daily report yet.</div></div>
+</section>
+
+<section>
+  <h3>Stories caught (newest first)</h3>
+  <div id="stories"></div>
+</section>
+
+<section class="small" style="margin-top:28px;display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+  <button id="refresh">Refresh now</button>
+  <a href="https://github.com/wilsonlearnai/ai-breaking-news/actions">Open GitHub Actions</a>
+  <span id="rate"></span>
+</section>
+</div>
+
+<script>
+{
+const REPO = "wilsonlearnai/ai-breaking-news";
+const API = "https://api.github.com/repos/" + REPO;
+const RAW = "https://raw.githubusercontent.com/" + REPO + "/main/";
+const EVERY_MS = 120000;          // runs list every 2 min (30 calls/hr)
+const STATE_EVERY = 5;            // workflow state every 5th refresh (6 calls/hr) → under GitHub's 60/hr limit
+let n = 0, wfState = null, pausedUntil = 0, timer = null;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ago = d => { const m = Math.round((Date.now() - d) / 60000); return m < 1 ? "just now" : m < 60 ? m + " min ago" : m < 1440 ? Math.floor(m/60) + "h " + (m%60) + "m ago" : Math.floor(m/1440) + "d ago"; };
+const myt = d => new Date(d).toLocaleString("en-GB", {timeZone:"Asia/Kuala_Lumpur", day:"2-digit", month:"short", hour:"2-digit", minute:"2-digit"});
+
+async function gh(path) {
+  const r = await fetch(API + path, {headers:{Accept:"application/vnd.github+json"}, cache:"no-store"});
+  const left = r.headers.get("x-ratelimit-remaining"), reset = r.headers.get("x-ratelimit-reset");
+  if (left !== null) $("rate").textContent = "GitHub checks left this hour: " + left;
+  if (r.status === 403 || r.status === 429) { pausedUntil = (+reset || Date.now()/1000 + 600) * 1000; throw new Error("GitHub rate limit reached, paused until " + myt(pausedUntil)); }
+  if (!r.ok) throw new Error("GitHub " + r.status + " on " + path);
+  return r.json();
+}
+async function raw(path) {
+  try { const r = await fetch(RAW + path + "?t=" + Math.floor(Date.now()/60000), {cache:"no-store"}); return r.ok ? r.json() : null; }
+  catch { return null; }
+}
+
+function suggestions(runs, wf, log, status) {
+  const out = [], now = Date.now();
+  const sched = runs.filter(r => r.event === "schedule");
+  const okRuns = sched.filter(r => r.conclusion === "success");
+  const lastOk = okRuns[0] ? new Date(okRuns[0].created_at) : null;
+  if (wf && wf !== "active") out.push(["bad", "The watcher is switched off (" + wf + "). Open Actions → breaking-news → Enable workflow."]);
+  const anyOk = runs.find(r => r.conclusion === "success");
+  if (!sched.length) out.push([anyOk && now - new Date(anyOk.created_at) < 2*3600e3 ? "warn" : "bad", "GitHub has not started the automatic 5-minute timer yet (only manual runs so far). New repos can take up to an hour. If none by " + myt((anyOk ? new Date(anyOk.created_at) : new Date()).getTime() + 2*3600e3) + " MYT, make any small commit to wake it."]);
+  else if (!lastOk || now - lastOk > 2*3600e3) out.push(["bad", "No successful automatic check for over 2 hours. GitHub may have paused the schedule. Open Actions and run breaking-news manually once."]);
+  const fail1h = sched.filter(r => r.conclusion === "failure" && now - new Date(r.created_at) < 3600e3);
+  if (fail1h.length >= 3) out.push(["bad", fail1h.length + " checks failed in the last hour. Open the newest red square to see the error."]);
+  else if (fail1h.length) out.push(["warn", fail1h.length + " failed check in the last hour. One-off failures are normal; watch for repeats."]);
+  const day = log.filter(e => now - new Date(e.at) < 24*3600e3);
+  const errs = day.filter(e => e.status === "error");
+  if (errs.some(e => /claude CLI|api_error|oauth|401|unauthor/i.test(e.why || "")))
+    out.push(["warn", "The writer (your Claude subscription) failed on " + errs.length + " story in 24h. If it keeps happening, the login token may have expired: run claude setup-token on your laptop and update the CLAUDE_CODE_OAUTH_TOKEN secret."]);
+  else if (errs.length) out.push(["warn", errs.length + " story errored in 24h. See the reason under the story below."]);
+  const numHolds = day.filter(e => e.status === "held" && /number .* not in sources/.test(e.why || ""));
+  if (numHolds.length) out.push(["warn", numHolds.length + " story held by the number check. Often a date or rank the writer added. Review it in Telegram and post by hand if correct."]);
+  if (status && status.failing_feeds && Object.keys(status.failing_feeds).length)
+    out.push(["warn", "News feeds not working: " + Object.keys(status.failing_feeds).join(", ") + ". Stories from these outlets will be missed."]);
+  if (status && status.max_gap_min > 60) out.push(["warn", "Longest gap between checks was " + status.max_gap_min + " min yesterday. GitHub delays free cron jobs at busy times; nothing to fix unless it grows."]);
+  return out;
+}
+
+function render(runs, log, status) {
+  const now = Date.now();
+  const sched = runs.filter(r => r.event === "schedule");
+  const running = runs.find(r => r.status === "in_progress" || r.status === "queued");
+  const lastOk = runs.find(r => r.conclusion === "success");
+  const sugg = suggestions(runs, wfState, log, status);
+  const worst = sugg.some(s => s[0] === "bad") ? "bad" : sugg.length ? "warn" : "ok";
+  const title = {ok:"Running normally", warn:"Running, with warnings", bad:"Needs attention"}[worst];
+  const lastTxt = lastOk ? "Last good check " + ago(new Date(lastOk.created_at)) + " (" + myt(lastOk.created_at) + " MYT)" : "No good check found";
+  $("verdict").className = "verdict " + worst;
+  $("verdict").innerHTML = "<h2>" + title + "</h2><div class='small'>" + esc(lastTxt) + (wfState ? " · workflow " + esc(wfState) : "") + "</div>" +
+    "<div class='now'><span class='dot " + (running ? "live" : "") + "'></span><span>" +
+    (running ? "Checking the news right now (started " + esc(ago(new Date(running.created_at))) + ")" : "Idle, next check due within about 5–15 min") + "</span></div>";
+
+  $("strip").innerHTML = runs.slice(0, 80).map(r => {
+    const k = r.status === "completed" ? r.conclusion : r.status;
+    const dur = r.updated_at && r.run_started_at ? Math.round((new Date(r.updated_at) - new Date(r.run_started_at))/1000) + "s" : "";
+    return "<a class='" + esc(k) + "' href='" + esc(r.html_url) + "' title='" + esc(myt(r.created_at) + " MYT · " + k + " · " + dur + " · " + r.event) + "'></a>";
+  }).join("");
+
+  const base = sched.length >= 2 ? sched : runs;
+  const t = base.map(r => new Date(r.created_at)).sort((a,b) => a - b);
+  const gaps = t.slice(1).map((d,i) => (d - t[i]) / 60000);
+  const done = base.filter(r => r.status === "completed");
+  const okPct = done.length ? Math.round(100 * done.filter(r => r.conclusion === "success").length / done.length) : 0;
+  const day = log.filter(e => now - new Date(e.at) < 24*3600e3);
+  const cnt = s => day.filter(e => e.status === s).length;
+  const stats = [
+    ["Success rate", okPct + "%", "last " + done.length + " checks"],
+    ["Avg gap", gaps.length ? Math.round(gaps.reduce((a,b)=>a+b,0)/gaps.length) + " min" : "–", "longest " + (gaps.length ? Math.round(Math.max(...gaps)) + " min" : "–")],
+    ["Stories 24h", day.length, cnt("ready") + " ready · " + cnt("held") + " held"],
+    ["Errors 24h", cnt("error"), cnt("skipped") + " skipped"],
+  ];
+  $("stats").innerHTML = stats.map(s => "<div class='stat'><span class='small'>" + esc(s[0]) + "</span><b>" + esc(s[1]) + "</b><span class='small'>" + esc(s[2]) + "</span></div>").join("");
+
+  $("sugg").innerHTML = sugg.length ? "<ul>" + sugg.map(s => "<li class='" + (s[0] === "bad" ? "err" : "") + "'>" + esc(s[1]) + "</li>").join("") + "</ul>" : "<p>Nothing. Everything looks healthy.</p>";
+
+  if (status) {
+    const ff = Object.entries(status.failing_feeds || {});
+    const op = Object.values(status.open_problems || {});
+    $("health").innerHTML = "Daily report from " + esc(myt(status.generated_myt)) + " MYT<ul>" +
+      "<li>" + esc(status.runs_24h) + " checks, " + esc(status.failed_runs_24h) + " failed, every " + esc(status.avg_gap_min) + " min on average</li>" +
+      "<li>Feeds down: " + (ff.length ? ff.map(([o,w]) => esc(o) + " (" + esc(String(w).slice(0,40)) + ")").join(", ") : "none") + "</li>" +
+      "<li>Open alerts: " + (op.length ? op.map(esc).join("; ") : "none") + "</li></ul>";
+  }
+
+  const list = log.slice().reverse().slice(0, 25);
+  $("stories").innerHTML = list.length ? list.map(e => {
+    const img = e.status === "ready" || e.status === "posted"
+      ? "<a href='" + esc(RAW + "posts/" + e.id + "/slide1.jpg") + "'><img loading='lazy' alt='' src='" + esc(RAW + "posts/" + e.id + "/slide1.jpg") + "' onerror=\"this.replaceWith(Object.assign(document.createElement('div'),{className:'ph',textContent:'no image'}))\"></a>"
+      : "<div class='ph'>" + esc(e.status) + "</div>";
+    return "<div class='story'>" + img + "<div><span class='chip " + esc(e.status) + "'>" + esc(e.status) + "</span><span class='small'>" + esc(myt(e.at)) + " MYT</span>" +
+      "<div><b>" + esc(e.headline) + "</b></div>" + (e.why ? "<div class='why'>" + esc(String(e.why).slice(0, 220)) + "</div>" : "") + "</div></div>";
+  }).join("") : "<p class='small'>No stories yet. The watcher only writes when big AI news breaks.</p>";
+}
+
+async function tick() {
+  if (document.hidden || Date.now() < pausedUntil) return;
+  try {
+    if (n++ % STATE_EVERY === 0) wfState = (await gh("/actions/workflows/watch.yml")).state;
+    const [runs, log, status] = await Promise.all([
+      gh("/actions/workflows/watch.yml/runs?per_page=100").then(j => j.workflow_runs),
+      raw("state/log.json").then(j => Array.isArray(j) ? j : []),
+      raw("state/status.json"),
+    ]);
+    render(runs, log, status);
+    $("upd").textContent = "Updated " + new Date().toLocaleTimeString("en-GB", {timeZone:"Asia/Kuala_Lumpur", hour:"2-digit", minute:"2-digit"}) + " MYT · auto-refresh every 2 min";
+  } catch (e) {
+    $("upd").innerHTML = "<span class='err'>" + esc(e.message) + "</span>";
+  }
+}
+$("refresh").addEventListener("click", () => { n = 0; tick(); });
+document.addEventListener("visibilitychange", () => { if (!document.hidden) tick(); });
+tick();
+timer = setInterval(tick, EVERY_MS);
+}
+</script>
+</body>
+</html>
