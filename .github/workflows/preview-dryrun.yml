@@ -22,7 +22,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: preview-dryrun
+  group: preview-${{ github.run_id }}
   cancel-in-progress: false
 jobs:
   preview:
