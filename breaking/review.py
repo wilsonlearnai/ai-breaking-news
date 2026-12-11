@@ -1,0 +1,151 @@
+"""👀 Reviewer: looks at the rendered slides like a reader would, after the Designer.
+1. Code checks first (free, same answer every run): empty areas on each slide JPG, raw English sentences,
+   text repeated across slides or slide-1 body repeating the headline.
+2. One Claude call (subscription CLI, Read tool on one contact sheet of all slides + the slide JSON)
+   judges what code can't: cut/overflowing words, wrong or irrelevant face, magazine covers or logos used as photos,
+   weak hook, slide without a clear purpose, story that doesn't build to a payoff.
+Writes <post>/review.json {"pass", "issues": [{"slide", "kind", "severity", "detail", "fix"}], "by"}.
+Code decides pass/fail: any "major" issue fails. Exit 0 = pass, 2 = fail, 1 = reviewer itself broke (caller fails open).
+usage: python breaking/review.py <post_dir>"""
+import json, os, re, sys, shutil, subprocess, tempfile, time, pathlib
+from PIL import Image
+
+MODEL = os.environ.get("REVIEW_MODEL", "claude-sonnet-5-5")
+BLANK_MAJOR = 0.37      # longest run of empty rows, as a share of slide height (calibrated: good slides 0.04-0.24, Wilson's "empty top" slide 0.39)
+ENGLISH_RUN = 6         # this many Latin words in a row = an untranslated English sentence
+
+def blank_frac(p):
+    im = Image.open(p).convert("L").resize((108, 135)); px = im.load(); w, h = im.size
+    best = cur = 0
+    for y in range(h):
+        row = [px[x, y] for x in range(w)]; m = sum(row) / w
+        if (sum((v - m) ** 2 for v in row) / w) ** .5 < 4: cur += 1; best = max(best, cur)
+        else: cur = 0
+    return best / h
+
+def slide_lines(s):
+    out = [s.get("headline", ""), s.get("attr", ""), s.get("teaser", "")] + list(s.get("body", []))
+    out += [r["k"] + " " + r["v"] for r in s.get("rows", [])]
+    out += [i for c in s.get("cols", []) for i in c["items"]]
+    out += [e["event"] for e in s.get("events", [])]
+    return [l for l in out if l.strip()]
+
+def norm(t): return re.sub(r"[\s\[\]「」“”\"'，。、：:！!？?—\-·]", "", t).lower()
+
+def code_checks(d, jpgs):
+    issues = []
+    for i, p in enumerate(jpgs, 1):
+        f = blank_frac(p)
+        if f >= BLANK_MAJOR:
+            issues.append({"slide": i, "kind": "blank_area", "severity": "major",
+                           "detail": f"{round(f * 100)}% of the slide height is one empty band",
+                           "fix": "add a photo, card or more facts to fill it, or merge this slide with the next"})
+    seen = {}
+    for i, s in enumerate(d["slides"], 1):
+        for l in slide_lines(s):
+            plain = re.sub(r"\[\[|\]\]", "", l)
+            if len(re.findall(r"[A-Za-z][A-Za-z'’\-]*(?:\s+|$)", plain)) >= ENGLISH_RUN and \
+               re.search(r"(?:[A-Za-z][A-Za-z'’\-]*[\s,]+){%d}" % (ENGLISH_RUN - 1), plain):
+                issues.append({"slide": i, "kind": "raw_english", "severity": "major",
+                               "detail": f"English sentence: {plain[:80]}", "fix": "translate it faithfully into Chinese"})
+            k = norm(l)
+            if len(k) >= 6 and k in seen and seen[k] != i:
+                issues.append({"slide": i, "kind": "repeated_text", "severity": "major",
+                               "detail": f"same line as slide {seen[k]}: {plain[:60]}", "fix": "replace it with a new fact"})
+            seen.setdefault(k, i)
+    s1 = d["slides"][0] if d["slides"] else {}
+    h = norm(s1.get("headline", ""))
+    for b in s1.get("body", []):
+        nb = norm(b)
+        if nb and h and sum(1 for ch in nb if ch in h) / len(nb) > 0.6:
+            issues.append({"slide": 1, "kind": "repeated_text", "severity": "major",
+                           "detail": f"body repeats the headline: {b[:60]}", "fix": "one new fact, or leave the body empty"})
+    return issues
+
+def contact_sheet(jpgs, dest):
+    w, h = 540, 675; cols = min(4, len(jpgs)); rows = -(-len(jpgs) // cols)
+    g = Image.new("RGB", (w * cols, h * rows), "white")
+    for n, p in enumerate(jpgs):
+        g.paste(Image.open(p).convert("RGB").resize((w, h)), ((n % cols) * w, (n // cols) * h))
+    g.save(dest, quality=88)
+
+SCHEMA = {"type": "object", "additionalProperties": False, "required": ["issues", "summary"], "properties": {
+    "summary": {"type": "string"},
+    "issues": {"type": "array", "items": {"type": "object", "additionalProperties": False,
+        "required": ["slide", "kind", "severity", "detail", "fix"], "properties": {
+            "slide": {"type": "integer"},
+            "kind": {"type": "string", "enum": ["blank_area", "text_cut", "raw_english", "repeated_text", "wrong_face",
+                     "bad_photo", "weak_hook", "no_purpose", "no_payoff", "other"]},
+            "severity": {"type": "string", "enum": ["major", "minor"]},
+            "detail": {"type": "string"}, "fix": {"type": "string"}}}}}}
+
+PROMPT = """You review a breaking AI-news Instagram carousel (Malaysian Mandarin) before it goes out.
+Read the image file sheet.jpg in this folder: all slides in order, left to right then top to bottom (slide 1 is top-left).
+The slide JSON the slides were rendered from is below. Report only real problems a reader would notice:
+- text_cut: a word or line cut off, overflowing its box, or overlapping other text
+- blank_area: a large empty part of a slide that looks unfinished
+- raw_english: an English sentence that should have been translated (names, product terms and short labels are fine)
+- repeated_text: the same fact or line said twice
+- wrong_face: a face that is not the person named on that slide, or a face that has nothing to do with the slide
+- bad_photo: a magazine cover, logo, screenshot of text, or a photo unrelated to the story used as the picture
+- weak_hook: slide 1 does not make a reader want to swipe (no clear who + striking fact)
+- no_purpose: a slide that adds nothing new
+- no_payoff: the carousel does not build to a clear last slide
+Do NOT judge facts, opinions or wording style (another agent checks facts), and do not ask for analysis or opinion.
+severity "major" = must be fixed before posting; "minor" = small polish. Each fix is one short instruction to the writer/designer.
+An empty issues list means the carousel is good.
+
+Automatic measurements already found (confirm or ignore, don't repeat them as new issues): {auto}
+
+SLIDE JSON:
+{slides}"""
+
+def ask(post, d, auto):
+    exe = shutil.which("claude") or shutil.which("claude.cmd") or shutil.which("claude.exe")
+    if not exe: raise RuntimeError("no claude CLI")
+    slim = [{k: v for k, v in s.items() if v not in ("", [], None) and k not in ("size",)} for s in d["slides"]]
+    prompt = PROMPT.replace("{auto}", json.dumps(auto, ensure_ascii=False) if auto else "none") \
+                   .replace("{slides}", json.dumps(slim, ensure_ascii=False, indent=0))
+    why = ""
+    for attempt in range(2):
+        if attempt: time.sleep(20)
+        with tempfile.TemporaryDirectory() as tmp:
+            shutil.copy(post / "sheet.jpg", pathlib.Path(tmp) / "sheet.jpg")
+            try:
+                r = subprocess.run([exe, "-p", "--output-format", "json", "--model", MODEL, "--max-turns", "4",
+                                    "--tools", "Read", "--allowedTools", "Read",
+                                    "--json-schema", json.dumps(SCHEMA)],
+                                   input=prompt, capture_output=True, text=True, encoding="utf-8", cwd=tmp, timeout=300)
+            except subprocess.TimeoutExpired:
+                why = "timed out"; continue
+        if not r.returncode:
+            o = json.loads(r.stdout); data = o.get("structured_output")
+            if isinstance(data, dict): return data
+            why = str(o.get("result"))[:200]
+        else:
+            why = (r.stderr or r.stdout)[-200:]
+    raise RuntimeError(f"review CLI failed: {why}")
+
+def main():
+    post = pathlib.Path(sys.argv[1])
+    d = json.loads((post / "draft.json").read_text("utf-8"))
+    jpgs = sorted(post.glob("slide*.jpg"), key=lambda p: int(re.sub(r"\D", "", p.stem) or 0))
+    if not jpgs: print("no slides to review"); sys.exit(1)
+    auto = code_checks(d, jpgs)
+    contact_sheet(jpgs, post / "sheet.jpg")
+    by = "code+" + MODEL
+    try:
+        ai = ask(post, d, auto) if "--code-only" not in sys.argv else {"issues": [], "summary": "code checks only"}
+    except Exception as e:
+        ai = {"issues": [], "summary": f"AI review unavailable ({e}); code checks only"}; by = "code"
+    keys = {(i["slide"], i["kind"]) for i in auto}
+    issues = auto + [i for i in ai["issues"] if (i["slide"], i["kind"]) not in keys]
+    ok = not any(i["severity"] == "major" for i in issues)
+    (post / "review.json").write_text(json.dumps({"pass": ok, "summary": ai.get("summary", ""), "issues": issues, "by": by},
+                                                 ensure_ascii=False, indent=1), "utf-8")
+    major = [i for i in issues if i["severity"] == "major"]
+    print(json.dumps({"pass": ok, "major": len(major), "minor": len(issues) - len(major),
+                      "why": "; ".join(f"slide {i['slide']} {i['kind']}: {i['detail']}" for i in major)[:300]}, ensure_ascii=False))
+    sys.exit(0 if ok else 2)
+
+if __name__ == "__main__": main()

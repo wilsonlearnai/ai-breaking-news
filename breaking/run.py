@@ -1,7 +1,7 @@
 """One watcher tick: watch -> (if big new story) write -> verify -> assemble.
 Writes the result for the workflow to $GITHUB_OUTPUT: post_dir, status (none|ready|held|skipped|error).
 Rate limits are code: MAX_PER_DAY posts per Malaysia day, MIN_GAP_MIN minutes apart.
-usage: python breaking/run.py [scout|writer|checker|designer|finish] [--force-top]
+usage: python breaking/run.py [scout|writer|checker|designer|reviewer|finish] [--force-top]
        (no stage = all in a row; --force-top: ignore seen/limits, for testing)
 """
 import shutil, json, os, re, sys, time, pathlib, subprocess, datetime as dt
@@ -169,6 +169,35 @@ def designer():
     agents.record("designer", "ok", f"Rendered {n} slides", time.time() - t0, c["pid"])
     return ctx(status="ready" if c.get("verified") else "held")
 
+def reviewer():
+    """👀 Reviewer: looks at the rendered slides (code checks + one Claude call). On fail: the Writer rewrites once
+    from the same sources with the reviewer's notes, then Checker, Designer and Reviewer run again. Still failing -> held."""
+    import agents
+    c = ctx(); out = ROOT / "posts" / c["pid"]
+    if not list(out.glob("slide*.jpg")): return c
+    for attempt in (1, 2):
+        t0 = time.time()
+        r = py(ROOT / "breaking/review.py", out); print(r.stdout, r.stderr, file=sys.stderr)
+        res = json.loads(r.stdout.strip().splitlines()[-1]) if r.returncode in (0, 2) and r.stdout.strip() else None
+        if res is None:  # the reviewer itself broke: don't block the story on it
+            agents.record("reviewer", "error", "Review failed: " + last_line(r, "no output"), time.time() - t0, c["pid"]); return c
+        if res["pass"]:
+            agents.record("reviewer", "ok", ("Looks good" if attempt == 1 else "Fixed after 1 rewrite")
+                          + (f" ({res['minor']} small notes)" if res["minor"] else ""), time.time() - t0, c["pid"])
+            return c
+        if attempt == 2: break
+        agents.record("reviewer", "held", f"Sent back to Writer: {res['why'][:120]}", time.time() - t0, c["pid"])
+        ensure_cli()
+        w = py(ROOT / "breaking/write.py", out / "cluster.json", out, "--review", out / "review.json"); print(w.stdout, w.stderr, file=sys.stderr)
+        if w.returncode: break
+        agents.record("writer", "ok", "Rewrote after review", None, c["pid"])
+        for j in out.glob("slide*.jpg"): j.unlink()
+        checker(); c = designer()
+        if c.get("status") == "error": return c
+    why = "Reviewer: " + res["why"]
+    agents.record("reviewer", "held", "Held: " + res["why"][:140], time.time() - t0, c["pid"])
+    return ctx(status="held", why=(c.get("why", "") + " | " if c.get("status") == "held" and c.get("why") else "") + why)
+
 def finish():
     """Log the result and hand the outputs to the later workflow steps (notify, IG, activity log)."""
     c = ctx()
@@ -191,10 +220,11 @@ def main():
     elif stage == "writer": writer()
     elif stage == "checker": checker()
     elif stage == "designer": designer()
+    elif stage == "reviewer": reviewer()
     elif stage == "finish": finish()
     else:
         if scout(force).get("found") and writer().get("stage_ok"):
-            checker(); designer()
+            checker(); designer(); reviewer()
         finish()
 
 if __name__ == "__main__": main()

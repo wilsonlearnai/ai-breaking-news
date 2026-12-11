@@ -70,6 +70,8 @@ body{{font-family:{SERIF};color:#fff;position:relative;-webkit-font-smoothing:an
 .h{{font-weight:900;line-height:1.32;letter-spacing:1px;margin-top:26px}}
 .h .l,.b .l{{white-space:nowrap;display:block}}
 .g{{color:{GOLD}}}
+.nophoto .stack{{top:200px;bottom:150px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}}
+.nophoto .stack>*{{align-self:stretch}} .nophoto .stack>.kick{{align-self:flex-start}}
 .tz{{font-size:44px;font-weight:800;color:#59a8ff;margin-top:26px;line-height:1.4}}
 .b{{font-size:38px;line-height:1.62;color:#d6d6d6;margin-top:28px;font-weight:500}}
 .attr{{font-size:30px;color:{GOLD};margin-top:22px;font-weight:600}}
@@ -98,8 +100,10 @@ for (const el of document.querySelectorAll('.fit')) {
   const over = () => [...el.querySelectorAll('.l')].concat([el]).some(x => x.scrollWidth > el.clientWidth + 1);
   while (over() && fs > min) { fs -= 2; el.style.fontSize = fs + 'px'; }
   if (over()) {  // still too wide at the minimum size: let lines wrap, balanced, instead of being cut off
-    for (const l of el.querySelectorAll('.l')) { l.style.whiteSpace = 'normal'; l.style.textWrap = 'balance'; }
-    el.style.whiteSpace = 'normal';
+    const ls = [...el.querySelectorAll('.l')];
+    for (const l of ls) { l.style.whiteSpace = 'normal'; l.style.textWrap = 'balance'; l.style.wordBreak = 'keep-all'; }
+    el.style.whiteSpace = 'normal';  // keep-all: CJK wraps only at punctuation/spaces, so words like 智能 stay whole
+    if (over()) for (const l of ls) l.style.wordBreak = 'normal';  // a phrase longer than the line: allow any break
   }
 }
 const st = document.querySelector('.stack'), lim = +(document.body.dataset.top || 0);
@@ -129,11 +133,26 @@ def tidy(s):
     s = re.sub(r"\s*([，。、；：！？])\s*", r"\1", s)
     return s.strip()
 
-def rich(s):
+def emw(t):
+    """Rough width in em: CJK 1, Latin 0.55, markup ignored."""
+    t = t.replace("[[", "").replace("]]", "")
+    return sum(1.0 if ord(c) > 0x2E80 else 0.55 for c in t)
+
+def rich(s, split=False):
     """[[x]] -> gold; each \\n line becomes its own no-wrap line; a line opening with a full-width
     bracket is pulled left half an em so the text edge stays straight."""
     out = []
-    for line in tidy(s).split("\n"):
+    lines = []
+    for line in tidy(s).split("\n"):  # long lines: break after CJK punctuation, never inside a word
+        while split and emw(line) > 15 and re.search(r"[，、；：。]", line[:-1]):
+            cuts = [m.end() for m in re.finditer(r"[，、；：。]", line[:-1])]
+            c = min(cuts, key=lambda k: abs(emw(line[:k]) - emw(line) / 2))
+            lines.append(line[:c]); line = line[c:]
+        lines.append(line)
+    for k in range(len(lines) - 1):  # keep [[gold]] spans balanced when a cut falls inside one
+        if lines[k].count("[[") > lines[k].count("]]"):
+            lines[k] += "]]"; lines[k + 1] = "[[" + lines[k + 1]
+    for line in lines:
         t = esc(line).replace("[[", '<span class="g">').replace("]]", "</span>")
         hang = ' style="margin-left:-.5em"' if re.match(r"[「“『（]", line) else ""
         out.append(f'<span class="l"{hang}>{t}</span>')
@@ -162,14 +181,14 @@ def frame(inner, i, n, meta, s, top_limit=0, bg=None):
         top = (f'<div class="tag">{esc(meta["date"])}</div><div class="kickr">{esc(meta["kicker"])}</div>' if i == 1
                else f'<div class="pg">{i}/{n}</div>')
         return f"""<!doctype html><html><head><meta charset="utf-8"><style>{font_faces()}{CSS}{BRAND_CSS}</style></head>
-<body data-top="{top_limit}">{bg or '<div class="glow"></div>'}
+<body data-top="{top_limit}" class="{'' if 'class="ph"' in (bg or '') else 'nophoto'}">{bg or '<div class="glow"></div>'}
 <div class="topscrim"></div>{top}
 {inner}
 <div class="cred"><span>{src}</span><span>{cred}</span></div>
 <div class="bar0"></div><div class="bar" style="width:{int(W*i/n)}px"></div>
 {FIT_JS}</body></html>"""
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>{font_faces()}{CSS}</style></head>
-<body data-top="{top_limit}">{bg or '<div class="glow"></div>'}
+<body data-top="{top_limit}" class="{'' if 'class="ph"' in (bg or '') else 'nophoto'}">{bg or '<div class="glow"></div>'}
 <div class="topscrim"></div>
 <div class="brand"><div class="k">{esc(meta['kicker'])}</div><div class="d">{esc(meta['date'].title())}</div></div>
 {inner}
@@ -179,7 +198,7 @@ def frame(inner, i, n, meta, s, top_limit=0, bg=None):
 
 def head_block(s, size, extra=""):
     kick = f'<div class="kick">{esc(s["kicker"])}</div>' if s.get("kicker") else ""
-    hd = f'<div class="h fit" data-min="56" style="font-size:{size}px">{rich(s["headline"])}</div>' if s.get("headline") else ""
+    hd = f'<div class="h fit" data-min="56" style="font-size:{size}px">{rich(s["headline"], True)}</div>' if s.get("headline") else ""
     attr = f'<div class="attr">{esc(tidy(s["attr"]))}</div>' if s.get("attr") else ""
     body = "".join(f'<span class="l">{rich(b)}</span>' for b in s.get("body", []))
     body = f'<div class="b fit" data-min="28">{body}</div>' if body else ""
@@ -204,7 +223,7 @@ def quote(s, i, n, meta):
     bg = '<div class="glow"></div><div class="lines"></div>'
     if s.get("photo"): bg = '<div class="glow"></div>' + photo_bg(s, 640, 200)
     kick = f'<div style="text-align:center"><div class="kick" style="border:none;padding:0;color:{GOLD}">{esc(s.get("kicker",""))}</div></div>' if s.get("kicker") else ""
-    hd = f'<div class="h fit" data-min="54" style="font-size:{s.get("size", 86)}px;text-align:center">{rich(s["headline"])}</div>'
+    hd = f'<div class="h fit" data-min="54" style="font-size:{s.get("size", 86)}px;text-align:center">{rich(s["headline"], True)}</div>'
     div = '<div class="div"><i></i><b></b><i></i></div>'
     attr = f'<div class="attr" style="text-align:center;margin-top:0">{esc(tidy(s["attr"]))}</div>' if s.get("attr") else ""
     body = "".join(f'<span class="l">{rich(b)}</span>' for b in s.get("body", []))

@@ -25,8 +25,8 @@ def numbers(s):
     out = []
     for m in re.finditer(r"\d[\d,]*(?:\.\d+)?", s):
         n = m.group().replace(",", "")
-        if s[m.end():m.end()+1] == "月" and n.isdigit() and 1 <= int(n) <= 12:
-            out.append(f"M{int(n)}")  # "11月" = November: checked as a month name, not a digit
+        if s[m.end():m.end()+2].lstrip()[:1] == "月" and n.isdigit() and 1 <= int(n) <= 12:
+            out.append(f"M{int(n)}")  # "11月" / "11 月" = November: checked as a month name, not a digit
             continue
         if len(n) == 1 and n in "123456789" and not re.match(r"[%BMK亿万]", s[m.end():m.end()+1] or " "):
             continue  # single digits like "1 个" are too noisy to check reliably

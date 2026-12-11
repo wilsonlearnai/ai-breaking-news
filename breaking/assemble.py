@@ -20,6 +20,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 UA = {"User-Agent": "ai-breaking-news/1.0 (news carousel renderer)"}
 KICK = {"MY": "AI 快讯 · 马来西亚", "GL": "AI 快讯 · 全球"}
 HANDLE = os.environ.get("IG_HANDLE", "@news_beyondai")
+COVER = re.compile(r"\b(cover|magazine|front[ -]page)\b|封面|杂志", re.I)
 REUSE_CROPS = [[150, 50, 35], [170, 30, 40], [170, 70, 40]]
 
 def fetch(url):
@@ -38,6 +39,8 @@ def ahash(im):
 def article_photos(out):
     got, hashes = [], []
     for o in json.loads((out / "og_images.json").read_text()):
+        if COVER.search(o["url"] + " " + o.get("alt", "") + " " + o.get("caption", "")):
+            continue  # magazine covers / front pages: their mastheads clash with our text
         try:
             im = fetch(o["url"])
             if im.width < 800 or flat_card(im): continue
@@ -95,7 +98,7 @@ def main():
         sl.update(layout=lay, source=credit_src(s.get("source")))
         if s.get("body"): sl["body"] = s["body"][:3]
         ph = face_photo(s["face"], out, src_txt) if s.get("face") else None
-        if not ph and lay != "quote" and lay != "text":
+        if not ph and lay != "quote":  # text slides get a photo too when one is left: an all-text slide looks empty
             if nxt < len(pool): ph = pool[nxt]; nxt += 1
             elif pool:  # reuse with a different crop rather than a generic graphic
                 ph = pool[i % len(pool)]

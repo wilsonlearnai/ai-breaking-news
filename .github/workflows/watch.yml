@@ -77,6 +77,12 @@ jobs:
       - name: 🎨 Designer (render slides)
         if: steps.writer.outputs.ok == 'true'
         run: python breaking/run.py designer
+      - name: 👀 Reviewer (looks at the slides; 1 rewrite if needed)
+        if: steps.writer.outputs.ok == 'true'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: python breaking/run.py reviewer
       - name: Finish (log result)
         id: run
         if: always() && steps.scout.outcome == 'success'

@@ -1,0 +1,74 @@
+"""Dry run of the whole storytelling chain on chosen stories, nothing posted or committed:
+feeds -> pick stories by pattern -> ✍️ Writer -> ✅ Checker -> 🎨 Designer -> 👀 Reviewer (1 rewrite) -> summary.
+usage: python breaking/dryrun.py <out_dir> [--hours 72] [--top N] "regex1" "regex2" ...
+Each regex picks the best-scored story whose headline or source titles match it (case-insensitive).
+--top N also adds the N best multi-outlet stories not picked yet. Writes <out_dir>/<slug>/ and <out_dir>/summary.json."""
+import json, re, sys, subprocess, pathlib, datetime as dt
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "breaking"))
+import watch
+
+def py(*a):
+    r = subprocess.run([sys.executable, *map(str, a)], capture_output=True, text=True, encoding="utf-8")
+    return r
+
+def last(r): return json.loads(r.stdout.strip().splitlines()[-1]) if r.stdout.strip() else {}
+
+def one(cl, out):
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "cluster.json").write_text(json.dumps(cl, ensure_ascii=False, indent=1), "utf-8")
+    res = {"headline": cl["headline"], "outlets": [s["outlet"] for s in cl["sources"]], "dir": out.name}
+    w = py(ROOT / "breaking/write.py", out / "cluster.json", out)
+    if w.returncode: return {**res, "result": "writer error", "why": (w.stderr or w.stdout).strip()[-300:]}
+    wr = last(w)
+    if wr.get("verdict") == "skip": return {**res, "result": "skipped", "why": wr.get("skip_reason")}
+    rewrites = 0
+    while True:
+        v = py(ROOT / "breaking/verify.py", out, out / "cluster.json")
+        for j in out.glob("slide*.jpg"): j.unlink()
+        a = py(ROOT / "breaking/assemble.py", out)
+        if a.returncode: return {**res, "result": "render error", "why": (a.stderr or a.stdout).strip()[-300:]}
+        r = py(ROOT / "breaking/review.py", out)
+        rv = last(r) if r.returncode in (0, 2) else {"pass": None, "why": (r.stderr or "")[-200:]}
+        if rv.get("pass") is not False or rewrites: break
+        w = py(ROOT / "breaking/write.py", out / "cluster.json", out, "--review", out / "review.json")
+        if w.returncode: break
+        wr = last(w); rewrites += 1
+    d = json.loads((out / "draft.json").read_text("utf-8"))
+    return {**res, "result": "ready" if v.returncode == 0 and rv.get("pass") is not False else "held",
+            "checker": "OK" if v.returncode == 0 else v.stdout.strip()[:300],
+            "review": rv, "rewrites": rewrites, "slides": len(d["slides"]), "arc": d.get("arc", ""),
+            "arc_reason": d.get("arc_reason", ""), "slide_plan_reason": d.get("slide_plan_reason", ""),
+            "purposes": [s.get("purpose", "") for s in d["slides"]]}
+
+def main():
+    a = sys.argv[1:]
+    outdir = pathlib.Path(a.pop(0))
+    hours = float(a[a.index("--hours") + 1]) if "--hours" in a else 72
+    top = int(a[a.index("--top") + 1]) if "--top" in a else 0
+    pats = [x for i, x in enumerate(a) if not x.startswith("--") and (i == 0 or a[i - 1] not in ("--hours", "--top"))]
+    now = dt.datetime.now(dt.timezone.utc)
+    items = [i for i in watch.fetch_all() if (now - dt.datetime.fromisoformat(i["date"])).total_seconds() < hours * 3600]
+    cl = [watch.score(c, now) for c in watch.cluster(items)]
+    cl = [c for c in cl if c["tech"] >= 3 and any(s["readable"] for s in c["sources"])]
+    cl.sort(key=lambda c: -c["score"])
+    picked = []
+    for p in pats:
+        m = next((c for c in cl if c not in picked and re.search(p, c["headline"] + " " + " ".join(s["title"] for s in c["sources"]), re.I)), None)
+        print(f"{p!r}: {m['headline'][:90] if m else 'NOT FOUND'}", file=sys.stderr)
+        if m: picked.append(m)
+    picked += [c for c in cl if c not in picked and c["outlets"] >= 2][:top]
+    summary = []
+    for c in picked:
+        slug = re.sub(r"[^a-z0-9]+", "-", c["headline"].lower())[:40].strip("-")
+        print("writing:", c["headline"][:90], file=sys.stderr)
+        try:
+            summary.append(one(c, outdir / slug))
+        except Exception as e:
+            summary.append({"headline": c["headline"], "dir": slug, "result": "error", "why": str(e)[:300]})
+        print(json.dumps(summary[-1], ensure_ascii=False)[:600], file=sys.stderr)
+        (outdir / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1), "utf-8")
+    print(json.dumps([{k: s.get(k) for k in ("dir", "result", "slides", "arc", "rewrites")} for s in summary], ensure_ascii=False))
+
+if __name__ == "__main__": main()

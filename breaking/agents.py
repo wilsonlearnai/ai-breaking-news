@@ -1,5 +1,5 @@
 """Pipeline 'agents' status board, code only (no AI). Each stage records what it just did:
-  scout (watch + AI judge) · writer · checker · designer · publisher
+  scout (watch + AI judge) · writer · checker · designer · reviewer · publisher
 state/agents.json (public, read by the dashboard):
   {"generated_myt", "run_url", "agents": {name: {"status", "last_myt", "secs", "action", "story_id"}},
    "history": [{"at", "agent", "status", "action", "secs", "story_id"}]  (last 60)}
@@ -12,8 +12,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 F = ROOT / "state" / "agents.json"
 RUN = ROOT / ".activity" / "run_agents.json"
 MYT = dt.timezone(dt.timedelta(hours=8))
-NAMES = ["scout", "writer", "checker", "designer", "publisher"]
-ICON = {"scout": "🔎 Scout", "writer": "✍️ Writer", "checker": "✅ Checker", "designer": "🎨 Designer", "publisher": "📣 Publisher"}
+NAMES = ["scout", "writer", "checker", "designer", "reviewer", "publisher"]
+ICON = {"scout": "🔎 Scout", "writer": "✍️ Writer", "checker": "✅ Checker", "designer": "🎨 Designer", "reviewer": "👀 Reviewer", "publisher": "📣 Publisher"}
 
 def _strip(d):
     """The board without timestamps/durations/run link, to decide whether anything really changed."""

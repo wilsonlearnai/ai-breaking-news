@@ -15,6 +15,8 @@ MAX_ARTICLE_CHARS = 7000
 
 BAD_IMG = re.compile(r"\.(svg|gif)(\?|$)|logo|icon|avatar|sprite|badge|placeholder|data:", re.I)
 
+IMG_META = {}  # image URL (no query) -> alt text + figcaption, used by assemble.py to skip magazine covers
+
 def images(page):
     """Photos in the article itself (largest srcset entry per <figure>/<picture>), then og:image.
     og:image goes last when it is a pre-cropped social card with a logo overlay (e.g. the Guardian's); such a card is used only if nothing else."""
@@ -38,6 +40,10 @@ def images(page):
         if best.startswith("//"): best = "https:" + best
         if best.startswith("http") and not BAD_IMG.search(best):
             found.append(best)
+            alt = re.search(r'<img[^>]+alt=["\']([^"\']*)', fig)
+            cap = re.search(r"(?is)<figcaption\b[^>]*>(.*?)</figcaption>", fig)
+            IMG_META[best.split("?")[0]] = {"alt": html.unescape(alt.group(1)) if alt else "",
+                                            "caption": " ".join(html.unescape(re.sub("<[^>]+>", " ", cap.group(1))).split())[:200] if cap else ""}
     ogu = html.unescape(og.group(1)) if og else ""
     card = ogu and re.search(r"overlay|fit=crop|social|share", ogu, re.I)
     out = ([] if card or not ogu else [ogu]) + found + ([ogu] if card and not found else [])  # logo card only as last resort
@@ -92,6 +98,7 @@ FORMAT
 - GOAL of every post: hook the reader on slide 1 and make them swipe to the last slide. The nature of the content decides the slide count, the arc and the copy.
 - SLIDE COUNT is your editorial call, story by story, between 3 and 7 slides (Wilson's rule of thumb: not less than 3, not more than 7). Every slide must have its own purpose (hook, key number, how it happened, who said what, the other side, what's still unknown, what happens next, Malaysia angle if sourced ...); a big purpose may span several slides, grouped however the story needs. Never pad to fill space and never cram two purposes into one slide. Write each slide's purpose in "purpose" (2-6 words, English or Chinese) and explain the count in one short sentence in slide_plan_reason.
 - kicker: 2-8 character label above the headline saying what this slide is (发生什么事, 关键数字, 检方指控, 他怎么说, 回应, 下一步 ...).
+- Slide 1 body must not repeat the headline: one new fact, or leave it empty.
 - headline: slide 1 is declarative (never a question, no subtitle), 2 short lines separated by \\n, about 6-9 Chinese characters per line (an English word counts as about half its letters). Later slides: short headline with \\n line breaks. Mark the 1-2 key words with [[ ]] for yellow highlight.
 - layout per slide, chosen for the content:
   "photo" (default; a news photo goes behind the text), "quote" (a named person's exact words: headline is the quote in 「」, attr is "— <name>，<role>"),
@@ -145,6 +152,9 @@ def main():
     cluster = json.loads(pathlib.Path(sys.argv[1]).read_text("utf-8"))
     out = pathlib.Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
     arts, ogs = [], []
+    review = sys.argv[sys.argv.index("--review") + 1] if "--review" in sys.argv else ""
+    if review:  # 👀 Reviewer sent it back: same sources, previous draft + the problems to fix
+        return rewrite(out, json.loads(pathlib.Path(review).read_text("utf-8")))
     MIN_REL = 0.4  # only articles that clearly match the story's main headline give facts and photos
     for s in sorted(cluster["sources"], key=lambda s: (not s["readable"], -s.get("rel", 1))):
         if s.get("rel", 1) < MIN_REL and s["outlet"] not in ("Reuters", "Bloomberg", "NYT"):
@@ -154,7 +164,7 @@ def main():
                 txt, imgs = read(s["url"])
                 if len(txt) > 400:
                     arts.append({"outlet": s["outlet"], "url": s["url"], "title": s["title"], "text": txt})
-                    ogs += [{"outlet": s["outlet"], "url": u} for u in imgs if u.split("?")[0] not in {o["url"].split("?")[0] for o in ogs}]
+                    ogs += [{"outlet": s["outlet"], "url": u, **IMG_META.get(u.split("?")[0], {})} for u in imgs if u.split("?")[0] not in {o["url"].split("?")[0] for o in ogs}]
                     continue
             except Exception as e:
                 print("read failed", s["outlet"], e, file=sys.stderr)
@@ -162,13 +172,34 @@ def main():
         arts.append({"outlet": s["outlet"], "url": s["url"], "title": s["title"], "text": "(headline only) " + s["summary"]})
     if not any(not a["text"].startswith("(headline only)") for a in arts):
         raise SystemExit("no readable article text")
-    src = "\n\n".join(f"=== SOURCE {n}: {a['outlet']} ===\nURL: {a['url']}\nTITLE: {a['title']}\n{a['text']}" for n, a in enumerate(arts, 1))
+    src = src_text(arts)
     today = dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).strftime("%d %b %Y").upper()
     prompt = f"Today in Malaysia: {today}.\n\nSOURCE ARTICLES:\n\n{src}\n\nWrite the carousel JSON."
     data, usage = (ask_api if os.environ.get("ANTHROPIC_API_KEY") else ask_subscription)(prompt)
     (out / "sources.json").write_text(json.dumps(arts, ensure_ascii=False, indent=1), "utf-8")
-    (out / "draft.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), "utf-8")
     (out / "og_images.json").write_text(json.dumps(ogs, indent=1), "utf-8")
+    save(out, data, usage)
+
+def src_text(arts):
+    return "\n\n".join(f"=== SOURCE {n}: {a['outlet']} ===\nURL: {a['url']}\nTITLE: {a['title']}\n{a['text']}" for n, a in enumerate(arts, 1))
+
+def rewrite(out, rv):
+    """One rewrite after the Reviewer failed the slides: same saved sources, so no new facts can sneak in."""
+    arts = json.loads((out / "sources.json").read_text("utf-8"))
+    prev = json.loads((out / "draft.json").read_text("utf-8"))
+    (out / "draft_v1.json").write_text(json.dumps(prev, ensure_ascii=False, indent=1), "utf-8")
+    probs = "\n".join(f"- slide {i['slide']} [{i['kind']}] {i['detail']} -> {i['fix']}" for i in rv["issues"])
+    today = dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).strftime("%d %b %Y").upper()
+    prompt = (f"Today in Malaysia: {today}.\n\nSOURCE ARTICLES:\n\n{src_text(arts)}\n\n"
+              f"YOUR PREVIOUS DRAFT:\n{json.dumps(prev, ensure_ascii=False)}\n\n"
+              f"A REVIEWER LOOKED AT THE RENDERED SLIDES AND FOUND THESE PROBLEMS. Fix every one; keep what works; "
+              f"you may change the slide count, order or layouts if that fixes them. Facts still only from the sources.\n{probs}\n\n"
+              "Write the corrected carousel JSON.")
+    data, usage = (ask_api if os.environ.get("ANTHROPIC_API_KEY") else ask_subscription)(prompt)
+    save(out, data, usage)
+
+def save(out, data, usage):
+    (out / "draft.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), "utf-8")
     print(json.dumps({"verdict": data["verdict"], "skip_reason": data["skip_reason"], "slides": len(data["slides"]), "slide_plan_reason": data.get("slide_plan_reason", ""), "arc": data.get("arc", ""), "arc_reason": data.get("arc_reason", ""),
                       **usage}, ensure_ascii=False))
 
