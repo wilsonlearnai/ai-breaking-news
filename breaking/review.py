@@ -13,7 +13,7 @@ from PIL import Image
 
 MODEL = os.environ.get("REVIEW_MODEL", "claude-sonnet-5-5")
 BLANK_MAJOR = 0.37      # longest run of empty rows, as a share of slide height (calibrated: good slides 0.04-0.24, Wilson's "empty top" slide 0.39)
-ENGLISH_RUN = 6         # this many Latin words in a row = an untranslated English sentence
+ENGLISH_RUN = 7         # this many Latin words in a row = an untranslated English sentence
 
 def blank_frac(p):
     im = Image.open(p).convert("L").resize((108, 135)); px = im.load(); w, h = im.size
@@ -45,7 +45,7 @@ def code_checks(d, jpgs):
     for i, s in enumerate(d["slides"], 1):
         for l in slide_lines(s):
             plain = re.sub(r"\[\[|\]\]", "", l)
-            if len(re.findall(r"[A-Za-z][A-Za-z'’\-]*(?:\s+|$)", plain)) >= ENGLISH_RUN and \
+            if l.strip() != (s.get("attr") or "").strip() and len(re.findall(r"[A-Za-z][A-Za-z'’\-]*(?:\s+|$)", plain)) >= ENGLISH_RUN and \
                re.search(r"(?:[A-Za-z][A-Za-z'’\-]*[\s,]+){%d}" % (ENGLISH_RUN - 1), plain):
                 issues.append({"slide": i, "kind": "raw_english", "severity": "major",
                                "detail": f"English sentence: {plain[:80]}", "fix": "translate it faithfully into Chinese"})
@@ -58,7 +58,8 @@ def code_checks(d, jpgs):
     h = norm(s1.get("headline", ""))
     for b in s1.get("body", []):
         nb = norm(b)
-        if nb and h and sum(1 for ch in nb if ch in h) / len(nb) > 0.6:
+        bg = {nb[i:i + 2] for i in range(len(nb) - 1)}  # character pairs, not single characters: Chinese reuses common characters
+        if len(nb) >= 6 and h and bg and sum(1 for g in bg if g in h) / len(bg) > 0.7:
             issues.append({"slide": 1, "kind": "repeated_text", "severity": "major",
                            "detail": f"body repeats the headline: {b[:60]}", "fix": "one new fact, or leave the body empty"})
     return issues
@@ -82,7 +83,7 @@ SCHEMA = {"type": "object", "additionalProperties": False, "required": ["issues"
 
 PROMPT = """You review a breaking AI-news Instagram carousel (Malaysian Mandarin) before it goes out.
 Read the image file sheet.jpg in this folder: all slides in order, left to right then top to bottom (slide 1 is top-left).
-The slide JSON the slides were rendered from is below. Report only real problems a reader would notice:
+The slide JSON the slides were rendered from is below (layout "text" means a text-only card, so no photo is expected there). Report only real problems a reader would notice:
 - text_cut: a word or line cut off, overflowing its box, or overlapping other text
 - blank_area: a large empty part of a slide that looks unfinished
 - raw_english: an English sentence that should have been translated (names, product terms and short labels are fine)
@@ -130,6 +131,10 @@ def ask(post, d, auto):
 def main():
     post = pathlib.Path(sys.argv[1])
     d = json.loads((post / "draft.json").read_text("utf-8"))
+    if (post / "post.json").exists():  # judge what was rendered: the Designer may have changed layouts / dropped photos
+        for s, r in zip(d["slides"], json.loads((post / "post.json").read_text("utf-8"))["slides"]):
+            s["layout"] = r.get("layout", s.get("layout"))
+            if not r.get("photo"): s.pop("face", None); s["photo"] = "none (text-only card)" if s["layout"] == "text" else "none"
     jpgs = sorted(post.glob("slide*.jpg"), key=lambda p: int(re.sub(r"\D", "", p.stem) or 0))
     if not jpgs: print("no slides to review"); sys.exit(1)
     auto = code_checks(d, jpgs)

@@ -87,6 +87,7 @@ body{{font-family:{SERIF};color:#fff;position:relative;-webkit-font-smoothing:an
 .row{{display:flex;align-items:baseline;gap:36px;padding:24px 0;border-top:1px solid #2e2e2e}}
 .row .k{{width:300px;flex:none;color:{GOLD};font-size:34px;font-weight:700}}
 .row .v{{flex:1;min-width:0;font-size:38px;color:#f0f0f0;white-space:nowrap}}
+.row .v .l,.col .i .l{{display:block;white-space:nowrap}}
 .cols{{display:flex;gap:56px;margin-top:40px}}
 .col{{flex:1;min-width:0;border-top:1px solid #4a4a4a;padding-top:26px}}
 .col .t{{font-size:32px;font-weight:700;margin-bottom:18px}}
@@ -196,7 +197,7 @@ def photo_bg(s, height, fade_from):
 
 def frame(inner, i, n, meta, s, top_limit=0, bg=None):
     src = f'来源：{esc(s["source"])}' if s.get("source") else ""
-    cred = esc(s["credit"]) if s.get("credit") else ""
+    cred = esc(s["credit"]) if s.get("credit") and s.get("photo") else ""  # no photo on the card (text layout drops it) = no photo credit
     if THEME == "brand":
         top = (f'<div class="tag">{esc(meta["date"])}</div><div class="kickr">{esc(meta["kicker"])}</div>' if i == 1
                else f'<div class="pg">{i}/{n}</div>')
@@ -216,10 +217,15 @@ def frame(inner, i, n, meta, s, top_limit=0, bg=None):
 <div class="foot"><span>{esc(meta.get('handle', ''))}</span><span>{i:02d} / {n:02d}</span></div>
 {FIT_JS}</body></html>"""
 
+def attr_html(a):
+    """Name on line 1, role on line 2 (writer separates them with a newline); never wrap mid-word."""
+    ls = [esc(tidy(x)) for x in str(a).split("\n") if x.strip()]
+    return "".join(f'<span style="display:block;white-space:nowrap{";font-size:.8em;font-weight:500;opacity:.9" if k else ""}">{l}</span>' for k, l in enumerate(ls))
+
 def head_block(s, size, extra=""):
     kick = f'<div class="kick">{esc(s["kicker"])}</div>' if s.get("kicker") else ""
     hd = f'<div class="h fit" data-min="56" style="font-size:{size}px">{rich(s["headline"], True)}</div>' if s.get("headline") else ""
-    attr = f'<div class="attr">{esc(tidy(s["attr"]))}</div>' if s.get("attr") else ""
+    attr = f'<div class="attr">{attr_html(s["attr"])}</div>' if s.get("attr") else ""
     body = "".join(f'<span class="l">{rich(b)}</span>' for b in s.get("body", []))
     body = f'<div class="b fit" data-min="28">{body}</div>' if body else ""
     tease = f'<div class="tz fit" data-min="30"><span class="l">{rich(s["teaser"])}</span></div>' if s.get("teaser") else ""
@@ -247,7 +253,7 @@ def quote(s, i, n, meta):
     if big and THEME == "brand": kick = '<div class="qm">“</div>' + kick
     hd = (f'<div class="h fit" data-min="54" style="font-size:{s.get("size", 104 if big else 86)}px;text-align:center">{rich(s["headline"], True)}</div>')
     div = '<div class="div"><i></i><b></b><i></i></div>'
-    attr = f'<div class="attr" style="text-align:center;margin-top:0">{esc(tidy(s["attr"]))}</div>' if s.get("attr") else ""
+    attr = f'<div class="attr" style="text-align:center;margin-top:0">{attr_html(s["attr"])}</div>' if s.get("attr") else ""
     body = "".join(f'<span class="l">{rich(b)}</span>' for b in s.get("body", []))
     body = f'<div class="b fit" data-min="28" style="text-align:center;margin-top:40px">{body}</div>' if body else ""
     top = 640 if s.get("photo") else 0
