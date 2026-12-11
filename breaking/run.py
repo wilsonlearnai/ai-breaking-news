@@ -1,9 +1,10 @@
 """One watcher tick: watch -> (if big new story) write -> verify -> assemble.
 Writes the result for the workflow to $GITHUB_OUTPUT: post_dir, status (none|ready|held|skipped|error).
 Rate limits are code: MAX_PER_DAY posts per Malaysia day, MIN_GAP_MIN minutes apart.
-usage: python breaking/run.py [--force-top]   (--force-top: ignore seen/limits, for testing)
+usage: python breaking/run.py [scout|writer|checker|designer|finish] [--force-top]
+       (no stage = all in a row; --force-top: ignore seen/limits, for testing)
 """
-import shutil, json, os, re, sys, pathlib, subprocess, datetime as dt
+import shutil, json, os, re, sys, time, pathlib, subprocess, datetime as dt
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 STATE = ROOT / "state"; STATE.mkdir(exist_ok=True)
@@ -48,20 +49,46 @@ def pick(cands, force=False):
         ensure_ascii=False), "utf-8")
     return c
 
-def main():
-    force = "--force-top" in sys.argv
+CTX = ROOT / ".run" / "ctx.json"   # hand-over between the workflow's agent steps (not committed)
+
+def ctx(**kv):
+    CTX.parent.mkdir(exist_ok=True)
+    d = json.loads(CTX.read_text("utf-8")) if CTX.exists() else {}
+    d.update(kv); CTX.write_text(json.dumps(d, ensure_ascii=False), "utf-8")
+    return d
+
+def last_line(r, default):
+    return (r.stderr.strip().splitlines() or r.stdout.strip().splitlines() or [default])[-1]
+
+def scout(force):
+    """🔎 Scout: rate limits -> watch.py (feeds, clustering, scores) -> AI judge -> pick one story."""
+    import agents
+    t0 = time.time(); agents.reset_run(); CTX.unlink(missing_ok=True)
     now = dt.datetime.now(MYT)
     log = json.loads((STATE / "log.json").read_text()) if (STATE / "log.json").exists() else []
     made = [e for e in log if e["status"] in ("ready", "posted")]
     if not force:
-        if sum(1 for e in made if e["at"][:10] == now.date().isoformat()) >= MAX_PER_DAY: return emit(status="none", reason="daily cap")
-        if made and (now - dt.datetime.fromisoformat(made[-1]["at"])).total_seconds() < MIN_GAP_MIN * 60: return emit(status="none", reason="gap")
+        if sum(1 for e in made if e["at"][:10] == now.date().isoformat()) >= MAX_PER_DAY:
+            agents.record("scout", "skipped", f"Daily cap reached ({MAX_PER_DAY} carousels today)", time.time() - t0)
+            return ctx(found=False, reason="daily cap")
+        if made and (now - dt.datetime.fromisoformat(made[-1]["at"])).total_seconds() < MIN_GAP_MIN * 60:
+            agents.record("scout", "skipped", f"Waiting: last carousel under {MIN_GAP_MIN} min ago", time.time() - t0)
+            return ctx(found=False, reason="gap")
     r = py(ROOT / "breaking/watch.py", *(["--ignore-seen"] if force else []))
     print(r.stderr, file=sys.stderr)
+    if r.returncode:
+        agents.record("scout", "error", "Feed check failed: " + last_line(r, "watch.py error"), time.time() - t0)
+        raise SystemExit(r.returncode)
     cands = json.loads(r.stdout) if r.stdout.strip() else []
-    if not cands: return emit(status="none")
+    snap = json.loads((ROOT / ".activity" / "now.json").read_text("utf-8")) if (ROOT / ".activity" / "now.json").exists() else {}
+    feeds = f"{snap['feeds'] - len(snap['fails'])}/{snap['feeds']} feeds ok" if snap else "feeds checked"
+    if not cands:
+        agents.record("scout", "ok", f"{feeds} · no story above the bar", time.time() - t0)
+        return ctx(found=False, reason="none")
     cl = pick(cands, force)
-    if not cl: return emit(status="none", reason="judge: nothing breaking")
+    if not cl:
+        agents.record("scout", "ok", f"{feeds} · {len(cands)} candidate(s), AI judge: none breaking", time.time() - t0)
+        return ctx(found=False, reason="judge: nothing breaking")
     slug = re.sub(r"[^a-z0-9]+", "-", cl["headline"].lower())[:40].strip("-")
     pid = f"{now:%Y%m%d-%H%M}-{slug}"
     out = ROOT / "posts" / pid; out.mkdir(parents=True)
@@ -70,23 +97,87 @@ def main():
     seen = json.loads((STATE / "seen.json").read_text()) if (STATE / "seen.json").exists() else []
     seen = (seen + [{"key": cl["key"], "headline": cl["headline"], "at": now.isoformat(timespec="minutes")}])[-300:]
     (STATE / "seen.json").write_text(json.dumps(seen, ensure_ascii=False, indent=1), "utf-8")
-    status, why = "error", ""
-    ensure_cli()
-    fonts = None  # CJK fonts for the renderer; install in parallel with the writer on CI runners
+    j = cl.get("judge")
+    agents.record("scout", "ok", f"Picked: {cl['headline'][:90]} ({cl['outlets']} outlet(s)"
+                  + (f", AI: {j['type']} {j['audience_fit']}/5)" if j else ")"), time.time() - t0, pid)
     if os.environ.get("CI") and "CJK" not in subprocess.run(["fc-list"], capture_output=True, text=True).stdout:
-        fonts = subprocess.Popen("sudo apt-get -qq update && sudo apt-get -qq install -y fonts-noto-cjk >/dev/null", shell=True)
+        # CJK fonts for the Designer; installs in the background while the Writer works (same runner)
+        subprocess.Popen("sudo apt-get -qq update && sudo apt-get -qq install -y fonts-noto-cjk >/dev/null 2>&1; touch /tmp/fonts.done",
+                         shell=True, start_new_session=True)
+    return ctx(found=True, pid=pid, at=now.isoformat(timespec="minutes"), headline=cl["headline"], status="error", why="")
+
+def writer():
+    """✍️ Writer: Claude Opus writes the slides + caption from the saved sources."""
+    import agents
+    c = ctx(); t0 = time.time(); out = ROOT / "posts" / c["pid"]
+    ensure_cli()
     w = py(ROOT / "breaking/write.py", out / "cluster.json", out); print(w.stdout, w.stderr, file=sys.stderr)
-    if w.returncode: why = (w.stderr.strip().splitlines() or ["write failed"])[-1]
-    elif json.loads(w.stdout.strip().splitlines()[-1])["verdict"] == "skip":
-        status, why = "skipped", json.loads(w.stdout.strip().splitlines()[-1])["skip_reason"]
-    else:
-        v = py(ROOT / "breaking/verify.py", out, out / "cluster.json"); print(v.stdout, file=sys.stderr)
-        if fonts: fonts.wait()
-        a = py(ROOT / "breaking/assemble.py", out); print(a.stdout, a.stderr, file=sys.stderr)
-        if a.returncode: why = (a.stderr.strip().splitlines() or ["render failed"])[-1]
-        else: status, why = ("ready", "") if v.returncode == 0 else ("held", v.stdout.replace("\n", " "))
-    log.append({"id": pid, "at": now.isoformat(timespec="minutes"), "status": status, "headline": cl["headline"], "why": why[:300]})
+    if w.returncode:
+        why = last_line(w, "write failed")
+        agents.record("writer", "error", why, time.time() - t0, c["pid"]); emit(ok="false")
+        return ctx(stage_ok=False, status="error", why=why)
+    res = json.loads(w.stdout.strip().splitlines()[-1])
+    if res["verdict"] == "skip":
+        agents.record("writer", "skipped", "Skipped: " + res["skip_reason"], time.time() - t0, c["pid"]); emit(ok="false")
+        return ctx(stage_ok=False, status="skipped", why=res["skip_reason"])
+    d = json.loads((out / "draft.json").read_text("utf-8")) if (out / "draft.json").exists() else {}
+    n = len(d.get("slides", [])) or "the"
+    agents.record("writer", "ok", f"Wrote {n} slides + caption", time.time() - t0, c["pid"]); emit(ok="true")
+    return ctx(stage_ok=True)
+
+def checker():
+    """✅ Checker: fixed-rule fact check (quotes, numbers, allegation labels, banned words)."""
+    import agents
+    c = ctx(); t0 = time.time(); out = ROOT / "posts" / c["pid"]
+    v = py(ROOT / "breaking/verify.py", out, out / "cluster.json"); print(v.stdout, file=sys.stderr)
+    if v.returncode == 0:
+        agents.record("checker", "ok", "All facts found in sources", time.time() - t0, c["pid"]); return ctx(verified=True)
+    why = v.stdout.replace("\n", " ").strip()
+    agents.record("checker", "held", "Held: " + why[:140], time.time() - t0, c["pid"])
+    return ctx(verified=False, why=why)
+
+def designer():
+    """🎨 Designer: renders the slides (posts/<id>/slide*.jpg)."""
+    import agents
+    c = ctx(); t0 = time.time(); out = ROOT / "posts" / c["pid"]
+    if os.environ.get("CI") and "CJK" not in subprocess.run(["fc-list"], capture_output=True, text=True).stdout:
+        for _ in range(120):  # wait for the background font install started by the Scout
+            if pathlib.Path("/tmp/fonts.done").exists(): break
+            time.sleep(1)
+    a = py(ROOT / "breaking/assemble.py", out); print(a.stdout, a.stderr, file=sys.stderr)
+    if a.returncode:
+        why = last_line(a, "render failed")
+        agents.record("designer", "error", why, time.time() - t0, c["pid"]); return ctx(status="error", why=why)
+    n = len(list(out.glob("slide*.jpg")))
+    agents.record("designer", "ok", f"Rendered {n} slides", time.time() - t0, c["pid"])
+    return ctx(status="ready" if c.get("verified") else "held")
+
+def finish():
+    """Log the result and hand the outputs to the later workflow steps (notify, IG, activity log)."""
+    c = ctx()
+    if not c.get("found"): return emit(status="none", reason=c.get("reason", ""))
+    st, why = c.get("status", "error"), c.get("why", "")
+    log = json.loads((STATE / "log.json").read_text()) if (STATE / "log.json").exists() else []
+    log.append({"id": c["pid"], "at": c["at"], "status": st, "headline": c["headline"], "why": why[:300]})
     (STATE / "log.json").write_text(json.dumps(log[-500:], ensure_ascii=False, indent=1), "utf-8")
-    emit(status=status, post_dir=f"posts/{pid}", headline=cl["headline"].replace("\n", " "), why=why[:300].replace("\n", " "))
+    emit(status=st, post_dir=f"posts/{c['pid']}", story_id=c["pid"],
+         headline=c["headline"].replace("\n", " "), why=why[:300].replace("\n", " "))
+
+def main():
+    """Workflow steps call one agent each: run.py scout|writer|checker|designer|finish.
+    No argument (local test): all of them in a row."""
+    sys.path.insert(0, str(ROOT / "breaking"))
+    force = "--force-top" in sys.argv
+    stage = next((a for a in sys.argv[1:] if not a.startswith("--")), "all")
+    if stage == "scout":
+        c = scout(force); emit(found=str(bool(c.get("found"))).lower())
+    elif stage == "writer": writer()
+    elif stage == "checker": checker()
+    elif stage == "designer": designer()
+    elif stage == "finish": finish()
+    else:
+        if scout(force).get("found") and writer().get("stage_ok"):
+            checker(); designer()
+        finish()
 
 if __name__ == "__main__": main()

@@ -55,13 +55,31 @@ jobs:
           path: .activity
           key: activity-${{ github.run_id }}
           restore-keys: activity-
-      - id: run
+      - name: 🔎 Scout (feeds + AI judge)
+        id: scout
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           MAX_PER_DAY: ${{ vars.MAX_PER_DAY || '6' }}
           MIN_GAP_MIN: ${{ vars.MIN_GAP_MIN || '45' }}
-        run: python breaking/run.py ${{ inputs.force_top && '--force-top' || '' }}
+        run: python breaking/run.py scout ${{ inputs.force_top && '--force-top' || '' }}
+      - name: ✍️ Writer (Claude writes slides + caption)
+        id: writer
+        if: steps.scout.outputs.found == 'true'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: python breaking/run.py writer
+      - name: ✅ Checker (fact check)
+        if: steps.writer.outputs.ok == 'true'
+        run: python breaking/run.py checker
+      - name: 🎨 Designer (render slides)
+        if: steps.writer.outputs.ok == 'true'
+        run: python breaking/run.py designer
+      - name: Finish (log result)
+        id: run
+        if: always() && steps.scout.outcome == 'success'
+        run: python breaking/run.py finish
       - name: Save state and post files (only when something changed)
         run: |
           git config user.name "breaking-news-bot"
@@ -73,7 +91,7 @@ jobs:
           fi
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
         id: save
-      - name: Post to Instagram
+      - name: 📣 Publisher (Instagram)
         id: ig
         if: steps.run.outputs.status == 'ready' && vars.AUTO_POST == 'on' && inputs.dry != true
         env:
@@ -85,7 +103,8 @@ jobs:
           git add "${{ steps.run.outputs.post_dir }}/posted.json"
           git commit -qm "posted: ${{ steps.run.outputs.post_dir }}" && git pull -q --rebase && git push -q
           echo "link=$(python -c "import json;print(json.load(open('${{ steps.run.outputs.post_dir }}/posted.json'))['permalink'])")" >> "$GITHUB_OUTPUT"
-      - name: Notify (GitHub issue = phone/email alert)
+      - name: 📣 Publisher (Telegram + GitHub issue alert)
+        id: notify
         if: always() && steps.run.outputs.status != 'none' && steps.run.outputs.status != ''
         env:
           GH_TOKEN: ${{ github.token }}
@@ -100,8 +119,24 @@ jobs:
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
           TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
         run: python breaking/notify.py
+      - name: 📣 Publisher (status)
+        if: always() && steps.run.outputs.status != 'none' && steps.run.outputs.status != ''
+        continue-on-error: true
+        env:
+          STATUS: ${{ steps.run.outputs.status }}
+          STORY_ID: ${{ steps.run.outputs.story_id }}
+          LINK: ${{ steps.ig.outputs.link }}
+          IG_OUTCOME: ${{ steps.ig.outcome }}
+          AUTO_POST: ${{ vars.AUTO_POST }}
+          DRY: ${{ inputs.dry }}
+        run: |
+          python breaking/agents.py --from-env
+          git add state/agents.json
+          if ! git diff --cached --quiet; then
+            git commit -qm "agents: publisher" && git pull -q --rebase && git push -q
+          fi
       - name: Activity log (every check, code only; set repo variable ACTIVITY_LOG=off to stop)
-        if: always() && vars.ACTIVITY_LOG != 'off' && steps.run.outcome != 'skipped'
+        if: always() && vars.ACTIVITY_LOG != 'off' && steps.scout.outcome != 'skipped'
         continue-on-error: true
         env:
           TG_TOKEN: ${{ secrets.TG_TOKEN }}

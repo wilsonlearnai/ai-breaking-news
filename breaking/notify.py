@@ -33,4 +33,12 @@ if st in ("ready", "held", "error"):
     whatsapp("\n".join(wa))
     cap = (root / "caption.txt").read_text("utf-8") if root and (root / "caption.txt").exists() else ""
     tg = "\n".join(wa) + ("\n\n" + cap if cap else "")
-    telegram(tg, sorted(root.glob("slide*.jpg")) if root and root.exists() else [])
+    repo = e("GITHUB_REPOSITORY", "")
+    owner, _, name = repo.partition("/")
+    buttons = [("👀 Preview carousel + caption", url)]
+    if e("LINK"): buttons.append(("📱 Open on Instagram", e("LINK")))
+    buttons += [("📊 Agents dashboard", f"https://{owner}.github.io/{name}/" if repo else ""),
+                ("📂 Files", f"https://github.com/{repo}/tree/main/{d}" if repo and d else "")]
+    ok = telegram(tg, sorted(root.glob("slide*.jpg")) if root and root.exists() else [], buttons)
+    pathlib.Path(".run").mkdir(exist_ok=True)
+    pathlib.Path(".run/notified.json").write_text(json.dumps({"telegram": ok, "issue": url}))

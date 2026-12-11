@@ -5,3 +5,4 @@ __pycache__/
 .activity/
 backtest.json
 backtest_judge_cache.json
+.run/

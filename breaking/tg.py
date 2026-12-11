@@ -18,8 +18,10 @@ def _call(method, fields, files=()):
                                  headers={"Content-Type": f"multipart/form-data; boundary={b}"})
     return json.loads(urllib.request.urlopen(req, timeout=60).read())
 
-def telegram(text, slides=()):
-    """Never raises: an alert failure must not fail the pipeline. Returns True when Telegram accepted it."""
+def telegram(text, slides=(), buttons=()):
+    """Never raises: an alert failure must not fail the pipeline. Returns True when Telegram accepted it.
+    buttons: [(label, url), ...] shown as tap-to-open links under the message (under a short note after an album)."""
+    kb = {"reply_markup": json.dumps({"inline_keyboard": [[{"text": t, "url": u}] for t, u in buttons if u]})} if buttons else {}
     for k in ("TG_TOKEN", "TG_CHAT_ID"):  # tolerate spaces/newlines pasted into the secret
         if os.environ.get(k): os.environ[k] = os.environ[k].strip()
     if not (os.environ.get("TG_TOKEN") and os.environ.get("TG_CHAT_ID")):
@@ -35,8 +37,10 @@ def telegram(text, slides=()):
                       [(f"s{i}", p) for i, p in enumerate(slides)])
             if len(text) > 1024 and r.get("ok"):
                 r = _call("sendMessage", {"chat_id": chat, "text": text[1024:4096]})
+            if kb and r.get("ok"):  # albums can't carry buttons: send them right under it
+                r = _call("sendMessage", {"chat_id": chat, "text": "👆 " + text.splitlines()[0][:100], **kb})
         else:
-            r = _call("sendMessage", {"chat_id": chat, "text": text[:4096], "disable_web_page_preview": "true"})
+            r = _call("sendMessage", {"chat_id": chat, "text": text[:4096], "disable_web_page_preview": "true", **kb})
     except Exception as ex:
         # never print the URL: it contains the token. Telegram's error body (e.g. "chat not found") is safe.
         detail = ""

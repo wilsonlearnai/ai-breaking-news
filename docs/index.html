@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI 快讯 monitor</title>
+<title>AI 快讯 newsroom agents</title>
 <meta name="description" content="Live status of the AI 快讯 breaking-news watcher: runs, stories caught, problems and suggested fixes.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
@@ -50,16 +50,31 @@ h3{font-size:15px;margin:0 0 10px;color:var(--mute);font-weight:600}
 button{font:inherit;font-size:14px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 14px;min-height:44px;cursor:pointer}
 button:focus-visible,a:focus-visible{outline:2px solid var(--run);outline-offset:2px}
 .err{color:var(--bad)}
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+.agent{background:var(--panel);border-radius:12px;padding:14px;border-top:4px solid var(--line);position:relative}
+.agent.ok{border-color:var(--ok)}.agent.error{border-color:var(--bad)}.agent.held{border-color:var(--warn)}.agent.working{border-color:var(--run)}
+.agent .nm{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-weight:700;font-size:17px}
+.agent .ic{width:32px;height:32px;border-radius:8px;background:#ffffff10;display:grid;place-items:center;font-size:17px;flex:none}
+.agent .act{font-size:14px;margin:8px 0 4px;overflow-wrap:anywhere}
+.feed{list-style:none;margin:0;padding:0}
+.feed li{display:grid;grid-template-columns:4.5em 7.5em minmax(0,1fr);gap:8px;padding:7px 0;border-top:1px solid var(--line);font-size:14px}
+.feed .t{color:var(--mute);font-variant-numeric:tabular-nums}
+@media(max-width:600px){.feed li{grid-template-columns:4.5em minmax(0,1fr)}.feed li>span:nth-child(2){grid-column:2}}
 </style>
 </head>
 <body>
 <div class="wrap">
 <header>
-  <h1>AI 快讯 watcher monitor</h1>
+  <h1>AI 快讯 newsroom agents</h1>
   <span class="small" id="upd">Loading…</span>
 </header>
 
 <div class="verdict" id="verdict"><h2>Checking…</h2><div class="small">Reading GitHub</div></div>
+
+<section>
+  <h3>The team: one agent per job</h3>
+  <div class="team" id="team"></div>
+</section>
 
 <section>
   <h3>Every watcher check, newest first (tap a square to open that run)</h3>
@@ -72,6 +87,11 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--run);outline-offset
 <section class="cols">
   <div class="box"><h3>What needs attention</h3><div id="sugg"></div></div>
   <div class="box"><h3>Watchdog report</h3><div id="health" class="small">No daily report yet.</div></div>
+</section>
+
+<section>
+  <h3>Agent activity (newest first)</h3>
+  <ul class="feed" id="feed"><li><span class="t"></span><span></span><span class="small">No activity recorded yet.</span></li></ul>
 </section>
 
 <section>
@@ -91,9 +111,17 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--run);outline-offset
 const REPO = "wilsonlearnai/ai-breaking-news";
 const API = "https://api.github.com/repos/" + REPO;
 const RAW = "https://raw.githubusercontent.com/" + REPO + "/main/";
-const EVERY_MS = 120000;          // runs list every 2 min (30 calls/hr)
-const STATE_EVERY = 5;            // workflow state every 5th refresh (6 calls/hr) → under GitHub's 60/hr limit
-let n = 0, wfState = null, pausedUntil = 0, timer = null;
+const EVERY_MS = 150000;          // runs list every 2.5 min (24 calls/hr)
+const STATE_EVERY = 6;            // workflow state every 6th refresh (4 calls/hr)
+const LIVE_MS = 20000, LIVE_MAX = 6; // while a run is live: its job steps every 20s, max 6 per run → stays under GitHub's 60/hr
+const AGENTS = [
+  ["scout", "Scout", "🔎", "Finds and scores AI news"],
+  ["writer", "Writer", "✍", "Writes the Mandarin storyline"],
+  ["checker", "Checker", "✅", "Fact-checks quotes and numbers"],
+  ["designer", "Designer", "🎨", "Renders the carousel slides"],
+  ["publisher", "Publisher", "📣", "Sends to Telegram / IG"],
+];
+let n = 0, wfState = null, pausedUntil = 0, timer = null, left = 60, agentsData = null, liveRun = null, liveCalls = {}, liveTimer = null;
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const ago = d => { const m = Math.round((Date.now() - d) / 60000); return m < 1 ? "just now" : m < 60 ? m + " min ago" : m < 1440 ? Math.floor(m/60) + "h " + (m%60) + "m ago" : Math.floor(m/1440) + "d ago"; };
@@ -101,8 +129,8 @@ const myt = d => new Date(d).toLocaleString("en-GB", {timeZone:"Asia/Kuala_Lumpu
 
 async function gh(path) {
   const r = await fetch(API + path, {headers:{Accept:"application/vnd.github+json"}, cache:"no-store"});
-  const left = r.headers.get("x-ratelimit-remaining"), reset = r.headers.get("x-ratelimit-reset");
-  if (left !== null) $("rate").textContent = "GitHub checks left this hour: " + left;
+  const lft = r.headers.get("x-ratelimit-remaining"), reset = r.headers.get("x-ratelimit-reset");
+  if (lft !== null) { left = +lft; $("rate").textContent = "GitHub checks left this hour: " + lft; }
   if (r.status === 403 || r.status === 429) { pausedUntil = (+reset || Date.now()/1000 + 600) * 1000; throw new Error("GitHub rate limit reached, paused until " + myt(pausedUntil)); }
   if (!r.ok) throw new Error("GitHub " + r.status + " on " + path);
   return r.json();
@@ -193,17 +221,57 @@ function render(runs, log, status) {
   }).join("") : "<p class='small'>No stories yet. The watcher only writes when big AI news breaks.</p>";
 }
 
+function renderTeam(steps) {
+  const a = (agentsData && agentsData.agents) || {};
+  $("team").innerHTML = AGENTS.map(([k, name, ic, role]) => {
+    const d = a[k] || {};
+    const st = steps && steps.find(s => s.status === "in_progress" && s.name.toLowerCase().includes(k));
+    const working = st && st.status === "in_progress";
+    const cls = working ? "working" : (d.status || "");
+    const act = working ? "Working on it now…" : (d.action || "No activity recorded yet");
+    const when = working ? "started " + ago(new Date(st.started_at)) : d.last_myt ? myt(d.last_myt) + " MYT" + (d.secs != null ? " · " + d.secs + "s" : "") : "";
+    return "<div class='agent " + esc(cls) + "'><div class='nm'><span class='ic'>" + ic + "</span>" + esc(name) +
+      (working ? " <span class='dot live'></span>" : d.status ? " <span class='chip " + esc(d.status === "ok" ? "ready" : d.status) + "'>" + esc(d.status) + "</span>" : "") +
+      "</div><div class='small'>" + esc(role) + "</div><div class='act'>" + esc(act) + "</div><div class='small'>" + esc(when) + "</div></div>";
+  }).join("");
+  const h = ((agentsData && agentsData.history) || []).slice().reverse().slice(0, 40);
+  if (h.length) $("feed").innerHTML = h.map(e => {
+    const ag = AGENTS.find(x => x[0] === e.agent);
+    return "<li><span class='t'>" + esc(new Date(e.at).toLocaleTimeString("en-GB", {timeZone:"Asia/Kuala_Lumpur", hour:"2-digit", minute:"2-digit"})) + "</span><span>" +
+      (ag ? ag[2] + " " + esc(ag[1]) : esc(e.agent)) + "</span><span><span class='chip " + esc(e.status === "ok" ? "ready" : e.status) + "'>" + esc(e.status) + "</span>" + esc(e.action) +
+      (e.secs != null ? " <span class='small'>(" + esc(e.secs) + "s)</span>" : "") + "</span></li>";
+  }).join("");
+}
+
+async function live() {
+  clearTimeout(liveTimer);
+  if (!liveRun || document.hidden || left < 12) return renderTeam(null);
+  liveCalls[liveRun] = (liveCalls[liveRun] || 0) + 1;
+  try {
+    const j = await gh("/actions/runs/" + liveRun + "/jobs");
+    const steps = (j.jobs || []).flatMap(x => x.steps || []);
+    const job = (j.jobs || [])[0];
+    renderTeam(steps);
+    if (job && job.status !== "completed" && liveCalls[liveRun] < LIVE_MAX) liveTimer = setTimeout(live, LIVE_MS);
+    else { liveRun = null; setTimeout(tick, 15000); }
+  } catch { renderTeam(null); }
+}
+
 async function tick() {
   if (document.hidden || Date.now() < pausedUntil) return;
   try {
     if (n++ % STATE_EVERY === 0) wfState = (await gh("/actions/workflows/watch.yml")).state;
-    const [runs, log, status] = await Promise.all([
+    const [runs, log, status, ag] = await Promise.all([
       gh("/actions/workflows/watch.yml/runs?per_page=100").then(j => j.workflow_runs),
       raw("state/log.json").then(j => Array.isArray(j) ? j : []),
       raw("state/status.json"),
+      raw("state/agents.json"),
     ]);
+    agentsData = ag;
     render(runs, log, status);
-    $("upd").textContent = "Updated " + new Date().toLocaleTimeString("en-GB", {timeZone:"Asia/Kuala_Lumpur", hour:"2-digit", minute:"2-digit"}) + " MYT · auto-refresh every 2 min";
+    const running = runs.find(r => r.status === "in_progress");
+    if (running && (liveCalls[running.id] || 0) < LIVE_MAX) { liveRun = running.id; live(); } else renderTeam(null);
+    $("upd").textContent = "Updated " + new Date().toLocaleTimeString("en-GB", {timeZone:"Asia/Kuala_Lumpur", hour:"2-digit", minute:"2-digit"}) + " MYT · auto-refresh every 2.5 min, every 20s while an agent works";
   } catch (e) {
     $("upd").innerHTML = "<span class='err'>" + esc(e.message) + "</span>";
   }

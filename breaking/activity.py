@@ -50,6 +50,10 @@ def main():
                 j = x.get("judge")
                 if j: lines.append(f"{'✅' if x['ok'] else '✖️'} {j['type']} · fit {j['audience_fit']}/5 · {x['outlets']} outlet(s) · {x['headline'][:80]} ({j['reason'][:80]})")
                 else: lines.append(f"· {x['headline'][:80]} (no verdict)")
+        try:
+            from agents import log_lines
+            if st != "none": lines += log_lines()
+        except Exception as ex: print("agent lines skipped:", ex)
         lines.append("Decision: " + decision + (f" — {os.environ.get('HEADLINE','')[:80]}" if st != "none" else ""))
         chat = os.environ.get("TG_LOG_CHAT_ID") or os.environ.get("TG_CHAT_ID")
         if chat: os.environ["TG_CHAT_ID"] = chat
