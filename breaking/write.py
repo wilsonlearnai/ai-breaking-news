@@ -128,7 +128,7 @@ FORMAT
 - hashtags: 5-8, e.g. #AI #AInews plus topic tags, each starting with #. Add #Malaysia / #马来西亚 only if the sources mention Malaysia.
 - facts: for EVERY number, name and claim you used, copy the exact supporting sentence fragment VERBATIM from a source article (8-40 words, unchanged English) and its URL. This is checked by code; a fragment that is not verbatim makes the post fail.
 - region: "MY" if the story is about Malaysia, else "GL".
-- is_allegation: true if any slide reports an accusation, allegation, lawsuit claim or unconfirmed report."""
+- is_allegation: true ONLY if a slide reports an accusation or claim of wrongdoing against a named person or company (alleged crime, fraud, smuggling, abuse, lawsuit claims) or an unconfirmed report. Plain business trouble (financing pressure, halted work, layoffs, losses, missed targets), lawmakers or critics being unhappy, resignations, regulatory questions and denials of ordinary facts are NOT allegations: false. When unsure whether it is wrongdoing, ask: would a reader think someone is being accused of something? If not, false."""
 
 SCHEMA = {"type": "object", "additionalProperties": False,
   "required": ["verdict", "skip_reason", "region", "is_allegation", "format", "arc", "arc_reason", "slide_plan_reason", "slides", "caption_lines", "hashtags", "facts"],
