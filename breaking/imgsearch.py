@@ -24,7 +24,7 @@ def serp(query, key):
     r = _json(f"https://serpapi.com/search.json?{q}")
     out = []
     for i in (r.get("images_results") or [])[:14]:
-        dom = (i.get("source") or "") or urllib.parse.urlparse(i.get("link") or "").netloc
+        dom = re.sub(r"\s*[-–]\s*Wikimedia\.?$", "", (i.get("source") or "")) or urllib.parse.urlparse(i.get("link") or "").netloc
         out.append({"url": i.get("original"), "w": i.get("original_width") or 0, "h": i.get("original_height") or 0,
                     "text": f'{i.get("title","")} {dom}', "credit": f"图片：{re.sub(r'^www[.]', '', dom)[:30]}", "page": i.get("link") or i.get("original")})
     return out
