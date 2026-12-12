@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-12T09:11+08:00",
+ "generated_myt": "2026-12-12T09:15+08:00",
  "top": [
   {
    "key": "6.3-astra-gpt-introducing",
@@ -7,6 +7,20 @@
    "score": 43,
    "bar": 12,
    "outlets": 6
+  },
+  {
+   "key": "amodei-anthropic-dario-magazine-person",
+   "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
+   "score": 30,
+   "bar": 12,
+   "outlets": 3
+  },
+  {
+   "key": "ceo-huang-jensen-nvidia-resigns",
+   "headline": "Jensen Huang resigns as Nvidia CEO",
+   "score": 26,
+   "bar": 12,
+   "outlets": 4
   },
   {
    "key": "anthropic-assessment-catastrophic-criticizes-leaders",
@@ -21,20 +35,6 @@
    "score": 22,
    "bar": 12,
    "outlets": 2
-  },
-  {
-   "key": "amodei-anthropic-dario-magazine-person",
-   "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
-   "score": 22,
-   "bar": 12,
-   "outlets": 2
-  },
-  {
-   "key": "chips-concerns-diverted-nvidia-safeguards",
-   "headline": "Nvidia's Huang rolls out new safeguards after concerns over chips diverted to China",
-   "score": 21,
-   "bar": 12,
-   "outlets": 3
   }
  ]
 }
