@@ -1,24 +1,18 @@
 {
- "generated_myt": "2026-12-12T20:01+08:00",
+ "generated_myt": "2026-12-12T21:01+08:00",
  "workflow_state": "active",
- "runs_1h": 13,
- "last_run_myt": "2026-12-12T20:00+08:00",
+ "runs_1h": 12,
+ "last_run_myt": "2026-12-12T21:00+08:00",
  "runs_24h": 289,
  "failed_runs_24h": 3,
  "avg_gap_min": 5.0,
  "max_gap_min": 10.2,
  "stories_24h": {
-  "held": 2,
-  "ready": 4,
-  "error": 1
+  "ready": 5,
+  "error": 1,
+  "held": 1
  },
  "stories": [
-  {
-   "at": "2026-12-11T20:25+08:00",
-   "status": "held",
-   "headline": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
-   "why": "HOLD: - slide 1: allegation story, face only allowed on a quote / response slide - allegation story with fewer than 2 readable outlets | Reviewer: slide 1 fact_check: Checker: slide 1: allegation story, face only allowed on a quote / response slide"
-  },
   {
    "at": "2026-12-11T22:01+08:00",
    "status": "ready",
@@ -53,6 +47,12 @@
    "at": "2026-12-12T19:15+08:00",
    "status": "ready",
    "headline": "Jet2 Joins Ryanair Flagging Third-Party Breach of Passenger Data",
+   "why": ""
+  },
+  {
+   "at": "2026-12-12T20:20+08:00",
+   "status": "ready",
+   "headline": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
    "why": ""
   }
  ],
