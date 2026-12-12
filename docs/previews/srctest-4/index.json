@@ -1,0 +1,16 @@
+{
+ "run": "srctest-4",
+ "stories": [
+  {
+   "dir": "introducing-gpt-6-3-astra",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  }
+ ]
+}

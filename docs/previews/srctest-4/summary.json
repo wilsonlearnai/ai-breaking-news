@@ -1,0 +1,39 @@
+[
+ {
+  "headline": "Introducing GPT‑6.3 Astra",
+  "outlets": [
+   "OpenAI",
+   "The Verge",
+   "Reuters",
+   "The Star",
+   "CNBC",
+   "Malay Mail",
+   "VentureBeat"
+  ],
+  "dir": "introducing-gpt-6-3-astra",
+  "result": "held",
+  "checker": "HOLD:\n- caption has an untranslated English phrase: \"Clearly, there was stuff people didn't like about\" (translate it into Chinese)",
+  "review": {
+   "pass": false,
+   "major": 1,
+   "minor": 0,
+   "why": "slide 0 fact_check: Checker: caption has an untranslated English phrase: \"Clearly, there was stuff people didn't like about\" (translate it into Chinese)"
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The standalone fact is OpenAI's launch of GPT-6.3 Astra, which it says perceives sound and motion directly for the first time.",
+  "slide_plan_reason": "One poster states the launch and its headline new capability, with Sam Altman's face as a clean photo.",
+  "stage_secs": {
+   "write": 27.3,
+   "verify": 0.0,
+   "assemble": 45.9,
+   "review": 8.3
+  },
+  "detect_secs": 9.5,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]

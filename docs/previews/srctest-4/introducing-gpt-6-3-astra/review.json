@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The poster looks fine. The headline is fully readable and the photo shows Sam Altman against an OpenAI-style building, which fits the story. There is no blank area, cut-off text or watermark. The caption's untranslated English phrase flagged by the automatic checker isn't visible on the poster image, so I can't confirm it from here.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: caption has an untranslated English phrase: \"Clearly, there was stuff people didn't like about\" (translate it into Chinese)",
+   "fix": "change the slide so this rule passes, using only the sources"
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
