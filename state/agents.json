@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-12T22:05:55+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48983331033",
+ "generated_myt": "2026-12-12T22:11:24+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48983820056",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-12T22:05:55+08:00",
-   "secs": 14.5,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-12T22:11:24+08:00",
+   "secs": 27.5,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-12T03:26:41+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 3.2,
-   "story_id": "20261212-0326-openai-says-gpt-6-3-astra-now-natively-u"
-  },
   {
    "at": "2026-12-12T03:26:48+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "secs": 14.5,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-12T22:11:24+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "secs": 27.5,
    "story_id": null
   }
  ]

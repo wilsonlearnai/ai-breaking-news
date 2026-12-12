@@ -187,5 +187,12 @@
   "audience_fit": 2,
   "reason": "Profile-style feature on Fauna Robotics' goals; no concrete new event.",
   "outlets": 1
+ },
+ "britain-deliveries-frontline-packages-sodden": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 1,
+  "reason": "Reader-stories feature on UK parcel delivery; not AI or tech, not Malaysia-relevant.",
+  "outlets": 1
  }
 }
