@@ -39,7 +39,7 @@ def py(*a):
         T = _TL.__dict__.setdefault('t', {}); k = pathlib.Path(str(a[0])).stem; T[k] = round(T.get(k, 0) + time.time() - t0, 1)
 
 def _py(*a):
-    r = subprocess.run([sys.executable, *map(str, a)], capture_output=True, text=True, encoding="utf-8")
+    r = subprocess.run([sys.executable, "-X", "faulthandler", *map(str, a)], capture_output=True, text=True, encoding="utf-8")
     return r
 
 def last(r): return json.loads(r.stdout.strip().splitlines()[-1]) if r.stdout.strip() else {}

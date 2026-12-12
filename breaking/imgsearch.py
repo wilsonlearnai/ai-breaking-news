@@ -63,7 +63,13 @@ def sharp(im):
     lap = g[1:-1, 1:-1] * 4 - g[:-2, 1:-1] - g[2:, 1:-1] - g[1:-1, :-2] - g[1:-1, 2:]
     return float(lap.var())
 
+import threading
+_CV_LOCK = threading.Lock()
+
 def has_text(im):
+    with _CV_LOCK: return _has_text(im)
+
+def _has_text(im):
     """True when the photo carries big burned-in text (video thumbnail, titled banner): text-like wide dense blobs covering >2.5% of the frame."""
     try:
         import cv2
