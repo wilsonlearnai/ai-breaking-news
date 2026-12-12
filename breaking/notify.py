@@ -35,7 +35,7 @@ if st in ("ready", "held", "error"):
     tg = "\n".join(wa) + ("\n\n" + cap if cap else "")
     repo = e("GITHUB_REPOSITORY", "")
     owner, _, name = repo.partition("/")
-    buttons = [("👀 Preview carousel + caption", url)]
+    buttons = [("👀 Preview poster + caption", url)]
     if e("LINK"): buttons.append(("📱 Open on Instagram", e("LINK")))
     buttons += [("📊 Agents dashboard", f"https://{owner}.github.io/{name}/" if repo else ""),
                 ("📂 Files", f"https://github.com/{repo}/tree/main/{d}" if repo and d else "")]

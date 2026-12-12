@@ -11,7 +11,7 @@ Checks
     sources, and in allegation stories appear only on a quote / response slide.
 usage: python breaking/verify.py <outdir> <cluster.json>
 """
-import json, re, sys, pathlib
+import os, json, re, sys, pathlib
 
 BANNED = ["关注我们", "记得关注", "点赞", "分享给", "留言", "你怎么看", "你觉得", "我认为", "我们认为", "建议你", "建议大家",
           "买入", "卖出", "股价将", "值得投资", "目标价", "必看", "follow", "link in bio"]
@@ -48,6 +48,8 @@ def main():
     src_nc = src.replace(",", "")
     problems = []
     if d["verdict"] != "post": problems.append(f"writer skipped: {d['skip_reason']}")
+    if os.environ.get("FORCE_FORMAT", "poster") == "poster" and d.get("format") != "poster":
+        problems.append("carousels are not allowed: single posters only")
     if d.get("format") == "poster":  # single announcement poster: exactly one slide
         if len(d["slides"]) != 1 or d["slides"][0].get("layout") != "poster":
             problems.append("poster format needs exactly 1 slide with layout poster")

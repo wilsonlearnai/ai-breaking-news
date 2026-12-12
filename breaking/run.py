@@ -75,7 +75,7 @@ def scout(force):
     topup = (not force) and now.hour >= TOPUP_HOUR and made_today < MIN_PER_DAY
     if not force:
         if sum(1 for e in made if e["at"][:10] == now.date().isoformat()) >= MAX_PER_DAY:
-            agents.record("scout", "skipped", f"Daily cap reached ({MAX_PER_DAY} carousels today)", time.time() - t0)
+            agents.record("scout", "skipped", f"Daily cap reached ({MAX_PER_DAY} posters today)", time.time() - t0)
             return ctx(found=False, reason="daily cap")
         if made and (now - dt.datetime.fromisoformat(made[-1]["at"])).total_seconds() < MIN_GAP_MIN * 60:
             gap_wait = True  # decided after the feed check: a clearly bigger story skips the wait

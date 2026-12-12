@@ -81,22 +81,18 @@ SCHEMA = {"type": "object", "additionalProperties": False, "required": ["issues"
             "severity": {"type": "string", "enum": ["major", "minor"]},
             "detail": {"type": "string"}, "fix": {"type": "string"}}}}}}
 
-PROMPT = """You review a breaking AI-news Instagram carousel (Malaysian Mandarin) before it goes out.
-Read the image file sheet.jpg in this folder: all slides in order, left to right then top to bottom (slide 1 is top-left).
-The slide JSON the slides were rendered from is below (layout "text" means a text-only card, so no photo is expected there). Report only real problems a reader would notice:
-- text_cut: a word or line cut off, overflowing its box, or overlapping other text
-- blank_area: a large empty part of a slide that looks unfinished
+PROMPT = """You review ONE breaking AI-news Instagram POSTER (Malaysian Mandarin) before it goes out. The account posts single posters only.
+Read the image file sheet.jpg in this folder: the poster. The poster JSON it was rendered from is below. Report only real problems a reader would notice:
+- text_cut: a word or line cut off, overflowing its box, or overlapping other text; the headline must be fully readable
+- blank_area: a large empty part of the poster that looks unfinished
 - raw_english: an English sentence that should have been translated (names, product terms and short labels are fine)
-- repeated_text: the same fact or line said twice
-- wrong_face: a face that is not the person named on that slide, or a face that has nothing to do with the slide
-- bad_photo: a magazine cover, logo or wordmark (especially cut off or cropped, e.g. "MEGASPEE"), screenshot of text, watermark, or a photo unrelated to the story used as the picture. Always severity "major" for the cover (slide 1) or when a word/logo is cut off.
-- weak_hook: slide 1 does not make a reader want to swipe (no clear who + striking fact)
-- no_purpose: a slide that adds nothing new
-- no_payoff: the carousel does not build to a clear last slide
-If there is only ONE slide, it is a single announcement poster, not a carousel: judge it as one image (big headline with the key number last, one short sub line); do not report weak_hook for lack of swiping, no_payoff or no_purpose.
+- wrong_face: a face that is not the person named in the headline, or a face that has nothing to do with the story; also a person's face on a poster about something else
+- bad_photo: a magazine cover, logo or wordmark (especially cut off or cropped), screenshot of text, watermark, stock-photo watermark, ghosted double image, or a photo unrelated to the story used as the picture. Always severity "major" when a word/logo is cut off or the photo does not fit the story.
+- weak_hook: the headline does not make a reader stop (no clear who + striking fact)
+Do not report repeated_text, no_purpose or no_payoff: there is only one slide.
 Do NOT judge facts, opinions or wording style (another agent checks facts), and do not ask for analysis or opinion.
 severity "major" = must be fixed before posting (always: wrong_face, bad_photo, text_cut, blank_area, raw_english); "minor" = small polish. Each fix is one short instruction to the writer/designer.
-An empty issues list means the carousel is good.
+An empty issues list means the poster is good.
 
 Automatic measurements already found (confirm or ignore, don't repeat them as new issues): {auto}
 

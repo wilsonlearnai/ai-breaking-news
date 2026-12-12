@@ -26,7 +26,7 @@ def main():
     known = set(mem["urls"])
     new = [s for s in (snap or {}).get("stories", []) if not set(s["urls"]) <= known]
     first_run = not mem["urls"]
-    decision = {"ready": "🟢 carousel made (sent above)", "held": "🟠 carousel held by fact check",
+    decision = {"ready": "🟢 poster made (sent above)", "held": "🟠 poster held by fact check",
                 "skipped": "⚪ writer skipped it", "error": "🔴 error",
                 }.get(st, "no big new story" if snap else "check skipped (daily cap / gap)")
     since = (now - dt.datetime.fromisoformat(mem["last_sent"])).total_seconds() / 60 if mem["last_sent"] else 1e9
