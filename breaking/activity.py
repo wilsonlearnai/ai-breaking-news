@@ -14,6 +14,15 @@ MYT = dt.timezone(dt.timedelta(hours=8))
 HEARTBEAT_MIN, SHOW = 60, 5
 now = dt.datetime.now(dt.timezone.utc)
 
+def plain_why(w):
+    w = (w or "").lower()
+    if "no real photo" in w or "render" in w or "photo" in w: return "no good real photo found"
+    if "outlet" in w: return "only one outlet so far"
+    if "not in sources" in w or "number" in w: return "a figure could not be verified"
+    if "allegation" in w or "指控" in w: return "allegation needs 2 outlets"
+    if "reviewer" in w: return "failed the final review"
+    return "did not pass the checks"
+
 def main():
     mem = json.loads((D / "mem.json").read_text()) if (D / "mem.json").exists() else {"urls": [], "last_sent": None}
     snap = json.loads((D / "now.json").read_text("utf-8")) if (D / "now.json").exists() else None
@@ -30,34 +39,20 @@ def main():
                 "skipped": "⚪ writer skipped it", "error": "🔴 error",
                 }.get(st, "no big new story" if snap else "check skipped (daily cap / gap)")
     since = (now - dt.datetime.fromisoformat(mem["last_sent"])).total_seconds() / 60 if mem["last_sent"] else 1e9
-    if new or jnew or st != "none" or since >= HEARTBEAT_MIN:
-        t = now.astimezone(MYT).strftime("%H:%M")
-        lines = [f"🔎 {t} check · " + (f"{snap['feeds'] - len(snap['fails'])}/{snap['feeds']} feeds ok" if snap else "no fetch")]
-        if snap and snap["fails"]: lines.append("Failed: " + ", ".join(snap["fails"]))
-        if new and not first_run:
-            lines.append(f"New AI stories ({len(new)}):")
-            for s in sorted(new, key=lambda s: -s["score"])[:SHOW]:
-                mark = "✅" if s["score"] >= s["bar"] and s["outlets"] >= 2 else "·"
-                src = f"{s['outlets']} outlets" if s["outlets"] >= 2 else "1 outlet, needs 2"
-                lines.append(f"{mark} score {s['score']:g}/{s['bar']} ({src}) {s['headline'][:90]}")
-        elif first_run and snap:
-            lines.append(f"Activity log started: tracking {len(snap['stories'])} current AI stories.")
-        elif not jnew:
-            lines.append("Nothing new since last check (heartbeat).")
-        if jnew:
-            lines.append("🤖 AI judge" + ("" if jd["judged"] else " unavailable, used code rules") + ":")
-            for x in jnew[:SHOW]:
-                j = x.get("judge")
-                if j: lines.append(f"{'✅' if x['ok'] else '✖️'} {j['type']} · fit {j['audience_fit']}/5 · {x['outlets']} outlet(s) · {x['headline'][:80]} ({j['reason'][:80]})")
-                else: lines.append(f"· {x['headline'][:80]} (no verdict)")
-        try:
-            from agents import log_lines
-            if st != "none": lines += log_lines()
-        except Exception as ex: print("agent lines skipped:", ex)
-        lines.append("Decision: " + decision + (f" — {os.environ.get('HEADLINE','')[:80]}" if st != "none" else ""))
-        chat = os.environ.get("TG_LOG_CHAT_ID") or os.environ.get("TG_CHAT_ID")
-        if chat: os.environ["TG_CHAT_ID"] = chat
-        if telegram("\n".join(lines)): mem["last_sent"] = now.isoformat()
+    # One short plain line per check (Wilson, 12 Dec: poster + caption + detection updates only; no feed counts, scores or agent logs)
+    t = now.astimezone(MYT).strftime("%I:%M %p").lstrip("0")
+    head = os.environ.get("HEADLINE", "")[:90]
+    if st == "ready": line = f"🚨 {t}: Big news detected: {head} → poster made"
+    elif st == "held": line = f"⚠️ {t}: Detected: {head} → held ({plain_why(os.environ.get('WHY', ''))})"
+    elif st == "skipped": line = f"⚪ {t}: Detected: {head} → skipped by the writer"
+    elif st == "error": line = f"🔴 {t}: Detected: {head} → error, will retry"
+    else:
+        n = len((snap or {}).get("stories", []))
+        line = f"🔎 {t}: " + (f"{n} stories checked, nothing big and new" if snap else "check skipped (daily cap / gap)")
+        if new and not first_run: line += f" ({len(new)} new, below the bar)"
+    chat = os.environ.get("TG_LOG_CHAT_ID") or os.environ.get("TG_CHAT_ID")
+    if chat: os.environ["TG_CHAT_ID"] = chat
+    if os.environ.get("ACTIVITY_LOG", "on") != "off" and telegram(line): mem["last_sent"] = now.isoformat()
     if snap:
         mem["urls"] = (mem["urls"] + [u for s in snap["stories"] for u in s["urls"] if u not in known])[-3000:]
     if jd: mem["jk"] = (mem.get("jk", []) + [x["key"] for x in jd["cands"] if x["key"] not in jk])[-500:]
