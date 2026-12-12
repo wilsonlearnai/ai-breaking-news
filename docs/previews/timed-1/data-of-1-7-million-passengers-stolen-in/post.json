@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Changi 机场遭黑客\n约 1.7M 乘客\n数据被盗",
+   "hero": "1.7M",
+   "layout": "poster",
+   "source": "BBC",
+   "photo": "/tmp/dry/data-of-1-7-million-passengers-stolen-in/photo1.jpg",
+   "credit": "图片：BBC",
+   "_src": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3e63/live/2f511dc0-f48c-11f1-82ed-d7a9ea026b70.jpg",
+   "crop": [
+    100,
+    50,
+    30
+   ]
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One headline number, so a single poster fits.",
+ "slide_plan_reason": "One confirmed fact with one number (about 1.7M passengers' data stolen), so one image is enough.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Changi 机场遭黑客\n约 1.7M 乘客\n数据被盗",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "BBC",
+   "hero": "1.7M",
+   "sub": "",
+   "bg_wiki": ""
+  }
+ ],
+ "caption_lines": [
+  "据官员表示，新加坡 Changi 机场支持系统遭黑客入侵，约 1.7M 名乘客的个人数据被盗。",
+  "数据与机票预订有关，包括护照信息。",
+  "机场称信用卡和银行资料没有外泄，航班运作如常。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Changi",
+  "#Singapore",
+  "#cybersecurity",
+  "#databreach",
+  "#hack"
+ ],
+ "facts": [
+  {
+   "claim": "About 1.7 million passengers' data stolen in Changi Airport hack",
+   "verbatim": "The personal data of about 1.7 million passengers who passed through Singapore's Changi Airport has been stolen in a hack on the airport's support systems, according to officials.",
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Data relates to flight bookings and includes passport information",
+   "verbatim": "The data was related to flight bookings, and includes passport information.",
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "run": "timed-1",
+ "stories": [
+  {
+   "dir": "data-of-1-7-million-passengers-stolen-in",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  }
+ ]
+}

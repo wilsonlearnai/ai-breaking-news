@@ -1,0 +1,33 @@
+[
+ {
+  "headline": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+  "outlets": [
+   "BBC"
+  ],
+  "dir": "data-of-1-7-million-passengers-stolen-in",
+  "result": "held",
+  "checker": "HOLD:\n- fewer than 2 outlets clearly match the story",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One headline number, so a single poster fits.",
+  "slide_plan_reason": "One confirmed fact with one number (about 1.7M passengers' data stolen), so one image is enough.",
+  "stage_secs": {
+   "write": 10.6,
+   "verify": 0.0,
+   "assemble": 9.4,
+   "review": 3.4
+  },
+  "detect_secs": 9.2,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]
