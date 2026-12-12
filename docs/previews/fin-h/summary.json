@@ -1,0 +1,40 @@
+[
+ {
+  "headline": "Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21",
+  "outlets": [
+   "CNA Tech",
+   "Reuters",
+   "The Star",
+   "The Star Tech",
+   "BusinessToday",
+   "Straits Times Tech",
+   "Bloomberg",
+   "The Edge Malaysia"
+  ],
+  "dir": "anthropic-to-join-tech-heavyweights-in-n",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 1,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single dated fact is Anthropic joining the Nasdaq 100 on December 21.",
+  "slide_plan_reason": "One poster: Anthropic added to the Nasdaq 100 effective December 21, replacing CoreWeave among others.",
+  "stage_secs": {
+   "write": 7.1,
+   "verify": 0.0,
+   "assemble": 24.7,
+   "review": 4.1
+  },
+  "detect_secs": 14.9,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]

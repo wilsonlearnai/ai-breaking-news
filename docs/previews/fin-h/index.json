@@ -1,0 +1,16 @@
+{
+ "run": "fin-h",
+ "stories": [
+  {
+   "dir": "anthropic-to-join-tech-heavyweights-in-n",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  }
+ ]
+}

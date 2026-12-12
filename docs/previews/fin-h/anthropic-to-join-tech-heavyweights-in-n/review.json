@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The poster is mostly fine. The headline is fully readable, there are no faces, and the photo is a building that fits the story. The only problem is a minor one: the hook is plain and could use a striking fact.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "Headline states only that Anthropic will join Nasdaq 100. It has no striking fact such as a date or what it means, so it is not very stop-worthy.",
+   "fix": "Add a striking angle, e.g. 'Anthropic 将加入 Nasdaq 100' plus a short hook line on why it matters or when."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
