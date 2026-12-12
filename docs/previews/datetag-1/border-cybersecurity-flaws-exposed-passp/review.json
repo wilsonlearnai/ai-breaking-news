@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and not cut off. The picture is the problem: it shows the Pioneer Building, with no Altman face and nothing that fits the story. It must be replaced before posting.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "wrong_face",
+   "severity": "major",
+   "detail": "The headline is about Sam Altman, but no face appears. The picture is a generic photo of the Pioneer Building in San Francisco, with its 'PIONEER BUILDING' sign and a street scene, and nothing in it shows the story.",
+   "fix": "Use a clear photo of Sam Altman, or an OpenAI-related image, in place of the building photo."
+  },
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The building photo does not fit the passport-data story. It looks like a generic street-view image, and the visible 'PIONEER BUILDING' signage could be mistaken for a company name.",
+   "fix": "Replace it with a photo that fits the story, such as Altman or OpenAI. Do not use a street or building shot with legible signage."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

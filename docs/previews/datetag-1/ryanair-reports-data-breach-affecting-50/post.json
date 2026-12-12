@@ -1,0 +1,25 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Ryanair 称\n500,000 乘客\n资料外泄",
+   "layout": "poster",
+   "source": "BBC",
+   "photo": "/tmp/dry/ryanair-reports-data-breach-affecting-50/web_246d4c12.jpg",
+   "credit": "图片：Wikipedia",
+   "_src": "https://en.wikipedia.org/wiki/Ryanair",
+   "crop": [
+    100,
+    50,
+    30
+   ],
+   "bg": "/tmp/dry/ryanair-reports-data-breach-affecting-50/face_Ryanair.jpg",
+   "bg_credit": "背景：Wikimedia Commons",
+   "_bg_src": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Ryanair%2C_EI-DYZ%2C_Boeing_737-8AS_%2849585974527%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  }
+ ]
+}

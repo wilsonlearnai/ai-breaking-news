@@ -1,0 +1,25 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "研究员称 Altman\n护照资料被曝光\nOpenAI 确认受影响",
+   "layout": "poster",
+   "source": "CNBC / Ars Technica",
+   "photo": "/tmp/dry/border-cybersecurity-flaws-exposed-passp/web_371e58a5.jpg",
+   "credit": "图片：Wikipedia",
+   "_src": "https://en.wikipedia.org/wiki/Pioneer_Building_(San_Francisco)",
+   "crop": [
+    100,
+    50,
+    30
+   ],
+   "bg": "/tmp/dry/border-cybersecurity-flaws-exposed-passp/photo1.jpg",
+   "bg_credit": "背景：CNBC",
+   "_bg_src": "https://image.cnbcfm.com/api/v1/image/108221821-1762360217252-gettyimages-1212752225-006hacking-010.jpeg?v=1762360234&w=1920&h=1080"
+  }
+ ]
+}

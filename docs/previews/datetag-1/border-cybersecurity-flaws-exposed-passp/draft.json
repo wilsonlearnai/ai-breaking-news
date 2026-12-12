@@ -1,0 +1,60 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The standalone fact is the researcher's claim that Altman's passport data was exposed, which OpenAI confirmed.",
+ "slide_plan_reason": "One named person with a confirmed impact fits a single face poster, and the headline now attributes the claim with 称.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "研究员称 Altman\n护照资料被曝光\nOpenAI 确认受影响",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Sam_Altman",
+   "source": "Ars Technica / CNBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "Pioneer_Building_(San_Francisco)"
+  }
+ ],
+ "caption_lines": [
+  "研究员 Eaton Zveare 称，六国边境系统漏洞曝光了 Sam Altman 等人的护照资料。",
+  "OpenAI 确认 Altman 受影响，他已更换护照。",
+  "据 Ars Technica，相关系统已修复。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#OpenAI",
+  "#SamAltman",
+  "#网络安全",
+  "#Cybersecurity"
+ ],
+ "facts": [
+  {
+   "claim": "Zveare said he found flaws in border-control systems",
+   "verbatim": "Independent security researcher Eaton Zveare said in a blog post on Thursday that he had identified flaws in international border-control systems",
+   "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html"
+  },
+  {
+   "claim": "OpenAI confirmed Altman was impacted and replaced passport",
+   "verbatim": "OpenAI confirmed Altman was impacted and says he has replaced his passport.",
+   "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
+  },
+  {
+   "claim": "Impacted systems have been secured",
+   "verbatim": "The impacted systems in every country have been secured",
+   "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
+  }
+ ]
+}

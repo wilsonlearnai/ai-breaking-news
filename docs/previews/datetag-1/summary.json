@@ -1,0 +1,66 @@
+[
+ {
+  "headline": "Ryanair reports data breach affecting 500,000 passengers",
+  "outlets": [
+   "BBC"
+  ],
+  "dir": "ryanair-reports-data-breach-affecting-50",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One striking number: about 500,000 Ryanair passengers affected by a data breach.",
+  "slide_plan_reason": "The poster states one fact: Ryanair said a breach at APEXX affected about 500,000 passengers.",
+  "stage_secs": {
+   "write": 9.7,
+   "verify": 0.0,
+   "assemble": 11.2,
+   "review": 5.8
+  },
+  "detect_secs": 8.9,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+  "outlets": [
+   "CNBC",
+   "Ars Technica",
+   "Engadget"
+  ],
+  "dir": "border-cybersecurity-flaws-exposed-passp",
+  "result": "held",
+  "checker": "OK",
+  "review": {
+   "pass": false,
+   "major": 2,
+   "minor": 0,
+   "why": "slide 1 wrong_face: The headline is about Sam Altman, but no face appears. The picture is a generic photo of the Pioneer Building in San Francisco, with its 'PIONEER BUILDING' sign and a street scene, and nothing in it shows the story.; slide 1 bad_photo: The building photo does not fit the passport"
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The standalone fact is the researcher's claim that Altman's passport data was exposed, which OpenAI confirmed.",
+  "slide_plan_reason": "One named person with a confirmed impact fits a single face poster, and the headline now attributes the claim with 称.",
+  "stage_secs": {
+   "write": 22.5,
+   "verify": 0.0,
+   "assemble": 15.7,
+   "review": 10.6
+  },
+  "detect_secs": 8.9,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]
