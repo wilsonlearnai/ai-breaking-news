@@ -255,7 +255,22 @@ def poster(s, i, n, meta):
     No photo: warm glow panel with an optional big hero number (s["hero"]) instead of a picture."""
     H = 930  # photo height; the black band starts under it
     p = s.get("photo")
-    if p:
+    bgp = s.get("bg")  # issue image (real sourced photo/document/logo) layered BEHIND the person; person feathered into it
+    if p and bgp and (BASE / bgp).exists() or p and bgp and pathlib.Path(bgp).exists():
+        bpath = (BASE / bgp) if (BASE / bgp).exists() else pathlib.Path(bgp)
+        bz, bx, by = s.get("bg_crop", [100, 50, 50])
+        ppath = (BASE / p) if (BASE / p).exists() else pathlib.Path(p)
+        pz, px, py = s.get("crop", [100, 50, 30])
+        mask = "radial-gradient(ellipse 50% 58% at 50% 46%,#000 46%,rgba(0,0,0,0) 100%)"
+        pic = (f'<div style="position:absolute;left:0;right:0;top:0;height:{H}px;overflow:hidden;background:#000">'
+               f'<div style="position:absolute;inset:0;background:url(\'{bpath.resolve().as_uri()}\') {bx}% {by}%/cover;'
+               f'transform:scale({bz/100});transform-origin:{bx}% {by}%;filter:saturate(.85) brightness(.78) contrast(1.05)"></div></div>'
+               f'<div style="position:absolute;left:170px;right:170px;top:60px;height:{H-80}px;'
+               f'background:url(\'{ppath.resolve().as_uri()}\') {px}% {py}%/cover;transform:scale({pz/100});transform-origin:{px}% {py}%;'
+               f'-webkit-mask-image:{mask};mask-image:{mask}"></div>')
+        glow = ('<div style="position:absolute;left:0;right:0;top:0;height:%dpx;mix-blend-mode:multiply;'
+                'background:linear-gradient(to bottom,#f08a2e 0%%,rgba(240,138,46,.5) 38%%,rgba(240,138,46,0) 78%%)"></div>' % H)
+    elif p:
         pic = photo_bg(s, H, H)
         glow = ('<div style="position:absolute;left:0;right:0;top:0;height:%dpx;mix-blend-mode:multiply;'
                 'background:linear-gradient(to bottom,#f08a2e 0%%,rgba(240,138,46,.55) 38%%,rgba(240,138,46,0) 78%%)"></div>' % H)
@@ -268,7 +283,7 @@ def poster(s, i, n, meta):
     fade = f'<div style="position:absolute;left:0;right:0;top:{H-330}px;height:340px;background:linear-gradient(to bottom,rgba(0,0,0,0),#000 92%)"></div>'
     head = poster_caps(s["headline"])
     sub = f'<div class="psub">{esc(tidy(s["sub"]))}</div>' if s.get("sub") else ""
-    cred = " ".join(x for x in (f'来源：{esc(s["source"])}' if s.get("source") else "", esc(s["credit"]) if p and s.get("credit") else "") if x)
+    cred = " ".join(x for x in (f'来源：{esc(s["source"])}' if s.get("source") else "", esc(s["credit"]) if p and s.get("credit") else "", esc(s["bg_credit"]) if bgp and s.get("bg_credit") else "") if x)
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>{font_faces()}{CSS}{BRAND_CSS}
 html,body{{background:#000}}
 .band{{position:absolute;left:0;right:0;top:{H}px;bottom:0;background:#000}}

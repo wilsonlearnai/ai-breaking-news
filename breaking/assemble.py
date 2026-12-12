@@ -196,6 +196,10 @@ def main():
             m = re.search(r"[A-Za-z$]*[-]?[A-Za-z]*\d[\w.,%$+-]*", re.sub(r"\[\[|\]\]", "", s.get("headline", "")))
             if m: sl["hero"] = m.group(0).strip("-")
             print(f"POSTER_NO_PHOTO: no usable photo, hero={sl.get('hero') or 'brand panel'}", file=sys.stderr)
+        if lay == "poster" and ph and ph.get("face"):  # person in front, issue imagery behind: a real article image with no person in it
+            bg = next((p for p in pool if p is not ph and not p.get("who") and p.get("fit") != "contain"), None)
+            if bg:
+                sl["bg"] = bg["path"]; sl["bg_credit"] = bg["credit"].replace("图片：", "背景：", 1); sl["_bg_src"] = bg["_src"]
         slides.append(sl)
     post = {"meta": {"date": now.strftime("%d %b %Y").upper(), "kicker": KICK[d["region"]], "handle": HANDLE},
             "slides": slides}
