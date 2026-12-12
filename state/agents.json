@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-12T22:42:00+08:00",
+ "generated_myt": "2026-12-12T22:42:06+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48986764658",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "ok",
-   "last_myt": "2026-12-12T20:22:39+08:00",
+   "last_myt": "2026-12-12T22:42:06+08:00",
    "secs": null,
    "action": "Telegram sent; IG auto-post off",
-   "story_id": "20261212-2020-premier-inn-gumtree-and-jet2-among-compa"
+   "story_id": "20261212-2240-lot-polish-airlines-external-service-pro"
   }
  },
  "history": [
-  {
-   "at": "2026-12-12T03:32:05+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 13.7,
-   "story_id": "20261212-0331-openai-announces-gpt-6-3-astra-after-luk"
-  },
   {
    "at": "2026-12-12T03:32:09+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 3.3,
+   "story_id": "20261212-2240-lot-polish-airlines-external-service-pro"
+  },
+  {
+   "at": "2026-12-12T22:42:06+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; IG auto-post off",
+   "secs": null,
    "story_id": "20261212-2240-lot-polish-airlines-external-service-pro"
   }
  ]
