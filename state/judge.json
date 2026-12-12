@@ -180,5 +180,12 @@
   "audience_fit": 3,
   "reason": "Trend feature on security hiring amid attacks; no concrete new event.",
   "outlets": 1
+ },
+ "amazon-everyone.-humanoids-robots-wants": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Profile-style feature on Fauna Robotics' goals; no concrete new event.",
+  "outlets": 1
  }
 }
