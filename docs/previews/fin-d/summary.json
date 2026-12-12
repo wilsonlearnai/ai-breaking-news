@@ -1,0 +1,74 @@
+[
+ {
+  "headline": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+  "outlets": [
+   "BBC"
+  ],
+  "dir": "ryanair-and-jet2-hit-by-data-breach-on-5",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single striking fact is about 500,000 Ryanair passengers' data affected via Apexx.",
+  "slide_plan_reason": "One poster states Ryanair's confirmed breach figure and the third-party source.",
+  "stage_secs": {
+   "write": 13.5,
+   "verify": 0.1,
+   "assemble": 85.9,
+   "review": 3.3
+  },
+  "detect_secs": 9.4,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Nano Banana 3 brings precise creative control to your images",
+  "outlets": [
+   "Google DeepMind",
+   "Google AI blog"
+  ],
+  "dir": "nano-banana-3-brings-precise-creative-co",
+  "result": "held",
+  "checker": "OK",
+  "review": {
+   "pass": false,
+   "major": 1,
+   "minor": 0,
+   "why": "slide 1 bad_photo: The main picture is a distorted, blurry, AI-looking building ghosted over a faint Gemini app icon. It looks like a double image and is low quality. It doesn't clearly show the new image model or the 8K claim."
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single concrete fact is Google DeepMind launching Nano Banana 3 with upscaling up to 8K.",
+  "slide_plan_reason": "One standalone fact: Google launches the Nano Banana 3 image model, with 8K upscaling.",
+  "stage_secs": {
+   "write": 19.1,
+   "verify": 0.2,
+   "assemble": 59.2,
+   "review": 11.8
+  },
+  "detect_secs": 9.4,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+  "outlets": [
+   "TechCrunch"
+  ],
+  "dir": "ai-fintech-rogo-hits-3-75b-valuation-8-m",
+  "result": "render error",
+  "why": "exit -11: /home/runner/work/ai-breaking-news/ai-breaking-news/breaking/assemble.py:74: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  g = im.resize((8, 8)).convert(\"L\"); px = list(g.getdata()); m = sum(px) / 64"
+ }
+]

@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and has a clear hook. The picture is a text-heavy UI screenshot over a ghosted background with a cropped wordmark, so it must be replaced before posting.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The main picture is a product UI screenshot full of English text (\"For Meridian, lets build a @bol\", Agents list). The background is a blurry, ghosted group photo with a cropped \"Forge ahea\" wordmark showing behind it.",
+   "fix": "Replace it with a clean photo, such as the founder or a team/office shot with no UI text and no cropped signage. Remove the ghosted \"Forge ahead\" background."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

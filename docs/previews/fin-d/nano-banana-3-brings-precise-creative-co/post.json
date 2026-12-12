@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Google 推出\n新图像模型\n可放大至8K",
+   "layout": "poster",
+   "source": "Google DeepMind / Google AI blog",
+   "cutout_kind": "place",
+   "photo": "/tmp/dry/nano-banana-3-brings-precise-creative-co/web_02a84b4f.jpg",
+   "credit": "图片：Yahoo Finance UK",
+   "_src": "https://uk.finance.yahoo.com/news/google-start-long-awaited-move-104430155.html",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/nano-banana-3-brings-precise-creative-co/web_edb18950.jpg",
+   "bg_credit": "背景：Google Blog",
+   "_bg_src": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-app-now-on-mac-os/",
+   "cutout": "/tmp/dry/nano-banana-3-brings-precise-creative-co/cut_main.png"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and the hook is acceptable. The picture is the problem: a warped building blended with a blurred app icon looks broken and doesn't fit the story, so it needs replacing.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The main picture is a distorted, blurry, AI-looking building ghosted over a faint Gemini app icon. It looks like a double image and is low quality. It doesn't clearly show the new image model or the 8K claim.",
+   "fix": "Replace it with a single sharp, official Google/Gemini image-model visual or product graphic. Remove the ghosted building overlay."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

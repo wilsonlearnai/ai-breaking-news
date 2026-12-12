@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Rogo 融资\nUS$4亿\n估值US$37.5亿",
+   "layout": "poster",
+   "source": "TechCrunch",
+   "cutout_kind": "place",
+   "photo": "/tmp/dry/ai-fintech-rogo-hits-3-75b-valuation-8-m/web_e47aaff9.jpg",
+   "credit": "图片：Rogo",
+   "_src": "https://rogo.com/platform/agents",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/ai-fintech-rogo-hits-3-75b-valuation-8-m/web_0509aa3c.jpg",
+   "bg_credit": "背景：WSJ",
+   "_bg_src": "https://www.wsj.com/articles/bessemer-venture-partners-closes-second-buyout-fund-with-1-billion-8afabef0",
+   "cutout": "/tmp/dry/ai-fintech-rogo-hits-3-75b-valuation-8-m/cut_main.png"
+  }
+ ]
+}

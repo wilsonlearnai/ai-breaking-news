@@ -1,0 +1,37 @@
+{
+ "run": "fin-d",
+ "stories": [
+  {
+   "dir": "ai-fintech-rogo-hits-3-75b-valuation-8-m",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg"
+   ]
+  },
+  {
+   "dir": "nano-banana-3-brings-precise-creative-co",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  },
+  {
+   "dir": "ryanair-and-jet2-hit-by-data-breach-on-5",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  }
+ ]
+}

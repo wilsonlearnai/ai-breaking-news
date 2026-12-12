@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Ryanair 称\n50万乘客资料\n经 Apexx 外泄",
+   "layout": "poster",
+   "source": "BBC",
+   "cutout_kind": "object",
+   "photo": "/tmp/dry/ryanair-and-jet2-hit-by-data-breach-on-5/web_6310c30f.jpg",
+   "credit": "图片：Bloomberg.com",
+   "_src": "https://www.bloomberg.com/news/articles/2023-05-08/boeing-closes-in-on-mega-ryanair-deal-in-737-endorsement",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

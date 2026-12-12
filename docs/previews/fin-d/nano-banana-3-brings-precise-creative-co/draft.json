@@ -1,0 +1,66 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single concrete fact is Google DeepMind launching Nano Banana 3 with upscaling up to 8K.",
+ "slide_plan_reason": "One standalone fact: Google launches the Nano Banana 3 image model, with 8K upscaling.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Google 推出\n新图像模型\n可放大至8K",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Google DeepMind / Google AI blog",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Google DeepMind headquarters London",
+   "bg_query": "Google Gemini app logo",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月12日 —— Google DeepMind 宣布推出新图像模型 Nano Banana 3。",
+  "据 Google DeepMind,该 model 支持 image upscaling 最高至 8K,并可在多轮 prompt 中保持更好的 subject consistency。",
+  "Google 表示,用户今天起可在 Gemini app、Google AI Studio,以及 Adobe 和 Figma 等创作工具试用 Nano Banana 3。",
+  "Google 另在 Search 宣布,Nano Banana 3 将用于 Search 的图像创作与编辑。",
+  "来源:Google DeepMind / Google AI blog"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Google"
+ ],
+ "facts": [
+  {
+   "claim": "Google DeepMind introduces Nano Banana 3 image model",
+   "verbatim": "We’re introducing Nano Banana 3, our newest image model designed to give you precise control over your visual creations.",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+  },
+  {
+   "claim": "Supports upscaling up to 8K and better subject consistency across multi-turn prompts",
+   "verbatim": "The model delivers better subject consistency across multi-turn prompts and supports image upscaling up to 8K.",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+  },
+  {
+   "claim": "Available today in Gemini app, Google AI Studio, Adobe and Figma",
+   "verbatim": "You can try Nano Banana 3 starting today in the Gemini app, Google AI Studio, and creative tools like Adobe and Figma.",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+  },
+  {
+   "claim": "Nano Banana 3 used for image creation and editing in Search",
+   "verbatim": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+   "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+  }
+ ]
+}
