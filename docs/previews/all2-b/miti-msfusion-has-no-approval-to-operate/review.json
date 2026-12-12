@@ -1,0 +1,28 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and nothing is cut off. The main problem is the picture, which is a company logo on a globe graphic and not a story photo. The automatic date and number fact flags are not visual issues, so I left them out.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: month december not in sources",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: number 12 not in sources",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 0,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The main picture is a glowing globe with the MSFUSION logo or wordmark, taken from a video or promo still. It is not a photo of the story. The dim building background is also generic.",
+   "fix": "Replace it with a real photo tied to the story, such as the Kota Tinggi site, a data-centre exterior, or the MITI minister, with no logo graphic."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

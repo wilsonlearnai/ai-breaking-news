@@ -1,0 +1,26 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 马来西亚",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "MITI 确认\nMSFusion 未获\ndata centre 批准",
+   "layout": "poster",
+   "source": "Lowyat.NET",
+   "photo": "/tmp/dry/miti-msfusion-has-no-approval-to-operate/photo1.jpg",
+   "credit": "图片：Lowyat.NET",
+   "_src": "https://www.lowyat.net/wp-content/uploads/2026/12/MSFusion.webp",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/miti-msfusion-has-no-approval-to-operate/web_3765903b.jpg",
+   "bg_credit": "背景：RSP Architects",
+   "_bg_src": "https://rsp.design/project/miti-headquarters/",
+   "cutout": "/tmp/dry/miti-msfusion-has-no-approval-to-operate/cut_main.png"
+  }
+ ]
+}

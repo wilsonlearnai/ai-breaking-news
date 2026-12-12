@@ -1,0 +1,65 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Huang's own confirmation that Nvidia chips were diverted to China is the single standalone fact.",
+ "slide_plan_reason": "One poster states Huang's admission to the House intelligence committee that chips were diverted to China.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Huang 承认\nNvidia chip\n被转运至中国",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Jensen_Huang",
+   "source": "The Guardian / CNBC / Wired",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Nvidia CEO Jensen Huang",
+   "bg_query": "United States Capitol"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿，12月10日 —— Nvidia CEO Jensen Huang 在美国众议院情报委员会的闭门听证会上确认，Nvidia chip 已被转运至中国。",
+  "Huang 称相关报道显示 Nvidia chip「已被转运至中国」，但没有提供进一步证据。",
+  "Huang 说，Nvidia 将推出新计划，保留较小 cloud 供应商（例如 Megaspeed）所用 AI 系统的所有权。",
+  "委员会共和党主席 Rick Crawford 表示，对 Huang 无法回答议员的提问感到「失望」。",
+  "来源：The Guardian / CNBC / Wired"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "Huang testified before House intelligence committee in classified hearing on Thursday",
+   "verbatim": "Jensen Huang expressed regret as he appeared before a classified hearing in Washington DC on Thursday",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  },
+  {
+   "claim": "Huang confirmed chips diverted to China, no further proof",
+   "verbatim": "Huang also confirmed reports show “regrettably” that Nvidia chips “have been diverted to China”. He did not provide further proof of the diversion.",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  },
+  {
+   "claim": "New program for Nvidia to keep ownership of AI systems used by smaller cloud providers such as Megaspeed",
+   "verbatim": "The company is introducing a new program that would allow Nvidia to keep ownership of AI systems used by smaller cloud providers, such as Megaspeed, he said.",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  },
+  {
+   "claim": "Crawford disappointed",
+   "verbatim": "said he was “disappointed” at Huang’s inability to answer their questions during the nearly three-hour closed-door session",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  }
+ ]
+}

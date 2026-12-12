@@ -1,0 +1,81 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "MY",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is trade minister Johari saying MSFusion has no approval to operate data centres.",
+ "slide_plan_reason": "One poster states MITI's position that MSFusion has no data centre approval, leaving out the land and chip details.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "MITI 确认\nMSFusion 未获\ndata centre 批准",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Johari_Abdul_Ghani",
+   "source": "Reuters / Lowyat.NET",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Johari Abdul Ghani minister",
+   "bg_query": "Kota Tinggi Johor Malaysia"
+  }
+ ],
+ "caption_lines": [
+  "吉隆坡 —— 贸易部长 Johari Abdul Ghani 表示，MSFusion 没有获得在马来西亚运营 data centre 的批准。",
+  "据 Reuters 引述，Johari 在短讯中称：「as far as [MITI] is concerned, MSFusion has no approval to operate data centres」。",
+  "Reuters 报道，该公司在 2025年8月买下 52 acres 土地后，开始在柔佛发展大型 data centre 园区，规划电力配额为 300 MW。Reuters 本周早些时候到访时，现场有部分完工的建筑，但当时没有施工活动。",
+  "柔佛 data centre 发展协调委员会副主席 Lee Ting Han 说，地方当局没有下令停止该地点的施工。",
+  "此前，美国政府上月把两家与 Megaspeed 有关的马来西亚公司列入贸易黑名单，涉嫌把 NVIDIA AI chip 转运到受限制市场。MSFusion 是其中之一，另一家是 Speedmatrix。",
+  "来源：Reuters / Lowyat.NET"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#DataCentre"
+ ],
+ "facts": [
+  {
+   "claim": "Johari said MSFusion has no approval to operate data centres",
+   "verbatim": "as far as [MITI] is concerned, MSFusion has no approval to operate data centres",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  },
+  {
+   "claim": "Johari is trade minister and spoke by text message",
+   "verbatim": "Reuters cites trade minister Johari Abdul Ghani as saying in a text message",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  },
+  {
+   "claim": "Land purchase, 52 acres, August 2025, 300 MW",
+   "verbatim": "the company began developing a major data centre campus in Johor after buying 52 acres of land in August 2025, with a planned power allocation of 300 MW",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  },
+  {
+   "claim": "Partially completed structures, no construction activity",
+   "verbatim": "there were partially completed structures at the site during a visit by the outlet earlier in the week, though there was no construction activity at the time of the visit",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  },
+  {
+   "claim": "Lee Ting Han said authorities have not ordered construction to stop",
+   "verbatim": "Lee Ting Han, the deputy chair of Johor's data centre development coordination committee, as saying that local authorities have not ordered construction at the site to stop",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  },
+  {
+   "claim": "US blacklist of two Malaysian companies",
+   "verbatim": "the US government added two Malaysian companies linked to Megaspeed to its trade blacklist over concerns that they were involved in diverting NVIDIA AI chips to restricted markets",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  },
+  {
+   "claim": "Speedmatrix is the other company",
+   "verbatim": "The other Malaysian subsidiary of Megaspeed on the US trade blacklist is Speedmatrix.",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  }
+ ]
+}

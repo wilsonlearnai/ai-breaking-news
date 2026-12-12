@@ -1,0 +1,25 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Woolworths\n遭黑客入侵\n最多 14M 客户",
+   "layout": "poster",
+   "source": "The Guardian",
+   "photo": "/tmp/dry/supermarkets-banks-government-department/web_8c8d237f.jpg",
+   "credit": "图片：Bloomberg",
+   "_src": "https://www.bloomberg.com/news/articles/2026-12-12/woolworths-shelves-thin-out-as-stores-feel-cyberattack-effects",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/supermarkets-banks-government-department/web_4912d721.jpg",
+   "bg_credit": "背景：Sandrick Project Directions",
+   "_bg_src": "https://sandrick.com/gallery/woolworths-head-office/"
+  }
+ ]
+}

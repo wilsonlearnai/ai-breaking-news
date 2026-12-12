@@ -1,0 +1,26 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Nscale 暂停\nAnthropic\n数据中心建设",
+   "layout": "poster",
+   "source": "The Guardian",
+   "photo": "/tmp/dry/uk-firm-nscale-halts-work-on-anthropic-d/web_a97bc38d.jpg",
+   "credit": "图片：The Energy Mag",
+   "_src": "https://www.theenergymag.com/news/2026-03-13/nscale-west-virginia-ai",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/uk-firm-nscale-halts-work-on-anthropic-d/web_5101e94b.jpg",
+   "bg_credit": "背景：WSJ",
+   "_bg_src": "https://www.wsj.com/video/series/open-office/inside-nvidia-hq-heres-what-a-2-trillion-companys-office-looks-like/94125B90-CCA4-46CF-B0DA-D1CBBDB7645B",
+   "cutout": "/tmp/dry/uk-firm-nscale-halts-work-on-anthropic-d/cut_main.png"
+  }
+ ]
+}

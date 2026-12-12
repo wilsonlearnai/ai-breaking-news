@@ -1,0 +1,54 @@
+{
+ "run": "all2-b",
+ "stories": [
+  {
+   "dir": "jensen-huang-expresses-regret-in-testimo",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  },
+  {
+   "dir": "miti-msfusion-has-no-approval-to-operate",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg"
+   ]
+  },
+  {
+   "dir": "supermarkets-banks-government-department",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  },
+  {
+   "dir": "time-magazine-names-anthropic-ceo-dario",
+   "files": [
+    "draft.json"
+   ]
+  },
+  {
+   "dir": "uk-firm-nscale-halts-work-on-anthropic-d",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  }
+ ]
+}
