@@ -1,0 +1,86 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is Time naming Anthropic CEO Dario Amodei its 2026 Person of the Year.",
+ "slide_plan_reason": "One clear fact: Time's 2026 Person of the Year is Dario Amodei, so the poster states only that.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Time 评选\nDario Amodei\n为年度人物",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Dario_Amodei",
+   "source": "The Guardian / BBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Dario Amodei Anthropic CEO",
+   "bg_query": "Anthropic headquarters San Francisco"
+  }
+ ],
+ "caption_lines": [
+  "美国，12月12日 —— Time 杂志评选 Anthropic CEO Dario Amodei 为 2026 年度人物（Person of the Year）。",
+  "Time 编辑总监 Sam Jacobs 在致读者信中表示，评选原因包括 Amodei 开创新形态的智能，并带领一场划时代的竞赛。",
+  "Time 说：「More than anyone else, Amodei is the author of this dizzying moment」，指 AI 能力快速扩张的这一刻。",
+  "Amodei 现年 43 岁，2021 年与妹妹 Daniela 及另外五人共同创办 Anthropic。",
+  "此前，Time 在去年评选「the architects of AI」为年度人物，当中包括 Amodei、Jensen Huang、Mark Zuckerberg、Elon Musk 和 Fei-Fei Li。",
+  "来源：The Guardian / BBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Anthropic"
+ ],
+ "facts": [
+  {
+   "claim": "Time named Amodei 2026 Person of the Year",
+   "verbatim": "Time magazine has named Dario Amodei, the chief executive of artificial intelligence (AI) giant Anthropic, as its 2026 Person of the Year.",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Anthropic CEO and founder; Sam Jacobs editor-in-chief; letter to readers",
+   "verbatim": "Dario Amodei is TIME’s 2026 Person of the Year,” Sam Jacobs, Time’s editor-in-chief, wrote in a letter to readers.",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic"
+  },
+  {
+   "claim": "Reasons cited: pioneering new intelligence, leading race",
+   "verbatim": "For pioneering a new form of intelligence, for giving voice to the promise and the risks of this new age, and for leading an epoch-­defining race",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic"
+  },
+  {
+   "claim": "Time quote",
+   "verbatim": "\"More than anyone else, Amodei is the author of this dizzying moment,\" in the rapidly expanding capabilities of AI, the magazine said.",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Age 43 and co-founded Anthropic in 2021 with sister Daniela and five others",
+   "verbatim": "In 2020, Amodei left the firm and the following year co-founded Anthropic with his sister Daniela and five others who had also recently quit OpenAI.",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Age 43",
+   "verbatim": "Since then, the 43-year-old has become known as a high-profile voice in Silicon Valley warning that increasingly powerful AI systems could pose catastrophic risks to humanity.",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Last year Time named architects of AI, list members",
+   "verbatim": "Along with Amodei, that list included Nvidia boss Jensen Huang, Meta's Mark Zuckerberg, X owner Elon Musk and AI \"godmother\" Fei-Fei Li.",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Last year Time named architects of AI",
+   "verbatim": "Last year, Time also heralded the technology as it named \" the architects of AI \" as its Person of the Year, rather than recognising one individual.",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  }
+ ]
+}

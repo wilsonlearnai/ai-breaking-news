@@ -1,0 +1,70 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Huang's announced change in how Nvidia sells AI systems is a concrete action that stands alone without any accusation.",
+ "slide_plan_reason": "One poster stating Nvidia's new program to keep ownership of AI systems used by smaller cloud providers, as Huang told the committee.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Nvidia 将保留\n小型云商的\nAI 系统所有权",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Jensen_Huang",
+   "source": "The Guardian / Wired",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Jensen Huang Nvidia CEO",
+   "bg_query": "United States Capitol Washington"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿，12月10日 —— Nvidia CEO 黄仁勋（Jensen Huang）在美国众议院情报委员会的闭门听证会上表示，Nvidia 将推出新计划，保留小型云服务商所使用的 AI 系统的所有权。",
+  "黄仁勋说，该计划将对这些云服务商采用「end-to-end compliance business model」，其中包括 software chip tracking。",
+  "Wired 报道，Nvidia 也将要求云合作伙伴披露其客户。",
+  "「如果这个模式早已实施，Megaspeed 引发的转运疑虑就能得到解决：云服务商无法转售自己并不拥有的系统。」黄仁勋在听证会上说。",
+  "来源：The Guardian / Wired"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "Nvidia program to keep ownership of AI systems used by smaller cloud providers",
+   "verbatim": "The company is introducing a new program that would allow Nvidia to keep ownership of AI systems used by smaller cloud providers, such as Megaspeed, he said.",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  },
+  {
+   "claim": "End-to-end compliance model with chip tracking",
+   "verbatim": "The program would adopt an “end-to-end compliance business model” for these providers that would include software chip tracking.",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  },
+  {
+   "claim": "Huang quote on cloud providers",
+   "verbatim": "a cloud provider cannot resell systems it does not own,” Huang said.",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  },
+  {
+   "claim": "Closed-door House intelligence committee session",
+   "verbatim": "Huang took questions before a closed-door session of the intelligence committee in the US House of Representatives",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  },
+  {
+   "claim": "Cloud partners must disclose customers",
+   "verbatim": "Nvidia would overhaul how it sells its AI systems overseas by retaining ownership of the computers and requiring cloud partners to disclose their customers",
+   "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/"
+  }
+ ]
+}

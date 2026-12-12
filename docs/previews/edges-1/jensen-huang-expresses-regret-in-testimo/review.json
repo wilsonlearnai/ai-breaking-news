@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The layout is clean. The headline is fully readable and nothing is cut off. The face looks like Jensen Huang, which matches the headline, and the Capitol background fits. There is no blank area, and no untranslated English beyond names and labels. The only issue is a vague headline with no concrete striking fact (minor).",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: sources contain allegation language but slides carry no 指控/否认/称 label",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 0,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "Headline is vague: 'retain ownership of AI systems' with no striking fact or number, and the point of the story is unclear to a reader.",
+   "fix": "Rewrite the headline with a concrete striking fact (what, how much, or who is affected), e.g. add a number or the deal context."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

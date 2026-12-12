@@ -1,0 +1,46 @@
+[
+ {
+  "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
+  "outlets": [
+   "The Guardian",
+   "BBC"
+  ],
+  "dir": "time-magazine-names-anthropic-ceo-dario",
+  "result": "render error",
+  "why": "\u001b[0;93m2026-12-12 07:37:32.678821630 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
+ },
+ {
+  "headline": "Jensen Huang expresses regret in testimony before House intelligence committee",
+  "outlets": [
+   "The Guardian",
+   "CNBC",
+   "Wired",
+   "BBC"
+  ],
+  "dir": "jensen-huang-expresses-regret-in-testimo",
+  "result": "held",
+  "checker": "HOLD:\n- sources contain allegation language but slides carry no 指控/否认/称 label",
+  "review": {
+   "pass": false,
+   "major": 1,
+   "minor": 1,
+   "why": "slide 0 fact_check: Checker: sources contain allegation language but slides carry no 指控/否认/称 label"
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "Huang's announced change in how Nvidia sells AI systems is a concrete action that stands alone without any accusation.",
+  "slide_plan_reason": "One poster stating Nvidia's new program to keep ownership of AI systems used by smaller cloud providers, as Huang told the committee.",
+  "stage_secs": {
+   "write": 31.0,
+   "verify": 0.1,
+   "assemble": 32.8,
+   "review": 8.1
+  },
+  "detect_secs": 9.2,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]
