@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-12T09:31+08:00",
+ "generated_myt": "2026-12-12T09:36+08:00",
  "top": [
   {
    "key": "6.3-astra-gpt-introducing",
@@ -9,11 +9,11 @@
    "outlets": 6
   },
   {
-   "key": "amodei-anthropic-magazine-names-person",
-   "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
-   "score": 30,
+   "key": "ceo-huang-jensen-nvidia-resigns",
+   "headline": "Jensen Huang resigns as Nvidia CEO",
+   "score": 26,
    "bar": 12,
-   "outlets": 3
+   "outlets": 4
   },
   {
    "key": "anthropic-datacentre-financing-nscale-pressures",
@@ -23,18 +23,18 @@
    "outlets": 2
   },
   {
-   "key": "china-concerns-diverted-nvidia-safeguards",
+   "key": "amodei-anthropic-dario-magazine-person",
+   "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
+   "score": 22,
+   "bar": 12,
+   "outlets": 2
+  },
+  {
+   "key": "chips-concerns-diverted-nvidia-safeguards",
    "headline": "Nvidia's Huang rolls out new safeguards after concerns over chips diverted to China",
    "score": 21,
    "bar": 12,
    "outlets": 3
-  },
-  {
-   "key": "erases-jensen-nvidia-return-since",
-   "headline": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
-   "score": 18,
-   "bar": 12,
-   "outlets": 2
   }
  ]
 }
