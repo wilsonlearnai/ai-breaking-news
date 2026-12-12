@@ -135,6 +135,13 @@ def main():
     jpgs = sorted(post.glob("slide*.jpg"), key=lambda p: int(re.sub(r"\D", "", p.stem) or 0))
     if not jpgs: print("no slides to review"); sys.exit(1)
     auto = code_checks(d, jpgs)
+    try:  # subject must clear the headline band (objects/places); a person's lower body may fade into it
+        import cutout
+        for i, r in enumerate(json.loads((post / "post.json").read_text("utf-8"))["slides"], 1):
+            c = r.get("cutout")
+            if c and pathlib.Path(c).exists() and cutout.overlaps_band(c, r.get("cutout_kind") or "person"):
+                auto.append({"slide": i, "kind": "text_cut", "severity": "major", "detail": "the main subject runs into the black headline band", "fix": "use a photo where one whole subject fits above the headline band"})
+    except Exception as e: print("band check skipped:", e, file=sys.stderr)
     # ✅ Checker problems the Writer can fix (wrong face, banned phrase, number not in sources...) go into the same
     # one rewrite; source problems (too few outlets) can't be fixed by rewriting, so they stay with the Checker.
     vf = post / "verify.json"

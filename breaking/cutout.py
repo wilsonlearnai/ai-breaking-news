@@ -33,7 +33,8 @@ def _touch(a):
     """Which photo borders the subject runs into (alpha>128 over a real stretch of that border)."""
     h, w = a.shape; t = max(2, int(0.015 * min(h, w)))
     return {"top": float((a[:t] > 128).any(axis=0).mean()) > 0.04, "left": float((a[:, :t] > 128).any(axis=1).mean()) > 0.04,
-            "right": float((a[:, -t:] > 128).any(axis=1).mean()) > 0.04}
+            "right": float((a[:, -t:] > 128).any(axis=1).mean()) > 0.04,
+            "bottom": float((a[-t:] > 128).any(axis=0).mean()) > 0.04}
 
 def _single_big(a, big):
     """One dominant, centred subject: the largest blob holds >=85% of the mask (no scattered clip-art); for objects it must also be large."""
@@ -55,7 +56,7 @@ def usable(im, big=False):
     try:
         im = im.convert("RGB"); im.thumbnail((900, 900))
         a = np.asarray(mask_of(im)); cover = float((a > 128).mean())
-        return 0.12 <= cover <= 0.92 and not any(_touch(a).values()) and _single_big(a, big)
+        return 0.12 <= cover <= 0.92 and not any(v for k, v in _touch(a).items() if big is not False or k != "bottom") and _single_big(a, big)
     except Exception:
         return False
 
@@ -71,7 +72,7 @@ def cut(im, dest, big=False):
         cover = float((a > 128).mean())
         if not 0.12 <= cover <= 0.92:
             print(f"cutout skipped (subject covers {cover:.0%})", file=sys.stderr); return None
-        t = _touch(a)
+        t = {k: v for k, v in _touch(a).items() if big is not False or k != "bottom"}  # objects/places must be whole at the bottom too
         if any(t.values()):
             print("cutout skipped (subject runs into the photo border:", [k for k, v in t.items() if v], ")", file=sys.stderr); return None
         if not _single_big(a, big):
@@ -85,3 +86,21 @@ def cut(im, dest, big=False):
         return str(dest)
     except Exception as e:
         print("cutout failed:", str(e)[:150], file=sys.stderr); return None
+
+
+# poster geometry shared with build.py (H=930; objects/places end CUT_BOTTOM above the band, start >= CUT_TOP from the top)
+H, CUT_BOTTOM, CUT_TOP, MAXW = 930, 120, 130, 960
+
+def placed_box(path):
+    """(left, top, right, bottom) in poster px of an object/place cut-out as build.py lays it out (object-fit contain inside the safe zone)."""
+    w, h = Image.open(path).size
+    sc = min(MAXW / w, (H - CUT_BOTTOM - CUT_TOP) / h, 1e9)
+    sc = min(sc, (H - CUT_BOTTOM - CUT_TOP) / h)
+    pw, ph = w * sc, h * sc
+    bottom = H - CUT_BOTTOM
+    return ((1080 - pw) / 2, bottom - ph, (1080 + pw) / 2, bottom)
+
+def overlaps_band(path, kind):
+    """True when the subject would run into the black headline band. A person's lower body may fade into it; objects/places never."""
+    if kind == "person": return False
+    return placed_box(path)[3] > H - CUT_BOTTOM + 1 or placed_box(path)[1] < CUT_TOP - 1
