@@ -50,7 +50,7 @@ def openverse(query):
     return out
 
 NEWS = re.compile(r"bbc|reuters|apnews|ap\.org|cnbc|theguardian|bloomberg|economist|ft\.com|cnn|nytimes|wsj|washingtonpost|techcrunch|theverge|wired|arstechnica|engadget|straitstimes|channelnewsasia|cna\.|thestar|nst\.com|malaymail|theedge|lowyat|soyacincau|forbes|axios|politico|aljazeera|dw\.com|nbcnews|abcnews|cbsnews|sky|independent\.co|irishtimes|rte\.ie|wikipedia|wikimedia", re.I)
-GENERIC = {"aircraft", "headquarters", "building", "photo", "office", "plane", "terminal", "airport", "logo", "screen", "stage", "hq", "campus", "exterior", "interior", "official", "news", "image", "the", "and", "with"}
+GENERIC = {"portrait", "aircraft", "headquarters", "building", "photo", "office", "plane", "terminal", "airport", "logo", "screen", "stage", "hq", "campus", "exterior", "interior", "official", "news", "image", "the", "and", "with"}
 
 def tokens(query):
     t = [w.lower() for w in re.findall(r"[A-Za-z0-9]{3,}", query)]
@@ -63,7 +63,7 @@ def sharp(im):
     lap = g[1:-1, 1:-1] * 4 - g[:-2, 1:-1] - g[2:, 1:-1] - g[1:-1, :-2] - g[1:-1, 2:]
     return float(lap.var())
 
-def _check(c, who_ok, helpers, toks):
+def _check(c, who_ok, helpers, toks, reject=None):
     """Download one candidate, apply the hard photo rules, and score it. Returns (score, image) or None."""
     fetch, flat_card, n_faces = helpers
     u = c.get("url") or ""
@@ -76,12 +76,13 @@ def _check(c, who_ok, helpers, toks):
         im = fetch(u)
         if im.width < 900 or im.width / im.height < 0.9 or flat_card(im): return None
         if not who_ok and n_faces(im) > 0: return None
+        if reject and reject(im): return None
         sc = 3 * min(hits, 3) + (3 if NEWS.search(c["credit"] + " " + (c.get("page") or "")) else 0) + (1 if im.width >= 1600 else 0) + min(sharp(im) / 150, 3)
         return sc, im
     except Exception:
         return None
 
-def find(query, out, who_ok, helpers, exclude=()):
+def find(query, out, who_ok, helpers, exclude=(), reject=None):
     """Best-scoring real photo for the query (name in title, news domain, size, sharpness), or None. helpers = (fetch, flat_card, n_faces)."""
     out = pathlib.Path(out); toks = tokens(query)
     sources = []
@@ -91,7 +92,7 @@ def find(query, out, who_ok, helpers, exclude=()):
         try: cands = [c for c in fn() if c.get("url") and c["url"] not in exclude and c.get("page") not in exclude]
         except Exception as e:
             print(f"imgsearch {name} failed: {str(e)[:100]}", file=sys.stderr); continue
-        with ThreadPoolExecutor(6) as ex: res = list(ex.map(lambda c: _check(c, who_ok, helpers, toks), cands))
+        with ThreadPoolExecutor(6) as ex: res = list(ex.map(lambda c: _check(c, who_ok, helpers, toks, reject), cands))
         scored = sorted(((r[0], c, r[1]) for c, r in zip(cands, res) if r), key=lambda x: -x[0])
         if scored:
             sc, c, im = scored[0]

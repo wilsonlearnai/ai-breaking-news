@@ -155,12 +155,12 @@ def wiki_bg(title, out, src_txt):
     except Exception: return None
     return {"path": ph["path"], "credit": "背景：Wikimedia Commons", "_src": ph["_src"]}
 
-def web_photo(query, out, who_ok=False, exclude=()):
+def web_photo(query, out, who_ok=False, exclude=(), reject=None):
     """Real online photo of the entity (SerpAPI Google Images if SERPAPI_KEY is set, else Wikimedia Commons / Openverse). Never raises."""
     if not query: return None
     try:
         import imgsearch
-        return imgsearch.find(query, out, who_ok, (fetch, flat_card, n_faces), set(exclude))
+        return imgsearch.find(query, out, who_ok, (fetch, flat_card, n_faces), set(exclude), reject)
     except Exception as e:
         print("web photo failed", e, file=sys.stderr); return None
 
@@ -175,7 +175,12 @@ def poster_images(s, pool, out, src_txt):
     Back = a different real image of the place/product/brand at the centre of the issue, shown faintly. Returns (front, back); front None -> hold."""
     front = None
     if s.get("face"):
+        import cutout
         front = face_photo(s["face"], out, src_txt)
+        if front and cutout.top_clipped(Image.open(front["path"])):  # hair/head sliced by the photo's top edge: look for a portrait with room around the head
+            print("face photo clipped at the top; searching another portrait of", s["face"], file=sys.stderr)
+            alt = web_photo(s["face"].replace("_", " ") + " portrait", out, who_ok=True, reject=cutout.top_clipped)
+            if alt: front = dict(alt, face=True)
         if front: front = dict(front, who={s["face"].split("_")[-1]})
     q = (s.get("front_query") or entity_of(s) or "").strip()
     if not front and q:

@@ -29,7 +29,23 @@ def mask_of(im):
     y = (y - y.min()) / max(float(y.max() - y.min()), 1e-6)
     return Image.fromarray((y * 255).astype(np.uint8)).resize(im.size, Image.LANCZOS)
 
+def _touch(a):
+    """Which photo borders the subject runs into (alpha>128 over a real stretch of that border)."""
+    h, w = a.shape; t = max(2, int(0.015 * min(h, w)))
+    return {"top": float((a[:t] > 128).any(axis=0).mean()) > 0.05, "left": float((a[:, :t] > 128).any(axis=1).mean()) > 0.05,
+            "right": float((a[:, -t:] > 128).any(axis=1).mean()) > 0.05}
+
+def top_clipped(im):
+    """True when the subject's head/top is cut off by the photo's top edge (hair sliced flat): such a photo must not be cut out."""
+    try:
+        im = im.convert("RGB"); im.thumbnail((900, 900))
+        return _touch(np.asarray(mask_of(im)))["top"]
+    except Exception:
+        return False
+
 def cut(im, dest):
+    """RGBA cut-out of the main subject, or None. Edges: firm alpha, 1px erode (kills the light halo), soft 2px feather;
+    sides where the subject runs into the photo border fade out over ~12% of the width so no hard vertical chop shows."""
     try:
         im = im.convert("RGB"); im.thumbnail((1600, 1600))
         m = mask_of(im)
@@ -37,8 +53,17 @@ def cut(im, dest):
         cover = float((a > 128).mean())
         if not 0.12 <= cover <= 0.92:  # nothing found, or the whole frame: not a usable cut-out
             print(f"cutout skipped (subject covers {cover:.0%})", file=sys.stderr); return None
-        m = m.point(lambda v: 0 if v < 70 else 255 if v > 140 else int((v - 70) / 70 * 255))  # firm alpha: no see-through patches inside the subject
-        m = m.filter(ImageFilter.GaussianBlur(1.2))  # soft edge so it sits in the scene
+        t = _touch(a)
+        if t["top"]:
+            print("cutout skipped (subject touches the top edge: head clipped)", file=sys.stderr); return None
+        m = m.point(lambda v: 0 if v < 70 else 255 if v > 140 else int((v - 70) / 70 * 255))  # firm alpha
+        m = m.filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(2.0))  # erode the halo, then feather
+        arr = np.asarray(m, dtype=np.float32)
+        h, w = arr.shape; ramp = max(8, int(0.12 * w))
+        r = np.linspace(0.0, 1.0, ramp, dtype=np.float32)
+        if t["left"]: arr[:, :ramp] *= r[None, :]
+        if t["right"]: arr[:, -ramp:] *= r[::-1][None, :]
+        m = Image.fromarray(arr.clip(0, 255).astype(np.uint8))
         rgba = im.copy(); rgba.putalpha(m)
         box = m.point(lambda v: 255 if v > 40 else 0).getbbox()
         if box: rgba = rgba.crop(box)

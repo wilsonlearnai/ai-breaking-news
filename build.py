@@ -263,7 +263,7 @@ def poster(s, i, n, meta):
                f'<div style="position:absolute;inset:0;background:url(\'{pathlib.Path(bgp).resolve().as_uri()}\') {bx}% {by}%/cover;'
                f'transform:scale({bz/100});transform-origin:{bx}% {by}%;filter:saturate(.6) brightness(.5) contrast(1.0) blur(2px)"></div>'
                f'<img src="{pathlib.Path(cut).resolve().as_uri()}" style="position:absolute;left:50%;bottom:-10px;transform:translateX(-50%);'
-               f'max-width:1020px;max-height:{H-70}px;filter:drop-shadow(0 12px 44px rgba(0,0,0,.65))"></div>')
+               f'max-width:1020px;max-height:{H-70}px;filter:drop-shadow(0 12px 44px rgba(0,0,0,.65));-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 72%,rgba(0,0,0,0) 99%);mask-image:linear-gradient(to bottom,#000 0,#000 72%,rgba(0,0,0,0) 99%)"></div>')
         glow = ('<div style="position:absolute;left:0;right:0;top:0;height:%dpx;mix-blend-mode:multiply;'
                 'background:linear-gradient(to bottom,#f08a2e 0%%,rgba(240,138,46,.35) 38%%,rgba(240,138,46,0) 78%%)"></div>' % H)
     elif p and bgp and (BASE / bgp).exists() or p and bgp and pathlib.Path(bgp).exists():
