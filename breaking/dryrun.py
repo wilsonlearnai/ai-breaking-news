@@ -27,13 +27,14 @@ def tg_preview(s, out):
     jpgs = sorted(out.glob("slide*.jpg"), key=lambda q: int(re.sub(r"\D", "", q.stem) or 0))
     telegram(txt, jpgs)
 
+import threading
 DETECT = {}
-TIMES = {}  # per-story stage seconds (summed over rewrites), filled by py()
+_TL = threading.local()  # stage seconds per story (each story runs in its own thread)  # per-story stage seconds (summed over rewrites), filled by py()
 def py(*a):
     t0 = time.time()
     try: return _py(*a)
     finally:
-        k = pathlib.Path(str(a[0])).stem; TIMES[k] = round(TIMES.get(k, 0) + time.time() - t0, 1)
+        T = _TL.__dict__.setdefault('t', {}); k = pathlib.Path(str(a[0])).stem; T[k] = round(T.get(k, 0) + time.time() - t0, 1)
 
 def _py(*a):
     r = subprocess.run([sys.executable, *map(str, a)], capture_output=True, text=True, encoding="utf-8")
@@ -42,6 +43,7 @@ def _py(*a):
 def last(r): return json.loads(r.stdout.strip().splitlines()[-1]) if r.stdout.strip() else {}
 
 def one(cl, out):
+    _TL.t = {}
     out.mkdir(parents=True, exist_ok=True)
     (out / "cluster.json").write_text(json.dumps(cl, ensure_ascii=False, indent=1), "utf-8")
     res = {"headline": cl["headline"], "outlets": [s["outlet"] for s in cl["sources"]], "dir": out.name}
@@ -66,7 +68,7 @@ def one(cl, out):
             "checker": "OK" if v.returncode == 0 else v.stdout.strip()[:300],
             "review": rv, "rewrites": rewrites, "slides": len(d["slides"]), "format": d.get("format", "carousel"), "arc": d.get("arc", ""),
             "arc_reason": d.get("arc_reason", ""), "slide_plan_reason": d.get("slide_plan_reason", ""),
-            "stage_secs": dict(TIMES), "detect_secs": DETECT.get("s"),
+            "stage_secs": dict(_TL.__dict__.get("t", {})), "detect_secs": DETECT.get("s"),
             "purposes": [s.get("purpose", "") for s in d["slides"]]}
 
 def main():
