@@ -101,6 +101,7 @@ Any arc: hook (who + number or action) -> how / mechanism -> who said what -> ou
 POST FORMAT (your call per story; set "format")
 - "poster": ONE announcement image, for a story that is one fact with one number and nothing to unpack (a salary cut, a funding round, a ban, a price, a launch date). "slides" then holds exactly ONE slide with layout "poster". Set arc to "numbers" and say in slide_plan_reason why one image is enough.
   Poster slide (@beritaks look: a face or story photo fills the top, the headline sits in a black band below): kicker ""; headline = 2 to 3 lines separated by \n, each at most 8 Chinese characters or 12 Latin characters; do NOT use [[ ]]; keep numbers glued to their unit (US$2.5B, 2.9Wh); body = [] (leave empty); sub = ONLY for an allegation: the label 指控，未证实 or 否认 (otherwise ""); hero = the big key figure (e.g. "US$2.5B", "92%") or, when there is no figure, a very short key word (≤6 CJK / ≤10 Latin chars) shown in the top panel. ALWAYS fill hero unless you set a face of a public figure that the sources name; photos cannot be relied on; teaser ""; rows/cols/events []; face as for any slide (same rules); purpose "announcement".
+  bg_wiki (posters that have a face): English Wikipedia page title of the ORGANISATION, PLACE or INSTITUTION at the centre of the story, whose lead photo can sit behind the person (e.g. "United_States_Capitol", "Nvidia", "Woolworths_Group", "Changi_Airport"); its name must appear in the sources; never a person; "" when none fits or for carousels.
   A poster states ONE fact and may ignore the rest of the sources; is_allegation is judged on the poster itself. A poster needs a face (set "face") or a hero number. If you have neither, choose carousel.
   Allegations can be posters, but sub must then be 指控，未证实 or 否认, and the face rules apply.
 - "carousel": 3-7 slides, for stories with sides, a timeline, several numbers or a mechanism to explain. Everything below about slides, arcs and teasers applies to carousels. When unsure, choose carousel.
@@ -142,7 +143,7 @@ SCHEMA = {"type": "object", "additionalProperties": False,
     "arc_reason": {"type": "string"},
     "slide_plan_reason": {"type": "string"},
     "slides": {"type": "array", "items": {"type": "object", "additionalProperties": False,
-        "required": ["purpose", "kicker", "layout", "headline", "size", "attr", "body", "rows", "cols", "events", "teaser", "face", "source", "hero", "sub"],
+        "required": ["purpose", "kicker", "layout", "headline", "size", "attr", "body", "rows", "cols", "events", "teaser", "face", "source", "hero", "sub", "bg_wiki"],
         "properties": {"purpose": {"type": "string"}, "kicker": {"type": "string"},
                        "layout": {"type": "string", "enum": ["photo", "quote", "table", "versus", "timeline", "text", "poster"]},
                        "headline": {"type": "string"}, "size": {"type": "integer"}, "attr": {"type": "string"},
@@ -154,7 +155,7 @@ SCHEMA = {"type": "object", "additionalProperties": False,
                        "events": {"type": "array", "items": {"type": "object", "additionalProperties": False, "required": ["date", "event"],
                                   "properties": {"date": {"type": "string"}, "event": {"type": "string"}}}},
                        "teaser": {"type": "string"}, "face": {"type": "string"}, "source": {"type": "string"},
-                       "hero": {"type": "string"}, "sub": {"type": "string"}}}},
+                       "hero": {"type": "string"}, "sub": {"type": "string"}, "bg_wiki": {"type": "string"}}}},
     "caption_lines": {"type": "array", "items": {"type": "string"}},
     "hashtags": {"type": "array", "items": {"type": "string"}},
     "facts": {"type": "array", "items": {"type": "object", "additionalProperties": False,

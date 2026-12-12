@@ -130,6 +130,21 @@ def face_photo(title, out, src_txt):
     except Exception as e:
         print("face failed", title, e, file=sys.stderr); return None
 
+def wiki_bg(title, out, src_txt):
+    """Poster background: lead photo of the English Wikipedia page of the organisation/place at the centre of the story
+    (Wikimedia Commons). Its name must be in the sources, and the picture must show no person."""
+    name = title.replace("_", " ")
+    if name.split()[-1].lower() not in src_txt.lower():
+        print("bg skipped (not in sources):", name, file=sys.stderr); return None
+    ph = face_photo(title, out, src_txt)
+    if not ph: return None
+    try:
+        im = Image.open(ph["path"])
+        if _FACES is not None and n_faces(im) > 0:
+            print("bg skipped (shows a person):", name, file=sys.stderr); return None
+    except Exception: return None
+    return {"path": ph["path"], "credit": "背景：Wikimedia Commons", "_src": ph["_src"]}
+
 def slide_txt(s):
     return " ".join([s.get("headline", ""), s.get("attr", ""), *s.get("body", []),
                      *(f'{r["k"]} {r["v"]}' for r in s.get("rows") or [])])
@@ -200,6 +215,9 @@ def main():
             bg = next((p for p in pool if p is not ph and not p.get("who") and p.get("fit") != "contain"), None)
             if bg:
                 sl["bg"] = bg["path"]; sl["bg_credit"] = bg["credit"].replace("图片：", "背景：", 1); sl["_bg_src"] = bg["_src"]
+            elif s.get("bg_wiki"):  # no person-free article image: the Writer names the organisation/place whose Wikipedia photo fits
+                bw = wiki_bg(s["bg_wiki"], out, src_txt)
+                if bw: sl["bg"] = bw["path"]; sl["bg_credit"] = bw["credit"]; sl["_bg_src"] = bw["_src"]
         slides.append(sl)
     post = {"meta": {"date": now.strftime("%d %b %Y").upper(), "kicker": KICK[d["region"]], "handle": HANDLE},
             "slides": slides}
