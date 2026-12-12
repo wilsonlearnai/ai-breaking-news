@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-12T19:17:22+08:00",
+ "generated_myt": "2026-12-12T19:17:29+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48967570358",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "ok",
-   "last_myt": "2026-12-12T14:51:38+08:00",
+   "last_myt": "2026-12-12T19:17:29+08:00",
    "secs": null,
    "action": "Telegram sent; IG auto-post off",
-   "story_id": "20261212-1450-ryanair-reports-data-breach-affecting-50"
+   "story_id": "20261212-1915-jet2-joins-ryanair-flagging-third-party"
   }
  },
  "history": [
-  {
-   "at": "2026-12-12T00:11:43+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "26/26 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 35.7,
-   "story_id": null
-  },
   {
    "at": "2026-12-12T00:26:29+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 4.9,
+   "story_id": "20261212-1915-jet2-joins-ryanair-flagging-third-party"
+  },
+  {
+   "at": "2026-12-12T19:17:29+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; IG auto-post off",
+   "secs": null,
    "story_id": "20261212-1915-jet2-joins-ryanair-flagging-third-party"
   }
  ]
