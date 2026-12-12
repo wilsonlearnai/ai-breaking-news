@@ -170,6 +170,30 @@ def entity_of(s):
     m = re.search(r"[A-Z][A-Za-z0-9&.-]+(?: [A-Z][A-Za-z0-9&.-]+)*", re.sub(r"\[\[|\]\]", "", s.get("headline", "")))
     return m.group(0) if m else ""
 
+def poster_images(s, pool, out, src_txt):
+    """Front = the prominent person's real photo (when the Writer named one), else the specific subject found by search (never a generic symbol).
+    Back = a different real image of the place/product/brand at the centre of the issue, shown faintly. Returns (front, back); front None -> hold."""
+    front = None
+    if s.get("face"):
+        front = face_photo(s["face"], out, src_txt)
+        if front: front = dict(front, who={s["face"].split("_")[-1]})
+    q = (s.get("front_query") or entity_of(s) or "").strip()
+    if not front and q:
+        front = web_photo(q, out)
+        if not front:  # an article photo only if its own caption/alt/url names the subject
+            import imgsearch
+            toks = imgsearch.tokens(q)
+            front = next((p for p in pool if not p.get("who") and any(t in (p.get("text", "") + p["_src"]).lower() for t in toks)), None)
+    back = None
+    bq = (s.get("bg_query") or "").strip()
+    if front and bq:
+        back = web_photo(bq, out, exclude={front.get("_src"), front.get("path")})
+        if not back:
+            import imgsearch
+            toks = imgsearch.tokens(bq)
+            back = next((p for p in pool if p is not front and not p.get("who") and p.get("fit") != "contain" and any(t in (p.get("text", "") + p["_src"]).lower() for t in toks)), None)
+    return front, back
+
 def slide_txt(s):
     return " ".join([s.get("headline", ""), s.get("attr", ""), *s.get("body", []),
                      *(f'{r["k"]} {r["v"]}' for r in s.get("rows") or [])])
@@ -203,6 +227,18 @@ def main():
         if lay in ("table", "timeline", "versus") and not sl.get({"table": "rows", "timeline": "events", "versus": "cols"}[lay]):
             lay = "text"  # missing data for that card: fall back to a text card
         sl.update(layout=lay, source=credit_src(s.get("source")))
+        if lay == "poster":  # front subject + faint real image behind (Wilson's rule, 12 Dec); no real photo -> held
+            fph, bph = poster_images(s, pool, out, src_txt)
+            if not fph:
+                print("POSTER_NO_PHOTO: no real photo found for this poster; held", file=sys.stderr); sys.exit(3)
+            sl.update(photo=fph["path"], credit=fph["credit"], _src=fph["_src"], crop=[100, 50, 15] if fph.get("face") else [100, 50, 50])
+            if bph:
+                sl.update(bg=bph["path"], bg_credit=bph["credit"].replace("图片：", "背景：", 1), _bg_src=bph["_src"])
+                import cutout
+                try: cut = cutout.cut(Image.open(fph["path"]), out / "cut_main.png")
+                except Exception as e: cut = None; print("cutout failed", e, file=sys.stderr)
+                if cut: sl["cutout"] = cut
+            slides.append(sl); continue
         if s.get("body"): sl["body"] = s["body"][:3]
         ph = None
         if s.get("face"):

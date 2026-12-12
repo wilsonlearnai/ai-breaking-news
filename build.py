@@ -256,7 +256,17 @@ def poster(s, i, n, meta):
     H = 930  # photo height; the black band starts under it
     p = s.get("photo")
     bgp = s.get("bg")  # issue image (real sourced photo/document/logo) layered BEHIND the person; person feathered into it
-    if p and bgp and (BASE / bgp).exists() or p and bgp and pathlib.Path(bgp).exists():
+    cut = s.get("cutout")
+    if p and bgp and cut and pathlib.Path(cut).exists() and pathlib.Path(bgp).exists():  # real overlay: subject cut out and big in front, related image dimmed behind it
+        bz, bx, by = s.get("bg_crop", [100, 50, 50])
+        pic = (f'<div style="position:absolute;left:0;right:0;top:0;height:{H}px;overflow:hidden;background:#000">'
+               f'<div style="position:absolute;inset:0;background:url(\'{pathlib.Path(bgp).resolve().as_uri()}\') {bx}% {by}%/cover;'
+               f'transform:scale({bz/100});transform-origin:{bx}% {by}%;filter:saturate(.6) brightness(.5) contrast(1.0) blur(2px)"></div>'
+               f'<img src="{pathlib.Path(cut).resolve().as_uri()}" style="position:absolute;left:50%;bottom:-10px;transform:translateX(-50%);'
+               f'max-width:1020px;max-height:{H-70}px;filter:drop-shadow(0 12px 44px rgba(0,0,0,.65))"></div>')
+        glow = ('<div style="position:absolute;left:0;right:0;top:0;height:%dpx;mix-blend-mode:multiply;'
+                'background:linear-gradient(to bottom,#f08a2e 0%%,rgba(240,138,46,.35) 38%%,rgba(240,138,46,0) 78%%)"></div>' % H)
+    elif p and bgp and (BASE / bgp).exists() or p and bgp and pathlib.Path(bgp).exists():
         bpath = (BASE / bgp) if (BASE / bgp).exists() else pathlib.Path(bgp)
         bz, bx, by = s.get("bg_crop", [100, 50, 50])
         ppath = (BASE / p) if (BASE / p).exists() else pathlib.Path(p)

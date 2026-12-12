@@ -34,6 +34,11 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip, cache-dependency-path: requirements.txt }
       - run: pip install -q -r requirements.txt
+      - name: Cache cut-out model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/isnet-general-use.onnx
+          key: isnet-general-use-v1
       - name: Chinese fonts (serif + sans, all weights)
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk fonts-noto-cjk-extra

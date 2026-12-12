@@ -4,6 +4,7 @@ Order: SerpAPI google_images (env SERPAPI_KEY, real Google Images results, credi
 Wikimedia Commons, then Openverse. Every candidate must be >=900px wide, landscape-ish, a real photo (not a flat logo/card),
 not a magazine cover, not from a watermarked stock site, and show no person (unless who_ok). Never raises."""
 import json, io, os, re, sys, urllib.request, urllib.parse, hashlib, pathlib
+import numpy as np
 from concurrent.futures import ThreadPoolExecutor
 
 UA = {"User-Agent": "ai-breaking-news/1.0 (news poster renderer)"}
@@ -48,23 +49,41 @@ def openverse(query):
                     "credit": f"图片：{(i.get('source') or i.get('provider') or 'Openverse')[:30]}", "page": i.get("foreign_landing_url") or i.get("url")})
     return out
 
-def _check(c, who_ok, helpers):
-    """Download one candidate and apply the photo rules; returns the PIL image or None."""
+NEWS = re.compile(r"bbc|reuters|apnews|ap\.org|cnbc|theguardian|bloomberg|economist|ft\.com|cnn|nytimes|wsj|washingtonpost|techcrunch|theverge|wired|arstechnica|engadget|straitstimes|channelnewsasia|cna\.|thestar|nst\.com|malaymail|theedge|lowyat|soyacincau|forbes|axios|politico|aljazeera|dw\.com|nbcnews|abcnews|cbsnews|sky|independent\.co|irishtimes|rte\.ie|wikipedia|wikimedia", re.I)
+GENERIC = {"aircraft", "headquarters", "building", "photo", "office", "plane", "terminal", "airport", "logo", "screen", "stage", "hq", "campus", "exterior", "interior", "official", "news", "image", "the", "and", "with"}
+
+def tokens(query):
+    t = [w.lower() for w in re.findall(r"[A-Za-z0-9]{3,}", query)]
+    named = [w for w in t if w not in GENERIC]
+    return named or t
+
+def sharp(im):
+    """Laplacian variance on a small grey copy: blurry/upscaled images score low."""
+    g = np.asarray(im.convert("L").resize((400, int(400 * im.height / im.width))), dtype=np.float32)
+    lap = g[1:-1, 1:-1] * 4 - g[:-2, 1:-1] - g[2:, 1:-1] - g[1:-1, :-2] - g[1:-1, 2:]
+    return float(lap.var())
+
+def _check(c, who_ok, helpers, toks):
+    """Download one candidate, apply the hard photo rules, and score it. Returns (score, image) or None."""
     fetch, flat_card, n_faces = helpers
     u = c.get("url") or ""
     if not u.startswith("http") or STOCK.search(u + " " + c["credit"]) or BAD_WORD.search(c["text"] + " " + u): return None
+    hay = (c["text"] + " " + u + " " + (c.get("page") or "")).lower()
+    hits = sum(1 for t in toks if t in hay)
+    if not hits: return None  # the name/brand must appear in the title, domain or file name
     if c["w"] and (c["w"] < 900 or (c["h"] and c["w"] / c["h"] < 0.9)): return None
     try:
         im = fetch(u)
         if im.width < 900 or im.width / im.height < 0.9 or flat_card(im): return None
         if not who_ok and n_faces(im) > 0: return None
-        return im
+        sc = 3 * min(hits, 3) + (3 if NEWS.search(c["credit"] + " " + (c.get("page") or "")) else 0) + (1 if im.width >= 1600 else 0) + min(sharp(im) / 150, 3)
+        return sc, im
     except Exception:
         return None
 
 def find(query, out, who_ok, helpers, exclude=()):
-    """helpers = (fetch, flat_card, n_faces) from assemble.py. Returns the first candidate that passes, in source order."""
-    out = pathlib.Path(out)
+    """Best-scoring real photo for the query (name in title, news domain, size, sharpness), or None. helpers = (fetch, flat_card, n_faces)."""
+    out = pathlib.Path(out); toks = tokens(query)
     sources = []
     if os.environ.get("SERPAPI_KEY", "").strip(): sources.append(("serpapi", lambda: serp(query, os.environ["SERPAPI_KEY"].strip())))
     sources += [("commons", lambda: commons(query)), ("openverse", lambda: openverse(query))]
@@ -72,11 +91,12 @@ def find(query, out, who_ok, helpers, exclude=()):
         try: cands = [c for c in fn() if c.get("url") and c["url"] not in exclude and c.get("page") not in exclude]
         except Exception as e:
             print(f"imgsearch {name} failed: {str(e)[:100]}", file=sys.stderr); continue
-        with ThreadPoolExecutor(6) as ex: ims = list(ex.map(lambda c: _check(c, who_ok, helpers), cands))
-        for c, im in zip(cands, ims):
-            if im is None: continue
+        with ThreadPoolExecutor(6) as ex: res = list(ex.map(lambda c: _check(c, who_ok, helpers, toks), cands))
+        scored = sorted(((r[0], c, r[1]) for c, r in zip(cands, res) if r), key=lambda x: -x[0])
+        if scored:
+            sc, c, im = scored[0]
             p = out / f"web_{hashlib.md5(c['url'].encode()).hexdigest()[:8]}.jpg"; im.thumbnail((2400, 2400)); im.save(p, quality=90)
-            print(f"imgsearch {name}: {query!r} -> {c['url'][:90]}", file=sys.stderr)
-            return {"path": str(p), "credit": c["credit"], "_src": c["page"]}
+            print(f"imgsearch {name}: {query!r} -> {c['url'][:90]} (score {sc:.1f}, {len(scored)} passed)", file=sys.stderr)
+            return {"path": str(p), "credit": c["credit"], "_src": c["page"], "score": round(sc, 1)}
     print(f"imgsearch: nothing usable for {query!r}", file=sys.stderr)
     return None

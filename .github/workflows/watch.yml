@@ -51,6 +51,11 @@ jobs:
           cache: pip
           cache-dependency-path: requirements.txt
       - run: pip install -q -r requirements.txt
+      - name: Cache cut-out model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/isnet-general-use.onnx
+          key: isnet-general-use-v1
       - name: Cache npm downloads (the Claude CLI installs in seconds instead of a full download)
         uses: actions/cache@v4
         with:

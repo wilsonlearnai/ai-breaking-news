@@ -89,8 +89,11 @@ THE POSTER (one image: a photo fills the top, the headline sits in a black band 
 - kicker: "" ; body: [] (empty); teaser: ""; rows/cols/events: []; purpose: "announcement"; size 100.
 - sub: ONLY for an allegation: the label 指控，未证实 or 否认 (otherwise "").
 - hero: always "" (the poster always has a real photo; a number is never shown as a separate panel).
-- face: English Wikipedia page title of the ONE public figure the poster is about (e.g. "Jensen_Huang"), or "". Use a face poster whenever a public figure fits who is NAMED IN THE SOURCE ARTICLES (the Checker rejects a face whose surname is not in the sources, so never add a person the articles do not name, even the company's CEO). Never a private individual. Don't force it: "" when no person fits; then the pipeline looks for a real photo of the place, company or product. In allegation stories a person who is not accused never gets their face.
-- bg_wiki (when you set a face): English Wikipedia page title of the ORGANISATION, PLACE or INSTITUTION at the centre of the story, whose lead photo can sit behind the person (e.g. "United_States_Congress", "Changi_Airport", "Woolworths_Group"). Pick a page whose lead image is a PHOTO of a building, site or place: company pages (e.g. Nvidia) usually have only a logo, which is rejected, so prefer the institution, headquarters or site. Without a face, still fill bg_wiki with the entity the photo should show (a place, company or product page), because it is used as the photo search term. "" only if nothing fits.
+- PICTURES (the poster shows a main picture in front and a related picture faintly behind it; code searches for real photos with your queries, never generated):
+  FRONT: (1) if a prominent person is central to the story (they acted, were affected or spoke) AND is named in the headline or the lead of the sources, set face = their English Wikipedia page title (e.g. "Sam_Altman"). Never a private individual, never someone the sources do not name. In allegation stories a person who is not accused never gets their face. (2) Otherwise face = "" and front_query = the SPECIFIC subject, never a generic symbol: the real thing the story is about (e.g. "Ryanair aircraft", "Changi Airport terminal 3", "Nvidia H200 chip"; NOT "hacker", "data breach", "padlock"). Always fill front_query even when face is set (a fallback).
+  BACK: bg_query = a different image of the place, product or brand at the centre of the issue (e.g. "United States Capitol" for testimony, "Ryanair headquarters Dublin" for a breach, "ChatGPT app interface" for a launch). Two to five words, the name of the organisation or place first. Never a person, never a logo, never the same subject as the front.
+  Both queries must contain the real name of the company, place or product from the sources.
+  bg_wiki: always "" (unused).
 - source: the outlet name(s) the fact comes from, e.g. "Reuters / CNBC".
 - caption_lines: 2-4 short lines restating the facts (same language mix), no opinion.
 - hashtags: 5-8, e.g. #AI #AInews plus topic tags, each starting with #. Add #Malaysia / #马来西亚 only if the sources mention Malaysia.
@@ -112,7 +115,7 @@ SCHEMA = {"type": "object", "additionalProperties": False,
     "arc_reason": {"type": "string"},
     "slide_plan_reason": {"type": "string"},
     "slides": {"type": "array", "items": {"type": "object", "additionalProperties": False,
-        "required": ["purpose", "kicker", "layout", "headline", "size", "attr", "body", "rows", "cols", "events", "teaser", "face", "source", "hero", "sub", "bg_wiki"],
+        "required": ["purpose", "kicker", "layout", "headline", "size", "attr", "body", "rows", "cols", "events", "teaser", "face", "source", "hero", "sub", "bg_wiki", "front_query", "bg_query"],
         "properties": {"purpose": {"type": "string"}, "kicker": {"type": "string"},
                        "layout": {"type": "string", "enum": ["poster"]},
                        "headline": {"type": "string"}, "size": {"type": "integer"}, "attr": {"type": "string"},
@@ -124,7 +127,7 @@ SCHEMA = {"type": "object", "additionalProperties": False,
                        "events": {"type": "array", "items": {"type": "object", "additionalProperties": False, "required": ["date", "event"],
                                   "properties": {"date": {"type": "string"}, "event": {"type": "string"}}}},
                        "teaser": {"type": "string"}, "face": {"type": "string"}, "source": {"type": "string"},
-                       "hero": {"type": "string"}, "sub": {"type": "string"}, "bg_wiki": {"type": "string"}}}},
+                       "hero": {"type": "string"}, "sub": {"type": "string"}, "bg_wiki": {"type": "string"}, "front_query": {"type": "string"}, "bg_query": {"type": "string"}}}},
     "caption_lines": {"type": "array", "items": {"type": "string"}},
     "hashtags": {"type": "array", "items": {"type": "string"}},
     "facts": {"type": "array", "items": {"type": "object", "additionalProperties": False,
