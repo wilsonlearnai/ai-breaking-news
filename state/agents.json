@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-12T20:01:17+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48971664202",
+ "generated_myt": "2026-12-12T20:22:33+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48973481751",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-12T20:01:17+08:00",
-   "secs": 22.6,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-12T20:21:12+08:00",
+   "secs": 24.4,
+   "action": "Picked: Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks (1 outlet(s), AI: security 4/5)",
+   "story_id": "20261212-2020-premier-inn-gumtree-and-jet2-among-compa"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-12T19:16:43+08:00",
-   "secs": 9.4,
-   "action": "Wrote 1 poster + caption (numbers · The single striking fact is Ryanair saying about 500,000 passengers were affected by the Apexx breac · One poster: Ryanair s",
-   "story_id": "20261212-1915-jet2-joins-ryanair-flagging-third-party"
+   "last_myt": "2026-12-12T20:21:28+08:00",
+   "secs": 11.0,
+   "action": "Wrote 1 poster + caption (numbers · 约 50万 名 Ryanair 乘客资料外泄是最具体、可独立成立的数字事实。 · 单一海报只讲 Ryanair 50万乘客资料外泄这一事实。)",
+   "story_id": "20261212-2020-premier-inn-gumtree-and-jet2-among-compa"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-12T19:16:43+08:00",
+   "last_myt": "2026-12-12T20:21:28+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261212-1915-jet2-joins-ryanair-flagging-third-party"
+   "story_id": "20261212-2020-premier-inn-gumtree-and-jet2-among-compa"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-12T19:17:17+08:00",
-   "secs": 32.1,
+   "last_myt": "2026-12-12T20:22:29+08:00",
+   "secs": 60.6,
    "action": "Rendered 1 slides",
-   "story_id": "20261212-1915-jet2-joins-ryanair-flagging-third-party"
+   "story_id": "20261212-2020-premier-inn-gumtree-and-jet2-among-compa"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-12T19:17:22+08:00",
-   "secs": 4.9,
+   "last_myt": "2026-12-12T20:22:33+08:00",
+   "secs": 3.6,
    "action": "Looks good",
-   "story_id": "20261212-1915-jet2-joins-ryanair-flagging-third-party"
+   "story_id": "20261212-2020-premier-inn-gumtree-and-jet2-among-compa"
   },
   "publisher": {
    "status": "ok",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-12T01:26:05+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "26/26 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 15.5,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-12T01:36:00+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "26/26 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 9.1,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-12T02:11:07+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "26/26 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 8.7,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-12T02:25:54+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "26/26 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 9.0,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-12T02:31:45+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "26/26 feeds ok · no story above the bar",
-   "secs": 14.5,
-   "story_id": null
-  },
   {
    "at": "2026-12-12T03:11:55+08:00",
    "agent": "scout",
@@ -525,6 +485,46 @@
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "secs": 22.6,
    "story_id": null
+  },
+  {
+   "at": "2026-12-12T20:21:12+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks (1 outlet(s), AI: security 4/5)",
+   "secs": 24.4,
+   "story_id": "20261212-2020-premier-inn-gumtree-and-jet2-among-compa"
+  },
+  {
+   "at": "2026-12-12T20:21:28+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · 约 50万 名 Ryanair 乘客资料外泄是最具体、可独立成立的数字事实。 · 单一海报只讲 Ryanair 50万乘客资料外泄这一事实。)",
+   "secs": 11.0,
+   "story_id": "20261212-2020-premier-inn-gumtree-and-jet2-among-compa"
+  },
+  {
+   "at": "2026-12-12T20:21:28+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261212-2020-premier-inn-gumtree-and-jet2-among-compa"
+  },
+  {
+   "at": "2026-12-12T20:22:29+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 60.6,
+   "story_id": "20261212-2020-premier-inn-gumtree-and-jet2-among-compa"
+  },
+  {
+   "at": "2026-12-12T20:22:33+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.6,
+   "story_id": "20261212-2020-premier-inn-gumtree-and-jet2-among-compa"
   }
  ]
 }

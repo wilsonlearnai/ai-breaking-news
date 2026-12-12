@@ -1,0 +1,33 @@
+{
+ "key": "attacks-companies-gumtree-latest-premier",
+ "score": 14.0,
+ "outlets": 1,
+ "tech": 3,
+ "my": false,
+ "age_h": 1.0,
+ "headline": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
+ "first_seen": "2026-12-12T11:22:22+00:00",
+ "sources": [
+  {
+   "outlet": "The Guardian",
+   "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
+   "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
+   "date": "2026-12-12T11:22:22+00:00",
+   "summary": "Fresh reports of data breaches come shortly after Ryanair said customer data had been compromised A spate of data breaches has hit companies including Wizz Air, Jet2, Premier Inn and Gumtree, which have been the latest to report cyber-attacks. The development comes hours after Ryanair said private customer data had been compromised on a third-party platform, while there have been a string of similar breaches in the UK and across the world. Experts have warned that AI is making these attacks more",
+   "image_url": "https://i.guim.co.uk/img/media/9f3c8916439dab776da1fa9b46d95e6591956c47/346_0_2886_2309/master/2886.jpg?width=140&quality=85&auto=format&fit=max&s=a97e9ed627c6ee66e7fd9f421a86cf99",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "New wave of data breaches hit Premier Inn, Gumtree, Jet2, Wizz Air after Ryanair.",
+  "outlets": 1
+ }
+}

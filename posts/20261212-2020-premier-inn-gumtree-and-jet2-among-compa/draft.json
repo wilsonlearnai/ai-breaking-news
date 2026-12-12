@@ -1,0 +1,60 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "约 50万 名 Ryanair 乘客资料外泄是最具体、可独立成立的数字事实。",
+ "slide_plan_reason": "单一海报只讲 Ryanair 50万乘客资料外泄这一事实。",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "50万 Ryanair\n乘客资料\n遭平台外泄",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Guardian",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Ryanair aircraft",
+   "bg_query": "Ryanair headquarters Dublin",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月12日 —— Ryanair 表示，客户私人数据在一个第三方平台上遭到泄露。",
+  "据 The Guardian 报道，约 500,000 名 Ryanair 乘客的姓名、联系方式和 booking reference 号码外泄。",
+  "Jet2 和 Ryanair 的数据泄露发生在第三方支付平台 Apexx 的系统内。Jet2 方面有 75,000 名客户受影响，其中 23 人的付款资料被访问。",
+  "来源：The Guardian"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#数据泄露"
+ ],
+ "facts": [
+  {
+   "claim": "Ryanair said customer data compromised on third-party platform",
+   "verbatim": "Ryanair said private customer data had been compromised on a third-party platform",
+   "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks"
+  },
+  {
+   "claim": "About 500,000 Ryanair passengers had names, contact details and booking reference numbers breached",
+   "verbatim": "About 500,000 Ryanair passengers had their names, contact details and booking reference numbers breached.",
+   "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks"
+  },
+  {
+   "claim": "Jet2 and Ryanair breaches at Apexx; 75,000 Jet2 customers, 23 payment details",
+   "verbatim": "faced breaches within the systems of the third-party payment platform Apexx, with 75,000 Jet2 customers affected and 23 of those having had their payment details accessed",
+   "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks"
+  }
+ ]
+}

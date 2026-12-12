@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "50万 Ryanair\n乘客资料\n遭平台外泄",
+   "layout": "poster",
+   "source": "The Guardian",
+   "cutout_kind": "object",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261212-2020-premier-inn-gumtree-and-jet2-among-compa/web_6310c30f.jpg",
+   "credit": "图片：Bloomberg",
+   "_src": "https://www.bloomberg.com/news/articles/2023-05-08/boeing-closes-in-on-mega-ryanair-deal-in-737-endorsement",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}
