@@ -1,0 +1,60 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One announced change, so a single poster fits.",
+ "slide_plan_reason": "One image is enough: a single attributed statement by Huang about a new Nvidia program, with nothing else to unpack.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Huang 称\nNvidia 将保留\nAI 系统所有权",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Jensen_Huang",
+   "source": "The Guardian",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": ""
+  }
+ ],
+ "caption_lines": [
+  "Nvidia CEO Jensen Huang 在美国众议院情报委员会听证会上称，Nvidia 将推出新计划",
+  "据 Huang 说，Nvidia 将保留小型 cloud provider 所用 AI 系统的所有权",
+  "据 The Guardian 报道，计划包括 chip 追踪软件"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Nvidia",
+  "#JensenHuang",
+  "#芯片",
+  "#美国国会"
+ ],
+ "facts": [
+  {
+   "claim": "Huang said Nvidia is introducing a program to keep ownership of AI systems used by smaller cloud providers",
+   "verbatim": "The company is introducing a new program that would allow Nvidia to keep ownership of AI systems used by smaller cloud providers, such as Megaspeed, he said.",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  },
+  {
+   "claim": "Program includes software chip tracking",
+   "verbatim": "The program would adopt an “end-to-end compliance business model” for these providers that would include software chip tracking.",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  },
+  {
+   "claim": "Huang testified before the House intelligence committee",
+   "verbatim": "Huang told the House intelligence committee on Thursday that Nvidia was “making a significant change to how we do business, to stop diversion and better protect our national security”.",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  }
+ ]
+}

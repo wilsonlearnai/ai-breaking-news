@@ -1,0 +1,29 @@
+[
+ {
+  "headline": "Jensen Huang expresses regret in testimony before House intelligence committee",
+  "outlets": [
+   "The Guardian",
+   "CNBC",
+   "Wired",
+   "BBC"
+  ],
+  "dir": "jensen-huang-expresses-regret-in-testimo",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One announced change, so a single poster fits.",
+  "slide_plan_reason": "One image is enough: a single attributed statement by Huang about a new Nvidia program, with nothing else to unpack.",
+  "purposes": [
+   "announcement"
+  ]
+ }
+]
