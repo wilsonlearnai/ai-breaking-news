@@ -1,0 +1,26 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "樟宜机场遭黑客\n1.7M 乘客\n数据被盗",
+   "layout": "poster",
+   "source": "BBC",
+   "photo": "/tmp/dry/data-of-1-7-million-passengers-stolen-in/web_4c01400b.jpg",
+   "credit": "图片：CNA",
+   "_src": "https://www.channelnewsasia.com/lifestyle/dining/1-conserva3-changi-airport-glasshouse-6604571",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/data-of-1-7-million-passengers-stolen-in/web_e0020771.jpg",
+   "bg_credit": "背景：TCB Group",
+   "_bg_src": "https://tcbgroup.com/history-of-changi-airport/",
+   "cutout": "/tmp/dry/data-of-1-7-million-passengers-stolen-in/cut_main.png"
+  }
+ ]
+}

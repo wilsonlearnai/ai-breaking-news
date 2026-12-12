@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and the layout is filled. The main problem is the building photo, which is unrelated to Rogo and has a ghosted top edge. The date-not-in-sources check was already flagged by the automatic measurements, so I did not repeat it.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: month december not in sources",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 0,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is a generic office/building exterior with a church dome (Rothschild/Lazard search). It has nothing to do with Rogo or the funding story. The top of the image also looks ghosted/blended with a second image.",
+   "fix": "Replace it with a relevant image, such as Rogo's logo or product, a founder photo, or a clean AI-finance visual. Remove the ghosted double-image blend at the top."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

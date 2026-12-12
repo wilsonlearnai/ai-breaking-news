@@ -1,0 +1,86 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The 100,000 people figure is the one striking number and stands on its own.",
+ "slide_plan_reason": "One poster states lawmaker Raskin's statement that hackers stole data of at least 100,000 people from the FBI.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "议员 Raskin 称\nFBI 遭黑客窃取\n100,000 人资料",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Jamie_Raskin",
+   "source": "TechCrunch",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "FBI headquarters J. Edgar Hoover Building",
+   "bg_query": "United States House Judiciary Committee"
+  }
+ ],
+ "caption_lines": [
+  "美国 —— 美国众议员 Jamie Raskin 表示，9月针对 FBI 的网络攻击让黑客窃取了至少 100,000 人的个人资料。",
+  "Raskin 是众议院司法委员会（House Judiciary Committee）资深民主党议员，该委员会正在调查此事。他说，被盗数据包括白宫职员、联邦法官、国会职员和 FBI 探员的安全许可文件。",
+  "据报道，ShinyHunters 黑客及勒索组织利用网站一个未修补的漏洞，从 FBI 的招聘门户窃取了 100,000 份人事记录。数据据说包括姓名、地址、职称和 Social Security 号码。",
+  "此前，黑客曾告诉 TechCrunch，他们没有向 FBI 索取赎金，而是要求 FBI 更正其发布的涉及他们的所谓不实信息。",
+  "Raskin 还指控 FBI 局长 Kash Patel 掩盖 11月发生的第二起数据泄露，指控未证实。FBI 发言人则引述一则推文，称该局已在法定期限前通知国会。",
+  "来源：TechCrunch"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Raskin said hackers stole data of at least 100,000 people in September cyberattack on FBI",
+   "verbatim": "a September cyberattack on the Federal Bureau of Investigation allowed hackers to steal the personal information of at least 100,000 people",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+  },
+  {
+   "claim": "Raskin's role and the stolen data types",
+   "verbatim": "the most senior Democrat on the House Judiciary Committee, which is investigating the hack, said Thursday that the stolen data included security clearance files of White House staff, federal judges, congressional staff, and FBI agents",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+  },
+  {
+   "claim": "ShinyHunters stole 100,000 records via unpatched vulnerability",
+   "verbatim": "The ShinyHunters hacking and extortion group stole the 100,000 personnel records from the FBI portal by exploiting an unpatched vulnerability in the website.",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+  },
+  {
+   "claim": "Data types",
+   "verbatim": "The data is said to have included people’s names, addresses, job titles, and Social Security numbers.",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+  },
+  {
+   "claim": "Hackers' demand",
+   "verbatim": "they wanted the FBI to correct allegedly false information it had put out about them",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+  },
+  {
+   "claim": "Cover-up accusation",
+   "verbatim": "accused the FBI’s director of a “cover-up” of a second data breach",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+  },
+  {
+   "claim": "FBI response",
+   "verbatim": "A spokesperson for the FBI referred TechCrunch to a tweet in which the bureau said it notified Congress ahead of the legally mandated deadline.",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+  },
+  {
+   "claim": "Second breach in November",
+   "verbatim": "But Raskin claims a second breach in November affecting the National Crime Information Center",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+  }
+ ]
+}

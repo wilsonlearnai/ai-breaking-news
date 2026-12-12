@@ -1,0 +1,25 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Rogo 融资\nUS$400M\n估值达 US$3.75B",
+   "layout": "poster",
+   "source": "TechCrunch",
+   "photo": "/tmp/dry/ai-fintech-rogo-hits-3-75b-valuation-8-m/web_82fcdf65.jpg",
+   "credit": "图片：Arquitectura Viva",
+   "_src": "https://arquitecturaviva.com/works/sede-de-rothschild-7",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/ai-fintech-rogo-hits-3-75b-valuation-8-m/web_264dcbb2.jpg",
+   "bg_credit": "背景：Lazard CL",
+   "_bg_src": "https://lazardcl.com/our-asset-class-expertise/"
+  }
+ ]
+}

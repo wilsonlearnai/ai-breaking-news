@@ -1,0 +1,97 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single striking fact is the 1.7M passengers' data stolen in the Changi hack.",
+ "slide_plan_reason": "One poster states who was hit and the number: Changi Airport, 1.7M passengers' data stolen.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "樟宜机场遭黑客\n1.7M 乘客\n数据被盗",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "BBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Changi Airport Terminal 3 exterior",
+   "bg_query": "Changi Airport Terminal 1 Singapore"
+  }
+ ],
+ "caption_lines": [
+  "新加坡 —— 樟宜机场（Changi Airport）确认支持系统遭黑客入侵，约 1.7M 名乘客的个人数据被盗。",
+  "被盗数据与机票预订有关，包括护照资料。机场表示，没有信用卡或银行资料外泄，关键机场系统未受影响，航班运作如常。",
+  "机场警告乘客提防诈骗电话和电邮，尤其是冒充航空公司或机场的来电或邮件。",
+  "「passengers are advised to remain vigilant against potential identity fraud and phishing attempts」机场在声明中说。",
+  "机场表示，这次入侵于 6 December 首次被发现，涉及其一个云端计算环境（cloud-based computing environment）的未经授权访问。机场发言人称，公布前需先进行内部评估并通知有关当局。",
+  "调查仍在进行中，机场未能说明这 1.7M 名乘客何时经过樟宜机场。BBC 了解，此事与日本的 Amadeus 订票软件故障无关。",
+  "来源：BBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "About 1.7 million passengers' data stolen in hack on Changi support systems",
+   "verbatim": "The personal data of about 1.7 million passengers who passed through Singapore's Changi Airport has been stolen in a hack on the airport's support systems, according to officials.",
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Data related to flight bookings, includes passport information",
+   "verbatim": "The data was related to flight bookings, and includes passport information.",
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Warning about scam calls or emails",
+   "verbatim": "The airport is now warning passengers to be on alert for scam calls or emails, especially from those claiming to be from airlines or airports.",
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "First detected 6 December, unauthorised access to cloud environment",
+   "verbatim": "the hack, which was first detected on 6 December, saw \"unauthorised access to one of its cloud-based computing environments\" which hosts support systems.",
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "No credit card or banking details leaked; critical systems unaffected",
+   "verbatim": "No credit card or banking details were leaked in the hack, and no critical airport systems were affected, they said.",
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Flight operations normal",
+   "verbatim": "with flight operations continuing as normal.",
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Quote on vigilance",
+   "verbatim": "passengers are advised to remain vigilant against potential identity fraud and phishing attempts",
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Spokesperson said internal assessment and notifying authorities needed first",
+   "verbatim": "an airport spokesperson said they first needed to do an internal assessment and notify authorities.",
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Airport could not say when passengers passed through",
+   "verbatim": "The spokesperson was unable to say when the 1.7 million passengers in question had passed through Changi",
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Not related to Japan Amadeus incident",
+   "verbatim": "The BBC understands the Singapore incident is not related to what took place in Japan",
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+  }
+ ]
+}
