@@ -1,0 +1,56 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One funding fact with one key number, so a single poster is enough.",
+ "slide_plan_reason": "The story is one funding round with one valuation figure, so one image is enough.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Rogo 宣布融资\nUS$400M E 轮\n估值 US$3.75B",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "TechCrunch",
+   "hero": "US$3.75B",
+   "sub": "",
+   "bg_wiki": ""
+  }
+ ],
+ "caption_lines": [
+  "AI fintech Rogo 宣布完成 US$400M Series E，估值 US$3.75B。",
+  "本轮由 Bessemer Venture Partners 和 General Catalyst 联合领投。",
+  "Rogo 称 ARR 已超过 US$100M。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Rogo",
+  "#fintech",
+  "#SeriesE",
+  "#startup",
+  "#funding"
+ ],
+ "facts": [
+  {
+   "claim": "Rogo raised US$400M Series E at US$3.75B valuation, per its own statement",
+   "verbatim": "has raised a $400 million Series E at a $3.75 billion valuation, it says , co-led by Bessemer Venture Partners and General Catalyst.",
+   "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
+  },
+  {
+   "claim": "Rogo says ARR surpassed US$100M",
+   "verbatim": "Rogo says that it has now surpassed $100 million in annual recurring revenue (ARR).",
+   "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
+  }
+ ]
+}

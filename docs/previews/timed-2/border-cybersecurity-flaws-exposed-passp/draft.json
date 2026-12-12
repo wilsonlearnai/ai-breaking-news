@@ -1,0 +1,61 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One number-led fact: six countries' border systems, with OpenAI confirming Altman was affected.",
+ "slide_plan_reason": "One confirmed fact with one number, so a single poster is enough.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "6 国边境系统漏洞\nAltman 护照曝光\nOpenAI 已确认",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Sam_Altman",
+   "source": "Ars Technica",
+   "hero": "6 国",
+   "sub": "",
+   "bg_wiki": ""
+  }
+ ],
+ "caption_lines": [
+  "研究员 Eaton Zveare 发现 6 国边境系统有漏洞：Ethiopia、Fiji、Ghana、Nigeria、Sri Lanka、Zambia",
+  "OpenAI 确认 CEO Sam Altman 受影响，并称他已更换护照",
+  "据 Ars Technica，受影响系统均已修复"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#OpenAI",
+  "#SamAltman",
+  "#网络安全",
+  "#BlackHat",
+  "#数据泄露"
+ ],
+ "facts": [
+  {
+   "claim": "Six countries' passport, visa and immigration systems had flaws",
+   "verbatim": "Vulnerabilities in the passport, visa, and immigration systems of six countries—Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka, and Zambia—had flaws that would have allowed an attacker",
+   "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
+  },
+  {
+   "claim": "OpenAI confirmed Altman was impacted",
+   "verbatim": "OpenAI confirmed Altman was impacted and says he has replaced his passport.",
+   "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
+  },
+  {
+   "claim": "Systems have been secured",
+   "verbatim": "The impacted systems in every country have been secured",
+   "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
+  }
+ ]
+}

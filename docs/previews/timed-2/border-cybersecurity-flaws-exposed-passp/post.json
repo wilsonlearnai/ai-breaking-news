@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "6 国边境系统漏洞\nAltman 护照曝光\nOpenAI 已确认",
+   "hero": "6 国",
+   "layout": "poster",
+   "source": "Ars Technica",
+   "photo": "/tmp/dry/border-cybersecurity-flaws-exposed-passp/photo1.jpg",
+   "credit": "图片：CNBC",
+   "_src": "https://image.cnbcfm.com/api/v1/image/108221821-1762360217252-gettyimages-1212752225-006hacking-010.jpeg?v=1762360234&w=1920&h=1080",
+   "crop": [
+    100,
+    50,
+    30
+   ]
+  }
+ ]
+}

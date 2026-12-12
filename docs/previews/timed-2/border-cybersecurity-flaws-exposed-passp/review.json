@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "Single-poster check: the text is not cut off, there is no blank area, and no English sentence needs translating. The photo is a generic hacking-screen image with no logo or wordmark. The only issue is minor: the key number '6 国' opens the headline instead of closing it, and there is no sub line.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "other",
+   "severity": "minor",
+   "detail": "The poster's key number '6 国' is at the start of the headline, not the end. All three lines are the same size and colour, so the number doesn't stand out. There is also no short sub line.",
+   "fix": "Reorder or restyle the headline so the key figure comes last or is highlighted (for example in yellow). Add one short sub line."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

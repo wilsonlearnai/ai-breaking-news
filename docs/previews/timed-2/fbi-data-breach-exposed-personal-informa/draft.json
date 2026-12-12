@@ -1,0 +1,66 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One number-led fact: at least 100,000 people's data stolen in the FBI hack.",
+ "slide_plan_reason": "One fact with one number, so a single poster is enough.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "议员称 FBI 被黑\n至少 100,000 人\n个人资料被盗",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Jamie_Raskin",
+   "source": "TechCrunch",
+   "hero": "100,000",
+   "sub": "",
+   "bg_wiki": ""
+  }
+ ],
+ "caption_lines": [
+  "美国议员 Jamie Raskin 称，9 月 FBI 遭网络攻击，至少 100,000 人的个人资料被盗。",
+  "被盗资料包括白宫员工、联邦法官、国会员工和 FBI 探员的安全许可文件。",
+  "据 TechCrunch 报道，ShinyHunters 黑客组织是通过网站未修补的漏洞盗取资料。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#FBI",
+  "#网络安全",
+  "#数据外泄",
+  "#ShinyHunters",
+  "#TechCrunch"
+ ],
+ "facts": [
+  {
+   "claim": "Raskin said a September cyberattack on the FBI let hackers steal data of at least 100,000 people",
+   "verbatim": "said a September cyberattack on the Federal Bureau of Investigation allowed hackers to steal the personal information of at least 100,000 people",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+  },
+  {
+   "claim": "Jamie Raskin is a senior Democrat on the House Judiciary Committee",
+   "verbatim": "Rep. Jamie Raskin, the most senior Democrat on the House Judiciary Committee, which is investigating the hack",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+  },
+  {
+   "claim": "Stolen data included security clearance files of White House staff, judges, congressional staff and FBI agents",
+   "verbatim": "the stolen data included security clearance files of White House staff, federal judges, congressional staff, and FBI agents",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+  },
+  {
+   "claim": "ShinyHunters stole the records via an unpatched vulnerability",
+   "verbatim": "The ShinyHunters hacking and extortion group stole the 100,000 personnel records from the FBI portal by exploiting an unpatched vulnerability in the website.",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+  }
+ ]
+}

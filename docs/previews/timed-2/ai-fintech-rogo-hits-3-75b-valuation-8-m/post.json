@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Rogo 宣布融资\nUS$400M E 轮\n估值 US$3.75B",
+   "hero": "US$3.75B",
+   "layout": "poster",
+   "source": "TechCrunch",
+   "photo": "/tmp/dry/ai-fintech-rogo-hits-3-75b-valuation-8-m/photo1.jpg",
+   "credit": "图片：TechCrunch",
+   "_src": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg",
+   "crop": [
+    100,
+    50,
+    30
+   ]
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+[
+ {
+  "headline": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+  "outlets": [
+   "TechCrunch"
+  ],
+  "dir": "fbi-data-breach-exposed-personal-informa",
+  "result": "held",
+  "checker": "HOLD:\n- fewer than 2 outlets clearly match the story",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One number-led fact: at least 100,000 people's data stolen in the FBI hack.",
+  "slide_plan_reason": "One fact with one number, so a single poster is enough.",
+  "stage_secs": {
+   "write": 12.7,
+   "verify": 0.0,
+   "assemble": 2.5,
+   "review": 3.1
+  },
+  "detect_secs": 9.1,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+  "outlets": [
+   "TechCrunch"
+  ],
+  "dir": "ai-fintech-rogo-hits-3-75b-valuation-8-m",
+  "result": "held",
+  "checker": "HOLD:\n- fewer than 2 outlets clearly match the story",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One funding fact with one key number, so a single poster is enough.",
+  "slide_plan_reason": "The story is one funding round with one valuation figure, so one image is enough.",
+  "stage_secs": {
+   "write": 10.2,
+   "verify": 0.0,
+   "assemble": 2.9,
+   "review": 4.3
+  },
+  "detect_secs": 9.1,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+  "outlets": [
+   "CNBC",
+   "Ars Technica",
+   "Engadget"
+  ],
+  "dir": "border-cybersecurity-flaws-exposed-passp",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 1,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One number-led fact: six countries' border systems, with OpenAI confirming Altman was affected.",
+  "slide_plan_reason": "One confirmed fact with one number, so a single poster is enough.",
+  "stage_secs": {
+   "write": 14.6,
+   "verify": 0.0,
+   "assemble": 2.0,
+   "review": 5.8
+  },
+  "detect_secs": 9.1,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]
