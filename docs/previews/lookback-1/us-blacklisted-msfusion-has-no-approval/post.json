@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 马来西亚",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "贸易部长:\nMSFusion 无\n运营批准",
+   "hero": "无批准",
+   "layout": "poster",
+   "source": "Lowyat.NET",
+   "photo": "/tmp/dry/us-blacklisted-msfusion-has-no-approval/photo1.jpg",
+   "credit": "图片：Lowyat.NET",
+   "_src": "https://www.lowyat.net/wp-content/uploads/2026/11/MITI-Johari-Abdul-Ghani.webp",
+   "crop": [
+    100,
+    50,
+    30
+   ]
+  }
+ ]
+}

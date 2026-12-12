@@ -1,0 +1,60 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One announcement with a single headline fact, so one poster is enough.",
+ "slide_plan_reason": "The story's standout fact is that GPT-6.3 Astra can perceive sound and motion directly for the first time, which one image can state; a CEO face replaces the text screenshot.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "GPT-6.3\nAstra 首次\n直接感知声音",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Sam_Altman",
+   "source": "CNBC / The Verge",
+   "hero": "首次",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "OpenAI 宣布推出 GPT-6.3 Astra",
+  "据 OpenAI,新模型首次可直接感知声音与动作",
+  "可同时理解 audio、speech 和 action",
+  "已在 ChatGPT 和 Codex 向 Plus、Pro、Business、Edu、Enterprise 用户推出"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#OpenAI",
+  "#GPT63Astra",
+  "#ChatGPT",
+  "#Codex"
+ ],
+ "facts": [
+  {
+   "claim": "OpenAI says GPT-6.3 Astra can perceive sound and motion directly for the first time",
+   "verbatim": "OpenAI said its latest model can perceive sound and motion directly for the first time, allowing it to make sense of audio, speech and action together.",
+   "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+  },
+  {
+   "claim": "OpenAI announced GPT-6.3 Astra",
+   "verbatim": "OpenAI on Friday announced its latest artificial intelligence model, GPT-6.3 Astra, after the previous version released last month was met with disappointment from users.",
+   "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+  },
+  {
+   "claim": "Rolling out to Plus, Pro, Business, Edu and Enterprise users in ChatGPT and Codex",
+   "verbatim": "GPT-6.3 Astra is rolling out now in ChatGPT and Codex for all Plus, Pro, Business, Edu, and Enterprise users.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+  }
+ ]
+}

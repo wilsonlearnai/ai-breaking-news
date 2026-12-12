@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The poster is clean. The Alexa device photo fits the story, no text is cut off and no area is blank. The only problem is that the key number 2027 never appears in the headline, so it should be added at the end of the headline.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "other",
+   "severity": "minor",
+   "detail": "The poster headline says only '明年' and never shows the key number 2027, which is the hero. The headline also doesn't end on the number as a single poster should.",
+   "fix": "Change the headline so it ends on the number, e.g. 'Amazon 高管称 / 移动 AI 设备 / 2027 年推出'."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

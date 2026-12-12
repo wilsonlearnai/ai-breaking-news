@@ -1,0 +1,50 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One number-led fact: the 5.5% drop that erased the gain since Huang's return.",
+ "slide_plan_reason": "The story is one fact with one number (a 5.5% drop to US$125.57), so one image is enough.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Nvidia 股价\n跌 5.5%\n涨幅全回吐",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Jensen_Huang",
+   "source": "TechCrunch",
+   "hero": "-5.5%",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "Nvidia 股价收于 US$125.57，下跌 5.5%。",
+  "仅比 Jensen Huang 11月23日 重任 CEO 前高出 4 cents。",
+  "据 TechCrunch 报道。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Nvidia",
+  "#JensenHuang",
+  "#股市",
+  "#芯片",
+  "#科技新闻"
+ ],
+ "facts": [
+  {
+   "claim": "Nvidia stock closed at $125.57, down 5.5%, just 4 cents above the level before Huang returned as CEO on November 23",
+   "verbatim": "Nvidia’s stock closed Thursday at $125.57, down 5.5% and just 4 cents above where it sat before Huang returned as CEO on November 23.",
+   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+  }
+ ]
+}

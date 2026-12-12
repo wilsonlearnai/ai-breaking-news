@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The poster is mostly good. The passport photo fits the story, the text is not cut off, and nothing is blank or repeated. The only polish point is that the key number \\\"6 国\\\" sits in the first line and not the last.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "The poster headline opens with the key number \"6 国\". The last line, \"系统已修复\", has no number. For a single poster the key number should come last.",
+   "fix": "Reorder the headline so the key figure \"6 国\" is on the last line, or make \"6 国\" the visually dominant part of the headline."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

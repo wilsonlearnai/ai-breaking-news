@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Amazon 高管称\n明年推出\n移动 AI 设备",
+   "hero": "2027",
+   "layout": "poster",
+   "source": "Ars Technica",
+   "photo": "/tmp/dry/power-on-amazon-s-panos-panay-on-plans-t/photo1.jpg",
+   "credit": "图片：Ars Technica",
+   "_src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg",
+   "crop": [
+    100,
+    50,
+    30
+   ]
+  }
+ ]
+}

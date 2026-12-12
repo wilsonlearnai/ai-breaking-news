@@ -1,0 +1,62 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "MY",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One joint statement with a single warning, so one image is enough.",
+ "slide_plan_reason": "The story is one warning from ABM and AIBIM with nothing to unpack, so one poster is enough.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "ABM、AIBIM 提醒\n勿向 AI 应用\n提供网银资料",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Lowyat.NET / NST / The Edge Malaysia",
+   "hero": "勿分享",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "马来西亚银行公会 ABM 与 AIBIM 发表联合声明",
+  "提醒客户勿向 AI agents、chatbots、browser extensions 和应用提供银行资料",
+  "也勿与任何人分享网银 username、password、PIN 或 OTP",
+  "如怀疑被骗，可致电 National Scam Response Centre 997 热线"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Malaysia",
+  "#马来西亚",
+  "#网银",
+  "#ABM",
+  "#AIBIM",
+  "#AIagent"
+ ],
+ "facts": [
+  {
+   "claim": "ABM and AIBIM cautioned customers against giving banking credentials to AI agents, chatbots, browser extensions and applications",
+   "verbatim": "ABM and AIBIM are also cautioning customers against providing banking credentials or other bank-related information to AI agents, chatbots, browser extensions and applications.",
+   "url": "https://www.lowyat.net/2026/411397/banks-credentials-ai-apps-warning/"
+  },
+  {
+   "claim": "The warning came in a joint statement from ABM and AIBIM",
+   "verbatim": "In a joint statement shared today, both associations stressed that customers should never share their online banking usernames, passwords, PINs or one-time passwords (OTPs) with anyone.",
+   "url": "https://www.lowyat.net/2026/411397/banks-credentials-ai-apps-warning/"
+  },
+  {
+   "claim": "NSRC hotline is 997",
+   "verbatim": "Customers who suspect they have fallen victim to a scam can also contact the National Scam Response Centre (NSRC) through its 997 hotline.",
+   "url": "https://www.lowyat.net/2026/411397/banks-credentials-ai-apps-warning/"
+  }
+ ]
+}

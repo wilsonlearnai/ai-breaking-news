@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "MY",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One single statement from the trade minister, so one poster is enough.",
+ "slide_plan_reason": "The story is one fact, the minister's statement that MSFusion has no approval to operate data centres, so one image is enough.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "贸易部长:\nMSFusion 无\n运营批准",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Johari_Abdul_Ghani",
+   "source": "Lowyat.NET / Reuters",
+   "hero": "无批准",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "贸易部长 Johari Abdul Ghani 通过短讯告诉 Reuters:就 MITI 而言,MSFusion 没有运营 data centre 的批准。",
+  "美国政府上个月把与 Megaspeed 有关的 2 家马来西亚公司列入贸易黑名单,MSFusion 是其中之一。",
+  "Reuters 报道,MSFusion 于 2025 年 8 月买下 52 acres 土地,计划电力配额 300 MW。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#MSFusion",
+  "#Megaspeed",
+  "#DataCentre",
+  "#NVIDIA",
+  "#Johor",
+  "#马来西亚"
+ ],
+ "facts": [
+  {
+   "claim": "Trade minister Johari Abdul Ghani said in a text message to Reuters",
+   "verbatim": "Reuters cites trade minister Johari Abdul Ghani as saying in a text message that",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  },
+  {
+   "claim": "MSFusion has no approval to operate data centres, as far as MITI is concerned",
+   "verbatim": "as far as [MITI] is concerned, MSFusion has no approval to operate data centres",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  },
+  {
+   "claim": "US added two Malaysian companies linked to Megaspeed to its trade blacklist",
+   "verbatim": "the US government added two Malaysian companies linked to Megaspeed to its trade blacklist",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  },
+  {
+   "claim": "MSFusion is one of the two blacklisted companies",
+   "verbatim": "One of the two is MSFusion, which itself does not have approval to operate data centres in the country",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  },
+  {
+   "claim": "MSFusion bought 52 acres in August 2025 with planned power allocation of 300 MW",
+   "verbatim": "the company began developing a major data centre campus in Johor after buying 52 acres of land in August 2025, with a planned power allocation of 300 MW",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  }
+ ]
+}

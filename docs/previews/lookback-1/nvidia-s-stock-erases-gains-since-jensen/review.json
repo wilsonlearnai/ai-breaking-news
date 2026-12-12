@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The poster is mostly clean. The face looks like Jensen Huang, the text is not cut off, and there are no blank areas or raw English. The only note is minor: the key number is not on the last line of the headline.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "other",
+   "severity": "minor",
+   "detail": "The key number (5.5%) is in the middle line, and the last line is a phrase rather than the number. The source line below is small and tight against the headline's bottom edge.",
+   "fix": "Rework the headline so the number comes last, e.g. '涨幅全回吐 / Nvidia 股价跌 5.5%'. Add a little more space above the source line."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

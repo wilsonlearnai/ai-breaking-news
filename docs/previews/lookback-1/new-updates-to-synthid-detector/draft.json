@@ -1,0 +1,55 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One announcement fact, so a single poster is enough.",
+ "slide_plan_reason": "The story's core is one fact, SynthID Detector now checks C2PA Content Credentials, so one image is enough; a Google head's photo replaces the unreadable UI screenshot.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Google\nSynthID 新增\n检测 C2PA",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Sundar_Pichai",
+   "source": "Google AI blog / The Verge",
+   "hero": "",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "Google 宣布 SynthID Detector 现可检查上传的图片、视频和音频中的 C2PA Content Credentials。",
+  "同时继续检测来自 Google 及合作伙伴的 SynthID 水印。",
+  "HeyGen 成为新的 SynthID 合作伙伴。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Google",
+  "#SynthID",
+  "#C2PA",
+  "#HeyGen",
+  "#GoogleCloud"
+ ],
+ "facts": [
+  {
+   "claim": "SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside SynthID watermarks",
+   "verbatim": "SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside imperceptible SynthID watermarks from Google and partners",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+  },
+  {
+   "claim": "Google's SynthID Detector can also spot C2PA content credentials",
+   "verbatim": "Now Google’s SynthID Detector can also spot C2PA content credentials",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+  }
+ ]
+}

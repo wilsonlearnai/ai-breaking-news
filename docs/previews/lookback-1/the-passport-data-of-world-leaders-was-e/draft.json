@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One headline fact with one number: six countries' border systems.",
+ "slide_plan_reason": "One fact (six countries' border systems exposed passport data) with one number stands on its own, so one image is enough.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "6 国边境系统漏洞\n曝光护照数据\n系统已修复",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Wired / Ars Technica",
+   "hero": "6 国",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "研究员 Eaton Zveare 在 Black Hat Europe 公布 Ethiopia、Fiji、Ghana、Nigeria、Sri Lanka、Zambia 的边境系统漏洞",
+  "据 Zveare，OpenAI CEO Sam Altman 的数据也在列",
+  "OpenAI 证实 Altman 受影响，并称他已更换护照",
+  "据 Wired，各国受影响系统均已修复"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#OpenAI",
+  "#SamAltman",
+  "#网络安全",
+  "#Cybersecurity",
+  "#BlackHat"
+ ],
+ "facts": [
+  {
+   "claim": "Six countries' border systems had flaws",
+   "verbatim": "Vulnerabilities in the passport, visa, and immigration systems of six countries—Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka, and Zambia—had flaws",
+   "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/"
+  },
+  {
+   "claim": "Altman data exposed, per Zveare",
+   "verbatim": "He also found that data on multiple employees from OpenAI , including CEO Sam Altman , were exposed",
+   "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/"
+  },
+  {
+   "claim": "OpenAI confirmed Altman impacted and he replaced passport",
+   "verbatim": "OpenAI confirmed Altman was impacted and says he has replaced his passport.",
+   "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/"
+  },
+  {
+   "claim": "Presented by Zveare at Black Hat Europe",
+   "verbatim": "The findings will be presented today by independent researcher Eaton Zveare at the Black Hat Europe security conference in London.",
+   "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/"
+  },
+  {
+   "claim": "Impacted systems secured",
+   "verbatim": "The impacted systems in every country have been secured",
+   "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/"
+  }
+ ]
+}

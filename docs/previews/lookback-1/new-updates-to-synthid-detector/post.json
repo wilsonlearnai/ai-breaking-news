@@ -1,0 +1,22 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Google\nSynthID 新增\n检测 C2PA",
+   "layout": "poster",
+   "source": "Google AI blog / The Verge",
+   "photo": "/tmp/dry/new-updates-to-synthid-detector/photo1.jpg",
+   "credit": "图片：The Verge",
+   "_src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=6.4924942016602%2C15.469156959248%2C86.228123474121%2C73.518077575083&w=1200",
+   "crop": [
+    100,
+    50,
+    30
+   ]
+  }
+ ]
+}

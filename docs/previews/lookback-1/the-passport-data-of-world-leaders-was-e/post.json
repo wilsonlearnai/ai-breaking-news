@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "6 国边境系统漏洞\n曝光护照数据\n系统已修复",
+   "hero": "6 国",
+   "layout": "poster",
+   "source": "Wired / Ars Technica",
+   "photo": "/tmp/dry/the-passport-data-of-world-leaders-was-e/photo1.jpg",
+   "credit": "图片：Ars Technica",
+   "_src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-74618124-1152x648.jpg",
+   "crop": [
+    100,
+    50,
+    30
+   ]
+  }
+ ]
+}

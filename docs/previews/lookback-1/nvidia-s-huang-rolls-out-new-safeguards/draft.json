@@ -1,0 +1,65 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One announced policy change, so a single poster fits.",
+ "slide_plan_reason": "One stand-alone fact (Huang says Nvidia will retain ownership of the AI systems it supplies), so one image is enough.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "黄仁勋称 Nvidia\n将保留 AI 系统\n所有权",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Jensen_Huang",
+   "source": "BBC / Engadget",
+   "hero": "保留所有权",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "据 BBC，Nvidia CEO 黄仁勋向 House Intelligence Committee 表示，Nvidia 将保留所售 AI 系统的所有权。",
+  "他称 Nvidia 将提供完整的集成计算机系统，并在其整个使用寿命内保留所有权。",
+  "他表示，此举是为了阻止 chip 被转运到中国。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Nvidia",
+  "#JensenHuang",
+  "#chip",
+  "#China",
+  "#Megaspeed"
+ ],
+ "facts": [
+  {
+   "claim": "Huang told the House Intelligence Committee Nvidia will retain ownership of systems",
+   "verbatim": "Under this model, Nvidia will supply complete, integrated computer systems and retain ownership of them for their entire useful life",
+   "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Statement was given to the House Intelligence Committee",
+   "verbatim": "Huang told the House Intelligence Committee on Thursday in prepared remarks before the closed-door classified hearing.",
+   "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Huang is CEO Jensen Huang, reinstated",
+   "verbatim": "Reinstated CEO Jensen Huang delivered a statement to lawmakers ahead of his closed testimony to the US House Intelligence committee.",
+   "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/"
+  },
+  {
+   "claim": "Purpose is to stop diversion",
+   "verbatim": "We are making a significant change in how we do business, to stop diversion and better protect our national security",
+   "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+  }
+ ]
+}

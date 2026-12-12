@@ -1,0 +1,302 @@
+[
+ {
+  "headline": "Introducing GPT‑6.3 Astra",
+  "outlets": [
+   "OpenAI",
+   "Reuters",
+   "The Star",
+   "The Verge",
+   "CNBC",
+   "VentureBeat"
+  ],
+  "dir": "introducing-gpt-6-3-astra",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 1,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One announcement with a single headline fact, so one poster is enough.",
+  "slide_plan_reason": "The story's standout fact is that GPT-6.3 Astra can perceive sound and motion directly for the first time, which one image can state; a CEO face replaces the text screenshot.",
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Jensen Huang expresses regret in testimony before House intelligence committee",
+  "outlets": [
+   "The Guardian",
+   "CNBC",
+   "Wired",
+   "BBC"
+  ],
+  "dir": "jensen-huang-expresses-regret-in-testimo",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One fact from Huang's own testimony, so a single image is enough.",
+  "slide_plan_reason": "The story is one statement from Huang's testimony with nothing to unpack, so one poster is enough.",
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "US-blacklisted MSFusion has no approval to operate data centres, says Johari Ghani",
+  "outlets": [
+   "The Edge Malaysia",
+   "Reuters",
+   "NST",
+   "BusinessToday",
+   "Lowyat.NET"
+  ],
+  "dir": "us-blacklisted-msfusion-has-no-approval",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One single statement from the trade minister, so one poster is enough.",
+  "slide_plan_reason": "The story is one fact, the minister's statement that MSFusion has no approval to operate data centres, so one image is enough.",
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
+  "outlets": [
+   "Wired",
+   "Ars Technica",
+   "CNBC",
+   "NYT"
+  ],
+  "dir": "the-passport-data-of-world-leaders-was-e",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 1,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One headline fact with one number: six countries' border systems.",
+  "slide_plan_reason": "One fact (six countries' border systems exposed passport data) with one number stands on its own, so one image is enough.",
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Maryland Declares Emergency After Cyberattacks Hit States",
+  "outlets": [
+   "Bloomberg",
+   "Reuters",
+   "The Star",
+   "Engadget"
+  ],
+  "dir": "maryland-declares-emergency-after-cybera",
+  "result": "writer error",
+  "why": "no readable article text"
+ },
+ {
+  "headline": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
+  "outlets": [
+   "The Guardian",
+   "Reuters"
+  ],
+  "dir": "uk-firm-nscale-halts-work-on-anthropic-d",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One announcement with one key number, so a single poster is enough.",
+  "slide_plan_reason": "The core is one fact: Nscale paused work on Anthropic's West Virginia data centre, tied to a US$45B plan, so one image is enough.",
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
+  "outlets": [
+   "The Guardian",
+   "BBC"
+  ],
+  "dir": "time-magazine-names-anthropic-ceo-dario",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One fact, one poster: Time's 2026 Person of the Year pick.",
+  "slide_plan_reason": "The story is a single announcement (Time names Dario Amodei Person of the Year), so one image is enough.",
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Nvidia's Huang rolls out new safeguards after concerns over chips diverted to China",
+  "outlets": [
+   "NST",
+   "Engadget",
+   "BBC"
+  ],
+  "dir": "nvidia-s-huang-rolls-out-new-safeguards",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One announced policy change, so a single poster fits.",
+  "slide_plan_reason": "One stand-alone fact (Huang says Nvidia will retain ownership of the AI systems it supplies), so one image is enough.",
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
+  "outlets": [
+   "NYT",
+   "TechCrunch"
+  ],
+  "dir": "nvidia-s-stock-erases-gains-since-jensen",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 1,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One number-led fact: the 5.5% drop that erased the gain since Huang's return.",
+  "slide_plan_reason": "The story is one fact with one number (a 5.5% drop to US$125.57), so one image is enough.",
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Banks Warn Malaysians Against Sharing Online Banking Credentials With AI Apps",
+  "outlets": [
+   "Lowyat.NET",
+   "NST",
+   "The Edge Malaysia"
+  ],
+  "dir": "banks-warn-malaysians-against-sharing-on",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One joint statement with a single warning, so one image is enough.",
+  "slide_plan_reason": "The story is one warning from ABM and AIBIM with nothing to unpack, so one poster is enough.",
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "New updates to SynthID Detector",
+  "outlets": [
+   "Google AI blog",
+   "The Verge"
+  ],
+  "dir": "new-updates-to-synthid-detector",
+  "result": "held",
+  "checker": "HOLD:\n- slide 1: face Sundar_Pichai is not named in the sources",
+  "review": {
+   "pass": false,
+   "major": 2,
+   "minor": 2,
+   "why": "slide 1 fact_check: Checker: slide 1: face Sundar_Pichai is not named in the sources; slide 1 bad_photo: The picture is a blurry, cropped screenshot of the Google SynthID/Content Credentials UI. It is full of small English text, and the right side is cut off ('SynthID was det...'). It is not a clean"
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One announcement fact, so a single poster is enough.",
+  "slide_plan_reason": "The story's core is one fact, SynthID Detector now checks C2PA Content Credentials, so one image is enough; a Google head's photo replaces the unreadable UI screenshot.",
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Power On: Amazon’s Panos Panay on Plans to Take Alexa Mobile",
+  "outlets": [
+   "Ars Technica",
+   "Bloomberg"
+  ],
+  "dir": "power-on-amazon-s-panos-panay-on-plans-t",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 1,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One fact with one year, so a single poster fits.",
+  "slide_plan_reason": "Story is one announcement (mobile AI gadgets in 2027), so one image is enough.",
+  "purposes": [
+   "announcement"
+  ]
+ }
+]

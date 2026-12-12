@@ -1,0 +1,64 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One announcement with one key number, so a single poster is enough.",
+ "slide_plan_reason": "The core is one fact: Nscale paused work on Anthropic's West Virginia data centre, tied to a US$45B plan, so one image is enough.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Nscale 暂停\nAnthropic\nUS$45B 项目",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Guardian / Reuters",
+   "hero": "US$45B",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "Nvidia 支持的 Nscale 宣布“暂时暂停”West Virginia 的 data centre 建设。",
+  "该 data centre 为 Anthropic 而建，Anthropic 8 月表示将花费最多 US$45B。",
+  "Nscale 称项目融资预计在 2027 年第一季度完成，之后工程将恢复。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Nscale",
+  "#Anthropic",
+  "#Nvidia",
+  "#DataCentre"
+ ],
+ "facts": [
+  {
+   "claim": "Nscale to temporarily pause work on West Virginia datacentre",
+   "verbatim": "said it would “temporarily pause” work on a huge datacentre cluster in the hills of West Virginia",
+   "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
+  },
+  {
+   "claim": "Anthropic said in August it would spend up to US$45B",
+   "verbatim": "which in August said it would spend up to $45bn using the site to power its AI models",
+   "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
+  },
+  {
+   "claim": "Nscale is backed by Nvidia",
+   "verbatim": "Nscale, which is backed by the chip firm Nvidia",
+   "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
+  },
+  {
+   "claim": "Financing expected to close in Q1 2027",
+   "verbatim": "Project construction will resume and accelerate after the project financing is closed, which is expected to be in the first quarter of 2027",
+   "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
+  }
+ ]
+}

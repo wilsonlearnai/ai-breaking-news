@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The poster is clean, with no cut-off text, no raw English and no bad photo. The only small problem is that the big hero word \\\"首次\\\" is repeated in the headline below it.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "repeated_text",
+   "severity": "minor",
+   "detail": "The giant hero word \"首次\" is repeated in the headline \"GPT-6.3 ASTRA 首次 直接感知声音\", so the same word appears twice. The hero also gives no number or subject, only a vague word.",
+   "fix": "Make the hero the key fact (e.g. \"GPT-6.3\" or \"直接听声音\"), or drop \"首次\" from the headline text."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
