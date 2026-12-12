@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The poster is mostly fine. The headline is fully readable and the photo is a data-centre building that fits the story. The only problem is that the tiny credit line at the bottom is cut off at its end.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "text_cut",
+   "severity": "minor",
+   "detail": "The photo credit line at the bottom is cut off. It ends with \"Stephen L Tabone Nature Photog\" and runs almost to the poster edge.",
+   "fix": "Shorten the credit line or shrink it so it fits. For example, write \"Stephen L Tabone\" and drop the trailing \"Nature Photog\"."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

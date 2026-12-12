@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The layout is clean. The text is fully readable, with no cut-off, blank areas, watermarks or odd photos. The face matches the file name Johari_Abdul_Ghani, and the Johor street background fits the story. The only issue is a minor one: the headline hook is vague.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "The headline \"MSFusion 无 data centre 营运批准\" doesn't say who acted or why it matters. MSFusion is unexplained, and the minister's face isn't tied to the headline. The line is also a noun phrase with no verb.",
+   "fix": "Rewrite the headline to name who said it and the striking fact. For example, \"Johari: MSFusion 柔佛数据中心未获营运批准\"."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

@@ -1,0 +1,82 @@
+[
+ {
+  "headline": "MITI: MSFusion Has No Approval To Operate Data Centres",
+  "outlets": [
+   "Lowyat.NET"
+  ],
+  "dir": "miti-msfusion-has-no-approval-to-operate",
+  "result": "held",
+  "checker": "HOLD:\n- fewer than 2 outlets clearly match the story",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 1,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The trade minister's statement that MSFusion has no approval to operate data centres is the single concrete news fact.",
+  "slide_plan_reason": "One poster states the minister's statement on MSFusion's lack of approval.",
+  "stage_secs": {
+   "write": 13.5,
+   "verify": 0.1,
+   "assemble": 35.0,
+   "review": 6.2
+  },
+  "detect_secs": 8.9,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks",
+  "outlets": [
+   "The Guardian"
+  ],
+  "dir": "supermarkets-banks-government-department",
+  "result": "render error",
+  "why": ""
+ },
+ {
+  "headline": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
+  "outlets": [
+   "The Guardian"
+  ],
+  "dir": "uk-firm-nscale-halts-work-on-anthropic-d",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 1,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single standalone fact is Nscale pausing construction of the Anthropic datacentre.",
+  "slide_plan_reason": "One poster states Nscale's pause of the Anthropic datacentre work, with a clean landscape background.",
+  "stage_secs": {
+   "write": 28.0,
+   "verify": 0.0,
+   "assemble": 62.8,
+   "review": 9.3
+  },
+  "detect_secs": 8.9,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+  "outlets": [
+   "TechCrunch"
+  ],
+  "dir": "ai-fintech-rogo-hits-3-75b-valuation-8-m",
+  "result": "render error",
+  "why": ""
+ }
+]

@@ -1,0 +1,26 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Nscale 暂停\nAnthropic\n数据中心工程",
+   "layout": "poster",
+   "source": "The Guardian",
+   "photo": "/tmp/dry/uk-firm-nscale-halts-work-on-anthropic-d/web_96301643.jpg",
+   "credit": "图片：Data Center Dynamics",
+   "_src": "https://www.datacenterdynamics.com/en/news/nscale-brings-online-two-data-centers-and-25000-gpus-in-25-months/",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/uk-firm-nscale-halts-work-on-anthropic-d/web_09380986.jpg",
+   "bg_credit": "背景：Stephen L Tabone Nature Photog",
+   "_bg_src": "https://stevetaboneblog.com/2012/10/22/canaan-valley-west-virginia/",
+   "cutout": "/tmp/dry/uk-firm-nscale-halts-work-on-anthropic-d/cut_main.png"
+  }
+ ]
+}

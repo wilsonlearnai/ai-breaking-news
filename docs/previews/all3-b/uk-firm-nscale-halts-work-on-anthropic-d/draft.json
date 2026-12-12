@@ -1,0 +1,70 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is Nscale pausing construction of the Anthropic datacentre.",
+ "slide_plan_reason": "One poster states Nscale's pause of the Anthropic datacentre work, with a clean landscape background.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Nscale 暂停\nAnthropic\n数据中心工程",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Guardian",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Nscale datacentre construction",
+   "bg_query": "West Virginia hills landscape"
+  }
+ ],
+ "caption_lines": [
+  "伦敦，12月12日 —— 由 Nvidia 支持的 Nscale 宣布“temporarily pause”其在美国西弗吉尼亚州为 Anthropic 兴建的大型 data centre 工程。",
+  "Nscale 表示正在进行“managed ramp-down”，以便有时间处理项目融资（project financing）。",
+  "Nscale 称：「Project construction will resume and accelerate after the project financing is closed, which is expected to be in the first quarter of 2027.」",
+  "此前，Anthropic 在 8月表示，将动用该地点，花费最多 US$45B 来为其 AI model 提供算力。",
+  "来源：The Guardian"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Anthropic"
+ ],
+ "facts": [
+  {
+   "claim": "Nscale, Nvidia-backed, will temporarily pause work on West Virginia datacentre",
+   "verbatim": "Nscale, which is backed by the chip firm Nvidia , said it would “temporarily pause” work on a huge datacentre cluster in the hills of West Virginia.",
+   "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
+  },
+  {
+   "claim": "Datacentre built for Anthropic, up to US$45B spend announced in August",
+   "verbatim": "The datacentre was to be built for Anthropic, which in August said it would spend up to $45bn using the site to power its AI models.",
+   "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
+  },
+  {
+   "claim": "Managed ramp-down to address project financing",
+   "verbatim": "Nscale said on Wednesday it was doing a “managed ramp-down” of construction at the site in order to give the company time to “address project financing”.",
+   "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
+  },
+  {
+   "claim": "Construction to resume after financing closes, expected Q1 2027",
+   "verbatim": "“Project construction will resume and accelerate after the project financing is closed, which is expected to be in the first quarter of 2027,” it said.",
+   "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
+  },
+  {
+   "claim": "Nscale is London-based",
+   "verbatim": "A London-based AI datacentre company has stopped construction work at a key US site, raising fears that an important plank of the global AI buildout is on shaky ground.",
+   "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 马来西亚",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "MSFusion\n无 data centre\n营运批准",
+   "layout": "poster",
+   "source": "Lowyat.NET",
+   "photo": "/tmp/dry/miti-msfusion-has-no-approval-to-operate/web_3e71cbe2.jpg",
+   "credit": "图片：The Edge Malaysia",
+   "_src": "https://theedgemalaysia.com/article/bns-corporate-guy-johari-says-its-about-choosing-competent-leaders",
+   "crop": [
+    100,
+    50,
+    15
+   ],
+   "bg": "/tmp/dry/miti-msfusion-has-no-approval-to-operate/web_5f381ce6.jpg",
+   "bg_credit": "背景：Wikipedia",
+   "_bg_src": "https://en.wikipedia.org/wiki/Johor_Bahru%E2%80%93Kota_Tinggi_Highway",
+   "cutout": "/tmp/dry/miti-msfusion-has-no-approval-to-operate/cut_main.png"
+  }
+ ]
+}
