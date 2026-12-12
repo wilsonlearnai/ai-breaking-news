@@ -1,0 +1,786 @@
+{
+ "days": 3,
+ "before_per_day": {
+  "2026-12-09": 1,
+  "2026-12-10": 4,
+  "2026-12-11": 9,
+  "2026-12-12": 4
+ },
+ "after_per_day": {
+  "2026-12-09": 1,
+  "2026-12-10": 5,
+  "2026-12-11": 8,
+  "2026-12-12": 6
+ },
+ "before": [
+  {
+   "day": "2026-12-09",
+   "at": "09 Dec 20:31",
+   "key": "behind-cyberattack-likely-minister-security",
+   "headline": "UK security minister says Iran 'highly likely' behind a cyberattack in July",
+   "score": 23.3,
+   "lane": "multi",
+   "sources": [
+    "NST",
+    "The Guardian",
+    "Reuters"
+   ]
+  },
+  {
+   "day": "2026-12-10",
+   "at": "10 Dec 02:31",
+   "key": "interventions-introduce-moonshot-related-violence",
+   "headline": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "score": 14.5,
+   "lane": "single",
+   "sources": [
+    "OpenAI"
+   ]
+  },
+  {
+   "day": "2026-12-10",
+   "at": "10 Dec 06:31",
+   "key": "announces-harmful-interventions-potentially-situations",
+   "headline": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+   "score": 14.1,
+   "lane": "single",
+   "sources": [
+    "CNBC"
+   ]
+  },
+  {
+   "day": "2026-12-10",
+   "at": "10 Dec 10:31",
+   "key": "attacks-states-systems-targeted-unemployment",
+   "headline": "AI attacks targeted at least 17 US states’ unemployment systems",
+   "score": 11.7,
+   "lane": "single",
+   "sources": [
+    "The Guardian"
+   ]
+  },
+  {
+   "day": "2026-12-10",
+   "at": "10 Dec 20:31",
+   "key": "airport-investigates-million-passengers-singapore",
+   "headline": "Singapore's Changi Airport investigates breach of 1.7 million passengers' data",
+   "score": 22.8,
+   "lane": "multi",
+   "sources": [
+    "The Star",
+    "Reuters",
+    "BBC"
+   ]
+  },
+  {
+   "day": "2026-12-11",
+   "at": "11 Dec 00:31",
+   "key": "commerce-delayed-investigating-megaspeed-related",
+   "headline": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+   "score": 14.4,
+   "lane": "single",
+   "sources": [
+    "CNBC"
+   ]
+  },
+  {
+   "day": "2026-12-11",
+   "at": "11 Dec 02:31",
+   "key": "amodei-anthropic-dario-magazine-person",
+   "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
+   "score": 32,
+   "lane": "multi",
+   "sources": [
+    "The Guardian",
+    "Reuters",
+    "The Edge Malaysia",
+    "NST"
+   ]
+  },
+  {
+   "day": "2026-12-11",
+   "at": "11 Dec 04:31",
+   "key": "committee-expresses-intelligence-regret-testimony",
+   "headline": "Jensen Huang expresses regret in testimony before House intelligence committee",
+   "score": 17.9,
+   "lane": "single",
+   "sources": [
+    "The Guardian"
+   ]
+  },
+  {
+   "day": "2026-12-11",
+   "at": "11 Dec 06:31",
+   "key": "advance-authorization-control-defense-measure",
+   "headline": "Chip export control bills in peril as House fails to advance defense authorization measure",
+   "score": 15.1,
+   "lane": "single",
+   "sources": [
+    "CNBC"
+   ]
+  },
+  {
+   "day": "2026-12-11",
+   "at": "11 Dec 10:31",
+   "key": "erases-jensen-nvidia-return-since",
+   "headline": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
+   "score": 18.1,
+   "lane": "multi",
+   "sources": [
+    "NYT",
+    "TechCrunch"
+   ]
+  },
+  {
+   "day": "2026-12-11",
+   "at": "11 Dec 12:31",
+   "key": "alleging-director-flagging-involving-supermicro",
+   "headline": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+   "score": 14.1,
+   "lane": "single",
+   "sources": [
+    "CNBC"
+   ]
+  },
+  {
+   "day": "2026-12-11",
+   "at": "11 Dec 18:31",
+   "key": "approval-blacklisted-centres-msfusion-operate",
+   "headline": "US-blacklisted MSFusion has no approval to operate data centres, says Johari Ghani",
+   "score": 30,
+   "lane": "multi",
+   "sources": [
+    "The Edge Malaysia",
+    "Reuters",
+    "NST",
+    "BusinessToday",
+    "Lowyat.NET"
+   ]
+  },
+  {
+   "day": "2026-12-11",
+   "at": "11 Dec 20:31",
+   "key": "despite-lawmakers-nvidia-overhaul-testimony",
+   "headline": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+   "score": 15.7,
+   "lane": "single",
+   "sources": [
+    "BBC"
+   ]
+  },
+  {
+   "day": "2026-12-11",
+   "at": "11 Dec 22:31",
+   "key": "british-cybersecurity-exposed-passport-researcher",
+   "headline": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+   "score": 15.5,
+   "lane": "multi",
+   "sources": [
+    "Ars Technica",
+    "CNBC"
+   ]
+  },
+  {
+   "day": "2026-12-12",
+   "at": "12 Dec 00:31",
+   "key": "backed-billion-financing-nvidia-scrambling",
+   "headline": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+   "score": 12.2,
+   "lane": "single",
+   "sources": [
+    "CNBC"
+   ]
+  },
+  {
+   "day": "2026-12-12",
+   "at": "12 Dec 02:31",
+   "key": "australia-departments-government-relentless-supermarkets",
+   "headline": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks",
+   "score": 9,
+   "lane": "single",
+   "sources": [
+    "The Guardian"
+   ]
+  },
+  {
+   "day": "2026-12-12",
+   "at": "12 Dec 04:31",
+   "key": "6.3-astra-gpt-introducing",
+   "headline": "Introducing GPT‑6.3 Astra",
+   "score": 30.5,
+   "lane": "multi",
+   "sources": [
+    "OpenAI",
+    "The Verge",
+    "CNBC",
+    "VentureBeat"
+   ]
+  },
+  {
+   "day": "2026-12-12",
+   "at": "12 Dec 16:31",
+   "key": "breach-data-jet2-passengers-ryanair",
+   "headline": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+   "score": 14.1,
+   "lane": "single",
+   "sources": [
+    "BBC"
+   ]
+  }
+ ],
+ "after": [
+  {
+   "day": "2026-12-09",
+   "at": "09 Dec 20:31",
+   "key": "behind-cyberattack-likely-minister-security",
+   "headline": "UK security minister says Iran 'highly likely' behind a cyberattack in July",
+   "score": 23.3,
+   "lane": "multi",
+   "sources": [
+    "NST",
+    "The Guardian",
+    "Reuters"
+   ]
+  },
+  {
+   "day": "2026-12-10",
+   "at": "10 Dec 02:31",
+   "key": "interventions-introduce-moonshot-related-violence",
+   "headline": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "score": 14.5,
+   "lane": "single",
+   "sources": [
+    "OpenAI"
+   ]
+  },
+  {
+   "day": "2026-12-10",
+   "at": "10 Dec 06:31",
+   "key": "announces-harmful-interventions-potentially-situations",
+   "headline": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+   "score": 14.1,
+   "lane": "single",
+   "sources": [
+    "CNBC"
+   ]
+  },
+  {
+   "day": "2026-12-10",
+   "at": "10 Dec 10:31",
+   "key": "attacks-states-systems-targeted-unemployment",
+   "headline": "AI attacks targeted at least 17 US states’ unemployment systems",
+   "score": 11.7,
+   "lane": "single",
+   "sources": [
+    "The Guardian"
+   ]
+  },
+  {
+   "day": "2026-12-10",
+   "at": "10 Dec 20:31",
+   "key": "airport-investigates-million-passengers-singapore",
+   "headline": "Singapore's Changi Airport investigates breach of 1.7 million passengers' data",
+   "score": 22.8,
+   "lane": "multi",
+   "sources": [
+    "The Star",
+    "Reuters",
+    "BBC"
+   ]
+  },
+  {
+   "day": "2026-12-10",
+   "at": "10 Dec 22:31",
+   "key": "chatgpt-codex-elevated-errors-web",
+   "headline": "Elevated errors with ChatGPT web and Codex Web",
+   "score": 18.1,
+   "lane": "multi",
+   "sources": [
+    "OpenAI status",
+    "Outage news"
+   ]
+  },
+  {
+   "day": "2026-12-11",
+   "at": "11 Dec 00:31",
+   "key": "commerce-delayed-investigating-megaspeed-related",
+   "headline": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+   "score": 14.4,
+   "lane": "single",
+   "sources": [
+    "CNBC"
+   ]
+  },
+  {
+   "day": "2026-12-11",
+   "at": "11 Dec 02:31",
+   "key": "amodei-anthropic-dario-magazine-person",
+   "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
+   "score": 32,
+   "lane": "multi",
+   "sources": [
+    "The Guardian",
+    "Reuters",
+    "The Edge Malaysia",
+    "NST"
+   ]
+  },
+  {
+   "day": "2026-12-11",
+   "at": "11 Dec 04:31",
+   "key": "committee-expresses-intelligence-regret-testimony",
+   "headline": "Jensen Huang expresses regret in testimony before House intelligence committee",
+   "score": 17.9,
+   "lane": "single",
+   "sources": [
+    "The Guardian"
+   ]
+  },
+  {
+   "day": "2026-12-11",
+   "at": "11 Dec 06:31",
+   "key": "advance-authorization-control-defense-measure",
+   "headline": "Chip export control bills in peril as House fails to advance defense authorization measure",
+   "score": 15.1,
+   "lane": "single",
+   "sources": [
+    "CNBC"
+   ]
+  },
+  {
+   "day": "2026-12-11",
+   "at": "11 Dec 10:31",
+   "key": "erases-jensen-nvidia-return-since",
+   "headline": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
+   "score": 18.1,
+   "lane": "multi",
+   "sources": [
+    "NYT",
+    "TechCrunch"
+   ]
+  },
+  {
+   "day": "2026-12-11",
+   "at": "11 Dec 12:31",
+   "key": "alleging-director-flagging-involving-supermicro",
+   "headline": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+   "score": 14.1,
+   "lane": "single",
+   "sources": [
+    "CNBC"
+   ]
+  },
+  {
+   "day": "2026-12-11",
+   "at": "11 Dec 18:31",
+   "key": "approval-blacklisted-centres-msfusion-operate",
+   "headline": "US-blacklisted MSFusion has no approval to operate data centres, says Johari Ghani",
+   "score": 30,
+   "lane": "multi",
+   "sources": [
+    "The Edge Malaysia",
+    "Reuters",
+    "NST",
+    "BusinessToday",
+    "Lowyat.NET"
+   ]
+  },
+  {
+   "day": "2026-12-11",
+   "at": "11 Dec 22:31",
+   "key": "british-cybersecurity-exposed-passport-researcher",
+   "headline": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+   "score": 15.5,
+   "lane": "multi",
+   "sources": [
+    "Ars Technica",
+    "CNBC"
+   ]
+  },
+  {
+   "day": "2026-12-12",
+   "at": "12 Dec 00:31",
+   "key": "backed-billion-financing-nvidia-scrambling",
+   "headline": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+   "score": 12.2,
+   "lane": "single",
+   "sources": [
+    "CNBC"
+   ]
+  },
+  {
+   "day": "2026-12-12",
+   "at": "12 Dec 02:31",
+   "key": "australia-departments-government-relentless-supermarkets",
+   "headline": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks",
+   "score": 9,
+   "lane": "single",
+   "sources": [
+    "The Guardian"
+   ]
+  },
+  {
+   "day": "2026-12-12",
+   "at": "12 Dec 04:31",
+   "key": "6.3-astra-gpt-introducing",
+   "headline": "Introducing GPT‑6.3 Astra",
+   "score": 40.4,
+   "lane": "multi",
+   "sources": [
+    "OpenAI",
+    "CNBC",
+    "The Verge",
+    "AWS",
+    "VentureBeat"
+   ]
+  },
+  {
+   "day": "2026-12-12",
+   "at": "12 Dec 10:31",
+   "key": "device-fortune-hardware-planned-reveal",
+   "headline": "OpenAI will not reveal hardware device in 2026 as planned, Fortune reports",
+   "score": 18.9,
+   "lane": "multi",
+   "sources": [
+    "CNA Tech",
+    "Reuters"
+   ]
+  },
+  {
+   "day": "2026-12-12",
+   "at": "12 Dec 12:31",
+   "key": "anthropic-december-heavyweights-nasdaq-tech",
+   "headline": "Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21",
+   "score": 35.2,
+   "lane": "multi",
+   "sources": [
+    "CNA Tech",
+    "Reuters",
+    "The Star",
+    "BusinessToday",
+    "Bloomberg"
+   ]
+  },
+  {
+   "day": "2026-12-12",
+   "at": "12 Dec 16:31",
+   "key": "breach-data-jet2-passengers-ryanair",
+   "headline": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+   "score": 14.1,
+   "lane": "single",
+   "sources": [
+    "BBC"
+   ]
+  }
+ ],
+ "added": [
+  {
+   "day": "2026-12-10",
+   "at": "10 Dec 22:31",
+   "key": "chatgpt-codex-elevated-errors-web",
+   "headline": "Elevated errors with ChatGPT web and Codex Web",
+   "score": 18.1,
+   "lane": "multi",
+   "sources": [
+    "OpenAI status",
+    "Outage news"
+   ]
+  },
+  {
+   "day": "2026-12-12",
+   "at": "12 Dec 10:31",
+   "key": "device-fortune-hardware-planned-reveal",
+   "headline": "OpenAI will not reveal hardware device in 2026 as planned, Fortune reports",
+   "score": 18.9,
+   "lane": "multi",
+   "sources": [
+    "CNA Tech",
+    "Reuters"
+   ]
+  },
+  {
+   "day": "2026-12-12",
+   "at": "12 Dec 12:31",
+   "key": "anthropic-december-heavyweights-nasdaq-tech",
+   "headline": "Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21",
+   "score": 35.2,
+   "lane": "multi",
+   "sources": [
+    "CNA Tech",
+    "Reuters",
+    "The Star",
+    "BusinessToday",
+    "Bloomberg"
+   ]
+  }
+ ],
+ "by_new_source": {
+  "OpenAI status": [
+   "Elevated errors with ChatGPT web and Codex Web"
+  ],
+  "Outage news": [
+   "Elevated errors with ChatGPT web and Codex Web"
+  ],
+  "AWS": [
+   "Introducing GPT‑6.3 Astra"
+  ],
+  "CNA Tech": [
+   "OpenAI will not reveal hardware device in 2026 as planned, Fortune reports",
+   "Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21"
+  ]
+ },
+ "coverage": {
+  "Lowyat.NET": {
+   "new": false,
+   "items": 10,
+   "in_period": 10,
+   "error": null
+  },
+  "SoyaCincau": {
+   "new": false,
+   "items": 10,
+   "in_period": 10,
+   "error": null
+  },
+  "Malay Mail": {
+   "new": false,
+   "items": 50,
+   "in_period": 6,
+   "error": null
+  },
+  "NST": {
+   "new": false,
+   "items": 100,
+   "in_period": 100,
+   "error": null
+  },
+  "BusinessToday": {
+   "new": false,
+   "items": 100,
+   "in_period": 100,
+   "error": null
+  },
+  "The Star": {
+   "new": false,
+   "items": 100,
+   "in_period": 100,
+   "error": null
+  },
+  "The Edge Malaysia": {
+   "new": false,
+   "items": 100,
+   "in_period": 99,
+   "error": null
+  },
+  "Reuters": {
+   "new": false,
+   "items": 100,
+   "in_period": 100,
+   "error": null
+  },
+  "Bloomberg": {
+   "new": false,
+   "items": 20,
+   "in_period": 20,
+   "error": null
+  },
+  "NYT": {
+   "new": false,
+   "items": 25,
+   "in_period": 12,
+   "error": null
+  },
+  "BBC": {
+   "new": false,
+   "items": 21,
+   "in_period": 14,
+   "error": null
+  },
+  "The Guardian": {
+   "new": false,
+   "items": 32,
+   "in_period": 21,
+   "error": null
+  },
+  "CNBC": {
+   "new": false,
+   "items": 30,
+   "in_period": 30,
+   "error": null
+  },
+  "TechCrunch": {
+   "new": false,
+   "items": 20,
+   "in_period": 20,
+   "error": null
+  },
+  "The Verge": {
+   "new": false,
+   "items": 10,
+   "in_period": 10,
+   "error": null
+  },
+  "Ars Technica": {
+   "new": false,
+   "items": 20,
+   "in_period": 20,
+   "error": null
+  },
+  "Engadget": {
+   "new": false,
+   "items": 20,
+   "in_period": 20,
+   "error": null
+  },
+  "Wired": {
+   "new": false,
+   "items": 50,
+   "in_period": 50,
+   "error": null
+  },
+  "VentureBeat": {
+   "new": false,
+   "items": 7,
+   "in_period": 7,
+   "error": null
+  },
+  "OpenAI": {
+   "new": false,
+   "items": 1459,
+   "in_period": 9,
+   "error": null
+  },
+  "Google AI blog": {
+   "new": false,
+   "items": 20,
+   "in_period": 6,
+   "error": null
+  },
+  "Google DeepMind": {
+   "new": false,
+   "items": 100,
+   "in_period": 3,
+   "error": null
+  },
+  "NVIDIA": {
+   "new": false,
+   "items": 20,
+   "in_period": 0,
+   "error": null
+  },
+  "Microsoft": {
+   "new": false,
+   "items": 10,
+   "in_period": 2,
+   "error": null
+  },
+  "Meta": {
+   "new": false,
+   "items": 10,
+   "in_period": 4,
+   "error": null
+  },
+  "36Kr": {
+   "new": true,
+   "items": 0,
+   "in_period": 0,
+   "error": "not well-formed (invalid token): line 10, column 168"
+  },
+  "IT之家": {
+   "new": true,
+   "items": 60,
+   "in_period": 60,
+   "error": null
+  },
+  "新浪科技": {
+   "new": true,
+   "items": 15,
+   "in_period": 0,
+   "error": null
+  },
+  "中文科技(GNews)": {
+   "new": true,
+   "items": 0,
+   "in_period": 0,
+   "error": "'ascii' codec can't encode characters in position 61-62: ordinal not in range(12"
+  },
+  "The Star Tech": {
+   "new": true,
+   "items": 0,
+   "in_period": 0,
+   "error": "HTTP Error 404: Not Found"
+  },
+  "Straits Times Tech": {
+   "new": true,
+   "items": 0,
+   "in_period": 0,
+   "error": "HTTP Error 400: Bad Request"
+  },
+  "CNA Tech": {
+   "new": true,
+   "items": 20,
+   "in_period": 20,
+   "error": null
+  },
+  "Apple Newsroom": {
+   "new": true,
+   "items": 20,
+   "in_period": 0,
+   "error": null
+  },
+  "AWS": {
+   "new": true,
+   "items": 100,
+   "in_period": 24,
+   "error": null
+  },
+  "OpenAI status": {
+   "new": true,
+   "items": 103,
+   "in_period": 3,
+   "error": null
+  },
+  "Claude status": {
+   "new": true,
+   "items": 25,
+   "in_period": 1,
+   "error": null
+  },
+  "Cloudflare status": {
+   "new": true,
+   "items": 25,
+   "in_period": 25,
+   "error": null
+  },
+  "GitHub status": {
+   "new": true,
+   "items": 25,
+   "in_period": 3,
+   "error": null
+  },
+  "Outage news": {
+   "new": true,
+   "items": 100,
+   "in_period": 100,
+   "error": null
+  }
+ },
+ "cn_items_matching": 22,
+ "cn_examples": [
+  "OpenAI 回应在华首家子公司“奥链”设立：为支持供应链运营",
+  "“不会打造成 10 亿级国民 AI 应用”：微软高管称不希望用户拿 Copilot 点外卖，要帮你管钱和报税",
+  "219 种情景推演全指向加速：Anthropic 称 2028 年底 AI 恐超越顶尖人类专家",
+  "vivo S70 旗舰版配置汇总：骁龙 8s Gen4、6.59 英寸直屏，12 月 14 日发布",
+  "月之暗面 Kimi 与华为昇腾完成 K3.1 Pro 超节点训推适配",
+  "Anthropic 披露新事件：记忆被改后，AI 内心疯狂刷屏“气炸了”",
+  "图灵奖得主赫尔曼等超 75 名专家联名呼吁：喊话 Anthropic 和 OpenAI 向研究人员开放前沿 AI 模型",
+  "鸿蒙智选创维热泵洗烘一体机 Pro 上架：提供 13kg 洗涤/ 9kg 烘干容量，接入华为智能家居生态，6499 元",
+  "AI 额度已重置：OpenAI 欢庆 GPT-6.3 Astra 发布，ChatGPT Plus 等享 3x 额度",
+  "曝华为畅享 100 系列 3 款机型累计激活量突破百万，下一代「祁连山」打磨中",
+  "即将执掌美国银行委员会：沃伦盯上英伟达，称黄仁勋证词前后矛盾",
+  "索尼 PlayStation CTO 维列加斯：AI 有望缓解游戏开发成本危机",
+  "被唱衰三年 X 逆势成 AI 圈“主场”，马斯克回应流量大涨称“酷”",
+  "AI 时代入门级工作岗位面临短缺，美国经济每年或损失 111 亿美元",
+  "玩家成功让《GTA6》游戏里的 iFruit 手机运行苹果 iOS 27"
+ ]
+}
