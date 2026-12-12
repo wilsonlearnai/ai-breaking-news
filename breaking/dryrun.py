@@ -49,6 +49,13 @@ def one(cl, out):
     out.mkdir(parents=True, exist_ok=True)
     (out / "cluster.json").write_text(json.dumps(cl, ensure_ascii=False, indent=1), "utf-8")
     res = {"headline": cl["headline"], "outlets": [s["outlet"] for s in cl["sources"]], "dir": out.name}
+    try:  # why would / wouldn't the live watcher have taken this story? (same gate as watch.candidates)
+        sk = [k["key"] for k in json.loads((ROOT / "state" / "seen.json").read_text("utf-8"))]
+        c2 = dict(cl); live = watch.candidates([c2], sk)
+        res["gate"] = {"score": cl.get("score"), "bar": watch.MIN_SCORE_MY if cl.get("my") else watch.MIN_SCORE, "outlets": cl.get("outlets"), "tech": cl.get("tech"),
+                       "age_h": cl.get("age_h"), "readable": [s["outlet"] for s in cl["sources"] if s.get("readable")], "unreadable": [s["outlet"] for s in cl["sources"] if not s.get("readable")],
+                       "seen_similar": [k for k in sk if watch.similar_key(cl["key"], k)], "live_candidate": bool(live), "lane": live[0]["lane"] if live else None}
+    except Exception as e: res["gate"] = {"error": str(e)[:150]}
     w = py(ROOT / "breaking/write.py", out / "cluster.json", out)
     if w.returncode: return {**res, "result": "writer error", "why": (w.stderr or w.stdout).strip()[-300:]}
     wr = last(w)
