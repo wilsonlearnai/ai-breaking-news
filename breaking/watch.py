@@ -64,6 +64,8 @@ STOP = set("the a an of to in on for and with by at from is are as its it be new
            "about more what how why who this that their they you your can could would just now amid report reports up out not".split())
 
 # Gate (tune here; all deterministic)
+TOPUP_WINDOW_H = 20     # top-up mode looks back this far
+TOPUP_BAR = 0.6         # top-up mode: score bar x this
 WINDOW_H = 6           # only stories first seen in the last N hours
 MIN_OUTLETS = 2        # independent outlets reporting it (Wilson's 2-outlet rule)
 MIN_SCORE = 12         # total score to count as "big"
@@ -235,7 +237,7 @@ def main():
     now = dt.datetime.now(dt.timezone.utc)
     items = [i for i in fetch_all() if (now - dt.datetime.fromisoformat(i["date"])).total_seconds() < 36 * 3600]
     cl = [score(c, now) for c in cluster(items)]
-    cl = [c for c in cl if c["tech"] >= 3]
+    cl = [c for c in cl if c["tech"] >= (2 if "--topup" in sys.argv else 3)]  # top-up: a slightly wider AI/tech net
     cl.sort(key=lambda c: (c["my"], -c["score"]))  # big global news first, then Malaysia (Wilson, 10 Dec)
     write_activity(cl, now)
     if "--all" in sys.argv:
@@ -244,11 +246,11 @@ def main():
         return
     seen = [] if "--ignore-seen" in sys.argv else (json.loads((STATE / "seen.json").read_text()) if (STATE / "seen.json").exists() else [])
     test = "--ignore-seen" in sys.argv  # test mode: take the best multi-outlet story even below the "big" bar
-    cands = candidates(cl, [k["key"] for k in seen], test)
+    cands = candidates(cl, [k["key"] for k in seen], test, topup="--topup" in sys.argv)
     print(json.dumps(cands, ensure_ascii=False))
     if not cands: print("no big new story", file=sys.stderr)
 
-def candidates(cl, seen_keys, test=False, limit=8):
+def candidates(cl, seen_keys, test=False, limit=8, topup=False):
     """Stories that pass the code filter, in priority order (global first, then score). Lanes:
     multi  = 2+ independent outlets, fresh (WINDOW_H) and score >= bar
     single = 1 report from a top source (weight 2: wires, BBC/Guardian/CNBC, official newsrooms), <= 2h old,
@@ -256,8 +258,9 @@ def candidates(cl, seen_keys, test=False, limit=8):
     out = []
     for c in cl:
         bar = MIN_SCORE_MY if c["my"] else MIN_SCORE
+        if topup: bar = bar * TOPUP_BAR  # daily top-up: the best stories of the day, not only the biggest
         if c["outlets"] >= MIN_OUTLETS:
-            if not test and (c["age_h"] > WINDOW_H or c["score"] < bar): continue
+            if not test and (c["age_h"] > (TOPUP_WINDOW_H if topup else WINDOW_H) or c["score"] < bar): continue
             lane = "multi"
         else:
             if test or c["age_h"] > FAST_MAX_AGE_H or c["score"] < 11: continue
@@ -273,11 +276,11 @@ def candidates(cl, seen_keys, test=False, limit=8):
         if len(out) >= limit: break
     return out
 
-def choose(cands, judged):
+def choose(cands, judged, topup=False):
     """Final pick. With the judge: fixed rules on its verdict. Judge failed: old code-only rules (fail open)."""
     from judge import approve
     for c in cands:
-        if judged and approve(c, c.get("judge")): return c
+        if judged and approve(c, c.get("judge"), topup): return c
         if not judged and (c["lane"] == "multi" or c["old_fast"]): return c
     return None
 

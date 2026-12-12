@@ -9,6 +9,8 @@ import shutil, json, os, re, sys, time, pathlib, subprocess, datetime as dt
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 STATE = ROOT / "state"; STATE.mkdir(exist_ok=True)
 MAX_PER_DAY = int(os.environ.get("MAX_PER_DAY", "6"))
+MIN_PER_DAY = int(os.environ.get("MIN_PER_DAY", "2"))      # Wilson, 12 Dec: at least 2 posts every day
+TOPUP_HOUR = int(os.environ.get("TOPUP_HOUR", "18"))   # from this MYT hour, if fewer than MIN_PER_DAY are made, relax the bar
 GAP_BYPASS_SCORE = int(os.environ.get("GAP_BYPASS_SCORE", "30"))
 MIN_GAP_MIN = int(os.environ.get("MIN_GAP_MIN", "45"))
 MYT = dt.timezone(dt.timedelta(hours=8))
@@ -27,7 +29,7 @@ def ensure_cli():
     if os.environ.get("CI") and not os.environ.get("ANTHROPIC_API_KEY") and not shutil.which("claude"):
         subprocess.run("npm install -g --silent @anthropic-ai/claude-code@latest", shell=True)
 
-def pick(cands, force=False):
+def pick(cands, force=False, topup=False):
     """AI judge (one cheap batched Haiku call, new stories only, verdicts cached in state/judge.json),
     then fixed rules choose. Judge error -> old code-only rules (fail open). Verdicts go to .activity/ for the log."""
     sys.path.insert(0, str(ROOT / "breaking"))
@@ -41,12 +43,12 @@ def pick(cands, force=False):
         print(f"judge failed, using code-only rules: {e}", file=sys.stderr); judged = False
     if json.dumps(cache, sort_keys=True) != before:
         jf.write_text(json.dumps(dict(list(cache.items())[-300:]), ensure_ascii=False, indent=1), "utf-8")
-    c = cands[0] if force else watch.choose(cands, judged)
+    c = cands[0] if force else watch.choose(cands, judged, topup)
     act = ROOT / ".activity"; act.mkdir(exist_ok=True)
     (act / "judge.json").write_text(json.dumps({"at": dt.datetime.now(dt.timezone.utc).isoformat(), "judged": judged,
         "picked": c["key"] if c else None,
         "cands": [{"key": x["key"], "headline": x["headline"], "lane": x["lane"], "outlets": x["outlets"],
-                   "judge": x.get("judge"), "ok": judge.approve(x, x.get("judge")) if judged else None} for x in cands]},
+                   "judge": x.get("judge"), "ok": judge.approve(x, x.get("judge"), topup) if judged else None} for x in cands]},
         ensure_ascii=False), "utf-8")
     return c
 
@@ -69,13 +71,15 @@ def scout(force):
     log = json.loads((STATE / "log.json").read_text()) if (STATE / "log.json").exists() else []
     made = [e for e in log if e["status"] in ("ready", "posted")]
     gap_wait = False
+    made_today = sum(1 for e in made if e["at"][:10] == now.date().isoformat())
+    topup = (not force) and now.hour >= TOPUP_HOUR and made_today < MIN_PER_DAY
     if not force:
         if sum(1 for e in made if e["at"][:10] == now.date().isoformat()) >= MAX_PER_DAY:
             agents.record("scout", "skipped", f"Daily cap reached ({MAX_PER_DAY} carousels today)", time.time() - t0)
             return ctx(found=False, reason="daily cap")
         if made and (now - dt.datetime.fromisoformat(made[-1]["at"])).total_seconds() < MIN_GAP_MIN * 60:
             gap_wait = True  # decided after the feed check: a clearly bigger story skips the wait
-    r = py(ROOT / "breaking/watch.py", *(["--ignore-seen"] if force else []))
+    r = py(ROOT / "breaking/watch.py", *(["--ignore-seen"] if force else []), *(["--topup"] if topup else []))
     print(r.stderr, file=sys.stderr)
     if r.returncode:
         agents.record("scout", "error", "Feed check failed: " + last_line(r, "watch.py error"), time.time() - t0)
@@ -91,9 +95,9 @@ def scout(force):
     if not cands:
         agents.record("scout", "ok", f"{feeds} · no story above the bar", time.time() - t0)
         return ctx(found=False, reason="none")
-    cl = pick(cands, force)
+    cl = pick(cands, force, topup)
     if not cl:
-        agents.record("scout", "ok", f"{feeds} · {len(cands)} candidate(s), AI judge: none breaking", time.time() - t0)
+        agents.record("scout", "ok", f"{feeds} · {len(cands)} candidate(s), AI judge: none breaking" + (" (daily top-up mode)" if topup else ""), time.time() - t0)
         return ctx(found=False, reason="judge: nothing breaking")
     slug = re.sub(r"[^a-z0-9]+", "-", cl["headline"].lower())[:40].strip("-")
     pid = f"{now:%Y%m%d-%H%M}-{slug}"

@@ -24,9 +24,13 @@ SCHEMA = {"type": "object", "additionalProperties": False, "required": ["verdict
                              "type": {"type": "string", "enum": TYPES},
                              "audience_fit": {"type": "integer"}, "reason": {"type": "string"}}}}}}
 
-def approve(c, v):
-    """Fixed rule on top of the judge: multi-outlet stories need fit>=3, single-outlet need fit>=4."""
-    if not v or not v["breaking"] or v["type"] in BAD_TYPES: return False
+def approve(c, v, topup=False):
+    """Fixed rule on top of the judge: multi-outlet stories need fit>=3, single-outlet need fit>=4.
+    Daily top-up (fewer than 2 posts by the evening): multi-outlet stories need fit>=2; still must be breaking and not a bad type."""
+    if not v or not v["breaking"]: return False
+    if topup and c["outlets"] >= 2:  # broader mix in top-up: share-price news is allowed too (Wilson allowed pure-fact stock stories)
+        return v["type"] in (set(TYPES) - BAD_TYPES) | {"market"} and v["audience_fit"] >= 2
+    if v["type"] in BAD_TYPES: return False
     return v["audience_fit"] >= (3 if c["outlets"] >= 2 else 4)
 
 def _payload(cands):
