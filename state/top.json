@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-12T10:25+08:00",
+ "generated_myt": "2026-12-12T10:30+08:00",
  "top": [
   {
    "key": "6.3-astra-gpt-introducing",
@@ -9,6 +9,13 @@
    "outlets": 6
   },
   {
+   "key": "grilling-jensen-looking-security-strategy",
+   "headline": "Looking back - Trump fee, China strategy, security lapses: Nvidia CEO Jensen Huang’s closed-door grilling",
+   "score": 26,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
    "key": "anthropic-datacentre-financing-nscale-pressures",
    "headline": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
    "score": 22,
@@ -16,25 +23,18 @@
    "outlets": 2
   },
   {
-   "key": "amodei-anthropic-magazine-names-person",
+   "key": "amodei-anthropic-dario-magazine-person",
    "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
    "score": 22,
    "bar": 12,
    "outlets": 2
   },
   {
-   "key": "chips-concerns-diverted-nvidia-safeguards",
+   "key": "china-concerns-diverted-nvidia-safeguards",
    "headline": "Nvidia's Huang rolls out new safeguards after concerns over chips diverted to China",
    "score": 21,
    "bar": 12,
    "outlets": 3
-  },
-  {
-   "key": "filings-flags-jensen-nvidia-salary",
-   "headline": "Nvidia Cuts Jensen Huang’s Salary to $1 and Flags New Risks in Filings",
-   "score": 18,
-   "bar": 12,
-   "outlets": 2
   }
  ]
 }
