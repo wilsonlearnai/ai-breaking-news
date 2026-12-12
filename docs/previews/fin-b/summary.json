@@ -1,0 +1,160 @@
+[
+ {
+  "headline": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+  "outlets": [
+   "CNBC"
+  ],
+  "dir": "nvidia-says-in-delayed-10-q-that-sec-doj",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 1,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single standalone fact is Nvidia's own filing disclosing investigations by three US agencies.",
+  "slide_plan_reason": "One poster states Nvidia's disclosure that SEC, DOJ and Commerce Department are investigating it.",
+  "stage_secs": {
+   "write": 13.6,
+   "verify": 0.0,
+   "assemble": 26.1,
+   "review": 5.5
+  },
+  "detect_secs": 9.3,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Jensen Huang expresses regret in testimony before House intelligence committee",
+  "outlets": [
+   "The Guardian",
+   "CNBC",
+   "Wired",
+   "BBC"
+  ],
+  "dir": "jensen-huang-expresses-regret-in-testimo",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "Huang's own confirmation that Nvidia chips were diverted to China is the single standalone fact.",
+  "slide_plan_reason": "One poster states Huang's admission before the House intelligence committee.",
+  "stage_secs": {
+   "write": 17.5,
+   "verify": 0.2,
+   "assemble": 82.8,
+   "review": 5.0
+  },
+  "detect_secs": 9.3,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China",
+  "outlets": [
+   "Engadget"
+  ],
+  "dir": "jensen-huang-tells-lawmakers-what-nvidia",
+  "result": "held",
+  "checker": "HOLD:\n- fewer than 2 outlets clearly match the story",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single standalone fact is Nvidia's plan to keep ownership of systems sold to regional cloud providers.",
+  "slide_plan_reason": "One poster: Huang's statement says Nvidia will retain ownership of the systems it sells to regional cloud providers.",
+  "stage_secs": {
+   "write": 15.3,
+   "verify": 0.0,
+   "assemble": 41.3,
+   "review": 3.0
+  },
+  "detect_secs": 9.3,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Chip export control bills in peril as House fails to advance defense authorization measure",
+  "outlets": [
+   "CNBC"
+  ],
+  "dir": "chip-export-control-bills-in-peril-as-ho",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The 197-224 House vote is the one concrete, striking fact.",
+  "slide_plan_reason": "One poster states the House rejecting the NDAA that carried chip export controls.",
+  "stage_secs": {
+   "write": 27.7,
+   "verify": 0.0,
+   "assemble": 75.1,
+   "review": 8.4
+  },
+  "detect_secs": 9.3,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+  "outlets": [
+   "CNBC"
+  ],
+  "dir": "former-supermicro-sales-director-sues-al",
+  "result": "held",
+  "checker": "HOLD:\n- allegation story with fewer than 2 readable outlets",
+  "review": {
+   "pass": false,
+   "major": 1,
+   "minor": 0,
+   "why": "slide 1 bad_photo: The picture is a rough cut-out of one building pasted over a different photo of another building. The cut-out edges are jagged, the bottom edge is smeared, and the background building shows through on both sides. The result looks like a ghosted double image, and the background Sup"
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single standalone fact is a former sales director suing Supermicro and its CEO over an alleged retaliatory firing.",
+  "slide_plan_reason": "One poster states the lawsuit and its claim, labelled as unproven.",
+  "stage_secs": {
+   "write": 27.1,
+   "verify": 0.2,
+   "assemble": 73.7,
+   "review": 9.6
+  },
+  "detect_secs": 9.3,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]

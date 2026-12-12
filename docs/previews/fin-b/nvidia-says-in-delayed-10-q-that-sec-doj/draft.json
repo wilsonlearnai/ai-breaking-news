@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is Nvidia's own filing disclosing investigations by three US agencies.",
+ "slide_plan_reason": "One poster states Nvidia's disclosure that SEC, DOJ and Commerce Department are investigating it.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Nvidia 披露\n受三个美国\n机构调查",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Nvidia headquarters Santa Clara",
+   "bg_query": "Nvidia Securities and Exchange Commission filing",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月9日 —— Nvidia 向 SEC 提交延迟的 10-Q 报告，披露公司正受 SEC、Department of Justice 和 Commerce Department 调查。",
+  "据 CNBC，调查涉及与多个客户的关系、出口管制合规，以及 CEO Jensen Huang 的关系和行为。",
+  "Nvidia 在文件中说，SEC 和多个州政府部门正在调查 Nvidia，并调查“matters related to Megaspeed”。",
+  "此前，Huang 辞职后于11月23日复任 CEO。Nvidia 上周五曾因内部控制存在“material weaknesses”而延迟提交该报告。",
+  "来源：CNBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "Nvidia filed delayed 10-Q on Wednesday disclosing investigations by SEC, DOJ and Commerce",
+   "verbatim": "it's under investigation by the Securities and Exchange Commission, Department of Justice, and Commerce Department",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+  },
+  {
+   "claim": "Investigations cover customer ties, export controls and Huang's relationships",
+   "verbatim": "which are looking into ties to various customers, export control compliance and CEO Jensen Huang's relationships and actions",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+  },
+  {
+   "claim": "SEC and state authorities investigating, matters related to Megaspeed",
+   "verbatim": "the SEC and multiple state authorities are investigating Nvidia and looking into “matters related to Megaspeed.”",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+  },
+  {
+   "claim": "Huang returned as CEO on Nov. 23",
+   "verbatim": "gains that followed Huang's return as CEO on Nov. 23",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+  },
+  {
+   "claim": "Filing delayed over material weaknesses",
+   "verbatim": "the company had identified \"material weaknesses\" in its internal controls over financial reporting",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+  }
+ ]
+}

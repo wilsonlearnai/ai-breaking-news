@@ -1,0 +1,87 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The 197-224 House vote is the one concrete, striking fact.",
+ "slide_plan_reason": "One poster states the House rejecting the NDAA that carried chip export controls.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "美国众议院否决\n国防授权法案\n含芯片出口管制",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "United States Capitol building",
+   "bg_query": "Nvidia headquarters Santa Clara",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿，12月10日 —— 美国众议院以 197-224 的票数否决国防授权法案 NDAA，该法案包含 AI 芯片出口管制条文。",
+  "这项法案纳入 MATCH Act、AI Overwatch Act 和 Chip Security Act 三项出口管制法案的内容，将对 AI 芯片、芯片制造设备和算力远程访问设立新限制。",
+  "据 CNBC 报道，这次初步投票失败削弱了国会今年通过含芯片出口管制的 NDAA 的希望，但并未彻底终结相关努力。众议院可修改法案后再次表决，参议院也可推动自己的 NDAA 版本。",
+  "「这个过程乱得和以往任何时候一样糟。」众议院军事委员会首席民主党议员 Adam Smith 说。",
+  "此前，NDAA 已连续超过 60 年每年通过。本届国会将于 1月3日 结束。",
+  "来源：CNBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#芯片"
+ ],
+ "facts": [
+  {
+   "claim": "House voted 197-224 to reject the NDAA",
+   "verbatim": "The House voted 197-224 to reject the bill, known as the National Defense Authorization Act.",
+   "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
+  },
+  {
+   "claim": "NDAA contains chip export controls",
+   "verbatim": "The House of Representatives on Thursday failed to advance an annual defense bill containing chip export controls",
+   "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
+  },
+  {
+   "claim": "Three bills' provisions restrict AI chips, equipment, remote compute access",
+   "verbatim": "collectively would place new restrictions on AI chips, chip manufacturing equipment and remote access to compute.",
+   "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
+  },
+  {
+   "claim": "Effort not killed; House could rework, Senate could move its own",
+   "verbatim": "The House could rework the bill to attract more votes and take it up again. The Senate could also move its own NDAA and send it to the House.",
+   "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
+  },
+  {
+   "claim": "Adam Smith quote",
+   "verbatim": "\"The process is as messed up as it's ever been,\" Smith said.",
+   "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
+  },
+  {
+   "claim": "Adam Smith's role",
+   "verbatim": "said Rep. Adam Smith, D-Wash, the top Democrat on the House Armed Services Committee.",
+   "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
+  },
+  {
+   "claim": "NDAA passed 60 straight years",
+   "verbatim": "The NDAA has been passed annually for more than 60 straight years",
+   "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
+  },
+  {
+   "claim": "Congress ends Jan. 3",
+   "verbatim": "with this Congress set to end on Jan. 3 and lawmakers eager to leave Washington for the holidays.",
+   "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
+  }
+ ]
+}

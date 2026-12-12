@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The headline is fully readable and nothing is cut off. There are no blank areas or raw English. The only issue is minor: the photo is a rendering of a building, not a clear Nvidia shot. The hook is acceptable.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "minor",
+   "detail": "The picture is an architectural rendering of a building, credited to 'San Francisco YIMBY'. It is not clearly Nvidia's HQ, though it loosely fits the 'place' theme. It does not show an investigation.",
+   "fix": "Use a real photo of the Nvidia HQ or logo signage, or confirm the rendering is the Nvidia campus."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Nvidia 将保留\n云服务商系统\n所有权",
+   "layout": "poster",
+   "source": "Engadget",
+   "cutout_kind": "person",
+   "photo": "/tmp/dry/jensen-huang-tells-lawmakers-what-nvidia/web_6e221598.jpg",
+   "credit": "图片：WIRED",
+   "_src": "https://www.wired.com/story/11-things-jensen-huang-actually-said-at-his-first-all-hands-back-at-nvidia/",
+   "crop": [
+    100,
+    50,
+    15
+   ],
+   "bg": "/tmp/dry/jensen-huang-tells-lawmakers-what-nvidia/web_8fbf4d9e.jpg",
+   "bg_credit": "背景：Office Snapshots",
+   "_bg_src": "https://officesnapshots.com/2018/10/15/nvidia-headquarters-santa-clara/",
+   "cutout": "/tmp/dry/jensen-huang-tells-lawmakers-what-nvidia/cut_main.png"
+  }
+ ]
+}

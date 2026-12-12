@@ -1,0 +1,82 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": true,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is a former sales director suing Supermicro and its CEO over an alleged retaliatory firing.",
+ "slide_plan_reason": "One poster states the lawsuit and its claim, labelled as unproven.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "前销售总监起诉\nSupermicro\n称因示警被解雇",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": "指控，未证实",
+   "bg_wiki": "",
+   "front_query": "Supermicro headquarters San Jose",
+   "bg_query": "Supermicro building exterior",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月12日 —— Supermicro 前销售总监 Joshua Brown 起诉该公司及 CEO Charles Liang，指控自己因警告高层一项涉及 Nvidia chip 与中国大学的交易可能违反美国出口规定，约一个月后被解雇。",
+  "Brown 于 10月7日在北卡罗来纳州夏洛特的联邦法院提起诉讼，并要求陪审团审理。他于 2022年6月加入 Supermicro，2023年8月被解雇。",
+  "Brown 指控，Supermicro 在 2023年7月向销售人员发出备忘录，称有 Nvidia 硬件已交付中国科学技术大学。他说自己回复邮件警告联邦规定禁止这项销售，并抄送包括 Liang 在内的高层。以上均为指控，未证实。",
+  "Supermicro 拒绝置评。被告方在 12月8日的文件中表示，该大学交易从未发生。Supermicro 与 Liang 已于 11月24日申请驳回诉讼。",
+  "此前，美国检方已于 3月起诉 Supermicro 联合创办人 Yih-Shyan “Wally” Liaw，指控他串谋将载有 Nvidia chip 的 Supermicro 服务器转运到中国。他已否认罪名。",
+  "来源：CNBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Supermicro"
+ ],
+ "facts": [
+  {
+   "claim": "Former sales director sued Supermicro and CEO Charles Liang alleging firing after warning about Nvidia chip deal with Chinese university",
+   "verbatim": "A former Supermicro sales director has sued the server maker and CEO Charles Liang, alleging he was fired about a month after warning executives that a deal involving Nvidia chips and a Chinese university could violate U.S. export rules.",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+  },
+  {
+   "claim": "Brown joined June 2022, fired August 2023, filed Oct. 7 in Charlotte, requested jury trial",
+   "verbatim": "Joshua Brown, who joined Supermicro in June 2022 and was fired in August 2023, filed the lawsuit Oct. 7 in federal court in Charlotte, North Carolina, and requested a jury trial.",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+  },
+  {
+   "claim": "Memo allegation about University of Science and Technology of China",
+   "verbatim": "Brown alleges that Supermicro circulated a memo to sales staff in July 2023 touting a deal involving Nvidia hardware that the memo said had been delivered to the University of Science and Technology of China.",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+  },
+  {
+   "claim": "Brown replied warning and copied executives; Supermicro declined to comment",
+   "verbatim": "Brown says he replied to the email warning that federal rules prohibited the sale and copied senior executives, including Liang and Supermicro co-founder Yih-Shyan \"Wally\" Liaw. Supermicro declined to comment.",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+  },
+  {
+   "claim": "Motion to dismiss Nov. 24",
+   "verbatim": "Supermicro and Liang moved to dismiss the lawsuit on Nov. 24.",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+  },
+  {
+   "claim": "Defendants said university transaction never occurred in Dec. 8 reply",
+   "verbatim": "In a Dec. 8 reply supporting their motion to dismiss, the defendants said the university transaction never occurred, NBC News reported .",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+  },
+  {
+   "claim": "Liaw charged in March; pleaded not guilty",
+   "verbatim": "Liaw was charged in March with conspiring to divert Supermicro servers containing Nvidia chips to China. He has pleaded not guilty.",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+  }
+ ]
+}

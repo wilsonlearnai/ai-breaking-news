@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "美国众议院否决\n国防授权法案\n含芯片出口管制",
+   "layout": "poster",
+   "source": "CNBC",
+   "cutout_kind": "place",
+   "photo": "/tmp/dry/chip-export-control-bills-in-peril-as-ho/web_eccc6443.jpg",
+   "credit": "图片：Wikipedia",
+   "_src": "https://en.wikipedia.org/wiki/United_States_Capitol_Complex",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

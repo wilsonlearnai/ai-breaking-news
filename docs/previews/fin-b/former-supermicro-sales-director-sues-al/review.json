@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and has a clear hook. There is no cut text, blank area or raw English. The one problem is the composited building photo, which looks like a messy double image and needs replacing with a single clean photo.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is a rough cut-out of one building pasted over a different photo of another building. The cut-out edges are jagged, the bottom edge is smeared, and the background building shows through on both sides. The result looks like a ghosted double image, and the background Supermicro sign sits right above the cut-out roof.",
+   "fix": "Use one clean, uncut photo of the Supermicro building as the full-bleed picture. Drop the cut-out and the second background."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

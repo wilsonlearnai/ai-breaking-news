@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Huang 承认\nNvidia chip\n被转运至中国",
+   "layout": "poster",
+   "source": "The Guardian / CNBC / Wired",
+   "cutout_kind": "person",
+   "photo": "/tmp/dry/jensen-huang-expresses-regret-in-testimo/web_6e221598.jpg",
+   "credit": "图片：WIRED",
+   "_src": "https://www.wired.com/story/11-things-jensen-huang-actually-said-at-his-first-all-hands-back-at-nvidia/",
+   "crop": [
+    100,
+    50,
+    15
+   ],
+   "bg": "/tmp/dry/jensen-huang-expresses-regret-in-testimo/web_eccc6443.jpg",
+   "bg_credit": "背景：Wikipedia",
+   "_bg_src": "https://en.wikipedia.org/wiki/United_States_Capitol_Complex",
+   "cutout": "/tmp/dry/jensen-huang-expresses-regret-in-testimo/cut_main.png"
+  }
+ ]
+}

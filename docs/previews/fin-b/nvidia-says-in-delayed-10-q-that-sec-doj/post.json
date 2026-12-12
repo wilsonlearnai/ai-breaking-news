@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Nvidia 披露\n受三个美国\n机构调查",
+   "layout": "poster",
+   "source": "CNBC",
+   "cutout_kind": "place",
+   "photo": "/tmp/dry/nvidia-says-in-delayed-10-q-that-sec-doj/web_639fe0bb.jpg",
+   "credit": "图片：San Francisco YIMBY",
+   "_src": "https://sfyimby.com/2025/09/renderings-revealed-for-nvidia-expansion-at-2400-condensa-street-santa-clara.html",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is Nvidia's plan to keep ownership of systems sold to regional cloud providers.",
+ "slide_plan_reason": "One poster: Huang's statement says Nvidia will retain ownership of the systems it sells to regional cloud providers.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Nvidia 将保留\n云服务商系统\n所有权",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Jensen_Huang",
+   "source": "Engadget / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Jensen Huang Nvidia CEO",
+   "bg_query": "Nvidia headquarters Santa Clara",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "12月12日 —— Nvidia CEO Jensen Huang 在美国众议院情报委员会闭门作证前向议员提交声明，表示公司将保留售予区域云服务商的整合计算机系统的所有权。",
+  "据声明，Nvidia 也计划使用名为 Fleet Intelligence 的系统，核实售予区域云服务商的每一颗 GPU 的位置和身份，并进行定期实地检查。",
+  "「如果当初已有这个模式，它就能解决外界对 Megaspeed 提出的转用疑虑：云服务商不能转售不属于自己的系统。」Huang 在声明中写道。",
+  "此前，Huang 已出席美国参议院银行、住房和城市事务委员会的听证。",
+  "来源：Engadget / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "Nvidia will retain ownership of systems sold to regional cloud providers",
+   "verbatim": "Under the new policies, NVIDIA will retain ownership of the integrated computer systems that it had been selling to those clients.",
+   "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/"
+  },
+  {
+   "claim": "Statement delivered ahead of closed testimony to House Intelligence committee",
+   "verbatim": "Reinstated CEO Jensen Huang delivered a statement to lawmakers ahead of his closed testimony to the US House Intelligence committee.",
+   "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/"
+  },
+  {
+   "claim": "Fleet Intelligence verifies GPU location and identity",
+   "verbatim": "NVIDIA also plans to use a system called Fleet Intelligence to verify the location and identify of each of its GPUs sold to regional cloud providers",
+   "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/"
+  },
+  {
+   "claim": "Periodic in-person inspections",
+   "verbatim": "will hold periodic in-person inspections for an additional layer of confirmation",
+   "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/"
+  },
+  {
+   "claim": "Huang quote",
+   "verbatim": "Had this model been in place, it would have addressed the diversion concerns raised about Megaspeed: A cloud provider cannot resell systems it does not own,\" Huang wrote.",
+   "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/"
+  },
+  {
+   "claim": "Huang testified before Senate committee",
+   "verbatim": "He has already testified before the Senate Committee on Banking, Housing and Urban Affairs.",
+   "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/"
+  }
+ ]
+}
