@@ -1,0 +1,44 @@
+[
+ {
+  "headline": "Ryanair reports data breach affecting 500,000 passengers",
+  "outlets": [
+   "BBC"
+  ],
+  "dir": "ryanair-reports-data-breach-affecting-50",
+  "result": "render error",
+  "why": "/home/runner/work/ai-breaking-news/ai-breaking-news/breaking/assemble.py:74: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  g = im.resize((8, 8)).convert(\"L\"); px = list(g.getdata()); m = sum(px) / 64"
+ },
+ {
+  "headline": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+  "outlets": [
+   "CNBC",
+   "Ars Technica",
+   "Engadget"
+  ],
+  "dir": "border-cybersecurity-flaws-exposed-passp",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "OpenAI's confirmation that Altman was impacted is the most concrete, sourced fact.",
+  "slide_plan_reason": "One poster: OpenAI confirmed Altman was impacted and he replaced his passport, with a photo of a passport behind his face.",
+  "stage_secs": {
+   "write": 21.4,
+   "verify": 0.0,
+   "assemble": 14.5,
+   "review": 8.7
+  },
+  "detect_secs": 7.1,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]

@@ -1,0 +1,25 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "OpenAI 确认\nAltman 护照\n资料遭曝光",
+   "layout": "poster",
+   "source": "CNBC / Ars Technica",
+   "photo": "/tmp/dry/border-cybersecurity-flaws-exposed-passp/web_f3e06d42.jpg",
+   "credit": "图片：Berardi Immigration Law",
+   "_src": "https://berardiimmigrationlaw.com/how-to-apply-for-a-u-s-passport-a-step-by-step-guide/",
+   "crop": [
+    100,
+    50,
+    30
+   ],
+   "bg": "/tmp/dry/border-cybersecurity-flaws-exposed-passp/photo1.jpg",
+   "bg_credit": "背景：CNBC",
+   "_bg_src": "https://image.cnbcfm.com/api/v1/image/108221821-1762360217252-gettyimages-1212752225-006hacking-010.jpeg?v=1762360234&w=1920&h=1080"
+  }
+ ]
+}

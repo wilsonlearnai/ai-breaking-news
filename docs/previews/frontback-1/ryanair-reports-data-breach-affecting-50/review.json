@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The poster is clean. The headline is fully readable and the airport background fits the story. No face appears on the poster, so there is no wrong-face problem. The headline names Ryanair and gives a striking figure of about 500,000 passengers. The automatic fact_check about Michael_O'Leary is not a visual issue.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: slide 1: face Michael_O'Leary is not named in the sources",
+   "fix": "change the slide so this rule passes, using only the sources"
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
