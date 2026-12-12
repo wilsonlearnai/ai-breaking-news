@@ -1,0 +1,51 @@
+[
+ {
+  "headline": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+  "outlets": [
+   "CNBC"
+  ],
+  "dir": "nvidia-s-jensen-huang-forfeited-up-to-18",
+  "result": "held",
+  "checker": "HOLD:\n- fewer than 2 outlets clearly match the story",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One salary figure, US$1, carries the whole story.",
+  "slide_plan_reason": "The story is one fact with one number, a US$1 base salary, so one image is enough.",
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
+  "outlets": [
+   "The Guardian",
+   "BBC"
+  ],
+  "dir": "time-magazine-names-anthropic-ceo-dario",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One announcement fact, so a single poster is enough.",
+  "slide_plan_reason": "The story's core is one fact: TIME named Dario Amodei its 2026 Person of the Year, so one image is enough.",
+  "purposes": [
+   "announcement"
+  ]
+ }
+]

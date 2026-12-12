@@ -1,0 +1,55 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One announcement fact, so a single poster is enough.",
+ "slide_plan_reason": "The story's core is one fact: TIME named Dario Amodei its 2026 Person of the Year, so one image is enough.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Dario Amodei\n获选 TIME\n2026 年度人物",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Dario_Amodei",
+   "source": "BBC / The Guardian",
+   "hero": "年度人物",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "TIME 杂志选出 Anthropic CEO Dario Amodei 为 2026 年度人物。",
+  "TIME 总编辑 Sam Jacobs 在致读者信中表示，选他是因为他「开创新形态的智能」。",
+  "来源：BBC、The Guardian"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Anthropic",
+  "#DarioAmodei",
+  "#TIME",
+  "#PersonOfTheYear",
+  "#Claude"
+ ],
+ "facts": [
+  {
+   "claim": "TIME named Anthropic CEO Dario Amodei its 2026 Person of the Year",
+   "verbatim": "Time magazine has named Dario Amodei, the chief executive of artificial intelligence (AI) giant Anthropic, as its 2026 Person of the Year.",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Time editor-in-chief Sam Jacobs wrote the citation in a letter to readers",
+   "verbatim": "For pioneering a new form of intelligence, for giving voice to the promise and the risks of this new age, and for leading an epoch-­defining race, Dario Amodei is TIME’s 2026 Person of the Year,",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic"
+  }
+ ]
+}

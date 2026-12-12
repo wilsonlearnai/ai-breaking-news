@@ -1,0 +1,60 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One salary figure, US$1, carries the whole story.",
+ "slide_plan_reason": "The story is one fact with one number, a US$1 base salary, so one image is enough.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Jensen Huang\n基本年薪降至\nUS$1",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Jensen_Huang",
+   "source": "CNBC",
+   "hero": "US$1",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "据 CNBC 报道，Nvidia 披露 CEO Jensen Huang 的基本年薪降至 US$1",
+  "Huang 同意至 fiscal 2028 结束不参与现金奖励计划",
+  "Huang 在预计 2027 年 3 月进行的年度薪酬检讨中不会获得新的 equity awards"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Nvidia",
+  "#JensenHuang",
+  "#CEO",
+  "#chip",
+  "#科技新闻"
+ ],
+ "facts": [
+  {
+   "claim": "Huang gets a US$1 annual base salary and no cash incentives through the end of fiscal 2028",
+   "verbatim": "Huang will receive a $1 annual base salary and forgo cash incentives through the end of Nvidia’s fiscal 2028.",
+   "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html"
+  },
+  {
+   "claim": "No new equity awards in the annual review expected in March 2027",
+   "verbatim": "Huang will receive no new equity awards in the annual compensation review, expected in March 2027.",
+   "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html"
+  },
+  {
+   "claim": "Nvidia CEO Jensen Huang, disclosed by the chipmaker",
+   "verbatim": "Nvidia CEO Jensen Huang forfeited unvested stock awards the company valued at about $189 million when he resigned in November",
+   "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html"
+  }
+ ]
+}
