@@ -73,7 +73,7 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          MAX_PER_DAY: ${{ vars.MAX_PER_DAY || '6' }}
+          MAX_PER_DAY: ${{ vars.MAX_PER_DAY || '10' }}
           MIN_GAP_MIN: ${{ vars.MIN_GAP_MIN || '45' }}
         run: python breaking/run.py scout ${{ inputs.force_top && '--force-top' || '' }}
       - name: ✍️ Writer (Claude writes slides + caption)

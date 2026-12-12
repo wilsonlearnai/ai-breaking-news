@@ -8,7 +8,7 @@ import shutil, json, os, re, sys, time, pathlib, subprocess, datetime as dt
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 STATE = ROOT / "state"; STATE.mkdir(exist_ok=True)
-MAX_PER_DAY = int(os.environ.get("MAX_PER_DAY", "6"))
+MAX_PER_DAY = int(os.environ.get("MAX_PER_DAY", "10"))
 MIN_PER_DAY = int(os.environ.get("MIN_PER_DAY", "2"))      # Wilson, 12 Dec: at least 2 posts every day
 TOPUP_HOUR = int(os.environ.get("TOPUP_HOUR", "18"))   # from this MYT hour, if fewer than MIN_PER_DAY are made, relax the bar
 GAP_BYPASS_SCORE = int(os.environ.get("GAP_BYPASS_SCORE", "30"))
