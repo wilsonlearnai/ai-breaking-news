@@ -295,6 +295,11 @@ def main():
     tags = [t for t in d["hashtags"] if not (re.search(r"malaysia|马来西亚|大马", t, re.I) and not re.search(r"malaysia", src_txt, re.I))]
     tags = (["#AI快讯"] + [t for t in tags if t.lower() not in ("#ai快讯", "#ai", "#ainews")])[:2]  # @beritaks style: one brand tag, at most one topic tag
     paras = [x.strip() for x in d["caption_lines"] if x.strip()]
+    if paras:  # @beritaks dateline: "<place>，<M>月<D>日 —— lead"; fix other forms and add it when missing
+        dl = f"{now.month}月{now.day}日"
+        m = re.match(r"^\s*([^，,—\-\d]{1,14})[，,]\s*(?:\d{1,2}\s*[A-Za-z]{3}|\d{1,2}月\d{1,2}日)\s*(?:——|—|-|–)\s*", paras[0])
+        if m: paras[0] = f"{m.group(1).strip()}，{dl} —— " + paras[0][m.end():]
+        else: paras[0] = f"{'马来西亚' if d['region'] == 'MY' else '全球'}，{dl} —— " + paras[0]
     creds = []
     for sl in slides:  # photo credits go on their own line, once each
         for k in ("credit", "bg_credit"):

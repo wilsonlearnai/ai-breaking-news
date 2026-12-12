@@ -96,7 +96,7 @@ THE POSTER (one image: a photo fills the top, the headline sits in a black band 
   bg_wiki: always "" (unused).
 - source: the outlet name(s) the fact comes from, e.g. "Reuters / CNBC".
 - caption_lines: the IG caption written like a wire-news item (modelled on @beritaks), as 4 to 8 short paragraphs, each its own array item, in Chinese with English names/terms:
-  1) dateline + lead in ONE sentence: "<place>，<D> <Mon> -" then who did what (e.g. "新加坡，12 Dec - 樟宜机场确认支持系统遭黑客入侵，约 1.7M 名乘客的个人数据被盗。"). The place is where the news happened or was announced; the date is today (Malaysia date) in the form "12 Dec".
+  1) dateline + lead in ONE sentence: "<place>，<M>月<D>日 ——" then who did what (e.g. "新加坡，12月12日 —— 樟宜机场确认支持系统遭黑客入侵，约 1.7M 名乘客的个人数据被盗。"). The place is where the news happened or was announced (a city or country in Chinese); the date is the date of the news, today (Malaysia date) unless the sources give another.
   2) the key facts in plain declarative sentences, one or two sentences per paragraph, most important first.
   3) direct quotes from named people as 「…」 followed by who said it and where, only if the sources have them: "「…」<name>在<occasion>说。"
   4) background starting with "此前，" or "早前，" when the sources give it; what is still unknown or the response/denial (allegations keep 指控/否认).
