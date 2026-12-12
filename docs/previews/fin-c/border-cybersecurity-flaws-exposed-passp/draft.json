@@ -1,0 +1,81 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "OpenAI's own confirmation that Altman's passport data was exposed is the one concrete, sourced fact.",
+ "slide_plan_reason": "One poster stating that OpenAI confirmed Altman was affected by border system flaws.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "OpenAI确认\nAltman护照\n因边境漏洞外泄",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Sam_Altman",
+   "source": "Ars Technica / CNBC / Engadget",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Sam Altman",
+   "bg_query": "Nigeria passport immigration",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "伦敦，12月12日 —— OpenAI 确认 CEO Sam Altman 的个人资料因边境系统漏洞外泄，他已更换护照。",
+  "研究员 Eaton Zveare 指出，Ethiopia、Fiji、Ghana、Nigeria、Sri Lanka 和 Zambia 六国的护照、visa 及移民系统存在漏洞。他在伦敦的 Black Hat Europe 会议上公布研究结果。",
+  "Zveare 表示，这些漏洞已修复。Mastercard 一名高管的数据也被发现外泄，Mastercard 未回应置评请求。",
+  "英国政府表示正在紧急调查英国公民数据可能外泄一事。",
+  "来源：Ars Technica / CNBC / Engadget"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "OpenAI confirmed Altman was impacted and replaced his passport",
+   "verbatim": "OpenAI confirmed Altman was impacted and says he has replaced his passport.",
+   "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
+  },
+  {
+   "claim": "Six countries' systems had flaws",
+   "verbatim": "Vulnerabilities in the passport, visa, and immigration systems of six countries—Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka, and Zambia—had flaws",
+   "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
+  },
+  {
+   "claim": "Presented at Black Hat Europe in London",
+   "verbatim": "The findings will be presented today by independent researcher Eaton Zveare at the Black Hat Europe security conference in London.",
+   "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
+  },
+  {
+   "claim": "Systems secured",
+   "verbatim": "The impacted systems in every country have been secured",
+   "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
+  },
+  {
+   "claim": "Mastercard executive exposed, no comment",
+   "verbatim": "along with an executive from MasterCard and numerous other prominent global companies.",
+   "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
+  },
+  {
+   "claim": "Mastercard no comment",
+   "verbatim": "Mastercard did not return a request for comment.",
+   "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
+  },
+  {
+   "claim": "UK government investigating",
+   "verbatim": "The UK government is \"urgently investigating a potential breach of British nationals' data from international databases.",
+   "url": "https://www.engadget.com/2343744/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed/"
+  }
+ ]
+}

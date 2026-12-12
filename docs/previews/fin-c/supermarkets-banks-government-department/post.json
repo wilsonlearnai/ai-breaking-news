@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Woolworths\n遭黑客入侵\n最多1400万人",
+   "layout": "poster",
+   "source": "The Guardian",
+   "cutout_kind": "place",
+   "photo": "/tmp/dry/supermarkets-banks-government-department/web_01239df2.jpg",
+   "credit": "图片：The New York Times",
+   "_src": "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/supermarkets-banks-government-department/web_6e006f63.jpg",
+   "bg_credit": "背景：ArchiPro Australia",
+   "_bg_src": "https://archipro.com.au/project/project-1-questclad",
+   "cutout": "/tmp/dry/supermarkets-banks-government-department/cut_main.png"
+  }
+ ]
+}

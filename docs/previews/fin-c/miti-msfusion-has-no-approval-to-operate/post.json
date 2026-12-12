@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 马来西亚",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "MITI 称\nMSFusion\n无权营运数据中心",
+   "layout": "poster",
+   "source": "Lowyat.NET",
+   "cutout_kind": "person",
+   "photo": "/tmp/dry/miti-msfusion-has-no-approval-to-operate/web_3e71cbe2.jpg",
+   "credit": "图片：The Edge Malaysia",
+   "_src": "https://theedgemalaysia.com/article/bns-corporate-guy-johari-says-its-about-choosing-competent-leaders",
+   "crop": [
+    100,
+    50,
+    15
+   ],
+   "bg": "/tmp/dry/miti-msfusion-has-no-approval-to-operate/web_bebdc54f.jpg",
+   "bg_credit": "背景：Lowyat.NET",
+   "_bg_src": "https://www.lowyat.net/2026/386661/miti-to-explain-excess-capacity-forced-labour-allegations-in-us-trade-probe/",
+   "cutout": "/tmp/dry/miti-msfusion-has-no-approval-to-operate/cut_main.png"
+  }
+ ]
+}

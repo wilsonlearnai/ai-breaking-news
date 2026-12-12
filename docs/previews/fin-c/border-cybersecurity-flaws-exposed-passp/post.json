@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "OpenAI确认\nAltman护照\n因边境漏洞外泄",
+   "layout": "poster",
+   "source": "CNBC / Ars Technica / Engadget",
+   "cutout_kind": "person",
+   "photo": "/tmp/dry/border-cybersecurity-flaws-exposed-passp/web_945398d4.jpg",
+   "credit": "图片：WSJ",
+   "_src": "https://www.wsj.com/tech/ai/openai-sam-altman-investments-004fc785",
+   "crop": [
+    100,
+    50,
+    15
+   ],
+   "bg": "/tmp/dry/border-cybersecurity-flaws-exposed-passp/web_fdc01932.jpg",
+   "bg_credit": "背景：immigration.gov.ng",
+   "_bg_src": "https://immigration.gov.ng/",
+   "cutout": "/tmp/dry/border-cybersecurity-flaws-exposed-passp/cut_main.png"
+  }
+ ]
+}

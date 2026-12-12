@@ -1,0 +1,61 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The Woolworths hack's up-to-14-million affected customers is the single striking number.",
+ "slide_plan_reason": "One poster: Woolworths hacked, up to 14 million customers affected.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Woolworths\n遭黑客入侵\n最多1400万人",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Guardian",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Woolworths supermarket Australia",
+   "bg_query": "Woolworths Group headquarters Bella Vista",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月12日 —— 澳洲超市巨头 Woolworths 遭黑客入侵，最多 1400万 名客户受影响。",
+  "被泄露的数据包括姓名、地址、电邮、电话号码、出生日期和会员卡号码。",
+  "Woolworths 已暂停网上服务超过四天，包括 click and collect 和送货服务。",
+  "Woolworths Group CEO Amanda Bardwell 为关闭网上零售业务的决定所带来的影响致歉。",
+  "来源：The Guardian"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Up to 14 million customers affected; data types breached",
+   "verbatim": "Up to 14 million customers have been affected by the Woolworths hack – about half the population – with data including names, addresses, emails, phone numbers, dates of birth and loyalty card numbers breached.",
+   "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks"
+  },
+  {
+   "claim": "Online services suspended for more than four days",
+   "verbatim": "The unauthorised access to its systems has forced the retailer to suspend online services for more than four days in the busy Christmas period, including click and collect and delivery.",
+   "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks"
+  },
+  {
+   "claim": "CEO Amanda Bardwell apologised",
+   "verbatim": "The Woolworths Group chief executive, Amanda Bardwell, apologised for the “impacts of our difficult but necessary decision to shut down our online retail operations”.",
+   "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks"
+  }
+ ]
+}

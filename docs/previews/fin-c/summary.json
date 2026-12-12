@@ -1,0 +1,97 @@
+[
+ {
+  "headline": "MITI: MSFusion Has No Approval To Operate Data Centres",
+  "outlets": [
+   "Lowyat.NET"
+  ],
+  "dir": "miti-msfusion-has-no-approval-to-operate",
+  "result": "held",
+  "checker": "HOLD:\n- fewer than 2 outlets clearly match the story",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single standalone fact is the trade minister's statement that MSFusion has no approval to operate data centres.",
+  "slide_plan_reason": "One poster states MITI's position on MSFusion and leaves out the land, power and site details.",
+  "stage_secs": {
+   "write": 22.2,
+   "verify": 0.0,
+   "assemble": 70.3,
+   "review": 9.9
+  },
+  "detect_secs": 9.3,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+  "outlets": [
+   "CNBC",
+   "Ars Technica",
+   "Engadget"
+  ],
+  "dir": "border-cybersecurity-flaws-exposed-passp",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "OpenAI's own confirmation that Altman's passport data was exposed is the one concrete, sourced fact.",
+  "slide_plan_reason": "One poster stating that OpenAI confirmed Altman was affected by border system flaws.",
+  "stage_secs": {
+   "write": 16.7,
+   "verify": 0.0,
+   "assemble": 50.6,
+   "review": 3.6
+  },
+  "detect_secs": 9.3,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks",
+  "outlets": [
+   "The Guardian"
+  ],
+  "dir": "supermarkets-banks-government-department",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The Woolworths hack's up-to-14-million affected customers is the single striking number.",
+  "slide_plan_reason": "One poster: Woolworths hacked, up to 14 million customers affected.",
+  "stage_secs": {
+   "write": 11.8,
+   "verify": 0.0,
+   "assemble": 55.4,
+   "review": 3.5
+  },
+  "detect_secs": 9.3,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]

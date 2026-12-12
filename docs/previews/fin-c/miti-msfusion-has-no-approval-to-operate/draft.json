@@ -1,0 +1,67 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "MY",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is the trade minister's statement that MSFusion has no approval to operate data centres.",
+ "slide_plan_reason": "One poster states MITI's position on MSFusion and leaves out the land, power and site details.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "MITI 称\nMSFusion\n无权营运数据中心",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Johari_Abdul_Ghani",
+   "source": "Reuters / Lowyat.NET",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Johari Abdul Ghani trade minister",
+   "bg_query": "MITI Malaysia Ministry of Investment, Trade and Industry building",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "吉隆坡，12月12日 —— 贸工部长 Johari Abdul Ghani 表示，MSFusion 没有营运数据中心的批准。",
+  "据 Reuters 引述，Johari 在短讯中说明了 MITI 的立场。",
+  "「就 MITI 所知，MSFusion 没有营运数据中心的批准。」Johari 在给 Reuters 的短讯中说。",
+  "此前，美国政府上个月把两家与 Megaspeed 有关联的马来西亚公司列入贸易黑名单，理由是担心它们涉及把 NVIDIA AI chip 转运到受限制市场。MSFusion 是其中之一。",
+  "Reuters 指，MSFusion 在2025年8月买下 52 英亩土地，开始在柔佛发展大型数据中心园区，规划电力配额为 300 MW。",
+  "来源：Reuters / Lowyat.NET"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#数据中心"
+ ],
+ "facts": [
+  {
+   "claim": "Johari said MSFusion has no approval to operate data centres",
+   "verbatim": "as far as [MITI] is concerned, MSFusion has no approval to operate data centres",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  },
+  {
+   "claim": "Reuters cites trade minister Johari Abdul Ghani in a text message",
+   "verbatim": "Reuters cites trade minister Johari Abdul Ghani as saying in a text message",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  },
+  {
+   "claim": "US blacklisted two Malaysian companies linked to Megaspeed over alleged chip diversion",
+   "verbatim": "the US government added two Malaysian companies linked to Megaspeed to its trade blacklist over concerns that they were involved in diverting NVIDIA AI chips to restricted markets",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  },
+  {
+   "claim": "MSFusion bought 52 acres in August 2025 with planned 300 MW power allocation",
+   "verbatim": "the company began developing a major data centre campus in Johor after buying 52 acres of land in August 2025, with a planned power allocation of 300 MW",
+   "url": "https://www.lowyat.net/2026/411430/miti-msfusion-no-approval-data-centres/"
+  }
+ ]
+}
