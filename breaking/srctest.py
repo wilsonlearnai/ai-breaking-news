@@ -90,26 +90,28 @@ def ticks_for(its):
         res.append((t, cl)); t += dt.timedelta(minutes=STEP)
     return res
 
-def simulate(its):
+def simulate(its, topup=False):
     tk = ticks_for(its); picks, seen = [], []
     first = []
     for t, cl in tk:
-        for c in W.candidates([dict(c) for c in cl], []):
+        for c in W.candidates([dict(c) for c in cl], [], topup=topup):
             if not any(W.similar_key(c["key"], f["key"]) for f in first) and not any(W.similar_key(k, c["key"]) for k in cache): first.append(c)
     for n in range(0, len(first), 15): J.judge(first[n:n + 15], cache, W.similar_key)
     for t, cl in tk:
-        cands = W.candidates([dict(c) for c in cl], seen)
+        cands = W.candidates([dict(c) for c in cl], seen, topup=topup)
         if not cands: continue
         J.judge(cands, cache, W.similar_key)
-        c = W.choose(cands, True)
+        c = W.choose(cands, True, topup)
+        # (topup=True is today's daily top-up rule: bar x0.6, 20h window, fit>=2)
         if c:
             seen.append(c["key"])
             picks.append({"day": t.astimezone(MYT).date().isoformat(), "at": t.astimezone(MYT).strftime("%d %b %H:%M"), "key": c["key"], "headline": c["headline"],
-                          "first": c["first_seen"], "score": c["score"], "lane": c["lane"], "sources": [s["outlet"] for s in c["sources"]]})
+                          "first": c["first_seen"], "score": c["score"], "fit": (c.get("judge") or {}).get("audience_fit"), "jtype": (c.get("judge") or {}).get("type"), "lane": c["lane"], "sources": [s["outlet"] for s in c["sources"]]})
     return picks
 
 before = simulate([i for i in items if i["outlet"] not in NEW_NAMES])
 after = simulate(items)
+light = [p for p in simulate(items, True) if not any(W.similar_key(p['key'], q['key']) for q in after)]
 per_day = lambda ps: dict(sorted(collections.Counter(p["day"] for p in ps).items()))
 same = lambda p, ps: any(W.similar_key(p["key"], q["key"]) for q in ps)
 added = [p for p in after if not same(p, before)]
@@ -117,7 +119,7 @@ by_src = collections.defaultdict(list)
 for p in after:
     for s in set(p["sources"]) & NEW_NAMES: by_src[s].append(p["headline"])
 cn = cn_items
-res = {"days": DAYS, "before_per_day": per_day(before), "after_per_day": per_day(after), "before": before, "after": after, "added": added,
+res = {"light": light, "days": DAYS, "before_per_day": per_day(before), "after_per_day": per_day(after), "before": before, "after": after, "added": added,
        "by_new_source": by_src, "coverage": cov, "cn_items_matching": len(cn), "cn_examples": [f'{i["title"]} <- {i.get("title_cn","")[:40]}' for i in cn[:15]]}
 def funnel(ps):
     """Live rules on top of the qualifying stories: 45-min gap (bypass score>=30) by first-seen time, then 6/day cap."""
@@ -135,6 +137,14 @@ L = [f"# Source test, last {DAYS} days (judge + bar unchanged, no caps)", "",
      f"Before (live feeds): {len(before)} qualifying stories, per day {per_day(before)}",
      f"After (+new sources): {len(after)} qualifying stories, per day {per_day(after)}", "", f"Added by the new sources ({len(added)}):"]
 L += [f"- {p['at']} [{p['lane']}] {p['headline'][:100]} <- {', '.join(p['sources'])}" for p in added]
+def by_day(ps, tag):
+    o = [f"## {tag}"]
+    for day in sorted({p["day"] for p in ps}):
+        dd = sorted([p for p in ps if p["day"] == day], key=lambda p: p["first"])
+        o.append(f"{day} ({len(dd)})")
+        o += [f"- {dt.datetime.fromisoformat(p['first']).astimezone(MYT).strftime('%d %b %H:%M')} | {p['headline'][:95]} | {', '.join(p['sources'][:4])}{'…' if len(p['sources'])>4 else ''} | score {p['score']:g}" + (f" | fit {p['fit']}/5 {p['jtype']}" if p.get('fit') else "") for p in dd]
+    return o
+L += [""] + by_day(after, f"A. BREAKING (passes today's bar), {len(after)}") + [""] + by_day(light, f"B. LIGHTER 'big news' tier adds, {len(light)}")
 L += ["", "Stories involving each new source:"]
 for s, hs in by_src.items(): L += [f"- {s} ({len(hs)}): " + " | ".join(h[:70] for h in hs[:3])]
 L += ["", f"FUNNEL (after): {len(after)} qualify -> lost to 45-min gap: {len(lost_gap)} -> lost to 6/day cap: {len(lost_cap)} -> {len(keep)} sent to production, per day {per_day(keep)}"]
