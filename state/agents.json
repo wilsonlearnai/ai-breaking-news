@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-12T14:51:34+08:00",
+ "generated_myt": "2026-12-12T14:51:38+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48943693308",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261212-1450-ryanair-reports-data-breach-affecting-50"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-12T04:02:33+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-12T14:51:38+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261212-0401-introducing-gpt-6-3-astra"
+   "action": "Telegram sent; IG auto-post off",
+   "story_id": "20261212-1450-ryanair-reports-data-breach-affecting-50"
   }
  },
  "history": [
-  {
-   "at": "2026-12-11T20:56:08+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "26/26 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 14.7,
-   "story_id": null
-  },
   {
    "at": "2026-12-11T22:01:55+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Fixed after 1 rewrite (1 small notes)",
    "secs": 4.7,
+   "story_id": "20261212-1450-ryanair-reports-data-breach-affecting-50"
+  },
+  {
+   "at": "2026-12-12T14:51:38+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; IG auto-post off",
+   "secs": null,
    "story_id": "20261212-1450-ryanair-reports-data-breach-affecting-50"
   }
  ]
