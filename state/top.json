@@ -1,40 +1,40 @@
 {
- "generated_myt": "2026-12-12T16:05+08:00",
+ "generated_myt": "2026-12-12T16:10+08:00",
  "top": [
   {
    "key": "6.3-astra-gpt-introducing",
    "headline": "Introducing GPT‑6.3 Astra",
-   "score": 47,
+   "score": 32,
    "bar": 12,
-   "outlets": 7
+   "outlets": 5
   },
   {
    "key": "committee-expresses-intelligence-jensen-testimony",
    "headline": "Jensen Huang expresses regret in testimony before House intelligence committee",
-   "score": 34,
+   "score": 30,
    "bar": 12,
-   "outlets": 4
+   "outlets": 3
+  },
+  {
+   "key": "erases-jensen-nvidia-return-since",
+   "headline": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
+   "score": 18,
+   "bar": 12,
+   "outlets": 2
   },
   {
    "key": "british-cybersecurity-exposed-passport-researcher",
    "headline": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
-   "score": 23,
+   "score": 15,
    "bar": 12,
-   "outlets": 3
+   "outlets": 2
   },
   {
-   "key": "cyberattacks-declares-emergency-maryland-states",
-   "headline": "Maryland Declares Emergency After Cyberattacks Hit States",
-   "score": 22,
+   "key": "breach-data-jet2-passengers-ryanair",
+   "headline": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+   "score": 14.4,
    "bar": 12,
-   "outlets": 3
-  },
-  {
-   "key": "airlines-breach-european-including-ryanair",
-   "headline": "Data breach hits European airlines including Ryanair and Wizz Air",
-   "score": 22,
-   "bar": 12,
-   "outlets": 3
+   "outlets": 1
   }
  ]
 }
