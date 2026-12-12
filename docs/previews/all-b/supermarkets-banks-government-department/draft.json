@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Up to 14M affected customers is the single striking number in the Woolworths hack.",
+ "slide_plan_reason": "One poster states the Woolworths breach scale: up to 14M customers.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Woolworths 遭黑客入侵\n最多 14M 客户\n数据被泄露",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Guardian",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Woolworths supermarket Australia",
+   "bg_query": "Woolworths click and collect"
+  }
+ ],
+ "caption_lines": [
+  "悉尼，12 Dec - 澳洲超市巨头 Woolworths 遭黑客入侵，最多 14M 名客户受影响。",
+  "被泄露的数据包括姓名、地址、电邮、电话号码、出生日期和会员卡号码。",
+  "Woolworths 因此暂停网上服务超过四天，正值圣诞旺季。",
+  "律师事务所 Slater and Gordon 正评估是否对 Woolworths 提起集体诉讼。",
+  "目前尚不清楚谁是这些攻击的幕后黑手，也不清楚攻击是否有协调。",
+  "来源：The Guardian"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Up to 14M customers affected by Woolworths hack",
+   "verbatim": "Up to 14 million customers have been affected by the Woolworths hack – about half the population",
+   "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks"
+  },
+  {
+   "claim": "Data types breached",
+   "verbatim": "data including names, addresses, emails, phone numbers, dates of birth and loyalty card numbers breached",
+   "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks"
+  },
+  {
+   "claim": "Online services suspended over four days",
+   "verbatim": "to suspend online services for more than four days in the busy Christmas period",
+   "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks"
+  },
+  {
+   "claim": "Slater and Gordon assessing class action",
+   "verbatim": "The law firm Slater and Gordon is assessing whether to launch a class action against Woolworths",
+   "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks"
+  },
+  {
+   "claim": "Unclear who is behind attacks",
+   "verbatim": "It is unclear who is behind the attacks, or whether they are coordinated.",
+   "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks"
+  }
+ ]
+}

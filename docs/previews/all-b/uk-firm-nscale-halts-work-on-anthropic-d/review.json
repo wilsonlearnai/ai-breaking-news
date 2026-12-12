@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The poster is clean. The headline is fully readable, the data-centre photo fits the story, there is no face and no blank area. The only issue is a minor one: the headline has no striking fact.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: sources contain allegation language but slides carry no 指控/否认/称 label",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 0,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "Headline states the event but has no striking fact (scale, amount, reason), so it is a weak stop-scroll hook.",
+   "fix": "Add a concrete fact to the headline, such as the investment size, the reason for the pause or the data-centre scale."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

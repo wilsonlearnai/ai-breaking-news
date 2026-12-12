@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The poster is good. The headline is fully readable and not cut off. The photo is a clear face, which looks like Dario Amodei, over a San Francisco building background. There are no blank areas and no untranslated English sentences. The hook has a clear who and a striking fact. The \"12\" flagged by the automatic check is the date tag (12 DEC 2026), which I did not treat as a new issue.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: number 12 not in sources",
+   "fix": "change the slide so this rule passes, using only the sources"
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

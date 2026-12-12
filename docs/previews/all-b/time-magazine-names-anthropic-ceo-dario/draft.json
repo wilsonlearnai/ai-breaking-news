@@ -1,0 +1,75 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is Time naming Anthropic CEO Dario Amodei its 2026 Person of the Year.",
+ "slide_plan_reason": "One clear named-actor news fact fits a single poster.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Time 选出\nAmodei 为\n2026 年度人物",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Dario_Amodei",
+   "source": "BBC / The Guardian",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Dario Amodei Anthropic CEO",
+   "bg_query": "Anthropic headquarters San Francisco building"
+  }
+ ],
+ "caption_lines": [
+  "美国，12 Dec - Time 杂志选出 Anthropic CEO Dario Amodei 为 2026 年度人物（Person of the Year）。",
+  "Time 总编辑 Sam Jacobs 在写给读者的信中提到 Amodei 在 AI 发展中的角色。Amodei 现年 43 岁。",
+  "「More than anyone else, Amodei is the author of this dizzying moment」Time 杂志在评选说明中说。",
+  "早前，Amodei 于 2020 年离开 OpenAI，翌年与妹妹 Daniela 及另外五人共同创办 Anthropic。Time 自 1927 年起评选年度人物。",
+  "来源：BBC / The Guardian"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Anthropic"
+ ],
+ "facts": [
+  {
+   "claim": "Time named Amodei 2026 Person of the Year",
+   "verbatim": "Time magazine has named Dario Amodei, the chief executive of artificial intelligence (AI) giant Anthropic, as its 2026 Person of the Year.",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Sam Jacobs is Time's editor-in-chief and wrote a letter to readers",
+   "verbatim": "Sam Jacobs, Time’s editor-in-chief, wrote in a letter to readers.",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic"
+  },
+  {
+   "claim": "Amodei is 43",
+   "verbatim": "Since then, the 43-year-old has become known as a high-profile voice in Silicon Valley",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Time quote",
+   "verbatim": "More than anyone else, Amodei is the author of this dizzying moment,",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Left OpenAI in 2020 and co-founded Anthropic with sister Daniela and five others",
+   "verbatim": "In 2020, Amodei left the firm and the following year co-founded Anthropic with his sister Daniela and five others who had also recently quit OpenAI.",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Time has named Person of the Year since 1927",
+   "verbatim": "Time has named a “Person of the Year” since 1927.",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic"
+  }
+ ]
+}

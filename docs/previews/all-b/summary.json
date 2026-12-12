@@ -1,0 +1,139 @@
+[
+ {
+  "headline": "MITI: MSFusion Has No Approval To Operate Data Centres",
+  "outlets": [
+   "Lowyat.NET"
+  ],
+  "dir": "miti-msfusion-has-no-approval-to-operate",
+  "result": "held",
+  "checker": "HOLD:\n- fewer than 2 outlets clearly match the story",
+  "review": {
+   "pass": false,
+   "major": 1,
+   "minor": 1,
+   "why": "slide 1 text_cut: The credit line at the bottom is cut off. It reads \"图片：Factory for sale & rent in Joh\" and stops mid-word. The English listing title is raw and reads like a stock or listing caption."
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single fact is the trade minister's statement that MSFusion has no approval to operate data centres.",
+  "slide_plan_reason": "One standalone fact: MITI says MSFusion has no approval, though it is building a Johor campus.",
+  "stage_secs": {
+   "write": 25.0,
+   "verify": 0.0,
+   "assemble": 55.4,
+   "review": 11.1
+  },
+  "detect_secs": 8.9,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks",
+  "outlets": [
+   "The Guardian"
+  ],
+  "dir": "supermarkets-banks-government-department",
+  "result": "render error",
+  "why": "  warnings.warn("
+ },
+ {
+  "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
+  "outlets": [
+   "The Guardian",
+   "BBC"
+  ],
+  "dir": "time-magazine-names-anthropic-ceo-dario",
+  "result": "held",
+  "checker": "HOLD:\n- number 12 not in sources",
+  "review": {
+   "pass": false,
+   "major": 1,
+   "minor": 0,
+   "why": "slide 0 fact_check: Checker: number 12 not in sources"
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single standalone fact is Time naming Anthropic CEO Dario Amodei its 2026 Person of the Year.",
+  "slide_plan_reason": "One clear named-actor news fact fits a single poster.",
+  "stage_secs": {
+   "write": 24.4,
+   "verify": 0.0,
+   "assemble": 22.1,
+   "review": 9.6
+  },
+  "detect_secs": 8.9,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
+  "outlets": [
+   "The Guardian"
+  ],
+  "dir": "uk-firm-nscale-halts-work-on-anthropic-d",
+  "result": "held",
+  "checker": "HOLD:\n- sources contain allegation language but slides carry no 指控/否认/称 label",
+  "review": {
+   "pass": false,
+   "major": 1,
+   "minor": 1,
+   "why": "slide 0 fact_check: Checker: sources contain allegation language but slides carry no 指控/否认/称 label"
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One concrete action: Nscale pauses construction of the Anthropic datacentre.",
+  "slide_plan_reason": "The pause of the West Virginia datacentre work stands on its own as the news.",
+  "stage_secs": {
+   "write": 26.6,
+   "verify": 0.0,
+   "assemble": 44.6,
+   "review": 8.5
+  },
+  "detect_secs": 8.9,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Jensen Huang expresses regret in testimony before House intelligence committee",
+  "outlets": [
+   "The Guardian",
+   "CNBC",
+   "Wired",
+   "BBC"
+  ],
+  "dir": "jensen-huang-expresses-regret-in-testimo",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "Huang's confirmation to Congress that Nvidia chips were diverted to China is the single standalone fact.",
+  "slide_plan_reason": "One poster: Huang confirmed chip diversion to China before the House intelligence committee.",
+  "stage_secs": {
+   "write": 31.2,
+   "verify": 0.0,
+   "assemble": 12.6,
+   "review": 6.1
+  },
+  "detect_secs": 8.9,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]

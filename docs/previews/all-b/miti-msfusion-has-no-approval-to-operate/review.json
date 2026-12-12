@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The poster is mostly fine. The headline is readable and the industrial park photo fits the story. The credit line is cut off mid-word and contains a raw English listing caption. There is also a faint ghosted edge on the photo.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "text_cut",
+   "severity": "major",
+   "detail": "The credit line at the bottom is cut off. It reads \"图片：Factory for sale & rent in Joh\" and stops mid-word. The English listing title is raw and reads like a stock or listing caption.",
+   "fix": "Shorten the photo credit to a clean source name, for example \"图片：The Star\". Do not truncate it mid-word."
+  },
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "minor",
+   "detail": "Faint ghosted paper or newspaper texture shows at the left and right edges of the photo and in the top corners. It looks like a double image.",
+   "fix": "Use a clean photo, or crop out the ghosted background layer."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

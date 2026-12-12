@@ -1,0 +1,25 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 马来西亚",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "MSFusion 未获\n批准营运\n数据中心",
+   "layout": "poster",
+   "source": "Lowyat.NET",
+   "photo": "/tmp/dry/miti-msfusion-has-no-approval-to-operate/web_4e0dbd92.jpg",
+   "credit": "图片：Factory for sale & rent in Joh",
+   "_src": "https://topjohorfactory.com/2026/10/johor-industrial-parks-guide/",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/miti-msfusion-has-no-approval-to-operate/web_00c537b9.jpg",
+   "bg_credit": "背景：The Star",
+   "_bg_src": "https://www.thestar.com.my/news/nation/2023/04/12/miti-now-known-as-investment-trade-and-industry-ministry"
+  }
+ ]
+}

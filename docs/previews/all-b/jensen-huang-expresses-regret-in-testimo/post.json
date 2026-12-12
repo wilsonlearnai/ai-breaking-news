@@ -1,0 +1,26 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "黄仁勋向国会\n确认 Nvidia\n芯片流入中国",
+   "layout": "poster",
+   "source": "The Guardian",
+   "photo": "/tmp/dry/jensen-huang-expresses-regret-in-testimo/face_JensenHuang.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "crop": [
+    100,
+    50,
+    15
+   ],
+   "bg": "/tmp/dry/jensen-huang-expresses-regret-in-testimo/web_eccc6443.jpg",
+   "bg_credit": "背景：Wikipedia",
+   "_bg_src": "https://en.wikipedia.org/wiki/United_States_Capitol_Complex",
+   "cutout": "/tmp/dry/jensen-huang-expresses-regret-in-testimo/cut_main.png"
+  }
+ ]
+}
