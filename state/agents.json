@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-12T14:51:38+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48943693308",
+ "generated_myt": "2026-12-12T14:55:54+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48944131616",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-12T14:50:49+08:00",
-   "secs": 14.1,
-   "action": "Picked: Ryanair reports data breach affecting 500,000 passengers (1 outlet(s), AI: security 4/5)",
-   "story_id": "20261212-1450-ryanair-reports-data-breach-affecting-50"
+   "status": "skipped",
+   "last_myt": "2026-12-12T14:55:54+08:00",
+   "secs": 8.5,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-11T22:01:55+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Supermarkets, banks, government departments: Australia reels from a week of relentless cyb (1 outlet(s), AI: security 4/5)",
-   "secs": 43.5,
-   "story_id": "20261211-2201-supermarkets-banks-government-department"
-  },
   {
    "at": "2026-12-11T22:02:07+08:00",
    "agent": "writer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; IG auto-post off",
    "secs": null,
    "story_id": "20261212-1450-ryanair-reports-data-breach-affecting-50"
+  },
+  {
+   "at": "2026-12-12T14:55:54+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 8.5,
+   "story_id": null
   }
  ]
 }
