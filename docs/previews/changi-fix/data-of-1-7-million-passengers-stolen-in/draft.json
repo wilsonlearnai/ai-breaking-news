@@ -1,0 +1,82 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The 170万 passengers' data stolen is the single striking number.",
+ "slide_plan_reason": "One poster states who was hit and how many passengers were affected.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "樟宜机场遭黑客\n170万乘客\n数据被盗",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "BBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Changi Airport terminal",
+   "bg_query": "Changi Airport Singapore control tower",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "新加坡，12月12日 —— 樟宜机场官员表示，机场支持系统遭黑客入侵，约 170万 名乘客的个人数据被盗。",
+  "被盗数据与机票预订有关，包括护照资料。官员称没有信用卡或银行资料外泄，关键机场系统未受影响，航班运作照常。",
+  "官员说，这次入侵于 12月6日 首次被发现，涉及「one of its cloud-based computing environments」，该环境用于托管支持系统。",
+  "机场已道歉，并提醒乘客提防诈骗电话和电邮，特别是自称来自航空公司、机场营运商或政府机构的来电和讯息。调查仍在进行。",
+  "机场发言人对 BBC 说，公布时间延迟是因为需要先进行内部评估并通知当局。",
+  "来源：BBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "About 1.7 million passengers' data stolen in Changi hack",
+   "verbatim": "The personal data of about 1.7 million passengers who passed through Singapore's Changi Airport has been stolen in a hack on the airport's support systems",
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Data related to bookings, includes passport info",
+   "verbatim": "The data was related to flight bookings, and includes passport information.",
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "First detected 6 December; cloud environment",
+   "verbatim": "the hack, which was first detected on 6 December, saw \"unauthorised access to one of its cloud-based computing environments\" which hosts support systems",
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "No card/banking details, no critical systems affected",
+   "verbatim": "No credit card or banking details were leaked in the hack, and no critical airport systems were affected, they said.",
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Flight operations normal",
+   "verbatim": "with flight operations continuing as normal",
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Apology and scam warning",
+   "verbatim": "In particular, they should be cautious of unsolicited emails, telephone calls or messages, especially those purporting to be from airlines, airport operators or government agencies.",
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Reason for delay",
+   "verbatim": "an airport spokesperson said they first needed to do an internal assessment and notify authorities.",
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "樟宜机场遭黑客\n170万乘客\n数据被盗",
+   "layout": "poster",
+   "source": "BBC",
+   "cutout_kind": "place",
+   "photo": "/tmp/dry/data-of-1-7-million-passengers-stolen-in/web_0b84a275.jpg",
+   "credit": "图片：Changi Airport",
+   "_src": "https://www.changiairport.com/en/at-changi/terminal-guides/terminal-4.html",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

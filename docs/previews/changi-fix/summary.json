@@ -1,0 +1,70 @@
+[
+ {
+  "headline": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+  "outlets": [
+   "BBC"
+  ],
+  "dir": "data-of-1-7-million-passengers-stolen-in",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The 170万 passengers' data stolen is the single striking number.",
+  "slide_plan_reason": "One poster states who was hit and how many passengers were affected.",
+  "stage_secs": {
+   "write": 9.9,
+   "verify": 0.0,
+   "assemble": 40.7,
+   "review": 2.8
+  },
+  "detect_secs": 11.7,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Introducing GPT‑6.3 Astra",
+  "outlets": [
+   "OpenAI",
+   "The Verge",
+   "Reuters",
+   "The Star",
+   "CNBC",
+   "VentureBeat",
+   "Malay Mail"
+  ],
+  "dir": "introducing-gpt-6-3-astra",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "OpenAI 宣布 GPT-6.3 Astra 首次可直接感知声音和动作，是最具体的新闻事实。",
+  "slide_plan_reason": "单一事实：新模型首次直接感知声音与动作。",
+  "stage_secs": {
+   "write": 15.4,
+   "verify": 0.2,
+   "assemble": 29.6,
+   "review": 3.3
+  },
+  "detect_secs": 11.7,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]
