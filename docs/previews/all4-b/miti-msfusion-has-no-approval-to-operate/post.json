@@ -1,0 +1,22 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 马来西亚",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "MSFusion 未获\n数据中心\n营运批准",
+   "layout": "poster",
+   "source": "Lowyat.NET",
+   "photo": "/tmp/dry/miti-msfusion-has-no-approval-to-operate/web_e03bba88.jpg",
+   "credit": "图片：Taylor Tailored",
+   "_src": "https://www.taylortailored.co.uk/geopolitics/malaysia-msfusion-johor-data-centre-operating-approval",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

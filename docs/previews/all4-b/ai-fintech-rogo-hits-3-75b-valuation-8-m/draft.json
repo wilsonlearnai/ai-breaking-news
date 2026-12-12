@@ -1,0 +1,65 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The US$400M Series E at a US$3.75B valuation is the single striking, sourced number.",
+ "slide_plan_reason": "One poster states Rogo's US$400M raise at a US$3.75B valuation, with a clean photo instead of a UI screenshot.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Rogo 融资\nUS$400M\n估值达 US$3.75B",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "TechCrunch",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Rothschild & Co headquarters London",
+   "bg_query": "Bessemer Venture Partners"
+  }
+ ],
+ "caption_lines": [
+  "12月10日 —— AI fintech 公司 Rogo 宣布完成 US$400M 的 Series E 融资，估值达 US$3.75B。",
+  "本轮由 Bessemer Venture Partners 和 General Catalyst 联合领投。",
+  "Rogo 表示，其年度经常性收入（ARR）已超过 US$100M，自 1月以来增长近 6x，客户超过 500 家，包括 Rothschild & Co、Jefferies、Lazard、Moelis 和 Nomura。",
+  "此前，Rogo 在 4月宣布 US$160M 的 Series C，据报道估值为 US$2B。",
+  "来源：TechCrunch"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#融资"
+ ],
+ "facts": [
+  {
+   "claim": "US$400M Series E at US$3.75B valuation, co-led by Bessemer and General Catalyst",
+   "verbatim": "has raised a $400 million Series E at a $3.75 billion valuation, it says , co-led by Bessemer Venture Partners and General Catalyst.",
+   "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
+  },
+  {
+   "claim": "Series C US$160M in April valued at US$2B",
+   "verbatim": "This round follows the startup’s $160 million Series C announced in April that reportedly valued it at $2 billion .",
+   "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
+  },
+  {
+   "claim": "ARR surpassed US$100M",
+   "verbatim": "Rogo says that it has now surpassed $100 million in annual recurring revenue (ARR).",
+   "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
+  },
+  {
+   "claim": "ARR grew nearly 6x since January; 500 customers including named firms",
+   "verbatim": "ARR has grown nearly 6x since January, and it counts more than 500 firms as customers, including big names like Rothschild & Co, Jefferies, Lazard, Moelis, and Nomura.",
+   "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
+  }
+ ]
+}

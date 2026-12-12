@@ -1,0 +1,104 @@
+[
+ {
+  "headline": "MITI: MSFusion Has No Approval To Operate Data Centres",
+  "outlets": [
+   "Lowyat.NET"
+  ],
+  "dir": "miti-msfusion-has-no-approval-to-operate",
+  "result": "held",
+  "checker": "HOLD:\n- fewer than 2 outlets clearly match the story",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One sourced fact: trade minister says MSFusion has no approval to operate data centres.",
+  "slide_plan_reason": "The poster states only the minister's statement on MSFusion's lack of approval.",
+  "stage_secs": {
+   "write": 14.7,
+   "verify": 0.1,
+   "assemble": 22.8,
+   "review": 3.3
+  },
+  "detect_secs": 8.7,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks",
+  "outlets": [
+   "The Guardian"
+  ],
+  "dir": "supermarkets-banks-government-department",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The 14M customers affected at Woolworths is the most striking standalone number.",
+  "slide_plan_reason": "One poster states the Woolworths hack and its 14M affected customers, with a wider photo that avoids a cropped sign.",
+  "stage_secs": {
+   "write": 27.9,
+   "verify": 0.3,
+   "assemble": 32.7,
+   "review": 9.6
+  },
+  "detect_secs": 8.7,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
+  "outlets": [
+   "The Guardian"
+  ],
+  "dir": "uk-firm-nscale-halts-work-on-anthropic-d",
+  "result": "render error",
+  "why": "imgsearch serpapi: 'Nscale datacentre West Virginia' -> https://backend.theenergymag.com/wp-content/uploads/2026/03/west-virginia-data-center.png (score 12.0, 1 passed)"
+ },
+ {
+  "headline": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+  "outlets": [
+   "TechCrunch"
+  ],
+  "dir": "ai-fintech-rogo-hits-3-75b-valuation-8-m",
+  "result": "held",
+  "checker": "HOLD:\n- fewer than 2 outlets clearly match the story",
+  "review": {
+   "pass": false,
+   "major": 1,
+   "minor": 1,
+   "why": "slide 1 bad_photo: The picture is a generic office building lobby with passers-by (Rothschild HQ query). It has no visible link to Rogo or the funding story, and the pedestrians read as random stock people."
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The US$400M Series E at a US$3.75B valuation is the single striking, sourced number.",
+  "slide_plan_reason": "One poster states Rogo's US$400M raise at a US$3.75B valuation, with a clean photo instead of a UI screenshot.",
+  "stage_secs": {
+   "write": 21.1,
+   "verify": 0.0,
+   "assemble": 50.3,
+   "review": 9.0
+  },
+  "detect_secs": 8.7,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]

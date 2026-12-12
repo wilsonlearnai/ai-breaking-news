@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The text is fully readable and the layout is fine. The photo is the main problem: an unrelated office lobby with pedestrians that doesn't connect to Rogo. The headline also lacks context on what Rogo is.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is a generic office building lobby with passers-by (Rothschild HQ query). It has no visible link to Rogo or the funding story, and the pedestrians read as random stock people.",
+   "fix": "Replace it with a relevant image, such as the Rogo logo or product, or its founders if they can be named. A neutral tech or finance visual would also work. Avoid unrelated buildings."
+  },
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "The headline says nothing about what Rogo is. A reader who doesn't know the company has no reason to stop.",
+   "fix": "Add a short descriptor, e.g. 'AI 金融平台 Rogo 融资 US$400M,估值达 US$3.75B'."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

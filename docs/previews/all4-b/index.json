@@ -1,0 +1,44 @@
+{
+ "run": "all4-b",
+ "stories": [
+  {
+   "dir": "ai-fintech-rogo-hits-3-75b-valuation-8-m",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  },
+  {
+   "dir": "miti-msfusion-has-no-approval-to-operate",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  },
+  {
+   "dir": "supermarkets-banks-government-department",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  },
+  {
+   "dir": "uk-firm-nscale-halts-work-on-anthropic-d",
+   "files": [
+    "draft.json"
+   ]
+  }
+ ]
+}

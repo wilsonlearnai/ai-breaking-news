@@ -1,0 +1,22 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Woolworths 遭黑客入侵\n最多 14M 客户\n数据被泄露",
+   "layout": "poster",
+   "source": "The Guardian",
+   "photo": "/tmp/dry/supermarkets-banks-government-department/web_ab86dc19.jpg",
+   "credit": "图片：Woolworths Group",
+   "_src": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/new-smart-trolleys-roll-out-in-western-australia.html",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

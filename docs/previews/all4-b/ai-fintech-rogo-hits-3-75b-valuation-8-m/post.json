@@ -1,0 +1,22 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Rogo 融资\nUS$400M\n估值达 US$3.75B",
+   "layout": "poster",
+   "source": "TechCrunch",
+   "photo": "/tmp/dry/ai-fintech-rogo-hits-3-75b-valuation-8-m/web_aff65225.jpg",
+   "credit": "图片：Voltamp Ltd",
+   "_src": "https://www.voltamp.co.uk/case_studies/rothschild-bank-london-ec4/",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}
