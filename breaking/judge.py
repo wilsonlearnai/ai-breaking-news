@@ -13,21 +13,23 @@ For each candidate story (headline + short summaries) decide:
 - breaking: true only if it reports a concrete NEW event in the last day that is BIG NEWS people care about: it affects many people, money, jobs, safety, privacy or everyday tech (a major launch, deal, ruling, investigation, filing, funding round, resignation, ban, outage, cyber attack or data breach, big layoffs or hiring, a big company's earnings or share-price move, a regulation or lawsuit, a major research result). false for opinion, explainers, features, profiles, reviews, "how X uses Y", customer stories, recaps, previews, marketing, minor product updates, and for events that happened more than ~2 days ago even if outlets are still writing about them (recaps, follow-ups, anniversaries, "last month", an older date).
 - type: one of launch, deal, policy, legal, funding, research, people, security, analysis, market, pr. Use "pr" for company marketing / customer stories / events, "market" for share-price, earnings or analyst moves, "analysis" for opinion/features/explainers.
 - audience_fit 1-5: how many people would care and share it. 5 = headline news for a wide audience (big model or device launch, big-tech deal, outage or cyber attack hitting many people, landmark ruling, mass layoffs, major company or market shock) or a significant Malaysia story; 4 = clearly important to people who follow tech or money; 3 = solid industry news; 2 = niche; 1 = barely relevant.
+- tech_angle: true only if the story is about AI or technology: AI, software, chips, devices, internet platforms, telecoms, tech companies, robots, space tech, and cyber attacks, hacks or data breaches (a data breach is tech news). false for pure business, politics, airline/retail/transport operations, sport, entertainment, health or crime with no technology angle. The account covers AI and tech only.
 - reason: max 15 words.
 Judge only from the text given. Do not invent facts."""
 
 SCHEMA = {"type": "object", "additionalProperties": False, "required": ["verdicts"],
           "properties": {"verdicts": {"type": "array", "items": {
               "type": "object", "additionalProperties": False,
-              "required": ["id", "breaking", "type", "audience_fit", "reason"],
+              "required": ["id", "breaking", "type", "audience_fit", "tech_angle", "reason"],
               "properties": {"id": {"type": "integer"}, "breaking": {"type": "boolean"},
                              "type": {"type": "string", "enum": TYPES},
-                             "audience_fit": {"type": "integer"}, "reason": {"type": "string"}}}}}}
+                             "audience_fit": {"type": "integer"}, "tech_angle": {"type": "boolean"}, "reason": {"type": "string"}}}}}}
 
 def approve(c, v, topup=False):
     """Fixed rule on top of the judge: multi-outlet stories need fit>=3, single-outlet need fit>=4.
     Daily top-up (fewer than 2 posts by the evening): multi-outlet stories need fit>=2; still must be breaking and not a bad type."""
     if not v or not v["breaking"] or v["type"] in BAD_TYPES: return False
+    if v.get("tech_angle") is False: return False  # AI and tech news only (Wilson, 12 Dec); old cached verdicts without the field pass
     if v["type"] == "market": return v["audience_fit"] >= 4 and c["outlets"] >= 2  # only big market news, never a single report
     if topup and c["outlets"] >= 2: return v["audience_fit"] >= 2
     return v["audience_fit"] >= (3 if c["outlets"] >= 2 else 4)
