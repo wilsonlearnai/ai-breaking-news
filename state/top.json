@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-12T11:20+08:00",
+ "generated_myt": "2026-12-12T11:25+08:00",
  "top": [
   {
    "key": "6.3-astra-gpt-introducing",
@@ -9,7 +9,7 @@
    "outlets": 6
   },
   {
-   "key": "amodei-anthropic-magazine-names-person",
+   "key": "amodei-anthropic-dario-magazine-person",
    "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
    "score": 22,
    "bar": 12,
@@ -23,9 +23,9 @@
    "outlets": 3
   },
   {
-   "key": "anthropic-coreweave-index-nasdaq-reshuffle",
+   "key": "anthropic-coreweave-enter-nasdaq-reshuffle",
    "headline": "Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle",
-   "score": 20.4,
+   "score": 20.3,
    "bar": 12,
    "outlets": 2
   },
