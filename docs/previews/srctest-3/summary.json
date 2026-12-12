@@ -1,0 +1,39 @@
+[
+ {
+  "headline": "Introducing GPT‑6.3 Astra",
+  "outlets": [
+   "OpenAI",
+   "The Verge",
+   "Reuters",
+   "The Star",
+   "CNBC",
+   "VentureBeat",
+   "Malay Mail"
+  ],
+  "dir": "introducing-gpt-6-3-astra",
+  "result": "held",
+  "checker": "OK",
+  "review": {
+   "pass": false,
+   "major": 1,
+   "minor": 0,
+   "why": "slide 1 bad_photo: The picture is two phone screenshots of the ChatGPT app. They are full of small English interface text ('Welcome to ChatGPT', 'Executive Summary', and so on). The screenshots show nothing about GPT-6.3 or sound and motion perception. The BREAKING NEWS banner also covers part of th"
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One fact: OpenAI says GPT-6.3 Astra perceives sound and motion directly for the first time.",
+  "slide_plan_reason": "The poster states the single launch fact the sources agree on, with a ChatGPT product photo instead of a building.",
+  "stage_secs": {
+   "write": 25.1,
+   "verify": 0.0,
+   "assemble": 27.4,
+   "review": 8.6
+  },
+  "detect_secs": 8.6,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]

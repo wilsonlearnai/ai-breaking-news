@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "OpenAI 推出\nGPT-6.3\n首次感知声音动作",
+   "layout": "poster",
+   "source": "OpenAI / The Verge / CNBC",
+   "cutout_kind": "object",
+   "photo": "/tmp/dry/introducing-gpt-6-3-astra/web_887a6faa.jpg",
+   "credit": "图片：TechRadar",
+   "_src": "https://www.techradar.com/how-to/how-to-download-the-official-chatgpt-app-to-your-iphone",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}
