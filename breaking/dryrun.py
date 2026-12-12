@@ -4,7 +4,7 @@ usage: python breaking/dryrun.py <out_dir> [--hours 72] [--top N] [--skip dirA,d
 --skip: folders of earlier dry runs; stories whose slug folder exists there are not run again.
 Each regex picks the best-scored story whose headline or source titles match it (case-insensitive).
 --top N also adds the N best multi-outlet stories not picked yet. Writes <out_dir>/<slug>/ and <out_dir>/summary.json."""
-import json, re, sys, subprocess, pathlib, datetime as dt
+import json, re, sys, time, subprocess, pathlib, datetime as dt
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "breaking"))
@@ -20,10 +20,22 @@ def tg_preview(s, out):
     txt = (f"🧪 PREVIEW - not posted\n{s['headline'][:120]}\n"
            f"{s.get('format','')} · {s.get('slides','?')} slide(s) · arc {s.get('arc','')} · {verdict}" + (f"\nReviewer: {rv.get('summary','')[:200]}" if rv.get("summary") else "") +
            (f"\n{why}" if verdict != "READY" and why else ""))
+    ss = s.get("stage_secs") or {}
+    if ss:
+        tot = round((s.get("detect_secs") or 0) + sum(ss.values()), 1)
+        txt += f"\n⏱ detect {s.get('detect_secs')}s · write {ss.get('write')}s · check {ss.get('verify')}s · design {ss.get('assemble')}s · review {ss.get('review')}s · TOTAL {tot}s"
     jpgs = sorted(out.glob("slide*.jpg"), key=lambda q: int(re.sub(r"\D", "", q.stem) or 0))
     telegram(txt, jpgs)
 
+DETECT = {}
+TIMES = {}  # per-story stage seconds (summed over rewrites), filled by py()
 def py(*a):
+    t0 = time.time()
+    try: return _py(*a)
+    finally:
+        k = pathlib.Path(str(a[0])).stem; TIMES[k] = round(TIMES.get(k, 0) + time.time() - t0, 1)
+
+def _py(*a):
     r = subprocess.run([sys.executable, *map(str, a)], capture_output=True, text=True, encoding="utf-8")
     return r
 
@@ -54,6 +66,7 @@ def one(cl, out):
             "checker": "OK" if v.returncode == 0 else v.stdout.strip()[:300],
             "review": rv, "rewrites": rewrites, "slides": len(d["slides"]), "format": d.get("format", "carousel"), "arc": d.get("arc", ""),
             "arc_reason": d.get("arc_reason", ""), "slide_plan_reason": d.get("slide_plan_reason", ""),
+            "stage_secs": dict(TIMES), "detect_secs": DETECT.get("s"),
             "purposes": [s.get("purpose", "") for s in d["slides"]]}
 
 def main():
@@ -66,6 +79,7 @@ def main():
     pats = [x for i, x in enumerate(a) if not x.startswith("--") and (i == 0 or a[i - 1] not in ("--hours", "--top", "--skip", "--format"))]
     slug_of = lambda c: re.sub(r"[^a-z0-9]+", "-", c["headline"].lower())[:40].strip("-")
     done = {q.name for d in skip for q in pathlib.Path(d).glob("*") if q.is_dir()}
+    T0 = time.time()
     now = dt.datetime.now(dt.timezone.utc)
     items = [i for i in watch.fetch_all() if (now - dt.datetime.fromisoformat(i["date"])).total_seconds() < hours * 3600]
     cl = [watch.score(c, now) for c in watch.cluster(items)]
@@ -78,6 +92,7 @@ def main():
         print(f"{p!r}: {m['headline'][:90] if m else 'NOT FOUND'}", file=sys.stderr)
         if m: picked.append(m)
     picked += [c for c in cl if c not in picked and c["outlets"] >= 2][:top]
+    DETECT["s"] = round(time.time() - T0, 1)
     from concurrent.futures import ThreadPoolExecutor
     workers = int(os.environ.get("DRY_WORKERS", "3"))  # stories are independent: write/check/render/review them side by side
 
