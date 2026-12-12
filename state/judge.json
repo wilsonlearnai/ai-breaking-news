@@ -138,5 +138,12 @@
   "audience_fit": 3,
   "reason": "Scrutiny piece on Trump's role; delayed filing is the news hook, but the story is analysis.",
   "outlets": 1
+ },
+ "ambitions-betting-energy-homegrown-startups": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Feature on European energy startups; no concrete new event or specific deal.",
+  "outlets": 1
  }
 }

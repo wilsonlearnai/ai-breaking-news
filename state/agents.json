@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-12T09:45:56+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48914858881",
+ "generated_myt": "2026-12-12T14:25:40+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48941438283",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-12T09:45:56+08:00",
-   "secs": 8.7,
-   "action": "26/26 feeds ok · no story above the bar",
+   "last_myt": "2026-12-12T14:25:40+08:00",
+   "secs": 13.3,
+   "action": "26/26 feeds ok · 1 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-11T20:26:27+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - allegation story with fewer than 2 readable outlets",
-   "secs": 0.0,
-   "story_id": "20261211-2025-nvidia-backed-nscale-signed-100-billion"
-  },
   {
    "at": "2026-12-11T20:26:34+08:00",
    "agent": "designer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "26/26 feeds ok · no story above the bar",
    "secs": 8.7,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-12T14:25:40+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "26/26 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "secs": 13.3,
    "story_id": null
   }
  ]
