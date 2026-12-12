@@ -1,0 +1,125 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "kicker": "发生什么事",
+   "headline": "研究员称[[6 国]]边境系统有漏洞\n曝光 Altman 护照资料",
+   "layout": "photo",
+   "source": "CNBC / Ars Technica / Engadget",
+   "body": [
+    "尼日利亚逾 800,000 本护照"
+   ],
+   "photo": "/tmp/dry/border-cybersecurity-flaws-exposed-passp/photo1.jpg",
+   "credit": "图片：CNBC",
+   "_src": "https://image.cnbcfm.com/api/v1/image/108221821-1762360217252-gettyimages-1212752225-006hacking-010.jpeg?v=1762360234&w=1920&h=1080",
+   "crop": [
+    100,
+    50,
+    30
+   ]
+  },
+  {
+   "kicker": "关键数字",
+   "headline": "据 Zveare，各国\n[[可被访问]]的数据",
+   "rows": [
+    [
+     "尼日利亚",
+     "逾 800,000 本护照"
+    ],
+    [
+     "埃塞俄比亚",
+     "约 1.3M e-visa"
+    ],
+    [
+     "加纳",
+     "最多 1.5M 申请"
+    ],
+    [
+     "斐济",
+     "约 26,000 申请"
+    ],
+    [
+     "斯里兰卡",
+     "约 40,000 申请"
+    ]
+   ],
+   "layout": "table",
+   "source": "Ars Technica",
+   "photo": "/tmp/dry/border-cybersecurity-flaws-exposed-passp/photo2.jpg",
+   "credit": "图片：Ars Technica",
+   "_src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-74618124-1152x648.jpg"
+  },
+  {
+   "kicker": "当事人",
+   "headline": "Altman 已\n[[换新护照]]",
+   "layout": "photo",
+   "source": "Ars Technica",
+   "body": [
+    "OpenAI 确认他受影响"
+   ],
+   "photo": "/tmp/dry/border-cybersecurity-flaws-exposed-passp/photo3.jpg",
+   "credit": "图片：Engadget",
+   "_src": "https://www.engadget.com/img/gallery/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed/l-intro-1797013462.jpg"
+  },
+  {
+   "kicker": "回应",
+   "headline": "漏洞[[已修复]]？\n各方说法",
+   "cols": [
+    [
+     "Zveare 称",
+     [
+      "漏洞已在披露后修复",
+      "称无活跃威胁"
+     ]
+    ],
+    [
+     "官方回应",
+     [
+      "尼日利亚确认系统被访问",
+      "斐济 CERT：事项已处理",
+      "英国政府紧急调查"
+     ]
+    ]
+   ],
+   "layout": "versus",
+   "source": "CNBC / Ars Technica / Engadget",
+   "photo": "/tmp/dry/border-cybersecurity-flaws-exposed-passp/photo1.jpg",
+   "credit": "图片：CNBC",
+   "_src": "https://image.cnbcfm.com/api/v1/image/108221821-1762360217252-gettyimages-1212752225-006hacking-010.jpeg?v=1762360234&w=1920&h=1080",
+   "crop": [
+    150,
+    50,
+    35
+   ]
+  },
+  {
+   "kicker": "他怎么说",
+   "headline": "「AI 现可让\n此类入侵\n一天完成」",
+   "attr": "— Eaton Zveare，独立安全研究员",
+   "layout": "quote",
+   "source": "Engadget"
+  },
+  {
+   "kicker": "英国反应",
+   "headline": "英国首相称\n[[影响英国安全]]",
+   "layout": "text",
+   "source": "Engadget",
+   "body": [
+    "首相 Andy Burnham",
+    "据 The Guardian"
+   ],
+   "photo": "/tmp/dry/border-cybersecurity-flaws-exposed-passp/photo3.jpg",
+   "credit": "图片：Engadget",
+   "_src": "https://www.engadget.com/img/gallery/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed/l-intro-1797013462.jpg",
+   "crop": [
+    150,
+    50,
+    35
+   ]
+  }
+ ]
+}

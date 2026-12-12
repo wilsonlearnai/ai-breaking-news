@@ -5,14 +5,14 @@
  "is_allegation": false,
  "format": "poster",
  "arc": "numbers",
- "arc_reason": "One number-led fact: 1.7M passengers' data stolen.",
- "slide_plan_reason": "The story's key fact is one number (1.7M passengers' data stolen), so one image is enough.",
+ "arc_reason": "One headline number (1.7M passengers) carries the whole story.",
+ "slide_plan_reason": "The story's key fact is one number, 1.7M passengers' data stolen, so one image is enough.",
  "slides": [
   {
    "purpose": "announcement",
    "kicker": "",
    "layout": "poster",
-   "headline": "Changi 机场\n1.7M 乘客\n数据被盗",
+   "headline": "Changi 机场遭黑客\n1.7M 乘客资料被盗",
    "size": 100,
    "attr": "",
    "body": [],
@@ -28,24 +28,44 @@
   }
  ],
  "caption_lines": [
-  "据官员透露，新加坡 Changi Airport 约 1.7M 名乘客的个人数据被盗",
-  "数据与订票有关，包括护照资料",
-  "Changi 表示 12月6日 首次发现，未涉及信用卡或银行资料",
-  "机场提醒乘客提防诈骗电话和电邮"
+  "据官员透露，新加坡 Changi 机场约 1.7M 名乘客的个人资料被盗",
+  "资料与机票预订有关，包括护照信息",
+  "黑客入侵于 12 月 6 日首次被发现",
+  "机场称没有信用卡或银行资料外泄，航班运作如常"
  ],
  "hashtags": [
   "#AI",
   "#AInews",
   "#Changi",
   "#Singapore",
-  "#Cybersecurity",
+  "#CyberSecurity",
   "#DataBreach",
   "#Hack"
  ],
  "facts": [
   {
-   "claim": "About 1.7 million passengers' personal data stolen in Changi Airport hack, per officials",
+   "claim": "About 1.7 million passengers' personal data stolen in Changi hack, per officials",
    "verbatim": "The personal data of about 1.7 million passengers who passed through Singapore's Changi Airport has been stolen in a hack on the airport's support systems, according to officials.",
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Data related to flight bookings and includes passport information",
+   "verbatim": "The data was related to flight bookings, and includes passport information.",
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Hack first detected on 6 December",
+   "verbatim": "the hack, which was first detected on 6 December, saw \"unauthorised access to one of its cloud-based computing environments\"",
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "No credit card or banking details leaked; flight operations normal",
+   "verbatim": "No credit card or banking details were leaked in the hack, and no critical airport systems were affected, they said.",
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Flight operations continued as normal",
+   "verbatim": "with flight operations continuing as normal",
    "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
   }
  ]

@@ -2,18 +2,23 @@
  "run": "timed-3",
  "stories": [
   {
-   "dir": "data-of-1-7-million-passengers-stolen-in",
+   "dir": "border-cybersecurity-flaws-exposed-passp",
    "files": [
     "caption.txt",
     "draft.json",
     "post.json",
     "review.json",
     "sheet.jpg",
-    "slide1.jpg"
+    "slide1.jpg",
+    "slide2.jpg",
+    "slide3.jpg",
+    "slide4.jpg",
+    "slide5.jpg",
+    "slide6.jpg"
    ]
   },
   {
-   "dir": "fbi-data-breach-exposed-personal-informa",
+   "dir": "data-of-1-7-million-passengers-stolen-in",
    "files": [
     "caption.txt",
     "draft.json",

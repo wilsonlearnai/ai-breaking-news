@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The carousel is mostly clean. I confirm the automatic finding that slide 2 repeats slide 1's Nigeria 800,000 passports line. I found no cut-off text, raw English sentences, wrong faces or logo and cover photos. The one extra issue is minor: slide 6 is a thin text card, so the carousel ends weakly.",
+ "issues": [
+  {
+   "slide": 2,
+   "kind": "repeated_text",
+   "severity": "major",
+   "detail": "same line as slide 1: 尼日利亚 逾 800,000 本护照",
+   "fix": "replace it with a new fact"
+  },
+  {
+   "slide": 6,
+   "kind": "no_payoff",
+   "severity": "minor",
+   "detail": "The last slide is a thin text card: a headline and two small lines (首相 name, 据 The Guardian). It reads as one more reaction, not a closing slide. The upper third of the card is empty.",
+   "fix": "End on a clear takeaway or what happens next, for example a line on the UK investigation or why it matters. Move the 'according to The Guardian' credit into the source line."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

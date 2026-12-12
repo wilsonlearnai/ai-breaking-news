@@ -1,14 +1,6 @@
 {
  "pass": true,
- "summary": "The poster is mostly good. The Jewel Changi photo fits the story, and there is no cut-off text, logo, cover, wrong face or blank area. The Chinese headline is clear. The only small polish points are that the 1.7M figure is not emphasised and there is no sub line.",
- "issues": [
-  {
-   "slide": 1,
-   "kind": "other",
-   "severity": "minor",
-   "detail": "The poster has no short sub line. The key number 1.7M sits in the middle of the headline and is not emphasised, so it is no bigger or more colourful than the other lines.",
-   "fix": "Make 1.7M larger or highlight it in a colour, and add one short sub line under the headline, such as when the breach happened or what data was stolen."
-  }
- ],
+ "summary": "Single poster with no problems found. The headline is clear and fully visible, and the Changi Jewel photo matches the story. There is no cut-off text, stray logo or unfinished blank area.",
+ "issues": [],
  "by": "code+claude-sonnet-5-5"
 }

@@ -10,55 +10,62 @@
   "review": {
    "pass": true,
    "major": 0,
-   "minor": 1,
+   "minor": 0,
    "why": ""
   },
   "rewrites": 0,
   "slides": 1,
   "format": "poster",
   "arc": "numbers",
-  "arc_reason": "One number-led fact: 1.7M passengers' data stolen.",
-  "slide_plan_reason": "The story's key fact is one number (1.7M passengers' data stolen), so one image is enough.",
+  "arc_reason": "One headline number (1.7M passengers) carries the whole story.",
+  "slide_plan_reason": "The story's key fact is one number, 1.7M passengers' data stolen, so one image is enough.",
   "stage_secs": {
-   "write": 9.3,
+   "write": 12.8,
    "verify": 0.0,
-   "assemble": 3.7,
-   "review": 5.0
+   "assemble": 10.6,
+   "review": 4.1
   },
-  "detect_secs": 8.8,
+  "detect_secs": 9.3,
   "purposes": [
    "announcement"
   ]
  },
  {
-  "headline": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+  "headline": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
   "outlets": [
-   "TechCrunch"
+   "CNBC",
+   "Ars Technica",
+   "Engadget"
   ],
-  "dir": "fbi-data-breach-exposed-personal-informa",
+  "dir": "border-cybersecurity-flaws-exposed-passp",
   "result": "held",
-  "checker": "HOLD:\n- fewer than 2 outlets clearly match the story",
+  "checker": "OK",
   "review": {
-   "pass": true,
-   "major": 0,
+   "pass": false,
+   "major": 1,
    "minor": 1,
-   "why": ""
+   "why": "slide 2 repeated_text: same line as slide 1: 尼日利亚 逾 800,000 本护照"
   },
-  "rewrites": 0,
-  "slides": 1,
-  "format": "poster",
-  "arc": "numbers",
-  "arc_reason": "One headline number (100,000 people) carries the whole story.",
-  "slide_plan_reason": "One fact with one number, a lawmaker's statement on the September FBI hack, so a single image is enough.",
+  "rewrites": 1,
+  "slides": 6,
+  "format": "carousel",
+  "arc": "blend",
+  "arc_reason": "Story mixes numbers per country, named people, and official responses, so no single arc fits.",
+  "slide_plan_reason": "6 slides: hook, exposure numbers, Altman, responses, researcher's AI quote, UK PM reaction; each adds one new fact.",
   "stage_secs": {
-   "write": 13.1,
+   "write": 54.4,
    "verify": 0.0,
-   "assemble": 1.9,
-   "review": 4.8
+   "assemble": 15.1,
+   "review": 18.4
   },
-  "detect_secs": 8.8,
+  "detect_secs": 9.3,
   "purposes": [
-   "announcement"
+   "hook",
+   "key numbers",
+   "Altman affected",
+   "responses",
+   "researcher quote",
+   "UK reaction"
   ]
  }
 ]
