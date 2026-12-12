@@ -13,7 +13,8 @@ UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/1
 MODEL = "claude-sonnet-5-5"
 
 def force_note():
-    return (f"\n\nFORMAT OVERRIDE: the editor asked for format \"{FORCE}\" on this story. Use it. A poster states ONE headline fact and nothing else: it is fine, and expected, to leave out everything else in the sources (background, allegations, other numbers). Choose the single most newsworthy fact that stands on its own, with a face or hero number. Set is_allegation false when the poster itself carries no accusation. Never skip just because there is no face or number: set hero to the story's key figure OR, if it has none, a very short key word or phrase (at most 6 Chinese characters or 10 Latin characters, e.g. 遭封杀, BANNED, 已上线) taken from the sources. Set verdict skip only if the story is not news or the sources do not support any single fact." if FORCE in ("poster", "carousel") else "")
+    return ("\n\nFORMAT OVERRIDE: single poster only. Pick the single most newsworthy fact that stands on its own; it is fine to leave out everything else in the sources. "
+            "Set hero to \"\". Set is_allegation false when the poster itself carries no accusation. Set verdict skip only if the story is not news or the sources do not support any single fact." if FORCE == "poster" else "")
 MAX_ARTICLE_CHARS = 7000
 
 BAD_IMG = re.compile(r"\.(svg|gif)(\?|$)|logo|icon|avatar|sprite|badge|placeholder|data:", re.I)
@@ -81,13 +82,13 @@ HARD RULES (never break):
 8. Skip if the sources are contradictory, only rumour/opinion, or not news. Do NOT skip just because the story is complex: a poster states ONE fact and may ignore everything else in the sources.
 
 THE POSTER (one image: a photo fills the top, the headline sits in a black band below)
-- Pick the single most newsworthy fact that stands on its own: WHO + one striking number or concrete action (e.g. "Altman 护照资料\n因边境漏洞曝光"). Leave out background, other numbers, both sides and timelines. A reader must grasp the news in two seconds.
+- Pick the single most newsworthy fact that stands on its own: WHO + one striking number or concrete action. Write the headline as a news sentence (who did or suffered what), not a label: never a bare company name alone on the first line followed by a noun phrase (e.g. "Altman 护照资料\n因边境漏洞曝光"). Leave out background, other numbers, both sides and timelines. A reader must grasp the news in two seconds.
 - headline: 2 to 3 lines separated by \n, each at most 8 Chinese characters or 12 Latin characters. Declarative, never a question. Do NOT use [[ ]]. Keep numbers glued to their unit (US$2.5B, 2.9Wh). Specificity test: remove the names; if the headline would still fit another story, make it more specific.
 - Allowed hook shapes (all must be in the sources): a specific number; a named actor + action; first / only / record only if a source says so; a contrast of two sourced facts.
 - Never: questions, opinion or "hot take", predictions, "你知道吗", scenes not in the sources, superlatives the source does not use, clickbait words (重磅, 震惊, 颠覆, 史上最, 炸裂, 疯了, 革命性). No call-to-action. No raw English sentences (only names and terms like AI, chip, CEO stay English).
 - kicker: "" ; body: [] (empty); teaser: ""; rows/cols/events: []; purpose: "announcement"; size 100.
 - sub: ONLY for an allegation: the label 指控，未证实 or 否认 (otherwise "").
-- hero: the big key figure (e.g. "US$2.5B", "1.7M", "92%") or, when there is none, a very short key word (at most 6 Chinese characters or 10 Latin characters, e.g. 遭封杀, BANNED) taken from the sources. Always fill it unless the poster has a face of a named public figure.
+- hero: always "" (the poster always has a real photo; a number is never shown as a separate panel).
 - face: English Wikipedia page title of the ONE public figure the poster is about (e.g. "Jensen_Huang"), or "". Use a face poster whenever a named public figure fits (a person named in the sources, or the head of the company or agency at the centre of the story). Never a private individual. Don't force it: "" when no person fits; then the pipeline looks for a real photo of the place, company or product. In allegation stories a person who is not accused never gets their face.
 - bg_wiki (when you set a face): English Wikipedia page title of the ORGANISATION, PLACE or INSTITUTION at the centre of the story, whose lead photo can sit behind the person (e.g. "United_States_Congress", "Changi_Airport", "Woolworths_Group"). Pick a page whose lead image is a PHOTO of a building, site or place: company pages (e.g. Nvidia) usually have only a logo, which is rejected, so prefer the institution, headquarters or site. Without a face, still fill bg_wiki with the entity the photo should show (a place, company or product page), because it is used as the photo search term. "" only if nothing fits.
 - source: the outlet name(s) the fact comes from, e.g. "Reuters / CNBC".

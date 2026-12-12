@@ -57,7 +57,6 @@ def main():
             ps = d["slides"][0]; hl = [l for l in re.sub(r"\[\[|\]\]", "", ps["headline"]).split("\n") if l.strip()]
             if not 2 <= len(hl) <= 3: problems.append("poster headline must be 2-3 lines")
             if ps.get("body"): problems.append("poster has no body lines (use sub for allegation labels only)")
-            if not (ps.get("face") or ps.get("hero")): problems.append("poster needs a face or a hero number")
             if d.get("is_allegation") and not re.search(r"指控|未证实|否认", ps.get("sub", "")): problems.append("allegation poster needs the 指控/未证实 label in sub")
             if ps.get("teaser"): problems.append("poster has no teaser")
     elif not 3 <= len(d["slides"]) <= 7:  # carousel: the writer decides the count; Wilson's range is 3 to 7

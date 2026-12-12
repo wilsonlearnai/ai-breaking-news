@@ -56,6 +56,7 @@ def one(cl, out):
         v = py(ROOT / "breaking/verify.py", out, out / "cluster.json")
         for j in out.glob("slide*.jpg"): j.unlink()
         a = py(ROOT / "breaking/assemble.py", out)
+        if a.returncode == 3: return {**res, "result": "held", "checker": "no real photo found for the poster", "review": {}, "slides": 1, "format": "poster", "arc": "", "rewrites": rewrites}
         if a.returncode: return {**res, "result": "render error", "why": (a.stderr or a.stdout).strip()[-300:]}
         r = py(ROOT / "breaking/review.py", out)
         rv = last(r) if r.returncode in (0, 2) else {"pass": None, "why": (r.stderr or "")[-200:]}
