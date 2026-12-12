@@ -1,0 +1,6 @@
+{
+ "pass": true,
+ "summary": "The poster is good. The headline is fully readable and fits its box. The phone screenshot matches the story and the OpenAI building backdrop is relevant. There are no faces, watermarks, blank areas or untranslated English sentences. The English text inside the phone UI is part of the app screenshot, so it is fine.",
+ "issues": [],
+ "by": "code+claude-sonnet-5-5"
+}

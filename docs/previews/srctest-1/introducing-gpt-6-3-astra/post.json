@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "OpenAI 推出\nGPT-6.3\n直接感知声音动作",
+   "layout": "poster",
+   "source": "The Verge / CNBC",
+   "cutout_kind": "object",
+   "photo": "/tmp/dry/introducing-gpt-6-3-astra/web_2410c482.jpg",
+   "credit": "图片：OpenAI Support",
+   "_src": "https://help.openai.com/en/articles/20001723-using-the-new-experience-in-the-chatgpt-mobile-app",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/introducing-gpt-6-3-astra/web_47fa0eac.jpg",
+   "bg_credit": "背景：San Francisco Chronicle",
+   "_bg_src": "https://www.sfchronicle.com/realestate/article/openai-s-f-uber-lease-18451102.php",
+   "cutout": "/tmp/dry/introducing-gpt-6-3-astra/cut_main.png"
+  }
+ ]
+}
