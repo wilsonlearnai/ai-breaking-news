@@ -7,7 +7,7 @@
   ],
   "dir": "time-magazine-names-anthropic-ceo-dario",
   "result": "render error",
-  "why": ""
+  "why": "exit -11: /home/runner/work/ai-breaking-news/ai-breaking-news/breaking/assemble.py:74: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  g = im.resize((8, 8)).convert(\"L\"); px = list(g.getdata()); m = sum(px) / 64\n\u001b[0;93m2026-12-12 07:56:38.261677772 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m\n/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/PIL/Image.py:1134: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images\n  warnings.warn("
  },
  {
   "headline": "Introducing GPT‑6.3 Astra",
@@ -21,27 +21,27 @@
    "Malay Mail"
   ],
   "dir": "introducing-gpt-6-3-astra",
-  "result": "ready",
+  "result": "held",
   "checker": "OK",
   "review": {
-   "pass": true,
-   "major": 0,
+   "pass": false,
+   "major": 1,
    "minor": 0,
-   "why": ""
+   "why": "slide 1 bad_photo: The background is a screenshot of a website or app UI. It has readable chat text and a cut-off 'FORM/S' wordmark at the right edge. This looks cluttered and unrelated to the story, and the cropped word is visible behind the person."
   },
-  "rewrites": 0,
+  "rewrites": 1,
   "slides": 1,
   "format": "poster",
   "arc": "numbers",
-  "arc_reason": "The single standalone fact is OpenAI's new model perceiving sound and motion directly for the first time.",
-  "slide_plan_reason": "One poster stating the launch and its first-of-kind capability.",
+  "arc_reason": "OpenAI's GPT-6.3 Astra, which it says can perceive sound and motion directly for the first time, is the single standalone fact.",
+  "slide_plan_reason": "One poster states the GPT-6.3 Astra launch with Sam Altman's face, which gives a clean photo.",
   "stage_secs": {
-   "write": 16.3,
-   "verify": 0.1,
-   "assemble": 28.9,
-   "review": 3.3
+   "write": 23.5,
+   "verify": 0.0,
+   "assemble": 57.0,
+   "review": 9.0
   },
-  "detect_secs": 9.0,
+  "detect_secs": 9.2,
   "purposes": [
    "announcement"
   ]

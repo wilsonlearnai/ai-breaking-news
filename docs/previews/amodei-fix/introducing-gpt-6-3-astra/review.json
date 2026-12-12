@@ -1,6 +1,14 @@
 {
- "pass": true,
- "summary": "No real problems found. The headline is fully visible, the face fits the OpenAI story, the background is relevant, and nothing is cut off or blank.",
- "issues": [],
+ "pass": false,
+ "summary": "The headline is fully readable and the face looks like Sam Altman. The background UI screenshot shows a cut-off 'FORM/S' wordmark and distracting text, so the poster needs a cleaner background before posting.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The background is a screenshot of a website or app UI. It has readable chat text and a cut-off 'FORM/S' wordmark at the right edge. This looks cluttered and unrelated to the story, and the cropped word is visible behind the person.",
+   "fix": "Replace the background with a clean image, such as a plain dark gradient or a relevant product visual with no readable text or cropped logos. Or use a tighter crop of the person's photo."
+  }
+ ],
  "by": "code+claude-sonnet-5-5"
 }
