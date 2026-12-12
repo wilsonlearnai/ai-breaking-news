@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "OpenAI 推出\nGPT-6.3\n原生理解音视频",
+   "layout": "poster",
+   "source": "The Verge / CNBC",
+   "cutout_kind": "object",
+   "photo": "/tmp/dry/introducing-gpt-6-3-astra/web_2410c482.jpg",
+   "credit": "图片：OpenAI Support",
+   "_src": "https://help.openai.com/en/articles/20001723-using-the-new-experience-in-the-chatgpt-mobile-app",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/introducing-gpt-6-3-astra/web_295cc9db.jpg",
+   "bg_credit": "背景：Create with Swift",
+   "_bg_src": "https://www.createwithswift.com/prototyping-swiftui-interfaces-with-openais-chatgpt/",
+   "cutout": "/tmp/dry/introducing-gpt-6-3-astra/cut_main.png"
+  }
+ ]
+}

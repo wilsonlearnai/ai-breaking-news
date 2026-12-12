@@ -1,0 +1,39 @@
+[
+ {
+  "headline": "Introducing GPT‑6.3 Astra",
+  "outlets": [
+   "OpenAI",
+   "The Verge",
+   "Reuters",
+   "The Star",
+   "CNBC",
+   "Malay Mail",
+   "VentureBeat"
+  ],
+  "dir": "introducing-gpt-6-3-astra",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The standalone fact is that OpenAI's GPT-6.3 Astra perceives sound and motion directly for the first time.",
+  "slide_plan_reason": "One poster states the launch and its first-time native audio-video perception.",
+  "stage_secs": {
+   "write": 26.8,
+   "verify": 0.0,
+   "assemble": 60.6,
+   "review": 8.4
+  },
+  "detect_secs": 9.4,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]

@@ -1,0 +1,87 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The standalone fact is that OpenAI's GPT-6.3 Astra perceives sound and motion directly for the first time.",
+ "slide_plan_reason": "One poster states the launch and its first-time native audio-video perception.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "OpenAI 推出\nGPT-6.3\n原生理解音视频",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC / The Verge",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "ChatGPT app on smartphone",
+   "bg_query": "OpenAI ChatGPT interface",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "旧金山，12月11日 —— OpenAI 宣布推出最新 AI model GPT-6.3 Astra，称它首次能直接感知声音和动作。",
+  "OpenAI 表示，GPT-6.3 Astra 擅长 coding、专业工作和视觉设计。ChatGPT Plus、Pro 和 Business 用户使用 GPT-6.3 Astra 的用量将比 GPT-6.2 Astra 多三倍，无需额外费用。",
+  "该 model 于周五起在 ChatGPT 和 Codex 向所有 Plus、Pro、Business、Edu 和 Enterprise 用户推出，也将以 gpt-6.3-astra 登陆 API。",
+  "OpenAI 研究副总裁 Mia Glaese 在记者简报会上说，该 model 处理视频的方式「更快、分析成本更低」。",
+  "此前，OpenAI 约一个月前推出 GPT-6.2 Astra，据 CNBC 报道，用户反应冷淡。",
+  "来源：CNBC、The Verge"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#OpenAI"
+ ],
+ "facts": [
+  {
+   "claim": "OpenAI announced GPT-6.3 Astra, which can perceive sound and motion directly for the first time",
+   "verbatim": "OpenAI said its new model can perceive sound and motion directly for the first time, allowing it to make sense of audio, speech and action together.",
+   "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+  },
+  {
+   "claim": "Model excels at coding, professional work and visual design",
+   "verbatim": "The company said the new model excels at coding, professional work and visual design",
+   "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+  },
+  {
+   "claim": "3x usage for Plus, Pro and Business users at no extra cost",
+   "verbatim": "ChatGPT Plus, Pro and Business users will get three times more usage with GPT-6.3 Astra than they did with GPT-6.2 Astra for no extra cost, OpenAI said.",
+   "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+  },
+  {
+   "claim": "Rollout in ChatGPT and Codex",
+   "verbatim": "OpenAI said GPT-6.3 Astra is rolling out within its ChatGPT chatbot and Codex coding assistant for all of its Plus, Pro, Business, Edu and Enterprise users on Friday.",
+   "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+  },
+  {
+   "claim": "API name gpt-6.3-astra",
+   "verbatim": "The model will also roll out in its application programming interface as gpt-6.3-astra.",
+   "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+  },
+  {
+   "claim": "Mia Glaese quote",
+   "verbatim": "“That makes video faster and less expensive to analyze,” Mia Glaese, OpenAI’s vice president of research, said during a press briefing.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+  },
+  {
+   "claim": "GPT-6.2 Astra launched about a month earlier with lackluster reception",
+   "verbatim": "The model comes roughly a month after OpenAI launched GPT-6.2 Astra, which was met with lackluster reception from users.",
+   "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+  },
+  {
+   "claim": "Dateline San Francisco",
+   "verbatim": "SAN FRANCISCO, Dec 12 — ChatGPT-maker OpenAI yesterday released a new model",
+   "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/12/openai-unveils-new-model-astra-63-with-native-audio-video-understanding-amid-growing-calls-to-slow-ai-race/246945"
+  }
+ ]
+}
