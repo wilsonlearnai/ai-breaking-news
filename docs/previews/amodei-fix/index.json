@@ -2,7 +2,7 @@
  "run": "amodei-fix",
  "stories": [
   {
-   "dir": "introducing-gpt-6-3-astra",
+   "dir": "time-magazine-names-anthropic-ceo-dario",
    "files": [
     "caption.txt",
     "draft.json",
@@ -13,9 +13,14 @@
    ]
   },
   {
-   "dir": "time-magazine-names-anthropic-ceo-dario",
+   "dir": "uk-firm-nscale-halts-work-on-anthropic-d",
    "files": [
-    "draft.json"
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
    ]
   }
  ]

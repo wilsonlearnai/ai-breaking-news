@@ -5,14 +5,14 @@
  "is_allegation": false,
  "format": "poster",
  "arc": "numbers",
- "arc_reason": "The single standalone fact is Time naming Dario Amodei its 2026 Person of the Year.",
- "slide_plan_reason": "One poster states who Time chose and the title, with Amodei's face as the front picture.",
+ "arc_reason": "The single standalone fact is Time naming Anthropic CEO Dario Amodei its 2026 Person of the Year.",
+ "slide_plan_reason": "One poster states who Time chose and for what title.",
  "slides": [
   {
    "purpose": "announcement",
    "kicker": "",
    "layout": "poster",
-   "headline": "Time 杂志选出\nDario Amodei\n为年度人物",
+   "headline": "Time 选出\nDario Amodei\n为年度人物",
    "size": 100,
    "attr": "",
    "body": [],
@@ -26,15 +26,14 @@
    "sub": "",
    "bg_wiki": "",
    "front_query": "Dario Amodei Anthropic CEO",
-   "bg_query": "Anthropic Claude app interface",
+   "bg_query": "Anthropic Claude app",
    "front_kind": "person"
   }
  ],
  "caption_lines": [
-  "12月12日 —— Time 杂志选出 Anthropic CEO 兼创办人 Dario Amodei 为 2026 年度人物（Person of the Year）。",
-  "Anthropic 是 chatbot Claude 的营运公司。Amodei 曾任职于 Baidu、Google Brain 和 OpenAI。",
-  "Time 杂志表示：「比任何人都更是这个令人目眩时刻的缔造者。」",
-  "此前，11月，Anthropic 股票开始在股市交易后，成为全球市值最高的上市公司之一。",
+  "12月12日 —— Time 杂志宣布，Anthropic CEO Dario Amodei 获选 2026 年度人物（Person of the Year）。",
+  "Amodei 是 AI 公司 Anthropic 的 chief executive。",
+  "Time 杂志说：「More than anyone else, Amodei is the author of this dizzying moment.」",
   "来源：The Guardian / BBC"
  ],
  "hashtags": [
@@ -43,33 +42,13 @@
  ],
  "facts": [
   {
-   "claim": "Time named Dario Amodei, Anthropic CEO and founder, its Person of the Year",
-   "verbatim": "Time magazine has named Anthropic CEO and founder Dario Amodei its",
-   "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic"
-  },
-  {
-   "claim": "2026 Person of the Year",
+   "claim": "Time named Amodei 2026 Person of the Year; he is Anthropic chief executive",
    "verbatim": "Time magazine has named Dario Amodei, the chief executive of artificial intelligence (AI) giant Anthropic, as its 2026 Person of the Year.",
-   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "claim": "Anthropic operates Claude",
-   "verbatim": "Anthropic, which operates the chatbot Claude, is the world’s leading AI startup.",
-   "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic"
-  },
-  {
-   "claim": "Amodei worked at Baidu, Google Brain and OpenAI",
-   "verbatim": "He worked at Baidu - often referred to as China's version of Google, and Google Brain, before joining OpenAI.",
    "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
   },
   {
    "claim": "Time quote about Amodei",
    "verbatim": "More than anyone else, Amodei is the author of this dizzying moment,",
-   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "claim": "Anthropic became one of the most valuable public companies after shares began trading in November",
-   "verbatim": "In November, Anthropic became one of the most valuable public companies in the world after its shares began trading on the stock market.",
    "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
   }
  ]
