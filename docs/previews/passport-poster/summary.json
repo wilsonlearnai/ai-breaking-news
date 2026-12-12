@@ -1,5 +1,36 @@
 [
  {
+  "headline": "Ryanair reports data breach affecting 500,000 passengers",
+  "outlets": [
+   "BBC"
+  ],
+  "dir": "ryanair-reports-data-breach-affecting-50",
+  "result": "held",
+  "checker": "HOLD:\n- slide 1: face Michael_O'Leary is not named in the sources",
+  "review": {
+   "pass": false,
+   "major": 1,
+   "minor": 0,
+   "why": "slide 1 fact_check: Checker: slide 1: face Michael_O'Leary is not named in the sources"
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single striking number is about 500,000 Ryanair passengers affected by the breach.",
+  "slide_plan_reason": "One fact: Ryanair said a breach at payment service APEXX affected about 500,000 passengers; photo changed to avoid the cropped aircraft.",
+  "stage_secs": {
+   "write": 17.9,
+   "verify": 0.0,
+   "assemble": 21.7,
+   "review": 7.1
+  },
+  "detect_secs": 12.9,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
   "headline": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
   "outlets": [
    "CNBC",
@@ -19,15 +50,15 @@
   "slides": 1,
   "format": "poster",
   "arc": "numbers",
-  "arc_reason": "The single standalone fact is OpenAI confirming Altman was impacted and he replaced his passport.",
-  "slide_plan_reason": "One poster: OpenAI confirmed Altman was impacted and he replaced his passport, with Altman's face and an OpenAI photo.",
+  "arc_reason": "OpenAI confirmed Sam Altman's passport data was exposed through flaws in six countries' border systems.",
+  "slide_plan_reason": "One confirmed, concrete fact: OpenAI confirmed Altman was impacted and he replaced his passport; photo changed from logo to Altman's face over a passport image.",
   "stage_secs": {
-   "write": 17.0,
+   "write": 21.4,
    "verify": 0.0,
-   "assemble": 10.7,
-   "review": 8.7
+   "assemble": 14.6,
+   "review": 7.7
   },
-  "detect_secs": 13.4,
+  "detect_secs": 12.9,
   "purposes": [
    "announcement"
   ]

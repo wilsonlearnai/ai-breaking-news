@@ -1,0 +1,22 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Ryanair 确认\n500,000乘客\n资料外泄",
+   "layout": "poster",
+   "source": "BBC",
+   "photo": "/tmp/dry/ryanair-reports-data-breach-affecting-50/web_506fc262.jpg",
+   "credit": "图片：Wikipedia",
+   "_src": "https://en.wikipedia.org/wiki/Dublin_Airport",
+   "crop": [
+    100,
+    50,
+    30
+   ]
+  }
+ ]
+}
