@@ -1,0 +1,63 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is that LOT's external claims service provider was hit by a cyberattack causing a data breach.",
+ "slide_plan_reason": "One poster states the breach at LOT Polish Airlines' external provider, as confirmed by PGL.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "LOT 外部服务商\n遭网络攻击\n数据外泄",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "LOT Polish Airlines aircraft",
+   "bg_query": "LOT Polish Airlines headquarters Warsaw",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "华沙，12月12日 —— LOT Polish Airlines 的母公司 Polish Aviation Group (PGL) 周六表示，一家为 LOT 处理索赔的外部服务商遭到网络攻击，导致数据外泄。",
+  "路透社询问可能有多少人受影响时，PGL 发言人 Bartlomiej Zdanowicz 表示「analyses are currently underway」，分析目前仍在进行。",
+  "来源：Reuters / CNA"
+ ],
+ "hashtags": [
+  "#AI快讯"
+ ],
+ "facts": [
+  {
+   "claim": "External claims service provider for LOT hit by cyberattack causing data breach, said by PGL on Saturday",
+   "verbatim": "An external service provider handling claims for LOT Polish Airlines has been hit by a cyberattack, leading to a data breach",
+   "url": "https://www.channelnewsasia.com/business/lot-polish-airlines-external-service-provider-hit-cyberattack-pgl-says-6712041"
+  },
+  {
+   "claim": "Spokesman said analyses underway on number affected",
+   "verbatim": "analyses are currently underway",
+   "url": "https://www.channelnewsasia.com/business/lot-polish-airlines-external-service-provider-hit-cyberattack-pgl-says-6712041"
+  },
+  {
+   "claim": "Dateline Warsaw Dec 12",
+   "verbatim": "WARSAW, Dec 12 : An external service provider handling claims for LOT Polish Airlines",
+   "url": "https://www.channelnewsasia.com/business/lot-polish-airlines-external-service-provider-hit-cyberattack-pgl-says-6712041"
+  },
+  {
+   "claim": "Spokesman name",
+   "verbatim": "Polish Aviation Group spokesman Bartlomiej Zdanowicz said",
+   "url": "https://www.channelnewsasia.com/business/lot-polish-airlines-external-service-provider-hit-cyberattack-pgl-says-6712041"
+  }
+ ]
+}

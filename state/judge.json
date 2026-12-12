@@ -194,5 +194,12 @@
   "audience_fit": 1,
   "reason": "Reader-stories feature on UK parcel delivery; not AI or tech, not Malaysia-relevant.",
   "outlets": 1
+ },
+ "airlines-cyberattack-external-provider-service": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "New cyberattack on LOT Polish Airlines' external service provider reported an hour ago.",
+  "outlets": 2
  }
 }

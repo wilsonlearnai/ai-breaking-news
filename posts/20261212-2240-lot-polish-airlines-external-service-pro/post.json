@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "LOT 外部服务商\n遭网络攻击\n数据外泄",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "object",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261212-2240-lot-polish-airlines-external-service-pro/web_28767f70.jpg",
+   "credit": "图片：Simple Flying",
+   "_src": "https://simpleflying.com/lot-polish-airlines-2028-vision/",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261212-2240-lot-polish-airlines-external-service-pro/web_8f292508.jpg",
+   "bg_credit": "背景：LOT Polish Airlines",
+   "_bg_src": "https://www.lot.com/us/en/corporate",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261212-2240-lot-polish-airlines-external-service-pro/cut_main.png"
+  }
+ ]
+}

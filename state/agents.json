@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-12T22:20:56+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48984809236",
+ "generated_myt": "2026-12-12T22:42:00+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48986764658",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-12T22:20:56+08:00",
-   "secs": 15.1,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-12T22:41:03+08:00",
+   "secs": 21.8,
+   "action": "Picked: LOT Polish Airlines external service provider hit by cyberattack, PGL says (2 outlet(s), AI: security 3/5)",
+   "story_id": "20261212-2240-lot-polish-airlines-external-service-pro"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-12T20:21:28+08:00",
-   "secs": 11.0,
-   "action": "Wrote 1 poster + caption (numbers · 约 50万 名 Ryanair 乘客资料外泄是最具体、可独立成立的数字事实。 · 单一海报只讲 Ryanair 50万乘客资料外泄这一事实。)",
-   "story_id": "20261212-2020-premier-inn-gumtree-and-jet2-among-compa"
+   "last_myt": "2026-12-12T22:41:16+08:00",
+   "secs": 7.4,
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is that LOT's external claims service provider was hit by a cyberattack c · One poster states the",
+   "story_id": "20261212-2240-lot-polish-airlines-external-service-pro"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-12T20:21:28+08:00",
+   "last_myt": "2026-12-12T22:41:16+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261212-2020-premier-inn-gumtree-and-jet2-among-compa"
+   "story_id": "20261212-2240-lot-polish-airlines-external-service-pro"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-12T20:22:29+08:00",
-   "secs": 60.6,
+   "last_myt": "2026-12-12T22:41:56+08:00",
+   "secs": 39.7,
    "action": "Rendered 1 slides",
-   "story_id": "20261212-2020-premier-inn-gumtree-and-jet2-among-compa"
+   "story_id": "20261212-2240-lot-polish-airlines-external-service-pro"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-12T20:22:33+08:00",
-   "secs": 3.6,
+   "last_myt": "2026-12-12T22:42:00+08:00",
+   "secs": 3.3,
    "action": "Looks good",
-   "story_id": "20261212-2020-premier-inn-gumtree-and-jet2-among-compa"
+   "story_id": "20261212-2240-lot-polish-airlines-external-service-pro"
   },
   "publisher": {
    "status": "ok",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-12T03:26:59+08:00",
-   "agent": "designer",
-   "status": "error",
-   "action": "POSTER_NO_PHOTO: poster has no usable photo and no hero number",
-   "secs": 0.6,
-   "story_id": "20261212-0326-openai-says-gpt-6-3-astra-now-natively-u"
-  },
-  {
-   "at": "2026-12-12T03:27:07+08:00",
-   "agent": "publisher",
-   "status": "skipped",
-   "action": "Telegram sent; not posted (error)",
-   "secs": null,
-   "story_id": "20261212-0326-openai-says-gpt-6-3-astra-now-natively-u"
-  },
-  {
-   "at": "2026-12-12T03:31:39+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model (1 outlet(s), AI: launch 5/5)",
-   "secs": 19.0,
-   "story_id": "20261212-0331-openai-announces-gpt-6-3-astra-after-luk"
-  },
-  {
-   "at": "2026-12-12T03:31:51+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · One announcement with one number, so a single poster is enough. · The story is one launch with one usage figure, so one imag",
-   "secs": 12.5,
-   "story_id": "20261212-0331-openai-announces-gpt-6-3-astra-after-luk"
-  },
-  {
-   "at": "2026-12-12T03:31:51+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261212-0331-openai-announces-gpt-6-3-astra-after-luk"
-  },
   {
    "at": "2026-12-12T03:32:05+08:00",
    "agent": "designer",
@@ -525,6 +485,46 @@
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "secs": 15.1,
    "story_id": null
+  },
+  {
+   "at": "2026-12-12T22:41:03+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: LOT Polish Airlines external service provider hit by cyberattack, PGL says (2 outlet(s), AI: security 3/5)",
+   "secs": 21.8,
+   "story_id": "20261212-2240-lot-polish-airlines-external-service-pro"
+  },
+  {
+   "at": "2026-12-12T22:41:16+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is that LOT's external claims service provider was hit by a cyberattack c · One poster states the",
+   "secs": 7.4,
+   "story_id": "20261212-2240-lot-polish-airlines-external-service-pro"
+  },
+  {
+   "at": "2026-12-12T22:41:16+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261212-2240-lot-polish-airlines-external-service-pro"
+  },
+  {
+   "at": "2026-12-12T22:41:56+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 39.7,
+   "story_id": "20261212-2240-lot-polish-airlines-external-service-pro"
+  },
+  {
+   "at": "2026-12-12T22:42:00+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.3,
+   "story_id": "20261212-2240-lot-polish-airlines-external-service-pro"
   }
  ]
 }

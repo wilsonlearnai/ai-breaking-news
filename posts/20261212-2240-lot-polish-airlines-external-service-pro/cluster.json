@@ -1,0 +1,43 @@
+{
+ "key": "airlines-cyberattack-external-provider-service",
+ "score": 13.0,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 1.0,
+ "headline": "LOT Polish Airlines external service provider hit by cyberattack, PGL says",
+ "first_seen": "2026-12-12T13:42:21+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "LOT Polish Airlines external service provider hit by cyberattack, PGL says",
+   "url": "https://www.channelnewsasia.com/business/lot-polish-airlines-external-service-provider-hit-cyberattack-pgl-says-6712041",
+   "date": "2026-12-12T13:42:21+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--KWy6Yq88--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-12T134221Z_1_LYNXMPEMBB0AL_RTROPTP_3_HEALTH-CORONAVIRUS-EU-LOT.JPG?itok=4DnIUemv",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "LOT Polish Airlines external service provider hit by cyberattack, PGL says",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTzJWb1ZoTVYtZXJGVFpXUmxtc2RyeWN6Y1FGM1NEb0JxcndHcE1lZFYxSXRJNzRPX0JFalZobXBkM1BmNWhuUzRSQlJvb1lfc0J2ZDJwaTlxNHZwUDFyUVNZZnV5YnZESVFYTlNWQUN1SVgzS2IxVmRuQXJxdHBiZG9yYzdpa3dTTmR5MTFEb2QtX2hLWVBJNTBVUEVtUkpoTkt6X3JIMExHcXc4MEdMYlB6ZUFyNnMtYW5LQVRoS0gzX3JS?oc=5",
+   "date": "2026-12-12T14:33:00+00:00",
+   "summary": "LOT Polish Airlines external service provider hit by cyberattack, PGL says The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "New cyberattack on LOT Polish Airlines' external service provider reported an hour ago.",
+  "outlets": 2
+ }
+}
