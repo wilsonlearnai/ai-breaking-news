@@ -22,22 +22,22 @@ FEEDS = {
     "Lowyat.NET":      ("MY", 1, True,  "https://www.lowyat.net/feed/"),                      # tech site
     "SoyaCincau":      ("MY", 1, True,  "https://soyacincau.com/feed/"),                      # tech site
     "Malay Mail":      ("MY", 1, True,  "https://www.malaymail.com/feed/rss/tech-gadgets"),  # tech section
-    "NST":             ("MY", 1, False, GN + "site:nst.com.my+(AI+OR+chip+OR+%22data+centre%22)+when:1d"),
-    "BusinessToday":   ("MY", 1, False, GN + "site:businesstoday.com.my+(AI+OR+chip+OR+%22data+centre%22)+when:1d"),
-    "The Star":        ("MY", 1, False, GN + "site:thestar.com.my+(AI+OR+chip+OR+%22data+centre%22)+when:1d"),
-    "The Edge Malaysia": ("MY", 1, False, GN + "site:theedgemalaysia.com+(AI+OR+chip+OR+%22data+centre%22)+when:1d"),
+    "NST":             ("MY", 1, False, GN + "site:nst.com.my+(AI+OR+chip+OR+%22data+centre%22+OR+cyber+OR+hack+OR+breach+OR+tech)+when:1d"),
+    "BusinessToday":   ("MY", 1, False, GN + "site:businesstoday.com.my+(AI+OR+chip+OR+%22data+centre%22+OR+cyber+OR+hack+OR+breach+OR+tech)+when:1d"),
+    "The Star":        ("MY", 1, False, GN + "site:thestar.com.my+(AI+OR+chip+OR+%22data+centre%22+OR+cyber+OR+hack+OR+breach+OR+tech)+when:1d"),
+    "The Edge Malaysia": ("MY", 1, False, GN + "site:theedgemalaysia.com+(AI+OR+chip+OR+%22data+centre%22+OR+cyber+OR+hack+OR+breach+OR+tech)+when:1d"),
     # Global tech / AI sections
-    "Reuters":         ("GL", 2, False, GN + "site:reuters.com+(AI+OR+chip+OR+Nvidia+OR+OpenAI+OR+Anthropic)+when:1d"),
+    "Reuters":         ("GL", 2, False, GN + "site:reuters.com+(AI+OR+chip+OR+Nvidia+OR+OpenAI+OR+Anthropic+OR+cyber+OR+hack+OR+Apple+OR+Google+OR+Microsoft+OR+Meta+OR+Tesla+OR+Samsung)+when:1d"),
     "Bloomberg":       ("GL", 2, False, "https://feeds.bloomberg.com/technology/news.rss"),
     "NYT":             ("GL", 2, False, "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"),
     "BBC":             ("GL", 2, True,  "https://feeds.bbci.co.uk/news/technology/rss.xml"),
-    "The Guardian":    ("GL", 2, True,  "https://www.theguardian.com/technology/artificialintelligenceai/rss"),
+    "The Guardian":    ("GL", 2, True,  "https://www.theguardian.com/technology/rss"),
     "CNBC":            ("GL", 2, True,  "https://www.cnbc.com/id/19854910/device/rss/rss.html"),
-    "TechCrunch":      ("GL", 1, True,  "https://techcrunch.com/category/artificial-intelligence/feed/"),
-    "The Verge":       ("GL", 1, True,  "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"),
-    "Ars Technica":    ("GL", 1, True,  "https://feeds.arstechnica.com/arstechnica/technology-lab"),
+    "TechCrunch":      ("GL", 1, True,  "https://techcrunch.com/feed/"),
+    "The Verge":       ("GL", 1, True,  "https://www.theverge.com/rss/index.xml"),
+    "Ars Technica":    ("GL", 1, True,  "https://feeds.arstechnica.com/arstechnica/index"),
     "Engadget":        ("GL", 1, True,  "https://www.engadget.com/rss.xml"),
-    "Wired":           ("GL", 1, True,  "https://www.wired.com/feed/tag/ai/latest/rss"),
+    "Wired":           ("GL", 1, True,  "https://www.wired.com/feed/rss"),
     "VentureBeat":     ("GL", 1, True,  "https://feeds.feedburner.com/venturebeat/SZYF"),
     # Official newsrooms (authoritative for their own news; fast lane)
     "OpenAI":          ("GL", 2, True,  "https://openai.com/news/rss.xml"),
@@ -53,11 +53,21 @@ TRUSTED = {"OpenAI", "Anthropic", "Google AI blog", "Google DeepMind", "NVIDIA",
 FAST_MAX_AGE_H = 2      # fast lane only for fresh items
 NEWSY = r"launch|introduc|announc|releas|unveil|rolls? out|now available|GPT-?\d|gemini \d|llama \d|model|acqui|merger|invest|billion|partnership|deal|price|ban|lawsuit|sues|resign|appoint|ceo|export|outage|breach"
 ROUTINE = r"customer|case study|how .{0,40} uses|webinar|podcast|recap|tips|guide to|best practices|event|livestream|hackathon|community|spotlight|story of"
-TECH = {r"\bAI\b": 3, r"artificial intelligence": 3, r"\bchips?\b": 2, r"semiconductor": 2, r"data ?cent(er|re)s?": 2,
+TECH_OLD = {r"\bAI\b": 3, r"artificial intelligence": 3, r"\bchips?\b": 2, r"semiconductor": 2, r"data ?cent(er|re)s?": 2,
         r"\bGPU": 2, r"\bLLM": 2, r"chatbot": 2, r"\bmodel\b": 1, r"openai|chatgpt|anthropic|claude|gemini|deepmind|nvidia|copilot|grok|xai\b|mistral|deepseek|llama": 3}
+TECH = dict(TECH_OLD, **{  # 12 Dec: broader net (Wilson): big tech, cyber, outages, devices, robots, regulation
+    r"cyber ?(attack|security|crime)|ransomware|hack(ed|ers?)?\b|data breach|data leak": 3,
+    r"deepfake|spyware|malware": 2, r"outage|went down|shut ?down": 2,
+    r"\btech(nology)?\b": 1, r"layoffs?|job cuts|redundanc": 2,
+    r"apple|iphone|samsung|tesla|huawei|tsmc|intel\b|\bamd\b|qualcomm|broadcom|microsoft|google|\bmeta\b|amazon|\baws\b|starlink|spacex|tiktok|bytedance|\bx\.com|twitter": 2,
+    r"smartphone|robot|humanoid|self-driving|robotaxi|quantum|satellite|\b[56]g\b|cloud|software|app store|streaming": 2,
+    r"privacy|surveillance|antitrust|regulator|\bbans?\b|banned|fined?\b|sanction": 1,
+})
 BIG = {r"openai|chatgpt": 3, r"anthropic|claude": 3, r"nvidia": 3, r"google|gemini|deepmind": 2, r"microsoft": 2,
        r"\bmeta\b": 2, r"apple": 2, r"musk|xai\b|grok": 2, r"deepseek": 2, r"altman|amodei|huang|pichai|nadella|zuckerberg": 2,
        r"billion|\$\d|IPO|acqui|lawsuit|sues|ban|banned|export control|launch|releases?|unveil|outage|hack|breach|resign|fired|ceo": 1,
+       r"tesla|samsung|tsmc|huawei|intel\\b|qualcomm|broadcom|amazon|\\baws\\b|spacex|starlink|tiktok": 2,
+       r"cyber ?attack|ransomware|data breach|outage|layoffs?|job cuts|antitrust|fined?\\b": 2,
        r"malaysia|johor|anwar|putrajaya|MITI|MIDA|MDEC": 3}
 CASE = {r"\bAI\b", r"\bLLM", r"\bGPU", r"IPO", r"MITI|MIDA|MDEC"}
 STOP = set("the a an of to in on for and with by at from is are as its it be new says said will has have over after into than "

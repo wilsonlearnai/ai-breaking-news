@@ -1,0 +1,46 @@
+name: lookback
+# What would the broader rules have flagged over the last ~2 days? Start: push dryrun-requests/lookback-<n>.json ({"hours":48,"top":30}) or run by hand.
+on:
+  push:
+    branches: [main]
+    paths: ["dryrun-requests/lookback-*.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  lookback:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip, cache-dependency-path: requirements.txt }
+      - run: pip install -q -r requirements.txt
+      - run: npm install -g @anthropic-ai/claude-code@latest
+        continue-on-error: true
+      - name: Run lookback
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          F=$(git diff --name-only HEAD~1 HEAD -- 'dryrun-requests/lookback-*.json' | tail -1)
+          H=48; T=30
+          if [ -n "$F" ]; then H=$(python -c "import json;print(json.load(open('$F')).get('hours',48))"); T=$(python -c "import json;print(json.load(open('$F')).get('top',30))"); fi
+          NAME=$(basename "${F:-lookback-manual.json}" .json)
+          echo "NAME=$NAME" >> "$GITHUB_ENV"
+          python breaking/lookback.py "docs/previews/_lookback/$NAME" "$H" "$T"
+      - name: Save and send to Telegram
+        if: always()
+        env:
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+        run: |
+          D="docs/previews/_lookback/$NAME"
+          [ -f "$D/lookback.md" ] || exit 0
+          python breaking/tg.py "🧪 LOOKBACK (nothing posted)
+          $(head -c 3300 $D/lookback.md)" || true
+          git config user.name "breaking-news-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/previews/_lookback
+          git commit -qm "lookback: $NAME" && git pull -q --rebase && git push -q
