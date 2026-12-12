@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single striking fact is Ryanair saying about 500,000 passengers were affected by the Apexx breach.",
+ "slide_plan_reason": "One poster: Ryanair says about 500,000 passengers' data was hit via third-party Apexx.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Ryanair 确认\n50万乘客资料\n因 Apexx 外泄",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "BBC / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Ryanair aircraft",
+   "bg_query": "Ryanair headquarters Dublin",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月12日 —— Ryanair 表示，第三方支付服务 Apexx 发生数据外泄，约 50万名乘客的个人资料受影响。",
+  "Ryanair 称外泄资料包括姓名、联络方式和订单参考号码，没有支付资料，Ryanair 的 IT 系统也未受影响。",
+  "Ryanair 已暂停支付处理，等待问题完全解决。",
+  "Jet2 表示约 75,000 名客户的「有限个人资料」受影响，其中 23 名客户的支付资料被访问，公司已联络所有人。Virgin Atlantic 称约 100 名客户受影响。",
+  "Apexx 向 BBC 确认发生「security incident」，并称事件「很快被控制」。",
+  "来源：BBC / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#数据外泄"
+ ],
+ "facts": [
+  {
+   "claim": "Ryanair said about 500,000 passengers affected by Apexx breach, no payment info",
+   "verbatim": "Ryanair said on Friday a data breach at third-party payment service Apexx had affected the personal information of about 500,000 passengers, but no payment information had been accessed.",
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Virgin Atlantic about 100 customers",
+   "verbatim": "Virgin Atlantic had about 100 customers affected.",
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Jet2 75,000 customers, 23 payment details accessed",
+   "verbatim": "Jet2 said 75,000 customers had their \"limited personal data\" impacted, while 23 customers - who have all been contacted - had payment details accessed.",
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Apexx confirmed incident quickly contained",
+   "verbatim": "Apexx confirmed to the BBC it had identified a \"security incident\" that had affected Ryanair and Jet2 customers, but said it was \"quickly contained\".",
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Ryanair halted payments; data types; IT systems unaffected",
+   "verbatim": "it had put a halt to the processing of payments \"pending a full resolution\".",
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Compromised data types",
+   "verbatim": "The compromised data includes names, contact details, and booking reference numbers but no payment details and had not affected Ryanair's IT systems, the airline said.",
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+  }
+ ]
+}

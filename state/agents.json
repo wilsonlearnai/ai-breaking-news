@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-12T17:15:57+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48956649931",
+ "generated_myt": "2026-12-12T19:17:22+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48967570358",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-12T17:15:57+08:00",
-   "secs": 15.3,
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-12T19:16:28+08:00",
+   "secs": 33.6,
+   "action": "Picked: Jet2 Joins Ryanair Flagging Third-Party Breach of Passenger Data (2 outlet(s), AI: security 4/5)",
+   "story_id": "20261212-1915-jet2-joins-ryanair-flagging-third-party"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-12T14:51:27+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261212-1450-ryanair-reports-data-breach-affecting-50"
+   "last_myt": "2026-12-12T19:16:43+08:00",
+   "secs": 9.4,
+   "action": "Wrote 1 poster + caption (numbers · The single striking fact is Ryanair saying about 500,000 passengers were affected by the Apexx breac · One poster: Ryanair s",
+   "story_id": "20261212-1915-jet2-joins-ryanair-flagging-third-party"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-12T14:51:05+08:00",
+   "last_myt": "2026-12-12T19:16:43+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261212-1450-ryanair-reports-data-breach-affecting-50"
+   "story_id": "20261212-1915-jet2-joins-ryanair-flagging-third-party"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-12T14:51:14+08:00",
-   "secs": 9.1,
+   "last_myt": "2026-12-12T19:17:17+08:00",
+   "secs": 32.1,
    "action": "Rendered 1 slides",
-   "story_id": "20261212-1450-ryanair-reports-data-breach-affecting-50"
+   "story_id": "20261212-1915-jet2-joins-ryanair-flagging-third-party"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-12T14:51:34+08:00",
-   "secs": 4.7,
-   "action": "Fixed after 1 rewrite (1 small notes)",
-   "story_id": "20261212-1450-ryanair-reports-data-breach-affecting-50"
+   "last_myt": "2026-12-12T19:17:22+08:00",
+   "secs": 4.9,
+   "action": "Looks good",
+   "story_id": "20261212-1915-jet2-joins-ryanair-flagging-third-party"
   },
   "publisher": {
    "status": "ok",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-11T22:02:36+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261211-2201-supermarkets-banks-government-department"
-  },
-  {
-   "at": "2026-12-11T22:02:43+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Fixed after 1 rewrite",
-   "secs": 5.5,
-   "story_id": "20261211-2201-supermarkets-banks-government-department"
-  },
-  {
-   "at": "2026-12-11T22:02:49+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; IG auto-post off",
-   "secs": null,
-   "story_id": "20261211-2201-supermarkets-banks-government-department"
-  },
-  {
-   "at": "2026-12-11T22:05:52+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last carousel under 45 min ago",
-   "secs": 0.0,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-11T22:46:17+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "26/26 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 16.0,
-   "story_id": null
-  },
   {
    "at": "2026-12-12T00:11:43+08:00",
    "agent": "scout",
@@ -525,6 +485,46 @@
    "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
    "secs": 15.3,
    "story_id": null
+  },
+  {
+   "at": "2026-12-12T19:16:28+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Jet2 Joins Ryanair Flagging Third-Party Breach of Passenger Data (2 outlet(s), AI: security 4/5)",
+   "secs": 33.6,
+   "story_id": "20261212-1915-jet2-joins-ryanair-flagging-third-party"
+  },
+  {
+   "at": "2026-12-12T19:16:43+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single striking fact is Ryanair saying about 500,000 passengers were affected by the Apexx breac · One poster: Ryanair s",
+   "secs": 9.4,
+   "story_id": "20261212-1915-jet2-joins-ryanair-flagging-third-party"
+  },
+  {
+   "at": "2026-12-12T19:16:43+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261212-1915-jet2-joins-ryanair-flagging-third-party"
+  },
+  {
+   "at": "2026-12-12T19:17:17+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 32.1,
+   "story_id": "20261212-1915-jet2-joins-ryanair-flagging-third-party"
+  },
+  {
+   "at": "2026-12-12T19:17:22+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 4.9,
+   "story_id": "20261212-1915-jet2-joins-ryanair-flagging-third-party"
   }
  ]
 }

@@ -1,0 +1,43 @@
+{
+ "key": "breach-flagging-party-passenger-ryanair",
+ "score": 22.3,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.7,
+ "headline": "Jet2 Joins Ryanair Flagging Third-Party Breach of Passenger Data",
+ "first_seen": "2026-12-12T10:32:11+00:00",
+ "sources": [
+  {
+   "outlet": "Bloomberg",
+   "title": "Jet2 Joins Ryanair Flagging Third-Party Breach of Passenger Data",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-12/jet2-joins-ryanair-flagging-third-party-breach-of-passenger-data",
+   "date": "2026-12-12T10:32:11+00:00",
+   "summary": "Jet2 Plc said a data breach at a third-party payment service provider affected about 75,000 of its customers, a day after Ryanair Holdings Plc confirmed a similar incident involving the same platform.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.57
+  },
+  {
+   "outlet": "BBC",
+   "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T11:14:55+00:00",
+   "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
+   "readable": true,
+   "rel": 0.57
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Third-party payment provider breach hits Jet2 (75,000) and Ryanair (500,000) passengers' personal data.",
+  "outlets": 2
+ }
+}

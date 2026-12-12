@@ -152,5 +152,19 @@
   "audience_fit": 4,
   "reason": "Ryanair data breach hits 500,000 passengers; Gumtree also reports cyber incident, privacy concern.",
   "outlets": 1
+ },
+ "breach-flagging-party-passenger-ryanair": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Third-party payment provider breach hits Jet2 (75,000) and Ryanair (500,000) passengers' personal data.",
+  "outlets": 2
+ },
+ "humans-machines-mathematics-problems-reserved": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Feature-style piece on AI in mathematics, no concrete new event.",
+  "outlets": 2
  }
 }

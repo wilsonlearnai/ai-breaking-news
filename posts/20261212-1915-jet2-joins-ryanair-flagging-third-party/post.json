@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Ryanair 确认\n50万乘客资料\n因 Apexx 外泄",
+   "layout": "poster",
+   "source": "BBC",
+   "cutout_kind": "object",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261212-1915-jet2-joins-ryanair-flagging-third-party/web_1b927938.jpg",
+   "credit": "图片：ABC News",
+   "_src": "https://abcnews.com/US/passenger-window-ryanair-flight-dislodges-partially-sucking-passenger/story?id=134652591",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}
