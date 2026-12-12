@@ -261,13 +261,13 @@ def poster(s, i, n, meta):
         bz, bx, by = s.get("bg_crop", [100, 50, 50])
         ppath = (BASE / p) if (BASE / p).exists() else pathlib.Path(p)
         pz, px, py = s.get("crop", [100, 50, 30])
-        mask = "radial-gradient(ellipse 50% 58% at 50% 46%,#000 46%,rgba(0,0,0,0) 100%)"
+        mask = "linear-gradient(to bottom,rgba(0,0,0,0) 0,#000 24%),linear-gradient(to right,rgba(0,0,0,0) 0,#000 22%,#000 78%,rgba(0,0,0,0) 100%)"; mcomp = "source-in"
         pic = (f'<div style="position:absolute;left:0;right:0;top:0;height:{H}px;overflow:hidden;background:#000">'
                f'<div style="position:absolute;inset:0;background:url(\'{bpath.resolve().as_uri()}\') {bx}% {by}%/cover;'
                f'transform:scale({bz/100});transform-origin:{bx}% {by}%;filter:saturate(.85) brightness(.78) contrast(1.05)"></div></div>'
-               f'<div style="position:absolute;left:170px;right:170px;top:60px;height:{H-80}px;'
+               f'<div style="position:absolute;left:90px;right:90px;top:170px;height:{H-170}px;'
                f'background:url(\'{ppath.resolve().as_uri()}\') {px}% {py}%/cover;transform:scale({pz/100});transform-origin:{px}% {py}%;'
-               f'-webkit-mask-image:{mask};mask-image:{mask}"></div>')
+               f'-webkit-mask-image:{mask};mask-image:{mask};-webkit-mask-composite:source-in;mask-composite:intersect"></div>')
         glow = ('<div style="position:absolute;left:0;right:0;top:0;height:%dpx;mix-blend-mode:multiply;'
                 'background:linear-gradient(to bottom,#f08a2e 0%%,rgba(240,138,46,.5) 38%%,rgba(240,138,46,0) 78%%)"></div>' % H)
     elif p:
