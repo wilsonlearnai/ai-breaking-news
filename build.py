@@ -291,7 +291,7 @@ html,body{{background:#000}}
 .ph2 .h{{font-weight:900;font-size:100px;line-height:1.08;letter-spacing:.5px;color:#fff;margin:0;width:100%}}
 .ph2 .h .l{{display:block;white-space:nowrap}} .ph2 .h .g{{color:#fff}}
 .psub{{font-size:32px;font-weight:600;color:#cfd6e4;margin-top:16px;line-height:1.3}}
-.dt{{position:absolute;left:40px;top:{H-62}px;background:#c8222a;color:#fff;font-style:italic;font-weight:800;font-size:27px;padding:6px 18px;letter-spacing:.5px}}
+.dt{{position:absolute;left:40px;top:{H-62}px;background:#0115d6;color:#fff;font-style:italic;font-weight:800;font-size:27px;padding:6px 18px;letter-spacing:.5px}}
 .bn{{position:absolute;right:34px;top:38px;width:310px;filter:drop-shadow(0 3px 14px rgba(0,0,0,.5))}}
 .lg{{position:absolute;right:42px;top:44px;text-align:center;color:#111;background:#ffc93c;padding:8px 16px 6px;border-radius:6px;box-shadow:0 2px 14px rgba(0,0,0,.45)}}
 .lg b{{display:block;font-size:40px;font-weight:900;line-height:1.05;letter-spacing:1px}} .lg i{{display:block;font-style:normal;font-size:19px;font-weight:700;letter-spacing:2px;border-top:2px solid #111;margin-top:4px;padding-top:3px}}
