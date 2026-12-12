@@ -1,0 +1,29 @@
+[
+ {
+  "headline": "Jensen Huang expresses regret in testimony before House intelligence committee",
+  "outlets": [
+   "The Guardian",
+   "CNBC",
+   "Wired",
+   "BBC"
+  ],
+  "dir": "jensen-huang-expresses-regret-in-testimo",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One standalone fact: Huang's own statement on chip diversion to China.",
+  "slide_plan_reason": "One image is enough: a single on-record statement by Huang, attributed to him, with nothing to unpack.",
+  "purposes": [
+   "announcement"
+  ]
+ }
+]

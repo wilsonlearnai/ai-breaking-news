@@ -1,0 +1,64 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One standalone fact: Huang's own statement on chip diversion to China.",
+ "slide_plan_reason": "One image is enough: a single on-record statement by Huang, attributed to him, with nothing to unpack.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Huang 称\nNvidia chip\n已转运中国",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Jensen_Huang",
+   "source": "The Guardian",
+   "hero": "转运中国",
+   "sub": ""
+  }
+ ],
+ "caption_lines": [
+  "Nvidia CEO Jensen Huang 在 House 情报委员会闭门听证会上称，Nvidia chip「已被转运到中国」。",
+  "据 The Guardian，他没有提供转运的进一步证据。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Nvidia",
+  "#JensenHuang",
+  "#chip",
+  "#China",
+  "#USCongress"
+ ],
+ "facts": [
+  {
+   "claim": "Huang confirmed Nvidia chips have been diverted to China",
+   "verbatim": "Huang also confirmed reports show “regrettably” that Nvidia chips “have been diverted to China”.",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  },
+  {
+   "claim": "Huang is Nvidia CEO and spoke before the committee",
+   "verbatim": "the Nvidia CEO said in his prepared statement before the committee",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  },
+  {
+   "claim": "Closed-door House intelligence committee session",
+   "verbatim": "Huang took questions before a closed-door session of the intelligence committee in the US House of Representatives",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  },
+  {
+   "claim": "No further proof provided",
+   "verbatim": "He did not provide further proof of the diversion.",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  }
+ ]
+}
