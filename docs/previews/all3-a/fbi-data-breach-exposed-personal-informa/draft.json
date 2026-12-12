@@ -1,0 +1,84 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One striking number: at least 100,000 people's data stolen, per Rep. Raskin.",
+ "slide_plan_reason": "The poster states only the lawmaker's claim of 100,000 people affected in the FBI hack, with a real FBI building photo instead of a face.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Raskin 称 FBI\n至少 100,000 人\n个人资料被盗",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "TechCrunch",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "FBI headquarters J. Edgar Hoover Building",
+   "bg_query": "United States Capitol"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿，12月10日 —— 美国国会议员 Jamie Raskin 称，9月针对 FBI 的网络攻击令黑客窃取至少 100,000 人的个人资料。",
+  "Raskin 是众议院司法委员会最资深的民主党议员。他说，被盗数据包括白宫职员、联邦法官、国会职员和 FBI 探员的安全许可文件。",
+  "据报道，ShinyHunters 黑客及勒索组织利用网站一个未修补的漏洞，从 FBI 的招聘门户窃取了这些人事记录。数据据称包括姓名、地址、职称和 Social Security 号码。",
+  "Raskin 还指控 FBI 局长 Kash Patel 掩盖 11月的第二次入侵，指控未证实。FBI 发言人表示，FBI 已在法定期限前通知国会。",
+  "来源：TechCrunch"
+ ],
+ "hashtags": [
+  "#AI快讯"
+ ],
+ "facts": [
+  {
+   "claim": "At least 100,000 people's personal information stolen, per Raskin",
+   "verbatim": "allowed hackers to steal the personal information of at least 100,000 people",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+  },
+  {
+   "claim": "Raskin is the most senior Democrat on House Judiciary Committee",
+   "verbatim": "the most senior Democrat on the House Judiciary Committee, which is investigating the hack",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+  },
+  {
+   "claim": "Stolen data types",
+   "verbatim": "the stolen data included security clearance files of White House staff, federal judges, congressional staff, and FBI agents",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+  },
+  {
+   "claim": "ShinyHunters exploited unpatched vulnerability",
+   "verbatim": "The ShinyHunters hacking and extortion group stole the 100,000 personnel records from the FBI portal by exploiting an unpatched vulnerability in the website.",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+  },
+  {
+   "claim": "Data included names, addresses, job titles, SSNs",
+   "verbatim": "The data is said to have included people’s names, addresses, job titles, and Social Security numbers.",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+  },
+  {
+   "claim": "Raskin accuses Patel of cover-up of second breach",
+   "verbatim": "accused the FBI’s director of a “cover-up” of a second data breach",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+  },
+  {
+   "claim": "FBI says it notified Congress before deadline",
+   "verbatim": "the bureau said it notified Congress ahead of the legally mandated deadline",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+  },
+  {
+   "claim": "September cyberattack",
+   "verbatim": "a September cyberattack on the Federal Bureau of Investigation",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+  }
+ ]
+}

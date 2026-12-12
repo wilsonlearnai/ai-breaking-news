@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and has a clear who and fact, so there are no text or hook problems. The main picture is the one problem: a screenshot collage with English UI text and a ghosted card, over a blurry generic building. It needs replacing with a single clean image.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The main picture is a screenshot-style collage of ChatGPT app marketing cards. It has small English UI text ('Instant answers', 'Tailored advice', chat text) and one card is dark with its text faded and ghosted. It reads as a screenshot of text, not a strong news photo. The blurred, low-quality background building also looks unrelated and generic.",
+   "fix": "Replace it with one clean, sharp image, such as a clear OpenAI/ChatGPT product visual or a real photo tied to the audio/video feature. Drop the multi-card screenshot with English text and the blurry building."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

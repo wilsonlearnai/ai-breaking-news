@@ -1,0 +1,26 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Changi 机场\n1.7M 乘客数据\n遭黑客盗取",
+   "layout": "poster",
+   "source": "BBC",
+   "photo": "/tmp/dry/data-of-1-7-million-passengers-stolen-in/web_383b32b6.jpg",
+   "credit": "图片：CNN",
+   "_src": "https://www.cnn.com/travel/gallery/stunning-new-jewel-changi-singapore",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/data-of-1-7-million-passengers-stolen-in/web_5d258dbd.jpg",
+   "bg_credit": "背景：YouTube",
+   "_bg_src": "https://www.youtube.com/watch?v=8FFjmaS1DjQ",
+   "cutout": "/tmp/dry/data-of-1-7-million-passengers-stolen-in/cut_main.png"
+  }
+ ]
+}

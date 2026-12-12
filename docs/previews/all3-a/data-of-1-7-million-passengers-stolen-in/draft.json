@@ -1,0 +1,86 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The 1.7M passengers' data stolen is the single striking number, confirmed by Changi officials.",
+ "slide_plan_reason": "One poster states who was hacked and how many passengers were affected.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Changi 机场\n1.7M 乘客数据\n遭黑客盗取",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "BBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Jewel Changi Airport exterior",
+   "bg_query": "Changi Airport Terminal 3 departure hall"
+  }
+ ],
+ "caption_lines": [
+  "新加坡，12月12日 —— 樟宜机场（Changi Airport）确认支持系统遭黑客入侵，约 1.7M 名乘客的个人数据被盗。",
+  "被盗数据与机票预订有关，包括护照资料。机场表示，黑客入侵于 12月6日首次被发现，涉及其中一个云端计算环境的未经授权访问。",
+  "机场说，没有信用卡或银行资料外泄，关键机场系统未受影响，航班运作照常。",
+  "「passengers are advised to remain vigilant against potential identity fraud and phishing attempts」机场在声明中说。",
+  "机场发言人被问及为何四天后才公布时说，须先进行内部评估并通知有关当局。调查仍在进行，机场未能说明这 1.7M 名乘客是何时经过 Changi。",
+  "来源：BBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "About 1.7 million passengers' data stolen in hack on Changi support systems",
+   "verbatim": "The personal data of about 1.7 million passengers who passed through Singapore's Changi Airport has been stolen in a hack on the airport's support systems, according to officials.",
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Hack first detected 6 December, unauthorised access to cloud environment",
+   "verbatim": "the hack, which was first detected on 6 December, saw \"unauthorised access to one of its cloud-based computing environments\" which hosts support systems.",
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Data related to flight bookings including passport information",
+   "verbatim": "The data was related to flight bookings, and includes passport information.",
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "No credit card or banking details leaked, critical systems unaffected",
+   "verbatim": "No credit card or banking details were leaked in the hack, and no critical airport systems were affected, they said.",
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Flight operations continued as normal",
+   "verbatim": "They added there had been no impact on flight safety and passenger travel, with flight operations continuing as normal.",
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Airport advice quote",
+   "verbatim": "passengers are advised to remain vigilant against potential identity fraud and phishing attempts",
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Spokesperson on four-day delay",
+   "verbatim": "an airport spokesperson said they first needed to do an internal assessment and notify authorities.",
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Spokesperson unable to say when passengers passed through; investigations ongoing",
+   "verbatim": "The spokesperson was unable to say when the 1.7 million passengers in question had passed through Changi",
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+  }
+ ]
+}

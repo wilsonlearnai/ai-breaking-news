@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and the hook is fine. The picture is the problem: the background has cropped, ghosted text ('hangi Airport Terminal 3') across it, and the cutout composite looks messy. Both need fixing before posting.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The background photo has a large cropped, ghosted text overlay reading 'hangi Airport Terminal 3 / De...ll'. It is the search query rendered as text and is cut off on the left. It looks like a screenshot or caption over the image.",
+   "fix": "Replace the background with a clean airport photo that has no overlaid text or caption, or remove the text overlay."
+  },
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The Jewel dome and the control tower cutout are pasted over a dark, muddy background. The tower is a small, odd cutout and the dome is half-hidden at the bottom. The composite looks messy and unfinished.",
+   "fix": "Use one clear, well-lit Changi photo as the main picture, and drop or cleanly place the cutout."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
