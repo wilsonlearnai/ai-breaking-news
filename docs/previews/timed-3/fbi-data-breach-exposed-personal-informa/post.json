@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Raskin 称 FBI\n至少 100,000 人\n资料遭黑客窃取",
+   "hero": "100,000",
+   "layout": "poster",
+   "source": "TechCrunch",
+   "photo": "/tmp/dry/fbi-data-breach-exposed-personal-informa/face_JamieRaskin.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Jamie_Raskin_Official_Portrait_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "crop": [
+    100,
+    50,
+    15
+   ]
+  }
+ ]
+}

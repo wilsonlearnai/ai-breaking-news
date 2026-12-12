@@ -1,0 +1,64 @@
+[
+ {
+  "headline": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+  "outlets": [
+   "BBC"
+  ],
+  "dir": "data-of-1-7-million-passengers-stolen-in",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 1,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One number-led fact: 1.7M passengers' data stolen.",
+  "slide_plan_reason": "The story's key fact is one number (1.7M passengers' data stolen), so one image is enough.",
+  "stage_secs": {
+   "write": 9.3,
+   "verify": 0.0,
+   "assemble": 3.7,
+   "review": 5.0
+  },
+  "detect_secs": 8.8,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+  "outlets": [
+   "TechCrunch"
+  ],
+  "dir": "fbi-data-breach-exposed-personal-informa",
+  "result": "held",
+  "checker": "HOLD:\n- fewer than 2 outlets clearly match the story",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 1,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One headline number (100,000 people) carries the whole story.",
+  "slide_plan_reason": "One fact with one number, a lawmaker's statement on the September FBI hack, so a single image is enough.",
+  "stage_secs": {
+   "write": 13.1,
+   "verify": 0.0,
+   "assemble": 1.9,
+   "review": 4.8
+  },
+  "detect_secs": 8.8,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]
