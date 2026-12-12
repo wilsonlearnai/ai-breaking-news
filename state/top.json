@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-12T17:10+08:00",
+ "generated_myt": "2026-12-12T17:15+08:00",
  "top": [
   {
    "key": "6.3-astra-gpt-introducing",
@@ -9,32 +9,32 @@
    "outlets": 7
   },
   {
-   "key": "british-cybersecurity-exposed-passport-researcher",
-   "headline": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
-   "score": 23,
-   "bar": 12,
-   "outlets": 3
-  },
-  {
    "key": "cyberattacks-declares-emergency-maryland-states",
    "headline": "Maryland Declares Emergency After Cyberattacks Hit States",
-   "score": 22,
+   "score": 38,
    "bar": 12,
-   "outlets": 3
+   "outlets": 6
   },
   {
    "key": "airlines-breach-european-including-ryanair",
    "headline": "Data breach hits European airlines including Ryanair and Wizz Air",
-   "score": 22,
+   "score": 34,
+   "bar": 12,
+   "outlets": 5
+  },
+  {
+   "key": "consumer-expands-hardware-mainland-subsidiary",
+   "headline": "OpenAI sets up first mainland China subsidiary as it expands into consumer hardware",
+   "score": 26,
    "bar": 12,
    "outlets": 3
   },
   {
-   "key": "erases-gains-jensen-nvidia-return",
-   "headline": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
-   "score": 18,
+   "key": "affected-cybersecurity-deloitte-employee-incident",
+   "headline": "Deloitte says US employee payroll data affected by cybersecurity incident",
+   "score": 25,
    "bar": 12,
-   "outlets": 2
+   "outlets": 4
   }
  ]
 }
