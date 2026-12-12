@@ -190,10 +190,8 @@ def poster_images(s, pool, out, src_txt):
                 cut = cutout.cut(Image.open(alt["path"]), out / "cut_main.png")
                 if cut: front = dict(alt, face=True, who={who})
     kind = s.get("front_kind") or "object"
-    if not front and q and kind == "place":  # places: one strong real photo full-bleed, no cut-out, no second image
-        return web_photo(q, out), None, None
     if not front and q:
-        big = kind != "person"
+        big = None if kind == "place" else (kind != "person")  # object: one big blob; place: any; person: usual rules
         front = web_photo(q, out, reject=lambda im: not cutout.usable(im, big))  # one big whole subject, so it can be cut out
         if front: cut = cutout.cut(Image.open(front["path"]), out / "cut_main.png", big)
         if not front:  # nothing cuts out cleanly: a plain full-bleed photo of the subject (no overlay)
@@ -254,7 +252,7 @@ def main():
             fph, bph, cut = poster_images(s, pool, out, src_txt)
             if not fph:
                 print("POSTER_NO_PHOTO: no real photo found for this poster; held", file=sys.stderr); sys.exit(3)
-            sl.update(photo=fph["path"], credit=fph["credit"], _src=fph["_src"], crop=[100, 50, 15] if fph.get("face") else [100, 50, 50])
+            sl.update(cutout_kind=s.get("front_kind") or "object", photo=fph["path"], credit=fph["credit"], _src=fph["_src"], crop=[100, 50, 15] if fph.get("face") else [100, 50, 50])
             if bph and cut:  # overlay: related image under the whole, un-faded cut-out subject
                 sl.update(bg=bph["path"], bg_credit=bph["credit"].replace("图片：", "背景：", 1), _bg_src=bph["_src"], cutout=cut)
             slides.append(sl); continue

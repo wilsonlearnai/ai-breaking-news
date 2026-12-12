@@ -249,6 +249,10 @@ def poster_caps(t):
     """Latin words to caps for the poster headline, but never a token touching a digit (2.9Wh, US$2.5B, 8K stay as written)."""
     return re.sub(r"(?<![\d.$A-Za-z])[A-Za-z]+(?![\d.A-Za-z])", lambda m: m.group(0).upper(), t)
 
+# objects/places sit fully ABOVE the black band: bottom edge CUT_BOTTOM px above the band, top edge >= CUT_TOP px from the photo top
+# (the image box is capped to H-CUT_BOTTOM-CUT_TOP tall, so its bounding box can never reach the band; only a person's lower body fades into it)
+CUT_BOTTOM, CUT_TOP = 120, 130
+
 def poster(s, i, n, meta):
     """Single announcement poster (one slide), news-wire style: face-first full-bleed photo with a warm orange glow,
     fading into a solid black band with a big bold white caps headline, red date tag, small own logo, small credits.
@@ -262,8 +266,10 @@ def poster(s, i, n, meta):
         pic = (f'<div style="position:absolute;left:0;right:0;top:0;height:{H}px;overflow:hidden;background:#000">'
                f'<div style="position:absolute;inset:0;background:url(\'{pathlib.Path(bgp).resolve().as_uri()}\') {bx}% {by}%/cover;'
                f'transform:scale({bz/100});transform-origin:{bx}% {by}%;filter:saturate(.6) brightness(.5) contrast(1.0) blur(2px)"></div>'
-               f'<img src="{pathlib.Path(cut).resolve().as_uri()}" style="position:absolute;left:50%;bottom:-10px;transform:translateX(-50%);'
-               f'max-width:1020px;max-height:{H-70}px;filter:drop-shadow(0 12px 44px rgba(0,0,0,.65));-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 72%,rgba(0,0,0,0) 99%);mask-image:linear-gradient(to bottom,#000 0,#000 72%,rgba(0,0,0,0) 99%)"></div>')
+               + (f'<img src="{pathlib.Path(cut).resolve().as_uri()}" style="position:absolute;left:50%;bottom:{CUT_BOTTOM}px;transform:translateX(-50%);'
+                  f'max-width:960px;max-height:{H-CUT_BOTTOM-CUT_TOP}px;filter:drop-shadow(0 12px 44px rgba(0,0,0,.65))"></div>' if s.get("cutout_kind") in ("object", "place") else
+                  f'<img src="{pathlib.Path(cut).resolve().as_uri()}" style="position:absolute;left:50%;bottom:-10px;transform:translateX(-50%);'
+                  f'max-width:1020px;max-height:{H-70}px;filter:drop-shadow(0 12px 44px rgba(0,0,0,.65));-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 72%,rgba(0,0,0,0) 99%);mask-image:linear-gradient(to bottom,#000 0,#000 72%,rgba(0,0,0,0) 99%)"></div>'))
         glow = ('<div style="position:absolute;left:0;right:0;top:0;height:%dpx;mix-blend-mode:multiply;'
                 'background:linear-gradient(to bottom,#f08a2e 0%%,rgba(240,138,46,.35) 38%%,rgba(240,138,46,0) 78%%)"></div>' % H)
     elif p and bgp and (BASE / bgp).exists() or p and bgp and pathlib.Path(bgp).exists():
@@ -290,7 +296,8 @@ def poster(s, i, n, meta):
                'background:radial-gradient(900px 760px at 50% 0%,#d27a22 0%,#6a3511 48%,#150a03 100%)"></div>'
                f'<div class="herowrap">{hero}</div>')
         glow = ""
-    fade = f'<div style="position:absolute;left:0;right:0;top:{H-330}px;height:340px;background:linear-gradient(to bottom,rgba(0,0,0,0),#000 92%)"></div>'
+    fh = 110 if s.get("cutout_kind") in ("object", "place") and cut else 330  # shallow fade under an object/place so it stays clear
+    fade = f'<div style="position:absolute;left:0;right:0;top:{H-fh}px;height:{fh+10}px;background:linear-gradient(to bottom,rgba(0,0,0,0),#000 92%)"></div>'
     head = poster_caps(s["headline"])
     sub = f'<div class="psub">{esc(tidy(s["sub"]))}</div>' if s.get("sub") else ""
     cred = " ".join(x for x in (f'来源：{esc(s["source"])}' if s.get("source") else "", esc(s["credit"]) if p and s.get("credit") else "", esc(s["bg_credit"]) if bgp and s.get("bg_credit") else "") if x)

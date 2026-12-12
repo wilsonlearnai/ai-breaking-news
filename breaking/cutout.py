@@ -37,6 +37,7 @@ def _touch(a):
 
 def _single_big(a, big):
     """One dominant, centred subject: the largest blob holds >=85% of the mask (no scattered clip-art); for objects it must also be large."""
+    if big is None: return True  # places: a complex of parts is fine
     import cv2
     b = (a > 128).astype(np.uint8)
     n, lab, st, cen = cv2.connectedComponentsWithStats(b, connectivity=8)
