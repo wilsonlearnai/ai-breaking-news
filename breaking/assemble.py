@@ -172,32 +172,36 @@ def entity_of(s):
 
 def poster_images(s, pool, out, src_txt):
     """Front = the prominent person's real photo (when the Writer named one), else the specific subject found by search (never a generic symbol).
-    Back = a different real image of the place/product/brand at the centre of the issue, shown faintly. Returns (front, back); front None -> hold."""
-    front = None
-    if s.get("face"):
-        import cutout
-        front = face_photo(s["face"], out, src_txt)
-        if front and cutout.top_clipped(Image.open(front["path"])):  # hair/head sliced by the photo's top edge: look for a portrait with room around the head
-            print("face photo clipped at the top; searching another portrait of", s["face"], file=sys.stderr)
-            alt = web_photo(s["face"].replace("_", " ") + " portrait", out, who_ok=True, reject=cutout.top_clipped)
-            if alt: front = dict(alt, face=True)
-        if front: front = dict(front, who={s["face"].split("_")[-1]})
+    Back = a different real image of the place/product/brand at the centre of the issue, under the cut-out subject.
+    The front must cut out cleanly (subject whole at the top and sides): otherwise another photo is searched; none -> plain photo, no overlay.
+    Returns (front, back, cut_path); front None -> hold."""
+    import cutout, imgsearch
+    front = cut = None
     q = (s.get("front_query") or entity_of(s) or "").strip()
+    if s.get("face"):
+        who = s["face"].split("_")[-1]
+        ph = face_photo(s["face"], out, src_txt)
+        if ph:
+            ph = dict(ph, who={who}); front = ph
+            cut = cutout.cut(Image.open(ph["path"]), out / "cut_main.png")
+        if not cut:  # Wikipedia photo clipped: another real portrait of the same person that cuts out cleanly
+            alt = web_photo(s["face"].replace("_", " ") + " portrait", out, who_ok=True, reject=lambda im: not cutout.usable(im))
+            if alt:
+                cut = cutout.cut(Image.open(alt["path"]), out / "cut_main.png")
+                if cut: front = dict(alt, face=True, who={who})
     if not front and q:
-        front = web_photo(q, out)
-        if not front:  # an article photo only if its own caption/alt/url names the subject
-            import imgsearch
-            toks = imgsearch.tokens(q)
-            front = next((p for p in pool if not p.get("who") and any(t in (p.get("text", "") + p["_src"]).lower() for t in toks)), None)
+        front = web_photo(q, out, reject=lambda im: not cutout.usable(im))  # subject whole in frame, so it can be cut out
+        if front: cut = cutout.cut(Image.open(front["path"]), out / "cut_main.png")
+        if not front:  # nothing cuts out cleanly: a plain photo of the subject (no overlay)
+            front = web_photo(q, out)
     back = None
     bq = (s.get("bg_query") or "").strip()
-    if front and bq:
+    if front and cut and bq:
         back = web_photo(bq, out, exclude={front.get("_src"), front.get("path")})
         if not back:
-            import imgsearch
             toks = imgsearch.tokens(bq)
             back = next((p for p in pool if p is not front and not p.get("who") and p.get("fit") != "contain" and any(t in (p.get("text", "") + p["_src"]).lower() for t in toks)), None)
-    return front, back
+    return front, back, cut
 
 def slide_txt(s):
     return " ".join([s.get("headline", ""), s.get("attr", ""), *s.get("body", []),
@@ -233,16 +237,12 @@ def main():
             lay = "text"  # missing data for that card: fall back to a text card
         sl.update(layout=lay, source=credit_src(s.get("source")))
         if lay == "poster":  # front subject + faint real image behind (Wilson's rule, 12 Dec); no real photo -> held
-            fph, bph = poster_images(s, pool, out, src_txt)
+            fph, bph, cut = poster_images(s, pool, out, src_txt)
             if not fph:
                 print("POSTER_NO_PHOTO: no real photo found for this poster; held", file=sys.stderr); sys.exit(3)
             sl.update(photo=fph["path"], credit=fph["credit"], _src=fph["_src"], crop=[100, 50, 15] if fph.get("face") else [100, 50, 50])
-            if bph:
-                sl.update(bg=bph["path"], bg_credit=bph["credit"].replace("图片：", "背景：", 1), _bg_src=bph["_src"])
-                import cutout
-                try: cut = cutout.cut(Image.open(fph["path"]), out / "cut_main.png")
-                except Exception as e: cut = None; print("cutout failed", e, file=sys.stderr)
-                if cut: sl["cutout"] = cut
+            if bph and cut:  # overlay: related image under the whole, un-faded cut-out subject
+                sl.update(bg=bph["path"], bg_credit=bph["credit"].replace("图片：", "背景：", 1), _bg_src=bph["_src"], cutout=cut)
             slides.append(sl); continue
         if s.get("body"): sl["body"] = s["body"][:3]
         ph = None

@@ -32,38 +32,36 @@ def mask_of(im):
 def _touch(a):
     """Which photo borders the subject runs into (alpha>128 over a real stretch of that border)."""
     h, w = a.shape; t = max(2, int(0.015 * min(h, w)))
-    return {"top": float((a[:t] > 128).any(axis=0).mean()) > 0.05, "left": float((a[:, :t] > 128).any(axis=1).mean()) > 0.05,
-            "right": float((a[:, -t:] > 128).any(axis=1).mean()) > 0.05}
+    return {"top": float((a[:t] > 128).any(axis=0).mean()) > 0.04, "left": float((a[:, :t] > 128).any(axis=1).mean()) > 0.04,
+            "right": float((a[:, -t:] > 128).any(axis=1).mean()) > 0.04}
 
-def top_clipped(im):
-    """True when the subject's head/top is cut off by the photo's top edge (hair sliced flat): such a photo must not be cut out."""
+def usable(im):
+    """A photo can be cut out cleanly only if the subject is whole at the top and both sides (the bottom may run off: it fades into the headline band).
+    Wilson, 12 Dec: never fade or clip the subject; pick another photo instead."""
     try:
         im = im.convert("RGB"); im.thumbnail((900, 900))
-        return _touch(np.asarray(mask_of(im)))["top"]
+        a = np.asarray(mask_of(im)); cover = float((a > 128).mean())
+        return 0.12 <= cover <= 0.92 and not any(_touch(a).values())
     except Exception:
         return False
 
+top_clipped = lambda im: not usable(im)  # kept for older callers
+
 def cut(im, dest):
-    """RGBA cut-out of the main subject, or None. Edges: firm alpha, 1px erode (kills the light halo), soft 2px feather;
-    sides where the subject runs into the photo border fade out over ~12% of the width so no hard vertical chop shows."""
+    """RGBA cut-out of the main subject, or None when the subject is not whole in the photo (top/side clipped) or the mask is unusable.
+    Edges: firm alpha, 1px erode (kills the light halo), soft 2px feather. No fading of the subject anywhere."""
     try:
         im = im.convert("RGB"); im.thumbnail((1600, 1600))
         m = mask_of(im)
         a = np.asarray(m)
         cover = float((a > 128).mean())
-        if not 0.12 <= cover <= 0.92:  # nothing found, or the whole frame: not a usable cut-out
+        if not 0.12 <= cover <= 0.92:
             print(f"cutout skipped (subject covers {cover:.0%})", file=sys.stderr); return None
         t = _touch(a)
-        if t["top"]:
-            print("cutout skipped (subject touches the top edge: head clipped)", file=sys.stderr); return None
-        m = m.point(lambda v: 0 if v < 70 else 255 if v > 140 else int((v - 70) / 70 * 255))  # firm alpha
-        m = m.filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(2.0))  # erode the halo, then feather
-        arr = np.asarray(m, dtype=np.float32)
-        h, w = arr.shape; ramp = max(8, int(0.12 * w))
-        r = np.linspace(0.0, 1.0, ramp, dtype=np.float32)
-        if t["left"]: arr[:, :ramp] *= r[None, :]
-        if t["right"]: arr[:, -ramp:] *= r[::-1][None, :]
-        m = Image.fromarray(arr.clip(0, 255).astype(np.uint8))
+        if any(t.values()):
+            print("cutout skipped (subject runs into the photo border:", [k for k, v in t.items() if v], ")", file=sys.stderr); return None
+        m = m.point(lambda v: 0 if v < 70 else 255 if v > 140 else int((v - 70) / 70 * 255))
+        m = m.filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(2.0))
         rgba = im.copy(); rgba.putalpha(m)
         box = m.point(lambda v: 255 if v > 40 else 0).getbbox()
         if box: rgba = rgba.crop(box)
