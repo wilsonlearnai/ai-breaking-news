@@ -292,6 +292,7 @@ html,body{{background:#000}}
 .ph2 .h .l{{display:block;white-space:nowrap}} .ph2 .h .g{{color:#fff}}
 .psub{{font-size:32px;font-weight:600;color:#cfd6e4;margin-top:16px;line-height:1.3}}
 .dt{{position:absolute;left:40px;top:{H-62}px;background:#c8222a;color:#fff;font-style:italic;font-weight:800;font-size:27px;padding:6px 18px;letter-spacing:.5px}}
+.bn{{position:absolute;right:34px;top:38px;width:310px;filter:drop-shadow(0 3px 14px rgba(0,0,0,.5))}}
 .lg{{position:absolute;right:42px;top:44px;text-align:center;color:#111;background:#ffc93c;padding:8px 16px 6px;border-radius:6px;box-shadow:0 2px 14px rgba(0,0,0,.45)}}
 .lg b{{display:block;font-size:40px;font-weight:900;line-height:1.05;letter-spacing:1px}} .lg i{{display:block;font-style:normal;font-size:19px;font-weight:700;letter-spacing:2px;border-top:2px solid #111;margin-top:4px;padding-top:3px}}
 .pcred{{position:absolute;left:46px;right:46px;bottom:26px;text-align:center;font-size:20px;color:#8d96a8}}
@@ -300,7 +301,7 @@ html,body{{background:#000}}
 .mark{{font-weight:900;font-size:230px;line-height:.95;color:rgba(255,255,255,.14);text-align:center;letter-spacing:6px}}
 </style></head><body data-top="0">
 {pic}{glow}{fade}<div class="band"></div>
-<div class="lg"><b>AI 快讯</b><i>{esc(meta["kicker"].split("·")[-1].strip())}</i></div>
+<img class="bn" src="{(BASE / "assets" / "breaking-news-badge.png").resolve().as_uri()}" alt="BREAKING NEWS">
 <div class="dt">{esc(meta["date"])}</div>
 <div class="ph2"><div class="h fit" data-min="50"{' style="font-size:88px"' if sub else ""}>{rich(head, True)}</div>{sub}</div>
 <div class="pcred">{cred}</div>
