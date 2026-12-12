@@ -1,0 +1,65 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is OpenAI's claim that its new model perceives sound and motion directly for the first time.",
+ "slide_plan_reason": "One poster stating OpenAI's GPT-6.3 Astra launch with its first-time native audio and motion perception.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "OpenAI 称新模型\n首次直接感知\n声音与动作",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC / The Verge / OpenAI",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "OpenAI GPT-6.3 Astra ChatGPT",
+   "bg_query": "OpenAI headquarters San Francisco"
+  }
+ ],
+ "caption_lines": [
+  "旧金山,12 Dec - OpenAI 宣布推出最新 AI 模型 GPT-6.3 Astra,称该模型首次能直接感知声音和动作。",
+  "OpenAI 表示,GPT-6.3 Astra 可同时理解 audio、speech 和 action。该模型已在 ChatGPT 和 Codex 向所有 Plus、Pro、Business、Edu 和 Enterprise 用户推出。",
+  "OpenAI 称,ChatGPT Plus、Pro 和 Business 用户使用 GPT-6.3 Astra 的额度是 GPT-6.2 Astra 的三倍,无需额外付费。",
+  "此前,OpenAI 约一个月前推出 GPT-6.2 Astra。",
+  "来源:CNBC、The Verge、OpenAI"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#OpenAI"
+ ],
+ "facts": [
+  {
+   "claim": "OpenAI says new model perceives sound and motion directly for the first time",
+   "verbatim": "OpenAI said its new model can perceive sound and motion directly for the first time, allowing it to make sense of audio, speech and action together.",
+   "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+  },
+  {
+   "claim": "Rollout to ChatGPT and Codex for paid tiers",
+   "verbatim": "OpenAI said GPT-6.3 Astra is rolling out within its ChatGPT chatbot and Codex coding assistant for all of its Plus, Pro, Business, Edu and Enterprise users on Friday.",
+   "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+  },
+  {
+   "claim": "Three times more usage",
+   "verbatim": "ChatGPT Plus, Pro and Business users will get three times more usage with GPT-6.3 Astra than they did with GPT-6.2 Astra for no extra cost, OpenAI said.",
+   "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+  },
+  {
+   "claim": "GPT-6.2 Astra launched roughly a month earlier",
+   "verbatim": "The model comes roughly a month after OpenAI launched GPT-6.2 Astra, which was met with lackluster reception from users.",
+   "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+  }
+ ]
+}

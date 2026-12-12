@@ -1,0 +1,43 @@
+{
+ "run": "all-a",
+ "stories": [
+  {
+   "dir": "ai-fintech-rogo-hits-3-75b-valuation-8-m",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg"
+   ]
+  },
+  {
+   "dir": "data-of-1-7-million-passengers-stolen-in",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  },
+  {
+   "dir": "fbi-data-breach-exposed-personal-informa",
+   "files": [
+    "draft.json"
+   ]
+  },
+  {
+   "dir": "introducing-gpt-6-3-astra",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  }
+ ]
+}

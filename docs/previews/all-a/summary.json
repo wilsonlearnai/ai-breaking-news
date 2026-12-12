@@ -1,0 +1,93 @@
+[
+ {
+  "headline": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+  "outlets": [
+   "BBC"
+  ],
+  "dir": "data-of-1-7-million-passengers-stolen-in",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The 1.7M passengers' data stolen is the single striking number.",
+  "slide_plan_reason": "One poster states that the Changi Airport hack stole data of about 1.7M passengers.",
+  "stage_secs": {
+   "write": 20.9,
+   "verify": 0.0,
+   "assemble": 52.8,
+   "review": 8.0
+  },
+  "detect_secs": 8.7,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+  "outlets": [
+   "TechCrunch"
+  ],
+  "dir": "fbi-data-breach-exposed-personal-informa",
+  "result": "render error",
+  "why": "photo skipped (person not in this story): https://techcrunch.com/wp-content/uploads/2026/12/patel-2294916405.jpg?resize=12"
+ },
+ {
+  "headline": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+  "outlets": [
+   "TechCrunch"
+  ],
+  "dir": "ai-fintech-rogo-hits-3-75b-valuation-8-m",
+  "result": "held",
+  "checker": "no real photo found for the poster",
+  "review": {},
+  "slides": 1,
+  "format": "poster",
+  "arc": "",
+  "rewrites": 1
+ },
+ {
+  "headline": "Introducing GPT‑6.3 Astra",
+  "outlets": [
+   "OpenAI",
+   "The Verge",
+   "Reuters",
+   "The Star",
+   "CNBC",
+   "VentureBeat",
+   "Malay Mail"
+  ],
+  "dir": "introducing-gpt-6-3-astra",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single standalone fact is OpenAI's claim that its new model perceives sound and motion directly for the first time.",
+  "slide_plan_reason": "One poster stating OpenAI's GPT-6.3 Astra launch with its first-time native audio and motion perception.",
+  "stage_secs": {
+   "write": 14.4,
+   "verify": 0.0,
+   "assemble": 5.6,
+   "review": 4.5
+  },
+  "detect_secs": 8.7,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]

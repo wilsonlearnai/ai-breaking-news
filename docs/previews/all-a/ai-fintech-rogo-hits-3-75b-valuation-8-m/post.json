@@ -1,0 +1,26 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Rogo 完成\nUS$400M\nSeries E 融资",
+   "layout": "poster",
+   "source": "TechCrunch",
+   "photo": "/tmp/dry/ai-fintech-rogo-hits-3-75b-valuation-8-m/web_d3a6d366.jpg",
+   "credit": "图片：Rogo",
+   "_src": "https://rogo.com/platform",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/ai-fintech-rogo-hits-3-75b-valuation-8-m/web_d3245f08.jpg",
+   "bg_credit": "背景：Office Snapshots",
+   "_bg_src": "https://officesnapshots.com/2024/02/14/bessemer-venture-partners-offices-new-york-city/",
+   "cutout": "/tmp/dry/ai-fintech-rogo-hits-3-75b-valuation-8-m/cut_main.png"
+  }
+ ]
+}

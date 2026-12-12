@@ -1,0 +1,25 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "OpenAI 称新模型\n首次直接感知\n声音与动作",
+   "layout": "poster",
+   "source": "OpenAI / The Verge / CNBC",
+   "photo": "/tmp/dry/introducing-gpt-6-3-astra/web_007f29ab.jpg",
+   "credit": "图片：MacRumors",
+   "_src": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/introducing-gpt-6-3-astra/web_47fa0eac.jpg",
+   "bg_credit": "背景：San Francisco Chronicle",
+   "_bg_src": "https://www.sfchronicle.com/realestate/article/openai-s-f-uber-lease-18451102.php"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "pass": false,
+ "summary": "The poster has two problems. The picture is an unreadable app screenshot over a background with a partly cropped 'Bessemer' sign, and the headline gives no context on what Rogo is. The headline text itself is fully readable and not cut off.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: number 12 not in sources",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The main picture is a screenshot of the Rogo app interface. It is mostly tiny unreadable text with English UI strings such as 'What can Rogo do for you?'. The background is a dim, blurry office with a partly visible 'Bessemer' sign, so it looks cluttered and unrelated.",
+   "fix": "Replace the screenshot with a clean photo, such as the founder or a Rogo office or team shot. Or crop tightly to a simple product visual with no tiny UI text. Use a background that has no cropped logo or wordmark."
+  },
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "The headline gives the amount and round but no striking angle. It does not say what Rogo does, so readers who don't know the company have no reason to stop.",
+   "fix": "Add a short descriptor and a hook, e.g. 'AI 金融分析平台 Rogo 获 US$400M 融资'."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

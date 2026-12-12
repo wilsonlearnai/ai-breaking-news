@@ -1,0 +1,25 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "樟宜机场遭黑客入侵\n1.7M 名乘客\n个人数据被盗",
+   "layout": "poster",
+   "source": "BBC",
+   "photo": "/tmp/dry/data-of-1-7-million-passengers-stolen-in/web_d8b08c62.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/7/78/Changi_Airport_Terminal_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/data-of-1-7-million-passengers-stolen-in/web_1c3cb60a.jpg",
+   "bg_credit": "背景：The Boston Globe",
+   "_bg_src": "https://www.bostonglobe.com/2024/10/25/lifestyle/singapore-changi-airport-visit-happy-place/"
+  }
+ ]
+}
