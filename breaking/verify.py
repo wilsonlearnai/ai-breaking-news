@@ -61,6 +61,9 @@ def main():
             if ps.get("teaser"): problems.append("poster has no teaser")
     elif not 3 <= len(d["slides"]) <= 7:  # carousel: the writer decides the count; Wilson's range is 3 to 7
         problems.append(f"{len(d['slides'])} slides")
+    for ln in d["caption_lines"]:  # no untranslated English sentences in the Chinese caption (short terms/names are fine)
+        m = re.search(r"(?:[A-Za-z][A-Za-z\-']*[ ,]+){5,}[A-Za-z]+", ln)
+        if m: problems.append(f"caption has an untranslated English phrase: {m.group(0)[:50]!r} (translate it into Chinese)"); break
     if d["slides"] and re.search(r"[?？]", d["slides"][0]["headline"]): problems.append("slide 1 headline is a question")
     if not cl.get("fast_lane") and sum(1 for s in cl["sources"] if s.get("rel", 1) >= 0.4) < 2:
         problems.append("fewer than 2 outlets clearly match the story")
