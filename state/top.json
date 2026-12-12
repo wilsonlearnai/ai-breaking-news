@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-12T17:15+08:00",
+ "generated_myt": "2026-12-12T17:35+08:00",
  "top": [
   {
    "key": "6.3-astra-gpt-introducing",
@@ -23,18 +23,18 @@
    "outlets": 5
   },
   {
-   "key": "consumer-expands-hardware-mainland-subsidiary",
-   "headline": "OpenAI sets up first mainland China subsidiary as it expands into consumer hardware",
-   "score": 26,
-   "bar": 12,
-   "outlets": 3
-  },
-  {
    "key": "affected-cybersecurity-deloitte-employee-incident",
    "headline": "Deloitte says US employee payroll data affected by cybersecurity incident",
    "score": 25,
    "bar": 12,
    "outlets": 4
+  },
+  {
+   "key": "device-fortune-hardware-openai-planned",
+   "headline": "OpenAI will not reveal hardware device in 2026 as planned, Fortune reports",
+   "score": 23,
+   "bar": 12,
+   "outlets": 3
   }
  ]
 }
