@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-13T01:46+08:00",
+ "generated_myt": "2026-12-13T02:41+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-13T01:45+08:00",
+ "last_run_myt": "2026-12-13T02:40+08:00",
  "runs_24h": 289,
  "failed_runs_24h": 3,
  "avg_gap_min": 5.0,
@@ -56,6 +56,8 @@
    "why": ""
   }
  ],
- "failing_feeds": {},
+ "failing_feeds": {
+  "Lowyat.NET": "The read operation timed out"
+ },
  "open_problems": {}
 }
