@@ -78,14 +78,23 @@ def article_photos(out, names):
     cands = []
     bf = out / "bad_photos.json"  # photos the Reviewer rejected on an earlier render of this story
     banned = set(json.loads(bf.read_text())) if bf.exists() else set()
-    for o in json.loads((out / "og_images.json").read_text()):
+    ogs = json.loads((out / "og_images.json").read_text())
+    from concurrent.futures import ThreadPoolExecutor  # download all article images side by side (was one after another)
+    def _dl(o):
+        u = clean_url(o["url"])
+        if u in banned or COVER.search(u + " " + o.get("alt", "") + " " + o.get("caption", "")): return None
+        try: return fetch(u)
+        except Exception as e: return e
+    with ThreadPoolExecutor(6) as ex: fetched = list(ex.map(_dl, ogs))
+    for o, pre in zip(ogs, fetched):
         url = clean_url(o["url"]); text = url + " " + o.get("alt", "") + " " + o.get("caption", "")
         if url in banned:
             print("photo skipped (rejected by the Reviewer):", url[:80], file=sys.stderr); continue
         if COVER.search(text):
             continue  # magazine covers / front pages: their mastheads clash with our text
         try:
-            im = fetch(url)
+            if isinstance(pre, Exception): raise pre
+            im = pre
             if im.width < 800 or flat_card(im): continue
             if im.width / im.height < 0.9: continue  # portrait article images are mostly magazine covers / posters / infographics
             h = ahash(im)
