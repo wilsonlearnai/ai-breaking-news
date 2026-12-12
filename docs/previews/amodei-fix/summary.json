@@ -1,0 +1,49 @@
+[
+ {
+  "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
+  "outlets": [
+   "The Guardian",
+   "BBC"
+  ],
+  "dir": "time-magazine-names-anthropic-ceo-dario",
+  "result": "render error",
+  "why": ""
+ },
+ {
+  "headline": "Introducing GPT‑6.3 Astra",
+  "outlets": [
+   "OpenAI",
+   "The Verge",
+   "Reuters",
+   "The Star",
+   "CNBC",
+   "VentureBeat",
+   "Malay Mail"
+  ],
+  "dir": "introducing-gpt-6-3-astra",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single standalone fact is OpenAI's new model perceiving sound and motion directly for the first time.",
+  "slide_plan_reason": "One poster stating the launch and its first-of-kind capability.",
+  "stage_secs": {
+   "write": 16.3,
+   "verify": 0.1,
+   "assemble": 28.9,
+   "review": 3.3
+  },
+  "detect_secs": 9.0,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]

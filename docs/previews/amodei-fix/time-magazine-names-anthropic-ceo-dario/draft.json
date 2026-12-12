@@ -1,0 +1,65 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is Time naming Amodei its 2026 Person of the Year.",
+ "slide_plan_reason": "One poster states who Time picked as 2026 Person of the Year.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Time 杂志选出\nDario Amodei\n为年度人物",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Dario_Amodei",
+   "source": "The Guardian / BBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Dario Amodei Anthropic CEO",
+   "bg_query": "Anthropic headquarters San Francisco"
+  }
+ ],
+ "caption_lines": [
+  "12月12日 —— Time 杂志选出 Anthropic CEO Dario Amodei 为 2026 年度人物（Person of the Year）。",
+  "Amodei 是 AI 公司 Anthropic 的 chief executive，今年 43 岁。",
+  "Time 表示：「More than anyone else, Amodei is the author of this dizzying moment」，指 AI 能力迅速扩张的时刻。",
+  "此前，Amodei 于 2020 年离开 OpenAI，并在次年与妹妹 Daniela 及另外五名前 OpenAI 员工共同创办 Anthropic。",
+  "来源：The Guardian / BBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Anthropic"
+ ],
+ "facts": [
+  {
+   "claim": "Time named Amodei 2026 Person of the Year",
+   "verbatim": "Time magazine has named Dario Amodei, the chief executive of artificial intelligence (AI) giant Anthropic, as its 2026 Person of the Year.",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Time quote about Amodei",
+   "verbatim": "More than anyone else, Amodei is the author of this dizzying moment,",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Amodei is 43",
+   "verbatim": "Since then, the 43-year-old has become known as a high-profile voice in Silicon Valley",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Amodei left OpenAI in 2020 and co-founded Anthropic",
+   "verbatim": "In 2020, Amodei left the firm and the following year co-founded Anthropic with his sister Daniela and five others who had also recently quit OpenAI.",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  }
+ ]
+}
