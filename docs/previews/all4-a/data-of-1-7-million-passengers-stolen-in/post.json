@@ -1,0 +1,22 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "樟宜机场遭黑客\n170万乘客\n资料被盗",
+   "layout": "poster",
+   "source": "BBC",
+   "photo": "/tmp/dry/data-of-1-7-million-passengers-stolen-in/web_39ea86df.jpg",
+   "credit": "图片：Hugh Dutton & Associés",
+   "_src": "https://www.hda-paris.com/project/international-airport-of-changi-t3-singapore/",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

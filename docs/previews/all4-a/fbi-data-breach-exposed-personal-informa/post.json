@@ -1,0 +1,26 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "议员称 FBI 被黑\n至少 100,000 人\n个人资料被窃",
+   "layout": "poster",
+   "source": "TechCrunch",
+   "photo": "/tmp/dry/fbi-data-breach-exposed-personal-informa/web_e713fcc2.jpg",
+   "credit": "图片：Wikipedia",
+   "_src": "https://en.wikipedia.org/wiki/J._Edgar_Hoover_Building",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/fbi-data-breach-exposed-personal-informa/web_864efc82.jpg",
+   "bg_credit": "背景：NBC News",
+   "_bg_src": "https://www.nbcnews.com/politics/congress/house-judiciary-committee-move-forward-hearing-sans-barr-n1001061",
+   "cutout": "/tmp/dry/fbi-data-breach-exposed-personal-informa/cut_main.png"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One striking number: at least 100,000 people's data stolen in the FBI hack, per Rep. Raskin.",
+ "slide_plan_reason": "The poster states only Raskin's statement that the FBI hack exposed at least 100,000 people's personal information, with the FBI building as the photo.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "议员称 FBI 被黑\n至少 100,000 人\n个人资料被窃",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "TechCrunch",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "FBI headquarters J. Edgar Hoover Building",
+   "bg_query": "House Judiciary Committee hearing room"
+  }
+ ],
+ "caption_lines": [
+  "12月12日 —— 美国众议员 Jamie Raskin 表示，9月针对 FBI 的网络攻击让黑客窃取了至少 100,000 人的个人资料。",
+  "Raskin 是众议院司法委员会（House Judiciary Committee）资深民主党议员，该委员会正在调查此次入侵。他说，被盗数据包括白宫职员、联邦法官、国会职员和 FBI 探员的安全许可文件。",
+  "据报道，ShinyHunters 黑客与勒索组织通过网站一个未修补的漏洞，从 FBI 的招聘门户窃取了 100,000 份人员记录，数据据称包括姓名、地址、职称和 Social Security 号码。",
+  "Raskin 另指控，11月发生第二起涉及 National Crime Information Center 的入侵从未正式披露，并称 FBI 局长 Kash Patel 要求人员不要就此调查留下书面记录（指控，未证实）。他呼吁 Patel 出面作证。",
+  "FBI 发言人没有回应具体指控，只引述该局的一则推文，称已在法定期限前通知国会。",
+  "来源：TechCrunch"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Raskin said the September attack let hackers steal data of at least 100,000 people",
+   "verbatim": "a September cyberattack on the Federal Bureau of Investigation allowed hackers to steal the personal information of at least 100,000 people",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+  },
+  {
+   "claim": "Raskin's position",
+   "verbatim": "the most senior Democrat on the House Judiciary Committee, which is investigating the hack",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+  },
+  {
+   "claim": "Stolen data included clearance files",
+   "verbatim": "the stolen data included security clearance files of White House staff, federal judges, congressional staff, and FBI agents",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+  },
+  {
+   "claim": "ShinyHunters stole records via unpatched vulnerability",
+   "verbatim": "The ShinyHunters hacking and extortion group stole the 100,000 personnel records from the FBI portal by exploiting an unpatched vulnerability in the website.",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+  },
+  {
+   "claim": "Data types",
+   "verbatim": "The data is said to have included people’s names, addresses, job titles, and Social Security numbers.",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+  },
+  {
+   "claim": "Raskin claims second undisclosed breach in November",
+   "verbatim": "But Raskin claims a second breach in November affecting the National Crime Information Center, an FBI-run database",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+  },
+  {
+   "claim": "Patel allegedly told staff to put nothing in writing and Raskin called for testimony",
+   "verbatim": "FBI Director Kash Patel told FBI personnel to put nothing in writing about an investigation into the November breach of the FBI’s national crime database,” and called for the FBI’s director to testify about the breaches.",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+  },
+  {
+   "claim": "FBI response",
+   "verbatim": "A spokesperson for the FBI referred TechCrunch to a tweet in which the bureau said it notified Congress ahead of the legally mandated deadline.",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+  }
+ ]
+}

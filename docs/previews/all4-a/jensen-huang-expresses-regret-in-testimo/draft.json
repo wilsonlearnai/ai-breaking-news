@@ -1,0 +1,70 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One concrete admission by Huang at the hearing carries the poster.",
+ "slide_plan_reason": "Huang's admission that Nvidia chips were diverted to China is the single standalone fact.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "黄仁勋向国会承认\nNvidia chip\n被转运到中国",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Jensen_Huang",
+   "source": "The Guardian",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Jensen Huang Nvidia CEO",
+   "bg_query": "United States Capitol Washington"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿，12月10日 —— Nvidia CEO 黄仁勋在美国众议院情报委员会的闭门听证会上确认，Nvidia chip 已被转运到中国。",
+  "据 The Guardian 报道，黄仁勋表示有报告显示 Nvidia chip「已被转运到中国」，他对此感到遗憾。他没有提供转运的进一步证据。",
+  "黄仁勋还告诉委员会，Nvidia 正在改变经营方式，以阻止转运并更好地保护国家安全。",
+  "此前，美国情报部门认为，Nvidia 的 chip 经由一家名为 Megaspeed 的公司被走私到中国，Alice Huang 曾是该公司高层。",
+  "来源：The Guardian"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "Huang confirmed chips diverted to China",
+   "verbatim": "Huang also confirmed reports show “regrettably” that Nvidia chips “have been diverted to China”.",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  },
+  {
+   "claim": "No further proof provided",
+   "verbatim": "He did not provide further proof of the diversion.",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  },
+  {
+   "claim": "Closed-door House intelligence committee session",
+   "verbatim": "Huang took questions before a closed-door session of the intelligence committee in the US House of Representatives",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  },
+  {
+   "claim": "Nvidia changing business to stop diversion",
+   "verbatim": "Huang told the House intelligence committee on Thursday that Nvidia was “making a significant change to how we do business, to stop diversion and better protect our national security”.",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  },
+  {
+   "claim": "US intelligence belief on Megaspeed",
+   "verbatim": "US intelligence believes Nvidia’s chips were smuggled into China through a firm called Megaspeed, where Alice Huang was a top executive.",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  }
+ ]
+}

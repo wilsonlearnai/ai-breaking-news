@@ -1,0 +1,167 @@
+[
+ {
+  "headline": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+  "outlets": [
+   "BBC"
+  ],
+  "dir": "data-of-1-7-million-passengers-stolen-in",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The 1.7 million passengers' stolen data is the single striking number.",
+  "slide_plan_reason": "One poster states who was hacked and how many passengers were affected.",
+  "stage_secs": {
+   "write": 26.8,
+   "verify": 0.1,
+   "assemble": 99.5,
+   "review": 8.8
+  },
+  "detect_secs": 9.5,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+  "outlets": [
+   "TechCrunch"
+  ],
+  "dir": "fbi-data-breach-exposed-personal-informa",
+  "result": "held",
+  "checker": "HOLD:\n- fewer than 2 outlets clearly match the story",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One striking number: at least 100,000 people's data stolen in the FBI hack, per Rep. Raskin.",
+  "slide_plan_reason": "The poster states only Raskin's statement that the FBI hack exposed at least 100,000 people's personal information, with the FBI building as the photo.",
+  "stage_secs": {
+   "write": 36.3,
+   "verify": 0.1,
+   "assemble": 89.1,
+   "review": 9.2
+  },
+  "detect_secs": 9.5,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Introducing GPT‑6.3 Astra",
+  "outlets": [
+   "OpenAI",
+   "The Verge",
+   "Reuters",
+   "The Star",
+   "CNBC",
+   "VentureBeat",
+   "Malay Mail"
+  ],
+  "dir": "introducing-gpt-6-3-astra",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The poster states one fact: GPT-6.3 Astra can perceive sound and motion directly for the first time.",
+  "slide_plan_reason": "One standalone fact: OpenAI's new model perceives sound and motion directly for the first time.",
+  "stage_secs": {
+   "write": 17.0,
+   "verify": 0.2,
+   "assemble": 49.0,
+   "review": 3.4
+  },
+  "detect_secs": 9.5,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
+  "outlets": [
+   "The Guardian",
+   "BBC"
+  ],
+  "dir": "time-magazine-names-anthropic-ceo-dario",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single standalone fact is Time naming Anthropic CEO Dario Amodei its 2026 Person of the Year.",
+  "slide_plan_reason": "One poster states Time's choice of Amodei as Person of the Year, with Amodei's face as the main photo.",
+  "stage_secs": {
+   "write": 13.4,
+   "verify": 0.0,
+   "assemble": 39.9,
+   "review": 4.9
+  },
+  "detect_secs": 9.5,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Jensen Huang expresses regret in testimony before House intelligence committee",
+  "outlets": [
+   "The Guardian",
+   "CNBC",
+   "Wired",
+   "BBC"
+  ],
+  "dir": "jensen-huang-expresses-regret-in-testimo",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One concrete admission by Huang at the hearing carries the poster.",
+  "slide_plan_reason": "Huang's admission that Nvidia chips were diverted to China is the single standalone fact.",
+  "stage_secs": {
+   "write": 15.4,
+   "verify": 0.0,
+   "assemble": 16.9,
+   "review": 2.8
+  },
+  "detect_secs": 9.5,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]
