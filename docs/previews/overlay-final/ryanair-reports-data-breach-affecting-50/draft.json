@@ -1,0 +1,68 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The 500,000 passengers figure is the single striking number in the Ryanair breach.",
+ "slide_plan_reason": "One poster states Ryanair's breach affecting about 500,000 passengers.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Ryanair 称\n500,000 乘客\n资料外泄",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "BBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Ryanair aircraft",
+   "bg_query": "Ryanair headquarters Dublin"
+  }
+ ],
+ "caption_lines": [
+  "Ryanair 周五表示，第三方支付服务 APEXX 发生 data breach，约 500,000 名乘客的个人资料受影响。",
+  "Ryanair 称没有支付资料被访问，资料包括姓名、联络方式和 booking reference 号码。",
+  "Ryanair 称已暂停支付处理，并通知所有受影响的客户。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Ryanair",
+  "#databreach",
+  "#cybersecurity",
+  "#APEXX",
+  "#airline"
+ ],
+ "facts": [
+  {
+   "claim": "Ryanair said a breach at APEXX affected about 500,000 passengers",
+   "verbatim": "The low-cost Irish airline Ryanair said on Friday that a data breach at third-party payment service APEXX had affected the personal information of about 500,000 passengers",
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Compromised data includes names, contact details and booking reference numbers, no payment details",
+   "verbatim": "The compromised data includes names, contact details, and booking reference numbers but no payment details and had not affected Ryanair's IT systems, the airline said.",
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Ryanair halted payment processing",
+   "verbatim": "it had put a halt to the processing of payments \"pending a full resolution\"",
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Ryanair is notifying affected customers",
+   "verbatim": "We are notifying all affected customers and implementing measures to protect these bookings from unauthorised interference",
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+  }
+ ]
+}

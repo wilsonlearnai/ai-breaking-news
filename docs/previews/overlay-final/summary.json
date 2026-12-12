@@ -1,0 +1,66 @@
+[
+ {
+  "headline": "Ryanair reports data breach affecting 500,000 passengers",
+  "outlets": [
+   "BBC"
+  ],
+  "dir": "ryanair-reports-data-breach-affecting-50",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The 500,000 passengers figure is the single striking number in the Ryanair breach.",
+  "slide_plan_reason": "One poster states Ryanair's breach affecting about 500,000 passengers.",
+  "stage_secs": {
+   "write": 9.6,
+   "verify": 0.0,
+   "assemble": 22.0,
+   "review": 3.8
+  },
+  "detect_secs": 17.3,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+  "outlets": [
+   "CNBC",
+   "Ars Technica",
+   "Engadget"
+  ],
+  "dir": "border-cybersecurity-flaws-exposed-passp",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 1,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "OpenAI's confirmation that Altman's passport data was exposed is the one sourced, company-confirmed fact.",
+  "slide_plan_reason": "One poster states that OpenAI confirmed Altman was affected and that he replaced his passport.",
+  "stage_secs": {
+   "write": 10.5,
+   "verify": 0.0,
+   "assemble": 25.3,
+   "review": 4.8
+  },
+  "detect_secs": 17.3,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]

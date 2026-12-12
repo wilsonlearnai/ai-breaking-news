@@ -1,0 +1,26 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "OpenAI 确认\nAltman 受影响\n已换新护照",
+   "layout": "poster",
+   "source": "Ars Technica",
+   "photo": "/tmp/dry/border-cybersecurity-flaws-exposed-passp/web_a8e4b66a.jpg",
+   "credit": "图片：ABC7 News",
+   "_src": "https://abc7news.com/post/openai-ceo-sam-altman-claims-artificial-intelligence-singularity-has-arrived/19588207/",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/border-cybersecurity-flaws-exposed-passp/web_47fa0eac.jpg",
+   "bg_credit": "背景：San Francisco Chronicle",
+   "_bg_src": "https://www.sfchronicle.com/realestate/article/openai-s-f-uber-lease-18451102.php",
+   "cutout": "/tmp/dry/border-cybersecurity-flaws-exposed-passp/cut_main.png"
+  }
+ ]
+}

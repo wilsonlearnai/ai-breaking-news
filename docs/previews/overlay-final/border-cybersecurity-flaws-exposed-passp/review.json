@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The layout is clean. The headline is fully readable, and the photo is a face that looks like Sam Altman in front of an office building that fits the story. There is no cut-off text, blank area or raw English. The only issue is a minor one: the headline never says what Altman was affected by.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "The headline says Altman 受影响 (was affected) but not by what. A reader can't tell what happened, so the striking fact is missing. The new passport line is the only concrete detail.",
+   "fix": "Name the incident in the headline, e.g. 'Altman 个人资料外泄 已换新护照', so the reader sees who, what happened and the consequence."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
