@@ -160,11 +160,11 @@
   "reason": "Third-party payment provider breach hits Jet2 (75,000) and Ryanair (500,000) passengers' personal data.",
   "outlets": 2
  },
- "humans-machines-mathematics-problems-reserved": {
+ "machines-mathematics-problems-reserved-tackle": {
   "breaking": false,
   "type": "analysis",
   "audience_fit": 3,
-  "reason": "Feature-style piece on AI in mathematics, no concrete new event.",
-  "outlets": 2
+  "reason": "Feature-style piece on AI in mathematics; no concrete new event stated.",
+  "outlets": 4
  }
 }
