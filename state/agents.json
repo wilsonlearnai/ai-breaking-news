@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-12T14:55:54+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48944131616",
+ "generated_myt": "2026-12-12T15:35:38+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48947720712",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-12T14:55:54+08:00",
-   "secs": 8.5,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "status": "ok",
+   "last_myt": "2026-12-12T15:35:38+08:00",
+   "secs": 8.6,
+   "action": "26/26 feeds ok · 1 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-11T22:02:07+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · One headline number, the 14M Woolworths customers affected, carries the story. · The Woolworths breach is one fact with one ",
-   "secs": 11.7,
-   "story_id": "20261211-2201-supermarkets-banks-government-department"
-  },
   {
    "at": "2026-12-11T22:02:07+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "skipped",
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 8.5,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-12T15:35:38+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "26/26 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "secs": 8.6,
    "story_id": null
   }
  ]
