@@ -19,7 +19,14 @@ def session():
         _sess = ort.InferenceSession(str(MODEL), providers=["CPUExecutionProvider"])
     return _sess
 
+import threading
+_LOCK = threading.Lock()
+
 def mask_of(im):
+    if os.environ.get("NO_CUTOUT"): raise RuntimeError("cut-out disabled after a crash")
+    with _LOCK: return _mask_of(im)
+
+def _mask_of(im):
     s = session()
     x = np.asarray(im.convert("RGB").resize((1024, 1024), Image.LANCZOS), dtype=np.float32)
     x = x / max(float(x.max()), 1e-6)

@@ -58,6 +58,10 @@ def one(cl, out):
         v = py(ROOT / "breaking/verify.py", out, out / "cluster.json")
         for j in out.glob("slide*.jpg"): j.unlink()
         a = py(ROOT / "breaking/assemble.py", out)
+        if a.returncode < 0:  # the renderer crashed (e.g. segfault in the cut-out model): retry once without cut-outs
+            os.environ["NO_CUTOUT"] = "1"
+            try: a = py(ROOT / "breaking/assemble.py", out)
+            finally: os.environ.pop("NO_CUTOUT", None)
         if a.returncode == 3: return {**res, "result": "held", "checker": "no real photo found for the poster", "review": {}, "slides": 1, "format": "poster", "arc": "", "rewrites": rewrites}
         if a.returncode: return {**res, "result": "render error", "why": f"exit {a.returncode}: " + ("\n".join(l for l in (a.stderr or a.stdout).strip().splitlines() if not re.search(r"Warning|warn|getdata|onnxruntime|device_discovery", l)) or (a.stderr or a.stdout).strip())[-900:]}
         r = py(ROOT / "breaking/review.py", out)

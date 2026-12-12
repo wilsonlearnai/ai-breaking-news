@@ -173,6 +173,8 @@ def designer():
             if pathlib.Path("/tmp/fonts.done").exists(): break
             time.sleep(1)
     a = py(ROOT / "breaking/assemble.py", out); print(a.stdout, a.stderr, file=sys.stderr)
+    if a.returncode < 0:  # crashed (e.g. segfault in the cut-out model): retry once without cut-outs
+        os.environ["NO_CUTOUT"] = "1"; a = py(ROOT / "breaking/assemble.py", out); os.environ.pop("NO_CUTOUT", None); print(a.stdout, a.stderr, file=sys.stderr)
     if a.returncode == 3:  # no real photo found: the story is held, never posted as a number-only panel
         why = "no real photo found for the poster"
         agents.record("designer", "held", why, time.time() - t0, c["pid"]); return ctx(status="held", why=why)
