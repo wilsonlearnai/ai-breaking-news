@@ -1,0 +1,26 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Jensen Huang\n向国会承认\nchip 流入中国",
+   "layout": "poster",
+   "source": "The Guardian / CNBC / Wired",
+   "photo": "/tmp/dry/jensen-huang-expresses-regret-in-testimo/web_6e221598.jpg",
+   "credit": "图片：WIRED",
+   "_src": "https://www.wired.com/story/11-things-jensen-huang-actually-said-at-his-first-all-hands-back-at-nvidia/",
+   "crop": [
+    100,
+    50,
+    15
+   ],
+   "bg": "/tmp/dry/jensen-huang-expresses-regret-in-testimo/web_e9a4b6f6.jpg",
+   "bg_credit": "背景：The Registry SF",
+   "_bg_src": "https://news.theregistrysf.com/santa-clara-approves-nvidias-693000-sqft-walsh-avenue-office-building-the-fourth-phase-of-its-headquarters-campus/",
+   "cutout": "/tmp/dry/jensen-huang-expresses-regret-in-testimo/cut_main.png"
+  }
+ ]
+}

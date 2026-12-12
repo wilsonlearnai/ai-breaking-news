@@ -1,0 +1,86 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Huang's own confirmation to Congress that Nvidia chips were diverted to China is the single standalone fact.",
+ "slide_plan_reason": "One poster: Huang told the House intelligence committee Nvidia chips have been diverted to China.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Jensen Huang\n向国会承认\nchip 流入中国",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Jensen_Huang",
+   "source": "The Guardian / CNBC / Wired",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Nvidia CEO Jensen Huang testimony",
+   "bg_query": "Nvidia headquarters Santa Clara"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿，12月10日 —— Nvidia CEO Jensen Huang 在美国众议院情报委员会的闭门听证会上承认，Nvidia chip「已被转运到中国」。",
+  "据 The Guardian 取得的证词副本，Huang 表示报道显示 Nvidia chip「遗憾地」已被转运到中国。他没有提供进一步证据。",
+  "「我没有像 Nvidia 这样公司的领导人必须做到的那样保护好我的设备。我应该更小心的。」Huang 在书面声明中说。",
+  "Huang 说，Nvidia 将推出新计划，让公司保留较小型 cloud 供应商所用 AI 系统的所有权，并采用包含 software chip tracking 的合规模式。",
+  "此前，据 The Guardian 报道，美国情报部门认为 Nvidia chip 是通过一家名为 Megaspeed 的公司被走私到中国。Nvidia 没有回应置评请求。",
+  "来源：The Guardian / CNBC / Wired"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "Huang confirmed Nvidia chips were diverted to China",
+   "verbatim": "Huang also confirmed reports show “regrettably” that Nvidia chips “have been diverted to China”. He did not provide further proof of the diversion.",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  },
+  {
+   "claim": "Quote on devices and being careful",
+   "verbatim": "“I did not protect [my devices] the way the leader of a company like Nvidia must,” the Nvidia CEO said in his prepared statement before the committee",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  },
+  {
+   "claim": "Should have been more careful",
+   "verbatim": "“I should have been more careful.”",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  },
+  {
+   "claim": "Closed-door House intelligence committee session",
+   "verbatim": "Huang took questions before a closed-door session of the intelligence committee in the US House of Representatives",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  },
+  {
+   "claim": "New program with ownership and chip tracking",
+   "verbatim": "The company is introducing a new program that would allow Nvidia to keep ownership of AI systems used by smaller cloud providers, such as Megaspeed, he said.",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  },
+  {
+   "claim": "Software chip tracking compliance model",
+   "verbatim": "The program would adopt an “end-to-end compliance business model” for these providers that would include software chip tracking.",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  },
+  {
+   "claim": "US intelligence belief on Megaspeed smuggling",
+   "verbatim": "US intelligence believes Nvidia’s chips were smuggled into China through a firm called Megaspeed, where Alice Huang was a top executive.",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  },
+  {
+   "claim": "Nvidia no comment",
+   "verbatim": "Nvidia did not return a request for comment.",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  }
+ ]
+}

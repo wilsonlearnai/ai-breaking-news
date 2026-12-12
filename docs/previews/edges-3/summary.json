@@ -1,0 +1,68 @@
+[
+ {
+  "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
+  "outlets": [
+   "The Guardian",
+   "BBC"
+  ],
+  "dir": "time-magazine-names-anthropic-ceo-dario",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single standalone fact is Time naming Dario Amodei its 2026 Person of the Year.",
+  "slide_plan_reason": "One poster: Time names Anthropic CEO Dario Amodei 2026 Person of the Year.",
+  "stage_secs": {
+   "write": 9.4,
+   "verify": 0.0,
+   "assemble": 19.9,
+   "review": 3.4
+  },
+  "detect_secs": 8.8,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Jensen Huang expresses regret in testimony before House intelligence committee",
+  "outlets": [
+   "The Guardian",
+   "CNBC",
+   "Wired",
+   "BBC"
+  ],
+  "dir": "jensen-huang-expresses-regret-in-testimo",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 1,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "Huang's own confirmation to Congress that Nvidia chips were diverted to China is the single standalone fact.",
+  "slide_plan_reason": "One poster: Huang told the House intelligence committee Nvidia chips have been diverted to China.",
+  "stage_secs": {
+   "write": 17.2,
+   "verify": 0.0,
+   "assemble": 20.1,
+   "review": 4.4
+  },
+  "detect_secs": 8.8,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]

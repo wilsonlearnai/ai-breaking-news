@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The poster is mostly good. The face is Jensen Huang, the headline is fully readable and names a clear who and a striking fact, and the layout has no blank area. The background is an aerial view and is dark and generic, but it is acceptable. The only note is a minor one about the English word 'chip' in the headline.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "raw_english",
+   "severity": "minor",
+   "detail": "Headline uses English 'chip' inside the Chinese sentence; it is a common product term, so mostly acceptable, but 芯片 would read more naturally for Malaysian Mandarin readers.",
+   "fix": "Consider replacing 'chip' with '芯片' in the headline."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
