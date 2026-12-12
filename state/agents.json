@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-12T19:17:29+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48967570358",
+ "generated_myt": "2026-12-12T19:18:58+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48967855245",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-12T19:16:28+08:00",
-   "secs": 33.6,
-   "action": "Picked: Jet2 Joins Ryanair Flagging Third-Party Breach of Passenger Data (2 outlet(s), AI: security 4/5)",
-   "story_id": "20261212-1915-jet2-joins-ryanair-flagging-third-party"
+   "status": "skipped",
+   "last_myt": "2026-12-12T19:18:58+08:00",
+   "secs": 14.9,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-12T00:26:29+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "26/26 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 24.2,
-   "story_id": null
-  },
   {
    "at": "2026-12-12T00:51:03+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; IG auto-post off",
    "secs": null,
    "story_id": "20261212-1915-jet2-joins-ryanair-flagging-third-party"
+  },
+  {
+   "at": "2026-12-12T19:18:58+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 14.9,
+   "story_id": null
   }
  ]
 }
