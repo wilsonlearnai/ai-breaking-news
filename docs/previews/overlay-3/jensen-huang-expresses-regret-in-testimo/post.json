@@ -6,10 +6,21 @@
  },
  "slides": [
   {
-   "headline": "黄仁勋称\nNvidia 芯片\n已被转运中国",
-   "hero": "转运中国",
+   "headline": "Jensen Huang\n向国会委员会认错\n称应更小心",
+   "hero": "认错",
    "layout": "poster",
-   "source": "The Guardian"
+   "source": "The Guardian",
+   "photo": "/tmp/dry/jensen-huang-expresses-regret-in-testimo/face_JensenHuang.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "crop": [
+    100,
+    50,
+    15
+   ],
+   "bg": "/tmp/dry/jensen-huang-expresses-regret-in-testimo/face_Nvidia.jpg",
+   "bg_credit": "背景：Wikimedia Commons",
+   "_bg_src": "https://upload.wikimedia.org/wikipedia/commons/7/75/2788-2888_San_Tomas_Expwy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
   }
  ]
 }

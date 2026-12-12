@@ -1,14 +1,6 @@
 {
  "pass": true,
- "summary": "The single poster is clean. Nothing is cut off, there is no stray photo or logo, and no untranslated English sentence. The one problem is that the big hero text '转运中国' repeats the last line of the headline.",
- "issues": [
-  {
-   "slide": 1,
-   "kind": "repeated_text",
-   "severity": "minor",
-   "detail": "The big hero text '转运中国' says the same thing as the last line of the headline '已被转运中国', so the poster reads the same phrase twice.",
-   "fix": "Change the hero to a different striking fact (e.g. a number or the chip scale), or shorten the headline so '转运中国' isn't repeated."
-  }
- ],
+ "summary": "Single poster. The headline is clear and readable, with no cut-off text. The face is Jensen Huang and the Nvidia building background suits the story. No problems a reader would notice.",
+ "issues": [],
  "by": "code+claude-sonnet-5-5"
 }

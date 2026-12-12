@@ -5,14 +5,14 @@
  "is_allegation": false,
  "format": "poster",
  "arc": "numbers",
- "arc_reason": "Single-fact poster, so no multi-slide arc is needed.",
- "slide_plan_reason": "One fact stands on its own: Huang told the House intelligence committee that Nvidia chips have been diverted to China, so one image is enough.",
+ "arc_reason": "One statement from the testimony stands on its own as a single announcement.",
+ "slide_plan_reason": "One image is enough: a single fact, Huang expressing regret before the House intelligence committee.",
  "slides": [
   {
    "purpose": "announcement",
    "kicker": "",
    "layout": "poster",
-   "headline": "黄仁勋称\nNvidia 芯片\n已被转运中国",
+   "headline": "Jensen Huang\n向国会委员会认错\n称应更小心",
    "size": 100,
    "attr": "",
    "body": [],
@@ -22,33 +22,37 @@
    "teaser": "",
    "face": "Jensen_Huang",
    "source": "The Guardian",
-   "hero": "转运中国",
+   "hero": "认错",
    "sub": "",
    "bg_wiki": "Nvidia"
   }
  ],
  "caption_lines": [
-  "Nvidia CEO 黄仁勋周四在美国众议院情报委员会闭门听证上作证",
-  "据 The Guardian,黄仁勋称 Nvidia 芯片「已被转运到中国」",
-  "他没有提供转运的进一步证据"
+  "Nvidia CEO Jensen Huang 在华盛顿出席美国众议院情报委员会闭门听证会，表示后悔。",
+  "据 The Guardian 取得的证词副本，他称「我应该更小心」。",
+  "他说自己没有以 Nvidia 这类公司领导人应有的方式保护设备。"
  ],
  "hashtags": [
   "#AI",
   "#AInews",
   "#Nvidia",
   "#JensenHuang",
-  "#芯片",
-  "#Megaspeed",
-  "#USChina"
+  "#AIchip",
+  "#科技新闻"
  ],
  "facts": [
   {
-   "claim": "Huang confirmed Nvidia chips have been diverted to China, without further proof",
-   "verbatim": "Huang also confirmed reports show “regrettably” that Nvidia chips “have been diverted to China”. He did not provide further proof of the diversion.",
+   "claim": "Huang expressed regret at a classified hearing in Washington DC",
+   "verbatim": "Jensen Huang expressed regret as he appeared before a classified hearing in Washington DC on Thursday",
    "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
   },
   {
-   "claim": "Huang appeared before the House intelligence committee in a closed-door session",
+   "claim": "Huang said he should have been more careful and did not protect his devices as Nvidia's leader must",
+   "verbatim": "“I did not protect [my devices] the way the leader of a company like Nvidia must,” the Nvidia CEO said in his prepared statement before the committee",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  },
+  {
+   "claim": "Huang is Nvidia CEO and appeared before House intelligence committee",
    "verbatim": "Huang took questions before a closed-door session of the intelligence committee in the US House of Representatives",
    "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
   }

@@ -13,15 +13,15 @@
   "review": {
    "pass": true,
    "major": 0,
-   "minor": 1,
+   "minor": 0,
    "why": ""
   },
-  "rewrites": 1,
+  "rewrites": 0,
   "slides": 1,
   "format": "poster",
   "arc": "numbers",
-  "arc_reason": "Single-fact poster, so no multi-slide arc is needed.",
-  "slide_plan_reason": "One fact stands on its own: Huang told the House intelligence committee that Nvidia chips have been diverted to China, so one image is enough.",
+  "arc_reason": "One statement from the testimony stands on its own as a single announcement.",
+  "slide_plan_reason": "One image is enough: a single fact, Huang expressing regret before the House intelligence committee.",
   "purposes": [
    "announcement"
   ]
