@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-12T16:16:53+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48950791113",
+ "generated_myt": "2026-12-12T16:20:47+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48951679489",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-12T16:16:53+08:00",
-   "secs": 355.1,
-   "action": "21/26 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-12T16:20:47+08:00",
+   "secs": 8.8,
+   "action": "26/26 feeds ok · 1 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-11T22:02:17+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 10.7,
-   "story_id": "20261211-2201-supermarkets-banks-government-department"
-  },
   {
    "at": "2026-12-11T22:02:24+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "21/26 feeds ok · 1 candidate(s), AI judge: none breaking",
    "secs": 355.1,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-12T16:20:47+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "26/26 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "secs": 8.8,
    "story_id": null
   }
  ]
