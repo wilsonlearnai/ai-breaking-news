@@ -1,0 +1,39 @@
+name: srctest
+# Source test (nothing posted, nothing sent): push dryrun-requests/srctest-<n>.json ({"days":3,"step":30}). Report: docs/previews/_srctest/<name>/srctest.md
+on:
+  push:
+    branches: [main]
+    paths: ["dryrun-requests/srctest-*.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  srctest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip, cache-dependency-path: requirements.txt }
+      - run: pip install -q -r requirements.txt
+      - run: npm install -g @anthropic-ai/claude-code@latest
+        continue-on-error: true
+      - name: Run source test
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          F=$(git diff --name-only HEAD~1 HEAD -- 'dryrun-requests/srctest-*.json' | tail -1)
+          D=3; S=30
+          if [ -n "$F" ]; then D=$(python -c "import json;print(json.load(open('$F')).get('days',3))"); S=$(python -c "import json;print(json.load(open('$F')).get('step',30))"); fi
+          NAME=$(basename "${F:-srctest-manual.json}" .json)
+          echo "NAME=$NAME" >> "$GITHUB_ENV"
+          python breaking/srctest.py "docs/previews/_srctest/$NAME" "$D" "$S"
+      - name: Save report
+        if: always()
+        run: |
+          git config user.name "breaking-news-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/previews/_srctest
+          git commit -qm "srctest: $NAME" && git pull -q --rebase && git push -q
