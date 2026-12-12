@@ -303,8 +303,12 @@ def main():
     if paras:  # @beritaks dateline: "<place>，<M>月<D>日 —— lead"; fix other forms and add it when missing
         dl = f"{now.month}月{now.day}日"
         m = re.match(r"^\s*([^，,—\-\d]{1,14})[，,]\s*(?:\d{1,2}\s*[A-Za-z]{3}|\d{1,2}月\d{1,2}日)\s*(?:——|—|-|–)\s*", paras[0])
-        if m: paras[0] = f"{m.group(1).strip()}，{dl} —— " + paras[0][m.end():]
-        else: paras[0] = f"{'马来西亚' if d['region'] == 'MY' else '全球'}，{dl} —— " + paras[0]
+        m2 = None if m else re.match(r"^\s*(?:\d{1,2}月\d{1,2}日|\d{1,2}\s*[A-Za-z]{3})\s*(?:——|—|-|–)\s*", paras[0])  # date-only dateline
+        if m2: m = m2
+        place = m.group(1).strip() if m and m.groups() else ""
+        if place in ("全球", "马来西亚", "国际", "海外", "世界", "全世界"): place = ""  # a real city or nothing, never a region word (@beritaks)
+        lead = paras[0][m.end():] if m else paras[0]
+        paras[0] = (f"{place}，{dl} —— " if place else f"{dl} —— ") + lead
     creds = []
     for sl in slides:  # photo credits go on their own line, once each
         for k in ("credit", "bg_credit"):
