@@ -47,6 +47,13 @@ FEEDS = {
     "NVIDIA":          ("GL", 2, True,  "https://nvidianews.nvidia.com/releases.xml"),
     "Microsoft":       ("GL", 2, True,  "https://news.microsoft.com/source/tag/ai/feed/"),
     "Meta":            ("GL", 2, True,  "https://about.fb.com/news/feed/"),                   # AI items only (TECH filter)
+    # Added 12 Dec after the source test (more breaking coverage, same Judge and bar)
+    "CNA Tech":        ("GL", 1, True,  "https://www.channelnewsasia.com/rssfeeds/8395986"),
+    "The Star Tech":   ("MY", 1, False, GN + "site:thestar.com.my/tech+when:1d"),
+    "Straits Times Tech": ("GL", 2, False, GN + "site:straitstimes.com+(tech+OR+AI+OR+chip+OR+cyber)+when:1d"),
+    "OpenAI status":   ("GL", 2, True,  "https://status.openai.com/history.rss"),
+    "Claude status":   ("GL", 2, True,  "https://status.claude.com/history.rss"),
+    "Outage news":     ("GL", 1, False, GN + "(outage+OR+%22went+down%22+OR+%22down+for+thousands%22)+(ChatGPT+OR+Google+OR+AWS+OR+Microsoft+OR+Cloudflare+OR+Instagram+OR+WhatsApp+OR+X)+when:1d"),
 }
 # Fast lane (Wilson, 10 Dec): one report is enough from an official newsroom or a wire service.
 TRUSTED = {"OpenAI", "Anthropic", "Google AI blog", "Google DeepMind", "NVIDIA", "Microsoft", "Meta", "Reuters"}
