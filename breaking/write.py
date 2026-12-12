@@ -95,8 +95,14 @@ THE POSTER (one image: a photo fills the top, the headline sits in a black band 
   Both queries must contain the real name of the company, place or product from the sources.
   bg_wiki: always "" (unused).
 - source: the outlet name(s) the fact comes from, e.g. "Reuters / CNBC".
-- caption_lines: 2-4 short lines restating the facts (same language mix), no opinion.
-- hashtags: 5-8, e.g. #AI #AInews plus topic tags, each starting with #. Add #Malaysia / #马来西亚 only if the sources mention Malaysia.
+- caption_lines: the IG caption written like a wire-news item (modelled on @beritaks), as 4 to 8 short paragraphs, each its own array item, in Chinese with English names/terms:
+  1) dateline + lead in ONE sentence: "<place>，<D> <Mon> -" then who did what (e.g. "新加坡，12 Dec - 樟宜机场确认支持系统遭黑客入侵，约 1.7M 名乘客的个人数据被盗。"). The place is where the news happened or was announced; the date is today (Malaysia date) in the form "12 Dec".
+  2) the key facts in plain declarative sentences, one or two sentences per paragraph, most important first.
+  3) direct quotes from named people as 「…」 followed by who said it and where, only if the sources have them: "「…」<name>在<occasion>说。"
+  4) background starting with "此前，" or "早前，" when the sources give it; what is still unknown or the response/denial (allegations keep 指控/否认).
+  5) last item: the credit line "来源：<outlet names>" and, when the poster photo is not a Wikimedia face, nothing else (code adds the photo credit).
+  No emoji, no opinion, no analysis, no advice, no call to action, no questions, no hashtags in these lines, no links. Every number, name and quote must be in the sources.
+- hashtags: 1-2 only, e.g. #AI快讯 plus at most one topic tag.
 - facts: for EVERY number, name and claim the poster and caption use, copy the exact supporting sentence fragment VERBATIM from a source article (8-40 words, unchanged English) and its URL. This is checked by code; a fragment that is not verbatim makes the post fail.
 - region: "MY" if the story is about Malaysia, else "GL".
 - is_allegation: true ONLY if the poster itself reports an accusation or claim of wrongdoing against a named person or company (alleged crime, fraud, smuggling, abuse, lawsuit claims) or an unconfirmed report. Plain business trouble (financing pressure, halted work, layoffs, losses), lawmakers or critics being unhappy, resignations, regulatory questions, security flaws that were fixed or confirmed by the company, and denials of ordinary facts are NOT allegations: false.

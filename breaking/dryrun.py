@@ -26,6 +26,8 @@ def tg_preview(s, out):
         txt += f"\n⏱ detect {s.get('detect_secs')}s · write {ss.get('write')}s · check {ss.get('verify')}s · design {ss.get('assemble')}s · review {ss.get('review')}s · TOTAL {tot}s"
     jpgs = sorted(out.glob("slide*.jpg"), key=lambda q: int(re.sub(r"\D", "", q.stem) or 0))
     telegram(txt, jpgs)
+    cap = out / "caption.txt"
+    if jpgs and cap.exists(): telegram("📝 Caption for the poster above:\n\n" + cap.read_text("utf-8")[:3800])
 
 import threading
 DETECT = {}

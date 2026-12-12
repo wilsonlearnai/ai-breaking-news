@@ -292,9 +292,15 @@ def main():
     post = {"meta": {"date": now.strftime("%d %b %Y").upper(), "kicker": KICK[d["region"]], "handle": HANDLE},
             "slides": slides}
     (out / "post.json").write_text(json.dumps(post, ensure_ascii=False, indent=1), "utf-8")
-    links = [a["url"] for a in arts if "news.google" not in a["url"] and not a["text"].startswith("(headline only)")][:3]
     tags = [t for t in d["hashtags"] if not (re.search(r"malaysia|马来西亚|大马", t, re.I) and not re.search(r"malaysia", src_txt, re.I))]
-    cap = "\n".join(d["caption_lines"]) + "\n\n来源：\n" + "\n".join(links) + "\n\n" + " ".join(tags[:8])
+    tags = (["#AI快讯"] + [t for t in tags if t.lower() not in ("#ai快讯", "#ai", "#ainews")])[:2]  # @beritaks style: one brand tag, at most one topic tag
+    paras = [x.strip() for x in d["caption_lines"] if x.strip()]
+    creds = []
+    for sl in slides:  # photo credits go on their own line, once each
+        for k in ("credit", "bg_credit"):
+            c = (sl.get(k) or "").strip()
+            if c and c not in creds: creds.append(c)
+    cap = "\n\n".join(paras) + ("\n\n" + " ".join(creds) if creds else "") + "\n\n" + " ".join(tags)
     (out / "caption.txt").write_text(cap, "utf-8")
     env = dict(os.environ, OUT=str(out))
     subprocess.run([sys.executable, str(ROOT / "build.py"), str(out / "post.json")], check=True, env=env)
