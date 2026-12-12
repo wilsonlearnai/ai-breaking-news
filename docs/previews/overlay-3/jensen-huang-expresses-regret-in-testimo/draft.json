@@ -1,0 +1,56 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Single-fact poster, so no multi-slide arc is needed.",
+ "slide_plan_reason": "One fact stands on its own: Huang told the House intelligence committee that Nvidia chips have been diverted to China, so one image is enough.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "黄仁勋称\nNvidia 芯片\n已被转运中国",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Jensen_Huang",
+   "source": "The Guardian",
+   "hero": "转运中国",
+   "sub": "",
+   "bg_wiki": "Nvidia"
+  }
+ ],
+ "caption_lines": [
+  "Nvidia CEO 黄仁勋周四在美国众议院情报委员会闭门听证上作证",
+  "据 The Guardian,黄仁勋称 Nvidia 芯片「已被转运到中国」",
+  "他没有提供转运的进一步证据"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Nvidia",
+  "#JensenHuang",
+  "#芯片",
+  "#Megaspeed",
+  "#USChina"
+ ],
+ "facts": [
+  {
+   "claim": "Huang confirmed Nvidia chips have been diverted to China, without further proof",
+   "verbatim": "Huang also confirmed reports show “regrettably” that Nvidia chips “have been diverted to China”. He did not provide further proof of the diversion.",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  },
+  {
+   "claim": "Huang appeared before the House intelligence committee in a closed-door session",
+   "verbatim": "Huang took questions before a closed-door session of the intelligence committee in the US House of Representatives",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  }
+ ]
+}
