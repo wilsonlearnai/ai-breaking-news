@@ -91,6 +91,8 @@ THE POSTER (one image: a photo fills the top, the headline sits in a black band 
 - hero: always "" (the poster always has a real photo; a number is never shown as a separate panel).
 - PICTURES (the poster shows a main picture in front and a related picture faintly behind it; code searches for real photos with your queries, never generated):
   FRONT: (1) if a prominent person is central to the story (they acted, were affected or spoke) AND is named in the headline or the lead of the sources, set face = their English Wikipedia page title (e.g. "Sam_Altman"). Never a private individual, never someone the sources do not name. In allegation stories a person who is not accused never gets their face. (2) Otherwise face = "" and front_query = the SPECIFIC subject, never a generic symbol: the real thing the story is about (e.g. "Ryanair aircraft", "Changi Airport terminal 3", "Nvidia H200 chip"; NOT "hacker", "data breach", "padlock"). Always fill front_query even when face is set (a fallback).
+  NUMBERS in Chinese text use Chinese units: write 170万 not 1.7M, 17亿 not 1.7B.
+  front_kind: "person" when face is set; "object" only for ONE large, clear, single thing that can stand alone cut out (an aircraft, a passport, a phone, a chip); "place" for any building, airport, terminal, campus, city or headquarters (a place is shown as one strong full-bleed photo, no cut-out). When unsure choose "place".
   BACK: bg_query = a different image of the place, product or brand at the centre of the issue (e.g. "United States Capitol" for testimony, "Ryanair headquarters Dublin" for a breach, "ChatGPT app interface" for a launch). Two to five words, the name of the organisation or place first. Never a person, never a logo, never the same subject as the front.
   Both queries must contain the real name of the company, place or product from the sources.
   bg_wiki: always "" (unused).
@@ -121,7 +123,7 @@ SCHEMA = {"type": "object", "additionalProperties": False,
     "arc_reason": {"type": "string"},
     "slide_plan_reason": {"type": "string"},
     "slides": {"type": "array", "items": {"type": "object", "additionalProperties": False,
-        "required": ["purpose", "kicker", "layout", "headline", "size", "attr", "body", "rows", "cols", "events", "teaser", "face", "source", "hero", "sub", "bg_wiki", "front_query", "bg_query"],
+        "required": ["purpose", "kicker", "layout", "headline", "size", "attr", "body", "rows", "cols", "events", "teaser", "face", "source", "hero", "sub", "bg_wiki", "front_query", "bg_query", "front_kind"],
         "properties": {"purpose": {"type": "string"}, "kicker": {"type": "string"},
                        "layout": {"type": "string", "enum": ["poster"]},
                        "headline": {"type": "string"}, "size": {"type": "integer"}, "attr": {"type": "string"},
@@ -133,7 +135,7 @@ SCHEMA = {"type": "object", "additionalProperties": False,
                        "events": {"type": "array", "items": {"type": "object", "additionalProperties": False, "required": ["date", "event"],
                                   "properties": {"date": {"type": "string"}, "event": {"type": "string"}}}},
                        "teaser": {"type": "string"}, "face": {"type": "string"}, "source": {"type": "string"},
-                       "hero": {"type": "string"}, "sub": {"type": "string"}, "bg_wiki": {"type": "string"}, "front_query": {"type": "string"}, "bg_query": {"type": "string"}}}},
+                       "hero": {"type": "string"}, "sub": {"type": "string"}, "bg_wiki": {"type": "string"}, "front_query": {"type": "string"}, "bg_query": {"type": "string"}, "front_kind": {"type": "string", "enum": ["person", "object", "place"]}}}},
     "caption_lines": {"type": "array", "items": {"type": "string"}},
     "hashtags": {"type": "array", "items": {"type": "string"}},
     "facts": {"type": "array", "items": {"type": "object", "additionalProperties": False,

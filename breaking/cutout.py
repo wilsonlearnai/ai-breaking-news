@@ -35,19 +35,32 @@ def _touch(a):
     return {"top": float((a[:t] > 128).any(axis=0).mean()) > 0.04, "left": float((a[:, :t] > 128).any(axis=1).mean()) > 0.04,
             "right": float((a[:, -t:] > 128).any(axis=1).mean()) > 0.04}
 
-def usable(im):
+def _single_big(a, big):
+    """One dominant, centred subject: the largest blob holds >=85% of the mask (no scattered clip-art); for objects it must also be large."""
+    import cv2
+    b = (a > 128).astype(np.uint8)
+    n, lab, st, cen = cv2.connectedComponentsWithStats(b, connectivity=8)
+    if n < 2: return False
+    areas = st[1:, cv2.CC_STAT_AREA]; i = int(areas.argmax())
+    if areas[i] / max(int(areas.sum()), 1) < 0.85: return False
+    if big:
+        h, w = a.shape; cx = cen[i + 1][0] / w
+        if areas[i] / (h * w) < 0.28 or not 0.3 <= cx <= 0.7: return False
+    return True
+
+def usable(im, big=False):
     """A photo can be cut out cleanly only if the subject is whole at the top and both sides (the bottom may run off: it fades into the headline band).
     Wilson, 12 Dec: never fade or clip the subject; pick another photo instead."""
     try:
         im = im.convert("RGB"); im.thumbnail((900, 900))
         a = np.asarray(mask_of(im)); cover = float((a > 128).mean())
-        return 0.12 <= cover <= 0.92 and not any(_touch(a).values())
+        return 0.12 <= cover <= 0.92 and not any(_touch(a).values()) and _single_big(a, big)
     except Exception:
         return False
 
 top_clipped = lambda im: not usable(im)  # kept for older callers
 
-def cut(im, dest):
+def cut(im, dest, big=False):
     """RGBA cut-out of the main subject, or None when the subject is not whole in the photo (top/side clipped) or the mask is unusable.
     Edges: firm alpha, 1px erode (kills the light halo), soft 2px feather. No fading of the subject anywhere."""
     try:
@@ -60,6 +73,8 @@ def cut(im, dest):
         t = _touch(a)
         if any(t.values()):
             print("cutout skipped (subject runs into the photo border:", [k for k, v in t.items() if v], ")", file=sys.stderr); return None
+        if not _single_big(a, big):
+            print('cutout skipped (not one big clear subject)', file=sys.stderr); return None
         m = m.point(lambda v: 0 if v < 70 else 255 if v > 140 else int((v - 70) / 70 * 255))
         m = m.filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(2.0))
         rgba = im.copy(); rgba.putalpha(m)

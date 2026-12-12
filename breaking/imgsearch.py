@@ -10,7 +10,7 @@ from concurrent.futures import ThreadPoolExecutor
 UA = {"User-Agent": "ai-breaking-news/1.0 (news poster renderer)"}
 STOCK = re.compile(r"shutterstock|alamy|gettyimages|istockphoto|dreamstime|depositphotos|123rf|adobestock|stock\.adobe|pinterest|"
                    r"facebook|instagram|tiktok|twimg|redd\.it|reddit|vecteezy|freepik|pngtree|pngwing|pngimg|clipart|logos?\.|"
-                   r"wallpaper|stock|watermark|alamyimages|bigstock|canstock|pond5|agefotostock|eyeem", re.I)
+                   r"youtube|youtu\.be|ytimg|vimeo|dailymotion|fbcdn|wallpaper|stock|watermark|alamyimages|bigstock|canstock|pond5|agefotostock|eyeem", re.I)
 BAD_WORD = re.compile(r"\b(cover|magazine|front[ -]page|logo|icon|flag|map|chart|diagram|poster|screenshot|stock photo|vector)\b|封面|杂志", re.I)
 
 def _get(url, timeout=25):
@@ -63,6 +63,24 @@ def sharp(im):
     lap = g[1:-1, 1:-1] * 4 - g[:-2, 1:-1] - g[2:, 1:-1] - g[1:-1, :-2] - g[1:-1, 2:]
     return float(lap.var())
 
+def has_text(im):
+    """True when the photo carries big burned-in text (video thumbnail, titled banner): text-like wide dense blobs covering >2.5% of the frame."""
+    try:
+        import cv2
+        g = np.asarray(im.convert("L").resize((640, max(1, int(640 * im.height / im.width)))))
+        grad = cv2.morphologyEx(g, cv2.MORPH_GRADIENT, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (3, 3)))
+        _, bw = cv2.threshold(grad, 0, 255, cv2.THRESH_BINARY | cv2.THRESH_OTSU)
+        bw = cv2.morphologyEx(bw, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_RECT, (15, 3)))
+        cs, _ = cv2.findContours(bw, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+        H, W = g.shape; area = 0
+        for c in cs:
+            x, y, w, h = cv2.boundingRect(c)
+            if w > 60 and 10 < h < 0.14 * H and w / h > 2.5 and cv2.contourArea(c) / (w * h) > 0.55 and cv2.countNonZero(bw[y:y+h, x:x+w]) / (w * h) > 0.6:
+                area += w * h
+        return area / (H * W) > 0.025
+    except Exception:
+        return False
+
 def _check(c, who_ok, helpers, toks, reject=None):
     """Download one candidate, apply the hard photo rules, and score it. Returns (score, image) or None."""
     fetch, flat_card, n_faces = helpers
@@ -76,6 +94,7 @@ def _check(c, who_ok, helpers, toks, reject=None):
         im = fetch(u)
         if im.width < 900 or im.width / im.height < 0.9 or flat_card(im): return None
         if not who_ok and n_faces(im) > 0: return None
+        if has_text(im): return None
         if reject and reject(im): return None
         sc = 3 * min(hits, 3) + (3 if NEWS.search(c["credit"] + " " + (c.get("page") or "")) else 0) + (1 if im.width >= 1600 else 0) + min(sharp(im) / 150, 3)
         return sc, im

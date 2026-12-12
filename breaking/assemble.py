@@ -189,10 +189,14 @@ def poster_images(s, pool, out, src_txt):
             if alt:
                 cut = cutout.cut(Image.open(alt["path"]), out / "cut_main.png")
                 if cut: front = dict(alt, face=True, who={who})
+    kind = s.get("front_kind") or "object"
+    if not front and q and kind == "place":  # places: one strong real photo full-bleed, no cut-out, no second image
+        return web_photo(q, out), None, None
     if not front and q:
-        front = web_photo(q, out, reject=lambda im: not cutout.usable(im))  # subject whole in frame, so it can be cut out
-        if front: cut = cutout.cut(Image.open(front["path"]), out / "cut_main.png")
-        if not front:  # nothing cuts out cleanly: a plain photo of the subject (no overlay)
+        big = kind != "person"
+        front = web_photo(q, out, reject=lambda im: not cutout.usable(im, big))  # one big whole subject, so it can be cut out
+        if front: cut = cutout.cut(Image.open(front["path"]), out / "cut_main.png", big)
+        if not front:  # nothing cuts out cleanly: a plain full-bleed photo of the subject (no overlay)
             front = web_photo(q, out)
     back = None
     bq = (s.get("bg_query") or "").strip()
@@ -202,6 +206,14 @@ def poster_images(s, pool, out, src_txt):
             toks = imgsearch.tokens(bq)
             back = next((p for p in pool if p is not front and not p.get("who") and p.get("fit") != "contain" and any(t in (p.get("text", "") + p["_src"]).lower() for t in toks)), None)
     return front, back, cut
+
+def cn_nums(t):
+    """1.7M / 1.7 million -> 170万 ; 1.7B / 1.7 billion -> 17亿 (Chinese number units, deterministic)."""
+    def f(m):
+        n = float(m.group(1).replace(",", "")); u = m.group(2).lower()
+        v = n * 100 if u in ("m", "million") else n * 10
+        return f"{v:.10g}" + ("万" if u in ("m", "million") else "亿")
+    return re.sub(r"(?<![\w.])(\d+(?:[.,]\d+)?)\s?(million|billion|M|B)\b", f, t or "")
 
 def slide_txt(s):
     return " ".join([s.get("headline", ""), s.get("attr", ""), *s.get("body", []),
@@ -229,6 +241,8 @@ def main():
     for i, s in enumerate(d["slides"]):
         lay = s.get("layout") or "photo"
         sl = {k: s[k] for k in ("kicker", "headline", "attr", "teaser", "hero", "sub") if s.get(k)}
+        for k in ("headline", "sub", "attr"):
+            if k in sl: sl[k] = cn_nums(sl[k])
         # writer JSON uses objects (strict schema); build.py takes pairs
         if s.get("rows"): sl["rows"] = [[r["k"], r["v"]] for r in s["rows"]]
         if s.get("events"): sl["events"] = [[e["date"], e["event"]] for e in s["events"]]
@@ -299,7 +313,7 @@ def main():
     (out / "post.json").write_text(json.dumps(post, ensure_ascii=False, indent=1), "utf-8")
     tags = [t for t in d["hashtags"] if not (re.search(r"malaysia|马来西亚|大马", t, re.I) and not re.search(r"malaysia", src_txt, re.I))]
     tags = (["#AI快讯"] + [t for t in tags if t.lower() not in ("#ai快讯", "#ai", "#ainews")])[:2]  # @beritaks style: one brand tag, at most one topic tag
-    paras = [x.strip() for x in d["caption_lines"] if x.strip()]
+    paras = [cn_nums(x.strip()) for x in d["caption_lines"] if x.strip()]
     if paras:  # @beritaks dateline: "<place>，<M>月<D>日 —— lead"; fix other forms and add it when missing
         dl = f"{now.month}月{now.day}日"
         m = re.match(r"^\s*([^，,—\-\d]{1,14})[，,]\s*(?:\d{1,2}\s*[A-Za-z]{3}|\d{1,2}月\d{1,2}日)\s*(?:——|—|-|–)\s*", paras[0])
