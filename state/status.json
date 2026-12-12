@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-12T14:15+08:00",
+ "generated_myt": "2026-12-12T15:10+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-12T14:15+08:00",
+ "last_run_myt": "2026-12-12T15:10+08:00",
  "runs_24h": 288,
  "failed_runs_24h": 3,
  "avg_gap_min": 5.0,
  "max_gap_min": 10.2,
  "stories_24h": {
   "held": 4,
-  "ready": 2,
+  "ready": 3,
   "error": 1
  },
  "stories": [
@@ -54,10 +54,14 @@
    "status": "held",
    "headline": "Introducing GPT‑6.3 Astra",
    "why": "Reviewer: slide 1 bad_photo: The picture is a video title-card still with embedded English text, 'Introducing GPT-6.3 Astra'. It reads as a screenshot of text and competes with the headline. The text is small and sits in the middle of a mostly dark image."
+  },
+  {
+   "at": "2026-12-12T14:50+08:00",
+   "status": "ready",
+   "headline": "Ryanair reports data breach affecting 500,000 passengers",
+   "why": ""
   }
  ],
  "failing_feeds": {},
- "open_problems": {
-  "failing": "3 watcher runs failed in the last hour. Latest: https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48939223398"
- }
+ "open_problems": {}
 }
