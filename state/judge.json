@@ -173,5 +173,12 @@
   "audience_fit": 4,
   "reason": "New wave of data breaches hit Premier Inn, Gumtree, Jet2, Wizz Air after Ryanair.",
   "outlets": 1
+ },
+ "companies-cyberattack-onslaught-racing-shuffling": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Trend feature on security hiring amid attacks; no concrete new event.",
+  "outlets": 1
  }
 }
