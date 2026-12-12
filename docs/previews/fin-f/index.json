@@ -1,0 +1,16 @@
+{
+ "run": "fin-f",
+ "stories": [
+  {
+   "dir": "ai-fintech-rogo-hits-3-75b-valuation-8-m",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  }
+ ]
+}

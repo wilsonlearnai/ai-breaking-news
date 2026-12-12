@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Rogo 融资\nUS$40000万\n估值 US$37.5亿",
+   "layout": "poster",
+   "source": "TechCrunch",
+   "cutout_kind": "place",
+   "photo": "/tmp/dry/ai-fintech-rogo-hits-3-75b-valuation-8-m/web_0123171b.jpg",
+   "credit": "图片：Office Snapshots",
+   "_src": "https://officesnapshots.com/2019/01/07/general-catalyst-offices-san-francisco/",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/ai-fintech-rogo-hits-3-75b-valuation-8-m/web_d3245f08.jpg",
+   "bg_credit": "背景：Office Snapshots",
+   "_bg_src": "https://officesnapshots.com/2024/02/14/bessemer-venture-partners-offices-new-york-city/",
+   "cutout": "/tmp/dry/ai-fintech-rogo-hits-3-75b-valuation-8-m/cut_main.png"
+  }
+ ]
+}

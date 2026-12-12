@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and the hook is acceptable. The photo is a problem: it is an unrelated office image with a ghosted double layer and a visible Bessemer wordmark.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is a generic office/meeting-room render with a ghosted cut-out foreground over a background. A partly visible Bessemer Venture Partners wordmark appears on the wall. It has nothing to do with Rogo, and the doubled image looks odd.",
+   "fix": "Replace it with a single clean photo tied to Rogo (the product, founders or a logo-free relevant image). Remove the Bessemer wordmark and the cut-out overlay."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

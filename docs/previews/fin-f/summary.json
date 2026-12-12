@@ -1,0 +1,33 @@
+[
+ {
+  "headline": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+  "outlets": [
+   "TechCrunch"
+  ],
+  "dir": "ai-fintech-rogo-hits-3-75b-valuation-8-m",
+  "result": "held",
+  "checker": "HOLD:\n- fewer than 2 outlets clearly match the story",
+  "review": {
+   "pass": false,
+   "major": 1,
+   "minor": 0,
+   "why": "slide 1 bad_photo: The picture is a generic office/meeting-room render with a ghosted cut-out foreground over a background. A partly visible Bessemer Venture Partners wordmark appears on the wall. It has nothing to do with Rogo, and the doubled image looks odd."
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The US$400M Series E at a US$3.75B valuation is the single striking fact.",
+  "slide_plan_reason": "One poster states Rogo's US$400M raise and its US$3.75B valuation.",
+  "stage_secs": {
+   "write": 17.2,
+   "verify": 0.0,
+   "assemble": 37.9,
+   "review": 8.1
+  },
+  "detect_secs": 9.5,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]
