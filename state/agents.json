@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-13T01:10:59+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49002050912",
+ "generated_myt": "2026-12-13T04:06:10+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49020065841",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-13T01:10:59+08:00",
-   "secs": 15.4,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-13T04:06:10+08:00",
+   "secs": 14.6,
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-12T04:01:57+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · One launch fact, so a single poster is enough. · The story is one announcement: GPT-6.3 Astra can perceive sound and motion ",
-   "secs": 11.4,
-   "story_id": "20261212-0401-introducing-gpt-6-3-astra"
-  },
   {
    "at": "2026-12-12T04:01:57+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "secs": 15.4,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-13T04:06:10+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "secs": 14.6,
    "story_id": null
   }
  ]
