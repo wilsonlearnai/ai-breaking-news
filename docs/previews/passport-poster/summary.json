@@ -1,0 +1,35 @@
+[
+ {
+  "headline": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+  "outlets": [
+   "CNBC",
+   "Ars Technica",
+   "Engadget"
+  ],
+  "dir": "border-cybersecurity-flaws-exposed-passp",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single standalone fact is OpenAI confirming Altman was impacted and he replaced his passport.",
+  "slide_plan_reason": "One poster: OpenAI confirmed Altman was impacted and he replaced his passport, with Altman's face and an OpenAI photo.",
+  "stage_secs": {
+   "write": 17.0,
+   "verify": 0.0,
+   "assemble": 10.7,
+   "review": 8.7
+  },
+  "detect_secs": 13.4,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]

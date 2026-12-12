@@ -1,0 +1,16 @@
+{
+ "run": "passport-poster",
+ "stories": [
+  {
+   "dir": "border-cybersecurity-flaws-exposed-passp",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  }
+ ]
+}

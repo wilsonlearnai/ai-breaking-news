@@ -1,0 +1,22 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Altman 护照\n资料曝光\nOpenAI 确认",
+   "layout": "poster",
+   "source": "Ars Technica",
+   "photo": "/tmp/dry/border-cybersecurity-flaws-exposed-passp/photo1.jpg",
+   "credit": "图片：Ars Technica",
+   "_src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-74618124-1152x648.jpg",
+   "crop": [
+    100,
+    50,
+    30
+   ]
+  }
+ ]
+}
