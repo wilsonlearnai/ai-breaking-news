@@ -50,7 +50,7 @@ FEEDS = {
 }
 # Fast lane (Wilson, 10 Dec): one report is enough from an official newsroom or a wire service.
 TRUSTED = {"OpenAI", "Anthropic", "Google AI blog", "Google DeepMind", "NVIDIA", "Microsoft", "Meta", "Reuters"}
-FAST_MAX_AGE_H = 2      # fast lane only for fresh items
+FAST_MAX_AGE_H = 8      # single trusted outlet: allowed up to 8h old (Wilson 12 Dec 'yes 1'; was 2h)
 NEWSY = r"launch|introduc|announc|releas|unveil|rolls? out|now available|GPT-?\d|gemini \d|llama \d|model|acqui|merger|invest|billion|partnership|deal|price|ban|lawsuit|sues|resign|appoint|ceo|export|outage|breach"
 ROUTINE = r"customer|case study|how .{0,40} uses|webinar|podcast|recap|tips|guide to|best practices|event|livestream|hackathon|community|spotlight|story of"
 TECH_OLD = {r"\bAI\b": 3, r"artificial intelligence": 3, r"\bchips?\b": 2, r"semiconductor": 2, r"data ?cent(er|re)s?": 2,
@@ -77,6 +77,7 @@ STOP = set("the a an of to in on for and with by at from is are as its it be new
 TOPUP_WINDOW_H = 20     # top-up mode looks back this far
 TOPUP_BAR = 0.6         # top-up mode: score bar x this
 WINDOW_H = 6           # only stories first seen in the last N hours
+SINGLE_MIN_SCORE = 8  # single trusted outlet (was 11); the judge still needs audience_fit>=4
 MIN_OUTLETS = 2        # independent outlets reporting it (Wilson's 2-outlet rule)
 MIN_SCORE = 12         # total score to count as "big"
 MIN_SCORE_MY = 8       # Malaysia stories: lower bar (fewer outlets cover local news)
@@ -273,7 +274,7 @@ def candidates(cl, seen_keys, test=False, limit=8, topup=False):
             if not test and (c["age_h"] > (TOPUP_WINDOW_H if topup else WINDOW_H) or c["score"] < bar): continue
             lane = "multi"
         else:
-            if test or c["age_h"] > FAST_MAX_AGE_H or c["score"] < 11: continue
+            if test or c["age_h"] > FAST_MAX_AGE_H or c["score"] < SINGLE_MIN_SCORE: continue
             if not any(FEEDS.get(s["outlet"], (0, 1))[1] >= 2 for s in c["sources"]): continue
             lane = "single"
         if not any(s["readable"] for s in c["sources"]): continue

@@ -86,6 +86,8 @@ def main():
     items = [i for i in watch.fetch_all() if (now - dt.datetime.fromisoformat(i["date"])).total_seconds() < hours * 3600]
     cl = [watch.score(c, now) for c in watch.cluster(items)]
     cl = [c for c in cl if c["tech"] >= 3 and any(s["readable"] for s in c["sources"])]
+    for c in cl:  # same single-trusted-outlet rule as the live Scout
+        if c["outlets"] < watch.MIN_OUTLETS and any(watch.FEEDS.get(x["outlet"], (0, 1))[1] >= 2 for x in c["sources"]): c["fast_lane"] = True
     cl.sort(key=lambda c: -c["score"])
     cl = [c for c in cl if slug_of(c) not in done]
     picked = []
