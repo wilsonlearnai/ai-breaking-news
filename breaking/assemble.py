@@ -154,12 +154,12 @@ def wiki_bg(title, out, src_txt):
     except Exception: return None
     return {"path": ph["path"], "credit": "背景：Wikimedia Commons", "_src": ph["_src"]}
 
-def web_photo(query, out, who_ok=False):
+def web_photo(query, out, who_ok=False, exclude=()):
     """Real online photo of the entity (SerpAPI Google Images if SERPAPI_KEY is set, else Wikimedia Commons / Openverse). Never raises."""
     if not query: return None
     try:
         import imgsearch
-        return imgsearch.find(query, out, who_ok, (fetch, flat_card, n_faces))
+        return imgsearch.find(query, out, who_ok, (fetch, flat_card, n_faces), set(exclude))
     except Exception as e:
         print("web photo failed", e, file=sys.stderr); return None
 
@@ -241,15 +241,15 @@ def main():
             sl["layout"] = "text"
         if lay == "poster" and not ph:  # no face, no article photo, no web photo: never a number-only panel (Wilson, 12 Dec): hold the story
             print("POSTER_NO_PHOTO: no real photo found for this poster; held", file=sys.stderr); sys.exit(3)
-        if lay == "poster" and ph and ph.get("face"):  # person in front, issue imagery behind: a real article image with no person in it
+        if lay == "poster" and ph and ph.get("fit") != "contain":  # main subject in front (person, plane, passport, building...), a different related real image faintly behind
             bg = next((p for p in pool if p is not ph and not p.get("who") and p.get("fit") != "contain"), None)
             if bg:
                 sl["bg"] = bg["path"]; sl["bg_credit"] = bg["credit"].replace("图片：", "背景：", 1); sl["_bg_src"] = bg["_src"]
             elif s.get("bg_wiki"):  # no person-free article image: the Writer names the organisation/place whose Wikipedia photo fits
                 bw = wiki_bg(s["bg_wiki"], out, src_txt)
                 if bw: sl["bg"] = bw["path"]; sl["bg_credit"] = bw["credit"]; sl["_bg_src"] = bw["_src"]
-            if not sl.get("bg") and entity_of(s):  # still nothing: a real person-free photo from a web search
-                bw = web_photo(entity_of(s), out)
+            if not sl.get("bg") and entity_of(s):  # still nothing: a different real person-free photo from a web search (never the main photo itself)
+                bw = web_photo(entity_of(s), out, exclude={ph.get("_src"), sl.get("photo")})
                 if bw: sl["bg"] = bw["path"]; sl["bg_credit"] = bw["credit"].replace("图片：", "背景：", 1); sl["_bg_src"] = bw["_src"]
         slides.append(sl)
     post = {"meta": {"date": now.strftime("%d %b %Y").upper(), "kicker": KICK[d["region"]], "handle": HANDLE},

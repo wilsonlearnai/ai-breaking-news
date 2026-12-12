@@ -62,14 +62,14 @@ def _check(c, who_ok, helpers):
     except Exception:
         return None
 
-def find(query, out, who_ok, helpers):
+def find(query, out, who_ok, helpers, exclude=()):
     """helpers = (fetch, flat_card, n_faces) from assemble.py. Returns the first candidate that passes, in source order."""
     out = pathlib.Path(out)
     sources = []
     if os.environ.get("SERPAPI_KEY", "").strip(): sources.append(("serpapi", lambda: serp(query, os.environ["SERPAPI_KEY"].strip())))
     sources += [("commons", lambda: commons(query)), ("openverse", lambda: openverse(query))]
     for name, fn in sources:
-        try: cands = [c for c in fn() if c.get("url")]
+        try: cands = [c for c in fn() if c.get("url") and c["url"] not in exclude and c.get("page") not in exclude]
         except Exception as e:
             print(f"imgsearch {name} failed: {str(e)[:100]}", file=sys.stderr); continue
         with ThreadPoolExecutor(6) as ex: ims = list(ex.map(lambda c: _check(c, who_ok, helpers), cands))
