@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-12T10:55+08:00",
+ "generated_myt": "2026-12-12T11:01+08:00",
  "top": [
   {
    "key": "6.3-astra-gpt-introducing",
@@ -7,6 +7,13 @@
    "score": 43,
    "bar": 12,
    "outlets": 6
+  },
+  {
+   "key": "grilling-looking-nvidia-security-strategy",
+   "headline": "Looking back - Trump fee, China strategy, security lapses: Nvidia CEO Jensen Huang’s closed-door grilling",
+   "score": 26,
+   "bar": 12,
+   "outlets": 4
   },
   {
    "key": "anthropic-datacentre-financing-nscale-pressures",
@@ -28,13 +35,6 @@
    "score": 21,
    "bar": 12,
    "outlets": 3
-  },
-  {
-   "key": "anthropic-coreweave-enter-nasdaq-reshuffle",
-   "headline": "Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle",
-   "score": 20.8,
-   "bar": 12,
-   "outlets": 2
   }
  ]
 }
