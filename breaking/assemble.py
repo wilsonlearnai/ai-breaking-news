@@ -115,7 +115,7 @@ def article_photos(out, names):
             print("photo skipped (old upload, not a person of this story):", c["url"][:80], file=sys.stderr); continue
         p = out / f"photo{len(got)+1}.jpg"; c["im"].save(p, quality=90)
         ph = {"path": str(p), "credit": f"图片：{c['outlet']}", "_src": c["url"],
-              "who": who}
+              "who": who, "text": c["text"]}
         if is_graphic(c["im"], c["url"]): ph["fit"] = "contain"
         got.append(ph)
     return got
@@ -218,6 +218,11 @@ def main():
             elif lay == "poster":  # no article photo at all: look for a real one online (never generated)
                 ph = web_photo(entity_of(s), out)
                 if ph: print("poster photo from web search:", ph["credit"], file=sys.stderr)
+            if lay == "poster" and ph and not ph.get("face") and entity_of(s):  # generic article photo (no word of the entity in its alt/caption/url)? try a real, specific one first
+                toks = [w.lower() for w in re.findall(r"[A-Za-z0-9]{4,}", entity_of(s))]
+                if toks and not any(t in (ph.get("text", "") or "").lower() for t in toks):
+                    wp = web_photo(entity_of(s), out)
+                    if wp: print("generic article photo replaced by web search:", wp["credit"], file=sys.stderr); ph = wp
         if ph and ph.get("who"):  # a photo of X never sits on a slide that names Y but not X
             here = {m for m in anyone if re.search(rf"\b{re.escape(m)}\b", slide_txt(s), re.I)}
             if here and not (ph["who"] & here): ph = None
