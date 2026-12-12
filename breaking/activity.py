@@ -50,9 +50,12 @@ def main():
         n = len((snap or {}).get("stories", []))
         line = f"🔎 {t}: " + (f"{n} stories checked, nothing big and new" if snap else "check skipped (daily cap / gap)")
         if new and not first_run: line += f" ({len(new)} new, below the bar)"
+    if st == "none":  # quiet check: only one "all quiet" line per hour
+        if since < HEARTBEAT_MIN: line = None
+        else: line = f"🔎 {t}: all quiet, {len((snap or {}).get('stories', []))} stories checked"
     chat = os.environ.get("TG_LOG_CHAT_ID") or os.environ.get("TG_CHAT_ID")
     if chat: os.environ["TG_CHAT_ID"] = chat
-    if os.environ.get("ACTIVITY_LOG", "on") != "off" and telegram(line): mem["last_sent"] = now.isoformat()
+    if line and os.environ.get("ACTIVITY_LOG", "on") != "off" and telegram(line): mem["last_sent"] = now.isoformat()
     if snap:
         mem["urls"] = (mem["urls"] + [u for s in snap["stories"] for u in s["urls"] if u not in known])[-3000:]
     if jd: mem["jk"] = (mem.get("jk", []) + [x["key"] for x in jd["cands"] if x["key"] not in jk])[-500:]
