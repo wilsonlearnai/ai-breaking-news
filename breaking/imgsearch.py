@@ -75,7 +75,7 @@ def find(query, out, who_ok, helpers, exclude=()):
         with ThreadPoolExecutor(6) as ex: ims = list(ex.map(lambda c: _check(c, who_ok, helpers), cands))
         for c, im in zip(cands, ims):
             if im is None: continue
-            p = out / f"web_{hashlib.md5(c['url'].encode()).hexdigest()[:8]}.jpg"; im.save(p, quality=90)
+            p = out / f"web_{hashlib.md5(c['url'].encode()).hexdigest()[:8]}.jpg"; im.thumbnail((2400, 2400)); im.save(p, quality=90)
             print(f"imgsearch {name}: {query!r} -> {c['url'][:90]}", file=sys.stderr)
             return {"path": str(p), "credit": c["credit"], "_src": c["page"]}
     print(f"imgsearch: nothing usable for {query!r}", file=sys.stderr)

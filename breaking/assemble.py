@@ -134,6 +134,7 @@ def face_photo(title, out, src_txt):
         if not url or url.lower().endswith((".svg", ".png")): return None
         im = fetch(url)
         if im.width < 600: return None
+        im.thumbnail((2400, 2400))
         p = out / f"face_{re.sub(r'[^A-Za-z0-9]', '', title)}.jpg"; im.save(p, quality=90)
         return {"path": str(p), "credit": "图片：Wikimedia Commons", "_src": url, "face": True}
     except Exception as e:
