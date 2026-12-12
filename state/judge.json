@@ -201,5 +201,12 @@
   "audience_fit": 3,
   "reason": "New cyberattack on LOT Polish Airlines' external service provider reported an hour ago.",
   "outlets": 2
+ },
+ "affair-answers-jensen-looming-questions": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Guardian explainer on unanswered questions after Huang's hearings; follow-up analysis, not a new concrete event.",
+  "outlets": 1
  }
 }
