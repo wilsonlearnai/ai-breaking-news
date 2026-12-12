@@ -1,0 +1,97 @@
+[
+ {
+  "headline": "How much water and electricity does AI use?",
+  "outlets": [
+   "OpenAI",
+   "Malay Mail"
+  ],
+  "dir": "how-much-water-and-electricity-does-ai-u",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One striking number: 2.9Wh average electricity per ChatGPT query, from OpenAI's first detailed study.",
+  "slide_plan_reason": "The poster states one fact: OpenAI's average ChatGPT query uses 2.9 watt-hours of electricity.",
+  "stage_secs": {
+   "write": 17.8,
+   "verify": 0.1,
+   "assemble": 23.7,
+   "review": 3.3
+  },
+  "detect_secs": 9.3,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+  "outlets": [
+   "OpenAI"
+  ],
+  "dir": "openai-and-moonshot-partner-to-introduce",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One concrete action: OpenAI can pause accounts for 24 hours over persistent violence-related conversations.",
+  "slide_plan_reason": "The 24-hour account pause is the clearest standalone fact in OpenAI's announcement.",
+  "stage_secs": {
+   "write": 11.9,
+   "verify": 0.0,
+   "assemble": 29.3,
+   "review": 5.1
+  },
+  "detect_secs": 9.3,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "AI attacks targeted at least 17 US states’ unemployment systems",
+  "outlets": [
+   "The Guardian",
+   "Engadget"
+  ],
+  "dir": "ai-attacks-targeted-at-least-17-us-state",
+  "result": "held",
+  "checker": "OK",
+  "review": {
+   "pass": false,
+   "major": 1,
+   "minor": 0,
+   "why": "slide 1 bad_photo: The foreground photo is a Department of Labor signage slab, a cut-out that floats at the right edge. The cell tower overlaps the Maryland State House, and the background is very dark. The composite looks messy and unclear. The two images do not clearly tell the 'AI attack on state"
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "至少17个州和至少7个州入口下线是最突出的数字。",
+  "slide_plan_reason": "一个事实：AI 攻击打击至少17个美国州的失业系统，至少7州下线。",
+  "stage_secs": {
+   "write": 33.5,
+   "verify": 0.0,
+   "assemble": 44.4,
+   "review": 10.9
+  },
+  "detect_secs": 9.3,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]

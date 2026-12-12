@@ -1,0 +1,83 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One striking number: 2.9Wh average electricity per ChatGPT query, from OpenAI's first detailed study.",
+ "slide_plan_reason": "The poster states one fact: OpenAI's average ChatGPT query uses 2.9 watt-hours of electricity.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "OpenAI 公布\nChatGPT 每次\n平均耗电2.9Wh",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Malay Mail / AFP / OpenAI",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "ChatGPT app interface",
+   "bg_query": "OpenAI headquarters San Francisco",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "旧金山，12月10日 —— OpenAI 发布首份详细研究，称 ChatGPT 每次 query 平均耗电 2.9 watt-hours。",
+  "OpenAI 表示，这相当于电视播放略多于两分钟的耗电量。平均耗电量接近中位数的九倍。",
+  "OpenAI 称，每次 query 平均在 data centre 用水近 1 毫升，另外为美国设施发电还需要 11 毫升水。",
+  "「这是首份同时报告 data centre 用水，以及为 AI query 发电所耗水量的业界研究。」OpenAI 在报告中说。",
+  "Sustainable AI Group 联合创办人 Sasha Luccioni 称，这是迄今 AI model 开发商最全面的披露。",
+  "此前，Google 去年只提供了 Gemini 文字 prompt 的中位数耗电估算。",
+  "来源：Malay Mail / AFP / OpenAI"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#OpenAI"
+ ],
+ "facts": [
+  {
+   "claim": "OpenAI released first detailed study; average query 2.9 watt-hours",
+   "verbatim": "OpenAI has released its first detailed study on ChatGPT’s energy and water use, saying an average query consumes 2.9 watt-hours of electricity",
+   "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/10/how-thirsty-is-chatgpt-one-query-uses-as-much-as-1ml-water-and-as-much-power-as-two-minutes-of-tv-openai-says/246673"
+  },
+  {
+   "claim": "Dateline San Francisco, Dec 10; equals slightly more than two minutes of TV",
+   "verbatim": "SAN FRANCISCO, Dec 10 — OpenAI on Wednesday unveiled its first detailed study on ChatGPT’s energy and water consumption, revealing that an average query consumes as much electricity as slightly more than two minutes of television viewing.",
+   "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/10/how-thirsty-is-chatgpt-one-query-uses-as-much-as-1ml-water-and-as-much-power-as-two-minutes-of-tv-openai-says/246673"
+  },
+  {
+   "claim": "Average is nearly nine times the median",
+   "verbatim": "OpenAI said that the average electricity consumption per query was nearly nine times the median",
+   "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/10/how-thirsty-is-chatgpt-one-query-uses-as-much-as-1ml-water-and-as-much-power-as-two-minutes-of-tv-openai-says/246673"
+  },
+  {
+   "claim": "Water: nearly 1ml at data centre plus 11ml for electricity",
+   "verbatim": "a single query also required nearly one millilitre of water – about one-fifth of a teaspoon – at the data centre, as well as an additional 11 millilitres to generate the electricity",
+   "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/10/how-thirsty-is-chatgpt-one-query-uses-as-much-as-1ml-water-and-as-much-power-as-two-minutes-of-tv-openai-says/246673"
+  },
+  {
+   "claim": "OpenAI quote on first industry study",
+   "verbatim": "This is the first industry study to report both the water consumed at data centres and the water consumed to generate the electricity used to answer AI queries,” OpenAI said in a report.",
+   "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/10/how-thirsty-is-chatgpt-one-query-uses-as-much-as-1ml-water-and-as-much-power-as-two-minutes-of-tv-openai-says/246673"
+  },
+  {
+   "claim": "Luccioni comment",
+   "verbatim": "Sasha Luccioni, co-founder of the research firm Sustainable AI Group, said it was “the most comprehensive disclosure of any AI model developer to date.”",
+   "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/10/how-thirsty-is-chatgpt-one-query-uses-as-much-as-1ml-water-and-as-much-power-as-two-minutes-of-tv-openai-says/246673"
+  },
+  {
+   "claim": "Google last year gave only median estimate for Gemini",
+   "verbatim": "Last year, Google provided only an estimate of the median energy consumption for a text-based prompt on its AI assistant Gemini.",
+   "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/10/how-thirsty-is-chatgpt-one-query-uses-as-much-as-1ml-water-and-as-much-power-as-two-minutes-of-tv-openai-says/246673"
+  }
+ ]
+}

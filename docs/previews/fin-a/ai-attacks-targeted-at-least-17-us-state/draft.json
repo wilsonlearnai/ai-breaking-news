@@ -1,0 +1,70 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "至少17个州和至少7个州入口下线是最突出的数字。",
+ "slide_plan_reason": "一个事实：AI 攻击打击至少17个美国州的失业系统，至少7州下线。",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "AI攻击至少17州\n失业系统\n至少7州已下线",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Guardian / Engadget",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "United States Department of Labor headquarters building",
+   "bg_query": "Maryland State House Annapolis",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月9日 —— 据 The Guardian 引述 Washington Post 和 Associated Press 报道，AI 攻击在过去六天打击至少 17 个美国州的失业系统。",
+  "至少 7 个州已将网上入口下线。攻击据报从上周五开始。",
+  "一名受影响州份的官员向 AP 透露，失业保险申请中出现已故人士的申请激增，申请人的电邮和银行资料也出现异常多的更改。",
+  "美国劳工部监察长办公室表示已留意到影响各州劳工机构的网络安全事件。劳工部称已展开正式调查。",
+  "来源：The Guardian / Engadget"
+ ],
+ "hashtags": [
+  "#AI快讯"
+ ],
+ "facts": [
+  {
+   "claim": "AI attacks hit at least 17 states' unemployment systems, at least seven portals offline",
+   "verbatim": "Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline",
+   "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems"
+  },
+  {
+   "claim": "Attacks began on Friday",
+   "verbatim": "the US Department of Labor was told in a meeting with states on Wednesday about the attacks, which began on Friday",
+   "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems"
+  },
+  {
+   "claim": "Spikes in claims from deceased people and changes to email and banking info",
+   "verbatim": "there had been spikes in unemployment insurance claims from deceased people and an unusual number of changes to claimants’ email and banking information",
+   "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems"
+  },
+  {
+   "claim": "Labor Department says it launched an official investigation",
+   "verbatim": "The US Labor Department, however, is acknowledging the issue and says it has launched an official investigation.",
+   "url": "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/"
+  },
+  {
+   "claim": "Inspector General office statement",
+   "verbatim": "The US Department of Labor Office of Inspector General is aware of cybersecurity incidents affecting state workforce agencies",
+   "url": "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/"
+  }
+ ]
+}

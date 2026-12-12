@@ -1,0 +1,38 @@
+{
+ "run": "fin-a",
+ "stories": [
+  {
+   "dir": "ai-attacks-targeted-at-least-17-us-state",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  },
+  {
+   "dir": "how-much-water-and-electricity-does-ai-u",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  },
+  {
+   "dir": "openai-and-moonshot-partner-to-introduce",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  }
+ ]
+}

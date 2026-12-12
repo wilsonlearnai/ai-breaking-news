@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "OpenAI 宣布\n暴力对话可结束\n账户暂停24小时",
+   "layout": "poster",
+   "source": "OpenAI",
+   "cutout_kind": "object",
+   "photo": "/tmp/dry/openai-and-moonshot-partner-to-introduce/web_887a6faa.jpg",
+   "credit": "图片：TechRadar",
+   "_src": "https://www.techradar.com/how-to/how-to-download-the-official-chatgpt-app-to-your-iphone",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

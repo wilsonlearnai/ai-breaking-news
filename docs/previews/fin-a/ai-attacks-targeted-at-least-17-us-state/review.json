@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and the hook is acceptable. The picture is the problem: a messy composite of a Department of Labor sign and the Maryland State House, with a stray tower overlapping it. It needs replacing before posting.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The foreground photo is a Department of Labor signage slab, a cut-out that floats at the right edge. The cell tower overlaps the Maryland State House, and the background is very dark. The composite looks messy and unclear. The two images do not clearly tell the 'AI attack on state unemployment systems' story.",
+   "fix": "Use one clean, relevant image, such as an unemployment office or claims website, or a single clear Department of Labor building shot. Remove the floating slab and the tower overlap, and brighten the image."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

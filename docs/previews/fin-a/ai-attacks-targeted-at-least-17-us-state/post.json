@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "AI攻击至少17州\n失业系统\n至少7州已下线",
+   "layout": "poster",
+   "source": "The Guardian / Engadget",
+   "cutout_kind": "place",
+   "photo": "/tmp/dry/ai-attacks-targeted-at-least-17-us-state/web_692c2cd3.jpg",
+   "credit": "图片：POLITICO Pro",
+   "_src": "https://subscriber.politicopro.com/article/2026/03/education-department-union-files-complaint-over-hazardous-conditions-at-labor-00851800",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/ai-attacks-targeted-at-least-17-us-state/web_d9987522.jpg",
+   "bg_credit": "背景：Wikipedia",
+   "_bg_src": "https://en.wikipedia.org/wiki/Maryland_State_House",
+   "cutout": "/tmp/dry/ai-attacks-targeted-at-least-17-us-state/cut_main.png"
+  }
+ ]
+}

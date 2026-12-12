@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "OpenAI 公布\nChatGPT 每次\n平均耗电2.9Wh",
+   "layout": "poster",
+   "source": "OpenAI / Malay Mail",
+   "cutout_kind": "object",
+   "photo": "/tmp/dry/how-much-water-and-electricity-does-ai-u/web_97f80bd3.jpg",
+   "credit": "图片：OpenAI Support",
+   "_src": "https://help.openai.com/en/articles/20001723-using-the-new-experience-in-the-chatgpt-mobile-app",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/how-much-water-and-electricity-does-ai-u/web_47fa0eac.jpg",
+   "bg_credit": "背景：San Francisco Chronicle",
+   "_bg_src": "https://www.sfchronicle.com/realestate/article/openai-s-f-uber-lease-18451102.php",
+   "cutout": "/tmp/dry/how-much-water-and-electricity-does-ai-u/cut_main.png"
+  }
+ ]
+}

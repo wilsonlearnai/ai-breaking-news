@@ -1,0 +1,72 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One concrete action: OpenAI can pause accounts for 24 hours over persistent violence-related conversations.",
+ "slide_plan_reason": "The 24-hour account pause is the clearest standalone fact in OpenAI's announcement.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "OpenAI 宣布\n暴力对话可结束\n账户暂停24小时",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "OpenAI",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "ChatGPT app on phone",
+   "bg_query": "OpenAI headquarters",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月12日 —— OpenAI 宣布在 ChatGPT 推出新的干预措施，用于更早打断可能造成伤害的对话。",
+  "措施包括对话内警告、结束令人担忧的对话，以及在某些情况下暂时暂停账户使用权限。",
+  "据 OpenAI，当令人担忧的使用在多次对话中持续，可能暂停账户 24 小时。",
+  "OpenAI 称，在推出期间，启用新保护措施的账户平均发送的、显示可能对他人造成伤害风险的消息少 43%。",
+  "OpenAI 表示，这些措施是与专注于网络安全和暴力预防的组织 Moonshot 合作开发。",
+  "来源：OpenAI"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#ChatGPT"
+ ],
+ "facts": [
+  {
+   "claim": "Account may be paused for 24 hours",
+   "verbatim": "we may temporarily pause access to the account for 24 hours",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+  },
+  {
+   "claim": "Interventions include warnings, ending conversations, pausing accounts",
+   "verbatim": "including in-chat warnings, ending concerning conversations and, in some cases, temporarily pausing account access",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+  },
+  {
+   "claim": "43% fewer messages",
+   "verbatim": "accounts with the protections enabled sent 43% fewer messages indicating a potential risk of harm to others",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+  },
+  {
+   "claim": "Developed with Moonshot",
+   "verbatim": "We developed these interventions in partnership with Moonshot",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+  },
+  {
+   "claim": "Moonshot focus",
+   "verbatim": "an organization focused on online safety and violence prevention",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+  }
+ ]
+}
