@@ -59,7 +59,7 @@ def one(cl, out):
         for j in out.glob("slide*.jpg"): j.unlink()
         a = py(ROOT / "breaking/assemble.py", out)
         if a.returncode == 3: return {**res, "result": "held", "checker": "no real photo found for the poster", "review": {}, "slides": 1, "format": "poster", "arc": "", "rewrites": rewrites}
-        if a.returncode: return {**res, "result": "render error", "why": "\n".join(l for l in (a.stderr or a.stdout).strip().splitlines() if "Warning" not in l and "getdata" not in l)[-400:]}
+        if a.returncode: return {**res, "result": "render error", "why": "\n".join(l for l in (a.stderr or a.stdout).strip().splitlines() if not re.search(r"Warning|warn|getdata|onnxruntime|device_discovery", l))[-700:]}
         r = py(ROOT / "breaking/review.py", out)
         rv = last(r) if r.returncode in (0, 2) else {"pass": None, "why": (r.stderr or "")[-200:]}
         if rv.get("pass") is not False or rewrites: break

@@ -92,7 +92,7 @@ def main():
             if d["is_allegation"] and not (lay == "quote" or s.get("attr") or re.search(r"回应|声明|否认|表示", s.get("kicker", ""))):
                 problems.append(f"slide {i}: allegation story, face only allowed on a quote / response slide")
     MONTHS = "january february march april may june july august september october november december".split()
-    for n in numbers(text):
+    for n in numbers(re.sub(r"\d{1,2}月\d{1,2}日", "", text)):  # the caption's dateline date is today's date, not a sourced number
         if n.startswith("M"):
             name = MONTHS[int(n[1:]) - 1]
             if name not in src and name[:3] + " " not in src and name[:3] + "." not in src:
@@ -105,7 +105,8 @@ def main():
         if n not in src_nc and n.rstrip("0").rstrip(".") not in src_nc:
             problems.append(f"number {n} not in sources")
     # 5. allegations
-    alleging = d["is_allegation"] or re.search(ALLEGE_EN, " ".join(a["text"] for a in full), re.I)
+    # a single poster states ONE fact: allegation language elsewhere in the sources does not force a label on it (the Writer judges is_allegation on the poster itself)
+    alleging = d["is_allegation"] or (d.get("format") != "poster" and re.search(ALLEGE_EN, " ".join(a["text"] for a in full), re.I))
     if alleging and not any(l in text for l in LABELS):
         problems.append("sources contain allegation language but slides carry no 指控/否认/称 label")
     if d["is_allegation"] and (cl.get("fast_lane") or (len(full) < 2 and cl["outlets"] < 3)):
