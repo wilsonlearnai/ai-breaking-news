@@ -1,24 +1,18 @@
 {
- "generated_myt": "2026-12-12T12:21+08:00",
+ "generated_myt": "2026-12-12T13:16+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-12T12:20+08:00",
- "runs_24h": 271,
- "failed_runs_24h": 1,
+ "last_run_myt": "2026-12-12T13:15+08:00",
+ "runs_24h": 278,
+ "failed_runs_24h": 0,
  "avg_gap_min": 5.2,
  "max_gap_min": 43.4,
  "stories_24h": {
-  "error": 2,
   "held": 5,
-  "ready": 2
+  "ready": 2,
+  "error": 1
  },
  "stories": [
-  {
-   "at": "2026-12-11T13:04+08:00",
-   "status": "error",
-   "headline": "Banks Warn Malaysians Against Sharing Online Banking Credentials With AI Apps",
-   "why": "claude CLI failed: :0},\"inference_geo\":\"\",\"iterations\":[],\"speed\":\"standard\",\"fallback_credit\":null},\"modelUsage\":{},\"permission_denials\":[],\"terminal_reason\":\"api_error\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\""
-  },
   {
    "at": "2026-12-11T13:17+08:00",
    "status": "held",
