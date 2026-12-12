@@ -1,0 +1,55 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single fact is the shift of OpenAI's hardware device reveal from 2026 to 2027.",
+ "slide_plan_reason": "One sourced fact: Fortune reports the device reveal is pushed to 2027.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "据 Fortune\nOpenAI 硬件设备\n2027年才揭晓",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / CNA / The Straits Times",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "OpenAI consumer hardware device",
+   "bg_query": "OpenAI headquarters San Francisco",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月11日 —— 据 Fortune 周五报道，OpenAI 的消费者硬件设备要到 2027 年才会公布。",
+  "报道指，OpenAI 原本计划在 2026 年先让外界一窥该设备，现已改变。",
+  "OpenAI 未立即回应 Reuters 的置评请求。",
+  "来源：Reuters / CNA / The Straits Times"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#OpenAI"
+ ],
+ "facts": [
+  {
+   "claim": "OpenAI will not reveal hardware device until 2027 instead of 2026 as planned, per Fortune",
+   "verbatim": "OpenAI will not reveal what its consumer hardware device is until 2027, rather than provide a first look in 2026 as initially planned, Fortune reported on Friday.",
+   "url": "https://www.channelnewsasia.com/business/openai-will-not-reveal-hardware-device-in-2026-planned-fortune-reports-6711646"
+  },
+  {
+   "claim": "OpenAI did not respond to comment request",
+   "verbatim": "OpenAI did not immediately respond to a Reuters request for comment.",
+   "url": "https://www.channelnewsasia.com/business/openai-will-not-reveal-hardware-device-in-2026-planned-fortune-reports-6711646"
+  }
+ ]
+}

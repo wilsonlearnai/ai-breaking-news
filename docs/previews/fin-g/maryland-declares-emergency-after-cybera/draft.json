@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The standalone fact is Maryland's governor declaring a state of emergency over cyberattacks.",
+ "slide_plan_reason": "One poster stating the emergency declaration; other details stay in the caption.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Maryland 州长\n因网络攻击\n宣布紧急状态",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Wes_Moore",
+   "source": "CNA / Reuters / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Wes Moore Maryland governor",
+   "bg_query": "Maryland State House Annapolis",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "12月11日 —— Maryland 州长 Wes Moore 周五宣布进入紧急状态，原因是他所称的 AI 驱动网络安全事件，迫使州政府暂时关闭失业保险系统。",
+  "Moore 在记者会上表示，Maryland 是本周多个州之一，这些州的网上失业保险或福利系统因网络安全事件而至少部分下线。",
+  "Moore 引述 Maryland 近几个月通报的网络安全事件增加 60%。",
+  "「这些事件正在成为日常。」Moore 在记者会上说。",
+  "Moore 说，州政府正与联邦 Labor Department 和 FBI 磋商。Labor Department 发表声明称，其监察长正主导针对这些失业保险系统的「刑事调查」。",
+  "来源：CNA / Reuters / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Moore declared state of emergency over AI-driven cyber incidents that took unemployment insurance system offline",
+   "verbatim": "Maryland Governor Wes Moore declared a state of emergency on Friday in connection with what he called AI-driven cybersecurity incidents that forced state officials to temporarily pull the state’s unemployment insurance system offline.",
+   "url": "https://www.channelnewsasia.com/business/maryland-governor-declares-state-emergency-amid-cyberattacks-unemployment-insurance-system-6711551"
+  },
+  {
+   "claim": "Multiple states had systems offline",
+   "verbatim": "Maryland is one of at least a dozen states whose online unemployment insurance or benefits systems were at least partially offline this week in connection with cybersecurity incidents",
+   "url": "https://www.channelnewsasia.com/business/maryland-governor-declares-state-emergency-amid-cyberattacks-unemployment-insurance-system-6711551"
+  },
+  {
+   "claim": "60 per cent increase in reported incidents",
+   "verbatim": "citing a 60 per cent increase in reported cybersecurity incidents in Maryland in recent months",
+   "url": "https://www.channelnewsasia.com/business/maryland-governor-declares-state-emergency-amid-cyberattacks-unemployment-insurance-system-6711551"
+  },
+  {
+   "claim": "Moore quote",
+   "verbatim": "“These events are becoming a daily occurrence,”",
+   "url": "https://www.channelnewsasia.com/business/maryland-governor-declares-state-emergency-amid-cyberattacks-unemployment-insurance-system-6711551"
+  },
+  {
+   "claim": "Consulting with Labor Department and FBI",
+   "verbatim": "Moore said the state was consulting with the federal Labor Department and the FBI.",
+   "url": "https://www.channelnewsasia.com/business/maryland-governor-declares-state-emergency-amid-cyberattacks-unemployment-insurance-system-6711551"
+  },
+  {
+   "claim": "Labor Department inspector general criminal investigation",
+   "verbatim": "the agency’s inspector general was leading an “active criminal investigation” into the unemployment insurance systems.",
+   "url": "https://www.channelnewsasia.com/business/maryland-governor-declares-state-emergency-amid-cyberattacks-unemployment-insurance-system-6711551"
+  }
+ ]
+}

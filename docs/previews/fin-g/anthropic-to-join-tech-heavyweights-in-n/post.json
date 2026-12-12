@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Anthropic\n12月21日加入\nNasdaq 100",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/tmp/dry/anthropic-to-join-tech-heavyweights-in-n/web_116bf256.jpg",
+   "credit": "图片：news.microsoft.com",
+   "_src": "https://news.microsoft.com/transform/taking-nasdaq-marketsite-experience-to-next-level-with-move-to-cloud/",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/anthropic-to-join-tech-heavyweights-in-n/web_a6f59372.jpg",
+   "bg_credit": "背景：Reuters",
+   "_bg_src": "https://www.reuters.com/legal/government/nasdaq-nyse-ring-opening-bell-oval-office-trump-accounts-launch-hassett-tells-2026-06-29/",
+   "cutout": "/tmp/dry/anthropic-to-join-tech-heavyweights-in-n/cut_main.png"
+  }
+ ]
+}

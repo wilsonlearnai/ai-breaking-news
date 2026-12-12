@@ -1,0 +1,14 @@
+{
+ "verdict": "skip",
+ "skip_reason": "Both sources are routine service status page incident notes (brief elevated errors, resolved). They are not news stories, and the OpenAI page gives no date, scale or numbers to build a single standalone fact.",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "No newsworthy standalone fact; skipped.",
+ "slide_plan_reason": "Skipped: routine status page updates.",
+ "slides": [],
+ "caption_lines": [],
+ "hashtags": [],
+ "facts": []
+}

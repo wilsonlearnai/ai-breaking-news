@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and strong, with nothing cut off and no blank area. One major problem: the photo shows a 'Nasdaq X Microsoft' billboard, which is unrelated to Anthropic and misleading.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The main photo is the Nasdaq MarketSite tower with a large 'Nasdaq X Microsoft' ad on the screen. The Microsoft logo is prominent and has nothing to do with an Anthropic story. It also suggests a Microsoft partnership. The photo credit reads news.microsoft.com.",
+   "fix": "Use a Nasdaq tower or exchange photo with no Microsoft branding or other company ad. Alternatively use a neutral Nasdaq building shot or an Anthropic-related image."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

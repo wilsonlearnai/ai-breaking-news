@@ -1,0 +1,44 @@
+{
+ "run": "fin-g",
+ "stories": [
+  {
+   "dir": "anthropic-to-join-tech-heavyweights-in-n",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  },
+  {
+   "dir": "elevated-errors-with-chatgpt-conversatio",
+   "files": [
+    "draft.json"
+   ]
+  },
+  {
+   "dir": "maryland-declares-emergency-after-cybera",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  },
+  {
+   "dir": "openai-will-not-reveal-hardware-device-i",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  }
+ ]
+}

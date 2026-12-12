@@ -1,0 +1,60 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single fact is Anthropic being added to the Nasdaq 100 effective December 21.",
+ "slide_plan_reason": "Nasdaq's announcement that Anthropic joins the Nasdaq 100 on December 21 stands on its own.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Anthropic\n12月21日加入\nNasdaq 100",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Nasdaq MarketSite Times Square",
+   "bg_query": "Nasdaq stock exchange building",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月11日 —— Nasdaq 宣布,AI 公司 Anthropic 将加入 Nasdaq 100 指数,12月21日开盘前生效。",
+  "除 Anthropic 外,General Motors、Hilton Worldwide、Kimberly-Clark 和 Medline 也将加入该指数。",
+  "CoreWeave、Alnylam Pharmaceuticals、DexCom、Microchip Technology 和 Old Dominion Freight Line 将被移出。",
+  "来源:CNA / Reuters / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Anthropic"
+ ],
+ "facts": [
+  {
+   "claim": "Nasdaq said Anthropic will be added to Nasdaq 100 effective before market open on December 21, 2026",
+   "verbatim": "US artificial intelligence company Anthropic will be added to the Nasdaq 100 index, effective before market open on December 21, 2026.",
+   "url": "https://www.channelnewsasia.com/business/anthropic-join-tech-heavyweights-in-nasdaq-100-december-21-6711696"
+  },
+  {
+   "claim": "Other companies joining the index",
+   "verbatim": "the four companies that will now be part of the Nasdaq 100 are General Motors, Hilton Worldwide , Kimberly-Clark and Medline.",
+   "url": "https://www.channelnewsasia.com/business/anthropic-join-tech-heavyweights-in-nasdaq-100-december-21-6711696"
+  },
+  {
+   "claim": "Companies removed",
+   "verbatim": "CoreWeave, Alnylam Pharmaceuticals, DexCom, Microchip Technology and Old Dominion Freight Line will be removed to make space for the new inclusions.",
+   "url": "https://www.channelnewsasia.com/business/anthropic-join-tech-heavyweights-in-nasdaq-100-december-21-6711696"
+  }
+ ]
+}

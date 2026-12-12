@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "据 Fortune\nOpenAI 硬件设备\n2027年才揭晓",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/tmp/dry/openai-will-not-reveal-hardware-device-i/web_ef1ae875.jpg",
+   "credit": "图片：WIRED Middle East",
+   "_src": "https://www.wired.me/story/openai-finally-enters-the-hardware-market-with-the-launch-of-codex-micro",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/openai-will-not-reveal-hardware-device-i/web_47fa0eac.jpg",
+   "bg_credit": "背景：San Francisco Chronicle",
+   "_bg_src": "https://www.sfchronicle.com/realestate/article/openai-s-f-uber-lease-18451102.php",
+   "cutout": "/tmp/dry/openai-will-not-reveal-hardware-device-i/cut_main.png"
+  }
+ ]
+}

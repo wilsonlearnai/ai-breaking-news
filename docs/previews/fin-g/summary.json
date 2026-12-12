@@ -1,0 +1,119 @@
+[
+ {
+  "headline": "Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21",
+  "outlets": [
+   "CNA Tech",
+   "Reuters",
+   "The Star Tech",
+   "The Star",
+   "BusinessToday",
+   "Straits Times Tech",
+   "Bloomberg",
+   "The Edge Malaysia"
+  ],
+  "dir": "anthropic-to-join-tech-heavyweights-in-n",
+  "result": "held",
+  "checker": "OK",
+  "review": {
+   "pass": false,
+   "major": 1,
+   "minor": 0,
+   "why": "slide 1 bad_photo: The main photo is the Nasdaq MarketSite tower with a large 'Nasdaq X Microsoft' ad on the screen. The Microsoft logo is prominent and has nothing to do with an Anthropic story. It also suggests a Microsoft partnership. The photo credit reads news.microsoft.com."
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single fact is Anthropic being added to the Nasdaq 100 effective December 21.",
+  "slide_plan_reason": "Nasdaq's announcement that Anthropic joins the Nasdaq 100 on December 21 stands on its own.",
+  "stage_secs": {
+   "write": 13.0,
+   "verify": 0.0,
+   "assemble": 83.9,
+   "review": 11.1
+  },
+  "detect_secs": 15.5,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "OpenAI will not reveal hardware device in 2026 as planned, Fortune reports",
+  "outlets": [
+   "CNA Tech",
+   "Reuters",
+   "Straits Times Tech"
+  ],
+  "dir": "openai-will-not-reveal-hardware-device-i",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single fact is the shift of OpenAI's hardware device reveal from 2026 to 2027.",
+  "slide_plan_reason": "One sourced fact: Fortune reports the device reveal is pushed to 2027.",
+  "stage_secs": {
+   "write": 10.5,
+   "verify": 0.1,
+   "assemble": 52.5,
+   "review": 4.6
+  },
+  "detect_secs": 15.5,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Elevated errors with ChatGPT conversations",
+  "outlets": [
+   "OpenAI status",
+   "Claude status"
+  ],
+  "dir": "elevated-errors-with-chatgpt-conversatio",
+  "result": "skipped",
+  "why": "Both sources are routine service status page incident notes (brief elevated errors, resolved). They are not news stories, and the OpenAI page gives no date, scale or numbers to build a single standalone fact."
+ },
+ {
+  "headline": "Maryland Declares Emergency After Cyberattacks Hit States",
+  "outlets": [
+   "Bloomberg",
+   "CNA Tech",
+   "Reuters",
+   "The Star Tech",
+   "The Star",
+   "Straits Times Tech"
+  ],
+  "dir": "maryland-declares-emergency-after-cybera",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The standalone fact is Maryland's governor declaring a state of emergency over cyberattacks.",
+  "slide_plan_reason": "One poster stating the emergency declaration; other details stay in the caption.",
+  "stage_secs": {
+   "write": 26.4,
+   "verify": 0.2,
+   "assemble": 95.4,
+   "review": 7.2
+  },
+  "detect_secs": 15.5,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]
