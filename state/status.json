@@ -1,24 +1,18 @@
 {
- "generated_myt": "2026-12-12T19:01+08:00",
+ "generated_myt": "2026-12-12T20:01+08:00",
  "workflow_state": "active",
- "runs_1h": 12,
- "last_run_myt": "2026-12-12T19:00+08:00",
- "runs_24h": 288,
+ "runs_1h": 13,
+ "last_run_myt": "2026-12-12T20:00+08:00",
+ "runs_24h": 289,
  "failed_runs_24h": 3,
  "avg_gap_min": 5.0,
  "max_gap_min": 10.2,
  "stories_24h": {
-  "held": 3,
-  "ready": 3,
+  "held": 2,
+  "ready": 4,
   "error": 1
  },
  "stories": [
-  {
-   "at": "2026-12-11T19:20+08:00",
-   "status": "held",
-   "headline": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-   "why": "HOLD: - allegation story with fewer than 2 readable outlets | Reviewer: slide 4 blank_area: The lower half of slide 4 is empty below the two short columns. It looks unfinished.; slide 1 bad_photo: The cover face is cropped at the left edge, so only half the face shows. It is also tinted gray and sit"
-  },
   {
    "at": "2026-12-11T20:25+08:00",
    "status": "held",
@@ -53,6 +47,12 @@
    "at": "2026-12-12T14:50+08:00",
    "status": "ready",
    "headline": "Ryanair reports data breach affecting 500,000 passengers",
+   "why": ""
+  },
+  {
+   "at": "2026-12-12T19:15+08:00",
+   "status": "ready",
+   "headline": "Jet2 Joins Ryanair Flagging Third-Party Breach of Passenger Data",
    "why": ""
   }
  ],
