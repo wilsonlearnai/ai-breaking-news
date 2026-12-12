@@ -1,0 +1,33 @@
+{
+ "key": "affecting-breach-data-passengers-ryanair",
+ "score": 11,
+ "outlets": 1,
+ "tech": 3,
+ "my": false,
+ "age_h": 6.4,
+ "headline": "Ryanair reports data breach affecting 500,000 passengers",
+ "first_seen": "2026-12-12T00:28:04+00:00",
+ "sources": [
+  {
+   "outlet": "BBC",
+   "title": "Ryanair reports data breach affecting 500,000 passengers",
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T00:28:04+00:00",
+   "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Ryanair data breach hits 500,000 passengers; Gumtree also reports cyber incident, privacy concern.",
+  "outlets": 1
+ }
+}

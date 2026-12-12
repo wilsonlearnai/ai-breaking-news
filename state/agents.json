@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-12T14:25:40+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48941438283",
+ "generated_myt": "2026-12-12T14:51:34+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48943693308",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-12T14:25:40+08:00",
-   "secs": 13.3,
-   "action": "26/26 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-12T14:50:49+08:00",
+   "secs": 14.1,
+   "action": "Picked: Ryanair reports data breach affecting 500,000 passengers (1 outlet(s), AI: security 4/5)",
+   "story_id": "20261212-1450-ryanair-reports-data-breach-affecting-50"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-12T04:02:20+08:00",
+   "last_myt": "2026-12-12T14:51:27+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261212-0401-introducing-gpt-6-3-astra"
+   "story_id": "20261212-1450-ryanair-reports-data-breach-affecting-50"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-12T04:01:57+08:00",
+   "last_myt": "2026-12-12T14:51:05+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261212-0401-introducing-gpt-6-3-astra"
+   "story_id": "20261212-1450-ryanair-reports-data-breach-affecting-50"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-12T04:02:06+08:00",
-   "secs": 8.1,
+   "last_myt": "2026-12-12T14:51:14+08:00",
+   "secs": 9.1,
    "action": "Rendered 1 slides",
-   "story_id": "20261212-0401-introducing-gpt-6-3-astra"
+   "story_id": "20261212-1450-ryanair-reports-data-breach-affecting-50"
   },
   "reviewer": {
-   "status": "held",
-   "last_myt": "2026-12-12T04:02:27+08:00",
-   "secs": 6.0,
-   "action": "Held: slide 1 bad_photo: The picture is a video title-card still with embedded English text, 'Introducing GPT-6.3 Astra'. It reads as a screenshot",
-   "story_id": "20261212-0401-introducing-gpt-6-3-astra"
+   "status": "ok",
+   "last_myt": "2026-12-12T14:51:34+08:00",
+   "secs": 4.7,
+   "action": "Fixed after 1 rewrite (1 small notes)",
+   "story_id": "20261212-1450-ryanair-reports-data-breach-affecting-50"
   },
   "publisher": {
    "status": "held",
@@ -46,62 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-11T20:26:34+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 5 slides",
-   "secs": 6.9,
-   "story_id": "20261211-2025-nvidia-backed-nscale-signed-100-billion"
-  },
-  {
-   "at": "2026-12-11T20:26:44+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The cover photo is a close-up of the Nscale wordmark, and it is cropped at the left edge so it reads",
-   "secs": 9.3,
-   "story_id": "20261211-2025-nvidia-backed-nscale-signed-100-billion"
-  },
-  {
-   "at": "2026-12-11T20:27:08+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261211-2025-nvidia-backed-nscale-signed-100-billion"
-  },
-  {
-   "at": "2026-12-11T20:27:08+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - slide 1: allegation story, face only allowed on a quote / response slide - allegation story with fewer than 2 readable outlets",
-   "secs": 0.0,
-   "story_id": "20261211-2025-nvidia-backed-nscale-signed-100-billion"
-  },
-  {
-   "at": "2026-12-11T20:27:20+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Held: slide 1 fact_check: Checker: slide 1: allegation story, face only allowed on a quote / response slide",
-   "secs": 7.1,
-   "story_id": "20261211-2025-nvidia-backed-nscale-signed-100-billion"
-  },
-  {
-   "at": "2026-12-11T20:27:27+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261211-2025-nvidia-backed-nscale-signed-100-billion"
-  },
-  {
-   "at": "2026-12-11T20:31:24+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "26/26 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 14.3,
-   "story_id": null
-  },
   {
    "at": "2026-12-11T20:56:08+08:00",
    "agent": "scout",
@@ -525,6 +469,62 @@
    "action": "26/26 feeds ok · 1 candidate(s), AI judge: none breaking",
    "secs": 13.3,
    "story_id": null
+  },
+  {
+   "at": "2026-12-12T14:50:49+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Ryanair reports data breach affecting 500,000 passengers (1 outlet(s), AI: security 4/5)",
+   "secs": 14.1,
+   "story_id": "20261212-1450-ryanair-reports-data-breach-affecting-50"
+  },
+  {
+   "at": "2026-12-12T14:51:05+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · One headline number: about 500,000 passengers affected. · One fact with one number (500,000 passengers) and nothing to unpac",
+   "secs": 10.5,
+   "story_id": "20261212-1450-ryanair-reports-data-breach-affecting-50"
+  },
+  {
+   "at": "2026-12-12T14:51:05+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261212-1450-ryanair-reports-data-breach-affecting-50"
+  },
+  {
+   "at": "2026-12-12T14:51:14+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 9.1,
+   "story_id": "20261212-1450-ryanair-reports-data-breach-affecting-50"
+  },
+  {
+   "at": "2026-12-12T14:51:20+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The photo shows the Ryanair aircraft with its wordmark cut off at the right edge, so it reads \"RYANA\"",
+   "secs": 5.5,
+   "story_id": "20261212-1450-ryanair-reports-data-breach-affecting-50"
+  },
+  {
+   "at": "2026-12-12T14:51:27+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261212-1450-ryanair-reports-data-breach-affecting-50"
+  },
+  {
+   "at": "2026-12-12T14:51:34+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Fixed after 1 rewrite (1 small notes)",
+   "secs": 4.7,
+   "story_id": "20261212-1450-ryanair-reports-data-breach-affecting-50"
   }
  ]
 }

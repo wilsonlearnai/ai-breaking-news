@@ -1,0 +1,61 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One headline number: about 500,000 passengers affected.",
+ "slide_plan_reason": "One fact with one number (500,000 passengers) and nothing to unpack, so one image is enough.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Ryanair\n个人资料外泄\n500,000 乘客",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "BBC",
+   "hero": "500,000",
+   "sub": "",
+   "bg_wiki": ""
+  }
+ ],
+ "caption_lines": [
+  "据 Ryanair 星期五表示，第三方支付服务 APEXX 发生数据外泄，约 500,000 名乘客的个人资料受影响。",
+  "Ryanair 称没有支付资料被访问，外泄资料包括姓名、联络方式和订单参考号码。",
+  "Ryanair 已暂停支付处理，等待问题全面解决。"
+ ],
+ "hashtags": [
+  "#AI",
+  "#AInews",
+  "#Ryanair",
+  "#数据外泄",
+  "#网络安全",
+  "#CyberSecurity",
+  "#DataBreach"
+ ],
+ "facts": [
+  {
+   "claim": "Ryanair said a data breach at APEXX affected about 500,000 passengers, no payment information accessed",
+   "verbatim": "a data breach at third-party payment service APEXX had affected the personal information of about 500,000 passengers, but no payment information had been accessed",
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Compromised data includes names, contact details and booking reference numbers",
+   "verbatim": "The compromised data includes names, contact details, and booking reference numbers but no payment details",
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Ryanair halted payment processing",
+   "verbatim": "it had put a halt to the processing of payments \"pending a full resolution\"",
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+  }
+ ]
+}

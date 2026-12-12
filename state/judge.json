@@ -145,5 +145,12 @@
   "audience_fit": 2,
   "reason": "Feature on European energy startups; no concrete new event or specific deal.",
   "outlets": 1
+ },
+ "affecting-breach-data-passengers-ryanair": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Ryanair data breach hits 500,000 passengers; Gumtree also reports cyber incident, privacy concern.",
+  "outlets": 1
  }
 }

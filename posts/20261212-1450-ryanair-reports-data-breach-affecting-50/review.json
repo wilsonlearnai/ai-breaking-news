@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The poster is clean. The headline is readable, nothing is cut off, and the layout is balanced with no photo needed. The only issue is minor: \\\"500,000\\\" appears twice, once as the hero number and once in the headline.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "repeated_text",
+   "severity": "minor",
+   "detail": "The big hero number \"500,000\" is repeated in the headline's last line \"500,000 乘客\", so the same figure appears twice on one poster.",
+   "fix": "Keep the hero number and change the headline's last line to \"乘客\" with a short phrase, or drop the hero number and let the headline carry it."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
