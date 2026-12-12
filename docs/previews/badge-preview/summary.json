@@ -1,0 +1,66 @@
+[
+ {
+  "headline": "Ryanair reports data breach affecting 500,000 passengers",
+  "outlets": [
+   "BBC"
+  ],
+  "dir": "ryanair-reports-data-breach-affecting-50",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The standout fact is the roughly 500,000 Ryanair passengers affected by the breach.",
+  "slide_plan_reason": "One poster states Ryanair's confirmed breach and the 500,000 passenger figure, with no face since no person is named.",
+  "stage_secs": {
+   "write": 15.6,
+   "verify": 0.0,
+   "assemble": 29.7,
+   "review": 6.6
+  },
+  "detect_secs": 8.8,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+  "outlets": [
+   "CNBC",
+   "Ars Technica",
+   "Engadget"
+  ],
+  "dir": "border-cybersecurity-flaws-exposed-passp",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "Six countries' border systems and Altman's exposed passport data are the standalone fact, attributed to the researcher.",
+  "slide_plan_reason": "One poster: researcher Eaton Zveare says flaws in six countries' border systems exposed Altman's passport data.",
+  "stage_secs": {
+   "write": 23.3,
+   "verify": 0.0,
+   "assemble": 15.1,
+   "review": 9.5
+  },
+  "detect_secs": 8.8,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]

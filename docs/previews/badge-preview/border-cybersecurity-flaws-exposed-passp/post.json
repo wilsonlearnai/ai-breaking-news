@@ -1,0 +1,22 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "研究员称 6 国\n边境系统漏洞\n泄 Altman 护照",
+   "layout": "poster",
+   "source": "CNBC / Ars Technica",
+   "photo": "/tmp/dry/border-cybersecurity-flaws-exposed-passp/web_f3e06d42.jpg",
+   "credit": "图片：Berardi Immigration Law",
+   "_src": "https://berardiimmigrationlaw.com/how-to-apply-for-a-u-s-passport-a-step-by-step-guide/",
+   "crop": [
+    100,
+    50,
+    30
+   ]
+  }
+ ]
+}

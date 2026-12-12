@@ -1,0 +1,22 @@
+{
+ "meta": {
+  "date": "12 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Ryanair 披露\n约500,000 乘客\n资料外泄",
+   "layout": "poster",
+   "source": "BBC",
+   "photo": "/tmp/dry/ryanair-reports-data-breach-affecting-50/web_90f06ab9.jpg",
+   "credit": "图片：The Economist",
+   "_src": "https://www.economist.com/business/2026/01/26/ryanair-might-be-the-worlds-most-successful-airline",
+   "crop": [
+    100,
+    50,
+    30
+   ]
+  }
+ ]
+}
