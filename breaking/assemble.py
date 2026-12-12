@@ -154,6 +154,21 @@ def wiki_bg(title, out, src_txt):
     except Exception: return None
     return {"path": ph["path"], "credit": "背景：Wikimedia Commons", "_src": ph["_src"]}
 
+def web_photo(query, out, who_ok=False):
+    """Real online photo of the entity (SerpAPI Google Images if SERPAPI_KEY is set, else Wikimedia Commons / Openverse). Never raises."""
+    if not query: return None
+    try:
+        import imgsearch
+        return imgsearch.find(query, out, who_ok, (fetch, flat_card, n_faces))
+    except Exception as e:
+        print("web photo failed", e, file=sys.stderr); return None
+
+def entity_of(s):
+    """Search query for a slide: the Writer's bg_wiki entity, else the first Latin name in the headline."""
+    if s.get("bg_wiki"): return s["bg_wiki"].replace("_", " ")
+    m = re.search(r"[A-Z][A-Za-z0-9&.-]+(?: [A-Z][A-Za-z0-9&.-]+)*", re.sub(r"\[\[|\]\]", "", s.get("headline", "")))
+    return m.group(0) if m else ""
+
 def slide_txt(s):
     return " ".join([s.get("headline", ""), s.get("attr", ""), *s.get("body", []),
                      *(f'{r["k"]} {r["v"]}' for r in s.get("rows") or [])])
@@ -200,6 +215,9 @@ def main():
             if nxt < len(pool): ph = pool[nxt]; nxt += 1
             elif pool:  # reuse with a different crop rather than a generic graphic
                 ph = pool[i % len(pool)]
+            elif lay == "poster":  # no article photo at all: look for a real one online (never generated)
+                ph = web_photo(entity_of(s), out)
+                if ph: print("poster photo from web search:", ph["credit"], file=sys.stderr)
         if ph and ph.get("who"):  # a photo of X never sits on a slide that names Y but not X
             here = {m for m in anyone if re.search(rf"\b{re.escape(m)}\b", slide_txt(s), re.I)}
             if here and not (ph["who"] & here): ph = None
@@ -227,6 +245,9 @@ def main():
             elif s.get("bg_wiki"):  # no person-free article image: the Writer names the organisation/place whose Wikipedia photo fits
                 bw = wiki_bg(s["bg_wiki"], out, src_txt)
                 if bw: sl["bg"] = bw["path"]; sl["bg_credit"] = bw["credit"]; sl["_bg_src"] = bw["_src"]
+            if not sl.get("bg") and entity_of(s):  # still nothing: a real person-free photo from a web search
+                bw = web_photo(entity_of(s), out)
+                if bw: sl["bg"] = bw["path"]; sl["bg_credit"] = bw["credit"].replace("图片：", "背景：", 1); sl["_bg_src"] = bw["_src"]
         slides.append(sl)
     post = {"meta": {"date": now.strftime("%d %b %Y").upper(), "kicker": KICK[d["region"]], "handle": HANDLE},
             "slides": slides}

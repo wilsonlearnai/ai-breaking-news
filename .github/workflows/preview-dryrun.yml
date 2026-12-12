@@ -78,6 +78,7 @@ jobs:
           TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
         run: |
           mapfile -t P < <(python -c "import json;print('\n'.join(json.load(open('/tmp/pats.json'))))")
           timeout 2280 python breaking/dryrun.py /tmp/dry --hours "${{ steps.req.outputs.hours }}" --top "${{ steps.req.outputs.top }}" ${{ steps.req.outputs.fmt && format('--format {0}', steps.req.outputs.fmt) || '' }} "${P[@]}"

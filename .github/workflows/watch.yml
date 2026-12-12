@@ -90,6 +90,8 @@ jobs:
           fc-list | grep -ci "Noto Serif CJK SC" || echo "WARNING: no Noto Serif CJK SC"
       - name: 🎨 Designer (render slides)
         if: steps.writer.outputs.ok == 'true'
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
         run: python breaking/run.py designer
       - name: 👀 Reviewer (looks at the slides; 1 rewrite if needed)
         if: steps.writer.outputs.ok == 'true'
