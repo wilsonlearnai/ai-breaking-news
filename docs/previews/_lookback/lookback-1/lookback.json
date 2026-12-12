@@ -1,0 +1,291 @@
+[
+ {
+  "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
+  "outlets": 6,
+  "score": 44,
+  "age_h": 37.7,
+  "my": false,
+  "old_net_would_catch": true,
+  "already_posted": true,
+  "judge": {
+   "breaking": false,
+   "type": "pr",
+   "audience_fit": 3,
+   "reason": "Time Person of the Year honour, over a day old, not a concrete business event.",
+   "outlets": 6
+  },
+  "approved": false
+ },
+ {
+  "headline": "Introducing GPT‑6.3 Astra",
+  "outlets": 6,
+  "score": 43,
+  "age_h": 8.9,
+  "my": false,
+  "old_net_would_catch": true,
+  "already_posted": true,
+  "judge": {
+   "breaking": true,
+   "type": "launch",
+   "audience_fit": 5,
+   "reason": "OpenAI launches new flagship model GPT-6.3 Astra, hours ago.",
+   "outlets": 6
+  },
+  "approved": true
+ },
+ {
+  "headline": "Singapore's Changi Airport investigates breach of 1.7 million passengers' data",
+  "outlets": 5,
+  "score": 32,
+  "age_h": 41.6,
+  "my": true,
+  "old_net_would_catch": false,
+  "already_posted": false,
+  "judge": {
+   "breaking": true,
+   "type": "security",
+   "audience_fit": 5,
+   "reason": "Changi Airport probes data breach affecting 1.7 million passengers; Malaysians likely affected.",
+   "outlets": 5
+  },
+  "approved": true
+ },
+ {
+  "headline": "Jensen Huang expresses regret in testimony before House intelligence committee",
+  "outlets": 3,
+  "score": 30,
+  "age_h": 31.5,
+  "my": false,
+  "old_net_would_catch": true,
+  "already_posted": false,
+  "judge": {
+   "breaking": true,
+   "type": "legal",
+   "audience_fit": 4,
+   "reason": "Nvidia CEO testifies to House committee, confirms past security clearances.",
+   "outlets": 3
+  },
+  "approved": true
+ },
+ {
+  "headline": "US-blacklisted MSFusion has no approval to operate data centres, says Johari Ghani",
+  "outlets": 5,
+  "score": 30,
+  "age_h": 22.5,
+  "my": true,
+  "old_net_would_catch": true,
+  "already_posted": true,
+  "judge": {
+   "breaking": true,
+   "type": "policy",
+   "audience_fit": 5,
+   "reason": "Malaysia says US-blacklisted MSFusion lacks approval to run data centres.",
+   "outlets": 5
+  },
+  "approved": true
+ },
+ {
+  "headline": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
+  "outlets": 4,
+  "score": 27,
+  "age_h": 43.9,
+  "my": false,
+  "old_net_would_catch": false,
+  "already_posted": false,
+  "judge": {
+   "breaking": false,
+   "type": "security",
+   "audience_fit": 4,
+   "reason": "Border system flaws exposed leaders' passport data; about 44 hours old, borderline.",
+   "outlets": 4
+  },
+  "approved": false
+ },
+ {
+  "headline": "Nvidia's Huang rolls out new safeguards after concerns over chips diverted to China",
+  "outlets": 3,
+  "score": 21,
+  "age_h": 30.0,
+  "my": false,
+  "old_net_would_catch": true,
+  "already_posted": false,
+  "judge": {
+   "breaking": true,
+   "type": "policy",
+   "audience_fit": 4,
+   "reason": "Nvidia announces new safeguards after concerns over chips diverted to China.",
+   "outlets": 3
+  },
+  "approved": true
+ },
+ {
+  "headline": "Banks Warn Malaysians Against Sharing Online Banking Credentials With AI Apps",
+  "outlets": 4,
+  "score": 20,
+  "age_h": 25.9,
+  "my": true,
+  "old_net_would_catch": true,
+  "already_posted": true,
+  "judge": {
+   "breaking": true,
+   "type": "security",
+   "audience_fit": 4,
+   "reason": "Malaysian banks warn customers against sharing credentials with AI apps.",
+   "outlets": 4
+  },
+  "approved": true
+ },
+ {
+  "headline": "ShinyHunters' FBI hack hit more than 100,000 people, including judges, White House staff, lawmaker says",
+  "outlets": 3,
+  "score": 19,
+  "age_h": 32.5,
+  "my": false,
+  "old_net_would_catch": false,
+  "already_posted": false,
+  "judge": {
+   "breaking": true,
+   "type": "security",
+   "audience_fit": 4,
+   "reason": "ShinyHunters FBI hack reportedly hit over 100,000 people, including judges.",
+   "outlets": 3
+  },
+  "approved": true
+ },
+ {
+  "headline": "Maryland Declares Emergency After Cyberattacks Hit States",
+  "outlets": 3,
+  "score": 18,
+  "age_h": 47.4,
+  "my": false,
+  "old_net_would_catch": false,
+  "already_posted": false,
+  "judge": {
+   "breaking": false,
+   "type": "security",
+   "audience_fit": 3,
+   "reason": "Maryland emergency over cyberattacks, about 47 hours old and US-focused.",
+   "outlets": 3
+  },
+  "approved": false
+ },
+ {
+  "headline": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
+  "outlets": 2,
+  "score": 18,
+  "age_h": 29.3,
+  "my": false,
+  "old_net_would_catch": true,
+  "already_posted": false,
+  "judge": {
+   "breaking": true,
+   "type": "market",
+   "audience_fit": 4,
+   "reason": "Nvidia stock gives back gains amid congressional scrutiny and risk filing.",
+   "outlets": 2
+  },
+  "approved": true
+ },
+ {
+  "headline": "Amid digital wariness, Kodak bets on bringing back microfilm",
+  "outlets": 3,
+  "score": 15,
+  "age_h": 45.4,
+  "my": false,
+  "old_net_would_catch": true,
+  "already_posted": false,
+  "judge": {
+   "breaking": false,
+   "type": "analysis",
+   "audience_fit": 2,
+   "reason": "Feature on Kodak microfilm, not a concrete breaking event.",
+   "outlets": 3
+  },
+  "approved": false
+ },
+ {
+  "headline": "New updates to SynthID Detector",
+  "outlets": 2,
+  "score": 15,
+  "age_h": 34.9,
+  "my": false,
+  "old_net_would_catch": true,
+  "already_posted": false,
+  "judge": {
+   "breaking": false,
+   "type": "launch",
+   "audience_fit": 3,
+   "reason": "Minor update to Google's SynthID Detector, about 35 hours old.",
+   "outlets": 2
+  },
+  "approved": false
+ },
+ {
+  "headline": "Power On: Amazon’s Panos Panay on Plans to Take Alexa Mobile",
+  "outlets": 2,
+  "score": 15,
+  "age_h": 32.1,
+  "my": false,
+  "old_net_would_catch": true,
+  "already_posted": false,
+  "judge": {
+   "breaking": false,
+   "type": "analysis",
+   "audience_fit": 2,
+   "reason": "Podcast interview hinting at plans, no concrete new event.",
+   "outlets": 2
+  },
+  "approved": false
+ },
+ {
+  "headline": "Embattled Nvidia CEO Jensen Huang faces new Congress grilling",
+  "outlets": 2,
+  "score": 14,
+  "age_h": 44.6,
+  "my": false,
+  "old_net_would_catch": true,
+  "already_posted": false,
+  "judge": {
+   "breaking": false,
+   "type": "legal",
+   "audience_fit": 3,
+   "reason": "Huang's third Congress testimony, about 44 hours old and superseded by newer coverage.",
+   "outlets": 2
+  },
+  "approved": false
+ },
+ {
+  "headline": "Rogo hits $3.75 billion valuation on strong demand from Wall Street banks",
+  "outlets": 2,
+  "score": 13,
+  "age_h": 33.7,
+  "my": false,
+  "old_net_would_catch": true,
+  "already_posted": false,
+  "judge": {
+   "breaking": true,
+   "type": "funding",
+   "audience_fit": 3,
+   "reason": "Rogo raised $400M Series E at $3.75B valuation, about 34 hours ago.",
+   "outlets": 2
+  },
+  "approved": true
+ },
+ {
+  "headline": "How thirsty is ChatGPT? One query uses as much as 1ml water, and as much power as two minutes of TV, OpenAI says",
+  "outlets": 2,
+  "score": 12,
+  "age_h": 46.2,
+  "my": false,
+  "old_net_would_catch": true,
+  "already_posted": false,
+  "judge": {
+   "breaking": false,
+   "type": "research",
+   "audience_fit": 3,
+   "reason": "OpenAI's ChatGPT energy and water study was released about 46 hours ago, so it's borderline and older.",
+   "outlets": 2
+  },
+  "approved": false
+ }
+]
