@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-12T15:10+08:00",
+ "generated_myt": "2026-12-12T15:15+08:00",
  "top": [
   {
    "key": "6.3-astra-gpt-introducing",
@@ -16,16 +16,16 @@
    "outlets": 4
   },
   {
-   "key": "cyberattacks-declares-emergency-maryland-states",
-   "headline": "Maryland Declares Emergency After Cyberattacks Hit States",
-   "score": 26,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
    "key": "british-cybersecurity-exposed-passport-researcher",
    "headline": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
    "score": 23,
+   "bar": 12,
+   "outlets": 3
+  },
+  {
+   "key": "cyberattacks-declares-emergency-maryland-states",
+   "headline": "Maryland Declares Emergency After Cyberattacks Hit States",
+   "score": 22,
    "bar": 12,
    "outlets": 3
   },
