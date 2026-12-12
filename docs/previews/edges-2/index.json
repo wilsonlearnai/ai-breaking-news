@@ -1,0 +1,26 @@
+{
+ "run": "edges-2",
+ "stories": [
+  {
+   "dir": "jensen-huang-expresses-regret-in-testimo",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  },
+  {
+   "dir": "time-magazine-names-anthropic-ceo-dario",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg"
+   ]
+  }
+ ]
+}

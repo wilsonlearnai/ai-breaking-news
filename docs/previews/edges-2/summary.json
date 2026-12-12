@@ -1,0 +1,46 @@
+[
+ {
+  "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
+  "outlets": [
+   "The Guardian",
+   "BBC"
+  ],
+  "dir": "time-magazine-names-anthropic-ceo-dario",
+  "result": "render error",
+  "why": "\u001b[0;93m2026-12-12 07:40:29.761911934 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
+ },
+ {
+  "headline": "Jensen Huang expresses regret in testimony before House intelligence committee",
+  "outlets": [
+   "The Guardian",
+   "CNBC",
+   "Wired",
+   "BBC"
+  ],
+  "dir": "jensen-huang-expresses-regret-in-testimo",
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The standalone fact is Huang telling the House intelligence committee that Nvidia will keep ownership of AI systems sold to smaller cloud providers.",
+  "slide_plan_reason": "One poster states Nvidia's new ownership programme as announced by Huang, avoiding the unproven diversion claims.",
+  "stage_secs": {
+   "write": 31.7,
+   "verify": 0.0,
+   "assemble": 91.4,
+   "review": 6.0
+  },
+  "detect_secs": 8.9,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]

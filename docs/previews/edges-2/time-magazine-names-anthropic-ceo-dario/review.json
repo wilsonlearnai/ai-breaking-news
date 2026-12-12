@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The poster looks fine. The headline is fully readable and not cut off. The face is the person named in the headline, and the background is a city street that fits the Anthropic headquarters query. Nothing is left blank, and there is no untranslated English or watermark. The two automatic fact-check flags (the month and the \"12\") come from the date tag. They are a facts matter for the other agent, so I did not report them here.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: month december not in sources",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: number 12 not in sources",
+   "fix": "change the slide so this rule passes, using only the sources"
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

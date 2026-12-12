@@ -1,0 +1,86 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The standalone fact is Huang telling the House intelligence committee that Nvidia will keep ownership of AI systems sold to smaller cloud providers.",
+ "slide_plan_reason": "One poster states Nvidia's new ownership programme as announced by Huang, avoiding the unproven diversion claims.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "黄仁勋称 Nvidia\n将保留 AI 系统\n所有权",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Jensen_Huang",
+   "source": "The Guardian / Wired",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Nvidia CEO Jensen Huang",
+   "bg_query": "United States Capitol building"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿，12月10日 —— Nvidia CEO 黄仁勋（Jensen Huang）在美国众议院情报委员会闭门听证会上称，Nvidia 将推出新计划，保留较小型 cloud 供应商所用 AI 系统的所有权。",
+  "黄仁勋称，该计划将对这些供应商采用「end-to-end compliance business model」，其中包括 software chip tracking。",
+  "据 Wired 报道，黄仁勋还表示，Nvidia 将要求 cloud 合作伙伴披露其客户。",
+  "「我没有像 Nvidia 这样公司的领导人必须做到的那样保护我的设备。我应该更小心。」黄仁勋在书面声明中说。",
+  "委员会共和党主席 Rick Crawford 表示，对黄仁勋无法回答议员的问题感到「失望」。",
+  "来源：The Guardian / Wired"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "New program to keep ownership of AI systems",
+   "verbatim": "The company is introducing a new program that would allow Nvidia to keep ownership of AI systems used by smaller cloud providers, such as Megaspeed, he said.",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  },
+  {
+   "claim": "Compliance model with chip tracking",
+   "verbatim": "The program would adopt an “end-to-end compliance business model” for these providers that would include software chip tracking.",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  },
+  {
+   "claim": "Closed-door House intelligence committee session",
+   "verbatim": "Huang took questions before a closed-door session of the intelligence committee in the US House of Representatives",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  },
+  {
+   "claim": "Cloud partners must disclose customers",
+   "verbatim": "requiring cloud partners to disclose their customers as a result of the revelations from his affair with Alice Huang.",
+   "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/"
+  },
+  {
+   "claim": "Huang quote in prepared statement",
+   "verbatim": "“I did not protect [my devices] the way the leader of a company like Nvidia must,” the Nvidia CEO said in his prepared statement",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  },
+  {
+   "claim": "Huang quote: should have been more careful",
+   "verbatim": "“I should have been more careful.”",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  },
+  {
+   "claim": "Crawford disappointed",
+   "verbatim": "said he was “disappointed” at Huang’s inability to answer their questions",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  },
+  {
+   "claim": "Crawford is Republican chair",
+   "verbatim": "The House intelligence committee’s Republican chair, Rick Crawford of Arkansas",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+  }
+ ]
+}

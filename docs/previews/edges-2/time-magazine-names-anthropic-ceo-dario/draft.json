@@ -1,0 +1,65 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single clear fact is Time naming Anthropic CEO Dario Amodei its 2026 Person of the Year.",
+ "slide_plan_reason": "One poster states who was named and what title, with his face as the front photo.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Time 杂志选出\nDario Amodei\n为年度人物",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Dario_Amodei",
+   "source": "The Guardian / BBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Dario Amodei Anthropic CEO",
+   "bg_query": "Anthropic headquarters San Francisco"
+  }
+ ],
+ "caption_lines": [
+  "美国 —— Time 杂志选出 Anthropic CEO Dario Amodei 为 2026 年度人物（Person of the Year）。",
+  "Amodei 是 AI 公司 Anthropic 的 chief executive。Time 自 1927 年起评选 Person of the Year。",
+  "「More than anyone else, Amodei is the author of this dizzying moment.」Time 杂志在评选说明中说。",
+  "早前，Time 去年选出「the architects of AI」为 Person of the Year，而不是单一个人。",
+  "来源：The Guardian / BBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Anthropic"
+ ],
+ "facts": [
+  {
+   "claim": "Time named Amodei 2026 Person of the Year; he is Anthropic chief executive",
+   "verbatim": "Time magazine has named Dario Amodei, the chief executive of artificial intelligence (AI) giant Anthropic, as its 2026 Person of the Year.",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Quote from Time",
+   "verbatim": "\"More than anyone else, Amodei is the author of this dizzying moment,\" in the rapidly expanding capabilities of AI, the magazine said.",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Time has named Person of the Year since 1927",
+   "verbatim": "Time has named a “Person of the Year” since 1927.",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic"
+  },
+  {
+   "claim": "Last year Time named architects of AI",
+   "verbatim": "Last year, Time also heralded the technology as it named \" the architects of AI \" as its Person of the Year, rather than recognising one individual.",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  }
+ ]
+}
