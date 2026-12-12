@@ -1,30 +1,17 @@
 {
- "generated_myt": "2026-12-13T02:41+08:00",
+ "generated_myt": "2026-12-13T03:41+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-13T02:40+08:00",
+ "last_run_myt": "2026-12-13T03:40+08:00",
  "runs_24h": 289,
  "failed_runs_24h": 3,
  "avg_gap_min": 5.0,
  "max_gap_min": 10.2,
  "stories_24h": {
-  "error": 1,
-  "ready": 5,
-  "held": 1
+  "held": 1,
+  "ready": 4
  },
  "stories": [
-  {
-   "at": "2026-12-12T03:26+08:00",
-   "status": "error",
-   "headline": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-   "why": "POSTER_NO_PHOTO: poster has no usable photo and no hero number"
-  },
-  {
-   "at": "2026-12-12T03:31+08:00",
-   "status": "ready",
-   "headline": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-   "why": ""
-  },
   {
    "at": "2026-12-12T04:01+08:00",
    "status": "held",
@@ -56,8 +43,6 @@
    "why": ""
   }
  ],
- "failing_feeds": {
-  "Lowyat.NET": "The read operation timed out"
- },
+ "failing_feeds": {},
  "open_problems": {}
 }
