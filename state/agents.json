@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-12T22:42:06+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48986764658",
+ "generated_myt": "2026-12-12T22:45:56+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/48987258320",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-12T22:41:03+08:00",
-   "secs": 21.8,
-   "action": "Picked: LOT Polish Airlines external service provider hit by cyberattack, PGL says (2 outlet(s), AI: security 3/5)",
-   "story_id": "20261212-2240-lot-polish-airlines-external-service-pro"
+   "status": "skipped",
+   "last_myt": "2026-12-12T22:45:56+08:00",
+   "secs": 14.9,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-12T03:32:09+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 3.9,
-   "story_id": "20261212-0331-openai-announces-gpt-6-3-astra-after-luk"
-  },
   {
    "at": "2026-12-12T03:32:16+08:00",
    "agent": "publisher",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; IG auto-post off",
    "secs": null,
    "story_id": "20261212-2240-lot-polish-airlines-external-service-pro"
+  },
+  {
+   "at": "2026-12-12T22:45:56+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 14.9,
+   "story_id": null
   }
  ]
 }
