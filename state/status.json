@@ -1,22 +1,16 @@
 {
- "generated_myt": "2026-12-13T19:41+08:00",
+ "generated_myt": "2026-12-13T20:36+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-13T19:40+08:00",
+ "last_run_myt": "2026-12-13T20:35+08:00",
  "runs_24h": 289,
  "failed_runs_24h": 0,
  "avg_gap_min": 5.0,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "ready": 2
+  "ready": 1
  },
  "stories": [
-  {
-   "at": "2026-12-12T20:20+08:00",
-   "status": "ready",
-   "headline": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
-   "why": ""
-  },
   {
    "at": "2026-12-12T22:40+08:00",
    "status": "ready",
