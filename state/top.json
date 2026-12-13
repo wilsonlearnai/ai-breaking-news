@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-13T20:15+08:00",
+ "generated_myt": "2026-12-13T21:45+08:00",
  "top": [
   {
    "key": "details-exposes-leaders-passport-prince",
@@ -16,13 +16,6 @@
    "outlets": 2
   },
   {
-   "key": "airlines-cyberattack-external-provider-service",
-   "headline": "LOT Polish Airlines external service provider hit by cyberattack, PGL says",
-   "score": 18,
-   "bar": 12,
-   "outlets": 3
-  },
-  {
    "key": "investment-million-rebellions-samsung-yonhap",
    "headline": "Samsung Eyes $226 Million Investment in Rebellions, Yonhap Says",
    "score": 18,
@@ -33,6 +26,13 @@
    "key": "aims-ambitious-britain-burnham-heads",
    "headline": "Britain's Burnham heads to G20 with ambitious AI aims",
    "score": 16,
+   "bar": 12,
+   "outlets": 2
+  },
+  {
+   "key": "affair-latest-netflix-reported-streaming",
+   "headline": "Netflix’s reported World Cup deal latest test of sport’s love affair with streaming",
+   "score": 15,
    "bar": 12,
    "outlets": 2
   }
