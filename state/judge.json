@@ -257,5 +257,12 @@
   "audience_fit": 3,
   "reason": "Interview comments and opinion from Amodei; no concrete new event or announcement.",
   "outlets": 1
+ },
+ "bubble-industry-kashkari-seeing-signs": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Fed official's opinion comments on AI bubble; no concrete new event or action.",
+  "outlets": 2
  }
 }
