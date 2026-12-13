@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-14T03:37:41+08:00",
+ "generated_myt": "2026-12-14T03:37:47+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49154143114",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-13T23:11:34+08:00",
+   "last_myt": "2026-12-14T03:37:47+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261213-2301-researchers-derailed-ai-cyberattacks-wit"
+   "story_id": "20261214-0335-plan-for-1m-datacenters-in-space-would-c"
   }
  },
  "history": [
-  {
-   "at": "2026-12-12T20:22:29+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 60.6,
-   "story_id": "20261212-2020-premier-inn-gumtree-and-jet2-among-compa"
-  },
   {
    "at": "2026-12-12T20:22:33+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "Held: slide 1 raw_english: The headline leaves \"data centre\" in English. It is a plain common noun, not a name or product term, so Mandarin reader",
    "secs": 5.3,
+   "story_id": "20261214-0335-plan-for-1m-datacenters-in-space-would-c"
+  },
+  {
+   "at": "2026-12-14T03:37:47+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261214-0335-plan-for-1m-datacenters-in-space-would-c"
   }
  ]
