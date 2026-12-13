@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-14T06:45:31+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49173342538",
+ "generated_myt": "2026-12-14T06:50:51+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49174921499",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-14T06:45:31+08:00",
-   "secs": 583.4,
-   "action": "24/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-14T06:50:51+08:00",
+   "secs": 14.6,
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-12T22:41:03+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: LOT Polish Airlines external service provider hit by cyberattack, PGL says (2 outlet(s), AI: security 3/5)",
-   "secs": 21.8,
-   "story_id": "20261212-2240-lot-polish-airlines-external-service-pro"
-  },
   {
    "at": "2026-12-12T22:41:16+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "24/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "secs": 583.4,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-14T06:50:51+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "secs": 14.6,
    "story_id": null
   }
  ]

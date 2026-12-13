@@ -1,6 +1,13 @@
 {
- "generated_myt": "2026-12-14T06:35+08:00",
+ "generated_myt": "2026-12-14T06:50+08:00",
  "top": [
+  {
+   "key": "attacks-companies-gumtree-latest-premier",
+   "headline": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
+   "score": 19,
+   "bar": 12,
+   "outlets": 2
+  },
   {
    "key": "albanese-australia-cyberattacks-discuss-leaders",
    "headline": "Australia’s Albanese to Discuss Cyberattacks With AI Leaders",
@@ -9,32 +16,25 @@
    "outlets": 2
   },
   {
+   "key": "investment-million-rebellions-samsung-yonhap",
+   "headline": "Samsung Eyes $226 Million Investment in Rebellions, Yonhap Says",
+   "score": 18,
+   "bar": 12,
+   "outlets": 2
+  },
+  {
+   "key": "bubble-industry-kashkari-seeing-signs",
+   "headline": "Fed's Kashkari says he is not seeing signs AI industry is a bubble",
+   "score": 16,
+   "bar": 12,
+   "outlets": 3
+  },
+  {
    "key": "glasses-iphone-multitasking-product-roadmap",
    "headline": "Apple 2027 Product Roadmap: iPhone 20, Glasses, Robot, M7; iOS 28 Multitasking",
    "score": 15,
    "bar": 12,
    "outlets": 2
-  },
-  {
-   "key": "affair-answers-jensen-looming-questions",
-   "headline": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
-   "score": 14,
-   "bar": 12,
-   "outlets": 1
-  },
-  {
-   "key": "alike-contest-francisco-huang-jensen",
-   "headline": "San Francisco Hosts a Jensen Huang Look-Alike Contest",
-   "score": 14,
-   "bar": 12,
-   "outlets": 1
-  },
-  {
-   "key": "anthropic-concerned-industry-technology-unpredictable",
-   "headline": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-   "score": 14,
-   "bar": 12,
-   "outlets": 1
   }
  ]
 }
