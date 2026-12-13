@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-13T05:05:51+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49026159661",
+ "generated_myt": "2026-12-13T08:04:49+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49042779026",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-13T05:05:51+08:00",
-   "secs": 14.3,
-   "action": "32/32 feeds ok · no story above the bar",
+   "last_myt": "2026-12-13T08:04:49+08:00",
+   "secs": 547.7,
+   "action": "24/32 feeds ok · no story above the bar",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-12T04:02:06+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 8.1,
-   "story_id": "20261212-0401-introducing-gpt-6-3-astra"
-  },
   {
    "at": "2026-12-12T04:02:12+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · no story above the bar",
    "secs": 14.3,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-13T08:04:49+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "24/32 feeds ok · no story above the bar",
+   "secs": 547.7,
    "story_id": null
   }
  ]
