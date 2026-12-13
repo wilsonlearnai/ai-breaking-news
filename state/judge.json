@@ -215,5 +215,12 @@
   "audience_fit": 3,
   "reason": "Planned meeting ahead of talks; no concrete new event yet, only intended discussion on cybersecurity.",
   "outlets": 2
+ },
+ "apps-dear-download-fake-mobile": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Consumer advice feature on fake app icons; no concrete new event.",
+  "outlets": 1
  }
 }
