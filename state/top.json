@@ -1,13 +1,6 @@
 {
- "generated_myt": "2026-12-14T05:05+08:00",
+ "generated_myt": "2026-12-14T06:05+08:00",
  "top": [
-  {
-   "key": "bubble-industry-kashkari-seeing-signs",
-   "headline": "Fed's Kashkari says he is not seeing signs AI industry is a bubble",
-   "score": 20,
-   "bar": 12,
-   "outlets": 4
-  },
   {
    "key": "attacks-companies-gumtree-latest-premier",
    "headline": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
@@ -35,6 +28,13 @@
    "score": 16,
    "bar": 12,
    "outlets": 2
+  },
+  {
+   "key": "bubble-industry-kashkari-seeing-signs",
+   "headline": "Fed's Kashkari says he is not seeing signs AI industry is a bubble",
+   "score": 16,
+   "bar": 12,
+   "outlets": 3
   }
  ]
 }
