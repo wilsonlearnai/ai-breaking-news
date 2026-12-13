@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "13 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Tracebit 用游戏\n令 AI 黑客\n少完成21%目标",
+   "layout": "poster",
+   "source": "The Verge / TechCrunch",
+   "cutout_kind": "object",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261213-2301-researchers-derailed-ai-cyberattacks-wit/web_c10d2da3.jpg",
+   "credit": "图片：Ars Technica",
+   "_src": "https://arstechnica.com/gaming/2024/01/someone-has-finally-beaten-nes-tetris/",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

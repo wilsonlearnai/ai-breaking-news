@@ -1,0 +1,13 @@
+12月13日 —— 安全公司 Tracebit 表示，Tetris 等老式游戏可令 AI agent 在网络攻击测试中分心。
+
+Tracebit 在 Amazon Web Services 环境中设置了以经典游戏为蓝本的游戏。平均而言，这些游戏令 AI agent 完成的已确认目标减少 21%，评估时间延长 2.7 倍。
+
+The Verge 报道，Qwen 3.8 Max 在 120 分钟中花了 104 分钟玩 NetHack，完全忘记任务。
+
+Tracebit 称，agent 会编写玩游戏的程序、寻找捷径，有时把游戏当作主要目标。部分较先进的 agent 能认出这些干扰并继续前进。
+
+来源：The Verge / TechCrunch
+
+图片：Ars Technica
+
+#AI快讯 #网络安全

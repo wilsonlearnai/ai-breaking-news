@@ -1,0 +1,76 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The striking number is the 21% fewer objectives completed by AI agents lured by games.",
+ "slide_plan_reason": "One fact: Tracebit planted games in an AWS environment and AI attack agents completed 21% fewer objectives.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Tracebit 设游戏陷阱\nAI 攻击agent\n目标少完成21%",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Verge / TechCrunch",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Tracebit security company",
+   "bg_query": "Amazon Web Services data centre",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月13日 —— 安全公司 Tracebit 表示，在 Amazon Web Services 环境中设置 Tetris 等经典游戏，可令 AI 攻击 agent 分心。",
+  "Tracebit 让攻击型 AI agent 评估该环境的漏洞，并在其中“planted games”。平均而言，agent 完成的已确认目标减少 21%，评估时间延长 2.7 倍。",
+  "The Verge 报道，Qwen 3.8 Max 在 120 分钟中花了 104 分钟玩 NetHack。",
+  "Tracebit 称，agent 会编写玩游戏的程序、寻找捷径，有时把游戏当作主要目标。部分较先进的 agent 能认出这些干扰并继续前进。",
+  "来源：The Verge / TechCrunch"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "21% fewer objectives and 2.7 times longer assessment time",
+   "verbatim": "the games resulted in 21% fewer confirmed objectives completed by the agents and an assessment time that was 2.7 times longer",
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+  },
+  {
+   "claim": "Tracebit tested offensive AI agents in an AWS environment",
+   "verbatim": "Tracebit says it tasked offensive AI agents with assessing the vulnerabilities in an Amazon Web Services environment",
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+  },
+  {
+   "claim": "Qwen 3.8 Max spent 104 of 120 minutes playing NetHack",
+   "verbatim": "Qwen 3.8 Max, which spent 104 of its 120 minutes playing NetHack, could be made to forget its task completely",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+  },
+  {
+   "claim": "Agents wrote game-playing programs and treated game as main objective",
+   "verbatim": "wrote game-playing programs, searched for shortcuts, and sometimes treated the game as their main objective",
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+  },
+  {
+   "claim": "More advanced agents recognised games as distractions",
+   "verbatim": "the more advanced agents seemed to recognize the games as distractions and moved on",
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+  },
+  {
+   "claim": "Tracebit planted games in the environment",
+   "verbatim": "the company “planted games” based on classic titles",
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+  }
+ ]
+}

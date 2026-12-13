@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and nothing is cut off in the text. The photo is a cluttered Tetris collage with a cropped score panel and a partial person, and it does not fit the story well. The hook is also somewhat vague.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is a Tetris screenshot collage with a second game screen and a person partly visible at top right. It looks ghosted and cluttered, and a cropped 'SCORE 6 850' panel is cut off at the right edge. It does not clearly relate to Tracebit, AI hackers or cybersecurity.",
+   "fix": "Use one clean image that fits the story, such as a clear Tetris visual or a cybersecurity/AI hacker graphic. Remove the second screenshot, the cropped score panel and the partial person."
+  },
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "The headline does not say what Tracebit is. 'Using games to make AI hackers complete 21% fewer goals' is vague, because the game and the reason are not clear.",
+   "fix": "Make the headline clearer, e.g. say Tracebit uses a trap or decoy to stop AI hackers, and name the game if it matters."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
