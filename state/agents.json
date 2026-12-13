@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-13T22:46:01+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49123378824",
+ "generated_myt": "2026-12-13T22:51:06+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49123887055",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-13T22:46:01+08:00",
-   "secs": 14.5,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking (daily top-up mode)",
+   "last_myt": "2026-12-13T22:51:06+08:00",
+   "secs": 21.2,
+   "action": "31/32 feeds ok · 3 candidate(s), AI judge: none breaking (daily top-up mode)",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-12T14:50:49+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Ryanair reports data breach affecting 500,000 passengers (1 outlet(s), AI: security 4/5)",
-   "secs": 14.1,
-   "story_id": "20261212-1450-ryanair-reports-data-breach-affecting-50"
-  },
   {
    "at": "2026-12-12T14:51:05+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking (daily top-up mode)",
    "secs": 14.5,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-13T22:51:06+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "31/32 feeds ok · 3 candidate(s), AI judge: none breaking (daily top-up mode)",
+   "secs": 21.2,
    "story_id": null
   }
  ]
