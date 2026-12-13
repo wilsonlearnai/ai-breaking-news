@@ -1,21 +1,21 @@
 {
- "generated_myt": "2026-12-13T22:26+08:00",
+ "generated_myt": "2026-12-13T23:21+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-13T22:25+08:00",
+ "last_run_myt": "2026-12-13T23:20+08:00",
  "runs_24h": 289,
  "failed_runs_24h": 0,
  "avg_gap_min": 5.0,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "ready": 1
+  "held": 1
  },
  "stories": [
   {
-   "at": "2026-12-12T22:40+08:00",
-   "status": "ready",
-   "headline": "LOT Polish Airlines external service provider hit by cyberattack, PGL says",
-   "why": ""
+   "at": "2026-12-13T23:01+08:00",
+   "status": "held",
+   "headline": "Researchers derailed AI cyberattacks with video games",
+   "why": "no real photo found for the poster"
   }
  ],
  "failing_feeds": {},
