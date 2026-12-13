@@ -1,13 +1,6 @@
 {
- "generated_myt": "2026-12-14T06:50+08:00",
+ "generated_myt": "2026-12-14T07:10+08:00",
  "top": [
-  {
-   "key": "attacks-companies-gumtree-latest-premier",
-   "headline": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
-   "score": 19,
-   "bar": 12,
-   "outlets": 2
-  },
   {
    "key": "albanese-australia-cyberattacks-discuss-leaders",
    "headline": "Australia’s Albanese to Discuss Cyberattacks With AI Leaders",
@@ -35,6 +28,13 @@
    "score": 15,
    "bar": 12,
    "outlets": 2
+  },
+  {
+   "key": "affair-answers-jensen-looming-questions",
+   "headline": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+   "score": 14,
+   "bar": 12,
+   "outlets": 1
   }
  ]
 }
