@@ -1,6 +1,13 @@
 {
- "generated_myt": "2026-12-14T00:50+08:00",
+ "generated_myt": "2026-12-14T01:00+08:00",
  "top": [
+  {
+   "key": "bubble-industry-kashkari-seeing-signs",
+   "headline": "Fed's Kashkari says he is not seeing signs AI industry is a bubble",
+   "score": 23.8,
+   "bar": 12,
+   "outlets": 4
+  },
   {
    "key": "details-exposes-leaders-passport-prince",
    "headline": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
@@ -25,16 +32,9 @@
   {
    "key": "anthropic-concerned-industry-technology-unpredictable",
    "headline": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-   "score": 16.9,
+   "score": 16.8,
    "bar": 12,
    "outlets": 1
-  },
-  {
-   "key": "aims-ambitious-britain-burnham-heads",
-   "headline": "Britain's Burnham heads to G20 with ambitious AI aims",
-   "score": 16,
-   "bar": 12,
-   "outlets": 2
   }
  ]
 }
