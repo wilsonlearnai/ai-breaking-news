@@ -1,10 +1,17 @@
 {
- "generated_myt": "2026-12-13T13:15+08:00",
+ "generated_myt": "2026-12-13T13:30+08:00",
  "top": [
   {
    "key": "6.3-astra-gpt-introducing",
    "headline": "Introducing GPT‑6.3 Astra",
    "score": 28,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "machines-mathematics-problems-reserved-upends",
+   "headline": "AI upends mathematics as machines tackle problems once reserved for humans",
+   "score": 24,
    "bar": 12,
    "outlets": 4
   },
@@ -28,13 +35,6 @@
    "score": 19,
    "bar": 12,
    "outlets": 2
-  },
-  {
-   "key": "clearance.-jensen-possible-security-unsure",
-   "headline": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-   "score": 14,
-   "bar": 12,
-   "outlets": 1
   }
  ]
 }
