@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-14T07:05:52+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49176485091",
+ "generated_myt": "2026-12-14T07:51:04+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49181135787",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-14T07:05:52+08:00",
-   "secs": 14.7,
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-14T07:51:04+08:00",
+   "secs": 14.8,
+   "action": "32/32 feeds ok · no story above the bar",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-12T22:41:56+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 39.7,
-   "story_id": "20261212-2240-lot-polish-airlines-external-service-pro"
-  },
   {
    "at": "2026-12-12T22:42:00+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
    "secs": 14.7,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-14T07:51:04+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · no story above the bar",
+   "secs": 14.8,
    "story_id": null
   }
  ]
