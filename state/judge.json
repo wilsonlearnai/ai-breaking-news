@@ -250,5 +250,12 @@
   "audience_fit": 2,
   "reason": "Feature on chatbot-planned hikes going wrong; no single new event.",
   "outlets": 1
+ },
+ "anthropic-concerned-industry-technology-unpredictable": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Interview comments and opinion from Amodei; no concrete new event or announcement.",
+  "outlets": 1
  }
 }

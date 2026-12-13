@@ -1,16 +1,9 @@
 {
- "generated_myt": "2026-12-14T00:10+08:00",
+ "generated_myt": "2026-12-14T00:15+08:00",
  "top": [
   {
    "key": "details-exposes-leaders-passport-prince",
    "headline": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
-   "score": 19,
-   "bar": 12,
-   "outlets": 2
-  },
-  {
-   "key": "attacks-companies-gumtree-latest-premier",
-   "headline": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
    "score": 19,
    "bar": 12,
    "outlets": 2
@@ -28,6 +21,13 @@
    "score": 18,
    "bar": 12,
    "outlets": 2
+  },
+  {
+   "key": "anthropic-concerned-industry-technology-unpredictable",
+   "headline": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+   "score": 17.5,
+   "bar": 12,
+   "outlets": 1
   },
   {
    "key": "aims-ambitious-britain-burnham-heads",
