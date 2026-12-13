@@ -208,5 +208,12 @@
   "audience_fit": 3,
   "reason": "Guardian explainer on unanswered questions after Huang's hearings; follow-up analysis, not a new concrete event.",
   "outlets": 1
+ },
+ "albanese-australia-cyberattacks-discuss-leaders": {
+  "breaking": false,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "Planned meeting ahead of talks; no concrete new event yet, only intended discussion on cybersecurity.",
+  "outlets": 2
  }
 }
