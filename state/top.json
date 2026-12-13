@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-13T13:05+08:00",
+ "generated_myt": "2026-12-13T13:10+08:00",
  "top": [
   {
    "key": "6.3-astra-gpt-introducing",
@@ -7,13 +7,6 @@
    "score": 28,
    "bar": 12,
    "outlets": 4
-  },
-  {
-   "key": "breach-flagging-party-passenger-ryanair",
-   "headline": "Jet2 Joins Ryanair Flagging Third-Party Breach of Passenger Data",
-   "score": 27,
-   "bar": 12,
-   "outlets": 3
   },
   {
    "key": "machines-mathematics-problems-reserved-tackle",
@@ -25,6 +18,13 @@
   {
    "key": "details-exposes-leaders-passport-prince",
    "headline": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+   "score": 19,
+   "bar": 12,
+   "outlets": 2
+  },
+  {
+   "key": "breach-flagging-joins-passenger-ryanair",
+   "headline": "Jet2 Joins Ryanair Flagging Third-Party Breach of Passenger Data",
    "score": 19,
    "bar": 12,
    "outlets": 2
