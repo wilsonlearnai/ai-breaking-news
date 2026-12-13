@@ -1,9 +1,16 @@
 {
- "generated_myt": "2026-12-14T00:00+08:00",
+ "generated_myt": "2026-12-14T00:10+08:00",
  "top": [
   {
    "key": "details-exposes-leaders-passport-prince",
    "headline": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+   "score": 19,
+   "bar": 12,
+   "outlets": 2
+  },
+  {
+   "key": "attacks-companies-gumtree-latest-premier",
+   "headline": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
    "score": 19,
    "bar": 12,
    "outlets": 2
@@ -28,13 +35,6 @@
    "score": 16,
    "bar": 12,
    "outlets": 2
-  },
-  {
-   "key": "assessment-national-nvidia-quigley-security",
-   "headline": "Rep Quigley Seeks Nvidia National Security Assessment",
-   "score": 14.7,
-   "bar": 12,
-   "outlets": 1
   }
  ]
 }
