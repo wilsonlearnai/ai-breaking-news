@@ -1,9 +1,23 @@
 {
- "generated_myt": "2026-12-14T01:05+08:00",
+ "generated_myt": "2026-12-14T01:25+08:00",
  "top": [
+  {
+   "key": "bubble-industry-kashkari-seeing-signs",
+   "headline": "Fed's Kashkari says he is not seeing signs AI industry is a bubble",
+   "score": 23.3,
+   "bar": 12,
+   "outlets": 4
+  },
   {
    "key": "details-exposes-leaders-passport-prince",
    "headline": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+   "score": 19,
+   "bar": 12,
+   "outlets": 2
+  },
+  {
+   "key": "attacks-companies-gumtree-latest-premier",
+   "headline": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
    "score": 19,
    "bar": 12,
    "outlets": 2
@@ -16,25 +30,11 @@
    "outlets": 2
   },
   {
-   "key": "anthropic-concerned-industry-technology-unpredictable",
-   "headline": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-   "score": 16.7,
+   "key": "investment-million-rebellions-samsung-yonhap",
+   "headline": "Samsung Eyes $226 Million Investment in Rebellions, Yonhap Says",
+   "score": 18,
    "bar": 12,
-   "outlets": 1
-  },
-  {
-   "key": "changer-china-europe-nvidia-u.s.",
-   "headline": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
-   "score": 14.3,
-   "bar": 12,
-   "outlets": 1
-  },
-  {
-   "key": "affair-answers-jensen-looming-questions",
-   "headline": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
-   "score": 14,
-   "bar": 12,
-   "outlets": 1
+   "outlets": 2
   }
  ]
 }
