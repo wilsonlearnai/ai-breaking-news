@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-13T10:40+08:00",
+ "generated_myt": "2026-12-13T10:46+08:00",
  "top": [
   {
    "key": "6.3-astra-gpt-introducing",
    "headline": "Introducing GPT‑6.3 Astra",
-   "score": 39,
+   "score": 28,
    "bar": 12,
-   "outlets": 5
+   "outlets": 4
   },
   {
-   "key": "breach-flagging-party-passenger-ryanair",
+   "key": "breach-flagging-passenger-ryanair-third",
    "headline": "Jet2 Joins Ryanair Flagging Third-Party Breach of Passenger Data",
    "score": 27,
    "bar": 12,
@@ -23,16 +23,16 @@
    "outlets": 4
   },
   {
-   "key": "country-focused-gottheimer-jensen-nvidia",
-   "headline": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
-   "score": 22,
+   "key": "details-exposes-leaders-passport-prince",
+   "headline": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+   "score": 19,
    "bar": 12,
    "outlets": 2
   },
   {
-   "key": "details-exposes-leaders-passport-prince",
-   "headline": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
-   "score": 19,
+   "key": "airlines-breaches-european-including-ryanair",
+   "headline": "Data breaches hit European airlines, including Ryanair and Wizz Air",
+   "score": 18,
    "bar": 12,
    "outlets": 2
   }
