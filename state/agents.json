@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-14T03:37:47+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49154143114",
+ "generated_myt": "2026-12-14T03:40:55+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49154679014",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-14T03:36:08+08:00",
-   "secs": 21.9,
-   "action": "Picked: Plan for 1m datacenters in space would come at ‘significant cost’ to humans and environmen (1 outlet(s), AI: policy 4/5)",
-   "story_id": "20261214-0335-plan-for-1m-datacenters-in-space-would-c"
+   "last_myt": "2026-12-14T03:40:55+08:00",
+   "secs": 14.5,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-12T20:22:33+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 3.6,
-   "story_id": "20261212-2020-premier-inn-gumtree-and-jet2-among-compa"
-  },
   {
    "at": "2026-12-12T20:22:39+08:00",
    "agent": "publisher",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261214-0335-plan-for-1m-datacenters-in-space-would-c"
+  },
+  {
+   "at": "2026-12-14T03:40:55+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "secs": 14.5,
+   "story_id": null
   }
  ]
 }
