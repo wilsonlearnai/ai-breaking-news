@@ -1,6 +1,13 @@
 {
- "generated_myt": "2026-12-14T07:10+08:00",
+ "generated_myt": "2026-12-14T07:40+08:00",
  "top": [
+  {
+   "key": "australian-control-cyberattacks-minister-urges",
+   "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
+   "score": 25.8,
+   "bar": 12,
+   "outlets": 3
+  },
   {
    "key": "albanese-australia-cyberattacks-discuss-leaders",
    "headline": "Australia’s Albanese to Discuss Cyberattacks With AI Leaders",
@@ -28,13 +35,6 @@
    "score": 15,
    "bar": 12,
    "outlets": 2
-  },
-  {
-   "key": "affair-answers-jensen-looming-questions",
-   "headline": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
-   "score": 14,
-   "bar": 12,
-   "outlets": 1
   }
  ]
 }
