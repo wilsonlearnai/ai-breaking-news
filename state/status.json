@@ -1,14 +1,14 @@
 {
- "generated_myt": "2026-12-14T03:16+08:00",
+ "generated_myt": "2026-12-14T04:16+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-14T03:15+08:00",
+ "last_run_myt": "2026-12-14T04:15+08:00",
  "runs_24h": 290,
  "failed_runs_24h": 0,
  "avg_gap_min": 5.0,
  "max_gap_min": 5.3,
  "stories_24h": {
-  "held": 1
+  "held": 2
  },
  "stories": [
   {
@@ -16,6 +16,12 @@
    "status": "held",
    "headline": "Researchers derailed AI cyberattacks with video games",
    "why": "no real photo found for the poster"
+  },
+  {
+   "at": "2026-12-14T03:35+08:00",
+   "status": "held",
+   "headline": "Plan for 1m datacenters in space would come at ‘significant cost’ to humans and environment",
+   "why": "Reviewer: slide 1 raw_english: The headline leaves \"data centre\" in English. It is a plain common noun, not a name or product term, so Mandarin readers get an English phrase in the middle of the headline."
   }
  ],
  "failing_feeds": {},
