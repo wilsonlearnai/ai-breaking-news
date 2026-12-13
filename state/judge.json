@@ -236,5 +236,19 @@
   "audience_fit": 3,
   "reason": "Tracebit research shows video games can distract AI agents running cyberattacks; new, covered by two outlets.",
   "outlets": 2
+ },
+ "agents-communicate-microsoft-neuralese-worried": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Explainer on a term from Microsoft's warning; not a concrete new event.",
+  "outlets": 1
+ },
+ "hikers-human-keeps-stranding-wilderness": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Feature on chatbot-planned hikes going wrong; no single new event.",
+  "outlets": 1
  }
 }
