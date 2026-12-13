@@ -222,5 +222,12 @@
   "audience_fit": 2,
   "reason": "Consumer advice feature on fake app icons; no concrete new event.",
   "outlets": 1
+ },
+ "internet-jingoistic-slop-video-viking": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Cultural commentary on a viral AI video; feature, not a concrete new event.",
+  "outlets": 1
  }
 }
