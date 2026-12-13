@@ -1,38 +1,38 @@
 {
- "generated_myt": "2026-12-13T10:55+08:00",
+ "generated_myt": "2026-12-13T11:01+08:00",
  "top": [
   {
    "key": "6.3-astra-gpt-introducing",
    "headline": "Introducing GPT‑6.3 Astra",
-   "score": 28,
+   "score": 39,
    "bar": 12,
-   "outlets": 4
+   "outlets": 5
   },
   {
-   "key": "breach-flagging-passenger-ryanair-third",
+   "key": "breach-flagging-joins-passenger-ryanair",
    "headline": "Jet2 Joins Ryanair Flagging Third-Party Breach of Passenger Data",
    "score": 27,
    "bar": 12,
    "outlets": 3
   },
   {
-   "key": "machines-mathematics-problems-reserved-tackle",
+   "key": "humans-machines-mathematics-problems-reserved",
    "headline": "AI upends mathematics as machines tackle problems once reserved for humans",
    "score": 24,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "details-exposes-leaders-passport-prince",
-   "headline": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+   "key": "airlines-breaches-european-including-ryanair",
+   "headline": "Data breaches hit European airlines, including Ryanair and Wizz Air",
    "score": 19,
    "bar": 12,
    "outlets": 2
   },
   {
-   "key": "airlines-breaches-european-including-ryanair",
-   "headline": "Data breaches hit European airlines, including Ryanair and Wizz Air",
-   "score": 18,
+   "key": "details-exposes-leaders-passport-prince",
+   "headline": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+   "score": 19,
    "bar": 12,
    "outlets": 2
   }
