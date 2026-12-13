@@ -1,0 +1,33 @@
+{
+ "key": "datacenters-environment-humans-significant-space",
+ "score": 10.3,
+ "outlets": 1,
+ "tech": 4,
+ "my": false,
+ "age_h": 3.7,
+ "headline": "Plan for 1m datacenters in space would come at ‘significant cost’ to humans and environment",
+ "first_seen": "2026-12-13T15:54:09+00:00",
+ "sources": [
+  {
+   "outlet": "The Guardian",
+   "title": "Plan for 1m datacenters in space would come at ‘significant cost’ to humans and environment",
+   "url": "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say",
+   "date": "2026-12-13T15:54:09+00:00",
+   "summary": "FCC approved SpaceX Starmind network with no environmental review because space is not US territory Advocates say the decision by the Trump administration ’s Federal Communications Commission (FCC) to approve the permit request for SpaceX ’s Starmind network of a million orbital datacenters is “stunning” because, they allege, the agency is required by federal law to order an environmental review under National Environmental Policy Act (Nepa). The FCC in its approval dismissed that claim, in part",
+   "image_url": "https://i.guim.co.uk/img/media/c73e8082de267e924dff4cc25ce35251dec32145/394_0_3035_2429/master/3035.jpg?width=140&quality=85&auto=format&fit=max&s=afe937060dd7cddeb84a2f144acfb455",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "FCC approved SpaceX's 1m space datacenter satellite network without environmental review; advocates warn of costs.",
+  "outlets": 1
+ }
+}

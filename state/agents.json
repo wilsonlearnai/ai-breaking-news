@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-14T03:05:51+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49150913337",
+ "generated_myt": "2026-12-14T03:37:41+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49154143114",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-14T03:05:51+08:00",
-   "secs": 14.9,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-14T03:36:08+08:00",
+   "secs": 21.9,
+   "action": "Picked: Plan for 1m datacenters in space would come at ‘significant cost’ to humans and environmen (1 outlet(s), AI: policy 4/5)",
+   "story_id": "20261214-0335-plan-for-1m-datacenters-in-space-would-c"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-13T23:11:28+08:00",
+   "last_myt": "2026-12-14T03:37:25+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261213-2301-researchers-derailed-ai-cyberattacks-wit"
+   "story_id": "20261214-0335-plan-for-1m-datacenters-in-space-would-c"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-13T23:10:50+08:00",
+   "last_myt": "2026-12-14T03:36:29+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261213-2301-researchers-derailed-ai-cyberattacks-wit"
+   "story_id": "20261214-0335-plan-for-1m-datacenters-in-space-would-c"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-13T23:11:30+08:00",
-   "secs": 1.1,
-   "action": "no real photo found for the poster",
-   "story_id": "20261213-2301-researchers-derailed-ai-cyberattacks-wit"
+   "status": "ok",
+   "last_myt": "2026-12-14T03:37:10+08:00",
+   "secs": 41.4,
+   "action": "Rendered 1 slides",
+   "story_id": "20261214-0335-plan-for-1m-datacenters-in-space-would-c"
   },
   "reviewer": {
-   "status": "error",
-   "last_myt": "2026-12-13T23:11:30+08:00",
-   "secs": 0.0,
-   "action": "Review failed: no slides to review",
-   "story_id": "20261213-2301-researchers-derailed-ai-cyberattacks-wit"
+   "status": "held",
+   "last_myt": "2026-12-14T03:37:41+08:00",
+   "secs": 5.3,
+   "action": "Held: slide 1 raw_english: The headline leaves \"data centre\" in English. It is a plain common noun, not a name or product term, so Mandarin reader",
+   "story_id": "20261214-0335-plan-for-1m-datacenters-in-space-would-c"
   },
   "publisher": {
    "status": "held",
@@ -46,62 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-12T19:17:22+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 4.9,
-   "story_id": "20261212-1915-jet2-joins-ryanair-flagging-third-party"
-  },
-  {
-   "at": "2026-12-12T19:17:29+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; IG auto-post off",
-   "secs": null,
-   "story_id": "20261212-1915-jet2-joins-ryanair-flagging-third-party"
-  },
-  {
-   "at": "2026-12-12T19:18:58+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 14.9,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-12T20:01:17+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 22.6,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-12T20:21:12+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks (1 outlet(s), AI: security 4/5)",
-   "secs": 24.4,
-   "story_id": "20261212-2020-premier-inn-gumtree-and-jet2-among-compa"
-  },
-  {
-   "at": "2026-12-12T20:21:28+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · 约 50万 名 Ryanair 乘客资料外泄是最具体、可独立成立的数字事实。 · 单一海报只讲 Ryanair 50万乘客资料外泄这一事实。)",
-   "secs": 11.0,
-   "story_id": "20261212-2020-premier-inn-gumtree-and-jet2-among-compa"
-  },
-  {
-   "at": "2026-12-12T20:21:28+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261212-2020-premier-inn-gumtree-and-jet2-among-compa"
-  },
   {
    "at": "2026-12-12T20:22:29+08:00",
    "agent": "designer",
@@ -525,6 +469,62 @@
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "secs": 14.9,
    "story_id": null
+  },
+  {
+   "at": "2026-12-14T03:36:08+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Plan for 1m datacenters in space would come at ‘significant cost’ to humans and environmen (1 outlet(s), AI: policy 4/5)",
+   "secs": 21.9,
+   "story_id": "20261214-0335-plan-for-1m-datacenters-in-space-would-c"
+  },
+  {
+   "at": "2026-12-14T03:36:29+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The FCC approval of a million orbital data centres is the single striking number. · One poster states the FCC approval of Sp",
+   "secs": 15.7,
+   "story_id": "20261214-0335-plan-for-1m-datacenters-in-space-would-c"
+  },
+  {
+   "at": "2026-12-14T03:36:29+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261214-0335-plan-for-1m-datacenters-in-space-would-c"
+  },
+  {
+   "at": "2026-12-14T03:37:10+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 41.4,
+   "story_id": "20261214-0335-plan-for-1m-datacenters-in-space-would-c"
+  },
+  {
+   "at": "2026-12-14T03:37:16+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The photo is a dark, grainy night-sky shot of a satellite train. It has a burned-in camera timestamp",
+   "secs": 5.6,
+   "story_id": "20261214-0335-plan-for-1m-datacenters-in-space-would-c"
+  },
+  {
+   "at": "2026-12-14T03:37:25+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261214-0335-plan-for-1m-datacenters-in-space-would-c"
+  },
+  {
+   "at": "2026-12-14T03:37:41+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Held: slide 1 raw_english: The headline leaves \"data centre\" in English. It is a plain common noun, not a name or product term, so Mandarin reader",
+   "secs": 5.3,
+   "story_id": "20261214-0335-plan-for-1m-datacenters-in-space-would-c"
   }
  ]
 }

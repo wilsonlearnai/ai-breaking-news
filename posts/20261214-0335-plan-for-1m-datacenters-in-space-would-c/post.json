@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "14 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "FCC 批准SpaceX\n100万个轨道\ndata centre",
+   "layout": "poster",
+   "source": "The Guardian",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-0335-plan-for-1m-datacenters-in-space-would-c/web_3b6aaee6.jpg",
+   "credit": "图片：rawpixel",
+   "_src": "https://www.rawpixel.com/image/8718259/photo-image-public-domain-earth",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

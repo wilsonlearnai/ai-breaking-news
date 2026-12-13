@@ -264,5 +264,12 @@
   "audience_fit": 2,
   "reason": "Fed official's opinion on AI bubble; commentary, no concrete event.",
   "outlets": 4
+ },
+ "datacenters-environment-humans-significant-space": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "FCC approved SpaceX's 1m space datacenter satellite network without environmental review; advocates warn of costs.",
+  "outlets": 1
  }
 }

@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The photo is a Falcon 9 rocket, which fits the SpaceX story. The headline is fully readable, nothing is cut off, and there are no blank areas. The one problem is that \"data centre\" in the headline is untranslated English.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "raw_english",
+   "severity": "major",
+   "detail": "The headline leaves \"data centre\" in English. It is a plain common noun, not a name or product term, so Mandarin readers get an English phrase in the middle of the headline.",
+   "fix": "Translate it to \"数据中心\", for example \"FCC 批准SpaceX 100万个轨道数据中心\", and keep the line breaks readable."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
