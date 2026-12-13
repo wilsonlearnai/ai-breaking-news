@@ -1,0 +1,8 @@
+[
+ {
+  "outlet": "OpenAI status",
+  "url": "https://status.openai.com//incidents/01M9RNR3B60NGC52DM88NQ673R",
+  "title": "Elevated error rates in ChatGPT, Codex",
+  "text": "Availability metrics are reported at an aggregate level across all tiers, models and error types. Individual customer availability may vary depending on their subscription tier as well as the specific model and API features in use.\nWe have identified that users are experiencing elevated errors for the impacted services.\nWe are working on implementing a mitigation.\nWe have identified that users are experiencing elevated errors for the impacted services.\nWe are working on implementing a mitigation."
+ }
+]

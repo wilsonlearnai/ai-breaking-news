@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-14T03:40:55+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49154679014",
+ "generated_myt": "2026-12-14T05:52:14+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49168555907",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-14T03:40:55+08:00",
-   "secs": 14.5,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-14T05:51:13+08:00",
+   "secs": 25.6,
+   "action": "Picked: Elevated error rates in ChatGPT, Codex (1 outlet(s), AI: launch 4/5)",
+   "story_id": "20261214-0550-elevated-error-rates-in-chatgpt-codex"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-14T03:37:25+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261214-0335-plan-for-1m-datacenters-in-space-would-c"
+   "last_myt": "2026-12-14T05:51:34+08:00",
+   "secs": 15.6,
+   "action": "Wrote 1 poster + caption (numbers · The single fact is OpenAI's status page reporting elevated errors in ChatGPT and Codex. · One standalone fact: OpenAI report",
+   "story_id": "20261214-0550-elevated-error-rates-in-chatgpt-codex"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-14T03:36:29+08:00",
+   "last_myt": "2026-12-14T05:51:34+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261214-0335-plan-for-1m-datacenters-in-space-would-c"
+   "story_id": "20261214-0550-elevated-error-rates-in-chatgpt-codex"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-14T03:37:10+08:00",
-   "secs": 41.4,
+   "last_myt": "2026-12-14T05:52:11+08:00",
+   "secs": 36.3,
    "action": "Rendered 1 slides",
-   "story_id": "20261214-0335-plan-for-1m-datacenters-in-space-would-c"
+   "story_id": "20261214-0550-elevated-error-rates-in-chatgpt-codex"
   },
   "reviewer": {
-   "status": "held",
-   "last_myt": "2026-12-14T03:37:41+08:00",
-   "secs": 5.3,
-   "action": "Held: slide 1 raw_english: The headline leaves \"data centre\" in English. It is a plain common noun, not a name or product term, so Mandarin reader",
-   "story_id": "20261214-0335-plan-for-1m-datacenters-in-space-would-c"
+   "status": "ok",
+   "last_myt": "2026-12-14T05:52:14+08:00",
+   "secs": 3.0,
+   "action": "Looks good",
+   "story_id": "20261214-0550-elevated-error-rates-in-chatgpt-codex"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-12T20:22:39+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; IG auto-post off",
-   "secs": null,
-   "story_id": "20261212-2020-premier-inn-gumtree-and-jet2-among-compa"
-  },
-  {
-   "at": "2026-12-12T20:25:56+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 15.3,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-12T21:05:57+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 21.4,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-12T21:26:05+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 21.2,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-12T22:05:55+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 14.5,
-   "story_id": null
-  },
   {
    "at": "2026-12-12T22:11:24+08:00",
    "agent": "scout",
@@ -525,6 +485,46 @@
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "secs": 14.5,
    "story_id": null
+  },
+  {
+   "at": "2026-12-14T05:51:13+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Elevated error rates in ChatGPT, Codex (1 outlet(s), AI: launch 4/5)",
+   "secs": 25.6,
+   "story_id": "20261214-0550-elevated-error-rates-in-chatgpt-codex"
+  },
+  {
+   "at": "2026-12-14T05:51:34+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single fact is OpenAI's status page reporting elevated errors in ChatGPT and Codex. · One standalone fact: OpenAI report",
+   "secs": 15.6,
+   "story_id": "20261214-0550-elevated-error-rates-in-chatgpt-codex"
+  },
+  {
+   "at": "2026-12-14T05:51:34+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261214-0550-elevated-error-rates-in-chatgpt-codex"
+  },
+  {
+   "at": "2026-12-14T05:52:11+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 36.3,
+   "story_id": "20261214-0550-elevated-error-rates-in-chatgpt-codex"
+  },
+  {
+   "at": "2026-12-14T05:52:14+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.0,
+   "story_id": "20261214-0550-elevated-error-rates-in-chatgpt-codex"
   }
  ]
 }

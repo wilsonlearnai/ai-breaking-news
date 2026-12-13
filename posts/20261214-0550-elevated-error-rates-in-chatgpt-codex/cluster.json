@@ -1,0 +1,33 @@
+{
+ "key": "chatgpt-codex-elevated-error-rates",
+ "score": 17.9,
+ "outlets": 1,
+ "tech": 3,
+ "my": true,
+ "age_h": 0.1,
+ "headline": "Elevated error rates in ChatGPT, Codex",
+ "first_seen": "2026-12-13T21:43:07+00:00",
+ "sources": [
+  {
+   "outlet": "OpenAI status",
+   "title": "Elevated error rates in ChatGPT, Codex",
+   "url": "https://status.openai.com//incidents/01M9RNR3B60NGC52DM88NQ673R",
+   "date": "2026-12-13T21:43:07+00:00",
+   "summary": "Status: Identified We have identified that users are experiencing elevated errors for the impacted services. We are working on implementing a mitigation. Affected components Codex on Web (Degraded performance) CLI (Degraded performance) VS Code extension (Degraded performance) Codex API (Degraded performance) ChatGPT Work (Degraded performance) Dots (Degraded performance)",
+   "image_url": "",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 8,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "Ongoing ChatGPT and Codex outage with elevated errors affecting many users now.",
+  "outlets": 1
+ }
+}

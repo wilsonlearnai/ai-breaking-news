@@ -1,0 +1,60 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single fact is OpenAI's status page reporting elevated errors in ChatGPT and Codex.",
+ "slide_plan_reason": "One standalone fact: OpenAI reports elevated error rates and is working on a mitigation.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "OpenAI 通报\nChatGPT 出错率\n上升",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "OpenAI status",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "ChatGPT app interface",
+   "bg_query": "OpenAI headquarters San Francisco",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月14日 —— OpenAI 在状态页面通报，ChatGPT 和 Codex 的错误率上升。",
+  "OpenAI 表示，已确认用户在受影响的服务上遇到更多错误。",
+  "OpenAI 称正在实施缓解措施。",
+  "来源：OpenAI status"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#OpenAI"
+ ],
+ "facts": [
+  {
+   "claim": "Elevated error rates in ChatGPT and Codex",
+   "verbatim": "Elevated error rates in ChatGPT, Codex Availability metrics are reported at an aggregate level across all tiers",
+   "url": "https://status.openai.com//incidents/01M9RNR3B60NGC52DM88NQ673R"
+  },
+  {
+   "claim": "OpenAI identified users experiencing elevated errors",
+   "verbatim": "We have identified that users are experiencing elevated errors for the impacted services.",
+   "url": "https://status.openai.com//incidents/01M9RNR3B60NGC52DM88NQ673R"
+  },
+  {
+   "claim": "OpenAI is working on a mitigation",
+   "verbatim": "We are working on implementing a mitigation.",
+   "url": "https://status.openai.com//incidents/01M9RNR3B60NGC52DM88NQ673R"
+  }
+ ]
+}
