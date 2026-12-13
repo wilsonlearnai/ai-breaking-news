@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-13T11:01+08:00",
+ "generated_myt": "2026-12-13T11:02+08:00",
  "top": [
   {
    "key": "6.3-astra-gpt-introducing",
@@ -9,25 +9,18 @@
    "outlets": 5
   },
   {
-   "key": "breach-flagging-joins-passenger-ryanair",
+   "key": "breach-flagging-party-passenger-ryanair",
    "headline": "Jet2 Joins Ryanair Flagging Third-Party Breach of Passenger Data",
    "score": 27,
    "bar": 12,
    "outlets": 3
   },
   {
-   "key": "humans-machines-mathematics-problems-reserved",
+   "key": "machines-mathematics-problems-reserved-upends",
    "headline": "AI upends mathematics as machines tackle problems once reserved for humans",
    "score": 24,
    "bar": 12,
    "outlets": 4
-  },
-  {
-   "key": "airlines-breaches-european-including-ryanair",
-   "headline": "Data breaches hit European airlines, including Ryanair and Wizz Air",
-   "score": 19,
-   "bar": 12,
-   "outlets": 2
   },
   {
    "key": "details-exposes-leaders-passport-prince",
@@ -35,6 +28,13 @@
    "score": 19,
    "bar": 12,
    "outlets": 2
+  },
+  {
+   "key": "airlines-cyberattack-external-provider-service",
+   "headline": "LOT Polish Airlines external service provider hit by cyberattack, PGL says",
+   "score": 18,
+   "bar": 12,
+   "outlets": 3
   }
  ]
 }
