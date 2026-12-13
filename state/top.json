@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-14T06:05+08:00",
+ "generated_myt": "2026-12-14T06:10+08:00",
  "top": [
   {
    "key": "attacks-companies-gumtree-latest-premier",
@@ -23,18 +23,18 @@
    "outlets": 2
   },
   {
-   "key": "aims-ambitious-britain-burnham-heads",
-   "headline": "Britain's Burnham heads to G20 with ambitious AI aims",
-   "score": 16,
-   "bar": 12,
-   "outlets": 2
-  },
-  {
    "key": "bubble-industry-kashkari-seeing-signs",
    "headline": "Fed's Kashkari says he is not seeing signs AI industry is a bubble",
    "score": 16,
    "bar": 12,
    "outlets": 3
+  },
+  {
+   "key": "albanese-chiefs-cyberattacks-fallout-lingers",
+   "headline": "Albanese Meets AI Chiefs as Fallout From Cyberattacks Lingers",
+   "score": 14.2,
+   "bar": 12,
+   "outlets": 1
   }
  ]
 }
