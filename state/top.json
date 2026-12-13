@@ -1,40 +1,40 @@
 {
- "generated_myt": "2026-12-13T07:55+08:00",
+ "generated_myt": "2026-12-13T08:05+08:00",
  "top": [
   {
    "key": "6.3-astra-gpt-introducing",
    "headline": "Introducing GPT‑6.3 Astra",
-   "score": 28,
+   "score": 39,
    "bar": 12,
-   "outlets": 4
+   "outlets": 5
   },
   {
    "key": "breach-flagging-party-passenger-ryanair",
    "headline": "Jet2 Joins Ryanair Flagging Third-Party Breach of Passenger Data",
-   "score": 19,
+   "score": 27,
    "bar": 12,
-   "outlets": 2
+   "outlets": 3
+  },
+  {
+   "key": "airlines-breaches-european-including-ryanair",
+   "headline": "Data breaches hit European airlines including Ryanair and Wizz Air",
+   "score": 26,
+   "bar": 12,
+   "outlets": 3
+  },
+  {
+   "key": "machines-mathematics-problems-reserved-tackle",
+   "headline": "AI upends mathematics as machines tackle problems once reserved for humans",
+   "score": 24,
+   "bar": 12,
+   "outlets": 4
   },
   {
    "key": "country-focused-gottheimer-jensen-nvidia",
    "headline": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
-   "score": 14,
+   "score": 22,
    "bar": 12,
-   "outlets": 1
-  },
-  {
-   "key": "clearance.-jensen-possible-security-unsure",
-   "headline": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-   "score": 14,
-   "bar": 12,
-   "outlets": 1
-  },
-  {
-   "key": "deepens-increased-nvidia-return-scrutiny",
-   "headline": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
-   "score": 14,
-   "bar": 12,
-   "outlets": 1
+   "outlets": 2
   }
  ]
 }
