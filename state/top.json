@@ -1,40 +1,40 @@
 {
- "generated_myt": "2026-12-13T09:40+08:00",
+ "generated_myt": "2026-12-13T09:51+08:00",
  "top": [
   {
    "key": "6.3-astra-gpt-introducing",
    "headline": "Introducing GPT‑6.3 Astra",
-   "score": 28,
+   "score": 39,
+   "bar": 12,
+   "outlets": 5
+  },
+  {
+   "key": "breach-flagging-joins-passenger-ryanair",
+   "headline": "Jet2 Joins Ryanair Flagging Third-Party Breach of Passenger Data",
+   "score": 27,
+   "bar": 12,
+   "outlets": 3
+  },
+  {
+   "key": "airlines-breaches-european-including-ryanair",
+   "headline": "Data breaches hit European airlines, including Ryanair and Wizz Air",
+   "score": 26,
+   "bar": 12,
+   "outlets": 3
+  },
+  {
+   "key": "machines-mathematics-problems-reserved-tackle",
+   "headline": "AI upends mathematics as machines tackle problems once reserved for humans",
+   "score": 24,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "details-exposes-leaders-passport-prince",
-   "headline": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
-   "score": 19,
-   "bar": 12,
-   "outlets": 2
-  },
-  {
-   "key": "breach-flagging-passenger-ryanair-third",
-   "headline": "Jet2 Joins Ryanair Flagging Third-Party Breach of Passenger Data",
-   "score": 19,
-   "bar": 12,
-   "outlets": 2
-  },
-  {
-   "key": "alike-contest-francisco-huang-jensen",
-   "headline": "San Francisco Hosts a Jensen Huang Look-Alike Contest",
-   "score": 16.2,
-   "bar": 12,
-   "outlets": 1
-  },
-  {
    "key": "country-focused-gottheimer-jensen-nvidia",
    "headline": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
-   "score": 14,
+   "score": 22,
    "bar": 12,
-   "outlets": 1
+   "outlets": 2
   }
  ]
 }
