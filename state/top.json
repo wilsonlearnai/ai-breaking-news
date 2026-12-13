@@ -1,38 +1,38 @@
 {
- "generated_myt": "2026-12-13T10:30+08:00",
+ "generated_myt": "2026-12-13T10:35+08:00",
  "top": [
   {
    "key": "6.3-astra-gpt-introducing",
    "headline": "Introducing GPT‑6.3 Astra",
-   "score": 39,
+   "score": 28,
    "bar": 12,
-   "outlets": 5
+   "outlets": 4
   },
   {
-   "key": "breach-flagging-joins-passenger-ryanair",
+   "key": "breach-flagging-party-passenger-ryanair",
    "headline": "Jet2 Joins Ryanair Flagging Third-Party Breach of Passenger Data",
    "score": 27,
    "bar": 12,
    "outlets": 3
   },
   {
-   "key": "machines-mathematics-problems-reserved-upends",
+   "key": "machines-mathematics-problems-reserved-tackle",
    "headline": "AI upends mathematics as machines tackle problems once reserved for humans",
    "score": 24,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "country-focused-gottheimer-jensen-nvidia",
-   "headline": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
-   "score": 22,
+   "key": "details-exposes-leaders-passport-prince",
+   "headline": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+   "score": 19,
    "bar": 12,
    "outlets": 2
   },
   {
-   "key": "details-exposes-leaders-passport-prince",
-   "headline": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
-   "score": 19,
+   "key": "airlines-breaches-european-including-ryanair",
+   "headline": "Data breaches hit European airlines, including Ryanair and Wizz Air",
+   "score": 18,
    "bar": 12,
    "outlets": 2
   }
