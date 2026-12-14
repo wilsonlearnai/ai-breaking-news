@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-14T10:40+08:00",
+ "generated_myt": "2026-12-14T10:45+08:00",
  "top": [
   {
    "key": "anthropic-dangerous-models-none-release",
@@ -9,16 +9,16 @@
    "outlets": 3
   },
   {
-   "key": "cancels-flights-indigo-microsoft-services",
+   "key": "cancels-flights-microsoft-outage-services",
    "headline": "IndiGo cancels flights amid Microsoft services outage",
-   "score": 25.5,
+   "score": 25.4,
    "bar": 12,
    "outlets": 3
   },
   {
    "key": "australian-control-cyberattacks-minister-prime",
    "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
-   "score": 22.9,
+   "score": 22.8,
    "bar": 12,
    "outlets": 3
   },
@@ -30,9 +30,9 @@
    "outlets": 2
   },
   {
-   "key": "australia-cyberattack-millions-sales-woolworths",
+   "key": "australia-costs-cyberattack-millions-woolworths",
    "headline": "Australia’s Woolworths says cyberattack costs millions in sales",
-   "score": 17.1,
+   "score": 17.0,
    "bar": 12,
    "outlets": 2
   }
