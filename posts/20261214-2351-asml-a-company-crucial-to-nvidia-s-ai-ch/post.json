@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "14 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "荷兰首相将在\nG20 质疑美国\n芯片设备限制",
+   "layout": "poster",
+   "source": "CNBC",
+   "cutout_kind": "person",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-2351-asml-a-company-crucial-to-nvidia-s-ai-ch/face_RobJetten.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/8/87/Prime_Minister_Keir_Starmer_with_Prime_Minister_Rob_Jetten_while_attending_NATO_Summit_in_T%C3%BCrkiye_%28Jetten_Crop_3x4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "crop": [
+    100,
+    50,
+    15
+   ]
+  }
+ ]
+}

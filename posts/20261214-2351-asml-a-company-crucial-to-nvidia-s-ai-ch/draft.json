@@ -1,0 +1,92 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One concrete action: the Dutch PM plans to challenge proposed US chip equipment curbs at the G20.",
+ "slide_plan_reason": "The poster states only Jetten's plan to raise the US chipmaking equipment curbs at the G20.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "荷兰首相将在\nG20 质疑美国\n芯片设备限制",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Rob_Jetten",
+   "source": "CNBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Rob Jetten Dutch Prime Minister",
+   "bg_query": "ASML headquarters Veldhoven",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "12月14日 —— 荷兰首相 Rob Jetten 计划在本周于佛罗里达州举行的 G20 峰会上，向美国总统 Trump 提出美国拟议的芯片制造设备限制。",
+  "据 CNBC 报道，相关法案名为 MATCH Act（科技管制硬件多边协调法案），可能限制 ASML 在中国销售和维护设备。ASML 的机器协助 TSMC 制造 Nvidia 设计的芯片。",
+  "ASML 发言人说：「我们担心这种扩大出口管制的做法可能带来意外后果，并正与相关当局合作表达这些忧虑。」",
+  "荷兰外交部发言人对 CNBC 表示，政府仍专注于阻止 MATCH Act 获得通过。",
+  "此前，美国众议院在周四阻止了推进载有相关限制的国防法案的初步尝试。House Rules Committee 预定周一重新审议。ASML 在7月表示，预计中国将占其 2026 年总净销售额约 20%。",
+  "来源：CNBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#ASML"
+ ],
+ "facts": [
+  {
+   "claim": "Jetten plans to raise curbs with Trump at G20 in Florida",
+   "verbatim": "Dutch Prime Minister Rob Jetten plans to raise proposed U.S. chipmaking equipment curbs with President Donald Trump at the G20 summit in Florida.",
+   "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html"
+  },
+  {
+   "claim": "MATCH Act name and ASML restriction",
+   "verbatim": "would restrict ASML's ability to sell less advanced products and services in China",
+   "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html"
+  },
+  {
+   "claim": "MATCH Act full name",
+   "verbatim": "Multilateral Alignment of Technology Controls on Hardware Act, or MATCH Act",
+   "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html"
+  },
+  {
+   "claim": "ASML machines help TSMC make Nvidia chips",
+   "verbatim": "Its machines help TSMC make chips designed by Nvidia.",
+   "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html"
+  },
+  {
+   "claim": "ASML spokesperson quote",
+   "verbatim": "We are concerned about the potential unintended consequences of this approach to the expansion of export controls and are working with the relevant authorities to share these concerns",
+   "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html"
+  },
+  {
+   "claim": "Dutch foreign ministry statement",
+   "verbatim": "remains focused on preventing the adoption of the MATCH Act.",
+   "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html"
+  },
+  {
+   "claim": "House blocked initial attempt",
+   "verbatim": "The House on Thursday blocked an initial attempt to advance a defense bill containing the proposed chip curbs.",
+   "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html"
+  },
+  {
+   "claim": "Rules Committee Monday",
+   "verbatim": "The House Rules Committee is due to reconsider how to advance the defense bill on Monday.",
+   "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html"
+  },
+  {
+   "claim": "ASML China 20% of sales",
+   "verbatim": "ASML, which said in July it expected China to account for about 20% of its total net sales in 2026.",
+   "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html"
+  }
+ ]
+}
