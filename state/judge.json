@@ -369,5 +369,12 @@
   "audience_fit": 3,
   "reason": "Broker forecast report on data centre demand, not a concrete new event.",
   "outlets": 3
+ },
+ "analyst-earnings-estimates-guidance-nvidia": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Analyst opinion suggesting Nvidia should cut guidance; speculative, not a concrete new event.",
+  "outlets": 1
  }
 }
