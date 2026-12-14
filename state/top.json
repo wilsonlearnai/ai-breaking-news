@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-15T01:01+08:00",
+ "generated_myt": "2026-12-15T01:36+08:00",
  "top": [
   {
-   "key": "challenge-foreign-homegrown-launch-service",
+   "key": "challenge-foreign-homegrown-rivals-service",
    "headline": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
    "score": 39,
    "bar": 12,
@@ -16,6 +16,13 @@
    "outlets": 5
   },
   {
+   "key": "agent-gemini-google-muse-takes",
+   "headline": "Google Takes on Meta’s Muse With Gemini Agent",
+   "score": 35.4,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
    "key": "australian-control-cyberattacks-human-minister",
    "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
    "score": 29,
@@ -23,18 +30,11 @@
    "outlets": 4
   },
   {
-   "key": "almost-behind-burnham-certain-cyberattack",
+   "key": "burnham-certain-cyberattack-energy-russia",
    "headline": "UK 'almost certain' Russia behind energy cyberattack, Burnham says",
    "score": 25,
    "bar": 12,
    "outlets": 3
-  },
-  {
-   "key": "apple-court-import-supreme-turns",
-   "headline": "US Supreme Court turns down Apple Watch import ban case",
-   "score": 24.8,
-   "bar": 12,
-   "outlets": 4
   }
  ]
 }

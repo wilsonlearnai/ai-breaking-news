@@ -474,5 +474,26 @@
   "audience_fit": 2,
   "reason": "Opinion remarks by ex-PM Blair urging UK data centres; no concrete new event.",
   "outlets": 1
+ },
+ "agent-gemini-google-muse-takes": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "Google launches free Gemini Agent, rivaling Meta's Muse, in four countries.",
+  "outlets": 4
+ },
+ "holiday-norad-openai-santa-tracks": {
+  "breaking": false,
+  "type": "pr",
+  "audience_fit": 2,
+  "reason": "Holiday marketing activities with ChatGPT and NORAD, minor promotional update.",
+  "outlets": 1
+ },
+ "better-companies-getting-invest-should": {
+  "breaking": false,
+  "type": "pr",
+  "audience_fit": 2,
+  "reason": "NVIDIA blog series post; marketing content, no concrete new event.",
+  "outlets": 1
  }
 }

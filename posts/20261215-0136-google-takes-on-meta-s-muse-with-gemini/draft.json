@@ -1,0 +1,66 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One concrete action: Google launched a redesigned Gemini agent that can call businesses and shop online.",
+ "slide_plan_reason": "The single standalone fact is Google's Gemini agent launch with phone-call and shopping abilities.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Google 推出\nGemini Agent\n可打电话购物",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC / TechCrunch",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Gemini app Google",
+   "bg_query": "Google headquarters",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月14日 —— Google 宣布推出重新设计的 Gemini agent，可打电话给商家、网购、监测价格并登录网站。",
+  "据 CNBC，新 agent 免费开放给美国、加拿大、澳大利亚和韩国用户，并计划明年初扩大到更多国家。",
+  "Google 也为 Gemini Live 加入新的 agent 功能，支持 70 多种语言。",
+  "此前，Google 于 5月推出 Spark，后来改名为 Tasks。",
+  "来源：CNBC / TechCrunch"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Google"
+ ],
+ "facts": [
+  {
+   "claim": "Google announced redesigned Gemini agent that can call, shop, monitor prices, sign into websites",
+   "verbatim": "The Alphabet -owned company on Monday announced a redesigned Gemini agent that can make phone calls, shop online, monitor prices, sign into websites",
+   "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
+  },
+  {
+   "claim": "Free rollout in US, Canada, Australia, South Korea; more countries early next year",
+   "verbatim": "The new agent is rolling out for free in the U.S., Canada, Australia and South Korea, with plans to expand to more countries early next year.",
+   "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
+  },
+  {
+   "claim": "Gemini Live new agent capabilities in more than 70 languages",
+   "verbatim": "Google is also bringing new agent capabilities to its conversational voice product, Gemini Live, across more than 70 languages.",
+   "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
+  },
+  {
+   "claim": "Spark introduced in May and rebranded Tasks",
+   "verbatim": "Google first introduced its consumer AI agent as Spark in May and later rebranded it as Tasks.",
+   "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
+  }
+ ]
+}

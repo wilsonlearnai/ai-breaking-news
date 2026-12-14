@@ -1,0 +1,63 @@
+{
+ "key": "agent-gemini-google-muse-takes",
+ "score": 35.4,
+ "outlets": 4,
+ "tech": 13,
+ "my": false,
+ "age_h": 0.6,
+ "headline": "Google Takes on Meta’s Muse With Gemini Agent",
+ "first_seen": "2026-12-14T17:00:00+00:00",
+ "sources": [
+  {
+   "outlet": "Wired",
+   "title": "Google Takes on Meta’s Muse With Gemini Agent",
+   "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+   "date": "2026-12-14T17:01:57+00:00",
+   "summary": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
+   "image_url": "https://media.wired.com/photos/6b200a5bf54a8d59471f1e84/master/pass/GettyImages-2266464544.jpg",
+   "readable": true,
+   "rel": 0.75
+  },
+  {
+   "outlet": "TechCrunch",
+   "title": "Google’s new Gemini agent takes on Muse and Instinct",
+   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "date": "2026-12-14T17:00:00+00:00",
+   "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.67
+  },
+  {
+   "outlet": "CNBC",
+   "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+   "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+   "date": "2026-12-14T17:31:30+00:00",
+   "summary": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.65
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/google-launches-gemini-ai-agent-to-compete-with-meta-openai",
+   "date": "2026-12-14T17:00:00+00:00",
+   "summary": "Google announced a new AI agent designed to help users complete everyday tasks, marking the company’s most direct move yet into a burgeoning new front in the artificial intelligence race.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.56
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "Google launches free Gemini Agent, rivaling Meta's Muse, in four countries.",
+  "outlets": 4
+ }
+}

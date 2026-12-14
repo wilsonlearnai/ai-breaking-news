@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "15 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Google 推出\nGemini Agent\n可打电话购物",
+   "layout": "poster",
+   "source": "TechCrunch / CNBC",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261215-0136-google-takes-on-meta-s-muse-with-gemini/web_cccc91d6.jpg",
+   "credit": "图片：The Verge",
+   "_src": "https://www.theverge.com/24066399/google-gemini-voice-assistant-app-android",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261215-0136-google-takes-on-meta-s-muse-with-gemini/web_6c3da0f9.jpg",
+   "bg_credit": "背景：Wikipedia",
+   "_bg_src": "https://en.wikipedia.org/wiki/Googleplex",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261215-0136-google-takes-on-meta-s-muse-with-gemini/cut_main.png"
+  }
+ ]
+}
