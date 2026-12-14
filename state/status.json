@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-14T11:51+08:00",
+ "generated_myt": "2026-12-14T12:46+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-14T11:50+08:00",
+ "last_run_myt": "2026-12-14T12:45+08:00",
  "runs_24h": 289,
  "failed_runs_24h": 0,
  "avg_gap_min": 5.0,
  "max_gap_min": 5.5,
  "stories_24h": {
-  "held": 3,
-  "ready": 1
+  "held": 6,
+  "ready": 2
  },
  "stories": [
   {
@@ -35,6 +35,30 @@
    "status": "held",
    "headline": "Australia’s Woolworths says took $152 million sales hit since cyberattack",
    "why": "Reviewer: slide 1 text_cut: The Chinese headline characters render as empty tofu boxes. Only 'WOOLWORTHS' and 'US$1.17' are readable, so the headline cannot be read. The source line at the bottom is also tofu boxes."
+  },
+  {
+   "at": "2026-12-14T12:01+08:00",
+   "status": "held",
+   "headline": "Microsoft flags outage in Azure services",
+   "why": "no real photo found for the poster"
+  },
+  {
+   "at": "2026-12-14T12:10+08:00",
+   "status": "held",
+   "headline": "Microsoft Azure hit by global outage affecting over 60 regions including Malaysia",
+   "why": "no real photo found for the poster"
+  },
+  {
+   "at": "2026-12-14T12:20+08:00",
+   "status": "held",
+   "headline": "Microsoft Azure Faces Outage Across Multiple Regions",
+   "why": "no real photo found for the poster"
+  },
+  {
+   "at": "2026-12-14T12:35+08:00",
+   "status": "ready",
+   "headline": "Australia's Wesfarmers flags further customer data breach at Bunnings",
+   "why": ""
   }
  ],
  "failing_feeds": {},
