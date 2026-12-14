@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-14T23:47:41+08:00",
+ "generated_myt": "2026-12-14T23:47:45+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49325797110",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261214-2345-nvidia-invests-2-19-bln-rupees-in-india"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-14T23:02:29+08:00",
+   "status": "held",
+   "last_myt": "2026-12-14T23:47:45+08:00",
    "secs": null,
-   "action": "Telegram sent; IG auto-post off",
-   "story_id": "20261214-2300-us-supreme-court-turns-down-apple-watch"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261214-2345-nvidia-invests-2-19-bln-rupees-in-india"
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T18:16:05+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Wall Street bullish on Anthropic as analysts initiate coverage after IPO (4 outlet(s), AI: market 5/5)",
-   "secs": 20.0,
-   "story_id": "20261214-1815-wall-street-bullish-on-anthropic-as-anal"
-  },
   {
    "at": "2026-12-14T18:16:26+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "error",
    "action": "Review failed: no slides to review",
    "secs": 0.1,
+   "story_id": "20261214-2345-nvidia-invests-2-19-bln-rupees-in-india"
+  },
+  {
+   "at": "2026-12-14T23:47:45+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261214-2345-nvidia-invests-2-19-bln-rupees-in-india"
   }
  ]
