@@ -1,16 +1,16 @@
 {
- "generated_myt": "2026-12-15T05:46+08:00",
+ "generated_myt": "2026-12-15T05:50+08:00",
  "top": [
   {
-   "key": "disrupting-flights-hundreds-microsoft-outage",
+   "key": "disrupting-flights-hundreds-indigo-microsoft",
    "headline": "Microsoft outage hits India's IndiGo, disrupting hundreds of flights",
    "score": 40,
    "bar": 12,
    "outlets": 6
   },
   {
-   "key": "challenge-foreign-homegrown-rivals-service",
-   "headline": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
+   "key": "foreign-homegrown-launch-rivals-service",
+   "headline": "South Korea to launch free homegrown AI service taking on foreign rivals",
    "score": 39,
    "bar": 12,
    "outlets": 6
@@ -25,12 +25,12 @@
   {
    "key": "bloomberg-features-indefinitely-powered-smartwatch",
    "headline": "Apple indefinitely delays launch of some AI-powered smartwatch features, Bloomberg News reports",
-   "score": 32.2,
+   "score": 32.1,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "australian-control-cyberattacks-human-minister",
+   "key": "australian-control-cyberattacks-minister-urges",
    "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
    "score": 29,
    "bar": 12,
