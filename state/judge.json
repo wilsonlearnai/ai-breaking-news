@@ -495,5 +495,26 @@
   "audience_fit": 2,
   "reason": "NVIDIA blog series post; marketing content, no concrete new event.",
   "outlets": 1
+ },
+ "creator-service-streaming-tiktok-videos": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "Disney and TikTok partnership brings creator short videos to Disney+; big platform deal.",
+  "outlets": 3
+ },
+ "assistant-emails-errands-google-launches": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 5,
+  "reason": "Google launches Gemini assistant handling emails and errands; major AI product launch.",
+  "outlets": 2
+ },
+ "begins-burnham-challenge-getting-onboard": {
+  "breaking": false,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "UK PM begins push for G20 AI safeguards deal; talks, not concrete outcome.",
+  "outlets": 1
  }
 }

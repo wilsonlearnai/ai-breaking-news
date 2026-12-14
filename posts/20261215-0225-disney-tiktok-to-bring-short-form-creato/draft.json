@@ -1,0 +1,59 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single concrete action is TikTok creator videos arriving on Disney+ this week.",
+ "slide_plan_reason": "One fact: Disney and TikTok bring short-form videos to Disney+ later this week.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Disney+ 本周\n上线 TikTok\n创作者短片",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters / TechCrunch",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Disney+ streaming app",
+   "bg_query": "TikTok app interface",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月14日 —— Walt Disney 和 TikTok 宣布合作，本周稍后将把 TikTok 用户制作的短视频带到 Disney+ 流媒体服务。",
+  "部分经过挑选、由粉丝制作的视频，将同时出现在 TikTok 和 Disney+ 的短视频内容 feed「Verts」。",
+  "Disney 表示，首批视频将围绕 Marvel 电影「Avengers: Doomsday」，该片将于12月18日上映。",
+  "来源：CNA / Reuters / TechCrunch"
+ ],
+ "hashtags": [
+  "#AI快讯"
+ ],
+ "facts": [
+  {
+   "claim": "Disney and TikTok to bring TikTok user short videos to Disney+ later this week",
+   "verbatim": "Walt Disney and TikTok said on Monday they would team up to bring short-form videos created by TikTok users to the Disney+ streaming service later this week.",
+   "url": "https://www.channelnewsasia.com/business/disney-tiktok-bring-short-form-creator-videos-disney-streaming-service-6715766"
+  },
+  {
+   "claim": "Curated fan videos appear on TikTok and Disney+ feed Verts",
+   "verbatim": "a selection of curated, fan-created videos will appear on both TikTok and the streaming service’s short-form video content feed, dubbed “Verts.”",
+   "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/"
+  },
+  {
+   "claim": "First videos focus on Avengers: Doomsday, released December 18",
+   "verbatim": "Disney says the first set of videos will focus on the upcoming Marvel movie, “Avengers: Doomsday,” which hits theaters on December 18.",
+   "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/"
+  }
+ ]
+}

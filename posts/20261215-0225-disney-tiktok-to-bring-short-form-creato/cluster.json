@@ -1,0 +1,53 @@
+{
+ "key": "creator-service-streaming-tiktok-videos",
+ "score": 20.9,
+ "outlets": 3,
+ "tech": 4,
+ "my": false,
+ "age_h": 1.1,
+ "headline": "Disney, TikTok to bring short-form creator videos to Disney+ streaming service",
+ "first_seen": "2026-12-14T17:20:24+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Disney, TikTok to bring short-form creator videos to Disney+ streaming service",
+   "url": "https://www.channelnewsasia.com/business/disney-tiktok-bring-short-form-creator-videos-disney-streaming-service-6715766",
+   "date": "2026-12-14T17:20:24+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--baDqPjih--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-14T172900Z_3_LYNXNPEMBD1NY_RTROPTP_3_WALT-DISNEY-RESULTS.JPG?itok=EZs5aTwv",
+   "readable": true,
+   "rel": 0.75
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Disney, TikTok to bring short-form creator videos to Disney+ streaming service",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVlJmMWNDZXpUMmhkRi1id0ZvZUM0TGY1WGg1NGZZbDVCSGQ5R016TktRaGVaVGh2aF9TZERTUEZCd3BkLUIzQVc4cmpLa0xscXVEQ2x3NUlmYWV1MHBJanEtQlZ0cEFaYVdQeXJTdE9va2RibHNZakwwSV83OWdsbVlSLWhWdGNxTEwwZDFMdHN6amtJRDhENktCTnc4NXZ0LUFEUUVnMjVfS05EMHBza1pFOEpNTlZa?oc=5",
+   "date": "2026-12-14T17:29:11+00:00",
+   "summary": "Disney, TikTok to bring short-form creator videos to Disney+ streaming service Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.75
+  },
+  {
+   "outlet": "TechCrunch",
+   "title": "Disney+ will soon include TikTok videos from fans and creators",
+   "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
+   "date": "2026-12-14T18:17:53+00:00",
+   "summary": "The partnership kicks off with fan videos about Avengers: Doomsday; select creators will also be invited to Disney’s Creator Ambassador Program.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.51
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "Disney and TikTok partnership brings creator short videos to Disney+; big platform deal.",
+  "outlets": 3
+ }
+}
