@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Kodiak removing safety drivers on public highways for Ikea is the single concrete action.",
+ "slide_plan_reason": "One poster: Kodiak pulled human safety drivers for Ikea freight runs in Texas.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Kodiak 撤走\n卡车安全司机\n为 Ikea 运货",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Verge / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Kodiak AI driverless semitruck",
+   "bg_query": "IKEA store Texas",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月15日 —— Kodiak AI 已在公共高速公路上撤走长途半挂卡车的安全司机，为 Ikea 在 Dallas 与 Houston 之间展开每日无人驾驶货运。",
+  "首次运行在 12月5日，Kodiak 目前以 5辆无人卡车每晚跑一趟。此前经过四年有人监督的测试，累计 800,000 miles、近 1,400 趟货运。",
+  "Kodiak 另有约 30 辆有人监督的卡车，为 Werner、J.B. Hunt 和 Roehl Transport 等伙伴每日运货。",
+  "CEO Don Burnette 表示，公司计划逐步扩大无人驾驶车队，但没有给出确切期限，并计划在 2027年扩展至 24/7 运营。",
+  "「This is a continuous operation」Don Burnette 对 The Verge 说。",
+  "来源：The Verge / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#无人驾驶"
+ ],
+ "facts": [
+  {
+   "claim": "Kodiak pulled safety drivers for Ikea Dallas-Houston",
+   "verbatim": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston.",
+   "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
+  },
+  {
+   "claim": "Inaugural run December 5th, 800,000 miles, nearly 1,400 loads",
+   "verbatim": "The inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles and nearly 1,400 loads between the two companies.",
+   "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
+  },
+  {
+   "claim": "Five driverless trucks, 30 supervised rigs, partners",
+   "verbatim": "Kodiak is starting with five driverless trucks making a single nightly trip between the two Texas cities, operating alongside a broader fleet of roughly 30 human-supervised rigs running daily routes for partners like Werner, J.B. Hunt, and Roehl Transport.",
+   "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
+  },
+  {
+   "claim": "No firm deadlines from CEO",
+   "verbatim": "The company plans to scale up its driverless fleet over time, though CEO Don Burnette declined to set firm deadlines for the expansion.",
+   "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
+  },
+  {
+   "claim": "24/7 operations in 2027",
+   "verbatim": "The company wanted to master one operational profile at a time before expanding to 24/7 operations in 2027.",
+   "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
+  },
+  {
+   "claim": "Burnette quote",
+   "verbatim": "This is a continuous operation — the basis for the future of the company and our commercial operations.",
+   "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
+  }
+ ]
+}

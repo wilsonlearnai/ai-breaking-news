@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is clear and the truck photo fits the story. One problem: the IKEA sign in the background is cut off.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The IKEA sign in the background is cropped and partly hidden behind the truck. Only 'IK' is visible, so it reads as a cut-off logo.",
+   "fix": "Use a background where the IKEA wordmark is fully visible, or one with no readable sign. Alternatively, reposition the truck so it doesn't cover the logo."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

@@ -607,5 +607,12 @@
   "audience_fit": 4,
   "reason": "OpenAI launches Skydive, letting ChatGPT see and control your Mac in real time.",
   "outlets": 1
+ },
+ "driverless-kodiak-launches-service-trucking": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "Kodiak launches fully driverless long-haul trucking for IKEA in Texas, a milestone for autonomous freight.",
+  "outlets": 2
  }
 }

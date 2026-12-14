@@ -1,0 +1,43 @@
+{
+ "key": "driverless-kodiak-launches-service-trucking",
+ "score": 16.7,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.3,
+ "headline": "Kodiak AI launches driverless trucking service for IKEA in Texas",
+ "first_seen": "2026-12-14T22:00:00+00:00",
+ "sources": [
+  {
+   "outlet": "The Verge",
+   "title": "Kodiak launches daily driverless freight runs in Texas",
+   "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+   "date": "2026-12-14T22:00:00+00:00",
+   "summary": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles and nearly 1,400 loads between the two companies. With this milestone, […]",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.72
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Kodiak AI launches driverless trucking service for IKEA in Texas",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVTNPNFJVeS11RjhJUEFza2Y2eWJfcEJPdzhnYjRtSk9Xd2pScm9RY3BMUVE5WFl4Y2tRd0o4VDFrNXB2QTZGb2RobXAxTXUyZVJGYmdQMW9BX2lqWTZyY2tEWjhPZjBjSVljeTZBa1BuS3FzcDNGanptZW1lR01CVE5rdkM4aFBvMmZoeHAwbzNEVElkOEg1T04xT0tVeTZjSFJPSFBuYw?oc=5",
+   "date": "2026-12-14T22:07:47+00:00",
+   "summary": "Kodiak AI launches driverless trucking service for IKEA in Texas Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.72
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "Kodiak launches fully driverless long-haul trucking for IKEA in Texas, a milestone for autonomous freight.",
+  "outlets": 2
+ }
+}

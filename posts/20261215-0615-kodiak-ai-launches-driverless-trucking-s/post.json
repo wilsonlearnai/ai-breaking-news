@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "15 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Kodiak 撤走\n卡车安全司机\n为 Ikea 运货",
+   "layout": "poster",
+   "source": "The Verge",
+   "cutout_kind": "object",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261215-0615-kodiak-ai-launches-driverless-trucking-s/web_78030cac.jpg",
+   "credit": "图片：Automotive World",
+   "_src": "https://www.automotiveworld.com/news/kodiak-ai-edges-closer-to-driverless-long-haul-launch/",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261215-0615-kodiak-ai-launches-driverless-trucking-s/web_e6a9510a.jpg",
+   "bg_credit": "背景：Chron",
+   "_bg_src": "https://www.chron.com/news/houston-texas/article/houston-ikea-store-18681903.php",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261215-0615-kodiak-ai-launches-driverless-trucking-s/cut_main.png"
+  }
+ ]
+}

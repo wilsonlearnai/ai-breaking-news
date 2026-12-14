@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-15T06:12:12+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49405476910",
+ "generated_myt": "2026-12-15T06:17:42+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49406450758",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-15T06:11:05+08:00",
-   "secs": 20.7,
-   "action": "Picked: OpenAI’s Skydive Will Let Users Control Computers by Voice At Human Speed (2 outlet(s), AI: launch 4/5)",
-   "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
+   "last_myt": "2026-12-15T06:16:16+08:00",
+   "secs": 26.1,
+   "action": "Picked: Kodiak AI launches driverless trucking service for IKEA in Texas (2 outlet(s), AI: launch 4/5)",
+   "story_id": "20261215-0615-kodiak-ai-launches-driverless-trucking-s"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-15T06:12:02+08:00",
+   "last_myt": "2026-12-15T06:17:39+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
+   "story_id": "20261215-0615-kodiak-ai-launches-driverless-trucking-s"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-15T06:12:02+08:00",
+   "last_myt": "2026-12-15T06:16:36+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
+   "story_id": "20261215-0615-kodiak-ai-launches-driverless-trucking-s"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-15T06:12:07+08:00",
-   "secs": 5.0,
+   "last_myt": "2026-12-15T06:17:42+08:00",
+   "secs": 3.1,
    "action": "no real photo found for the poster",
-   "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
+   "story_id": "20261215-0615-kodiak-ai-launches-driverless-trucking-s"
   },
   "reviewer": {
    "status": "error",
-   "last_myt": "2026-12-15T06:12:07+08:00",
-   "secs": 0.0,
+   "last_myt": "2026-12-15T06:17:42+08:00",
+   "secs": 0.1,
    "action": "Review failed: no slides to review",
-   "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
+   "story_id": "20261215-0615-kodiak-ai-launches-driverless-trucking-s"
   },
   "publisher": {
    "status": "held",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T23:53:07+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261214-2351-asml-a-company-crucial-to-nvidia-s-ai-ch"
-  },
-  {
-   "at": "2026-12-14T23:53:07+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261214-2351-asml-a-company-crucial-to-nvidia-s-ai-ch"
-  },
-  {
-   "at": "2026-12-14T23:53:17+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Fixed after 1 rewrite",
-   "secs": 5.1,
-   "story_id": "20261214-2351-asml-a-company-crucial-to-nvidia-s-ai-ch"
-  },
-  {
-   "at": "2026-12-14T23:53:27+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; IG auto-post off",
-   "secs": null,
-   "story_id": "20261214-2351-asml-a-company-crucial-to-nvidia-s-ai-ch"
-  },
-  {
-   "at": "2026-12-14T23:55:58+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 16.0,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-15T00:41:04+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 21.4,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-15T01:36:53+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Google Takes on Meta’s Muse With Gemini Agent (4 outlet(s), AI: launch 4/5)",
-   "secs": 24.8,
-   "story_id": "20261215-0136-google-takes-on-meta-s-muse-with-gemini"
-  },
-  {
-   "at": "2026-12-15T01:37:10+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · One concrete action: Google launched a redesigned Gemini agent that can call businesses and shop onl · The single standalone",
-   "secs": 12.2,
-   "story_id": "20261215-0136-google-takes-on-meta-s-muse-with-gemini"
-  },
   {
    "at": "2026-12-15T01:37:10+08:00",
    "agent": "checker",
@@ -525,6 +461,70 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
+  },
+  {
+   "at": "2026-12-15T06:16:16+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Kodiak AI launches driverless trucking service for IKEA in Texas (2 outlet(s), AI: launch 4/5)",
+   "secs": 26.1,
+   "story_id": "20261215-0615-kodiak-ai-launches-driverless-trucking-s"
+  },
+  {
+   "at": "2026-12-15T06:16:36+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · Kodiak removing safety drivers on public highways for Ikea is the single concrete action. · One poster: Kodiak pulled human ",
+   "secs": 14.6,
+   "story_id": "20261215-0615-kodiak-ai-launches-driverless-trucking-s"
+  },
+  {
+   "at": "2026-12-15T06:16:36+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261215-0615-kodiak-ai-launches-driverless-trucking-s"
+  },
+  {
+   "at": "2026-12-15T06:17:26+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 36.8,
+   "story_id": "20261215-0615-kodiak-ai-launches-driverless-trucking-s"
+  },
+  {
+   "at": "2026-12-15T06:17:30+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The IKEA sign in the background is cropped and partly hidden behind the truck. Only 'IK' is visible,",
+   "secs": 4.3,
+   "story_id": "20261215-0615-kodiak-ai-launches-driverless-trucking-s"
+  },
+  {
+   "at": "2026-12-15T06:17:39+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261215-0615-kodiak-ai-launches-driverless-trucking-s"
+  },
+  {
+   "at": "2026-12-15T06:17:42+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 3.1,
+   "story_id": "20261215-0615-kodiak-ai-launches-driverless-trucking-s"
+  },
+  {
+   "at": "2026-12-15T06:17:42+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.1,
+   "story_id": "20261215-0615-kodiak-ai-launches-driverless-trucking-s"
   }
  ]
 }
