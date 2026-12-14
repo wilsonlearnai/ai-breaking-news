@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-15T02:05+08:00",
+ "generated_myt": "2026-12-15T02:11+08:00",
  "top": [
   {
    "key": "challenge-foreign-homegrown-rivals-service",
@@ -9,6 +9,13 @@
    "outlets": 6
   },
   {
+   "key": "agent-gemini-google-muse-takes",
+   "headline": "Google Takes on Meta’s Muse With Gemini Agent",
+   "score": 38.8,
+   "bar": 12,
+   "outlets": 5
+  },
+  {
    "key": "anthropic-know-models-warns-work",
    "headline": "Anthropic CEO warns ‘we don’t know how’ AI models work",
    "score": 36,
@@ -16,21 +23,14 @@
    "outlets": 5
   },
   {
-   "key": "agent-gemini-google-muse-takes",
-   "headline": "Google Takes on Meta’s Muse With Gemini Agent",
-   "score": 34.9,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "australian-control-cyberattacks-minister-urges",
+   "key": "australian-control-cyberattacks-minister-prime",
    "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
    "score": 29,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "almost-behind-burnham-certain-cyberattack",
+   "key": "behind-burnham-certain-cyberattack-energy",
    "headline": "UK 'almost certain' Russia behind energy cyberattack, Burnham says",
    "score": 25,
    "bar": 12,
