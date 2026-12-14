@@ -1,17 +1,10 @@
 {
- "generated_myt": "2026-12-14T09:25+08:00",
+ "generated_myt": "2026-12-14T09:30+08:00",
  "top": [
   {
-   "key": "australian-control-cyberattacks-minister-prime",
+   "key": "australian-control-cyberattacks-minister-urges",
    "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
-   "score": 25.1,
-   "bar": 12,
-   "outlets": 3
-  },
-  {
-   "key": "banks-bounce-central-nvidia-stocks",
-   "headline": "Asia stocks bounce, eyes on central banks and Nvidia",
-   "score": 23.3,
+   "score": 24.0,
    "bar": 12,
    "outlets": 3
   },
@@ -23,9 +16,9 @@
    "outlets": 2
   },
   {
-   "key": "abounds-asia-doubt-governments-trade",
+   "key": "abounds-doubt-governments-step-trade",
    "headline": "Doubt abounds in Asia's once-hot AI trade as governments step in",
-   "score": 18.0,
+   "score": 17.9,
    "bar": 12,
    "outlets": 2
   },
@@ -35,6 +28,13 @@
    "score": 16,
    "bar": 12,
    "outlets": 3
+  },
+  {
+   "key": "glasses-iphone-multitasking-product-roadmap",
+   "headline": "Apple 2027 Product Roadmap: iPhone 20, Glasses, Robot, M7; iOS 28 Multitasking",
+   "score": 15,
+   "bar": 12,
+   "outlets": 2
   }
  ]
 }

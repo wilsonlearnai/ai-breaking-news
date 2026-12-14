@@ -282,8 +282,8 @@
  "banks-bounce-central-nvidia-stocks": {
   "breaking": false,
   "type": "market",
-  "audience_fit": 2,
-  "reason": "General market wrap on Asia stocks; Nvidia only a watch item, no concrete new event.",
-  "outlets": 2
+  "audience_fit": 3,
+  "reason": "General Asia market wrap anticipating central banks and Nvidia; no concrete new tech event.",
+  "outlets": 4
  }
 }
