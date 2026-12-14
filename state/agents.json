@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-15T07:11:57+08:00",
+ "generated_myt": "2026-12-15T07:12:03+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49416525174",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "ok",
-   "last_myt": "2026-12-15T06:22:39+08:00",
+   "last_myt": "2026-12-15T07:12:03+08:00",
    "secs": null,
    "action": "Telegram sent; IG auto-post off",
-   "story_id": "20261215-0621-google-launches-gemini-ai-assistant-to-h"
+   "story_id": "20261215-0710-cloudflare-signs-8-6-billion-ai-deal-rai"
   }
  },
  "history": [
-  {
-   "at": "2026-12-15T03:21:13+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single striking fact is Skydive running 17 times faster than ChatGPT's previous computer use too · One poster: OpenAI's ",
-   "secs": 9.3,
-   "story_id": "20261215-0311-openai-claims-chatgpt-will-use-your-comp"
-  },
   {
    "at": "2026-12-15T03:21:13+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 4.0,
+   "story_id": "20261215-0710-cloudflare-signs-8-6-billion-ai-deal-rai"
+  },
+  {
+   "at": "2026-12-15T07:12:03+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; IG auto-post off",
+   "secs": null,
    "story_id": "20261215-0710-cloudflare-signs-8-6-billion-ai-deal-rai"
   }
  ]
