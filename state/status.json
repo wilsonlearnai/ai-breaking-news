@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-15T01:41+08:00",
+ "generated_myt": "2026-12-15T02:36+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-15T01:40+08:00",
+ "last_run_myt": "2026-12-15T02:35+08:00",
  "runs_24h": 289,
  "failed_runs_24h": 0,
  "avg_gap_min": 5.0,
  "max_gap_min": 5.5,
  "stories_24h": {
   "held": 12,
-  "ready": 8
+  "ready": 9
  },
  "stories": [
   {
@@ -130,6 +130,12 @@
    "at": "2026-12-15T01:36+08:00",
    "status": "ready",
    "headline": "Google Takes on Meta’s Muse With Gemini Agent",
+   "why": ""
+  },
+  {
+   "at": "2026-12-15T02:25+08:00",
+   "status": "ready",
+   "headline": "Disney, TikTok to bring short-form creator videos to Disney+ streaming service",
    "why": ""
   }
  ],
