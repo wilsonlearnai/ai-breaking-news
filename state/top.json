@@ -1,40 +1,40 @@
 {
- "generated_myt": "2026-12-14T09:35+08:00",
+ "generated_myt": "2026-12-14T09:55+08:00",
  "top": [
   {
-   "key": "contest-francisco-hosts-huang-jensen",
-   "headline": "San Francisco Hosts a Jensen Huang Look-Alike Contest",
-   "score": 14,
+   "key": "australian-control-cyberattacks-minister-prime",
+   "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
+   "score": 23.6,
    "bar": 12,
-   "outlets": 1
+   "outlets": 3
   },
   {
-   "key": "anthropic-concerned-industry-technology-unpredictable",
-   "headline": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-   "score": 14,
-   "bar": 12,
-   "outlets": 1
-  },
-  {
-   "key": "cools-demand-doubts-growth-treasury",
-   "headline": "AI Trade Doubts Lift Treasury Demand as Growth Cools",
-   "score": 12.6,
-   "bar": 12,
-   "outlets": 1
-  },
-  {
-   "key": "internet-jingoistic-slop-video-viking",
-   "headline": "‘It’s jingoistic butt rock’: why has this AI slop Viking video won over the internet?",
-   "score": 12,
+   "key": "investment-million-rebellions-samsung-yonhap",
+   "headline": "Samsung Eyes $226 Million Investment in Rebellions, Yonhap Says",
+   "score": 18,
    "bar": 12,
    "outlets": 2
   },
   {
-   "key": "banks-bounce-central-nvidia-stocks",
-   "headline": "Asia stocks bounce, eyes on central banks and Nvidia",
-   "score": 11.1,
+   "key": "australia-cyberattack-million-since-woolworths",
+   "headline": "Australia’s Woolworths says took $152 million sales hit since cyberattack",
+   "score": 17.8,
    "bar": 12,
-   "outlets": 1
+   "outlets": 2
+  },
+  {
+   "key": "abounds-asia-doubt-governments-trade",
+   "headline": "Doubt abounds in Asia's once-hot AI trade as governments step in",
+   "score": 17.5,
+   "bar": 12,
+   "outlets": 2
+  },
+  {
+   "key": "cancels-flights-indigo-microsoft-services",
+   "headline": "IndiGo cancels flights amid Microsoft services outage",
+   "score": 17,
+   "bar": 12,
+   "outlets": 2
   }
  ]
 }

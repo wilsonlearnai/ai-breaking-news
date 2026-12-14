@@ -1,0 +1,43 @@
+{
+ "key": "australia-cyberattack-million-since-woolworths",
+ "score": 17.8,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 1.2,
+ "headline": "Australia’s Woolworths says took $152 million sales hit since cyberattack",
+ "first_seen": "2026-12-14T00:45:00+00:00",
+ "sources": [
+  {
+   "outlet": "Straits Times Tech",
+   "title": "Australia’s Woolworths says took $152 million sales hit since cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVnVxUjJYNG54T0dyTElRUUVvMTM2WkZOTkNKYVNNemlVYnhkeFhnNWVZVlRSY0hXRlJFcFFWN0dkZmVrbDIwck45bEN1MGczUUFRbWUwaXZDVTBKa3pkMzFUMi1mLVQ5N0RaVFRtcW1vUXZtdXhwWTU1SWs3Y25nODUyaTJHSEJVY3kyUGxKX0xpbDNxLW0ydWZpMTlFSnR2MUNtd2wxNDJWekN6blVNQWdjekFtQ1c2?oc=5",
+   "date": "2026-12-14T00:45:00+00:00",
+   "summary": "Australia’s Woolworths says took $152 million sales hit since cyberattack The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.86
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "Australia's Woolworths says took US$117 million sales hit since cyberattack",
+   "url": "https://www.channelnewsasia.com/world/australia-woolworths-cyberattack-sales-hit-6713981",
+   "date": "2026-12-14T01:52:04+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--ytwqxG4m--/c_crop,h_675,w_1200,x_0,y_63/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/14/afp_20261210_e22l224_v2_midres_australiacybercrimesupermarket.jpg?itok=cBaTuPAn",
+   "readable": true,
+   "rel": 0.86
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Woolworths discloses $152M sales hit from cyberattack; major retailer, new financial impact.",
+  "outlets": 2
+ }
+}

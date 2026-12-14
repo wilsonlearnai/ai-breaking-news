@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The photo of the Woolworths storefront fits the story. The headline and source line show tofu boxes instead of Chinese characters, so the poster cannot go out until the font is fixed.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "text_cut",
+   "severity": "major",
+   "detail": "The Chinese headline characters render as empty tofu boxes. Only 'WOOLWORTHS' and 'US$1.17' are readable, so the headline cannot be read. The source line at the bottom is also tofu boxes.",
+   "fix": "Use a font that supports Simplified Chinese (e.g. Noto Sans CJK SC) for the headline and the source line, then re-render."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
