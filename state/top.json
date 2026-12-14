@@ -1,26 +1,19 @@
 {
- "generated_myt": "2026-12-15T03:35+08:00",
+ "generated_myt": "2026-12-15T03:40+08:00",
  "top": [
   {
-   "key": "agent-gemini-google-meta-takes",
-   "headline": "Google Takes on Meta’s Muse With Gemini Agent",
-   "score": 41.4,
-   "bar": 12,
-   "outlets": 6
-  },
-  {
-   "key": "disrupting-flights-hundreds-microsoft-outage",
-   "headline": "Microsoft outage hits India's IndiGo, disrupting hundreds of flights",
-   "score": 40,
-   "bar": 12,
-   "outlets": 6
-  },
-  {
-   "key": "foreign-homegrown-launch-rivals-service",
+   "key": "foreign-homegrown-launch-service-taking",
    "headline": "South Korea to launch free homegrown AI service taking on foreign rivals",
    "score": 39,
    "bar": 12,
    "outlets": 6
+  },
+  {
+   "key": "agent-gemini-google-meta-takes",
+   "headline": "Google Takes on Meta’s Muse With Gemini Agent",
+   "score": 37.3,
+   "bar": 12,
+   "outlets": 5
   },
   {
    "key": "anthropic-know-models-warns-work",
@@ -33,6 +26,13 @@
    "key": "anthropic-bullish-concerns-lockup-offset",
    "headline": "Anthropic rises as bullish Wall St calls help offset lockup expiry concerns",
    "score": 31,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "australian-control-cyberattacks-minister-prime",
+   "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
+   "score": 29,
    "bar": 12,
    "outlets": 4
   }
