@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-14T19:37:46+08:00",
+ "generated_myt": "2026-12-14T19:37:53+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49277001993",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261214-1935-exclusive-us-space-energy-and-patent-age"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-14T18:52:17+08:00",
+   "status": "held",
+   "last_myt": "2026-12-14T19:37:53+08:00",
    "secs": null,
-   "action": "Telegram sent; IG auto-post off",
-   "story_id": "20261214-1850-can-t-send-photos-on-whatsapp-meta-s-app"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261214-1935-exclusive-us-space-energy-and-patent-age"
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T13:36:22+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: South Korea to launch free homegrown AI service in challenge to foreign rivals (2 outlet(s), AI: launch 3/5)",
-   "secs": 30.6,
-   "story_id": "20261214-1335-south-korea-to-launch-free-homegrown-ai"
-  },
   {
    "at": "2026-12-14T13:36:44+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "Held: slide 1 bad_photo: The picture is a generic office building pasted onto an aerial photo of a campus (Oak Ridge background). The cut-out buil",
    "secs": 4.8,
+   "story_id": "20261214-1935-exclusive-us-space-energy-and-patent-age"
+  },
+  {
+   "at": "2026-12-14T19:37:53+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261214-1935-exclusive-us-space-energy-and-patent-age"
   }
  ]
