@@ -411,5 +411,12 @@
   "audience_fit": 5,
   "reason": "Global Meta outage hit WhatsApp and Instagram for hours, affecting many Malaysian users.",
   "outlets": 2
+ },
+ "agencies-energy-exclusive-hacking-patent": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "New AI-driven hacking wave hits US space, energy and patent agencies, per Reuters exclusive.",
+  "outlets": 2
  }
 }

@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "14 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "NASA 等近80个\n美国政府机构\n遭 AI 黑客入侵",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-1935-exclusive-us-space-energy-and-patent-age/web_a55c3f6d.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Mary_W._Jackson_Building_-_NASA_Headquarters_%2853840040716%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-1935-exclusive-us-space-energy-and-patent-age/web_835dfe02.jpg",
+   "bg_credit": "背景：Wikimedia Commons",
+   "_bg_src": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Oak_Ridge_National_Laboratory_Aerial_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-1935-exclusive-us-space-energy-and-patent-age/cut_main.png"
+  }
+ ]
+}

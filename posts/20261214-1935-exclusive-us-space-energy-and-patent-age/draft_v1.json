@@ -1,0 +1,98 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "NASA plus nearly 80 other US agencies hit is the single striking number.",
+ "slide_plan_reason": "One fact: AI-powered hacks hit NASA and nearly 80 other US agencies.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "NASA 等近80个\n美国政府机构\n遭 AI 黑客入侵",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "NASA headquarters Washington",
+   "bg_query": "Microsoft Internet Information Services",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿，12月14日 —— 据 Reuters 审阅的数据，新一波 AI 黑客攻击已入侵美国太空总署 NASA、Department of Energy 和 Patent Office，以及近 80 个其他联邦、州和地方政府机构。",
+  "攻击利用 Microsoft 的 Internet Information Services（IIS）软件近期披露的漏洞。Reuters 暂时无法确定入侵的严重程度。",
+  "数据显示，受害者还包括 National Park Service、Oak Ridge National Laboratory 和 Nevada National Security Site。NASA 方面的数据显示，黑客窃取了 credentials 和 mailbox files。",
+  "「AI is enabling attackers to operate up to 100 times faster than before.」SocRadar 的 CEO Huzeyfe Onal 说。",
+  "Department of Energy 表示，其 cybersecurity 团队正在评估相关活动，并已采取包括保护 DOE 系统在内的措施。NASA 表示，一般不评论“specific reports of potential vulnerabilities”。Kentucky 州政府代表说，团队察觉到恶意活动，并已将服务器隔离。",
+  "Hudson Rock 和 SocRadar 的 blog posts 称，仅这两名黑客造成的潜在受害者总数超过 300。",
+  "来源：Reuters / CNA"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "NASA, DOE, Patent Office and nearly 80 other agencies hit by AI-powered hacks",
+   "verbatim": "A fresh wave of AI-powered hacks has hit the US space agency NASA, the Department of Energy and the Patent Office, along with nearly 80 other federal, state and local government agencies",
+   "url": "https://www.channelnewsasia.com/business/exclusive-us-space-energy-and-patent-agencies-hit-new-ai-hacking-wave-data-shows-6714991"
+  },
+  {
+   "claim": "Exploited Microsoft IIS vulnerability; severity unknown",
+   "verbatim": "Reuters could not immediately ascertain the severity of the intrusions, whose victims are reported here for the first time.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-us-space-energy-and-patent-agencies-hit-new-ai-hacking-wave-data-shows-6714991"
+  },
+  {
+   "claim": "Hack used recently revealed IIS vulnerability",
+   "verbatim": "The hack took advantage of a recently revealed vulnerability in Microsoft's widely used Internet Information Services software, or IIS",
+   "url": "https://www.channelnewsasia.com/business/exclusive-us-space-energy-and-patent-agencies-hit-new-ai-hacking-wave-data-shows-6714991"
+  },
+  {
+   "claim": "Other victims listed",
+   "verbatim": "the victims included NASA, the Energy Department, the Patent Office, the National Park Service and a range of other government bodies including the Oak Ridge National Laboratory",
+   "url": "https://www.channelnewsasia.com/business/exclusive-us-space-energy-and-patent-agencies-hit-new-ai-hacking-wave-data-shows-6714991"
+  },
+  {
+   "claim": "Nevada site and NASA stolen data",
+   "verbatim": "the hackers' data indicated that they had stolen credentials and mailbox files.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-us-space-energy-and-patent-agencies-hit-new-ai-hacking-wave-data-shows-6714991"
+  },
+  {
+   "claim": "Onal quote",
+   "verbatim": "AI is enabling attackers to operate up to 100 times faster than before,\" said Huzeyfe Onal, the chief executive of the Delaware-based cybersecurity firm SocRadar",
+   "url": "https://www.channelnewsasia.com/business/exclusive-us-space-energy-and-patent-agencies-hit-new-ai-hacking-wave-data-shows-6714991"
+  },
+  {
+   "claim": "DOE response",
+   "verbatim": "actively assessing the reported activity and have implemented appropriate measures, including securing DOE systems.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-us-space-energy-and-patent-agencies-hit-new-ai-hacking-wave-data-shows-6714991"
+  },
+  {
+   "claim": "NASA response",
+   "verbatim": "NASA said it did not generally comment on \"specific reports of potential vulnerabilities.\"",
+   "url": "https://www.channelnewsasia.com/business/exclusive-us-space-energy-and-patent-agencies-hit-new-ai-hacking-wave-data-shows-6714991"
+  },
+  {
+   "claim": "Kentucky response",
+   "verbatim": "did detect malicious activity this week and acted quickly to place the server in isolation.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-us-space-energy-and-patent-agencies-hit-new-ai-hacking-wave-data-shows-6714991"
+  },
+  {
+   "claim": "Over 300 potential victims",
+   "verbatim": "Hudson Rock's and SocRadar's blog posts put the total number of potential victims from the two hackers alone above 300.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-us-space-energy-and-patent-agencies-hit-new-ai-hacking-wave-data-shows-6714991"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and has a strong hook. The image is the problem: it is a composited generic building that doesn't clearly show NASA, so it needs replacing before posting.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is a generic office building pasted onto an aerial photo of a campus (Oak Ridge background). The cut-out building has hard, unnatural edges and looks like a ghosted composite. Nothing in it identifies NASA or a hack, so it doesn't fit the story.",
+   "fix": "Use one clean, recognisable photo of NASA (HQ or logo signage) or a fitting cyberattack visual. Drop the Oak Ridge background composite."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
