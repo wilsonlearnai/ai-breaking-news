@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-14T12:22:55+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49211576598",
+ "generated_myt": "2026-12-14T12:25:49+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49212160729",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-14T12:21:19+08:00",
-   "secs": 27.5,
-   "action": "Picked: Microsoft Azure Faces Outage Across Multiple Regions (3 outlet(s), AI: security 5/5)",
-   "story_id": "20261214-1220-microsoft-azure-faces-outage-across-mult"
+   "last_myt": "2026-12-14T12:25:49+08:00",
+   "secs": 15.4,
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T03:36:29+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The FCC approval of a million orbital data centres is the single striking number. · One poster states the FCC approval of Sp",
-   "secs": 15.7,
-   "story_id": "20261214-0335-plan-for-1m-datacenters-in-space-would-c"
-  },
   {
    "at": "2026-12-14T03:36:29+08:00",
    "agent": "checker",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261214-1220-microsoft-azure-faces-outage-across-mult"
+  },
+  {
+   "at": "2026-12-14T12:25:49+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "secs": 15.4,
+   "story_id": null
   }
  ]
 }
