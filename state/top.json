@@ -1,9 +1,16 @@
 {
- "generated_myt": "2026-12-14T12:11+08:00",
+ "generated_myt": "2026-12-14T12:15+08:00",
  "top": [
   {
-   "key": "anthropic-dangerous-models-none-release",
-   "headline": "Anthropic CEO Says None of Its Models Too Dangerous to Release",
+   "key": "australian-control-cyberattacks-minister-urges",
+   "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
+   "score": 29,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "anthropic-models-none-release-risky",
+   "headline": "Anthropic CEO Says None of Its Models Too Risky to Release",
    "score": 28,
    "bar": 12,
    "outlets": 3
@@ -21,13 +28,6 @@
    "score": 23,
    "bar": 12,
    "outlets": 4
-  },
-  {
-   "key": "australian-control-cyberattacks-human-minister",
-   "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
-   "score": 22,
-   "bar": 12,
-   "outlets": 3
   },
   {
    "key": "investment-million-rebellions-samsung-yonhap",
