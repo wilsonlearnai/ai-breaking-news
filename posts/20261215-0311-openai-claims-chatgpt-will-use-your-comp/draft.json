@@ -1,0 +1,76 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single striking fact is Skydive running 17 times faster than ChatGPT's previous computer use tool.",
+ "slide_plan_reason": "One poster: OpenAI's Skydive is 17 times faster, a clear number plus action.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "OpenAI 推出\nSkydive\n速度快17倍",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Verge / Engadget",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "ChatGPT desktop app macOS",
+   "bg_query": "OpenAI headquarters San Francisco",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月15日 —— OpenAI 宣布推出 ChatGPT macOS 桌面应用的新功能 Skydive，速度是现有 computer use 工具的 17 倍。",
+  "Skydive 使用 OpenAI 的新 GPT-6.1 Terra model，可以接收屏幕的实时 video，并直接处理用户的语音。",
+  "在 OSWorld 2.1 benchmark 的评估中，Skydive 完成一项任务约需两分钟，旧系统则需要 11 分钟。",
+  "OpenAI 表示，Skydive 目前向 Pro 用户推出，仅限 macOS 的 ChatGPT 桌面应用。OpenAI 称 Windows 版本「soon」推出。",
+  "来源：The Verge / Engadget"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#OpenAI"
+ ],
+ "facts": [
+  {
+   "claim": "Skydive is 17 times faster than existing computer use tool",
+   "verbatim": "By default, Skydive is 17 times faster than ChatGPT's existing computer use tool.",
+   "url": "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/"
+  },
+  {
+   "claim": "Uses GPT-6.1 Terra model",
+   "verbatim": "it operates using OpenAI’s new GPT-6.1 Terra model",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+  },
+  {
+   "claim": "Live video feed and voice processing",
+   "verbatim": "GPT-6.1 Terra is now capable of receiving a live video feed of your screen while it processes your voice directly",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+  },
+  {
+   "claim": "OSWorld 2.1 two minutes vs 11 minutes",
+   "verbatim": "Skydive took about two minutes to complete a task, compared to 11 minutes with the old setup.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+  },
+  {
+   "claim": "Rolling out to Pro users, macOS only, Windows soon",
+   "verbatim": "OpenAI is starting to roll out Skydive to Pro users beginning today. For the moment, the feature is only available through the ChatGPT desktop app on macOS.",
+   "url": "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/"
+  },
+  {
+   "claim": "Windows soon",
+   "verbatim": "OpenAI promised it would bring Skydive to Windows users \"soon.\"",
+   "url": "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/"
+  }
+ ]
+}

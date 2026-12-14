@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The poster is mostly fine. The headline is fully readable, there are no blank areas, and no face is shown. The ChatGPT desktop app screenshot fits the story. The only issue is a minor one: the headline doesn't say what Skydive is, so the hook is weak.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "The headline names \"Skydive\" but doesn't say what it is. \"速度快17倍\" doesn't say what got faster, so a reader can't tell what the story is about.",
+   "fix": "Add a short descriptor, e.g. \"OpenAI 推出 Skydive，ChatGPT 桌面版写代码速度快17倍\"."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

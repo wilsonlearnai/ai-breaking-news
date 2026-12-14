@@ -1,0 +1,43 @@
+{
+ "key": "chatgpt-claims-computer-openai-skydive",
+ "score": 14.8,
+ "outlets": 2,
+ "tech": 5,
+ "my": false,
+ "age_h": 0.2,
+ "headline": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+ "first_seen": "2026-12-14T19:00:00+00:00",
+ "sources": [
+  {
+   "outlet": "The Verge",
+   "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+   "date": "2026-12-14T19:00:00+00:00",
+   "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.77
+  },
+  {
+   "outlet": "Engadget",
+   "title": "ChatGPT can now use your computer while you tell it what to do",
+   "url": "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/",
+   "date": "2026-12-14T19:00:00+00:00",
+   "summary": "Skydive allows the chatbot to respond nearly instantaneously to commands.",
+   "image_url": "https://www.engadget.com/img/gallery/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/l-intro-1797273979.jpg",
+   "readable": true,
+   "rel": 0.77
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "OpenAI upgrades ChatGPT macOS app with fast computer-control feature Skydive.",
+  "outlets": 2
+ }
+}

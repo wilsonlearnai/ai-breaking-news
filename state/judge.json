@@ -516,5 +516,26 @@
   "audience_fit": 3,
   "reason": "UK PM begins push for G20 AI safeguards deal; talks, not concrete outcome.",
   "outlets": 1
+ },
+ "chatgpt-claims-computer-openai-skydive": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "OpenAI upgrades ChatGPT macOS app with fast computer-control feature Skydive.",
+  "outlets": 2
+ },
+ "27.3-apple-expands-siri-update": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "Apple released iOS 27.3 with expanded Siri AI and health features.",
+  "outlets": 2
+ },
+ "alert-banks-governments-high-tech": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Explainer on P-256 and quantum threat; no concrete new event stated.",
+  "outlets": 1
  }
 }

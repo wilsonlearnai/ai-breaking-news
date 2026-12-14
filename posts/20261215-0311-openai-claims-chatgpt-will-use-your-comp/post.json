@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "15 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "OpenAI 推出\nSkydive\n速度快17倍",
+   "layout": "poster",
+   "source": "The Verge / Engadget",
+   "cutout_kind": "object",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261215-0311-openai-claims-chatgpt-will-use-your-comp/web_25bd0d1a.jpg",
+   "credit": "图片：OpenAI Support",
+   "_src": "https://help.openai.com/en/articles/9703738-chatgpt-macos-app-release-notes",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261215-0311-openai-claims-chatgpt-will-use-your-comp/web_47fa0eac.jpg",
+   "bg_credit": "背景：San Francisco Chronicle",
+   "_bg_src": "https://www.sfchronicle.com/realestate/article/openai-s-f-uber-lease-18451102.php",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261215-0311-openai-claims-chatgpt-will-use-your-comp/cut_main.png"
+  }
+ ]
+}

@@ -1,40 +1,40 @@
 {
- "generated_myt": "2026-12-15T03:05+08:00",
+ "generated_myt": "2026-12-15T03:11+08:00",
  "top": [
   {
-   "key": "disrupting-flights-hundreds-microsoft-outage",
-   "headline": "Microsoft outage hits India's IndiGo, disrupting hundreds of flights",
-   "score": 40,
-   "bar": 12,
-   "outlets": 6
-  },
-  {
-   "key": "challenge-foreign-homegrown-rivals-service",
-   "headline": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
-   "score": 39,
-   "bar": 12,
-   "outlets": 6
-  },
-  {
-   "key": "agent-gemini-google-meta-takes",
+   "key": "agent-gemini-google-muse-takes",
    "headline": "Google Takes on Meta’s Muse With Gemini Agent",
-   "score": 37.9,
+   "score": 29.8,
    "bar": 12,
    "outlets": 5
   },
   {
-   "key": "anthropic-know-models-warns-work",
-   "headline": "Anthropic CEO warns ‘we don’t know how’ AI models work",
-   "score": 36,
+   "key": "compete-gemini-google-launches-openai",
+   "headline": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI",
+   "score": 17.8,
    "bar": 12,
-   "outlets": 5
+   "outlets": 1
   },
   {
-   "key": "anthropic-bullish-concerns-lockup-offset",
-   "headline": "Anthropic rises as bullish Wall St calls help offset lockup expiry concerns",
-   "score": 31,
+   "key": "anthropic-doubles-down-street-wall",
+   "headline": "Wall Street Doubles Down on Anthropic",
+   "score": 17.7,
    "bar": 12,
-   "outlets": 4
+   "outlets": 1
+  },
+  {
+   "key": "amodei-calls-debate-intensifies-safety",
+   "headline": "Amodei Calls for US AI Lead as Safety Debate Intensifies",
+   "score": 17.6,
+   "bar": 12,
+   "outlets": 1
+  },
+  {
+   "key": "cooling-google-karman-microsoft-startup",
+   "headline": "Google, Microsoft Back AI Cooling Startup Karman",
+   "score": 16.7,
+   "bar": 12,
+   "outlets": 1
   }
  ]
 }
