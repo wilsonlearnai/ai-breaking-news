@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-14T23:02:29+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49316007692",
+ "generated_myt": "2026-12-14T23:05:58+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49317023985",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-14T23:01:27+08:00",
-   "secs": 29.5,
-   "action": "Picked: US Supreme Court turns down Apple Watch import ban case (4 outlet(s), AI: legal 4/5)",
-   "story_id": "20261214-2300-us-supreme-court-turns-down-apple-watch"
+   "status": "skipped",
+   "last_myt": "2026-12-14T23:05:58+08:00",
+   "secs": 17.2,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T17:37:21+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'We will not tolerate state-backed attacks on o",
-   "secs": 5.7,
-   "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
-  },
   {
    "at": "2026-12-14T17:37:29+08:00",
    "agent": "writer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; IG auto-post off",
    "secs": null,
    "story_id": "20261214-2300-us-supreme-court-turns-down-apple-watch"
+  },
+  {
+   "at": "2026-12-14T23:05:58+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 17.2,
+   "story_id": null
   }
  ]
 }
