@@ -1,10 +1,10 @@
 {
- "generated_myt": "2026-12-14T10:15+08:00",
+ "generated_myt": "2026-12-14T10:21+08:00",
  "top": [
   {
-   "key": "australian-control-cyberattacks-minister-urges",
+   "key": "australian-control-cyberattacks-minister-prime",
    "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
-   "score": 23.3,
+   "score": 23.2,
    "bar": 12,
    "outlets": 3
   },
@@ -16,7 +16,7 @@
    "outlets": 2
   },
   {
-   "key": "adjusts-flight-indigo-microsoft-schedule",
+   "key": "adjusts-global-indigo-microsoft-schedule",
    "headline": "India's IndiGo adjusts flight schedule amid global Microsoft outage",
    "score": 19.5,
    "bar": 12,
@@ -30,9 +30,9 @@
    "outlets": 2
   },
   {
-   "key": "australia-cyberattack-million-sales-woolworths",
-   "headline": "Australia’s Woolworths says took $152 million sales hit since cyberattack",
-   "score": 17.5,
+   "key": "australia-cyberattack-millions-sales-woolworths",
+   "headline": "Australia’s Woolworths says cyberattack costs millions in sales",
+   "score": 17.4,
    "bar": 12,
    "outlets": 2
   }
