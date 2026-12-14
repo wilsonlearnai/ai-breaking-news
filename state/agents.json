@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-15T05:31:07+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49397679041",
+ "generated_myt": "2026-12-15T06:12:07+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49405476910",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-15T05:31:07+08:00",
-   "secs": 16.1,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-15T06:11:05+08:00",
+   "secs": 20.7,
+   "action": "Picked: OpenAI’s Skydive Will Let Users Control Computers by Voice At Human Speed (2 outlet(s), AI: launch 4/5)",
+   "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-15T05:26:27+08:00",
-   "secs": 12.0,
-   "action": "Wrote 1 poster + caption (numbers · Oracle's 38% second-quarter revenue growth to US$22.1B is the single concrete number. · One poster states the quarter's reve",
-   "story_id": "20261215-0525-oracle-forecasts-third-quarter-revenue-a"
+   "last_myt": "2026-12-15T06:12:02+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-15T05:26:27+08:00",
+   "last_myt": "2026-12-15T06:12:02+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261215-0525-oracle-forecasts-third-quarter-revenue-a"
+   "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-15T05:27:27+08:00",
-   "secs": 42.5,
-   "action": "Rendered 1 slides",
-   "story_id": "20261215-0525-oracle-forecasts-third-quarter-revenue-a"
+   "status": "held",
+   "last_myt": "2026-12-15T06:12:07+08:00",
+   "secs": 5.0,
+   "action": "no real photo found for the poster",
+   "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-15T05:27:32+08:00",
-   "secs": 4.9,
-   "action": "Looks good",
-   "story_id": "20261215-0525-oracle-forecasts-third-quarter-revenue-a"
+   "status": "error",
+   "last_myt": "2026-12-15T06:12:07+08:00",
+   "secs": 0.0,
+   "action": "Review failed: no slides to review",
+   "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
   },
   "publisher": {
    "status": "ok",
@@ -46,78 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T23:47:32+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The main picture is a Nvidia-building cutout (a winged roof) pasted over the L&T building photo. It l",
-   "secs": 4.5,
-   "story_id": "20261214-2345-nvidia-invests-2-19-bln-rupees-in-india"
-  },
-  {
-   "at": "2026-12-14T23:47:38+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261214-2345-nvidia-invests-2-19-bln-rupees-in-india"
-  },
-  {
-   "at": "2026-12-14T23:47:41+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 2.4,
-   "story_id": "20261214-2345-nvidia-invests-2-19-bln-rupees-in-india"
-  },
-  {
-   "at": "2026-12-14T23:47:41+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.1,
-   "story_id": "20261214-2345-nvidia-invests-2-19-bln-rupees-in-india"
-  },
-  {
-   "at": "2026-12-14T23:47:45+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261214-2345-nvidia-invests-2-19-bln-rupees-in-india"
-  },
-  {
-   "at": "2026-12-14T23:51:20+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute head (1 outlet(s), AI: policy 4/5)",
-   "secs": 15.7,
-   "story_id": "20261214-2351-asml-a-company-crucial-to-nvidia-s-ai-ch"
-  },
-  {
-   "at": "2026-12-14T23:51:50+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · One concrete action: the Dutch PM plans to challenge proposed US chip equipment curbs at the G20. · The poster states only J",
-   "secs": 24.3,
-   "story_id": "20261214-2351-asml-a-company-crucial-to-nvidia-s-ai-ch"
-  },
-  {
-   "at": "2026-12-14T23:51:50+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Multilateral Alignment of Technology Controls on H' (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261214-2351-asml-a-company-crucial-to-nvidia-s-ai-ch"
-  },
-  {
-   "at": "2026-12-14T23:52:54+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 47.8,
-   "story_id": "20261214-2351-asml-a-company-crucial-to-nvidia-s-ai-ch"
-  },
   {
    "at": "2026-12-14T23:52:57+08:00",
    "agent": "reviewer",
@@ -525,6 +453,78 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 16.1,
    "story_id": null
+  },
+  {
+   "at": "2026-12-15T06:11:05+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: OpenAI’s Skydive Will Let Users Control Computers by Voice At Human Speed (2 outlet(s), AI: launch 4/5)",
+   "secs": 20.7,
+   "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
+  },
+  {
+   "at": "2026-12-15T06:11:20+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single striking fact is OpenAI's Skydive being more than 10 times faster than its existing compu · One poster: OpenAI la",
+   "secs": 9.5,
+   "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
+  },
+  {
+   "at": "2026-12-15T06:11:20+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'You can work with your computer in a totally new w' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
+  },
+  {
+   "at": "2026-12-15T06:11:51+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 20.8,
+   "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
+  },
+  {
+   "at": "2026-12-15T06:11:54+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'You can work with your computer in a totally n",
+   "secs": 3.4,
+   "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
+  },
+  {
+   "at": "2026-12-15T06:12:02+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
+  },
+  {
+   "at": "2026-12-15T06:12:02+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
+  },
+  {
+   "at": "2026-12-15T06:12:07+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 5.0,
+   "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
+  },
+  {
+   "at": "2026-12-15T06:12:07+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.0,
+   "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
   }
  ]
 }

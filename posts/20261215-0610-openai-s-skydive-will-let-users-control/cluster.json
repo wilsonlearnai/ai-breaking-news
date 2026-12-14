@@ -1,0 +1,43 @@
+{
+ "key": "computers-control-openai-skydive-voice",
+ "score": 19.8,
+ "outlets": 2,
+ "tech": 6,
+ "my": false,
+ "age_h": 3.2,
+ "headline": "OpenAI’s Skydive Will Let Users Control Computers by Voice At Human Speed",
+ "first_seen": "2026-12-14T19:00:09+00:00",
+ "sources": [
+  {
+   "outlet": "Bloomberg",
+   "title": "OpenAI’s Skydive Will Let Users Control Computers by Voice At Human Speed",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/openai-s-skydive-will-let-users-control-computers-by-voice-at-human-speed",
+   "date": "2026-12-14T19:00:09+00:00",
+   "summary": "OpenAI is rolling out a new ChatGPT feature that lets users control their computers by voice at speeds meant to match or exceed those of a person, part of the startup’s bid to make AI more useful across a range of applications and devices.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.81
+  },
+  {
+   "outlet": "CNBC",
+   "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
+   "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
+   "date": "2026-12-14T20:12:47+00:00",
+   "summary": "OpenAI introduced a new interface called Skydive that lets users control a computer by speaking to it.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.56
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "OpenAI rolls out Skydive voice computer control in ChatGPT.",
+  "outlets": 2
+ }
+}

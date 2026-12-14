@@ -1,0 +1,76 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single striking fact is OpenAI's Skydive being more than 10 times faster than its existing computer use capabilities.",
+ "slide_plan_reason": "One poster: OpenAI launches Skydive, a voice interface for controlling a computer, more than 10 times faster than before.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "OpenAI 推出\nSkydive 语音\n操控电脑",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Sam_Altman",
+   "source": "CNBC / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "OpenAI ChatGPT desktop app",
+   "bg_query": "OpenAI headquarters San Francisco",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "12月14日 —— OpenAI 宣布推出名为 Skydive 的新界面，用户可以通过说话来控制电脑。",
+  "据 OpenAI 的 blog post，Skydive 比 OpenAI 现有的 computer use 功能快 10 倍以上。Skydive 能看到用户电脑屏幕上的内容，并可在桌面不同的 app 和软件之间点击、打字和操作。",
+  "OpenAI 说，Skydive 周一通过 Apple 电脑上的 ChatGPT desktop app 推出。初期开放给所有 Business Premium 用户，以及欧洲经济区、英国和瑞士以外的 Pro 订阅用户。",
+  "OpenAI CEO Sam Altman 在录制的视频中说，用户可以用全新的方式使用电脑。",
+  "来源：CNBC / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#OpenAI"
+ ],
+ "facts": [
+  {
+   "claim": "OpenAI introduced Skydive, a new interface to control a computer by speaking",
+   "verbatim": "OpenAI on Monday announced a new interface called Skydive that allows users to control a computer by speaking to it.",
+   "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html"
+  },
+  {
+   "claim": "More than 10 times faster than existing computer use capabilities",
+   "verbatim": "The interface is more than 10 times faster than OpenAI's existing computer use capabilities, according to a blog post",
+   "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html"
+  },
+  {
+   "claim": "Skydive can see the screen, click, type and navigate",
+   "verbatim": "Skydive can see what's on a user's computer screen, and can click, type and navigate across different apps and software on their desktop.",
+   "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html"
+  },
+  {
+   "claim": "Rollout details",
+   "verbatim": "OpenAI said it's rolling out Skydive through the ChatGPT desktop app on Apple computers on Monday.",
+   "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html"
+  },
+  {
+   "claim": "Availability",
+   "verbatim": "The interface will initially be available to all of OpenAI's Business Premium users, as well as its Pro subscribers outside the European Economic Area, the U.K. and Switzerland.",
+   "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html"
+  },
+  {
+   "claim": "Altman said users can work with their computer in a totally new way",
+   "verbatim": "\"You can work with your computer in a totally new way,\" OpenAI CEO Sam Altman said in a recorded video.",
+   "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html"
+  }
+ ]
+}

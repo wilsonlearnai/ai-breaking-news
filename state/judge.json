@@ -593,5 +593,19 @@
   "audience_fit": 2,
   "reason": "Microsoft blog-style feature on small AI video models; marketing, not a concrete major event.",
   "outlets": 1
+ },
+ "concerns-falls-linger-stocks-street": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 4,
+  "reason": "Wall Street drops as chip stocks fall on lingering AI concerns, today.",
+  "outlets": 2
+ },
+ "meet-skydive": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "OpenAI launches Skydive, letting ChatGPT see and control your Mac in real time.",
+  "outlets": 1
  }
 }

@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "I found no real problems on this poster. The headline is fully readable and sits inside its box. The photo is a clear face of Sam Altman, who fits an OpenAI story. The image has no watermark or cropped logo. The headline names who (OpenAI) and the striking fact (voice control of your computer). There is no blank area and no untranslated English sentence on the poster. I ignored the automatic caption flag because the poster carries no such English text.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: caption has an untranslated English phrase: 'You can work with your computer in a totally new w' (translate it into Chinese)",
+   "fix": "change the slide so this rule passes, using only the sources"
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

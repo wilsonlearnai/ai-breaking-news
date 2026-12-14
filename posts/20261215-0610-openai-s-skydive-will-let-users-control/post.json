@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "15 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "OpenAI 推出\nSkydive 语音\n操控电脑",
+   "layout": "poster",
+   "source": "CNBC",
+   "cutout_kind": "person",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261215-0610-openai-s-skydive-will-let-users-control/web_945398d4.jpg",
+   "credit": "图片：WSJ",
+   "_src": "https://www.wsj.com/tech/ai/openai-sam-altman-investments-004fc785",
+   "crop": [
+    100,
+    50,
+    15
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261215-0610-openai-s-skydive-will-let-users-control/web_47fa0eac.jpg",
+   "bg_credit": "背景：San Francisco Chronicle",
+   "_bg_src": "https://www.sfchronicle.com/realestate/article/openai-s-f-uber-lease-18451102.php",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261215-0610-openai-s-skydive-will-let-users-control/cut_main.png"
+  }
+ ]
+}
