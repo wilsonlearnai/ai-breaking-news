@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and the hook is clear. The layout is fine. The one problem is the photo: it is a dark architectural render of an office campus, not a data centre, so it doesn't fit the Azure outage story.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is a dim, brownish architectural rendering of an office campus (Redmond HQ). It looks like a CGI render, not a real Azure data centre. It doesn't show the outage story and looks murky and low-quality.",
+   "fix": "Replace it with a clear photo of a real Azure/Microsoft data centre (server hall), or a clean Azure outage visual. Make sure it isn't a render and isn't dark or tinted."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

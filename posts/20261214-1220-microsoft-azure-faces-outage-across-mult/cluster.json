@@ -1,0 +1,53 @@
+{
+ "key": "across-microsoft-multiple-outage-regions",
+ "score": 20,
+ "outlets": 3,
+ "tech": 6,
+ "my": true,
+ "age_h": 4.8,
+ "headline": "Microsoft Azure Faces Outage Across Multiple Regions",
+ "first_seen": "2026-12-13T23:32:21+00:00",
+ "sources": [
+  {
+   "outlet": "Lowyat.NET",
+   "title": "Microsoft Azure Faces Outage Across Multiple Regions",
+   "url": "https://www.lowyat.net/2026/411522/microsoft-azure-outage-multiple-regions/",
+   "date": "2026-12-14T04:01:46+00:00",
+   "summary": "Microsoft Azure is currently experiencing an outage that has disrupted several of its cloud services across multiple regions. The incident is said to have originated from problems with the platform’s underlying storage infrastructure, with Microsoft’s status tracker also listing Malaysia West among the affected locations. According to Microsoft’s incident update, the disruption began at approximately […] The post Microsoft Azure Faces Outage Across Multiple Regions appeared first on Lowyat.NET .",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.67
+  },
+  {
+   "outlet": "SoyaCincau",
+   "title": "Microsoft Azure hit by global outage affecting over 60 regions including Malaysia",
+   "url": "https://soyacincau.com/2026/12/14/microsoft-azure-global-outage-affect-storage-infrastructure-xrs/",
+   "date": "2026-12-14T03:59:30+00:00",
+   "summary": "Microsoft Azure is currently experiencing a global outage affecting its cloud infrastructure across more than 60 regions including Malaysia. The disruption which started in the early hours of this morning has also affected airline operations, resulting in flight cancellations. According to Microsoft’s Service Health Status page, Microsoft Azure is currently experiencing service degradation while its consumer […]",
+   "image_url": "https://soyacincau.com/wp-content/uploads/2026/12/261214-microsoft-azure-outage-scaled.jpg",
+   "readable": true,
+   "rel": 0.57
+  },
+  {
+   "outlet": "Outage news",
+   "title": "Microsoft Azure outage disrupts cloud services across multiple regions; 80% of affected VMs restored",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMG8yR0gtNWVmanR6a0ttNFZ4VVlFRWRiQ2ZZRFVMOGZyR0NaV1Z1akRIemFMZDV3UkJ2dGJ0d0FSQ1NGSGhmRVpjWEtvekE4dDlQNHJKWlVtQWlPVXBucFJRR01IVVoyZjlQcUtKdEh3RlRBTTNWb2lDckhVeE55WVAxS25BeG1uVGFhOGo3ckRqVlhTbVRiV2FjcksxOWRESkQ1cjhFRHFyd3g2Tl9FbUdnVk84YWhsV0MwN19HSUhNZ0xrd0k3ZUVWNXdhRlc4dlJ0OUtKdnBvWFRmdHp1cGJ2UlE?oc=5",
+   "date": "2026-12-14T02:40:00+00:00",
+   "summary": "Microsoft Azure outage disrupts cloud services across multiple regions; 80% of affected VMs restored ANI News",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.5
+  }
+ ],
+ "lane": "multi",
+ "bar": 8,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "Global Azure outage across 60+ regions including Malaysia, happening hours ago, hitting many users.",
+  "outlets": 3
+ }
+}

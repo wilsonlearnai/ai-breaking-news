@@ -1,0 +1,82 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "MY",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The 64 affected Azure regions, including Malaysia West, is the single striking number.",
+ "slide_plan_reason": "One poster states that Azure's outage flagged 64 regions including Malaysia.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Azure 全球故障\n64个区域亮警告\n含马来西亚",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "SoyaCincau / Lowyat.NET",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Microsoft Azure server hall",
+   "bg_query": "Microsoft Azure portal",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月14日 —— Microsoft Azure 出现故障，据 SoyaCincau，64 个 region 被标记警告，Malaysia West 也在其中。",
+  "Microsoft 称，Azure Storage infrastructure 的一部分在马来西亚时间 14th December 2026 约 1:30am 出现问题，部分客户无法访问 storage 资源，依赖该 infrastructure 的其他 Azure 服务也受影响。",
+  "Microsoft 表示，初步调查未发现 cybersecurity incident 的迹象。问题与管理 Azure Storage 服务器的软件组件 Host Agent (RDAgent) 有关。",
+  "印度航空公司 IndiGo 因技术问题调整航班，并为受影响乘客提供全额退款或免费改签同一航线。",
+  "Microsoft 表示，部分资源仍需进一步调查和人工处理。",
+  "来源：SoyaCincau / Lowyat.NET"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#MicrosoftAzure"
+ ],
+ "facts": [
+  {
+   "claim": "64 regions flagged, Malaysia West affected",
+   "verbatim": "a quick check on the Azure Status page reveals that 64 regions have been flagged with warnings across the Americas, Europe, Asia Pacific, Middle East and Africa.",
+   "url": "https://soyacincau.com/2026/12/14/microsoft-azure-global-outage-affect-storage-infrastructure-xrs/"
+  },
+  {
+   "claim": "Malaysia West among affected",
+   "verbatim": "Malaysia West is also among the affected regions with multiple services flagged with warnings",
+   "url": "https://soyacincau.com/2026/12/14/microsoft-azure-global-outage-affect-storage-infrastructure-xrs/"
+  },
+  {
+   "claim": "Start time and date",
+   "verbatim": "it identified an issue affecting a portion of its Azure Storage infrastructure across multiple regions at approximately 1:30am Malaysian time today, 14th December 2026",
+   "url": "https://soyacincau.com/2026/12/14/microsoft-azure-global-outage-affect-storage-infrastructure-xrs/"
+  },
+  {
+   "claim": "No cybersecurity evidence",
+   "verbatim": "Microsoft said it has found indications of memory corruption within the Host Agent and its initial analysis found no evidence of a cybersecurity incident.",
+   "url": "https://soyacincau.com/2026/12/14/microsoft-azure-global-outage-affect-storage-infrastructure-xrs/"
+  },
+  {
+   "claim": "Host Agent component",
+   "verbatim": "Microsoft has identified an issue with a software component called Host Agent (RDAgent) which manages the underlying servers powering Azure Storage.",
+   "url": "https://soyacincau.com/2026/12/14/microsoft-azure-global-outage-affect-storage-infrastructure-xrs/"
+  },
+  {
+   "claim": "IndiGo refund or free change",
+   "verbatim": "IndiGo is offering a full refund or a free change of flight on the same route",
+   "url": "https://soyacincau.com/2026/12/14/microsoft-azure-global-outage-affect-storage-infrastructure-xrs/"
+  },
+  {
+   "claim": "Some resources still need manual work",
+   "verbatim": "some resources still require further investigation and manual intervention.",
+   "url": "https://soyacincau.com/2026/12/14/microsoft-azure-global-outage-affect-storage-infrastructure-xrs/"
+  }
+ ]
+}

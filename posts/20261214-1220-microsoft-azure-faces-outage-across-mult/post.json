@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "14 DEC 2026",
+  "kicker": "AI 快讯 · 马来西亚",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Azure 全球故障\n64个区域亮警告\n含马来西亚",
+   "layout": "poster",
+   "source": "Lowyat.NET / SoyaCincau",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-1220-microsoft-azure-faces-outage-across-mult/web_1139e583.jpg",
+   "credit": "图片：Datacenters.com",
+   "_src": "https://www.datacenters.com/microsoft-azure-germany-west-central-frankfurt",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-1220-microsoft-azure-faces-outage-across-mult/web_f3eb2405.jpg",
+   "bg_credit": "背景：Microsoft Source",
+   "_bg_src": "https://news.microsoft.com/redmond-campus/",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-1220-microsoft-azure-faces-outage-across-mult/cut_main.png"
+  }
+ ]
+}

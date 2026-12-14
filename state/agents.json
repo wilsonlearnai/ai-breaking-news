@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-14T12:15:58+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49210972481",
+ "generated_myt": "2026-12-14T12:22:49+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49211576598",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-14T12:15:58+08:00",
-   "secs": 15.4,
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-14T12:21:19+08:00",
+   "secs": 27.5,
+   "action": "Picked: Microsoft Azure Faces Outage Across Multiple Regions (3 outlet(s), AI: security 5/5)",
+   "story_id": "20261214-1220-microsoft-azure-faces-outage-across-mult"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-14T12:13:08+08:00",
+   "last_myt": "2026-12-14T12:22:47+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261214-1210-microsoft-azure-hit-by-global-outage-aff"
+   "story_id": "20261214-1220-microsoft-azure-faces-outage-across-mult"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-14T12:11:53+08:00",
+   "last_myt": "2026-12-14T12:21:38+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261214-1210-microsoft-azure-hit-by-global-outage-aff"
+   "story_id": "20261214-1220-microsoft-azure-faces-outage-across-mult"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-14T12:13:10+08:00",
-   "secs": 1.8,
+   "last_myt": "2026-12-14T12:22:49+08:00",
+   "secs": 1.9,
    "action": "no real photo found for the poster",
-   "story_id": "20261214-1210-microsoft-azure-hit-by-global-outage-aff"
+   "story_id": "20261214-1220-microsoft-azure-faces-outage-across-mult"
   },
   "reviewer": {
    "status": "error",
-   "last_myt": "2026-12-14T12:13:10+08:00",
-   "secs": 0.0,
+   "last_myt": "2026-12-14T12:22:49+08:00",
+   "secs": 0.1,
    "action": "Review failed: no slides to review",
-   "story_id": "20261214-1210-microsoft-azure-hit-by-global-outage-aff"
+   "story_id": "20261214-1220-microsoft-azure-faces-outage-across-mult"
   },
   "publisher": {
    "status": "held",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-13T23:11:34+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261213-2301-researchers-derailed-ai-cyberattacks-wit"
-  },
-  {
-   "at": "2026-12-13T23:16:13+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking (daily top-up mode)",
-   "secs": 21.5,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-14T00:01:08+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 14.3,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-14T00:16:11+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 19.7,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-14T00:56:05+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
-   "secs": 21.8,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-14T01:15:49+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "24/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 605.1,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-14T01:25:58+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
-   "secs": 14.2,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-14T03:05:51+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 14.9,
-   "story_id": null
-  },
   {
    "at": "2026-12-14T03:36:08+08:00",
    "agent": "scout",
@@ -525,6 +461,70 @@
    "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
    "secs": 15.4,
    "story_id": null
+  },
+  {
+   "at": "2026-12-14T12:21:19+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Microsoft Azure Faces Outage Across Multiple Regions (3 outlet(s), AI: security 5/5)",
+   "secs": 27.5,
+   "story_id": "20261214-1220-microsoft-azure-faces-outage-across-mult"
+  },
+  {
+   "at": "2026-12-14T12:21:38+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The 64 affected Azure regions, including Malaysia West, is the single striking number. · One poster states that Azure's outa",
+   "secs": 13.8,
+   "story_id": "20261214-1220-microsoft-azure-faces-outage-across-mult"
+  },
+  {
+   "at": "2026-12-14T12:21:38+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261214-1220-microsoft-azure-faces-outage-across-mult"
+  },
+  {
+   "at": "2026-12-14T12:22:34+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 45.1,
+   "story_id": "20261214-1220-microsoft-azure-faces-outage-across-mult"
+  },
+  {
+   "at": "2026-12-14T12:22:39+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The picture is a dim, brownish architectural rendering of an office campus (Redmond HQ). It looks lik",
+   "secs": 4.7,
+   "story_id": "20261214-1220-microsoft-azure-faces-outage-across-mult"
+  },
+  {
+   "at": "2026-12-14T12:22:47+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261214-1220-microsoft-azure-faces-outage-across-mult"
+  },
+  {
+   "at": "2026-12-14T12:22:49+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 1.9,
+   "story_id": "20261214-1220-microsoft-azure-faces-outage-across-mult"
+  },
+  {
+   "at": "2026-12-14T12:22:49+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.1,
+   "story_id": "20261214-1220-microsoft-azure-faces-outage-across-mult"
   }
  ]
 }
