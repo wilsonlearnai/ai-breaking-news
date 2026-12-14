@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is the UK CMA interim order forcing Meta to let rival AI agents operate on WhatsApp.",
+ "slide_plan_reason": "One regulator action against a named company is the whole poster.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "英国监管机构\n下令 Meta 开放\nWhatsApp 给 AI",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "WhatsApp app on smartphone",
+   "bg_query": "Meta Platforms headquarters Menlo Park",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月14日 —— 英国竞争监管机构 CMA 发出临时命令，要求 Meta 允许对手的 AI agents 继续在 WhatsApp 上运作。",
+  "CMA 在 12月9日 展开调查，审查 Meta 是否在 WhatsApp 平台上偏袒自家 AI 工具。CMA 表示，采取紧急行动是为了防止对手的 agents 被移除。",
+  "CMA 说，临时措施会在调查期间持续生效，不预设调查结果。",
+  "根据 Competition Act，若公司无合理理由未能遵守，CMA 可处以罚款，包括最高达全球营业额 5% 的固定罚款、最高达每日营业额 5% 的每日罚款，或两者并罚。",
+  "来源：CNA / Reuters / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Meta"
+ ],
+ "facts": [
+  {
+   "claim": "CMA imposed interim order requiring Meta to allow rival AI agents on WhatsApp",
+   "verbatim": "has imposed an interim order requiring Meta to allow rival AI agents to continue operating on WhatsApp",
+   "url": "https://www.channelnewsasia.com/business/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-6715861"
+  },
+  {
+   "claim": "Investigation opened December 9 and urgent action",
+   "verbatim": "which opened its investigation on December 9, said it acted urgently to prevent rival agents being removed from WhatsApp",
+   "url": "https://www.channelnewsasia.com/business/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-6715861"
+  },
+  {
+   "claim": "Investigating whether Meta favours own AI tools",
+   "verbatim": "as it investigates whether the company is favouring its own AI tools on the messaging platform",
+   "url": "https://www.channelnewsasia.com/business/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-6715861"
+  },
+  {
+   "claim": "Interim measures remain during investigation",
+   "verbatim": "The interim measures will remain in place while the investigation continues and do not prejudge its outcome",
+   "url": "https://www.channelnewsasia.com/business/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-6715861"
+  },
+  {
+   "claim": "Penalties up to 5 per cent",
+   "verbatim": "a fixed penalty of up to 5 per cent of worldwide turnover, daily penalties of up to 5 per cent of daily turnover, or both",
+   "url": "https://www.channelnewsasia.com/business/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-6715861"
+  }
+ ]
+}

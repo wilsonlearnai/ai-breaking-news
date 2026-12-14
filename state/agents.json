@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-15T03:26:01+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49372308122",
+ "generated_myt": "2026-12-15T04:18:08+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49382498909",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-15T03:26:01+08:00",
-   "secs": 16.1,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-15T04:16:53+08:00",
+   "secs": 27.2,
+   "action": "Picked: UK's competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp (3 outlet(s), AI: policy 4/5)",
+   "story_id": "20261215-0416-uk-s-competition-watchdog-orders-meta-to"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-15T03:21:13+08:00",
-   "secs": 9.3,
-   "action": "Wrote 1 poster + caption (numbers · The single striking fact is Skydive running 17 times faster than ChatGPT's previous computer use too · One poster: OpenAI's ",
-   "story_id": "20261215-0311-openai-claims-chatgpt-will-use-your-comp"
+   "last_myt": "2026-12-15T04:17:07+08:00",
+   "secs": 9.4,
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is the UK CMA interim order forcing Meta to let rival AI agents operate o · One regulator action ",
+   "story_id": "20261215-0416-uk-s-competition-watchdog-orders-meta-to"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-15T03:21:13+08:00",
+   "last_myt": "2026-12-15T04:17:07+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261215-0311-openai-claims-chatgpt-will-use-your-comp"
+   "story_id": "20261215-0416-uk-s-competition-watchdog-orders-meta-to"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-15T03:22:13+08:00",
-   "secs": 40.7,
+   "last_myt": "2026-12-15T04:18:05+08:00",
+   "secs": 46.6,
    "action": "Rendered 1 slides",
-   "story_id": "20261215-0311-openai-claims-chatgpt-will-use-your-comp"
+   "story_id": "20261215-0416-uk-s-competition-watchdog-orders-meta-to"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-15T03:22:19+08:00",
-   "secs": 5.6,
-   "action": "Looks good (1 small notes)",
-   "story_id": "20261215-0311-openai-claims-chatgpt-will-use-your-comp"
+   "last_myt": "2026-12-15T04:18:08+08:00",
+   "secs": 3.2,
+   "action": "Looks good",
+   "story_id": "20261215-0416-uk-s-competition-watchdog-orders-meta-to"
   },
   "publisher": {
    "status": "ok",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T22:26:28+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 37.5,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-14T22:51:14+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "31/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 22.5,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-14T22:56:05+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Apollo's Athene reveals data breach as AI-fuelled hacks surge (2 outlet(s), AI: security 3/5)",
-   "secs": 27.1,
-   "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
-  },
-  {
-   "at": "2026-12-14T22:56:25+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is that Athene disclosed hackers stole personal information of a \"substan · One confirmed breach ",
-   "secs": 14.4,
-   "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
-  },
-  {
-   "at": "2026-12-14T22:56:25+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Agentic artificial intelligence is changing the cy' (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
-  },
   {
    "at": "2026-12-14T22:57:13+08:00",
    "agent": "designer",
@@ -525,6 +485,46 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 16.1,
    "story_id": null
+  },
+  {
+   "at": "2026-12-15T04:16:53+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: UK's competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp (3 outlet(s), AI: policy 4/5)",
+   "secs": 27.2,
+   "story_id": "20261215-0416-uk-s-competition-watchdog-orders-meta-to"
+  },
+  {
+   "at": "2026-12-15T04:17:07+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is the UK CMA interim order forcing Meta to let rival AI agents operate o · One regulator action ",
+   "secs": 9.4,
+   "story_id": "20261215-0416-uk-s-competition-watchdog-orders-meta-to"
+  },
+  {
+   "at": "2026-12-15T04:17:07+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261215-0416-uk-s-competition-watchdog-orders-meta-to"
+  },
+  {
+   "at": "2026-12-15T04:18:05+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 46.6,
+   "story_id": "20261215-0416-uk-s-competition-watchdog-orders-meta-to"
+  },
+  {
+   "at": "2026-12-15T04:18:08+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.2,
+   "story_id": "20261215-0416-uk-s-competition-watchdog-orders-meta-to"
   }
  ]
 }

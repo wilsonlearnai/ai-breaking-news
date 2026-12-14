@@ -537,5 +537,40 @@
   "audience_fit": 3,
   "reason": "Explainer on P-256 and quantum threat; no concrete new event stated.",
   "outlets": 1
+ },
+ "competition-operate-orders-watchdog-whatsapp": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "UK regulator orders Meta to open WhatsApp to rival AI agents.",
+  "outlets": 3
+ },
+ "controversial-delays-features-indefinitely-listening": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "Apple indefinitely delays Watch AI listening features over privacy concerns.",
+  "outlets": 2
+ },
+ "computers-control-openai-skydive-users": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "OpenAI rolls out Skydive voice computer control in ChatGPT.",
+  "outlets": 2
+ },
+ "apple-delaying-recap-rewind-siri": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 3,
+  "reason": "Apple delays Siri Recap and Live Rewind for new Watch models; overlaps story 1.",
+  "outlets": 3
+ },
+ "another-declaring-microsoft-outage-suffers": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Microsoft suffers new outage, a month after declaring Code Red.",
+  "outlets": 2
  }
 }

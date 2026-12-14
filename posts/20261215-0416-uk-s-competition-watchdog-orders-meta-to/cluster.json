@@ -1,0 +1,53 @@
+{
+ "key": "competition-operate-orders-watchdog-whatsapp",
+ "score": 26.3,
+ "outlets": 3,
+ "tech": 9,
+ "my": false,
+ "age_h": 1.7,
+ "headline": "UK's competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
+ "first_seen": "2026-12-14T18:32:16+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "UK's competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
+   "url": "https://www.channelnewsasia.com/business/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-6715861",
+   "date": "2026-12-14T18:32:16+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--pqssEvRX--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-14T191712Z_1_LYNXNPEMBD1UF_RTROPTP_3_TECH-WHATSAPP.JPG?itok=usG33y0d",
+   "readable": true,
+   "rel": 0.88
+  },
+  {
+   "outlet": "Reuters",
+   "title": "UK's competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONEQ2X2VGQzl5S1NJajNsaElNUU1mRTVsWTc5NWQyY25hUVM1ZVBlQkxnRUF6cGhaZnB6QnNVUEtNQ1o0UVZ1RWI5UFlqUFJjaElmS015NFBQX3BDREUtbjFWRkVrWTIyTVBPb1g5UW41UXh0OEl6eXFKSHZ5TFdpUjI1ZEpVQ3ZhVF9zVy0taGR6dzh6TmFPeUZXTW5ob2hZNnBUb3NwTGttU1BIblc5TS1lMDg3YTdJWndRYk9SMA?oc=5",
+   "date": "2026-12-14T19:17:25+00:00",
+   "summary": "UK's competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.88
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "Meta Ordered to Allow AI Rivals Access to WhatsApp by UK",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/meta-ordered-to-allow-ai-rivals-access-to-whatsapp-by-uk",
+   "date": "2026-12-14T19:22:07+00:00",
+   "summary": "Meta Platforms Inc. must allow its rivals’ artificial intelligence agents to use its messaging platform WhatsApp, the UK’s antitrust watchdog said in an interim order less than a week after it opened an abuse of dominance investigation.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.76
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "UK regulator orders Meta to open WhatsApp to rival AI agents.",
+  "outlets": 3
+ }
+}
