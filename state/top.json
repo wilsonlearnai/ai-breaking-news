@@ -1,19 +1,12 @@
 {
- "generated_myt": "2026-12-14T08:01+08:00",
+ "generated_myt": "2026-12-14T08:10+08:00",
  "top": [
   {
    "key": "australian-control-cyberattacks-human-minister",
    "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
-   "score": 25.5,
+   "score": 25.3,
    "bar": 12,
    "outlets": 3
-  },
-  {
-   "key": "albanese-australia-cyberattacks-discuss-leaders",
-   "headline": "Australia’s Albanese to Discuss Cyberattacks With AI Leaders",
-   "score": 19,
-   "bar": 12,
-   "outlets": 2
   },
   {
    "key": "investment-million-rebellions-samsung-yonhap",
@@ -35,6 +28,13 @@
    "score": 15,
    "bar": 12,
    "outlets": 2
+  },
+  {
+   "key": "alike-contest-francisco-hosts-jensen",
+   "headline": "San Francisco Hosts a Jensen Huang Look-Alike Contest",
+   "score": 14,
+   "bar": 12,
+   "outlets": 1
   }
  ]
 }
