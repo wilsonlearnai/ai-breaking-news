@@ -1,15 +1,8 @@
 {
- "generated_myt": "2026-12-14T19:25+08:00",
+ "generated_myt": "2026-12-14T19:30+08:00",
  "top": [
   {
-   "key": "cancels-flights-microsoft-outage-services",
-   "headline": "India’s IndiGo Cancels Flights Amid Microsoft Services Outage",
-   "score": 44,
-   "bar": 12,
-   "outlets": 7
-  },
-  {
-   "key": "burnham-certain-cyberattack-energy-russia",
+   "key": "almost-burnham-certain-cyberattack-russia",
    "headline": "UK 'almost certain' Russia behind energy cyberattack, Burnham says",
    "score": 38,
    "bar": 12,
@@ -30,11 +23,18 @@
    "outlets": 5
   },
   {
-   "key": "australian-control-cyberattacks-minister-prime",
+   "key": "australian-control-cyberattacks-minister-urges",
    "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
    "score": 29,
    "bar": 12,
    "outlets": 4
+  },
+  {
+   "key": "anthropic-ceo-none-release-risky",
+   "headline": "Anthropic CEO Says None of Its AI Too Risky to Release",
+   "score": 28,
+   "bar": 12,
+   "outlets": 3
   }
  ]
 }
