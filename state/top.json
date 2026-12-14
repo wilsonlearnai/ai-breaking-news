@@ -1,10 +1,17 @@
 {
- "generated_myt": "2026-12-14T10:21+08:00",
+ "generated_myt": "2026-12-14T10:25+08:00",
  "top": [
+  {
+   "key": "cancels-flights-microsoft-outage-services",
+   "headline": "IndiGo cancels flights amid Microsoft services outage",
+   "score": 25.3,
+   "bar": 12,
+   "outlets": 3
+  },
   {
    "key": "australian-control-cyberattacks-minister-prime",
    "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
-   "score": 23.2,
+   "score": 23.1,
    "bar": 12,
    "outlets": 3
   },
@@ -12,13 +19,6 @@
    "key": "anthropic-concerned-industry-technology-unpredictable",
    "headline": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
    "score": 22,
-   "bar": 12,
-   "outlets": 2
-  },
-  {
-   "key": "adjusts-global-indigo-microsoft-schedule",
-   "headline": "India's IndiGo adjusts flight schedule amid global Microsoft outage",
-   "score": 19.5,
    "bar": 12,
    "outlets": 2
   },
@@ -32,7 +32,7 @@
   {
    "key": "australia-cyberattack-millions-sales-woolworths",
    "headline": "Australia’s Woolworths says cyberattack costs millions in sales",
-   "score": 17.4,
+   "score": 17.3,
    "bar": 12,
    "outlets": 2
   }
