@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-14T19:41:18+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49277852937",
+ "generated_myt": "2026-12-14T20:02:36+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49281292816",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-14T19:41:18+08:00",
-   "secs": 19.8,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-14T20:02:36+08:00",
+   "secs": 91.4,
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T13:36:44+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261214-1335-south-korea-to-launch-free-homegrown-ai"
-  },
   {
    "at": "2026-12-14T13:37:38+08:00",
    "agent": "designer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "secs": 19.8,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-14T20:02:36+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "secs": 91.4,
    "story_id": null
   }
  ]

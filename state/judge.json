@@ -418,5 +418,12 @@
   "audience_fit": 4,
   "reason": "New AI-driven hacking wave hits US space, energy and patent agencies, per Reuters exclusive.",
   "outlets": 2
+ },
+ "anthropic-divide-oracle-tech-trade": {
+  "breaking": false,
+  "type": "market",
+  "audience_fit": 2,
+  "reason": "Vague market commentary; no concrete new event or detail given.}",
+  "outlets": 1
  }
 }
