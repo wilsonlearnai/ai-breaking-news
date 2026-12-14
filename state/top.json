@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-14T10:35+08:00",
+ "generated_myt": "2026-12-14T10:40+08:00",
  "top": [
   {
    "key": "anthropic-dangerous-models-none-release",
@@ -9,9 +9,9 @@
    "outlets": 3
   },
   {
-   "key": "cancels-flights-microsoft-outage-services",
+   "key": "cancels-flights-indigo-microsoft-services",
    "headline": "IndiGo cancels flights amid Microsoft services outage",
-   "score": 25.6,
+   "score": 25.5,
    "bar": 12,
    "outlets": 3
   },
@@ -30,9 +30,9 @@
    "outlets": 2
   },
   {
-   "key": "australia-costs-cyberattack-millions-woolworths",
+   "key": "australia-cyberattack-millions-sales-woolworths",
    "headline": "Australia’s Woolworths says cyberattack costs millions in sales",
-   "score": 17.2,
+   "score": 17.1,
    "bar": 12,
    "outlets": 2
   }
