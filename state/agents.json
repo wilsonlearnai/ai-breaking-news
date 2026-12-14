@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-14T15:41:14+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49237189084",
+ "generated_myt": "2026-12-14T15:51:05+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49238633682",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-14T15:41:14+08:00",
-   "secs": 19.2,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-14T15:51:05+08:00",
+   "secs": 15.9,
+   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T12:11:34+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Microsoft Azure hit by global outage affecting over 60 regions including Malaysia (3 outlet(s), AI: security 5/5)",
-   "secs": 34.5,
-   "story_id": "20261214-1210-microsoft-azure-hit-by-global-outage-aff"
-  },
   {
    "at": "2026-12-14T12:11:53+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "secs": 19.2,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-14T15:51:05+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
+   "secs": 15.9,
    "story_id": null
   }
  ]
