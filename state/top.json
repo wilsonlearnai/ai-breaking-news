@@ -1,26 +1,33 @@
 {
- "generated_myt": "2026-12-14T12:40+08:00",
+ "generated_myt": "2026-12-14T12:45+08:00",
  "top": [
   {
-   "key": "australian-control-cyberattacks-minister-prime",
+   "key": "australian-control-cyberattacks-minister-urges",
    "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
    "score": 29,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "anthropic-models-none-release-risky",
-   "headline": "Anthropic CEO Says None of Its Models Too Risky to Release",
+   "key": "anthropic-ceo-none-release-risky",
+   "headline": "Anthropic CEO Says None of Its AI Too Risky to Release",
    "score": 28,
    "bar": 12,
    "outlets": 3
   },
   {
-   "key": "cancels-flights-microsoft-outage-services",
+   "key": "cancels-flights-indigo-microsoft-services",
    "headline": "IndiGo cancels flights amid Microsoft services outage",
    "score": 28,
    "bar": 12,
    "outlets": 4
+  },
+  {
+   "key": "anthropic-know-models-warns-work",
+   "headline": "Anthropic CEO warns ‘we don’t know how’ AI models work",
+   "score": 24.5,
+   "bar": 12,
+   "outlets": 2
   },
   {
    "key": "bubble-industry-kashkari-seeing-signs",
@@ -28,13 +35,6 @@
    "score": 23,
    "bar": 12,
    "outlets": 4
-  },
-  {
-   "key": "investment-million-rebellions-samsung-yonhap",
-   "headline": "Samsung Eyes $226 Million Investment in Rebellions, Yonhap Says",
-   "score": 18,
-   "bar": 12,
-   "outlets": 2
   }
  ]
 }
