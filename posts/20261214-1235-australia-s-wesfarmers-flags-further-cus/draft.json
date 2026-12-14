@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Bunnings confirmed another unauthorised access incident exposing customer data, which is the one standalone fact.",
+ "slide_plan_reason": "One fact: Bunnings identified a further data breach affecting customers in Australia and New Zealand.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Bunnings 再爆\n客户数据外泄\n澳纽电商受影响",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Bunnings Warehouse store",
+   "bg_query": "Wesfarmers headquarters Perth",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月14日 —— Wesfarmers 旗下的 Bunnings 表示，已发现另一起未经授权访问澳大利亚和新西兰电商平台客户信息的事件。",
+  "Bunnings 称，外泄资料包括客户的姓名、地址、电邮、电话号码和订单信息，但不包括出生日期、密码或信用卡资料。",
+  "Bunnings 说，目前尚未确认受影响客户的数量，调查仍在进行。Bunnings 也表示服务没有受到干扰，客户仍可在门市和线上购物。",
+  "此前，Wesfarmers 上周表示，初步调查显示约 70,000 份 Bunnings 客户和供应商记录被访问。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#数据外泄"
+ ],
+ "facts": [
+  {
+   "claim": "Bunnings identified another incident of unauthorised access to customer information on e-commerce platforms in Australia and New Zealand",
+   "verbatim": "it has identified another incident of unauthorised access to customer information held on e-commerce platforms in Australia and New Zealand.",
+   "url": "https://www.channelnewsasia.com/business/australias-wesfarmers-flags-further-customer-data-breach-bunnings-6714101"
+  },
+  {
+   "claim": "Exposed data types and what was not exposed",
+   "verbatim": "the breach exposed customers' names, addresses, emails, phone numbers and order information, but not birth dates, passwords, or credit card details.",
+   "url": "https://www.channelnewsasia.com/business/australias-wesfarmers-flags-further-customer-data-breach-bunnings-6714101"
+  },
+  {
+   "claim": "Earlier 70,000 records figure",
+   "verbatim": "Wesfarmers said an initial investigation indicated about 70,000 Bunnings customer and supplier records had been accessed.",
+   "url": "https://www.channelnewsasia.com/business/australias-wesfarmers-flags-further-customer-data-breach-bunnings-6714101"
+  },
+  {
+   "claim": "Number of affected customers unconfirmed, investigations ongoing",
+   "verbatim": "the hardware division said it had yet to confirm the number of affected customers and investigations were ongoing.",
+   "url": "https://www.channelnewsasia.com/business/australias-wesfarmers-flags-further-customer-data-breach-bunnings-6714101"
+  },
+  {
+   "claim": "No service disruption",
+   "verbatim": "Bunnings added that there has been no disruption to its services, and customers could continue to shop in stores and online.",
+   "url": "https://www.channelnewsasia.com/business/australias-wesfarmers-flags-further-customer-data-breach-bunnings-6714101"
+  }
+ ]
+}

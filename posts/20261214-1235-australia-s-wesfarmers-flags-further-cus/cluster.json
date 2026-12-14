@@ -1,0 +1,43 @@
+{
+ "key": "australia-bunnings-customer-further-wesfarmers",
+ "score": 17.6,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 1.4,
+ "headline": "Australia's Wesfarmers flags further customer data breach at Bunnings",
+ "first_seen": "2026-12-14T03:11:37+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Australia's Wesfarmers flags further customer data breach at Bunnings",
+   "url": "https://www.channelnewsasia.com/business/australias-wesfarmers-flags-further-customer-data-breach-bunnings-6714101",
+   "date": "2026-12-14T03:11:37+00:00",
+   "summary": "",
+   "image_url": "",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Australia's Wesfarmers flags further customer data breach at Bunnings",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMFNraWRoNHdKUGpXNE11XzY0RVJudnN3RnFpWVFBNjdYZHVjRnI4N1FjblBCczZrWHhGTWF4VkZpT2YwUjBKUGJkY2dnZHZ2T2d4UzFpXzZNUHNHY3Z5SU5YRXNaeEpBaHhDQnBhY2hPNzd3VDhhYVU3M0FnQ0xHM1NQSEdlY19JVjNnRzh1NnR5SXo4akFKelN5aURPS3BZekFoUW1JSUdUb0dTankzeFVpSV9KajRnNWc?oc=5",
+   "date": "2026-12-14T03:15:39+00:00",
+   "summary": "Australia's Wesfarmers flags further customer data breach at Bunnings Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "New customer data breach disclosed at Bunnings, reported 1.4 hours ago by Reuters.",
+  "outlets": 2
+ }
+}

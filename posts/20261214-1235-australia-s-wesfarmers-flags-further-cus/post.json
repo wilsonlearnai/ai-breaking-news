@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "14 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Bunnings 再爆\n客户数据外泄\n澳纽电商受影响",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-1235-australia-s-wesfarmers-flags-further-cus/web_546519e9.jpg",
+   "credit": "图片：Reuters",
+   "_src": "https://www.reuters.com/legal/litigation/australias-wesfarmers-flags-further-customer-data-breach-bunnings-2026-12-14/",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-1235-australia-s-wesfarmers-flags-further-cus/web_1751e1c9.jpg",
+   "bg_credit": "背景：Unispace",
+   "_bg_src": "https://www.unispace.com/projects/project-wesfarmers-perth",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-1235-australia-s-wesfarmers-flags-further-cus/cut_main.png"
+  }
+ ]
+}
