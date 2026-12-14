@@ -1,10 +1,10 @@
 {
- "generated_myt": "2026-12-14T13:55+08:00",
+ "generated_myt": "2026-12-14T14:00+08:00",
  "top": [
   {
    "key": "facebook-instagram-outage-thousands-whatsapp",
    "headline": "Meta outage: Instagram, Facebook and WhatsApp down for thousands of users",
-   "score": 54.5,
+   "score": 54.4,
    "bar": 12,
    "outlets": 9
   },
@@ -16,7 +16,7 @@
    "outlets": 5
   },
   {
-   "key": "australian-control-cyberattacks-minister-urges",
+   "key": "australian-control-cyberattacks-human-minister",
    "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
    "score": 29,
    "bar": 12,
@@ -32,7 +32,7 @@
   {
    "key": "anthropic-know-models-warns-work",
    "headline": "Anthropic CEO warns ‘we don’t know how’ AI models work",
-   "score": 23.3,
+   "score": 23.2,
    "bar": 12,
    "outlets": 2
   }
