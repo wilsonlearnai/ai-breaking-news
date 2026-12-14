@@ -1,12 +1,19 @@
 {
- "generated_myt": "2026-12-14T16:20+08:00",
+ "generated_myt": "2026-12-14T16:25+08:00",
  "top": [
   {
    "key": "challenge-foreign-homegrown-launch-service",
    "headline": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
-   "score": 33.3,
+   "score": 33.2,
    "bar": 12,
    "outlets": 5
+  },
+  {
+   "key": "behind-burnham-certain-cyberattack-russia",
+   "headline": "UK 'almost certain' Russia behind energy cyberattack, Burnham says",
+   "score": 31.6,
+   "bar": 12,
+   "outlets": 4
   },
   {
    "key": "anthropic-know-models-warns-work",
@@ -16,25 +23,18 @@
    "outlets": 4
   },
   {
-   "key": "australian-control-cyberattacks-human-minister",
+   "key": "australian-control-cyberattacks-minister-urges",
    "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
    "score": 29,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "centre-data-demand-double-japan",
+   "key": "boom-centre-demand-double-japan",
    "headline": "Japan data centre demand set to double by 2030 amid AI boom, JLL says",
-   "score": 28.9,
+   "score": 28.8,
    "bar": 12,
    "outlets": 5
-  },
-  {
-   "key": "anthropic-none-release-risky-too",
-   "headline": "Anthropic CEO Says None of Its AI Too Risky to Release",
-   "score": 28,
-   "bar": 12,
-   "outlets": 3
   }
  ]
 }
