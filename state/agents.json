@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-15T03:22:28+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49369197429",
+ "generated_myt": "2026-12-15T03:26:01+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49372308122",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-15T03:20:58+08:00",
-   "secs": 596.2,
-   "action": "Picked: OpenAI claims ChatGPT will use your computer faster than you can with Skydive (2 outlet(s), AI: launch 4/5)",
-   "story_id": "20261215-0311-openai-claims-chatgpt-will-use-your-comp"
+   "status": "skipped",
+   "last_myt": "2026-12-15T03:26:01+08:00",
+   "secs": 16.1,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T21:16:12+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 17.3,
-   "story_id": null
-  },
   {
    "at": "2026-12-14T22:26:28+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; IG auto-post off",
    "secs": null,
    "story_id": "20261215-0311-openai-claims-chatgpt-will-use-your-comp"
+  },
+  {
+   "at": "2026-12-15T03:26:01+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 16.1,
+   "story_id": null
   }
  ]
 }
