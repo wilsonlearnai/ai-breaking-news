@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "14 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "美国最高法院\n拒审 Apple\nWatch 禁令案",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "object",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-2300-us-supreme-court-turns-down-apple-watch/web_da73d7c4.jpg",
+   "credit": "图片：Apple",
+   "_src": "https://www.apple.com/newsroom/2023/09/apple-introduces-the-advanced-new-apple-watch-series-9/",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-2300-us-supreme-court-turns-down-apple-watch/web_144e9f60.jpg",
+   "bg_credit": "背景：Wikipedia",
+   "_bg_src": "https://en.wikipedia.org/wiki/United_States_Supreme_Court_Building",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-2300-us-supreme-court-turns-down-apple-watch/cut_main.png"
+  }
+ ]
+}

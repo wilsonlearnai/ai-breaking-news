@@ -1,0 +1,63 @@
+{
+ "key": "apple-import-supreme-turns-watch",
+ "score": 26.8,
+ "outlets": 4,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.2,
+ "headline": "US Supreme Court turns down Apple Watch import ban case",
+ "first_seen": "2026-12-14T14:48:00+00:00",
+ "sources": [
+  {
+   "outlet": "The Star",
+   "title": "US Supreme Court turns down Apple Watch import ban case",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeU41UWVpR3ZHcHdVbFFuRl96SFYwQTV1bmNMMWtSd1lZVHI0cjVISFN2aUpsb0ZybkJHaVp6M3hQbE5PeVBScnN5YjVsam1xRG9UWVJsZXRBRElQeExYX1hxX3lSd3pGRlJHc2w1WmswYk5ISTZaaTkya1d4ZmNHWGl1V0pYckVjc3FzY1JaTE1XNFBpRmxHcjZPaXFsajhSUWJaYlFQbk8ybUtx?oc=5",
+   "date": "2026-12-14T14:48:00+00:00",
+   "summary": "US Supreme Court turns down Apple Watch import ban case The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "US Supreme Court turns down Apple Watch import ban case",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeU41UWVpR3ZHcHdVbFFuRl96SFYwQTV1bmNMMWtSd1lZVHI0cjVISFN2aUpsb0ZybkJHaVp6M3hQbE5PeVBScnN5YjVsam1xRG9UWVJsZXRBRElQeExYX1hxX3lSd3pGRlJHc2w1WmswYk5ISTZaaTkya1d4ZmNHWGl1V0pYckVjc3FzY1JaTE1XNFBpRmxHcjZPaXFsajhSUWJaYlFQbk8ybUtx?oc=5",
+   "date": "2026-12-14T14:48:00+00:00",
+   "summary": "US Supreme Court turns down Apple Watch import ban case The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "US Supreme Court turns down Apple Watch import ban case",
+   "url": "https://www.channelnewsasia.com/business/us-supreme-court-turns-down-apple-watch-import-ban-case-6715451",
+   "date": "2026-12-14T14:48:36+00:00",
+   "summary": "",
+   "image_url": "",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "US Supreme Court turns down Apple Watch import ban case",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWEJwTGsyNTBjb241eTdlS2p6anY3ck8talJtTmlKaTk4QjkxdUU0YlFtcDlFNU5wQ25GbXRNaDlmUTlvWkZtV0dTS1RYTFFtRUJWX1o0Nl9GQlJfS2x3aFNBaWxsZUZ2XzdXd1ZOZ0V1Q3NUS2ZrRllxMU9CM2tyY0s5VzZoOG5MamJXMU1OYTV4OWNTdko4N0tFTGNSQQ?oc=5",
+   "date": "2026-12-14T14:48:51+00:00",
+   "summary": "US Supreme Court turns down Apple Watch import ban case Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 4,
+  "reason": "US Supreme Court declines Apple Watch import ban case, a ruling affecting Apple.",
+  "outlets": 4
+ }
+}

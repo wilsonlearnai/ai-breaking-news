@@ -1,0 +1,70 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is the US Supreme Court declining to hear Apple's Apple Watch import ban challenge.",
+ "slide_plan_reason": "One poster states the Supreme Court's refusal to hear Apple's appeal.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "美国最高法院\n拒审 Apple\nWatch 禁令案",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters / The Star",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Apple Watch Series 9",
+   "bg_query": "United States Supreme Court building",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿，12月14日 —— 美国最高法院周一拒绝审理 Apple 对美国贸易tribunal 裁决的上诉，该裁决导致 Apple Watch 被禁止进口。",
+  "最高法院驳回 Apple 对下级法院裁决的上诉，该裁决维持了 US International Trade Commission 的行动。Apple 原本希望法官审议 Masimo 是否拥有与 blood-oxygen 读取技术相关的 “domestic industry”。",
+  "此前，ITC 于 2023年12月阻止 Apple 的 Series 9 和 Ultra 2 smartwatches 进口一天，指它们侵犯 Masimo 的专利。Masimo 在加州联邦法院另案起诉 Apple，并在 2025年11月的陪审团审判中获判 US$634M。Apple 已对裁决提出上诉。",
+  "来源：CNA / Reuters / The Star"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Apple"
+ ],
+ "facts": [
+  {
+   "claim": "Supreme Court declined to hear Apple's challenge on Monday",
+   "verbatim": "The US Supreme Court declined on Monday to hear Apple's challenge to a US trade tribunal's decision that led to an import ban on the company's Apple Watches",
+   "url": "https://www.channelnewsasia.com/business/us-supreme-court-turns-down-apple-watch-import-ban-case-6715451"
+  },
+  {
+   "claim": "Justices turned away appeal of ruling upholding ITC action",
+   "verbatim": "The justices turned away Apple's appeal of a lower court ruling upholding the US International Trade Commission's action.",
+   "url": "https://www.channelnewsasia.com/business/us-supreme-court-turns-down-apple-watch-import-ban-case-6715451"
+  },
+  {
+   "claim": "Apple wanted justices to consider domestic industry",
+   "verbatim": "Apple had wanted the justices to consider whether Masimo had a \"domestic industry\" related to blood-oxygen reading technology",
+   "url": "https://www.channelnewsasia.com/business/us-supreme-court-turns-down-apple-watch-import-ban-case-6715451"
+  },
+  {
+   "claim": "ITC blocked imports for one day in December 2023",
+   "verbatim": "The ITC blocked imports of Apple's Series 9 and Ultra 2 smartwatches for one day in December 2023 after finding that they infringed Masimo's patents.",
+   "url": "https://www.channelnewsasia.com/business/us-supreme-court-turns-down-apple-watch-import-ban-case-6715451"
+  },
+  {
+   "claim": "Masimo won $634 million; Apple appealed",
+   "verbatim": "won $634 million in a November 2025 jury trial. Apple has ​appealed the verdict.",
+   "url": "https://www.channelnewsasia.com/business/us-supreme-court-turns-down-apple-watch-import-ban-case-6715451"
+  }
+ ]
+}

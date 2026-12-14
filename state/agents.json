@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-14T22:57:32+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49314886736",
+ "generated_myt": "2026-12-14T23:02:23+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49316007692",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-14T22:56:05+08:00",
-   "secs": 27.1,
-   "action": "Picked: Apollo's Athene reveals data breach as AI-fuelled hacks surge (2 outlet(s), AI: security 3/5)",
-   "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
+   "last_myt": "2026-12-14T23:01:27+08:00",
+   "secs": 29.5,
+   "action": "Picked: US Supreme Court turns down Apple Watch import ban case (4 outlet(s), AI: legal 4/5)",
+   "story_id": "20261214-2300-us-supreme-court-turns-down-apple-watch"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-14T22:57:27+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
+   "last_myt": "2026-12-14T23:01:43+08:00",
+   "secs": 10.9,
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is the US Supreme Court declining to hear Apple's Apple Watch import ban · One poster states the ",
+   "story_id": "20261214-2300-us-supreme-court-turns-down-apple-watch"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-14T22:57:27+08:00",
+   "last_myt": "2026-12-14T23:01:43+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
+   "story_id": "20261214-2300-us-supreme-court-turns-down-apple-watch"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-14T22:57:28+08:00",
-   "secs": 1.2,
-   "action": "no real photo found for the poster",
-   "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
+   "status": "ok",
+   "last_myt": "2026-12-14T23:02:20+08:00",
+   "secs": 25.1,
+   "action": "Rendered 1 slides",
+   "story_id": "20261214-2300-us-supreme-court-turns-down-apple-watch"
   },
   "reviewer": {
-   "status": "error",
-   "last_myt": "2026-12-14T22:57:28+08:00",
-   "secs": 0.1,
-   "action": "Review failed: no slides to review",
-   "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
+   "status": "ok",
+   "last_myt": "2026-12-14T23:02:23+08:00",
+   "secs": 3.1,
+   "action": "Looks good",
+   "story_id": "20261214-2300-us-supreme-court-turns-down-apple-watch"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T17:17:05+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; IG auto-post off",
-   "secs": null,
-   "story_id": "20261214-1715-aws-working-to-add-100mw-of-new-data-cen"
-  },
-  {
-   "at": "2026-12-14T17:21:01+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 15.2,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-14T17:35:58+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Britain ‘almost certain’ Russia behind energy cyberattack, PM Burnham says (5 outlet(s), AI: security 4/5)",
-   "secs": 21.1,
-   "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
-  },
-  {
-   "at": "2026-12-14T17:36:19+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single fact is the UK's public accusation that Russia's FSB carried out the June energy-sector c · One poster states the",
-   "secs": 15.3,
-   "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
-  },
-  {
-   "at": "2026-12-14T17:36:19+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'We will not tolerate state-backed attacks on our c' (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
-  },
   {
    "at": "2026-12-14T17:37:15+08:00",
    "agent": "designer",
@@ -525,6 +485,46 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
+  },
+  {
+   "at": "2026-12-14T23:01:27+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: US Supreme Court turns down Apple Watch import ban case (4 outlet(s), AI: legal 4/5)",
+   "secs": 29.5,
+   "story_id": "20261214-2300-us-supreme-court-turns-down-apple-watch"
+  },
+  {
+   "at": "2026-12-14T23:01:43+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is the US Supreme Court declining to hear Apple's Apple Watch import ban · One poster states the ",
+   "secs": 10.9,
+   "story_id": "20261214-2300-us-supreme-court-turns-down-apple-watch"
+  },
+  {
+   "at": "2026-12-14T23:01:43+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261214-2300-us-supreme-court-turns-down-apple-watch"
+  },
+  {
+   "at": "2026-12-14T23:02:20+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 25.1,
+   "story_id": "20261214-2300-us-supreme-court-turns-down-apple-watch"
+  },
+  {
+   "at": "2026-12-14T23:02:23+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.1,
+   "story_id": "20261214-2300-us-supreme-court-turns-down-apple-watch"
   }
  ]
 }

@@ -439,5 +439,19 @@
   "audience_fit": 3,
   "reason": "Athene (Apollo) discloses new data breach; Reuters reports, tied to AI-driven hacking surge.}",
   "outlets": 2
+ },
+ "apple-import-supreme-turns-watch": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 4,
+  "reason": "US Supreme Court declines Apple Watch import ban case, a ruling affecting Apple.",
+  "outlets": 4
+ },
+ "company-controls-crucial-dispute-heading": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Proposed US export curbs hit ASML China sales; Dutch PM to raise at G20.",
+  "outlets": 1
  }
 }
