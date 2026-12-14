@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-14T13:27:29+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49219254378",
+ "generated_myt": "2026-12-14T13:31:09+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49219908053",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-14T13:25:55+08:00",
-   "secs": 21.9,
-   "action": "Picked: IndiGo cancels flights amid Microsoft services outage (5 outlet(s), AI: security 5/5)",
-   "story_id": "20261214-1325-indigo-cancels-flights-amid-microsoft-se"
+   "last_myt": "2026-12-14T13:31:09+08:00",
+   "secs": 15.4,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T09:57:25+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Held: slide 1 text_cut: The Chinese headline characters render as empty tofu boxes. Only 'WOOLWORTHS' and 'US$1.17' are readable, so the headline",
-   "secs": 3.6,
-   "story_id": "20261214-0955-australia-s-woolworths-says-took-152-mil"
-  },
   {
    "at": "2026-12-14T09:57:32+08:00",
    "agent": "publisher",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261214-1325-indigo-cancels-flights-amid-microsoft-se"
+  },
+  {
+   "at": "2026-12-14T13:31:09+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "secs": 15.4,
+   "story_id": null
   }
  ]
 }
