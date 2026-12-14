@@ -362,5 +362,12 @@
   "audience_fit": 3,
   "reason": "Analyst opinion suggesting Nvidia should cut guidance; hypothetical, not a concrete new event.",
   "outlets": 1
+ },
+ "centre-data-demand-double-japan": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Broker forecast report on data centre demand, not a concrete new event.",
+  "outlets": 3
  }
 }
