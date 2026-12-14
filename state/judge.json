@@ -355,5 +355,12 @@
   "audience_fit": 3,
   "reason": "CEO warning on AI interpretability; opinion-style, no concrete new event",
   "outlets": 4
+ },
+ "ebrahim-guidance-nvidia-sector-should": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Analyst opinion suggesting Nvidia should cut guidance; hypothetical, not a concrete new event.",
+  "outlets": 1
  }
 }

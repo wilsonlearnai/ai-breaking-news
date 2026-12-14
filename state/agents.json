@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-14T14:11:10+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49224917895",
+ "generated_myt": "2026-12-14T14:21:13+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49226191748",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-14T14:11:10+08:00",
-   "secs": 22.7,
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-14T14:21:13+08:00",
+   "secs": 21.8,
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T12:02:57+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 1.8,
-   "story_id": "20261214-1201-microsoft-flags-outage-in-azure-services"
-  },
   {
    "at": "2026-12-14T12:02:57+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
    "secs": 22.7,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-14T14:21:13+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "secs": 21.8,
    "story_id": null
   }
  ]
