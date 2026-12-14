@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-15T07:40+08:00",
+ "generated_myt": "2026-12-15T07:45+08:00",
  "top": [
   {
-   "key": "challenge-foreign-homegrown-launch-service",
+   "key": "challenge-foreign-homegrown-rivals-service",
    "headline": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
    "score": 39,
    "bar": 12,
@@ -23,18 +23,18 @@
    "outlets": 5
   },
   {
-   "key": "affects-disruptions-resolved-thousands-whatsapp",
-   "headline": "WhatsApp and other Meta service disruptions resolved after outage affects thousands of S’pore users",
+   "key": "affects-disruption-microsoft-outage-services",
+   "headline": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
    "score": 27,
    "bar": 12,
    "outlets": 3
   },
   {
-   "key": "burnham-certain-cyberattack-energy-russia",
-   "headline": "UK 'almost certain' Russia behind energy cyberattack, Burnham says",
-   "score": 25,
+   "key": "assistant-errands-gemini-handle-launches",
+   "headline": "Google launches Gemini AI assistant to handle emails and errands",
+   "score": 27,
    "bar": 12,
-   "outlets": 3
+   "outlets": 4
   }
  ]
 }
