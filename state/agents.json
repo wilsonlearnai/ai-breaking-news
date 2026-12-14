@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-15T06:17:46+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49406450758",
+ "generated_myt": "2026-12-15T06:22:31+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49407417044",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-15T06:16:16+08:00",
-   "secs": 26.1,
-   "action": "Picked: Kodiak AI launches driverless trucking service for IKEA in Texas (2 outlet(s), AI: launch 4/5)",
-   "story_id": "20261215-0615-kodiak-ai-launches-driverless-trucking-s"
+   "last_myt": "2026-12-15T06:21:18+08:00",
+   "secs": 15.7,
+   "action": "Picked: Google launches Gemini AI assistant to handle emails and errands (2 outlet(s), AI: launch 5/5)",
+   "story_id": "20261215-0621-google-launches-gemini-ai-assistant-to-h"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-15T06:17:39+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261215-0615-kodiak-ai-launches-driverless-trucking-s"
+   "last_myt": "2026-12-15T06:21:47+08:00",
+   "secs": 23.9,
+   "action": "Wrote 1 poster + caption (numbers · One concrete action: Google launched a Gemini agent that handles emails and errands. · The single standalone fact is Google'",
+   "story_id": "20261215-0621-google-launches-gemini-ai-assistant-to-h"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-15T06:16:36+08:00",
+   "last_myt": "2026-12-15T06:21:47+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261215-0615-kodiak-ai-launches-driverless-trucking-s"
+   "story_id": "20261215-0621-google-launches-gemini-ai-assistant-to-h"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-15T06:17:42+08:00",
-   "secs": 3.1,
-   "action": "no real photo found for the poster",
-   "story_id": "20261215-0615-kodiak-ai-launches-driverless-trucking-s"
+   "status": "ok",
+   "last_myt": "2026-12-15T06:22:27+08:00",
+   "secs": 30.6,
+   "action": "Rendered 1 slides",
+   "story_id": "20261215-0621-google-launches-gemini-ai-assistant-to-h"
   },
   "reviewer": {
-   "status": "error",
-   "last_myt": "2026-12-15T06:17:42+08:00",
-   "secs": 0.1,
-   "action": "Review failed: no slides to review",
-   "story_id": "20261215-0615-kodiak-ai-launches-driverless-trucking-s"
+   "status": "ok",
+   "last_myt": "2026-12-15T06:22:31+08:00",
+   "secs": 3.9,
+   "action": "Looks good",
+   "story_id": "20261215-0621-google-launches-gemini-ai-assistant-to-h"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-15T01:37:58+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 31.8,
-   "story_id": "20261215-0136-google-takes-on-meta-s-muse-with-gemini"
-  },
-  {
-   "at": "2026-12-15T01:38:02+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 4.0,
-   "story_id": "20261215-0136-google-takes-on-meta-s-muse-with-gemini"
-  },
-  {
-   "at": "2026-12-15T01:38:09+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; IG auto-post off",
-   "secs": null,
-   "story_id": "20261215-0136-google-takes-on-meta-s-muse-with-gemini"
-  },
-  {
-   "at": "2026-12-15T01:41:14+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 17.3,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-15T02:26:09+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Disney, TikTok to bring short-form creator videos to Disney+ streaming service (3 outlet(s), AI: deal 4/5)",
-   "secs": 27.1,
-   "story_id": "20261215-0225-disney-tiktok-to-bring-short-form-creato"
-  },
   {
    "at": "2026-12-15T02:26:26+08:00",
    "agent": "writer",
@@ -525,6 +485,46 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261215-0615-kodiak-ai-launches-driverless-trucking-s"
+  },
+  {
+   "at": "2026-12-15T06:21:18+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Google launches Gemini AI assistant to handle emails and errands (2 outlet(s), AI: launch 5/5)",
+   "secs": 15.7,
+   "story_id": "20261215-0621-google-launches-gemini-ai-assistant-to-h"
+  },
+  {
+   "at": "2026-12-15T06:21:47+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · One concrete action: Google launched a Gemini agent that handles emails and errands. · The single standalone fact is Google'",
+   "secs": 23.9,
+   "story_id": "20261215-0621-google-launches-gemini-ai-assistant-to-h"
+  },
+  {
+   "at": "2026-12-15T06:21:47+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261215-0621-google-launches-gemini-ai-assistant-to-h"
+  },
+  {
+   "at": "2026-12-15T06:22:27+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 30.6,
+   "story_id": "20261215-0621-google-launches-gemini-ai-assistant-to-h"
+  },
+  {
+   "at": "2026-12-15T06:22:31+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.9,
+   "story_id": "20261215-0621-google-launches-gemini-ai-assistant-to-h"
   }
  ]
 }

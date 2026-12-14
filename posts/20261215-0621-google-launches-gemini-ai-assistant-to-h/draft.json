@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One concrete action: Google launched a Gemini agent that handles emails and errands.",
+ "slide_plan_reason": "The single standalone fact is Google's launch of the Gemini agent.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Google 推出\nGemini Agent\n处理邮件杂务",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Gemini app Google smartphone",
+   "bg_query": "Google headquarters Googleplex",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月14日 —— Google 周一推出 Gemini agent，可标记紧急邮件、管理日程，并在后台处理杂务。",
+  "这个 agent 位于 Gemini app 新增的 “Agent” 标签页，美国、加拿大、澳大利亚和韩国的合资格用户可免费使用，更多国家将在明年初跟进。",
+  "Agent 可草拟 Gmail 回复、比较价格和追踪优惠。美国用户还能通过 Google Pay 完成购买，部分市场的 agent 可代用户致电商家。Google 表示，发送信息或购买等操作必须经用户批准。",
+  "另外，Google 为 Android 和 iOS 上的 Gemini Live 加入 agentic 功能，支持 70 多种语言。",
+  "早前，Google Cloud 在 10月推出另一款面向工作场所的 Gemini agent，可在 Gmail、Docs 和 Sheets 等 Workspace app 内运作。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Google"
+ ],
+ "facts": [
+  {
+   "claim": "Google launched a Gemini agent on Dec 14 that flags urgent emails, manages schedules and carries out errands",
+   "verbatim": "Google on Monday launched a Gemini agent that flags urgent emails, manage schedules and carry out errands in the background",
+   "url": "https://www.channelnewsasia.com/business/google-launches-gemini-ai-assistant-handle-emails-and-errands-6715816"
+  },
+  {
+   "claim": "Availability and free access",
+   "verbatim": "available in a new \"Agent\" tab in the Gemini app, is free for eligible users in the US, Canada, Australia and South Korea, with more countries to follow early next year",
+   "url": "https://www.channelnewsasia.com/business/google-launches-gemini-ai-assistant-handle-emails-and-errands-6715816"
+  },
+  {
+   "claim": "Agent capabilities",
+   "verbatim": "The agent can draft Gmail replies, compare prices and track deals. US users can also complete purchases via Google Pay, and in select markets it can call businesses on a user's behalf.",
+   "url": "https://www.channelnewsasia.com/business/google-launches-gemini-ai-assistant-handle-emails-and-errands-6715816"
+  },
+  {
+   "claim": "User approval required",
+   "verbatim": "Google said users must approve actions like sending messages or purchases.",
+   "url": "https://www.channelnewsasia.com/business/google-launches-gemini-ai-assistant-handle-emails-and-errands-6715816"
+  },
+  {
+   "claim": "Gemini Live agentic features",
+   "verbatim": "Google is adding agentic features to Gemini Live on Android and iOS in more than 70 languages.",
+   "url": "https://www.channelnewsasia.com/business/google-launches-gemini-ai-assistant-handle-emails-and-errands-6715816"
+  },
+  {
+   "claim": "October Google Cloud agent",
+   "verbatim": "In October, Google Cloud introduced a separate Gemini agent aimed at workplace use, which operates inside Workspace apps such as Gmail, Docs and Sheets.",
+   "url": "https://www.channelnewsasia.com/business/google-launches-gemini-ai-assistant-handle-emails-and-errands-6715816"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "key": "assistant-emails-errands-handle-launches",
+ "score": 15,
+ "outlets": 2,
+ "tech": 8,
+ "my": false,
+ "age_h": 4.1,
+ "headline": "Google launches Gemini AI assistant to handle emails and errands",
+ "first_seen": "2026-12-14T18:13:02+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Google launches Gemini AI assistant to handle emails and errands",
+   "url": "https://www.channelnewsasia.com/business/google-launches-gemini-ai-assistant-handle-emails-and-errands-6715816",
+   "date": "2026-12-14T18:13:02+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--GKgpdZiX--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-14T181112Z_1_LYNXNPEMBD1RL_RTROPTP_3_MICROSOFT-AI.JPG?itok=eo8RhisX",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Google launches Gemini AI assistant to handle emails and errands",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWlZaVFNyTkJWNU9ZNWpBemo1UFVyY0tmWnY2OWtaQTZJckl0aTQ0UUo3VXF3MXRtekVUQ2FQNGVjLXI2WW9ZcDZQTVVQeWNTSE9iZ1ZQaklFRXRZb1p2ZDFGeGE2OEZPUENvSWpmZjVVUk5wWV81X2RwaU1YQWdrN0RfZ2ZZd2pFUmFremM1ZkJvQU1rZW1RWDNYdUd5Ml9uaFVTSQ?oc=5",
+   "date": "2026-12-14T18:13:09+00:00",
+   "summary": "Google launches Gemini AI assistant to handle emails and errands Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 5,
+  "reason": "Google launches Gemini assistant handling emails and errands; major AI product launch.",
+  "outlets": 2
+ }
+}

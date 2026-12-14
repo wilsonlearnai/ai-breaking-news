@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "15 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Google 推出\nGemini Agent\n处理邮件杂务",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "object",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261215-0621-google-launches-gemini-ai-assistant-to-h/web_ff8c9974.jpg",
+   "credit": "图片：Android - Gadget Hacks",
+   "_src": "https://android.gadgethacks.com/news/gemini-app-redesign-how-google-builds-ui-on-the-fly/",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}
