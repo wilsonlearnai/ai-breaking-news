@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-15T07:30+08:00",
+ "generated_myt": "2026-12-15T07:35+08:00",
  "top": [
   {
    "key": "challenge-foreign-homegrown-rivals-service",
@@ -16,23 +16,23 @@
    "outlets": 5
   },
   {
-   "key": "australian-control-cyberattacks-minister-urges",
-   "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
-   "score": 29,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "agent-gemini-google-meta-takes",
+   "key": "agent-gemini-google-muse-takes",
    "headline": "Google Takes on Meta’s Muse With Gemini Agent",
    "score": 28,
    "bar": 12,
    "outlets": 5
   },
   {
-   "key": "disruptions-resolved-service-thousands-whatsapp",
-   "headline": "WhatsApp and other Meta service disruptions resolved after outage affects thousands of S’pore users",
+   "key": "affects-disruption-microsoft-outage-services",
+   "headline": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
    "score": 27,
+   "bar": 12,
+   "outlets": 3
+  },
+  {
+   "key": "burnham-certain-cyberattack-energy-russia",
+   "headline": "UK 'almost certain' Russia behind energy cyberattack, Burnham says",
+   "score": 25,
    "bar": 12,
    "outlets": 3
   }
