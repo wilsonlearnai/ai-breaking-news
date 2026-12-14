@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-14T23:53:17+08:00",
+ "generated_myt": "2026-12-14T23:53:27+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49326875140",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261214-2351-asml-a-company-crucial-to-nvidia-s-ai-ch"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-14T23:47:45+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-14T23:53:27+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261214-2345-nvidia-invests-2-19-bln-rupees-in-india"
+   "action": "Telegram sent; IG auto-post off",
+   "story_id": "20261214-2351-asml-a-company-crucial-to-nvidia-s-ai-ch"
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T18:17:56+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261214-1815-wall-street-bullish-on-anthropic-as-anal"
-  },
   {
    "at": "2026-12-14T18:21:04+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Fixed after 1 rewrite",
    "secs": 5.1,
+   "story_id": "20261214-2351-asml-a-company-crucial-to-nvidia-s-ai-ch"
+  },
+  {
+   "at": "2026-12-14T23:53:27+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; IG auto-post off",
+   "secs": null,
    "story_id": "20261214-2351-asml-a-company-crucial-to-nvidia-s-ai-ch"
   }
  ]
