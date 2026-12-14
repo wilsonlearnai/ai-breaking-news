@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-14T12:13:10+08:00",
+ "generated_myt": "2026-12-14T12:13:15+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49210369116",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-14T12:03:01+08:00",
+   "last_myt": "2026-12-14T12:13:15+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261214-1201-microsoft-flags-outage-in-azure-services"
+   "story_id": "20261214-1210-microsoft-azure-hit-by-global-outage-aff"
   }
  },
  "history": [
-  {
-   "at": "2026-12-13T23:11:30+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 1.1,
-   "story_id": "20261213-2301-researchers-derailed-ai-cyberattacks-wit"
-  },
   {
    "at": "2026-12-13T23:11:30+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "error",
    "action": "Review failed: no slides to review",
    "secs": 0.0,
+   "story_id": "20261214-1210-microsoft-azure-hit-by-global-outage-aff"
+  },
+  {
+   "at": "2026-12-14T12:13:15+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261214-1210-microsoft-azure-hit-by-global-outage-aff"
   }
  ]
