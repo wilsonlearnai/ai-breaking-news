@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-14T12:36:54+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49213338376",
+ "generated_myt": "2026-12-14T12:41:14+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49213926381",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-14T12:35:57+08:00",
-   "secs": 19.8,
-   "action": "Picked: Australia's Wesfarmers flags further customer data breach at Bunnings (2 outlet(s), AI: security 3/5)",
-   "story_id": "20261214-1235-australia-s-wesfarmers-flags-further-cus"
+   "last_myt": "2026-12-14T12:41:14+08:00",
+   "secs": 24.2,
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T03:40:55+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 14.5,
-   "story_id": null
-  },
   {
    "at": "2026-12-14T05:51:13+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; IG auto-post off",
    "secs": null,
    "story_id": "20261214-1235-australia-s-wesfarmers-flags-further-cus"
+  },
+  {
+   "at": "2026-12-14T12:41:14+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "secs": 24.2,
+   "story_id": null
   }
  ]
 }
