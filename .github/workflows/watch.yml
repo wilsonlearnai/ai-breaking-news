@@ -86,13 +86,16 @@ jobs:
       - name: ✅ Checker (fact check)
         if: steps.writer.outputs.ok == 'true'
         run: python breaking/run.py checker
-      - name: Chinese fonts (only when a poster is drawn, and only if missing)
+      - name: Chinese fonts (only when a poster is drawn; self-check, retried)
         if: steps.writer.outputs.ok == 'true'
         run: |
-          if ! fc-list | grep -qi "Noto Serif CJK SC"; then
-            sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk fonts-noto-cjk-extra && fc-cache -f
-          fi
-          fc-list | grep -ci "Noto Serif CJK SC" || echo "WARNING: no Noto Serif CJK SC"
+          # the runner image can ship a partial Noto CJK (no Serif Black / extra weights): check the packages, not just one family name
+          for i in 1 2 3; do
+            if dpkg -s fonts-noto-cjk >/dev/null 2>&1 && dpkg -s fonts-noto-cjk-extra >/dev/null 2>&1; then break; fi
+            sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk fonts-noto-cjk-extra && fc-cache -f && break
+            sleep 8
+          done
+          dpkg -s fonts-noto-cjk-extra >/dev/null 2>&1 && echo "CJK fonts OK" || { echo "::warning::CJK fonts missing, posters may render tofu"; }
       - name: 🎨 Designer (render slides)
         if: steps.writer.outputs.ok == 'true'
         env:
