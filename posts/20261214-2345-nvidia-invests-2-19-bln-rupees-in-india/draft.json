@@ -1,0 +1,49 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The standout fact is Nvidia's 14.04% stake in LTN Compute for 2.19 billion rupees.",
+ "slide_plan_reason": "One poster: Nvidia buys a 14.04% stake in L&T unit LTN Compute, shown with one clean place photo.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Nvidia 投资\nL&T 子公司\n持股 14.04%",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Larsen & Toubro headquarters Mumbai",
+   "bg_query": "Nvidia headquarters Santa Clara",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月14日 —— 美国芯片商 Nvidia 投资 21.9亿卢比（US$24.1M），取得 Larsen and Toubro 子公司 LTN Compute 14.04% 股权。",
+  "据工程集团 Larsen and Toubro 周一表示，这笔投资由 Nvidia Corp 完成。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "Nvidia invested 2.19 billion rupees ($24.1 million) for 14.04 per cent stake in LTN Compute, L&T subsidiary, said Monday",
+   "verbatim": "US chipmaker Nvidia Corp has invested 2.19 billion rupees ($24.1 million) for a 14.04 per cent stake in LTN Compute, a subsidiary of Larsen and Toubro, the engineering conglomerate said on Monday.",
+   "url": "https://www.channelnewsasia.com/business/nvidia-invests-219-billion-rupees-in-indias-lt-unit-ltn-compute-6715476"
+  }
+ ]
+}

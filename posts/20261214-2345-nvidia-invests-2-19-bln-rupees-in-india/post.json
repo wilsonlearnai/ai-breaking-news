@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "14 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Nvidia 投资\nL&T 子公司\n持股 14.04%",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-2345-nvidia-invests-2-19-bln-rupees-in-india/web_8fbf4d9e.jpg",
+   "credit": "图片：Office Snapshots",
+   "_src": "https://officesnapshots.com/2018/10/15/nvidia-headquarters-santa-clara/",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-2345-nvidia-invests-2-19-bln-rupees-in-india/web_785829a7.jpg",
+   "bg_credit": "背景：Justdial",
+   "_bg_src": "https://www.justdial.com/Mumbai/Larsen-Toubro-Ltd-LT-Gate-5-Powai-Budhia-Jadhav-Wadi-Andheri-East/022PXX22-XX22-200328201003-D8H9_BZDET",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-2345-nvidia-invests-2-19-bln-rupees-in-india/cut_main.png"
+  }
+ ]
+}

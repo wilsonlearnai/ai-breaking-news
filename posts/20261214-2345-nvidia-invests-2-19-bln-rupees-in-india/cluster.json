@@ -1,0 +1,43 @@
+{
+ "key": "compute-india-invests-nvidia-rupees",
+ "score": 19.2,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.8,
+ "headline": "Nvidia invests 2.19 bln rupees in India's L&T unit LTN Compute",
+ "first_seen": "2026-12-14T14:59:24+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Nvidia invests 2.19 billion rupees in India's L&T unit LTN Compute",
+   "url": "https://www.channelnewsasia.com/business/nvidia-invests-219-billion-rupees-in-indias-lt-unit-ltn-compute-6715476",
+   "date": "2026-12-14T14:59:24+00:00",
+   "summary": "",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.92
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Nvidia invests 2.19 bln rupees in India's L&T unit LTN Compute",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaFlta2JKSm1wRDFGOU8yTE9SMTZpVE5EZzI4Q0FjSjNiWTBiTzJ2MUt0X3hLajRMd1Vua1JScG56M1Nxc0xvQlUwNFk4YWoxVkxBM0NDbG5ZdWRncFZFbGljNUpxQkdTTjJjR2RjMXNINjF4alJ0NWp0UHVFbW5GS3BIOVBCaGw2UWQ3aXdWcEU3Vmw5clVhcE9TZ3RTQXMxVWlkWXBwYw?oc=5",
+   "date": "2026-12-14T14:59:40+00:00",
+   "summary": "Nvidia invests 2.19 bln rupees in India's L&T unit LTN Compute Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.92
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "funding",
+  "audience_fit": 3,
+  "reason": "Nvidia invests in L&T's compute unit; new AI infrastructure investment in India.",
+  "outlets": 2
+ }
+}

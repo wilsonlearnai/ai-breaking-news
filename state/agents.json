@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-14T23:05:58+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49317023985",
+ "generated_myt": "2026-12-14T23:47:41+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49325797110",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-14T23:05:58+08:00",
-   "secs": 17.2,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-14T23:46:10+08:00",
+   "secs": 23.3,
+   "action": "Picked: Nvidia invests 2.19 bln rupees in India's L&T unit LTN Compute (2 outlet(s), AI: funding 3/5)",
+   "story_id": "20261214-2345-nvidia-invests-2-19-bln-rupees-in-india"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-14T23:01:43+08:00",
-   "secs": 10.9,
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is the US Supreme Court declining to hear Apple's Apple Watch import ban · One poster states the ",
-   "story_id": "20261214-2300-us-supreme-court-turns-down-apple-watch"
+   "last_myt": "2026-12-14T23:47:38+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261214-2345-nvidia-invests-2-19-bln-rupees-in-india"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-14T23:01:43+08:00",
+   "last_myt": "2026-12-14T23:46:22+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261214-2300-us-supreme-court-turns-down-apple-watch"
+   "story_id": "20261214-2345-nvidia-invests-2-19-bln-rupees-in-india"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-14T23:02:20+08:00",
-   "secs": 25.1,
-   "action": "Rendered 1 slides",
-   "story_id": "20261214-2300-us-supreme-court-turns-down-apple-watch"
+   "status": "held",
+   "last_myt": "2026-12-14T23:47:41+08:00",
+   "secs": 2.4,
+   "action": "no real photo found for the poster",
+   "story_id": "20261214-2345-nvidia-invests-2-19-bln-rupees-in-india"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-14T23:02:23+08:00",
-   "secs": 3.1,
-   "action": "Looks good",
-   "story_id": "20261214-2300-us-supreme-court-turns-down-apple-watch"
+   "status": "error",
+   "last_myt": "2026-12-14T23:47:41+08:00",
+   "secs": 0.1,
+   "action": "Review failed: no slides to review",
+   "story_id": "20261214-2345-nvidia-invests-2-19-bln-rupees-in-india"
   },
   "publisher": {
    "status": "ok",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T17:37:29+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
-  },
-  {
-   "at": "2026-12-14T17:37:29+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
-  },
-  {
-   "at": "2026-12-14T17:37:32+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 3.4,
-   "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
-  },
-  {
-   "at": "2026-12-14T17:37:32+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.0,
-   "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
-  },
-  {
-   "at": "2026-12-14T17:37:37+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
-  },
-  {
-   "at": "2026-12-14T17:40:56+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 15.4,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-14T18:01:15+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 15.5,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-14T18:11:11+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 19.6,
-   "story_id": null
-  },
   {
    "at": "2026-12-14T18:16:05+08:00",
    "agent": "scout",
@@ -525,6 +461,70 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 17.2,
    "story_id": null
+  },
+  {
+   "at": "2026-12-14T23:46:10+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Nvidia invests 2.19 bln rupees in India's L&T unit LTN Compute (2 outlet(s), AI: funding 3/5)",
+   "secs": 23.3,
+   "story_id": "20261214-2345-nvidia-invests-2-19-bln-rupees-in-india"
+  },
+  {
+   "at": "2026-12-14T23:46:22+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standout fact is Nvidia's 14.04% stake in LTN Compute for 2.19 billion rupees. · One poster: Nvidia buys a 14.04%",
+   "secs": 6.1,
+   "story_id": "20261214-2345-nvidia-invests-2-19-bln-rupees-in-india"
+  },
+  {
+   "at": "2026-12-14T23:46:22+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261214-2345-nvidia-invests-2-19-bln-rupees-in-india"
+  },
+  {
+   "at": "2026-12-14T23:47:28+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 31.3,
+   "story_id": "20261214-2345-nvidia-invests-2-19-bln-rupees-in-india"
+  },
+  {
+   "at": "2026-12-14T23:47:32+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The main picture is a Nvidia-building cutout (a winged roof) pasted over the L&T building photo. It l",
+   "secs": 4.5,
+   "story_id": "20261214-2345-nvidia-invests-2-19-bln-rupees-in-india"
+  },
+  {
+   "at": "2026-12-14T23:47:38+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261214-2345-nvidia-invests-2-19-bln-rupees-in-india"
+  },
+  {
+   "at": "2026-12-14T23:47:41+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 2.4,
+   "story_id": "20261214-2345-nvidia-invests-2-19-bln-rupees-in-india"
+  },
+  {
+   "at": "2026-12-14T23:47:41+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.1,
+   "story_id": "20261214-2345-nvidia-invests-2-19-bln-rupees-in-india"
   }
  ]
 }

@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and has a clear hook. The picture is a messy composite of a cutout over a dim, cropped L&T sign, and it needs replacing with one clean photo.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The main picture is a Nvidia-building cutout (a winged roof) pasted over the L&T building photo. It looks like a strange floating shape with a dark, muddy background. The L&T signage behind it is partly covered and the logo is cropped. The composite looks ghosted and messy and doesn't clearly show either company.",
+   "fix": "Use one clean, clear photo, such as the L&T headquarters or an Nvidia/L&T-related image. Don't overlay a cutout on a second photo, and make sure no logo is cropped."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

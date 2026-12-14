@@ -453,5 +453,19 @@
   "audience_fit": 4,
   "reason": "Proposed US export curbs hit ASML China sales; Dutch PM to raise at G20.",
   "outlets": 1
+ },
+ "compute-india-invests-nvidia-rupees": {
+  "breaking": true,
+  "type": "funding",
+  "audience_fit": 3,
+  "reason": "Nvidia invests in L&T's compute unit; new AI infrastructure investment in India.",
+  "outlets": 2
+ },
+ "chipotle-powered-predicts-restaurants-tool": {
+  "breaking": false,
+  "type": "launch",
+  "audience_fit": 2,
+  "reason": "Chipotle internal AI forecasting tool; minor business product update, limited audience interest.",
+  "outlets": 2
  }
 }
