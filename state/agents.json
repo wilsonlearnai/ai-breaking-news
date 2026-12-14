@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-14T23:02:23+08:00",
+ "generated_myt": "2026-12-14T23:02:29+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49316007692",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261214-2300-us-supreme-court-turns-down-apple-watch"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-14T22:57:32+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-14T23:02:29+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
+   "action": "Telegram sent; IG auto-post off",
+   "story_id": "20261214-2300-us-supreme-court-turns-down-apple-watch"
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T17:37:15+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 30.0,
-   "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
-  },
   {
    "at": "2026-12-14T17:37:21+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 3.1,
+   "story_id": "20261214-2300-us-supreme-court-turns-down-apple-watch"
+  },
+  {
+   "at": "2026-12-14T23:02:29+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; IG auto-post off",
+   "secs": null,
    "story_id": "20261214-2300-us-supreme-court-turns-down-apple-watch"
   }
  ]
