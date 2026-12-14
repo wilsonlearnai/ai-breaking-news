@@ -467,5 +467,12 @@
   "audience_fit": 2,
   "reason": "Chipotle internal AI forecasting tool; minor business product update, limited audience interest.",
   "outlets": 2
+ },
+ "blair-build-centres-must-support": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Opinion remarks by ex-PM Blair urging UK data centres; no concrete new event.",
+  "outlets": 1
  }
 }
