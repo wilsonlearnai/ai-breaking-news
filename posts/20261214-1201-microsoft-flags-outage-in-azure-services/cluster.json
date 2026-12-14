@@ -1,0 +1,43 @@
+{
+ "key": "azure-flags-microsoft-outage-services",
+ "score": 16,
+ "outlets": 2,
+ "tech": 6,
+ "my": true,
+ "age_h": 5.6,
+ "headline": "Microsoft flags outage in Azure services",
+ "first_seen": "2026-12-13T22:24:35+00:00",
+ "sources": [
+  {
+   "outlet": "Outage news",
+   "title": "Microsoft flags outage in Azure services",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcW5fMUtaWFB5RmFfUGxWc29ydEE3dmVyNk1ZYjNOc1J6MWtVejFrSlRhUUs3LWZ4TlVIcVEyZHRjelkxTjBWRXFOSTgxWHJfZlFJTTZRcUpMRzVQUV9vSG1ZUUVCXzJMUkV3MVJKbjBobndYZDNORUN0cGdJNVVjS0YtVEtuai1NSHdIRHdNUlNxS0lJbHJ5T0xMU0dIQQ?oc=5",
+   "date": "2026-12-14T00:29:49+00:00",
+   "summary": "Microsoft flags outage in Azure services Investing.com",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.72
+  },
+  {
+   "outlet": "SoyaCincau",
+   "title": "Microsoft Azure hit by global outage affecting over 60 regions including Malaysia",
+   "url": "https://soyacincau.com/2026/12/14/microsoft-azure-global-outage-affect-storage-infrastructure-xrs/",
+   "date": "2026-12-14T03:59:30+00:00",
+   "summary": "Microsoft Azure is currently experiencing a global outage affecting its cloud infrastructure across more than 60 regions including Malaysia. The disruption which started in the early hours of this morning has also affected airline operations, resulting in flight cancellations. According to Microsoft’s Service Health Status page, Microsoft Azure is currently experiencing service degradation while its consumer […]",
+   "image_url": "https://soyacincau.com/wp-content/uploads/2026/12/261214-microsoft-azure-outage-scaled.jpg",
+   "readable": true,
+   "rel": 0.46
+  }
+ ],
+ "lane": "multi",
+ "bar": 8,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "Global Azure outage across 60+ regions including Malaysia, happened hours ago, widely impactful.",
+  "outlets": 2
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "MY",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "64 regions flagged, including Malaysia West, is the single striking number.",
+ "slide_plan_reason": "One fact: Azure outage hit 64 regions including Malaysia.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Azure 全球故障\n64 个 region 亮警告\n马来西亚受影响",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "SoyaCincau",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Microsoft Azure data centre",
+   "bg_query": "Microsoft Azure portal status page",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "14 DEC —— Microsoft Azure 出现全球故障，Azure Status 页面显示 64 个 region 被标示警告，包括 Malaysia West。",
+  "Microsoft 表示，约在马来西亚时间今天凌晨 1:30 发现影响多个 region 部分 Azure Storage 基础设施的问题，部分客户无法访问 storage 资源。",
+  "Microsoft 指问题涉及管理 Azure Storage 服务器的软件组件 Host Agent (RDAgent)。初步分析未发现 cybersecurity incident 的迹象。",
+  "在马来西亚时间上午 10:40 的最新更新中，Microsoft 称已识别并停止触发问题的活动，并在受影响的 storage 基础设施推出自动恢复程序。",
+  "印度廉价航空 IndiGo 发布 travel advisory，因这次 Microsoft 全球故障调整航班时间表。Microsoft 表示问题尚未完全解决，部分资源仍需进一步调查和人工介入。",
+  "来源：SoyaCincau"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Azure"
+ ],
+ "facts": [
+  {
+   "claim": "64 regions flagged with warnings",
+   "verbatim": "a quick check on the Azure Status page reveals that 64 regions have been flagged with warnings across the Americas, Europe, Asia Pacific, Middle East and Africa.",
+   "url": "https://soyacincau.com/2026/12/14/microsoft-azure-global-outage-affect-storage-infrastructure-xrs/"
+  },
+  {
+   "claim": "Malaysia West affected",
+   "verbatim": "Malaysia West is also among the affected regions with multiple services flagged with warnings",
+   "url": "https://soyacincau.com/2026/12/14/microsoft-azure-global-outage-affect-storage-infrastructure-xrs/"
+  },
+  {
+   "claim": "Issue identified 1:30am Malaysian time",
+   "verbatim": "it identified an issue affecting a portion of its Azure Storage infrastructure across multiple regions at approximately 1:30am Malaysian time today, 14th December 2026",
+   "url": "https://soyacincau.com/2026/12/14/microsoft-azure-global-outage-affect-storage-infrastructure-xrs/"
+  },
+  {
+   "claim": "Host Agent issue",
+   "verbatim": "Microsoft has identified an issue with a software component called Host Agent (RDAgent) which manages the underlying servers powering Azure Storage.",
+   "url": "https://soyacincau.com/2026/12/14/microsoft-azure-global-outage-affect-storage-infrastructure-xrs/"
+  },
+  {
+   "claim": "No evidence of cybersecurity incident",
+   "verbatim": "its initial analysis found no evidence of a cybersecurity incident.",
+   "url": "https://soyacincau.com/2026/12/14/microsoft-azure-global-outage-affect-storage-infrastructure-xrs/"
+  },
+  {
+   "claim": "Latest update and recovery",
+   "verbatim": "In its latest update at 10:40am Malaysian time , Microsoft said it has identified and stopped the activity which triggered the issue.",
+   "url": "https://soyacincau.com/2026/12/14/microsoft-azure-global-outage-affect-storage-infrastructure-xrs/"
+  },
+  {
+   "claim": "Automated recovery",
+   "verbatim": "It has also rolled out an automated recovery procedure across the affected storage infrastructure.",
+   "url": "https://soyacincau.com/2026/12/14/microsoft-azure-global-outage-affect-storage-infrastructure-xrs/"
+  },
+  {
+   "claim": "Not fully resolved",
+   "verbatim": "the issue has yet to be fully resolved as some resources still require further investigation and manual intervention.",
+   "url": "https://soyacincau.com/2026/12/14/microsoft-azure-global-outage-affect-storage-infrastructure-xrs/"
+  },
+  {
+   "claim": "IndiGo advisory",
+   "verbatim": "Indian low-cost carrier IndiGo has issued a travel advisory announcing adjustments to its flight schedule due to technical issues arising from the global Microsoft service outage.",
+   "url": "https://soyacincau.com/2026/12/14/microsoft-azure-global-outage-affect-storage-infrastructure-xrs/"
+  },
+  {
+   "claim": "Customers unable to access storage",
+   "verbatim": "some customers were unable to access their storage resources",
+   "url": "https://soyacincau.com/2026/12/14/microsoft-azure-global-outage-affect-storage-infrastructure-xrs/"
+  }
+ ]
+}

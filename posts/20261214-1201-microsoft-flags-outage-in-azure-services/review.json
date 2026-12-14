@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and has a clear hook. There is no raw English and no wrong face. The one problem is the background, which is a faded portal screenshot with small text showing through behind the data centre cutout.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The background is a faded screenshot of a portal page with small unreadable English text (\"Welcome back, Cosmin\"). The data centre cutout sits on top of it, so it looks like a ghosted double image. It looks messy and the screenshot has no clear link to the outage.",
+   "fix": "Replace the background with a clean photo or a plain dark gradient, with no screenshot text. Keep the Azure data centre image as the single picture."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
