@@ -425,5 +425,12 @@
   "audience_fit": 2,
   "reason": "Vague market commentary; no concrete new event or detail given.}",
   "outlets": 1
+ },
+ "attacks-deliver-giants-leaders-solution": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Leaders urging AI firms on cyber threats at G20; no concrete new event, mostly pressure and reassurance.",
+  "outlets": 1
  }
 }
