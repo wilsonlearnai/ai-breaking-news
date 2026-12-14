@@ -278,5 +278,12 @@
   "audience_fit": 4,
   "reason": "Ongoing ChatGPT and Codex outage with elevated errors affecting many users now.",
   "outlets": 1
+ },
+ "banks-bounce-central-nvidia-stocks": {
+  "breaking": false,
+  "type": "market",
+  "audience_fit": 2,
+  "reason": "General market wrap on Asia stocks; Nvidia only a watch item, no concrete new event.",
+  "outlets": 2
  }
 }
