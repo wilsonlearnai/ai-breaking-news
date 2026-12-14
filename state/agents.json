@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-14T17:37:32+08:00",
+ "generated_myt": "2026-12-14T17:37:37+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49255745603",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-14T17:17:05+08:00",
+   "status": "held",
+   "last_myt": "2026-12-14T17:37:37+08:00",
    "secs": null,
-   "action": "Telegram sent; IG auto-post off",
-   "story_id": "20261214-1715-aws-working-to-add-100mw-of-new-data-cen"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T12:22:55+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261214-1220-microsoft-azure-faces-outage-across-mult"
-  },
   {
    "at": "2026-12-14T12:25:49+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "error",
    "action": "Review failed: no slides to review",
    "secs": 0.0,
+   "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
+  },
+  {
+   "at": "2026-12-14T17:37:37+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
   }
  ]
