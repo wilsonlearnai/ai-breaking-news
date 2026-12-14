@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-15T01:38:02+08:00",
+ "generated_myt": "2026-12-15T01:38:09+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49349544552",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "ok",
-   "last_myt": "2026-12-14T23:53:27+08:00",
+   "last_myt": "2026-12-15T01:38:09+08:00",
    "secs": null,
    "action": "Telegram sent; IG auto-post off",
-   "story_id": "20261214-2351-asml-a-company-crucial-to-nvidia-s-ai-ch"
+   "story_id": "20261215-0136-google-takes-on-meta-s-muse-with-gemini"
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T18:55:58+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 16.1,
-   "story_id": null
-  },
   {
    "at": "2026-12-14T19:36:10+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 4.0,
+   "story_id": "20261215-0136-google-takes-on-meta-s-muse-with-gemini"
+  },
+  {
+   "at": "2026-12-15T01:38:09+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; IG auto-post off",
+   "secs": null,
    "story_id": "20261215-0136-google-takes-on-meta-s-muse-with-gemini"
   }
  ]
