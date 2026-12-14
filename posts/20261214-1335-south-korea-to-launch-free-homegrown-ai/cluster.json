@@ -1,0 +1,43 @@
+{
+ "key": "challenge-foreign-homegrown-launch-service",
+ "score": 16.6,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.4,
+ "headline": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
+ "first_seen": "2026-12-14T05:10:35+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
+   "url": "https://www.channelnewsasia.com/business/south-korea-launch-free-homegrown-ai-service-in-challenge-foreign-rivals-6714296",
+   "date": "2026-12-14T05:10:35+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--xplzYi7u--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-14T052731Z_1_LYNXNPEMBD0C2_RTROPTP_3_ASIA-AI.JPG?itok=xXrjghGM",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM3RYVl9KbWVWc095ODNZdnNLYUNsSEFNb0Z2Y0FxQnNCektzSjNWUldpUVJzdnRqUURLOW9wZE9KMDh0N09mNkpPYU5yWU83NERYcHk4VEhaU19FRmRiaFZSSUxxTEdGWDYwR3dCNTZTY0ZVM3B2dG9mN1F6WEVSSDI3MzVPZjJ1NGtrQktYZjFSaHYweVp5SWpiOEptR2ZjWGlHcnVsWTFYbi1mQ1Y1Z0NqNFZhUlBQWTR6aG5YenVqOFItZUxN?oc=5",
+   "date": "2026-12-14T05:10:51+00:00",
+   "summary": "South Korea to launch free homegrown AI service in challenge to foreign rivals Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 3,
+  "reason": "South Korea government to launch free national AI service, challenging foreign AI rivals; fresh Reuters report.",
+  "outlets": 2
+ }
+}

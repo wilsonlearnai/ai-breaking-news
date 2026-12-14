@@ -348,5 +348,12 @@
   "audience_fit": 5,
   "reason": "Microsoft services outage forced IndiGo flight cancellations; wide impact, hours old, Malaysian coverage.",
   "outlets": 5
+ },
+ "challenge-foreign-homegrown-launch-service": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 3,
+  "reason": "South Korea government to launch free national AI service, challenging foreign AI rivals; fresh Reuters report.",
+  "outlets": 2
  }
 }

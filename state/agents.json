@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-14T13:31:09+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49219908053",
+ "generated_myt": "2026-12-14T13:37:42+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49220522040",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-14T13:31:09+08:00",
-   "secs": 15.4,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-14T13:36:22+08:00",
+   "secs": 30.6,
+   "action": "Picked: South Korea to launch free homegrown AI service in challenge to foreign rivals (2 outlet(s), AI: launch 3/5)",
+   "story_id": "20261214-1335-south-korea-to-launch-free-homegrown-ai"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-14T13:27:25+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261214-1325-indigo-cancels-flights-amid-microsoft-se"
+   "last_myt": "2026-12-14T13:36:44+08:00",
+   "secs": 16.7,
+   "action": "Wrote 1 poster + caption (numbers · The single fact is South Korea's government launching a free homegrown AI service, \"AI for All\". · One poster states who lau",
+   "story_id": "20261214-1335-south-korea-to-launch-free-homegrown-ai"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-14T13:27:25+08:00",
+   "last_myt": "2026-12-14T13:36:44+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261214-1325-indigo-cancels-flights-amid-microsoft-se"
+   "story_id": "20261214-1335-south-korea-to-launch-free-homegrown-ai"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-14T13:27:26+08:00",
-   "secs": 0.7,
-   "action": "no real photo found for the poster",
-   "story_id": "20261214-1325-indigo-cancels-flights-amid-microsoft-se"
+   "status": "ok",
+   "last_myt": "2026-12-14T13:37:38+08:00",
+   "secs": 42.6,
+   "action": "Rendered 1 slides",
+   "story_id": "20261214-1335-south-korea-to-launch-free-homegrown-ai"
   },
   "reviewer": {
-   "status": "error",
-   "last_myt": "2026-12-14T13:27:26+08:00",
-   "secs": 0.0,
-   "action": "Review failed: no slides to review",
-   "story_id": "20261214-1325-indigo-cancels-flights-amid-microsoft-se"
+   "status": "ok",
+   "last_myt": "2026-12-14T13:37:42+08:00",
+   "secs": 4.1,
+   "action": "Looks good",
+   "story_id": "20261214-1335-south-korea-to-launch-free-homegrown-ai"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T09:57:32+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261214-0955-australia-s-woolworths-says-took-152-mil"
-  },
-  {
-   "at": "2026-12-14T10:01:18+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 19.3,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-14T12:01:34+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Microsoft flags outage in Azure services (2 outlet(s), AI: security 5/5)",
-   "secs": 26.4,
-   "story_id": "20261214-1201-microsoft-flags-outage-in-azure-services"
-  },
-  {
-   "at": "2026-12-14T12:01:51+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · 64 regions flagged, including Malaysia West, is the single striking number. · One fact: Azure outage hit 64 regions includin",
-   "secs": 12.2,
-   "story_id": "20261214-1201-microsoft-flags-outage-in-azure-services"
-  },
-  {
-   "at": "2026-12-14T12:01:51+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261214-1201-microsoft-flags-outage-in-azure-services"
-  },
   {
    "at": "2026-12-14T12:02:39+08:00",
    "agent": "designer",
@@ -525,6 +485,46 @@
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "secs": 15.4,
    "story_id": null
+  },
+  {
+   "at": "2026-12-14T13:36:22+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: South Korea to launch free homegrown AI service in challenge to foreign rivals (2 outlet(s), AI: launch 3/5)",
+   "secs": 30.6,
+   "story_id": "20261214-1335-south-korea-to-launch-free-homegrown-ai"
+  },
+  {
+   "at": "2026-12-14T13:36:44+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single fact is South Korea's government launching a free homegrown AI service, \"AI for All\". · One poster states who lau",
+   "secs": 16.7,
+   "story_id": "20261214-1335-south-korea-to-launch-free-homegrown-ai"
+  },
+  {
+   "at": "2026-12-14T13:36:44+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261214-1335-south-korea-to-launch-free-homegrown-ai"
+  },
+  {
+   "at": "2026-12-14T13:37:38+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 42.6,
+   "story_id": "20261214-1335-south-korea-to-launch-free-homegrown-ai"
+  },
+  {
+   "at": "2026-12-14T13:37:42+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 4.1,
+   "story_id": "20261214-1335-south-korea-to-launch-free-homegrown-ai"
   }
  ]
 }

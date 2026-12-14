@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "14 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "韩国政府推出\n免费国产 AI\nAI for All",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-1335-south-korea-to-launch-free-homegrown-ai/web_bbb6a21c.jpg",
+   "credit": "图片：Chosunbiz",
+   "_src": "https://biz.chosun.com/en/en-science/2026/12/14/DAGVCEWSHNAHBAYIPV7IAIH6RI/?outputType=amp",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

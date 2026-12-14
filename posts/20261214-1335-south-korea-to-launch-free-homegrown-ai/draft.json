@@ -1,0 +1,99 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single fact is South Korea's government launching a free homegrown AI service, \"AI for All\".",
+ "slide_plan_reason": "One poster states who launched what: the South Korean government and its free \"AI for All\" service.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "韩国政府推出\n免费国产 AI\nAI for All",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "South Korea Ministry of Science and ICT building",
+   "bg_query": "SK Telecom headquarters Seoul",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "首尔，12月14日 —— 韩国政府公布免费的国产 AI 服务「AI for All」详情，这项服务将在周二上线。",
+  "韩国科学部与 SK Telecom、KT 和 Kakao 合作推出这项服务，使用本土开发的 AI model。",
+  "科学部表示，服务将通过 app 和网站提供，部分服务也可通过电话、短信、在线 messenger 和电视使用。",
+  "SK Telecom 的 agent 可在用户批准并通过身份验证后代为打电话、申领公共证书和订购高铁票。KT 提供涵盖 7 个领域的专门 agent。",
+  "科学部长 Bae Kyung-hoon 本月在内阁会议上表示，这项服务的能力已达到付费外国 AI 服务近 90% 的表现，但他没有说明比较的对象和标准。",
+  "此前，Artificial Analysis 给「AI for All」服务运营商所用的底层 model 评分为 8 至 11，排名第一的 Anthropic model 则为 65。",
+  "科学部说，12月15日至30日将进行为期 16 天的公开试用，收集有关准确性、偏见和安全的反馈。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#韩国"
+ ],
+ "facts": [
+  {
+   "claim": "South Korea unveiled free government-backed AI service available from Tuesday",
+   "verbatim": "South Korea on Monday unveiled details of a free, government-backed artificial intelligence service that will be available from Tuesday",
+   "url": "https://www.channelnewsasia.com/business/south-korea-launch-free-homegrown-ai-service-in-challenge-foreign-rivals-6714296"
+  },
+  {
+   "claim": "Service dubbed AI for All, event in Seoul",
+   "verbatim": "The science ministry showcased videos of the initial services, dubbed \"AI for All\", at an event in Seoul.",
+   "url": "https://www.channelnewsasia.com/business/south-korea-launch-free-homegrown-ai-service-in-challenge-foreign-rivals-6714296"
+  },
+  {
+   "claim": "Partners SK Telecom, KT, Kakao with domestic models",
+   "verbatim": "The ministry is rolling out the service with telecom companies SK Telecom and KT, as well as tech company Kakao, using domestically developed AI models.",
+   "url": "https://www.channelnewsasia.com/business/south-korea-launch-free-homegrown-ai-service-in-challenge-foreign-rivals-6714296"
+  },
+  {
+   "claim": "Channels of access",
+   "verbatim": "through apps and websites, as well as via phone, text messages, online messenger and television for some of the services.",
+   "url": "https://www.channelnewsasia.com/business/south-korea-launch-free-homegrown-ai-service-in-challenge-foreign-rivals-6714296"
+  },
+  {
+   "claim": "SK Telecom agent abilities",
+   "verbatim": "SK Telecom's agent will be able to make calls, obtain public certificates and book high-speed train tickets on a user's behalf, subject to their approval and identity checks",
+   "url": "https://www.channelnewsasia.com/business/south-korea-launch-free-homegrown-ai-service-in-challenge-foreign-rivals-6714296"
+  },
+  {
+   "claim": "KT agents in seven areas",
+   "verbatim": "KT's offers specialised agents in seven areas, including real estate, finance, welfare and public administration.",
+   "url": "https://www.channelnewsasia.com/business/south-korea-launch-free-homegrown-ai-service-in-challenge-foreign-rivals-6714296"
+  },
+  {
+   "claim": "Bae 90 per cent claim",
+   "verbatim": "Science Minister Bae Kyung-hoon told a cabinet meeting this month that the service had reached a capability that is almost 90 per cent of the performance of paid foreign AI services",
+   "url": "https://www.channelnewsasia.com/business/south-korea-launch-free-homegrown-ai-service-in-challenge-foreign-rivals-6714296"
+  },
+  {
+   "claim": "He did not name services or criteria",
+   "verbatim": "though he did not name services that the comparison was based on, or the criteria.",
+   "url": "https://www.channelnewsasia.com/business/south-korea-launch-free-homegrown-ai-service-in-challenge-foreign-rivals-6714296"
+  },
+  {
+   "claim": "Artificial Analysis scores",
+   "verbatim": "scored the underlying models used by \"AI for All\" service operators as between 8 and 11 in an intelligence index, compared to 65 for the top-ranked Anthropic model as of Monday.",
+   "url": "https://www.channelnewsasia.com/business/south-korea-launch-free-homegrown-ai-service-in-challenge-foreign-rivals-6714296"
+  },
+  {
+   "claim": "16-day public trial",
+   "verbatim": "A 16-day public trial from December 15 to 30 will collect feedback on accuracy, bias and safety, the ministry added.",
+   "url": "https://www.channelnewsasia.com/business/south-korea-launch-free-homegrown-ai-service-in-challenge-foreign-rivals-6714296"
+  }
+ ]
+}
