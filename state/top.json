@@ -1,17 +1,24 @@
 {
- "generated_myt": "2026-12-14T14:05+08:00",
+ "generated_myt": "2026-12-14T14:10+08:00",
  "top": [
   {
-   "key": "facebook-instagram-thousands-users-whatsapp",
-   "headline": "Meta’s Instagram, Facebook, WhatsApp down for thousands of users",
-   "score": 50.3,
+   "key": "facebook-instagram-outage-users-whatsapp",
+   "headline": "Users Report Outage in Meta's Facebook, Instagram, WhatsApp",
+   "score": 54.2,
    "bar": 12,
-   "outlets": 8
+   "outlets": 9
+  },
+  {
+   "key": "anthropic-know-models-warns-work",
+   "headline": "Anthropic CEO warns ‘we don’t know how’ AI models work",
+   "score": 31.1,
+   "bar": 12,
+   "outlets": 4
   },
   {
    "key": "challenge-foreign-homegrown-rivals-service",
    "headline": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
-   "score": 31.1,
+   "score": 31.0,
    "bar": 12,
    "outlets": 5
   },
@@ -23,18 +30,11 @@
    "outlets": 4
   },
   {
-   "key": "anthropic-ceo-none-release-risky",
+   "key": "anthropic-none-release-risky-too",
    "headline": "Anthropic CEO Says None of Its AI Too Risky to Release",
    "score": 28,
    "bar": 12,
    "outlets": 3
-  },
-  {
-   "key": "australia-bunnings-customer-further-wesfarmers",
-   "headline": "Australia's Wesfarmers flags further customer data breach at Bunnings",
-   "score": 24.1,
-   "bar": 12,
-   "outlets": 4
   }
  ]
 }

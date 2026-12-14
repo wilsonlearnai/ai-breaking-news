@@ -328,13 +328,6 @@
   "reason": "Meta outage hitting WhatsApp, Facebook, Instagram now; affects huge number of users.",
   "outlets": 5
  },
- "anthropic-know-models-warns-work": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 3,
-  "reason": "Interview comments by Amodei; opinion-style remarks, not a concrete new event.",
-  "outlets": 2
- },
  "albanese-anthropic-controls-gambling-survival": {
   "breaking": false,
   "type": "policy",
@@ -355,5 +348,12 @@
   "audience_fit": 3,
   "reason": "South Korea government to launch free national AI service, challenging foreign AI rivals; fresh Reuters report.",
   "outlets": 2
+ },
+ "anthropic-know-models-warns-work": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "CEO warning on AI interpretability; opinion-style, no concrete new event",
+  "outlets": 4
  }
 }
