@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-14T22:57:28+08:00",
+ "generated_myt": "2026-12-14T22:57:32+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49314886736",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-14T19:37:53+08:00",
+   "last_myt": "2026-12-14T22:57:32+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261214-1935-exclusive-us-space-energy-and-patent-age"
+   "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T17:17:00+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 2.9,
-   "story_id": "20261214-1715-aws-working-to-add-100mw-of-new-data-cen"
-  },
   {
    "at": "2026-12-14T17:17:05+08:00",
    "agent": "publisher",
@@ -524,6 +516,14 @@
    "status": "error",
    "action": "Review failed: no slides to review",
    "secs": 0.1,
+   "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
+  },
+  {
+   "at": "2026-12-14T22:57:32+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
   }
  ]
