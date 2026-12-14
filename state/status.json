@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-14T12:46+08:00",
+ "generated_myt": "2026-12-14T13:46+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-14T12:45+08:00",
+ "last_run_myt": "2026-12-14T13:45+08:00",
  "runs_24h": 289,
  "failed_runs_24h": 0,
  "avg_gap_min": 5.0,
  "max_gap_min": 5.5,
  "stories_24h": {
-  "held": 6,
-  "ready": 2
+  "held": 8,
+  "ready": 3
  },
  "stories": [
   {
@@ -58,6 +58,24 @@
    "at": "2026-12-14T12:35+08:00",
    "status": "ready",
    "headline": "Australia's Wesfarmers flags further customer data breach at Bunnings",
+   "why": ""
+  },
+  {
+   "at": "2026-12-14T13:20+08:00",
+   "status": "held",
+   "headline": "Meta outage: WhatsApp, Facebook and Instagram issues",
+   "why": "no real photo found for the poster"
+  },
+  {
+   "at": "2026-12-14T13:25+08:00",
+   "status": "held",
+   "headline": "IndiGo cancels flights amid Microsoft services outage",
+   "why": "no real photo found for the poster"
+  },
+  {
+   "at": "2026-12-14T13:35+08:00",
+   "status": "ready",
+   "headline": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
    "why": ""
   }
  ],
