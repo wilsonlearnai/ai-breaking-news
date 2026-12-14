@@ -1,40 +1,40 @@
 {
- "generated_myt": "2026-12-14T09:30+08:00",
+ "generated_myt": "2026-12-14T09:35+08:00",
  "top": [
   {
-   "key": "australian-control-cyberattacks-minister-urges",
-   "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
-   "score": 24.0,
+   "key": "contest-francisco-hosts-huang-jensen",
+   "headline": "San Francisco Hosts a Jensen Huang Look-Alike Contest",
+   "score": 14,
    "bar": 12,
-   "outlets": 3
+   "outlets": 1
   },
   {
-   "key": "investment-million-rebellions-samsung-yonhap",
-   "headline": "Samsung Eyes $226 Million Investment in Rebellions, Yonhap Says",
-   "score": 18,
+   "key": "anthropic-concerned-industry-technology-unpredictable",
+   "headline": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+   "score": 14,
+   "bar": 12,
+   "outlets": 1
+  },
+  {
+   "key": "cools-demand-doubts-growth-treasury",
+   "headline": "AI Trade Doubts Lift Treasury Demand as Growth Cools",
+   "score": 12.6,
+   "bar": 12,
+   "outlets": 1
+  },
+  {
+   "key": "internet-jingoistic-slop-video-viking",
+   "headline": "‘It’s jingoistic butt rock’: why has this AI slop Viking video won over the internet?",
+   "score": 12,
    "bar": 12,
    "outlets": 2
   },
   {
-   "key": "abounds-doubt-governments-step-trade",
-   "headline": "Doubt abounds in Asia's once-hot AI trade as governments step in",
-   "score": 17.9,
+   "key": "banks-bounce-central-nvidia-stocks",
+   "headline": "Asia stocks bounce, eyes on central banks and Nvidia",
+   "score": 11.1,
    "bar": 12,
-   "outlets": 2
-  },
-  {
-   "key": "bubble-industry-kashkari-seeing-signs",
-   "headline": "Fed's Kashkari says he is not seeing signs AI industry is a bubble",
-   "score": 16,
-   "bar": 12,
-   "outlets": 3
-  },
-  {
-   "key": "glasses-iphone-multitasking-product-roadmap",
-   "headline": "Apple 2027 Product Roadmap: iPhone 20, Glasses, Robot, M7; iOS 28 Multitasking",
-   "score": 15,
-   "bar": 12,
-   "outlets": 2
+   "outlets": 1
   }
  ]
 }
