@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-15T06:17+08:00",
+ "generated_myt": "2026-12-15T07:12+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-15T06:15+08:00",
+ "last_run_myt": "2026-12-15T07:10+08:00",
  "runs_24h": 289,
  "failed_runs_24h": 0,
  "avg_gap_min": 5.0,
  "max_gap_min": 5.5,
  "stories_24h": {
   "held": 14,
-  "ready": 11
+  "ready": 13
  },
  "stories": [
   {
@@ -161,8 +161,22 @@
    "status": "held",
    "headline": "Kodiak AI launches driverless trucking service for IKEA in Texas",
    "why": "no real photo found for the poster"
+  },
+  {
+   "at": "2026-12-15T06:21+08:00",
+   "status": "ready",
+   "headline": "Google launches Gemini AI assistant to handle emails and errands",
+   "why": ""
+  },
+  {
+   "at": "2026-12-15T07:10+08:00",
+   "status": "ready",
+   "headline": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts",
+   "why": ""
   }
  ],
- "failing_feeds": {},
+ "failing_feeds": {
+  "CNBC": "HTTP Error 403: Forbidden"
+ },
  "open_problems": {}
 }
