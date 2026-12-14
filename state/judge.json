@@ -628,5 +628,26 @@
   "audience_fit": 4,
   "reason": "Florida joins states investigating Meta's Muse AI agent over privacy concerns.",
   "outlets": 2
+ },
+ "commercial-driverless-highways-public-trucking": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "Kodiak launches driverless trucking without safety drivers on Texas public highways for Ikea.",
+  "outlets": 3
+ },
+ "chatgpt-delays-files-opening-sharing": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Ongoing ChatGPT file access delays; minor outage affecting some users.",
+  "outlets": 1
+ },
+ "computer-control-openai-rolls-talking": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "OpenAI launches Skydive voice interface for controlling a computer.",
+  "outlets": 1
  }
 }

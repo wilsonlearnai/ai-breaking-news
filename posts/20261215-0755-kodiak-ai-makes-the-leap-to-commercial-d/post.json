@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "15 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Kodiak 无人卡车\n无安全员为 Ikea\n载货跑高速",
+   "layout": "poster",
+   "source": "TechCrunch / The Verge",
+   "cutout_kind": "object",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261215-0755-kodiak-ai-makes-the-leap-to-commercial-d/web_5d7c6518.jpg",
+   "credit": "图片：FreightWaves",
+   "_src": "https://www.freightwaves.com/news/kodiak-ai-q1-2026-earnings-28-driverless-trucks",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261215-0755-kodiak-ai-makes-the-leap-to-commercial-d/web_c448cb21.jpg",
+   "bg_credit": "背景：Payne Law Firm",
+   "_bg_src": "https://www.paynelawfirm.com/blog/auto-accidents/why-is-i-45-called-the-most-dangerous-highway-in-houston/",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261215-0755-kodiak-ai-makes-the-leap-to-commercial-d/cut_main.png"
+  }
+ ]
+}

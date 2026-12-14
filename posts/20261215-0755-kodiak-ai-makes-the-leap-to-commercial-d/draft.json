@@ -1,0 +1,66 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Kodiak 的无人卡车在没有安全员的情况下每天为 Ikea 载货，是最清晰的单一事实。",
+ "slide_plan_reason": "两份来源对无人卡车数量说法不一，所以海报只写双方一致的事实：无安全员为 Ikea 载货。",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Kodiak 无人卡车\n无安全员为 Ikea\n载货跑高速",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "TechCrunch / The Verge",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Kodiak driverless truck",
+   "bg_query": "Interstate 45 Texas highway",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月14日 —— 自动驾驶卡车公司 Kodiak AI 宣布，其无人卡车已在没有安全员的情况下，在 Texas 公路上每天为 Ikea 载货。",
+  "据 The Verge，这项每日无人货运服务来往于 Dallas 与 Houston 之间。首次运行在 12月5日。",
+  "TechCrunch 报道，直到 12月5日，这些卡车上一直都有安全员坐在驾驶座。",
+  "此前，Kodiak 与 Ikea 已合作四年，进行有人监督的测试，行驶超过 80万英里，运送近 1,400 批货物。",
+  "来源：TechCrunch / The Verge"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#自动驾驶"
+ ],
+ "facts": [
+  {
+   "claim": "Kodiak driverless truck carries goods daily for Ikea in Texas without a human safety operator",
+   "verbatim": "one of its driverless big rigs is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel",
+   "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
+  },
+  {
+   "claim": "Daily driverless freight for Ikea between Dallas and Houston",
+   "verbatim": "launching daily driverless freight operations for Ikea between Dallas and Houston.",
+   "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
+  },
+  {
+   "claim": "First run December 5th, four years of testing, 800,000 miles, nearly 1,400 loads",
+   "verbatim": "The inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles and nearly 1,400 loads between the two companies.",
+   "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
+  },
+  {
+   "claim": "Until December 5 trucks always had a human safety operator",
+   "verbatim": "Until December 5, those trucks always had a human safety operator behind the wheel.",
+   "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "key": "commercial-driverless-highways-public-trucking",
+ "score": 19.1,
+ "outlets": 3,
+ "tech": 3,
+ "my": false,
+ "age_h": 1.9,
+ "headline": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+ "first_seen": "2026-12-14T22:00:00+00:00",
+ "sources": [
+  {
+   "outlet": "TechCrunch",
+   "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+   "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+   "date": "2026-12-14T23:13:28+00:00",
+   "summary": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.8
+  },
+  {
+   "outlet": "The Verge",
+   "title": "Kodiak launches daily driverless freight runs in Texas",
+   "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+   "date": "2026-12-14T22:00:00+00:00",
+   "summary": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles and nearly 1,400 loads between the two companies. With this milestone, […]",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.78
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Kodiak AI launches driverless trucking service for IKEA in Texas",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVTNPNFJVeS11RjhJUEFza2Y2eWJfcEJPdzhnYjRtSk9Xd2pScm9RY3BMUVE5WFl4Y2tRd0o4VDFrNXB2QTZGb2RobXAxTXUyZVJGYmdQMW9BX2lqWTZyY2tEWjhPZjBjSVljeTZBa1BuS3FzcDNGanptZW1lR01CVE5rdkM4aFBvMmZoeHAwbzNEVElkOEg1T04xT0tVeTZjSFJPSFBuYw?oc=5",
+   "date": "2026-12-14T22:07:47+00:00",
+   "summary": "Kodiak AI launches driverless trucking service for IKEA in Texas Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.75
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "Kodiak launches driverless trucking without safety drivers on Texas public highways for Ikea.",
+  "outlets": 3
+ }
+}
