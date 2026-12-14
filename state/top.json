@@ -1,12 +1,26 @@
 {
- "generated_myt": "2026-12-15T02:56+08:00",
+ "generated_myt": "2026-12-15T03:00+08:00",
  "top": [
   {
-   "key": "challenge-foreign-homegrown-launch-service",
+   "key": "disrupting-flights-hundreds-indigo-microsoft",
+   "headline": "Microsoft outage hits India's IndiGo, disrupting hundreds of flights",
+   "score": 40,
+   "bar": 12,
+   "outlets": 6
+  },
+  {
+   "key": "challenge-foreign-homegrown-rivals-service",
    "headline": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
    "score": 39,
    "bar": 12,
    "outlets": 6
+  },
+  {
+   "key": "agent-gemini-google-muse-takes",
+   "headline": "Google Takes on Meta’s Muse With Gemini Agent",
+   "score": 38.0,
+   "bar": 12,
+   "outlets": 5
   },
   {
    "key": "anthropic-know-models-warns-work",
@@ -16,23 +30,9 @@
    "outlets": 5
   },
   {
-   "key": "agent-gemini-google-muse-takes",
-   "headline": "Google Takes on Meta’s Muse With Gemini Agent",
-   "score": 34.1,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "anthropic-bullish-concerns-expiry-lockup",
+   "key": "anthropic-bullish-concerns-lockup-offset",
    "headline": "Anthropic rises as bullish Wall St calls help offset lockup expiry concerns",
    "score": 31,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "australian-control-cyberattacks-human-minister",
-   "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
-   "score": 29,
    "bar": 12,
    "outlets": 4
   }
