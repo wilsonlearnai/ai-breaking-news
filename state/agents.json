@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-14T09:57:25+08:00",
+ "generated_myt": "2026-12-14T09:57:32+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49194878039",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261214-0955-australia-s-woolworths-says-took-152-mil"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-14T05:52:22+08:00",
+   "status": "held",
+   "last_myt": "2026-12-14T09:57:32+08:00",
    "secs": null,
-   "action": "Telegram sent; IG auto-post off",
-   "story_id": "20261214-0550-elevated-error-rates-in-chatgpt-codex"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261214-0955-australia-s-woolworths-says-took-152-mil"
   }
  },
  "history": [
-  {
-   "at": "2026-12-13T08:06:11+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · no story above the bar",
-   "secs": 14.6,
-   "story_id": null
-  },
   {
    "at": "2026-12-13T09:50:09+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "Held: slide 1 text_cut: The Chinese headline characters render as empty tofu boxes. Only 'WOOLWORTHS' and 'US$1.17' are readable, so the headline",
    "secs": 3.6,
+   "story_id": "20261214-0955-australia-s-woolworths-says-took-152-mil"
+  },
+  {
+   "at": "2026-12-14T09:57:32+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261214-0955-australia-s-woolworths-says-took-152-mil"
   }
  ]
