@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-15T04:18:08+08:00",
+ "generated_myt": "2026-12-15T04:18:14+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49382498909",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "ok",
-   "last_myt": "2026-12-15T03:22:28+08:00",
+   "last_myt": "2026-12-15T04:18:14+08:00",
    "secs": null,
    "action": "Telegram sent; IG auto-post off",
-   "story_id": "20261215-0311-openai-claims-chatgpt-will-use-your-comp"
+   "story_id": "20261215-0416-uk-s-competition-watchdog-orders-meta-to"
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T22:57:13+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 24.1,
-   "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
-  },
   {
    "at": "2026-12-14T22:57:17+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 3.2,
+   "story_id": "20261215-0416-uk-s-competition-watchdog-orders-meta-to"
+  },
+  {
+   "at": "2026-12-15T04:18:14+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; IG auto-post off",
+   "secs": null,
    "story_id": "20261215-0416-uk-s-competition-watchdog-orders-meta-to"
   }
  ]
