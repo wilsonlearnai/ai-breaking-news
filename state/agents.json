@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-14T18:52:11+08:00",
+ "generated_myt": "2026-12-14T18:52:17+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49269132107",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261214-1850-can-t-send-photos-on-whatsapp-meta-s-app"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-14T18:17:56+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-14T18:52:17+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261214-1815-wall-street-bullish-on-anthropic-as-anal"
+   "action": "Telegram sent; IG auto-post off",
+   "story_id": "20261214-1850-can-t-send-photos-on-whatsapp-meta-s-app"
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T13:26:09+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The 270 cancelled flights, about 12% of daily operations, is the single striking number. · One fact: IndiGo cancelled about ",
-   "secs": 9.0,
-   "story_id": "20261214-1325-indigo-cancels-flights-amid-microsoft-se"
-  },
   {
    "at": "2026-12-14T13:26:09+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 3.9,
+   "story_id": "20261214-1850-can-t-send-photos-on-whatsapp-meta-s-app"
+  },
+  {
+   "at": "2026-12-14T18:52:17+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; IG auto-post off",
+   "secs": null,
    "story_id": "20261214-1850-can-t-send-photos-on-whatsapp-meta-s-app"
   }
  ]
