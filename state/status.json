@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-15T00:46+08:00",
+ "generated_myt": "2026-12-15T01:41+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-15T00:45+08:00",
- "runs_24h": 290,
+ "last_run_myt": "2026-12-15T01:40+08:00",
+ "runs_24h": 289,
  "failed_runs_24h": 0,
  "avg_gap_min": 5.0,
  "max_gap_min": 5.5,
  "stories_24h": {
   "held": 12,
-  "ready": 7
+  "ready": 8
  },
  "stories": [
   {
@@ -125,6 +125,12 @@
    "status": "ready",
    "headline": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
    "why": "HOLD: - caption has an untranslated English phrase: 'Multilateral Alignment of Technology Controls on H' (translate it into Chinese)"
+  },
+  {
+   "at": "2026-12-15T01:36+08:00",
+   "status": "ready",
+   "headline": "Google Takes on Meta’s Muse With Gemini Agent",
+   "why": ""
   }
  ],
  "failing_feeds": {},
