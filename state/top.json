@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-14T09:05+08:00",
+ "generated_myt": "2026-12-14T09:10+08:00",
  "top": [
   {
    "key": "australian-control-cyberattacks-minister-urges",
@@ -11,7 +11,14 @@
   {
    "key": "banks-bounce-central-nvidia-stocks",
    "headline": "Asia stocks bounce, eyes on central banks and Nvidia",
-   "score": 19.6,
+   "score": 23.5,
+   "bar": 12,
+   "outlets": 3
+  },
+  {
+   "key": "abounds-doubt-governments-step-trade",
+   "headline": "Doubt abounds in Asia's once-hot AI trade as governments step in",
+   "score": 18.2,
    "bar": 12,
    "outlets": 2
   },
@@ -19,13 +26,6 @@
    "key": "investment-million-rebellions-samsung-yonhap",
    "headline": "Samsung Eyes $226 Million Investment in Rebellions, Yonhap Says",
    "score": 18,
-   "bar": 12,
-   "outlets": 2
-  },
-  {
-   "key": "abounds-doubt-governments-step-trade",
-   "headline": "Doubt abounds in Asia's once-hot AI trade as governments step in",
-   "score": 17.5,
    "bar": 12,
    "outlets": 2
   },
