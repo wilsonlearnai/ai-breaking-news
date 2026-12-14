@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-14T12:03:01+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49209235101",
+ "generated_myt": "2026-12-14T12:06:04+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49209777529",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-14T12:01:34+08:00",
-   "secs": 26.4,
-   "action": "Picked: Microsoft flags outage in Azure services (2 outlet(s), AI: security 5/5)",
-   "story_id": "20261214-1201-microsoft-flags-outage-in-azure-services"
+   "last_myt": "2026-12-14T12:06:04+08:00",
+   "secs": 20.2,
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-13T22:40:57+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking (daily top-up mode)",
-   "secs": 15.0,
-   "story_id": null
-  },
   {
    "at": "2026-12-13T22:46:01+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261214-1201-microsoft-flags-outage-in-azure-services"
+  },
+  {
+   "at": "2026-12-14T12:06:04+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "secs": 20.2,
+   "story_id": null
   }
  ]
 }
