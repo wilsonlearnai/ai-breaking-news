@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-14T13:37:50+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49220522040",
+ "generated_myt": "2026-12-14T13:40:56+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49221163540",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-14T13:36:22+08:00",
-   "secs": 30.6,
-   "action": "Picked: South Korea to launch free homegrown AI service in challenge to foreign rivals (2 outlet(s), AI: launch 3/5)",
-   "story_id": "20261214-1335-south-korea-to-launch-free-homegrown-ai"
+   "status": "skipped",
+   "last_myt": "2026-12-14T13:40:56+08:00",
+   "secs": 15.7,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T12:02:45+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The background is a faded screenshot of a portal page with small unreadable English text (\"Welcome ba",
-   "secs": 5.5,
-   "story_id": "20261214-1201-microsoft-flags-outage-in-azure-services"
-  },
   {
    "at": "2026-12-14T12:02:55+08:00",
    "agent": "writer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; IG auto-post off",
    "secs": null,
    "story_id": "20261214-1335-south-korea-to-launch-free-homegrown-ai"
+  },
+  {
+   "at": "2026-12-14T13:40:56+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 15.7,
+   "story_id": null
   }
  ]
 }
