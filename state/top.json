@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-15T00:55+08:00",
+ "generated_myt": "2026-12-15T01:01+08:00",
  "top": [
   {
    "key": "challenge-foreign-homegrown-launch-service",
@@ -16,14 +16,14 @@
    "outlets": 5
   },
   {
-   "key": "australian-control-cyberattacks-minister-prime",
+   "key": "australian-control-cyberattacks-human-minister",
    "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
    "score": 29,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "almost-burnham-certain-cyberattack-energy",
+   "key": "almost-behind-burnham-certain-cyberattack",
    "headline": "UK 'almost certain' Russia behind energy cyberattack, Burnham says",
    "score": 25,
    "bar": 12,
@@ -32,7 +32,7 @@
   {
    "key": "apple-court-import-supreme-turns",
    "headline": "US Supreme Court turns down Apple Watch import ban case",
-   "score": 24.9,
+   "score": 24.8,
    "bar": 12,
    "outlets": 4
   }
