@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-14T12:36:48+08:00",
+ "generated_myt": "2026-12-14T12:36:54+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49213338376",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261214-1235-australia-s-wesfarmers-flags-further-cus"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-14T12:22:55+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-14T12:36:54+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261214-1220-microsoft-azure-faces-outage-across-mult"
+   "action": "Telegram sent; IG auto-post off",
+   "story_id": "20261214-1235-australia-s-wesfarmers-flags-further-cus"
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T03:37:47+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261214-0335-plan-for-1m-datacenters-in-space-would-c"
-  },
   {
    "at": "2026-12-14T03:40:55+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 3.5,
+   "story_id": "20261214-1235-australia-s-wesfarmers-flags-further-cus"
+  },
+  {
+   "at": "2026-12-14T12:36:54+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; IG auto-post off",
+   "secs": null,
    "story_id": "20261214-1235-australia-s-wesfarmers-flags-further-cus"
   }
  ]
