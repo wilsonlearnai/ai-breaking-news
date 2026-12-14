@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-15T04:26+08:00",
+ "generated_myt": "2026-12-15T05:22+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-15T04:25+08:00",
+ "last_run_myt": "2026-12-15T05:20+08:00",
  "runs_24h": 289,
  "failed_runs_24h": 0,
  "avg_gap_min": 5.0,
  "max_gap_min": 5.5,
  "stories_24h": {
   "ready": 11,
-  "held": 11
+  "held": 12
  },
  "stories": [
   {
@@ -143,6 +143,12 @@
    "status": "ready",
    "headline": "UK's competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
    "why": ""
+  },
+  {
+   "at": "2026-12-15T05:21+08:00",
+   "status": "held",
+   "headline": "Apple indefinitely delays launch of some AI-powered smartwatch features, Bloomberg News reports",
+   "why": "Reviewer: slide 1 bad_photo: The photo is a tilted, low-quality shot of the original Apple Watch Sport display in a store. It is an old model, not the Series 12 and not related to delayed Siri Recap or Live Rewind software features. It also shows a visible \"WATCH SPORT\" wordmark."
   }
  ],
  "failing_feeds": {},
