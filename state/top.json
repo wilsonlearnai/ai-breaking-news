@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-14T11:05+08:00",
+ "generated_myt": "2026-12-14T11:10+08:00",
  "top": [
   {
    "key": "anthropic-dangerous-models-none-release",
@@ -9,14 +9,14 @@
    "outlets": 3
   },
   {
-   "key": "cancels-flights-indigo-microsoft-services",
+   "key": "cancels-flights-microsoft-outage-services",
    "headline": "IndiGo cancels flights amid Microsoft services outage",
-   "score": 25.1,
+   "score": 25.0,
    "bar": 12,
    "outlets": 3
   },
   {
-   "key": "australian-control-cyberattacks-minister-prime",
+   "key": "australian-control-cyberattacks-minister-urges",
    "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
    "score": 22.4,
    "bar": 12,
@@ -32,7 +32,7 @@
   {
    "key": "amodei-anthropic-china-must-overtake",
    "headline": "Anthropic’s Amodei Says US Must Overtake China on AI",
-   "score": 17.7,
+   "score": 17.6,
    "bar": 12,
    "outlets": 1
   }
