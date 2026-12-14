@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-15T05:27:32+08:00",
+ "generated_myt": "2026-12-15T05:27:39+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49396625252",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261215-0525-oracle-forecasts-third-quarter-revenue-a"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-15T05:22:57+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-15T05:27:39+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261215-0521-apple-indefinitely-delays-launch-of-some"
+   "action": "Telegram sent; IG auto-post off",
+   "story_id": "20261215-0525-oracle-forecasts-third-quarter-revenue-a"
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T23:46:22+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261214-2345-nvidia-invests-2-19-bln-rupees-in-india"
-  },
   {
    "at": "2026-12-14T23:47:28+08:00",
    "agent": "designer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 4.9,
+   "story_id": "20261215-0525-oracle-forecasts-third-quarter-revenue-a"
+  },
+  {
+   "at": "2026-12-15T05:27:39+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; IG auto-post off",
+   "secs": null,
    "story_id": "20261215-0525-oracle-forecasts-third-quarter-revenue-a"
   }
  ]
