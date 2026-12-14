@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and the hook is clear. The picture is the problem: it is an unrelated Instagram promo screenshot with a stranger's face, which doesn't fit an outage story. It needs replacing before posting.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "wrong_face",
+   "severity": "major",
+   "detail": "The photo is a promotional screenshot of Instagram app screens with a close-up of an unrelated woman's face (filter selfie). She has nothing to do with the outage story.",
+   "fix": "Replace with a neutral image: Instagram app icon or a phone showing an error or outage screen, or Meta's headquarters, with no identifiable person."
+  },
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is a stock/press app-UI mockup (Direct inbox with usernames and a story filter). It does not show an outage and looks like an unrelated promotional image. Readers may take it as a screenshot of text.",
+   "fix": "Use a photo or graphic that fits an outage, such as an Instagram logo on a phone with an error message, without readable usernames or a face."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

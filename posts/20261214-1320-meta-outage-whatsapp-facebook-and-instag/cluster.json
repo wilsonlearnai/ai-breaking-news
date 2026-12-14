@@ -1,0 +1,73 @@
+{
+ "key": "facebook-instagram-issues-outage-whatsapp",
+ "score": 36.0,
+ "outlets": 5,
+ "tech": 4,
+ "my": false,
+ "age_h": 1.0,
+ "headline": "Meta outage: WhatsApp, Facebook and Instagram issues",
+ "first_seen": "2026-12-14T04:23:00+00:00",
+ "sources": [
+  {
+   "outlet": "Outage news",
+   "title": "Meta outage: WhatsApp, Facebook and Instagram issues",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT1ZFNlQtcjF5b09vazNPbDRxSnJ2X0tVM05pQkpPZkd4clVXcnBRcjZpR2g0RXRrU2NaRWdnWDg0Y3VUc1lMWFJqUDYtOFNHMGR4d3otZ3l5YVpBcUhLNjZLUVBwWkVWSjBfNU9TTnRLM0hsX2d6YzY0dF9ZRnpzdnI1R1lKaFpWbFZDXzhJVnZMUERtR0RCemhoZnFMN3lfQ3JQalk3VjFMT1RyLUpiZm5odGttLXZLNVFVZWN3?oc=5",
+   "date": "2026-12-14T05:01:58+00:00",
+   "summary": "Meta outage: WhatsApp, Facebook and Instagram issues KarloBag.eu",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.68
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "Meta's Instagram, Facebook, WhatsApp down for thousands of users, Downdetector shows",
+   "url": "https://www.channelnewsasia.com/world/meta-facebook-instagram-whatsapp-down-service-outage-6714266",
+   "date": "2026-12-14T04:59:00+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--XvfGkVHB--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-14T045937Z_1_LYNXNPEMBD0AD_RTROPTP_3_EU-META-PLATFORMS-TECH.JPG?itok=Pkge4MAd",
+   "readable": true,
+   "rel": 0.63
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Meta's Instagram, Facebook, WhatsApp down for thousands of US users, Downdetector shows",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdVJmeHNVSlB6Y2U2U3M5eDFMOU9yS3pod0ZwVlVQLXNUNTJhODZNZERrQVExeXN3ZE5lUVJOZFdNc1dXUl9zVDRCNkNSb2hHbGFROUhSaHh1UFJacmhHVTM4SDJGTGVHSUdmeVQ2MmJIOFBQaG83MFl3MGJ1VHM0ckp0NTYyazlrTnFlcVBTTkVKMzJfM1hmNEh2NDhFa3diWWNlTjFOZVJMXzVEdWF6aWU4RERsU2gyNGcwaVI1UDY?oc=5",
+   "date": "2026-12-14T05:00:09+00:00",
+   "summary": "Meta's Instagram, Facebook, WhatsApp down for thousands of US users, Downdetector shows Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.63
+  },
+  {
+   "outlet": "SoyaCincau",
+   "title": "WhatsApp, Facebook, Instagram and Threads facing service disruptions, users unable to send photos and videos",
+   "url": "https://soyacincau.com/2026/12/14/whatsapp-facebook-instagram-down-unable-post-send-photos-video-status-xrs/",
+   "date": "2026-12-14T05:09:37+00:00",
+   "summary": "Having trouble sending photos and videos on WhatsApp? Several Meta-owned platforms including Facebook, Instagram and WhatsApp are currently experiencing a service disruption since 12:30pm. At the time of writing, we are unable to send photos and videos via WhatsApp. Meanwhile, we are also getting errors when attempting to publish a new post or Reel on […]",
+   "image_url": "https://soyacincau.com/wp-content/uploads/2026/12/261214-facebook-posting-error-scaled.jpg",
+   "readable": true,
+   "rel": 0.51
+  },
+  {
+   "outlet": "Straits Times Tech",
+   "title": "WhatsApp users report service outage, Facebook, Instagram, Muse reportedly affected too",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUXN5ZGNpaTJUSEo0dU0zdjMtRHJfV05DQi1ZRWdYeXJyWElCa05MVGwzNnl1YnJiNDZUYmlPdVpJcHVpZjRPU0w0QS1mTTc3Z2gyOHhzWl8zcUtzMGdEZTdCeE9iRWZzT1pyTUtXMnZKRURxOXlMZ0RBbm5fNXlYbHVwOWtBSjhGOGxESHhtLVk5a2hjdmFpRVVxMmJyVEZFMkF2dG5FMVdwaU12TkpERFZ0blNQeDhSUWlYRTZjNFo?oc=5",
+   "date": "2026-12-14T04:58:00+00:00",
+   "summary": "WhatsApp users report service outage, Facebook, Instagram, Muse reportedly affected too The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.46
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "Meta outage hitting WhatsApp, Facebook, Instagram now; affects huge number of users.",
+  "outlets": 5
+ }
+}

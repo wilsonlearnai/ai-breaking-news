@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One concrete number: more than 32,900 Instagram users reported problems on Downdetector.",
+ "slide_plan_reason": "The outage with the Downdetector count is the single standalone fact.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Meta 平台故障\nInstagram\n逾3.29万报障",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / SoyaCincau",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Meta Platforms headquarters Menlo Park sign",
+   "bg_query": "Instagram logo",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月14日 —— Meta 旗下 Instagram、Facebook、WhatsApp 和 Muse 出现故障，美国及其他国家数千名用户受影响。",
+  "据 Downdetector，截至美国东部时间晚上11.36pm，逾 32,900 名用户通报 Instagram 出现问题。",
+  "SoyaCincau 报道，用户无法通过 WhatsApp 发送照片和视频，在 Facebook、Instagram 和 Threads 发布新帖或 Reel 时也出现错误。",
+  "故障原因及影响范围目前尚不清楚。Meta 在非办公时间未立即回应置评请求。",
+  "来源：CNA / SoyaCincau"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Meta"
+ ],
+ "facts": [
+  {
+   "claim": "More than 32,900 Instagram users reported problems",
+   "verbatim": "More than 32,900 users had reported problems with Instagram as of 11.36pm ET",
+   "url": "https://www.channelnewsasia.com/world/meta-facebook-instagram-whatsapp-down-service-outage-6714266"
+  },
+  {
+   "claim": "Instagram, Facebook, WhatsApp and Muse down for thousands of users in the US and other countries",
+   "verbatim": "Instagram, Facebook, Muse and WhatsApp were down for thousands of users in the US and other countries on Sunday (Dec 13)",
+   "url": "https://www.channelnewsasia.com/world/meta-facebook-instagram-whatsapp-down-service-outage-6714266"
+  },
+  {
+   "claim": "Meta did not immediately respond",
+   "verbatim": "Meta did not immediately respond to a request for comment outside regular business hours.",
+   "url": "https://www.channelnewsasia.com/world/meta-facebook-instagram-whatsapp-down-service-outage-6714266"
+  },
+  {
+   "claim": "Unable to send photos and videos on WhatsApp; errors publishing on Facebook, Instagram, Threads",
+   "verbatim": "we are unable to send photos and videos via WhatsApp. Meanwhile, we are also getting errors when attempting to publish a new post or Reel on Facebook, Instagram and Threads.",
+   "url": "https://soyacincau.com/2026/12/14/whatsapp-facebook-instagram-down-unable-post-send-photos-video-status-xrs/"
+  },
+  {
+   "claim": "Cause unclear",
+   "verbatim": "At the moment, it is unclear what’s causing the service disruption and how widespread the issue is.",
+   "url": "https://soyacincau.com/2026/12/14/whatsapp-facebook-instagram-down-unable-post-send-photos-video-status-xrs/"
+  }
+ ]
+}

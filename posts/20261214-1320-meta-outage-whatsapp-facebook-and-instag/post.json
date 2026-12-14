@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "14 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Meta 平台故障\nInstagram\n逾3.29万报障",
+   "layout": "poster",
+   "source": "SoyaCincau",
+   "cutout_kind": "object",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-1320-meta-outage-whatsapp-facebook-and-instag/web_6f13f11c.jpg",
+   "credit": "图片：The Verge",
+   "_src": "https://www.theverge.com/2017/12/7/16740280/instagram-direct-messaging-app-test-standalone",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

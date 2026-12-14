@@ -1,40 +1,40 @@
 {
- "generated_myt": "2026-12-14T13:15+08:00",
+ "generated_myt": "2026-12-14T13:20+08:00",
  "top": [
   {
-   "key": "australian-control-cyberattacks-minister-prime",
+   "key": "facebook-instagram-issues-outage-whatsapp",
+   "headline": "Meta outage: WhatsApp, Facebook and Instagram issues",
+   "score": 36.0,
+   "bar": 12,
+   "outlets": 5
+  },
+  {
+   "key": "australian-control-cyberattacks-minister-urges",
    "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
    "score": 29,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "facebook-instagram-issues-outage-whatsapp",
-   "headline": "Meta outage: WhatsApp, Facebook and Instagram issues",
-   "score": 28.1,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "anthropic-ceo-none-release-risky",
+   "key": "anthropic-none-release-risky-too",
    "headline": "Anthropic CEO Says None of Its AI Too Risky to Release",
    "score": 28,
    "bar": 12,
    "outlets": 3
   },
   {
-   "key": "cancels-flights-indigo-microsoft-services",
-   "headline": "IndiGo cancels flights amid Microsoft services outage",
-   "score": 28.0,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
    "key": "anthropic-know-models-warns-work",
    "headline": "Anthropic CEO warns ‘we don’t know how’ AI models work",
-   "score": 24.0,
+   "score": 23.9,
    "bar": 12,
    "outlets": 2
+  },
+  {
+   "key": "bubble-industry-kashkari-seeing-signs",
+   "headline": "Fed's Kashkari says he is not seeing signs AI industry is a bubble",
+   "score": 23,
+   "bar": 12,
+   "outlets": 4
   }
  ]
 }
