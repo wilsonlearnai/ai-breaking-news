@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-15T05:22+08:00",
+ "generated_myt": "2026-12-15T06:17+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-15T05:20+08:00",
+ "last_run_myt": "2026-12-15T06:15+08:00",
  "runs_24h": 289,
  "failed_runs_24h": 0,
  "avg_gap_min": 5.0,
  "max_gap_min": 5.5,
  "stories_24h": {
-  "ready": 11,
-  "held": 12
+  "held": 14,
+  "ready": 11
  },
  "stories": [
-  {
-   "at": "2026-12-14T05:50+08:00",
-   "status": "ready",
-   "headline": "Elevated error rates in ChatGPT, Codex",
-   "why": ""
-  },
   {
    "at": "2026-12-14T09:55+08:00",
    "status": "held",
@@ -149,6 +143,24 @@
    "status": "held",
    "headline": "Apple indefinitely delays launch of some AI-powered smartwatch features, Bloomberg News reports",
    "why": "Reviewer: slide 1 bad_photo: The photo is a tilted, low-quality shot of the original Apple Watch Sport display in a store. It is an old model, not the Series 12 and not related to delayed Siri Recap or Live Rewind software features. It also shows a visible \"WATCH SPORT\" wordmark."
+  },
+  {
+   "at": "2026-12-15T05:25+08:00",
+   "status": "ready",
+   "headline": "Oracle forecasts third-quarter revenue above estimates on AI cloud demand",
+   "why": ""
+  },
+  {
+   "at": "2026-12-15T06:10+08:00",
+   "status": "held",
+   "headline": "OpenAI’s Skydive Will Let Users Control Computers by Voice At Human Speed",
+   "why": "no real photo found for the poster"
+  },
+  {
+   "at": "2026-12-15T06:15+08:00",
+   "status": "held",
+   "headline": "Kodiak AI launches driverless trucking service for IKEA in Texas",
+   "why": "no real photo found for the poster"
   }
  ],
  "failing_feeds": {},
