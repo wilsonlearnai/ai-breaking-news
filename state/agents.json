@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-15T02:27:26+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49359935054",
+ "generated_myt": "2026-12-15T02:31:22+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49361004298",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-15T02:26:09+08:00",
-   "secs": 27.1,
-   "action": "Picked: Disney, TikTok to bring short-form creator videos to Disney+ streaming service (3 outlet(s), AI: deal 4/5)",
-   "story_id": "20261215-0225-disney-tiktok-to-bring-short-form-creato"
+   "status": "skipped",
+   "last_myt": "2026-12-15T02:31:22+08:00",
+   "secs": 20.7,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T19:37:46+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Held: slide 1 bad_photo: The picture is a generic office building pasted onto an aerial photo of a campus (Oak Ridge background). The cut-out buil",
-   "secs": 4.8,
-   "story_id": "20261214-1935-exclusive-us-space-energy-and-patent-age"
-  },
   {
    "at": "2026-12-14T19:37:53+08:00",
    "agent": "publisher",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; IG auto-post off",
    "secs": null,
    "story_id": "20261215-0225-disney-tiktok-to-bring-short-form-creato"
+  },
+  {
+   "at": "2026-12-15T02:31:22+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 20.7,
+   "story_id": null
   }
  ]
 }
