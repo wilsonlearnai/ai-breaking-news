@@ -1,19 +1,12 @@
 {
- "generated_myt": "2026-12-14T10:00+08:00",
+ "generated_myt": "2026-12-14T10:06+08:00",
  "top": [
   {
-   "key": "australian-control-cyberattacks-minister-prime",
+   "key": "australian-control-cyberattacks-human-minister",
    "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
-   "score": 23.5,
+   "score": 23.4,
    "bar": 12,
    "outlets": 3
-  },
-  {
-   "key": "adjusts-flight-microsoft-outage-schedule",
-   "headline": "India's IndiGo adjusts flight schedule amid global Microsoft outage",
-   "score": 20.4,
-   "bar": 12,
-   "outlets": 2
   },
   {
    "key": "investment-million-rebellions-samsung-yonhap",
@@ -23,16 +16,23 @@
    "outlets": 2
   },
   {
-   "key": "australia-cyberattack-million-since-woolworths",
+   "key": "australia-cyberattack-million-sales-woolworths",
    "headline": "Australia’s Woolworths says took $152 million sales hit since cyberattack",
-   "score": 17.7,
+   "score": 17.6,
    "bar": 12,
    "outlets": 2
   },
   {
    "key": "abounds-doubt-governments-once-trade",
    "headline": "Doubt abounds in Asia's once-hot AI trade as governments step in",
-   "score": 17.4,
+   "score": 17.3,
+   "bar": 12,
+   "outlets": 2
+  },
+  {
+   "key": "disrupts-flights-indigo-microsoft-outage",
+   "headline": "Microsoft Azure Outage Disrupts IndiGo Flights",
+   "score": 17,
    "bar": 12,
    "outlets": 2
   }
