@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-14T17:21:01+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49253084160",
+ "generated_myt": "2026-12-14T17:37:32+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49255745603",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-14T17:21:01+08:00",
-   "secs": 15.2,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-14T17:35:58+08:00",
+   "secs": 21.1,
+   "action": "Picked: Britain ‘almost certain’ Russia behind energy cyberattack, PM Burnham says (5 outlet(s), AI: security 4/5)",
+   "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-14T17:16:20+08:00",
-   "secs": 9.0,
-   "action": "Wrote 1 poster + caption (numbers · The 100MW data centre capacity figure is the single striking number. · AWS and EDB signing an MOU for 100MW in Singapore sta",
-   "story_id": "20261214-1715-aws-working-to-add-100mw-of-new-data-cen"
+   "last_myt": "2026-12-14T17:37:29+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-14T17:16:20+08:00",
+   "last_myt": "2026-12-14T17:37:29+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261214-1715-aws-working-to-add-100mw-of-new-data-cen"
+   "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-14T17:16:57+08:00",
-   "secs": 25.6,
-   "action": "Rendered 1 slides",
-   "story_id": "20261214-1715-aws-working-to-add-100mw-of-new-data-cen"
+   "status": "held",
+   "last_myt": "2026-12-14T17:37:32+08:00",
+   "secs": 3.4,
+   "action": "no real photo found for the poster",
+   "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-14T17:17:00+08:00",
-   "secs": 2.9,
-   "action": "Looks good",
-   "story_id": "20261214-1715-aws-working-to-add-100mw-of-new-data-cen"
+   "status": "error",
+   "last_myt": "2026-12-14T17:37:32+08:00",
+   "secs": 0.0,
+   "action": "Review failed: no slides to review",
+   "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
   },
   "publisher": {
    "status": "ok",
@@ -46,78 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T12:15:58+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 15.4,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-14T12:21:19+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Microsoft Azure Faces Outage Across Multiple Regions (3 outlet(s), AI: security 5/5)",
-   "secs": 27.5,
-   "story_id": "20261214-1220-microsoft-azure-faces-outage-across-mult"
-  },
-  {
-   "at": "2026-12-14T12:21:38+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The 64 affected Azure regions, including Malaysia West, is the single striking number. · One poster states that Azure's outa",
-   "secs": 13.8,
-   "story_id": "20261214-1220-microsoft-azure-faces-outage-across-mult"
-  },
-  {
-   "at": "2026-12-14T12:21:38+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261214-1220-microsoft-azure-faces-outage-across-mult"
-  },
-  {
-   "at": "2026-12-14T12:22:34+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 45.1,
-   "story_id": "20261214-1220-microsoft-azure-faces-outage-across-mult"
-  },
-  {
-   "at": "2026-12-14T12:22:39+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The picture is a dim, brownish architectural rendering of an office campus (Redmond HQ). It looks lik",
-   "secs": 4.7,
-   "story_id": "20261214-1220-microsoft-azure-faces-outage-across-mult"
-  },
-  {
-   "at": "2026-12-14T12:22:47+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261214-1220-microsoft-azure-faces-outage-across-mult"
-  },
-  {
-   "at": "2026-12-14T12:22:49+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 1.9,
-   "story_id": "20261214-1220-microsoft-azure-faces-outage-across-mult"
-  },
-  {
-   "at": "2026-12-14T12:22:49+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.1,
-   "story_id": "20261214-1220-microsoft-azure-faces-outage-across-mult"
-  },
   {
    "at": "2026-12-14T12:22:55+08:00",
    "agent": "publisher",
@@ -525,6 +453,78 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 15.2,
    "story_id": null
+  },
+  {
+   "at": "2026-12-14T17:35:58+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Britain ‘almost certain’ Russia behind energy cyberattack, PM Burnham says (5 outlet(s), AI: security 4/5)",
+   "secs": 21.1,
+   "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
+  },
+  {
+   "at": "2026-12-14T17:36:19+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single fact is the UK's public accusation that Russia's FSB carried out the June energy-sector c · One poster states the",
+   "secs": 15.3,
+   "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
+  },
+  {
+   "at": "2026-12-14T17:36:19+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'We will not tolerate state-backed attacks on our c' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
+  },
+  {
+   "at": "2026-12-14T17:37:15+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 30.0,
+   "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
+  },
+  {
+   "at": "2026-12-14T17:37:21+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'We will not tolerate state-backed attacks on o",
+   "secs": 5.7,
+   "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
+  },
+  {
+   "at": "2026-12-14T17:37:29+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
+  },
+  {
+   "at": "2026-12-14T17:37:29+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
+  },
+  {
+   "at": "2026-12-14T17:37:32+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 3.4,
+   "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
+  },
+  {
+   "at": "2026-12-14T17:37:32+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.0,
+   "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
   }
  ]
 }

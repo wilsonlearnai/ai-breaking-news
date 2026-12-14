@@ -1,0 +1,73 @@
+{
+ "key": "behind-britain-burnham-certain-cyberattack",
+ "score": 39.5,
+ "outlets": 5,
+ "tech": 3,
+ "my": false,
+ "age_h": 2.5,
+ "headline": "Britain ‘almost certain’ Russia behind energy cyberattack, PM Burnham says",
+ "first_seen": "2026-12-14T07:04:00+00:00",
+ "sources": [
+  {
+   "outlet": "Straits Times Tech",
+   "title": "Britain ‘almost certain’ Russia behind energy cyberattack, PM Burnham says",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMUZQMTVOZHFRLXB3VVgzcTY5TGtGYnpORElXcGtrWEVZZHJEWXhhUEZBemNHcFY4MzRjbWZaRjlMeG1UbTFwWWFoT3B4YTlhNk9mdnNyZ0Q1ZjR4LVd5YVNMQlQ5b2tkY1BGT29fbXNPeklzaHZPb2RncjRPeFRneHFQYkVSNWRpaEJFU0Z5UkJlLTdBeGZqZmNySmNhT0Nad3JsNVlvcl8?oc=5",
+   "date": "2026-12-14T07:04:00+00:00",
+   "summary": "Britain ‘almost certain’ Russia behind energy cyberattack, PM Burnham says The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.73
+  },
+  {
+   "outlet": "The Edge Malaysia",
+   "title": "UK 'almost certain' Russia behind energy cyberattack, Burnham says",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qMk9YT0ZJdjVPWkxNd0JuR1JxZjVIaXJLY0lZWDgtTGllVlIyMVJGQ1NQS2pqV3ZxWFE5UWVMb0QtNE5FcjNBQnRFZ2ZWd1BI?oc=5",
+   "date": "2026-12-14T07:09:51+00:00",
+   "summary": "UK 'almost certain' Russia behind energy cyberattack, Burnham says The Edge Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.71
+  },
+  {
+   "outlet": "Reuters",
+   "title": "UK 'almost certain' Russia behind energy cyberattack, Burnham says",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb2hBSjVGSHFhRVhjWHkwR3F6NHZRNGw5Ui1WY2xyVTRCOFlfVVozUW9vRUlWbllOMEdDNFJ2Sl9BQlJDa01DcllXZFFia2FlT1VHWi1yZkZJMzhacWpfNVU3TGFzQWdid1J3VEpYTWFMcGN1NVQwZ1JjTnY5T3Vhd0xWRW5waWxWNU5tRU1oM2wwS1pvUG1zNlJmYVdySms2dGd6UEFhREdsaU1p?oc=5",
+   "date": "2026-12-14T07:18:40+00:00",
+   "summary": "UK 'almost certain' Russia behind energy cyberattack, Burnham says Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.71
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "UK accuses Russia of cyberattack on energy sector",
+   "url": "https://www.channelnewsasia.com/world/uk-accuses-russia-cyberattack-energy-sector-6714761",
+   "date": "2026-12-14T09:27:17+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--O8dLY6jV--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-14T071826Z_1_LYNXNPEMBD0IW_RTROPTP_3_G20-SUMMIT-BRITAIN.JPG?itok=X1R9gI6P",
+   "readable": true,
+   "rel": 0.62
+  },
+  {
+   "outlet": "The Guardian",
+   "title": "UK accuses Russia of launching major cyber-attack on energy sector",
+   "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+   "date": "2026-12-14T08:05:06+00:00",
+   "summary": "PM promises ‘robust response’ to first known attack of its kind against Britain by hacking group linked to FSB How ‘FSB Centre 16’ has escalated Russian cyber-attacks against UK Russia launched a major cyber-attack on British energy systems, the UK has said, the first known strike of its kind against Britain by a state-sponsored hacking group linked to Russian intelligence. Andy Burnham said the UK would place sanctions on FSB Centre 16 for the attempted targeting of the UK’s energy sector in Ju",
+   "image_url": "https://i.guim.co.uk/img/media/9aec3a7ea223ddfacdf3009f408f7c1ed6829fec/1034_73_4390_3512/master/4390.jpg?width=140&quality=85&auto=format&fit=max&s=f50bb0bd13cbd16e5b44bd1c5654ac83",
+   "readable": true,
+   "rel": 0.43
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "UK blames Russia for energy-sector cyberattack; fresh attribution reported hours ago by many outlets.",
+  "outlets": 5
+ }
+}

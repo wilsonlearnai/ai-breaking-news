@@ -1,0 +1,82 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": true,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single fact is the UK's public accusation that Russia's FSB carried out the June energy-sector cyberattack.",
+ "slide_plan_reason": "One poster states the UK accusation against Russia, labelled as unconfirmed, with a single full-frame place photo.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "英国指控俄罗斯\n6月攻击能源业",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / The Guardian",
+   "hero": "",
+   "sub": "指控，未证实",
+   "bg_wiki": "",
+   "front_query": "10 Downing Street London",
+   "bg_query": "UK energy grid National Grid",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "伦敦，12月14日 —— 英国指控俄罗斯今年6月对英国能源业发动网络攻击，并宣布制裁 FSB Centre 16。",
+  "首相 Andy Burnham 办公室表示，俄罗斯 FSB 安全机构“几乎可以肯定”发动了这起攻击。声明称这是俄罗斯国家首次对英国发动此类攻击。",
+  "英国方面表示，攻击影响有限，没有在任何时候威胁到国家能源供应。",
+  "「我们不会容忍针对我们关键基础设施或盟友的国家支持攻击。」Burnham 在声明中说。",
+  "早前，英国指 FSB 同一单位也在2025年12月对波兰能源网络发动网络行动。",
+  "来源：CNA / The Guardian"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "UK accused Russia of June cyberattack on energy sector",
+   "verbatim": "Britain on Monday (Dec 14) accused Russia of being behind an unprecedented cyberattack on Britain's energy sector in June",
+   "url": "https://www.channelnewsasia.com/world/uk-accuses-russia-cyberattack-energy-sector-6714761"
+  },
+  {
+   "claim": "UK sanctioned FSB Centre 16",
+   "verbatim": "The UK has sanctioned FSB Centre 16 in response.",
+   "url": "https://www.channelnewsasia.com/world/uk-accuses-russia-cyberattack-energy-sector-6714761"
+  },
+  {
+   "claim": "First known attack of its kind by Russian state against UK",
+   "verbatim": "the first known of its kind by the Russian state against the UK",
+   "url": "https://www.channelnewsasia.com/world/uk-accuses-russia-cyberattack-energy-sector-6714761"
+  },
+  {
+   "claim": "Energy supply not threatened",
+   "verbatim": "at no point threatened the country's energy supply",
+   "url": "https://www.channelnewsasia.com/world/uk-accuses-russia-cyberattack-energy-sector-6714761"
+  },
+  {
+   "claim": "Burnham quote",
+   "verbatim": "We will not tolerate state-backed attacks on our critical infrastructure or on our allies",
+   "url": "https://www.channelnewsasia.com/world/uk-accuses-russia-cyberattack-energy-sector-6714761"
+  },
+  {
+   "claim": "Same FSB unit targeted Poland December 2025",
+   "verbatim": "The FSB unit was also behind an offensive cyber operation against Poland’s energy grid in December 2025",
+   "url": "https://www.channelnewsasia.com/world/uk-accuses-russia-cyberattack-energy-sector-6714761"
+  },
+  {
+   "claim": "FSB almost certainly carried out attack",
+   "verbatim": "Russia's FSB security services \"almost certainly carried out an offensive cyber-attack against a target in Britain's energy sector\"",
+   "url": "https://www.channelnewsasia.com/world/uk-accuses-russia-cyberattack-energy-sector-6714761"
+  }
+ ]
+}

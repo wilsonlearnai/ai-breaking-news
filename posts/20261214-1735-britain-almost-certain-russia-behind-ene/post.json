@@ -1,0 +1,28 @@
+{
+ "meta": {
+  "date": "14 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "英国指控俄罗斯\n6月攻击能源业",
+   "sub": "指控，未证实",
+   "layout": "poster",
+   "source": "The Guardian",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-1735-britain-almost-certain-russia-behind-ene/web_f72801a4.jpg",
+   "credit": "图片：Tripadvisor",
+   "_src": "https://www.tripadvisor.com/Attraction_Review-g298484-d18856507-Reviews-State_Security_Building_Lubyanka-Moscow_Central_Russia.html",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-1735-britain-almost-certain-russia-behind-ene/web_dd5faa3d.jpg",
+   "bg_credit": "背景：Wikipedia",
+   "_bg_src": "https://en.wikipedia.org/wiki/10_Downing_Street",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-1735-britain-almost-certain-russia-behind-ene/cut_main.png"
+  }
+ ]
+}
