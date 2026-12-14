@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-15T07:12:03+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49416525174",
+ "generated_myt": "2026-12-15T07:16:00+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49417409529",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-15T07:11:16+08:00",
-   "secs": 23.8,
-   "action": "Picked: Cloudflare signs $8.6 billion AI deal, raises revenue forecasts (3 outlet(s), AI: deal 4/5)",
-   "story_id": "20261215-0710-cloudflare-signs-8-6-billion-ai-deal-rai"
+   "status": "skipped",
+   "last_myt": "2026-12-15T07:16:00+08:00",
+   "secs": 15.8,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-15T03:21:13+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261215-0311-openai-claims-chatgpt-will-use-your-comp"
-  },
   {
    "at": "2026-12-15T03:22:13+08:00",
    "agent": "designer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; IG auto-post off",
    "secs": null,
    "story_id": "20261215-0710-cloudflare-signs-8-6-billion-ai-deal-rai"
+  },
+  {
+   "at": "2026-12-15T07:16:00+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 15.8,
+   "story_id": null
   }
  ]
 }
