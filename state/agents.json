@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-14T23:53:27+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49326875140",
+ "generated_myt": "2026-12-14T23:55:58+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49327932410",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-14T23:51:20+08:00",
-   "secs": 15.7,
-   "action": "Picked: ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute head (1 outlet(s), AI: policy 4/5)",
-   "story_id": "20261214-2351-asml-a-company-crucial-to-nvidia-s-ai-ch"
+   "status": "skipped",
+   "last_myt": "2026-12-14T23:55:58+08:00",
+   "secs": 16.0,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T18:21:04+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 20.1,
-   "story_id": null
-  },
   {
    "at": "2026-12-14T18:51:06+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; IG auto-post off",
    "secs": null,
    "story_id": "20261214-2351-asml-a-company-crucial-to-nvidia-s-ai-ch"
+  },
+  {
+   "at": "2026-12-14T23:55:58+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 16.0,
+   "story_id": null
   }
  ]
 }
