@@ -1,0 +1,82 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single fact is Apple delaying Siri Recap and Live Rewind on Apple Watch.",
+ "slide_plan_reason": "One standalone fact: Apple delays two named AI listening features for Apple Watch.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Apple 推迟\nSiri Recap 和\nLive Rewind",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC / CNA / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Apple Watch Series 12",
+   "bg_query": "Apple Park headquarters Cupertino",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月14日 —— Apple 宣布推迟 Apple Watch 的 Siri Recap 和 Live Rewind 两项 AI 功能的公开发布。",
+  "Apple 发言人向 CNBC 表示，公司将继续优化这两项功能，并处理来自用户和更广泛社群的反馈。两项功能原定于周一随新软件一同推出。",
+  "「这两项功能将继续留在开发者版和公开 beta 版，我们期待很快让更多用户使用。」Apple 发言人说。",
+  "据 Bloomberg 报道，Apple 因隐私问题无限期推迟这些功能。Live Rewind 可生成对话前 15 秒的文字记录。",
+  "此前，Apple 在9月发布 iPhone 18 和 Apple Watch Series 12 时公布了这些功能。部分隐私倡导者指出，未同意被录音的人可能出现在他人的笔记中。",
+  "来源：CNBC / CNA / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Apple"
+ ],
+ "facts": [
+  {
+   "claim": "Apple delays Siri Recap and Live Rewind",
+   "verbatim": "We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community",
+   "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html"
+  },
+  {
+   "claim": "Quote about betas",
+   "verbatim": "Both features will remain in the developer and public betas and we look forward to bringing them to more users soon",
+   "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html"
+  },
+  {
+   "claim": "Indefinite delay over privacy per Bloomberg",
+   "verbatim": "Apple is indefinitely delaying the launch of AI-based listening and conversation analysis features on its smartwatches over privacy implication concerns",
+   "url": "https://www.channelnewsasia.com/business/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-news-reports-6716076"
+  },
+  {
+   "claim": "Live Rewind 15 seconds",
+   "verbatim": "Live Rewind can produce a short transcript of the previous 15 seconds of a conversation.",
+   "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html"
+  },
+  {
+   "claim": "September announcement",
+   "verbatim": "In September, Apple announced the new listening tools alongside the launch of the iPhone 18 and Apple Watch Series 12",
+   "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html"
+  },
+  {
+   "claim": "Privacy advocates concern",
+   "verbatim": "people who didn't consent to be recorded may end up in another person's notes",
+   "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html"
+  },
+  {
+   "claim": "Expected release Monday",
+   "verbatim": "were expected to be released on Monday alongside new software for Apple devices",
+   "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html"
+  }
+ ]
+}

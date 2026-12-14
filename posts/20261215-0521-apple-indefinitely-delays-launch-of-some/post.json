@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "15 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Apple 推迟\nSiri Recap 和\nLive Rewind",
+   "layout": "poster",
+   "source": "CNBC",
+   "cutout_kind": "object",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261215-0521-apple-indefinitely-delays-launch-of-some/web_25e06c6e.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Apple_Watch_Sport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

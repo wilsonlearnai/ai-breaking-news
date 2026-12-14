@@ -1,0 +1,63 @@
+{
+ "key": "bloomberg-features-indefinitely-powered-smartwatch",
+ "score": 32.6,
+ "outlets": 4,
+ "tech": 10,
+ "my": false,
+ "age_h": 2.4,
+ "headline": "Apple indefinitely delays launch of some AI-powered smartwatch features, Bloomberg News reports",
+ "first_seen": "2026-12-14T18:56:09+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Apple indefinitely delays launch of some AI-powered smartwatch features, Bloomberg News reports",
+   "url": "https://www.channelnewsasia.com/business/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-news-reports-6716076",
+   "date": "2026-12-14T21:13:45+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--AWX1wJrW--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-14T210838Z_1_LYNXNPEMBD20G_RTROPTP_3_APPLE-EVENT.JPG?itok=N_0n9JFV",
+   "readable": true,
+   "rel": 0.68
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Apple indefinitely delays launch of some AI-powered smartwatch features, Bloomberg News reports",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMWhlUHBaZk5DT01YazlLR0pCWkMzbUxNX0FMaXNxdjltdGZtcGNDT1NSSFVtR3h1NWNuTlFsUHQ5bGNna2xtVXNRcG5ldTAwdmxZRnM1WGdUN1BMeURPMG1XRDdDOEM0ci1oQ2tLU25hZWUzQWlfZEZ6NmdySXdSdWxRbVlwRlFDLVNySDNuSmU5bnFhdWp6bm9SY0JpZWRaMEhvanllckhtNFhYUjRDNmFFWUYtVEozQ3FWV3hZVnk2ZTlza2toSXh6aHg1WHJXTFNUNG5B?oc=5",
+   "date": "2026-12-14T21:13:56+00:00",
+   "summary": "Apple indefinitely delays launch of some AI-powered smartwatch features, Bloomberg News reports Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.68
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "Apple Delays Controversial Watch AI Listening Features Indefinitely",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/apple-delays-controversial-watch-ai-listening-features-indefinitely",
+   "date": "2026-12-14T18:56:09+00:00",
+   "summary": "Apple Inc. is indefinitely delaying a set of artificial intelligence-based listening and conversation analysis features for its smartwatches after the technology sparked controversy over its privacy implications.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.58
+  },
+  {
+   "outlet": "CNBC",
+   "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
+   "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
+   "date": "2026-12-14T19:46:06+00:00",
+   "summary": "The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.55
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "Apple indefinitely delays some AI smartwatch features, per Bloomberg; affects many Apple Watch users.",
+  "outlets": 4
+ }
+}

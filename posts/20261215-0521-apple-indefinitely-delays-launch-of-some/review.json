@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The text is readable and there is no blank area. The picture is a major problem: it is an old Apple Watch Sport store display that doesn't fit a story about delayed Siri and Live Rewind software. The headline is also weak as a hook.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The photo is a tilted, low-quality shot of the original Apple Watch Sport display in a store. It is an old model, not the Series 12 and not related to delayed Siri Recap or Live Rewind software features. It also shows a visible \"WATCH SPORT\" wordmark.",
+   "fix": "Use a clear, current photo that fits the story, such as an iPhone or Apple Watch showing Siri or an Apple Park/Apple event shot. Do not use the old tilted store display."
+  },
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "The headline says only that Apple delayed two feature names. It gives no striking fact, such as why it was delayed, for how long, or what the features do. A reader who doesn't know the names has no reason to stop.",
+   "fix": "Add the striking fact, for example how long the delay is or what the features do, such as \"Apple 推迟 Siri 新功能 ...\"."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-15T04:21:03+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49383524559",
+ "generated_myt": "2026-12-15T05:22:50+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49395635360",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-15T04:21:03+08:00",
-   "secs": 16.9,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-15T05:21:28+08:00",
+   "secs": 26.9,
+   "action": "Picked: Apple indefinitely delays launch of some AI-powered smartwatch features, Bloomberg News re (4 outlet(s), AI: launch 4/5)",
+   "story_id": "20261215-0521-apple-indefinitely-delays-launch-of-some"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-15T04:17:07+08:00",
-   "secs": 9.4,
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is the UK CMA interim order forcing Meta to let rival AI agents operate o · One regulator action ",
-   "story_id": "20261215-0416-uk-s-competition-watchdog-orders-meta-to"
+   "last_myt": "2026-12-15T05:22:33+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261215-0521-apple-indefinitely-delays-launch-of-some"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-15T04:17:07+08:00",
+   "last_myt": "2026-12-15T05:22:33+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261215-0416-uk-s-competition-watchdog-orders-meta-to"
+   "story_id": "20261215-0521-apple-indefinitely-delays-launch-of-some"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-15T04:18:05+08:00",
-   "secs": 46.6,
+   "last_myt": "2026-12-15T05:22:21+08:00",
+   "secs": 23.9,
    "action": "Rendered 1 slides",
-   "story_id": "20261215-0416-uk-s-competition-watchdog-orders-meta-to"
+   "story_id": "20261215-0521-apple-indefinitely-delays-launch-of-some"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-15T04:18:08+08:00",
-   "secs": 3.2,
-   "action": "Looks good",
-   "story_id": "20261215-0416-uk-s-competition-watchdog-orders-meta-to"
+   "status": "held",
+   "last_myt": "2026-12-15T05:22:50+08:00",
+   "secs": 5.6,
+   "action": "Held: slide 1 bad_photo: The photo is a tilted, low-quality shot of the original Apple Watch Sport display in a store. It is an old model, not the",
+   "story_id": "20261215-0521-apple-indefinitely-delays-launch-of-some"
   },
   "publisher": {
    "status": "ok",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T22:57:27+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
-  },
-  {
-   "at": "2026-12-14T22:57:27+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
-  },
-  {
-   "at": "2026-12-14T22:57:28+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 1.2,
-   "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
-  },
-  {
-   "at": "2026-12-14T22:57:28+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.1,
-   "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
-  },
-  {
-   "at": "2026-12-14T22:57:32+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
-  },
-  {
-   "at": "2026-12-14T23:01:27+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: US Supreme Court turns down Apple Watch import ban case (4 outlet(s), AI: legal 4/5)",
-   "secs": 29.5,
-   "story_id": "20261214-2300-us-supreme-court-turns-down-apple-watch"
-  },
-  {
-   "at": "2026-12-14T23:01:43+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is the US Supreme Court declining to hear Apple's Apple Watch import ban · One poster states the ",
-   "secs": 10.9,
-   "story_id": "20261214-2300-us-supreme-court-turns-down-apple-watch"
-  },
-  {
-   "at": "2026-12-14T23:01:43+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261214-2300-us-supreme-court-turns-down-apple-watch"
-  },
   {
    "at": "2026-12-14T23:02:20+08:00",
    "agent": "designer",
@@ -525,6 +461,70 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 16.9,
    "story_id": null
+  },
+  {
+   "at": "2026-12-15T05:21:28+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Apple indefinitely delays launch of some AI-powered smartwatch features, Bloomberg News re (4 outlet(s), AI: launch 4/5)",
+   "secs": 26.9,
+   "story_id": "20261215-0521-apple-indefinitely-delays-launch-of-some"
+  },
+  {
+   "at": "2026-12-15T05:21:44+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single fact is Apple delaying Siri Recap and Live Rewind on Apple Watch. · One standalone fact: Apple delays two AI list",
+   "secs": 10.4,
+   "story_id": "20261215-0521-apple-indefinitely-delays-launch-of-some"
+  },
+  {
+   "at": "2026-12-15T05:21:44+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Both features will remain in the developer and pub' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261215-0521-apple-indefinitely-delays-launch-of-some"
+  },
+  {
+   "at": "2026-12-15T05:22:21+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 23.9,
+   "story_id": "20261215-0521-apple-indefinitely-delays-launch-of-some"
+  },
+  {
+   "at": "2026-12-15T05:22:25+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'Both features will remain in the developer and",
+   "secs": 3.9,
+   "story_id": "20261215-0521-apple-indefinitely-delays-launch-of-some"
+  },
+  {
+   "at": "2026-12-15T05:22:33+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261215-0521-apple-indefinitely-delays-launch-of-some"
+  },
+  {
+   "at": "2026-12-15T05:22:33+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261215-0521-apple-indefinitely-delays-launch-of-some"
+  },
+  {
+   "at": "2026-12-15T05:22:50+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Held: slide 1 bad_photo: The photo is a tilted, low-quality shot of the original Apple Watch Sport display in a store. It is an old model, not the",
+   "secs": 5.6,
+   "story_id": "20261215-0521-apple-indefinitely-delays-launch-of-some"
   }
  ]
 }
