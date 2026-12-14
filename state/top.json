@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-14T22:15+08:00",
+ "generated_myt": "2026-12-14T22:20+08:00",
  "top": [
   {
-   "key": "challenge-foreign-homegrown-rivals-service",
+   "key": "challenge-foreign-homegrown-launch-service",
    "headline": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
    "score": 39,
    "bar": 12,
@@ -23,18 +23,18 @@
    "outlets": 4
   },
   {
-   "key": "dinner-florida-hosts-leaders-summit",
-   "headline": "Trump hosts Florida G20 summit with Mar-a-Lago dinner, but key leaders stay away",
-   "score": 28.9,
-   "bar": 12,
-   "outlets": 3
-  },
-  {
-   "key": "agencies-energy-exclusive-hacking-patent",
-   "headline": "EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows",
+   "key": "agencies-energy-hacking-patent-shows",
+   "headline": "US space, energy and patent agencies hit by new AI hacking wave, data shows",
    "score": 28.8,
    "bar": 12,
    "outlets": 4
+  },
+  {
+   "key": "dinner-florida-leaders-summit-trump",
+   "headline": "Trump hosts Florida G20 summit with Mar-a-Lago dinner, but key leaders stay away",
+   "score": 28.8,
+   "bar": 12,
+   "outlets": 3
   }
  ]
 }
