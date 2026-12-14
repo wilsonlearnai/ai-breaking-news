@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-14T12:41:14+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49213926381",
+ "generated_myt": "2026-12-14T12:50:58+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49215061701",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-14T12:41:14+08:00",
-   "secs": 24.2,
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "status": "skipped",
+   "last_myt": "2026-12-14T12:50:58+08:00",
+   "secs": 15.8,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T05:51:13+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Elevated error rates in ChatGPT, Codex (1 outlet(s), AI: launch 4/5)",
-   "secs": 25.6,
-   "story_id": "20261214-0550-elevated-error-rates-in-chatgpt-codex"
-  },
   {
    "at": "2026-12-14T05:51:34+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
    "secs": 24.2,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-14T12:50:58+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 15.8,
    "story_id": null
   }
  ]

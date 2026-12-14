@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-14T12:45+08:00",
+ "generated_myt": "2026-12-14T12:50+08:00",
  "top": [
   {
-   "key": "australian-control-cyberattacks-minister-urges",
+   "key": "australian-control-cyberattacks-human-minister",
    "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
    "score": 29,
    "bar": 12,
@@ -16,7 +16,7 @@
    "outlets": 3
   },
   {
-   "key": "cancels-flights-indigo-microsoft-services",
+   "key": "cancels-flights-microsoft-outage-services",
    "headline": "IndiGo cancels flights amid Microsoft services outage",
    "score": 28,
    "bar": 12,
@@ -25,7 +25,7 @@
   {
    "key": "anthropic-know-models-warns-work",
    "headline": "Anthropic CEO warns ‘we don’t know how’ AI models work",
-   "score": 24.5,
+   "score": 24.4,
    "bar": 12,
    "outlets": 2
   },
