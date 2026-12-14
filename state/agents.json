@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-15T03:22:19+08:00",
+ "generated_myt": "2026-12-15T03:22:28+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49369197429",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "ok",
-   "last_myt": "2026-12-15T02:27:26+08:00",
+   "last_myt": "2026-12-15T03:22:28+08:00",
    "secs": null,
    "action": "Telegram sent; IG auto-post off",
-   "story_id": "20261215-0225-disney-tiktok-to-bring-short-form-creato"
+   "story_id": "20261215-0311-openai-claims-chatgpt-will-use-your-comp"
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T20:26:00+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 16.4,
-   "story_id": null
-  },
   {
    "at": "2026-12-14T21:16:12+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good (1 small notes)",
    "secs": 5.6,
+   "story_id": "20261215-0311-openai-claims-chatgpt-will-use-your-comp"
+  },
+  {
+   "at": "2026-12-15T03:22:28+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; IG auto-post off",
+   "secs": null,
    "story_id": "20261215-0311-openai-claims-chatgpt-will-use-your-comp"
   }
  ]
