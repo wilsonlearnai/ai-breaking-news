@@ -1,0 +1,66 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The US$8.6B seven-year deal is the one striking number that stands on its own.",
+ "slide_plan_reason": "One poster: Cloudflare signed a deal worth more than US$8.6B with an AI company.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Cloudflare 签\n逾 US$8.6B\n七年 AI 合约",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Cloudflare headquarters San Francisco",
+   "bg_query": "Cloudflare data centre",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月14日 —— Cloudflare 宣布与一家未具名的美国 AI 公司签下为期七年、价值逾 US$8.6B 的协议。",
+  "Cloudflare 表示，此举是为了应对运行大规模 AI agents 所需的 computing power 的激增需求。",
+  "据 Bloomberg，这是 Cloudflare 首次与单一客户签订专用硬件容量的协议。",
+  "Cloudflare 股价在延长交易时段上涨逾 3%。",
+  "来源：CNA / Reuters / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Cloudflare"
+ ],
+ "facts": [
+  {
+   "claim": "Seven-year deal worth more than $8.6B with unnamed US AI company",
+   "verbatim": "Cloudflare said on Monday it signed a seven-year agreement worth more than $8.6 billion with an unnamed US-based AI company",
+   "url": "https://www.channelnewsasia.com/business/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-6716156"
+  },
+  {
+   "claim": "Demand for computing power to run AI agents at scale",
+   "verbatim": "as it looks to meet the surging demand for computing power needed to run AI agents at scale",
+   "url": "https://www.channelnewsasia.com/business/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-6716156"
+  },
+  {
+   "claim": "Shares rose more than 3 per cent in extended trading",
+   "verbatim": "Shares of the cloud services firm rose more than 3 per cent in extended trading.",
+   "url": "https://www.channelnewsasia.com/business/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-6716156"
+  },
+  {
+   "claim": "First agreement to dedicate hardware capacity to a single customer",
+   "verbatim": "marking its first agreement to dedicate hardware capacity to a single customer",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab"
+  }
+ ]
+}

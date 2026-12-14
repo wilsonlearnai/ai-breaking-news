@@ -1,0 +1,53 @@
+{
+ "key": "billion-cloudflare-forecasts-raises-revenue",
+ "score": 23.1,
+ "outlets": 3,
+ "tech": 5,
+ "my": false,
+ "age_h": 1.9,
+ "headline": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts",
+ "first_seen": "2026-12-14T21:15:00+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts",
+   "url": "https://www.channelnewsasia.com/business/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-6716156",
+   "date": "2026-12-14T22:17:36+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--Gq6SH9PD--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-14T223128Z_2_LYNXNPEMBD24F_RTROPTP_3_AI-ENCRYPTION.JPG?itok=uyW3QuBg",
+   "readable": true,
+   "rel": 0.8
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdjhMNjh2THYtRzFKNERVRDRPVjZ3Q2Njek9pLW5WMFl1OGhRQ1dHUndIOGtRTVBUTkVmQUhyRUJjakJ6ekZOX1dNUU94OVAtRlFEcmdwWllmM3lRZlFjV0hVdllid1ZQTEhjYVFDNE04ekdEaEpJUUo3M3hjNWhwWDRfWlhUYXNEZXpTLXRLV1otd2NjdFdqXzNkcHhyN3ZseDZUVmVHNjZTZjg?oc=5",
+   "date": "2026-12-14T22:31:53+00:00",
+   "summary": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.8
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "Cloudflare Signs $8.6 Billion Computing Deal With Top AI Lab",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab",
+   "date": "2026-12-14T21:15:00+00:00",
+   "summary": "Cloudflare Inc. said it signed a seven-year deal worth more than $8.6 billion with a leading US-based AI company for computing infrastructure, marking its first agreement to dedicate hardware capacity to a single customer.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.6
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "Cloudflare announces $8.6B AI deal and raises revenue forecasts, major tech company news.",
+  "outlets": 3
+ }
+}

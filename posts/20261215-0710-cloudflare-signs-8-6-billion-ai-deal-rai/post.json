@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "15 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Cloudflare 签\n逾 US$86亿\n七年 AI 合约",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261215-0710-cloudflare-signs-8-6-billion-ai-deal-rai/web_4b33dcd0.jpg",
+   "credit": "图片：DLR Group",
+   "_src": "https://www.dlrgroup.com/work/cloudflare-san-francisco-headquarters/",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

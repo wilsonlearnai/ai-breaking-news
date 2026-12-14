@@ -614,5 +614,19 @@
   "audience_fit": 4,
   "reason": "Kodiak launches fully driverless long-haul trucking for IKEA in Texas, a milestone for autonomous freight.",
   "outlets": 2
+ },
+ "billion-cloudflare-forecasts-raises-revenue": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "Cloudflare announces $8.6B AI deal and raises revenue forecasts, major tech company news.",
+  "outlets": 3
+ },
+ "concerns-florida-investigating-privacy-states": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 4,
+  "reason": "Florida joins states investigating Meta's Muse AI agent over privacy concerns.",
+  "outlets": 2
  }
 }
