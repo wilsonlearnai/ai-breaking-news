@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-14T18:17:56+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49262965617",
+ "generated_myt": "2026-12-14T18:21:04+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49263846969",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-14T18:16:05+08:00",
-   "secs": 20.0,
-   "action": "Picked: Wall Street bullish on Anthropic as analysts initiate coverage after IPO (4 outlet(s), AI: market 5/5)",
-   "story_id": "20261214-1815-wall-street-bullish-on-anthropic-as-anal"
+   "last_myt": "2026-12-14T18:21:04+08:00",
+   "secs": 20.1,
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T13:22:02+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 wrong_face: The photo is a promotional screenshot of Instagram app screens with a close-up of an unrelated woman",
-   "secs": 5.5,
-   "story_id": "20261214-1320-meta-outage-whatsapp-facebook-and-instag"
-  },
   {
    "at": "2026-12-14T13:22:09+08:00",
    "agent": "writer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261214-1815-wall-street-bullish-on-anthropic-as-anal"
+  },
+  {
+   "at": "2026-12-14T18:21:04+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "secs": 20.1,
+   "story_id": null
   }
  ]
 }
