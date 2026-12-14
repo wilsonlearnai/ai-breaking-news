@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-15T04:45+08:00",
+ "generated_myt": "2026-12-15T04:50+08:00",
  "top": [
   {
    "key": "disrupting-flights-hundreds-indigo-microsoft",
@@ -9,18 +9,18 @@
    "outlets": 7
   },
   {
+   "key": "agent-gemini-google-meta-takes",
+   "headline": "Google Takes on Meta’s Muse With Gemini Agent",
+   "score": 40.2,
+   "bar": 12,
+   "outlets": 6
+  },
+  {
    "key": "foreign-homegrown-launch-service-taking",
    "headline": "South Korea to launch free homegrown AI service taking on foreign rivals",
    "score": 39,
    "bar": 12,
    "outlets": 6
-  },
-  {
-   "key": "agent-gemini-google-muse-takes",
-   "headline": "Google Takes on Meta’s Muse With Gemini Agent",
-   "score": 36.2,
-   "bar": 12,
-   "outlets": 5
   },
   {
    "key": "anthropic-know-models-warns-work",
@@ -30,7 +30,7 @@
    "outlets": 5
   },
   {
-   "key": "anthropic-bullish-concerns-expiry-lockup",
+   "key": "anthropic-bullish-concerns-lockup-offset",
    "headline": "Anthropic rises as bullish Wall St calls help offset lockup expiry concerns",
    "score": 31,
    "bar": 12,
