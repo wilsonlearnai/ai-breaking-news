@@ -1,14 +1,14 @@
 {
- "generated_myt": "2026-12-14T19:01+08:00",
+ "generated_myt": "2026-12-14T20:02+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-14T19:00+08:00",
+ "last_run_myt": "2026-12-14T20:00+08:00",
  "runs_24h": 290,
  "failed_runs_24h": 0,
  "avg_gap_min": 5.0,
  "max_gap_min": 5.5,
  "stories_24h": {
-  "held": 10,
+  "held": 11,
   "ready": 5
  },
  "stories": [
@@ -101,6 +101,12 @@
    "status": "ready",
    "headline": "Can’t send photos on WhatsApp? Meta’s apps are acting up",
    "why": ""
+  },
+  {
+   "at": "2026-12-14T19:35+08:00",
+   "status": "held",
+   "headline": "EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows",
+   "why": "Reviewer: slide 1 bad_photo: The picture is a generic office building pasted onto an aerial photo of a campus (Oak Ridge background). The cut-out building has hard, unnatural edges and looks like a ghosted composite. Nothing in it identifies NASA or a hack, so it doesn't fit the story."
   }
  ],
  "failing_feeds": {},
