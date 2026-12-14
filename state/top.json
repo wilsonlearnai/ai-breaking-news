@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-14T21:15+08:00",
+ "generated_myt": "2026-12-14T21:20+08:00",
  "top": [
   {
-   "key": "challenge-foreign-homegrown-launch-service",
+   "key": "challenge-foreign-homegrown-rivals-service",
    "headline": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
    "score": 39,
    "bar": 12,
    "outlets": 6
   },
   {
-   "key": "britain-burnham-certain-cyberattack-russia",
+   "key": "britain-burnham-certain-cyberattack-energy",
    "headline": "Britain ‘almost certain’ Russia behind energy cyberattack, PM Burnham says",
    "score": 38,
    "bar": 12,
@@ -23,18 +23,18 @@
    "outlets": 5
   },
   {
-   "key": "dinner-florida-hosts-leaders-summit",
-   "headline": "Trump hosts Florida G20 summit with Mar-a-Lago dinner, but key leaders stay away",
-   "score": 29.9,
-   "bar": 12,
-   "outlets": 3
-  },
-  {
    "key": "agencies-energy-hacking-patent-shows",
    "headline": "US space, energy and patent agencies hit by new AI hacking wave, data shows",
    "score": 29.8,
    "bar": 12,
    "outlets": 4
+  },
+  {
+   "key": "dinner-florida-leaders-summit-trump",
+   "headline": "Trump hosts Florida G20 summit with Mar-a-Lago dinner, but key leaders stay away",
+   "score": 29.8,
+   "bar": 12,
+   "outlets": 3
   }
  ]
 }
