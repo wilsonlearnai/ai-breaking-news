@@ -1,0 +1,15 @@
+12月14日 —— Microsoft Azure 出现全球故障，Azure Status 页面显示 64 个区域被标记警告，包括 Malaysia West。
+
+Microsoft 表示，Azure Storage 基础设施部分出现问题，约在马来西亚时间凌晨 1:30 被发现，部分客户无法访问 storage 资源。
+
+Microsoft 指问题与管理 Azure Storage 服务器的软件组件 Host Agent (RDAgent) 有关。初步调查没有发现网络安全事件的证据。
+
+据 NDTV 报道，印度的 IndiGo 出现技术问题，造成超过 250 个航班取消和时间表调整。
+
+Microsoft 在马来西亚时间 9:31am 的更新中表示，约 80% 受影响的 virtual machines 已恢复，部分 storage clusters 仍需进一步调查和人工修复。
+
+来源：SoyaCincau / Lowyat.NET
+
+图片：Datacenters.com 背景：Microsoft Learn
+
+#AI快讯 #Azure

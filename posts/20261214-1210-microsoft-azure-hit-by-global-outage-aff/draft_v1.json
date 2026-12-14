@@ -1,0 +1,87 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "64 个区域被标记警告是最具体、可独立成立的数字。",
+ "slide_plan_reason": "单一事实：Azure 全球故障影响 64 个区域。",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Azure 全球故障\n64 个区域\n出现警告",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "SoyaCincau / Lowyat.NET",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Microsoft Azure data center",
+   "bg_query": "Microsoft Azure status page",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月14日 —— Microsoft Azure 出现全球故障，Azure Status 页面显示 64 个区域被标记警告，包括 Malaysia West。",
+  "Microsoft 表示，Azure Storage 基础设施部分出现问题，约在马来西亚时间凌晨 1:30 被发现，部分客户无法访问 storage 资源。",
+  "Microsoft 指问题与管理 Azure Storage 服务器的软件组件 Host Agent (RDAgent) 有关。初步调查没有发现网络安全事件的证据。",
+  "据 NDTV 报道，印度的 IndiGo 出现技术问题，造成超过 250 个航班取消和时间表调整。",
+  "Microsoft 在马来西亚时间 9:31am 的更新中表示，约 80% 受影响的 virtual machines 已恢复，部分 storage clusters 仍需进一步调查和人工修复。",
+  "来源：SoyaCincau / Lowyat.NET"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Azure"
+ ],
+ "facts": [
+  {
+   "claim": "64 regions flagged with warnings",
+   "verbatim": "a quick check on the Azure Status page reveals that 64 regions have been flagged with warnings across the Americas, Europe, Asia Pacific, Middle East and Africa.",
+   "url": "https://soyacincau.com/2026/12/14/microsoft-azure-global-outage-affect-storage-infrastructure-xrs/"
+  },
+  {
+   "claim": "Malaysia West affected",
+   "verbatim": "Malaysia West is also among the affected regions with multiple services flagged with warnings",
+   "url": "https://soyacincau.com/2026/12/14/microsoft-azure-global-outage-affect-storage-infrastructure-xrs/"
+  },
+  {
+   "claim": "Started 1:30am, 14 December, Azure Storage",
+   "verbatim": "the disruption began at approximately 1:30am MYT on 14 December, affecting a subset of Azure Storage infrastructure",
+   "url": "https://www.lowyat.net/2026/411522/microsoft-azure-outage-multiple-regions/"
+  },
+  {
+   "claim": "Host Agent (RDAgent) issue",
+   "verbatim": "a software component known as Host Agent (RDAgent), which manages the underlying servers supporting Azure Storage",
+   "url": "https://www.lowyat.net/2026/411522/microsoft-azure-outage-multiple-regions/"
+  },
+  {
+   "claim": "No evidence of cybersecurity incident",
+   "verbatim": "Microsoft said its initial investigation found no evidence of a cybersecurity incident.",
+   "url": "https://www.lowyat.net/2026/411522/microsoft-azure-outage-multiple-regions/"
+  },
+  {
+   "claim": "IndiGo more than 250 cancellations per NDTV",
+   "verbatim": "According to NDTV, the country’s IndiGo airline experienced technical problems with its systems and online services, resulting in more than 250 flight cancellations and schedule adjustments.",
+   "url": "https://www.lowyat.net/2026/411522/microsoft-azure-outage-multiple-regions/"
+  },
+  {
+   "claim": "80% of VMs recovered at 9:31am MYT",
+   "verbatim": "In an update published at 9:31am MYT on 14 December, Microsoft reported that approximately 80% of affected virtual machines had recovered",
+   "url": "https://www.lowyat.net/2026/411522/microsoft-azure-outage-multiple-regions/"
+  },
+  {
+   "claim": "Some clusters still need manual recovery",
+   "verbatim": "some storage clusters still require additional investigation and manual recovery efforts.",
+   "url": "https://www.lowyat.net/2026/411522/microsoft-azure-outage-multiple-regions/"
+  }
+ ]
+}

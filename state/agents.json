@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-14T12:06:04+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49209777529",
+ "generated_myt": "2026-12-14T12:13:10+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49210369116",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-14T12:06:04+08:00",
-   "secs": 20.2,
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-14T12:11:34+08:00",
+   "secs": 34.5,
+   "action": "Picked: Microsoft Azure hit by global outage affecting over 60 regions including Malaysia (3 outlet(s), AI: security 5/5)",
+   "story_id": "20261214-1210-microsoft-azure-hit-by-global-outage-aff"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-14T12:02:55+08:00",
+   "last_myt": "2026-12-14T12:13:08+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261214-1201-microsoft-flags-outage-in-azure-services"
+   "story_id": "20261214-1210-microsoft-azure-hit-by-global-outage-aff"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-14T12:01:51+08:00",
+   "last_myt": "2026-12-14T12:11:53+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261214-1201-microsoft-flags-outage-in-azure-services"
+   "story_id": "20261214-1210-microsoft-azure-hit-by-global-outage-aff"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-14T12:02:57+08:00",
+   "last_myt": "2026-12-14T12:13:10+08:00",
    "secs": 1.8,
    "action": "no real photo found for the poster",
-   "story_id": "20261214-1201-microsoft-flags-outage-in-azure-services"
+   "story_id": "20261214-1210-microsoft-azure-hit-by-global-outage-aff"
   },
   "reviewer": {
    "status": "error",
-   "last_myt": "2026-12-14T12:02:57+08:00",
-   "secs": 0.1,
+   "last_myt": "2026-12-14T12:13:10+08:00",
+   "secs": 0.0,
    "action": "Review failed: no slides to review",
-   "story_id": "20261214-1201-microsoft-flags-outage-in-azure-services"
+   "story_id": "20261214-1210-microsoft-azure-hit-by-global-outage-aff"
   },
   "publisher": {
    "status": "held",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-13T22:46:01+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking (daily top-up mode)",
-   "secs": 14.5,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-13T22:51:06+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "31/32 feeds ok · 3 candidate(s), AI judge: none breaking (daily top-up mode)",
-   "secs": 21.2,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-13T23:10:36+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Researchers derailed AI cyberattacks with video games (2 outlet(s), AI: research 3/5)",
-   "secs": 576.0,
-   "story_id": "20261213-2301-researchers-derailed-ai-cyberattacks-wit"
-  },
-  {
-   "at": "2026-12-13T23:10:50+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single striking number is the 21% drop in objectives completed by AI agents when distracted by g · One fact: Tracebit's ",
-   "secs": 9.3,
-   "story_id": "20261213-2301-researchers-derailed-ai-cyberattacks-wit"
-  },
-  {
-   "at": "2026-12-13T23:10:50+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261213-2301-researchers-derailed-ai-cyberattacks-wit"
-  },
-  {
-   "at": "2026-12-13T23:11:15+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 24.4,
-   "story_id": "20261213-2301-researchers-derailed-ai-cyberattacks-wit"
-  },
-  {
-   "at": "2026-12-13T23:11:20+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The picture is a Tetris screenshot collage with a second game screen and a person partly visible at t",
-   "secs": 5.6,
-   "story_id": "20261213-2301-researchers-derailed-ai-cyberattacks-wit"
-  },
-  {
-   "at": "2026-12-13T23:11:28+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261213-2301-researchers-derailed-ai-cyberattacks-wit"
-  },
   {
    "at": "2026-12-13T23:11:30+08:00",
    "agent": "designer",
@@ -525,6 +461,70 @@
    "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
    "secs": 20.2,
    "story_id": null
+  },
+  {
+   "at": "2026-12-14T12:11:34+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Microsoft Azure hit by global outage affecting over 60 regions including Malaysia (3 outlet(s), AI: security 5/5)",
+   "secs": 34.5,
+   "story_id": "20261214-1210-microsoft-azure-hit-by-global-outage-aff"
+  },
+  {
+   "at": "2026-12-14T12:11:53+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · 64 个区域被标记警告是最具体、可独立成立的数字。 · 单一事实：Azure 全球故障影响 64 个区域。)",
+   "secs": 13.6,
+   "story_id": "20261214-1210-microsoft-azure-hit-by-global-outage-aff"
+  },
+  {
+   "at": "2026-12-14T12:11:53+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261214-1210-microsoft-azure-hit-by-global-outage-aff"
+  },
+  {
+   "at": "2026-12-14T12:12:54+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 43.5,
+   "story_id": "20261214-1210-microsoft-azure-hit-by-global-outage-aff"
+  },
+  {
+   "at": "2026-12-14T12:12:59+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The main picture is a rough, oddly cut-out architectural render of a building and car park. It looks",
+   "secs": 4.9,
+   "story_id": "20261214-1210-microsoft-azure-hit-by-global-outage-aff"
+  },
+  {
+   "at": "2026-12-14T12:13:08+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261214-1210-microsoft-azure-hit-by-global-outage-aff"
+  },
+  {
+   "at": "2026-12-14T12:13:10+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 1.8,
+   "story_id": "20261214-1210-microsoft-azure-hit-by-global-outage-aff"
+  },
+  {
+   "at": "2026-12-14T12:13:10+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.0,
+   "story_id": "20261214-1210-microsoft-azure-hit-by-global-outage-aff"
   }
  ]
 }

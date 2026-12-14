@@ -299,5 +299,12 @@
   "audience_fit": 5,
   "reason": "Global Azure outage across 60+ regions including Malaysia, happened hours ago, widely impactful.",
   "outlets": 2
+ },
+ "affecting-including-malaysia-microsoft-regions": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "Ongoing Azure global outage across 60+ regions including Malaysia, hitting many users and services.",
+  "outlets": 3
  }
 }

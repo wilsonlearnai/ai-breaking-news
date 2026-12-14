@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and the hook is fine. The picture is the problem: a poorly cut-out building render over a screenshot of a status page, which looks unfinished and doesn't fit the story.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The main picture is a rough, oddly cut-out architectural render of a building and car park. It looks like a ghosted, jagged cut-out pasted over a blurred screenshot of a status page. It doesn't clearly show an Azure outage or a data centre. The background is a screenshot of text (a table of region names), and its cut-off text is unreadable.",
+   "fix": "Replace it with a clean, full-frame photo of a real data centre or server racks, or an Azure logo or outage graphic. Remove the jagged cut-out and the status-page screenshot background."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
