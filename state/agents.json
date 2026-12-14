@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-15T06:22:31+08:00",
+ "generated_myt": "2026-12-15T06:22:39+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49407417044",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261215-0621-google-launches-gemini-ai-assistant-to-h"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-15T06:17:46+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-15T06:22:39+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261215-0615-kodiak-ai-launches-driverless-trucking-s"
+   "action": "Telegram sent; IG auto-post off",
+   "story_id": "20261215-0621-google-launches-gemini-ai-assistant-to-h"
   }
  },
  "history": [
-  {
-   "at": "2026-12-15T02:26:26+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single concrete action is TikTok creator videos arriving on Disney+ this week. · One fact: Disney and TikTok bring short",
-   "secs": 11.5,
-   "story_id": "20261215-0225-disney-tiktok-to-bring-short-form-creato"
-  },
   {
    "at": "2026-12-15T02:26:26+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 3.9,
+   "story_id": "20261215-0621-google-launches-gemini-ai-assistant-to-h"
+  },
+  {
+   "at": "2026-12-15T06:22:39+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; IG auto-post off",
+   "secs": null,
    "story_id": "20261215-0621-google-launches-gemini-ai-assistant-to-h"
   }
  ]
