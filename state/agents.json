@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-15T06:12:07+08:00",
+ "generated_myt": "2026-12-15T06:12:12+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49405476910",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-15T05:27:39+08:00",
+   "status": "held",
+   "last_myt": "2026-12-15T06:12:12+08:00",
    "secs": null,
-   "action": "Telegram sent; IG auto-post off",
-   "story_id": "20261215-0525-oracle-forecasts-third-quarter-revenue-a"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T23:52:57+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'Multilateral Alignment of Technology Controls",
-   "secs": 3.9,
-   "story_id": "20261214-2351-asml-a-company-crucial-to-nvidia-s-ai-ch"
-  },
   {
    "at": "2026-12-14T23:53:07+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "error",
    "action": "Review failed: no slides to review",
    "secs": 0.0,
+   "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
+  },
+  {
+   "at": "2026-12-15T06:12:12+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
   }
  ]
