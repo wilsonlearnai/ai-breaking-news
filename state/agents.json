@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-14T13:22:11+08:00",
+ "generated_myt": "2026-12-14T13:22:16+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49218635381",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261214-1320-meta-outage-whatsapp-facebook-and-instag"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-14T12:36:54+08:00",
+   "status": "held",
+   "last_myt": "2026-12-14T13:22:16+08:00",
    "secs": null,
-   "action": "Telegram sent; IG auto-post off",
-   "story_id": "20261214-1235-australia-s-wesfarmers-flags-further-cus"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261214-1320-meta-outage-whatsapp-facebook-and-instag"
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T06:55:52+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 14.5,
-   "story_id": null
-  },
   {
    "at": "2026-12-14T07:05:52+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "error",
    "action": "Review failed: no slides to review",
    "secs": 0.0,
+   "story_id": "20261214-1320-meta-outage-whatsapp-facebook-and-instag"
+  },
+  {
+   "at": "2026-12-14T13:22:16+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261214-1320-meta-outage-whatsapp-facebook-and-instag"
   }
  ]
