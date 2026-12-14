@@ -363,13 +363,6 @@
   "reason": "Analyst opinion suggesting Nvidia should cut guidance; hypothetical, not a concrete new event.",
   "outlets": 1
  },
- "centre-data-demand-double-japan": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 3,
-  "reason": "Broker forecast report on data centre demand, not a concrete new event.",
-  "outlets": 3
- },
  "analyst-earnings-estimates-guidance-nvidia": {
   "breaking": false,
   "type": "analysis",
@@ -383,5 +376,12 @@
   "audience_fit": 2,
   "reason": "Executive warning and call for action; opinion-style, no concrete new event.",
   "outlets": 1
+ },
+ "2030-centre-demand-double-japan": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "JLL forecast report on data centre demand; projection, not a concrete new event.",
+  "outlets": 5
  }
 }
