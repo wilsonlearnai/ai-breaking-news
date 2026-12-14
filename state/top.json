@@ -1,17 +1,17 @@
 {
- "generated_myt": "2026-12-14T13:10+08:00",
+ "generated_myt": "2026-12-14T13:15+08:00",
  "top": [
   {
-   "key": "australian-control-cyberattacks-minister-urges",
+   "key": "australian-control-cyberattacks-minister-prime",
    "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
    "score": 29,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "cancels-flights-microsoft-outage-services",
-   "headline": "IndiGo cancels flights amid Microsoft services outage",
-   "score": 28.8,
+   "key": "facebook-instagram-issues-outage-whatsapp",
+   "headline": "Meta outage: WhatsApp, Facebook and Instagram issues",
+   "score": 28.1,
    "bar": 12,
    "outlets": 4
   },
@@ -23,18 +23,18 @@
    "outlets": 3
   },
   {
-   "key": "australia-bunnings-customer-further-wesfarmers",
-   "headline": "Australia's Wesfarmers flags further customer data breach at Bunnings",
-   "score": 25.0,
+   "key": "cancels-flights-indigo-microsoft-services",
+   "headline": "IndiGo cancels flights amid Microsoft services outage",
+   "score": 28.0,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "facebook-instagram-issues-outage-whatsapp",
-   "headline": "Meta outage: WhatsApp, Facebook and Instagram issues",
-   "score": 24.2,
+   "key": "anthropic-know-models-warns-work",
+   "headline": "Anthropic CEO warns ‘we don’t know how’ AI models work",
+   "score": 24.0,
    "bar": 12,
-   "outlets": 3
+   "outlets": 2
   }
  ]
 }
