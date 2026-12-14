@@ -1,0 +1,43 @@
+{
+ "key": "acting-apps-photos-send-whatsapp",
+ "score": 13,
+ "outlets": 2,
+ "tech": 4,
+ "my": true,
+ "age_h": 4.9,
+ "headline": "Can’t send photos on WhatsApp? Meta’s apps are acting up",
+ "first_seen": "2026-12-14T05:54:00+00:00",
+ "sources": [
+  {
+   "outlet": "Malay Mail",
+   "title": "Can’t send photos on WhatsApp? Meta’s apps are acting up",
+   "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/14/cant-send-photos-on-whatsapp-metas-apps-are-acting-up/247157",
+   "date": "2026-12-14T05:54:00+00:00",
+   "summary": "KUALA LUMPUR, Dec 14 — Having trouble sending photos and videos on WhatsApp? Several Meta-owned platforms including Face...",
+   "image_url": "https://www.malaymail.com/malaymail/uploads/images/2026/12/14/379678.webp",
+   "readable": true,
+   "rel": 0.5
+  },
+  {
+   "outlet": "Outage news",
+   "title": "Instagram, WhatsApp and other Meta platforms suffer global outage lasting several hours",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTmN4dFVzTER6UWY4RGRlN0ZlVEhMQk1TdHlwN0Q1cDNRQXBRSmttQ0RYb3ZlRzB1N244U0RWcWdHVVNmS0VEUkpqWS1aa1J2NHRZRUhrZ2E1VDJzYUFnaGRScW4xYTJ3QU8yYTA0cm1IZXJNVFpXZTdEcl8xZlRPcGJwcXNHM3NTYlB1RTFsOA?oc=5",
+   "date": "2026-12-14T08:41:21+00:00",
+   "summary": "Instagram, WhatsApp and other Meta platforms suffer global outage lasting several hours Sur in English",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.5
+  }
+ ],
+ "lane": "multi",
+ "bar": 8,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "Global Meta outage hit WhatsApp and Instagram for hours, affecting many Malaysian users.",
+  "outlets": 2
+ }
+}

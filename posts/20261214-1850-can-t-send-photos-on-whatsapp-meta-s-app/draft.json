@@ -1,0 +1,76 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is Meta's platforms disrupted since 12:30pm.",
+ "slide_plan_reason": "One poster states the Meta service disruption and its start time.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Meta 多个平台\n12:30pm 起\n服务中断",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Malay Mail",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "WhatsApp app smartphone",
+   "bg_query": "Meta headquarters Menlo Park",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "吉隆坡，12月14日 —— Meta 旗下多个平台包括 Facebook、Instagram 和 WhatsApp，自 12:30pm 起出现服务中断。",
+  "Malay Mail 表示，WhatsApp 用户无法发送照片、贴纸或视频。Facebook、Instagram 和 Threads 在发布帖文或 Reels 时出现间歇性错误。",
+  "Facebook Messenger 和 Muse 也似乎受到影响。Downdetector 显示 WhatsApp、Facebook、Facebook Messenger、Muse 和 Instagram 的用户报告激增。",
+  "目前中断原因和影响范围仍不清楚。",
+  "来源：Malay Mail"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Meta"
+ ],
+ "facts": [
+  {
+   "claim": "Meta platforms disrupted since 12:30pm",
+   "verbatim": "Several Meta-owned platforms including Facebook, Instagram and WhatsApp are currently experiencing a service disruption since 12:30pm.",
+   "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/14/cant-send-photos-on-whatsapp-metas-apps-are-acting-up/247157"
+  },
+  {
+   "claim": "WhatsApp cannot send photos, stickers or videos",
+   "verbatim": "we are unable to send photos, stickers or videos via WhatsApp.",
+   "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/14/cant-send-photos-on-whatsapp-metas-apps-are-acting-up/247157"
+  },
+  {
+   "claim": "Intermittent errors on Facebook, Instagram and Threads",
+   "verbatim": "we are also getting intermittent errors when attempting to publish a new post or Reel on Facebook, Instagram and Threads.",
+   "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/14/cant-send-photos-on-whatsapp-metas-apps-are-acting-up/247157"
+  },
+  {
+   "claim": "Messenger and Muse also affected",
+   "verbatim": "it also affects Facebook Messenger and Muse.",
+   "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/14/cant-send-photos-on-whatsapp-metas-apps-are-acting-up/247157"
+  },
+  {
+   "claim": "Downdetector spike in reports",
+   "verbatim": "reveals a spike in user reports for WhatsApp, Facebook, Facebook Messenger, Muse and Instagram",
+   "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/14/cant-send-photos-on-whatsapp-metas-apps-are-acting-up/247157"
+  },
+  {
+   "claim": "Cause and scale unclear",
+   "verbatim": "it is unclear what’s causing the service disruption and how widespread the issue is.",
+   "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/14/cant-send-photos-on-whatsapp-metas-apps-are-acting-up/247157"
+  }
+ ]
+}

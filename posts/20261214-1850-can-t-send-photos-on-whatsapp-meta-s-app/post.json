@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "14 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Meta 多个平台\n12:30pm 起\n服务中断",
+   "layout": "poster",
+   "source": "Malay Mail",
+   "cutout_kind": "object",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-1850-can-t-send-photos-on-whatsapp-meta-s-app/web_57cf50bd.jpg",
+   "credit": "图片：PCMag",
+   "_src": "https://www.pcmag.com/news/update-now-whatsapp-is-ending-support-for-older-ios-android-versions",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

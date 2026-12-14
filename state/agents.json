@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-14T18:21:04+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49263846969",
+ "generated_myt": "2026-12-14T18:52:11+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49269132107",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-14T18:21:04+08:00",
-   "secs": 20.1,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-14T18:51:06+08:00",
+   "secs": 20.6,
+   "action": "Picked: Can’t send photos on WhatsApp? Meta’s apps are acting up (2 outlet(s), AI: security 5/5)",
+   "story_id": "20261214-1850-can-t-send-photos-on-whatsapp-meta-s-app"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-14T18:17:51+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261214-1815-wall-street-bullish-on-anthropic-as-anal"
+   "last_myt": "2026-12-14T18:51:24+08:00",
+   "secs": 12.4,
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Meta's platforms disrupted since 12:30pm. · One poster states the Meta service disruption and ",
+   "story_id": "20261214-1850-can-t-send-photos-on-whatsapp-meta-s-app"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-14T18:17:51+08:00",
+   "last_myt": "2026-12-14T18:51:24+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261214-1815-wall-street-bullish-on-anthropic-as-anal"
+   "story_id": "20261214-1850-can-t-send-photos-on-whatsapp-meta-s-app"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-14T18:17:52+08:00",
-   "secs": 0.8,
-   "action": "no real photo found for the poster",
-   "story_id": "20261214-1815-wall-street-bullish-on-anthropic-as-anal"
+   "status": "ok",
+   "last_myt": "2026-12-14T18:52:07+08:00",
+   "secs": 32.6,
+   "action": "Rendered 1 slides",
+   "story_id": "20261214-1850-can-t-send-photos-on-whatsapp-meta-s-app"
   },
   "reviewer": {
-   "status": "error",
-   "last_myt": "2026-12-14T18:17:52+08:00",
-   "secs": 0.0,
-   "action": "Review failed: no slides to review",
-   "story_id": "20261214-1815-wall-street-bullish-on-anthropic-as-anal"
+   "status": "ok",
+   "last_myt": "2026-12-14T18:52:11+08:00",
+   "secs": 3.9,
+   "action": "Looks good",
+   "story_id": "20261214-1850-can-t-send-photos-on-whatsapp-meta-s-app"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T13:22:09+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261214-1320-meta-outage-whatsapp-facebook-and-instag"
-  },
-  {
-   "at": "2026-12-14T13:22:11+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 2.0,
-   "story_id": "20261214-1320-meta-outage-whatsapp-facebook-and-instag"
-  },
-  {
-   "at": "2026-12-14T13:22:11+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.0,
-   "story_id": "20261214-1320-meta-outage-whatsapp-facebook-and-instag"
-  },
-  {
-   "at": "2026-12-14T13:22:16+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261214-1320-meta-outage-whatsapp-facebook-and-instag"
-  },
-  {
-   "at": "2026-12-14T13:25:55+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: IndiGo cancels flights amid Microsoft services outage (5 outlet(s), AI: security 5/5)",
-   "secs": 21.9,
-   "story_id": "20261214-1325-indigo-cancels-flights-amid-microsoft-se"
-  },
   {
    "at": "2026-12-14T13:26:09+08:00",
    "agent": "writer",
@@ -525,6 +485,46 @@
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "secs": 20.1,
    "story_id": null
+  },
+  {
+   "at": "2026-12-14T18:51:06+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Can’t send photos on WhatsApp? Meta’s apps are acting up (2 outlet(s), AI: security 5/5)",
+   "secs": 20.6,
+   "story_id": "20261214-1850-can-t-send-photos-on-whatsapp-meta-s-app"
+  },
+  {
+   "at": "2026-12-14T18:51:24+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Meta's platforms disrupted since 12:30pm. · One poster states the Meta service disruption and ",
+   "secs": 12.4,
+   "story_id": "20261214-1850-can-t-send-photos-on-whatsapp-meta-s-app"
+  },
+  {
+   "at": "2026-12-14T18:51:24+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261214-1850-can-t-send-photos-on-whatsapp-meta-s-app"
+  },
+  {
+   "at": "2026-12-14T18:52:07+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 32.6,
+   "story_id": "20261214-1850-can-t-send-photos-on-whatsapp-meta-s-app"
+  },
+  {
+   "at": "2026-12-14T18:52:11+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.9,
+   "story_id": "20261214-1850-can-t-send-photos-on-whatsapp-meta-s-app"
   }
  ]
 }

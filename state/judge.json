@@ -404,5 +404,12 @@
   "audience_fit": 5,
   "reason": "Analysts initiate coverage on newly listed Anthropic after IPO; major AI market event, multiple outlets.",
   "outlets": 4
+ },
+ "acting-apps-photos-send-whatsapp": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "Global Meta outage hit WhatsApp and Instagram for hours, affecting many Malaysian users.",
+  "outlets": 2
  }
 }
