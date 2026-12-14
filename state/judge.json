@@ -432,5 +432,12 @@
   "audience_fit": 3,
   "reason": "Leaders urging AI firms on cyber threats at G20; no concrete new event, mostly pressure and reassurance.",
   "outlets": 1
+ },
+ "apollo-athene-breach-fuelled-reveals": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Athene (Apollo) discloses new data breach; Reuters reports, tied to AI-driven hacking surge.}",
+  "outlets": 2
  }
 }

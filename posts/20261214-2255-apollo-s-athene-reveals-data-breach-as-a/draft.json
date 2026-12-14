@@ -1,0 +1,88 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The standalone fact is that Athene disclosed hackers stole personal information of a \"substantial\" number of individuals.",
+ "slide_plan_reason": "One confirmed breach disclosure by a named company is the clearest standalone fact.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Athene 披露\n遭黑客入侵\n个人资料被盗",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Athene Des Moines headquarters",
+   "bg_query": "Apollo Global Management building",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月14日 —— 保险与退休服务公司 Athene 披露，本月初发生 data breach，黑客窃取了“substantial”数量个人的个人资料。",
+  "Athene 表示，公司在周三侦测到部分 IT 系统出现未经授权活动，并已将部分系统下线作为预防措施。",
+  "Athene 称目前没有发现客户资金损失的证据，也不认为事件会对财务业绩造成重大影响。",
+  "「Agentic AI 正在改变每一家金融机构面对的网络安全环境，我们这个行业亲身看到，攻击现在可以以前所未有的速度和规模展开。」Athene CEO Grant Kvalheim 说。",
+  "Athene 表示，公司已加强对资讯或系统访问请求的验证要求，完整影响范围仍在调查中。",
+  "此前，401(k) provider Principal Financial Group 发生多日 outage，导致包括 McCormick 在内的数家美国公司限制员工使用退休储蓄计划。",
+  "来源：Reuters / CNA"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#数据泄露"
+ ],
+ "facts": [
+  {
+   "claim": "Athene disclosed a data breach where hackers stole personal information of a substantial number of individuals",
+   "verbatim": "Retirement services provider Athene disclosed on Monday a data breach earlier this month in which hackers stole personal information related to a \"substantial\" number of individuals",
+   "url": "https://www.channelnewsasia.com/business/apollos-athene-reveals-data-breach-ai-fuelled-hacks-surge-6715366"
+  },
+  {
+   "claim": "Detected activity Wednesday, systems offline",
+   "verbatim": "Athene said it detected unauthorized activity on Wednesday on a section of its information technology systems and took some of them offline as a precaution.",
+   "url": "https://www.channelnewsasia.com/business/apollos-athene-reveals-data-breach-ai-fuelled-hacks-surge-6715366"
+  },
+  {
+   "claim": "No evidence of customer fund loss",
+   "verbatim": "It hasn't found evidence of the incident resulting in any loss of customer funds, the firm added.",
+   "url": "https://www.channelnewsasia.com/business/apollos-athene-reveals-data-breach-ai-fuelled-hacks-surge-6715366"
+  },
+  {
+   "claim": "No material impact belief",
+   "verbatim": "said its rapid response contained unauthorized activity and it doesn't believe the incident will materially impact its financial results.",
+   "url": "https://www.channelnewsasia.com/business/apollos-athene-reveals-data-breach-ai-fuelled-hacks-surge-6715366"
+  },
+  {
+   "claim": "Kvalheim quote",
+   "verbatim": "Agentic artificial intelligence is changing the cybersecurity landscape for every financial institution, and as an industry we are seeing first-hand that attacks can now move with unprecedented speed and scale,\" Athene CEO Grant Kvalheim said.",
+   "url": "https://www.channelnewsasia.com/business/apollos-athene-reveals-data-breach-ai-fuelled-hacks-surge-6715366"
+  },
+  {
+   "claim": "Enhanced verification",
+   "verbatim": "Athene said it has enhanced verification requirements for requests seeking information or system access.",
+   "url": "https://www.channelnewsasia.com/business/apollos-athene-reveals-data-breach-ai-fuelled-hacks-surge-6715366"
+  },
+  {
+   "claim": "Full scope not determined",
+   "verbatim": "The firm added that it was yet to determine the full scope and impact of the incident and investigation were ongoing.",
+   "url": "https://www.channelnewsasia.com/business/apollos-athene-reveals-data-breach-ai-fuelled-hacks-surge-6715366"
+  },
+  {
+   "claim": "Principal outage background",
+   "verbatim": "A multiday outage at 401(k) provider Principal Financial Group has also prompted several US companies, including McCormick, to declare blackouts, restricting employees' access to retirement savings plans.",
+   "url": "https://www.channelnewsasia.com/business/apollos-athene-reveals-data-breach-ai-fuelled-hacks-surge-6715366"
+  }
+ ]
+}

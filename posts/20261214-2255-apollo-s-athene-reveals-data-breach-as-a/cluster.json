@@ -1,0 +1,43 @@
+{
+ "key": "apollo-athene-breach-fuelled-reveals",
+ "score": 18.1,
+ "outlets": 2,
+ "tech": 6,
+ "my": false,
+ "age_h": 0.9,
+ "headline": "Apollo's Athene reveals data breach as AI-fuelled hacks surge",
+ "first_seen": "2026-12-14T14:03:10+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Apollo's Athene reveals data breach as AI-fuelled hacks surge",
+   "url": "https://www.channelnewsasia.com/business/apollos-athene-reveals-data-breach-ai-fuelled-hacks-surge-6715366",
+   "date": "2026-12-14T14:03:10+00:00",
+   "summary": "",
+   "image_url": "",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Apollo's Athene reveals data breach as AI-fuelled hacks surge",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeFhlUWxoTFlpUnFDaHBVT3Z5TkQ0QVEzOHZyX2o0bEJyZXpoQlJjYmQyME1ZVC0xWUFjX256XzlSOUNOTlRVb2RpeGd0bmxGOVFaSEg1UEtFN2ZDQjBFWkJMd0VQYVFkM3FzYUk5aF9Db0JWNHdGM0JxRGRlZFZHMkxoSkdLbEFUbkFnSDE3RVM2ckUzbmJhLUYzeWh5MWV4WDBGZjU0Yw?oc=5",
+   "date": "2026-12-14T14:06:35+00:00",
+   "summary": "Apollo's Athene reveals data breach as AI-fuelled hacks surge Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Athene (Apollo) discloses new data breach; Reuters reports, tied to AI-driven hacking surge.}",
+  "outlets": 2
+ }
+}

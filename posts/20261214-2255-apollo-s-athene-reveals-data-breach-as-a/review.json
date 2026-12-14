@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and gives a clear who and what. The image is a poor collage with a cropped 'APOL' wordmark, so it needs to be replaced before posting.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: caption has an untranslated English phrase: 'Agentic artificial intelligence is changing the cy' (translate it into Chinese)",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is a rough cut-out of a building pasted over a blurred lobby background. The edges are jagged and there is a lamp post. The background shows a partly cut-off 'APOL' wordmark on the reception wall. It looks like a bad collage.",
+   "fix": "Use one clean photo of the Athene or Apollo building, or a clean generic data-breach image. Do not use a cut-out on a background that shows a cropped logo."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

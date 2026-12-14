@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "14 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Athene 披露\n遭黑客入侵\n个人资料被盗",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-2255-apollo-s-athene-reveals-data-breach-as-a/web_52f61949.jpg",
+   "credit": "图片：Confluence | Detail",
+   "_src": "https://www.thinkconfluence.com/what-we-do/campus-district-vitality/athene-campus-operations-headquarters",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-2255-apollo-s-athene-reveals-data-breach-as-a/web_bdcd635a.jpg",
+   "bg_credit": "背景：Apollo Global Management",
+   "_bg_src": "https://www.apollo.com/aboutus/apollo-history",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-2255-apollo-s-athene-reveals-data-breach-as-a/cut_main.png"
+  }
+ ]
+}

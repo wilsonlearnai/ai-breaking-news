@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-14T22:51:14+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49313851431",
+ "generated_myt": "2026-12-14T22:57:28+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49314886736",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-14T22:51:14+08:00",
-   "secs": 22.5,
-   "action": "31/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-14T22:56:05+08:00",
+   "secs": 27.1,
+   "action": "Picked: Apollo's Athene reveals data breach as AI-fuelled hacks surge (2 outlet(s), AI: security 3/5)",
+   "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-14T19:37:29+08:00",
+   "last_myt": "2026-12-14T22:57:27+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261214-1935-exclusive-us-space-energy-and-patent-age"
+   "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-14T19:37:29+08:00",
+   "last_myt": "2026-12-14T22:57:27+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261214-1935-exclusive-us-space-energy-and-patent-age"
+   "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-14T19:37:13+08:00",
-   "secs": 31.9,
-   "action": "Rendered 1 slides",
-   "story_id": "20261214-1935-exclusive-us-space-energy-and-patent-age"
+   "status": "held",
+   "last_myt": "2026-12-14T22:57:28+08:00",
+   "secs": 1.2,
+   "action": "no real photo found for the poster",
+   "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
   },
   "reviewer": {
-   "status": "held",
-   "last_myt": "2026-12-14T19:37:46+08:00",
-   "secs": 4.8,
-   "action": "Held: slide 1 bad_photo: The picture is a generic office building pasted onto an aerial photo of a campus (Oak Ridge background). The cut-out buil",
-   "story_id": "20261214-1935-exclusive-us-space-energy-and-patent-age"
+   "status": "error",
+   "last_myt": "2026-12-14T22:57:28+08:00",
+   "secs": 0.1,
+   "action": "Review failed: no slides to review",
+   "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
   },
   "publisher": {
    "status": "held",
@@ -46,78 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T14:41:03+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 20.7,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-14T15:16:07+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
-   "secs": 21.2,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-14T15:41:14+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 19.2,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-14T15:51:05+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
-   "secs": 15.9,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-14T16:21:00+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 15.4,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-14T17:16:06+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: AWS working to add 100MW of new data centre capacity in Singapore (2 outlet(s), AI: deal 4/5)",
-   "secs": 22.1,
-   "story_id": "20261214-1715-aws-working-to-add-100mw-of-new-data-cen"
-  },
-  {
-   "at": "2026-12-14T17:16:20+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The 100MW data centre capacity figure is the single striking number. · AWS and EDB signing an MOU for 100MW in Singapore sta",
-   "secs": 9.0,
-   "story_id": "20261214-1715-aws-working-to-add-100mw-of-new-data-cen"
-  },
-  {
-   "at": "2026-12-14T17:16:20+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261214-1715-aws-working-to-add-100mw-of-new-data-cen"
-  },
-  {
-   "at": "2026-12-14T17:16:57+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 25.6,
-   "story_id": "20261214-1715-aws-working-to-add-100mw-of-new-data-cen"
-  },
   {
    "at": "2026-12-14T17:17:00+08:00",
    "agent": "reviewer",
@@ -525,6 +453,78 @@
    "action": "31/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "secs": 22.5,
    "story_id": null
+  },
+  {
+   "at": "2026-12-14T22:56:05+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Apollo's Athene reveals data breach as AI-fuelled hacks surge (2 outlet(s), AI: security 3/5)",
+   "secs": 27.1,
+   "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
+  },
+  {
+   "at": "2026-12-14T22:56:25+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is that Athene disclosed hackers stole personal information of a \"substan · One confirmed breach ",
+   "secs": 14.4,
+   "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
+  },
+  {
+   "at": "2026-12-14T22:56:25+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Agentic artificial intelligence is changing the cy' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
+  },
+  {
+   "at": "2026-12-14T22:57:13+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 24.1,
+   "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
+  },
+  {
+   "at": "2026-12-14T22:57:17+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'Agentic artificial intelligence is changing th",
+   "secs": 4.0,
+   "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
+  },
+  {
+   "at": "2026-12-14T22:57:27+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
+  },
+  {
+   "at": "2026-12-14T22:57:27+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
+  },
+  {
+   "at": "2026-12-14T22:57:28+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 1.2,
+   "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
+  },
+  {
+   "at": "2026-12-14T22:57:28+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.1,
+   "story_id": "20261214-2255-apollo-s-athene-reveals-data-breach-as-a"
   }
  ]
 }
