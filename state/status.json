@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-15T03:31+08:00",
+ "generated_myt": "2026-12-15T04:26+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-15T03:30+08:00",
+ "last_run_myt": "2026-12-15T04:25+08:00",
  "runs_24h": 289,
  "failed_runs_24h": 0,
  "avg_gap_min": 5.0,
  "max_gap_min": 5.5,
  "stories_24h": {
-  "held": 12,
-  "ready": 10
+  "ready": 11,
+  "held": 11
  },
  "stories": [
-  {
-   "at": "2026-12-14T03:35+08:00",
-   "status": "held",
-   "headline": "Plan for 1m datacenters in space would come at ‘significant cost’ to humans and environment",
-   "why": "Reviewer: slide 1 raw_english: The headline leaves \"data centre\" in English. It is a plain common noun, not a name or product term, so Mandarin readers get an English phrase in the middle of the headline."
-  },
   {
    "at": "2026-12-14T05:50+08:00",
    "status": "ready",
@@ -142,6 +136,12 @@
    "at": "2026-12-15T03:11+08:00",
    "status": "ready",
    "headline": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+   "why": ""
+  },
+  {
+   "at": "2026-12-15T04:16+08:00",
+   "status": "ready",
+   "headline": "UK's competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
    "why": ""
   }
  ],
