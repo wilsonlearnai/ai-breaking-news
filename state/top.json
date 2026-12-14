@@ -1,26 +1,26 @@
 {
- "generated_myt": "2026-12-14T10:30+08:00",
+ "generated_myt": "2026-12-14T10:35+08:00",
  "top": [
   {
-   "key": "disrupts-flights-indigo-microsoft-outage",
-   "headline": "Microsoft Azure Outage Disrupts IndiGo Flights",
+   "key": "anthropic-dangerous-models-none-release",
+   "headline": "Anthropic CEO Says None of Its Models Too Dangerous to Release",
+   "score": 28,
+   "bar": 12,
+   "outlets": 3
+  },
+  {
+   "key": "cancels-flights-microsoft-outage-services",
+   "headline": "IndiGo cancels flights amid Microsoft services outage",
    "score": 25.6,
    "bar": 12,
    "outlets": 3
   },
   {
-   "key": "australian-control-cyberattacks-human-minister",
+   "key": "australian-control-cyberattacks-minister-prime",
    "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
-   "score": 23.0,
+   "score": 22.9,
    "bar": 12,
    "outlets": 3
-  },
-  {
-   "key": "anthropic-concerned-industry-technology-unpredictable",
-   "headline": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-   "score": 22,
-   "bar": 12,
-   "outlets": 2
   },
   {
    "key": "investment-million-rebellions-samsung-yonhap",
@@ -30,7 +30,7 @@
    "outlets": 2
   },
   {
-   "key": "australia-cyberattack-millions-sales-woolworths",
+   "key": "australia-costs-cyberattack-millions-woolworths",
    "headline": "Australia’s Woolworths says cyberattack costs millions in sales",
    "score": 17.2,
    "bar": 12,
