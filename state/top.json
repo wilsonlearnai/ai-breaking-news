@@ -1,15 +1,8 @@
 {
- "generated_myt": "2026-12-15T06:40+08:00",
+ "generated_myt": "2026-12-15T06:45+08:00",
  "top": [
   {
-   "key": "disrupting-flights-hundreds-indigo-microsoft",
-   "headline": "Microsoft outage hits India's IndiGo, disrupting hundreds of flights",
-   "score": 44,
-   "bar": 12,
-   "outlets": 7
-  },
-  {
-   "key": "challenge-foreign-homegrown-launch-service",
+   "key": "challenge-foreign-homegrown-rivals-service",
    "headline": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
    "score": 39,
    "bar": 12,
@@ -25,7 +18,7 @@
   {
    "key": "bloomberg-features-indefinitely-powered-smartwatch",
    "headline": "Apple indefinitely delays launch of some AI-powered smartwatch features, Bloomberg News reports",
-   "score": 31.3,
+   "score": 31.2,
    "bar": 12,
    "outlets": 4
   },
@@ -35,6 +28,13 @@
    "score": 29,
    "bar": 12,
    "outlets": 4
+  },
+  {
+   "key": "agent-gemini-google-muse-takes",
+   "headline": "Google Takes on Meta’s Muse With Gemini Agent",
+   "score": 28,
+   "bar": 12,
+   "outlets": 5
   }
  ]
 }
