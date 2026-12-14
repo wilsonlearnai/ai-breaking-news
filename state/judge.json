@@ -279,18 +279,18 @@
   "reason": "Ongoing ChatGPT and Codex outage with elevated errors affecting many users now.",
   "outlets": 1
  },
- "banks-bounce-central-nvidia-stocks": {
-  "breaking": false,
-  "type": "market",
-  "audience_fit": 3,
-  "reason": "General Asia market wrap anticipating central banks and Nvidia; no concrete new tech event.",
-  "outlets": 4
- },
  "australia-cyberattack-million-since-woolworths": {
   "breaking": true,
   "type": "security",
   "audience_fit": 4,
   "reason": "Woolworths discloses $152M sales hit from cyberattack; major retailer, new financial impact.",
   "outlets": 2
+ },
+ "banks-bounce-central-nvidia-stocks": {
+  "breaking": false,
+  "type": "market",
+  "audience_fit": 3,
+  "reason": "General Asia market wrap ahead of central banks and Nvidia; no concrete tech event.",
+  "outlets": 6
  }
 }
