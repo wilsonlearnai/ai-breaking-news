@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-14T17:37:37+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49255745603",
+ "generated_myt": "2026-12-14T17:40:56+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49256651527",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-14T17:35:58+08:00",
-   "secs": 21.1,
-   "action": "Picked: Britain ‘almost certain’ Russia behind energy cyberattack, PM Burnham says (5 outlet(s), AI: security 4/5)",
-   "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
+   "status": "skipped",
+   "last_myt": "2026-12-14T17:40:56+08:00",
+   "secs": 15.4,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T12:25:49+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 15.4,
-   "story_id": null
-  },
   {
    "at": "2026-12-14T12:35:57+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
+  },
+  {
+   "at": "2026-12-14T17:40:56+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 15.4,
+   "story_id": null
   }
  ]
 }
