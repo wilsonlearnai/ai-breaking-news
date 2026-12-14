@@ -341,5 +341,12 @@
   "audience_fit": 2,
   "reason": "Australian Greens call for AI controls; political commentary, not Malaysia-relevant.",
   "outlets": 1
+ },
+ "cancels-flights-indigo-microsoft-services": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "Microsoft services outage forced IndiGo flight cancellations; wide impact, hours old, Malaysian coverage.",
+  "outlets": 5
  }
 }

@@ -1,0 +1,75 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The 270 cancelled flights, about 12% of daily operations, is the single striking number.",
+ "slide_plan_reason": "One fact: IndiGo cancelled about 270 flights after the Microsoft outage.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Microsoft 故障\nIndiGo 取消\n约270航班",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "IndiGo aircraft",
+   "bg_query": "IndiGo Delhi airport",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "新德里，12月14日 —— 印度 IndiGo 表示，全球 Microsoft 服务故障影响其部分系统和线上服务，已取消约 270 个航班。",
+  "IndiGo 每天营运超过 2,200 个航班，是印度最大航空公司。取消的航班约占每日营运的 12%。",
+  "IndiGo 在 X 上表示：「Our systems are up and running, and our services are progressively stabilizing.」",
+  "IndiGo 表示，受影响的乘客可选择全额退款，或免费改到同一航线的其他航班。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯"
+ ],
+ "facts": [
+  {
+   "claim": "IndiGo cancelled about 270 flights, about 12% of daily operations",
+   "verbatim": "IndiGo has cancelled about 270 of them, or about 12% of its daily operations, according to the airline's website.",
+   "url": "https://www.channelnewsasia.com/asia/indigo-cancels-about-270-flights-amid-microsoft-outage-says-systems-back-up-6714221"
+  },
+  {
+   "claim": "IndiGo operates more than 2,200 flights a day, India's largest airline",
+   "verbatim": "The disruption hits India's largest airline, which operates more than 2,200 flights a day.",
+   "url": "https://www.channelnewsasia.com/asia/indigo-cancels-about-270-flights-amid-microsoft-outage-says-systems-back-up-6714221"
+  },
+  {
+   "claim": "Microsoft outage disrupted systems, date Dec 14",
+   "verbatim": "said on Monday (Dec 14) its systems were back up and running and services were gradually stabilizing after a global Microsoft service outage disrupted some of its systems and online services",
+   "url": "https://www.channelnewsasia.com/asia/indigo-cancels-about-270-flights-amid-microsoft-outage-says-systems-back-up-6714221"
+  },
+  {
+   "claim": "IndiGo X post quote",
+   "verbatim": "Our systems are up and running, and our services are progressively stabilizing,",
+   "url": "https://www.channelnewsasia.com/asia/indigo-cancels-about-270-flights-amid-microsoft-outage-says-systems-back-up-6714221"
+  },
+  {
+   "claim": "Refund or reschedule",
+   "verbatim": "Affected customers could opt for a full refund or reschedule their flights on the same route free of charge, the airline said.",
+   "url": "https://www.channelnewsasia.com/asia/indigo-cancels-about-270-flights-amid-microsoft-outage-says-systems-back-up-6714221"
+  },
+  {
+   "claim": "New Delhi dateline",
+   "verbatim": "NEW DELHI: India's IndiGo said on Monday (Dec 14) its systems were back up and running",
+   "url": "https://www.channelnewsasia.com/asia/indigo-cancels-about-270-flights-amid-microsoft-outage-says-systems-back-up-6714221"
+  }
+ ]
+}

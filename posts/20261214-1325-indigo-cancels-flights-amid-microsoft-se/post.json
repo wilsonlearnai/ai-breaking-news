@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "14 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Microsoft 故障\nIndiGo 取消\n约270航班",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "object",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-1325-indigo-cancels-flights-amid-microsoft-se/web_5861c4c8.jpg",
+   "credit": "图片：Wikipedia",
+   "_src": "https://en.wikipedia.org/wiki/IndiGo",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

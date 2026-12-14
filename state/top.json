@@ -1,22 +1,22 @@
 {
- "generated_myt": "2026-12-14T13:20+08:00",
+ "generated_myt": "2026-12-14T13:25+08:00",
  "top": [
   {
-   "key": "facebook-instagram-issues-outage-whatsapp",
-   "headline": "Meta outage: WhatsApp, Facebook and Instagram issues",
-   "score": 36.0,
+   "key": "facebook-instagram-outage-thousands-whatsapp",
+   "headline": "Meta outage: Instagram, Facebook and WhatsApp down for thousands of users",
+   "score": 44.0,
    "bar": 12,
-   "outlets": 5
+   "outlets": 7
   },
   {
-   "key": "australian-control-cyberattacks-minister-urges",
+   "key": "australian-control-cyberattacks-minister-prime",
    "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
    "score": 29,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "anthropic-none-release-risky-too",
+   "key": "anthropic-ceo-none-release-risky",
    "headline": "Anthropic CEO Says None of Its AI Too Risky to Release",
    "score": 28,
    "bar": 12,
@@ -25,7 +25,7 @@
   {
    "key": "anthropic-know-models-warns-work",
    "headline": "Anthropic CEO warns ‘we don’t know how’ AI models work",
-   "score": 23.9,
+   "score": 23.8,
    "bar": 12,
    "outlets": 2
   },
