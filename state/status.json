@@ -1,14 +1,14 @@
 {
- "generated_myt": "2026-12-14T17:26+08:00",
+ "generated_myt": "2026-12-14T18:02+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-14T17:25+08:00",
+ "last_run_myt": "2026-12-14T18:00+08:00",
  "runs_24h": 290,
  "failed_runs_24h": 0,
  "avg_gap_min": 5.0,
  "max_gap_min": 5.5,
  "stories_24h": {
-  "held": 8,
+  "held": 9,
   "ready": 4
  },
  "stories": [
@@ -83,6 +83,12 @@
    "status": "ready",
    "headline": "AWS working to add 100MW of new data centre capacity in Singapore",
    "why": ""
+  },
+  {
+   "at": "2026-12-14T17:35+08:00",
+   "status": "held",
+   "headline": "Britain ‘almost certain’ Russia behind energy cyberattack, PM Burnham says",
+   "why": "no real photo found for the poster"
   }
  ],
  "failing_feeds": {},
