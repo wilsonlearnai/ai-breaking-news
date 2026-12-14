@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-14T13:50+08:00",
+ "generated_myt": "2026-12-14T13:55+08:00",
  "top": [
   {
    "key": "facebook-instagram-outage-thousands-whatsapp",
@@ -9,7 +9,14 @@
    "outlets": 9
   },
   {
-   "key": "australian-control-cyberattacks-minister-prime",
+   "key": "challenge-foreign-homegrown-rivals-service",
+   "headline": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
+   "score": 31.2,
+   "bar": 12,
+   "outlets": 5
+  },
+  {
+   "key": "australian-control-cyberattacks-minister-urges",
    "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
    "score": 29,
    "bar": 12,
@@ -23,16 +30,9 @@
    "outlets": 3
   },
   {
-   "key": "challenge-foreign-homegrown-rivals-service",
-   "headline": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
-   "score": 24.3,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
    "key": "anthropic-know-models-warns-work",
    "headline": "Anthropic CEO warns ‘we don’t know how’ AI models work",
-   "score": 23.4,
+   "score": 23.3,
    "bar": 12,
    "outlets": 2
   }
