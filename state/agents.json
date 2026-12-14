@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-14T16:21:00+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49243171675",
+ "generated_myt": "2026-12-14T17:17:00+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49252198148",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-14T16:21:00+08:00",
-   "secs": 15.4,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-14T17:16:06+08:00",
+   "secs": 22.1,
+   "action": "Picked: AWS working to add 100MW of new data centre capacity in Singapore (2 outlet(s), AI: deal 4/5)",
+   "story_id": "20261214-1715-aws-working-to-add-100mw-of-new-data-cen"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-14T13:36:44+08:00",
-   "secs": 16.7,
-   "action": "Wrote 1 poster + caption (numbers · The single fact is South Korea's government launching a free homegrown AI service, \"AI for All\". · One poster states who lau",
-   "story_id": "20261214-1335-south-korea-to-launch-free-homegrown-ai"
+   "last_myt": "2026-12-14T17:16:20+08:00",
+   "secs": 9.0,
+   "action": "Wrote 1 poster + caption (numbers · The 100MW data centre capacity figure is the single striking number. · AWS and EDB signing an MOU for 100MW in Singapore sta",
+   "story_id": "20261214-1715-aws-working-to-add-100mw-of-new-data-cen"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-14T13:36:44+08:00",
+   "last_myt": "2026-12-14T17:16:20+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261214-1335-south-korea-to-launch-free-homegrown-ai"
+   "story_id": "20261214-1715-aws-working-to-add-100mw-of-new-data-cen"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-14T13:37:38+08:00",
-   "secs": 42.6,
+   "last_myt": "2026-12-14T17:16:57+08:00",
+   "secs": 25.6,
    "action": "Rendered 1 slides",
-   "story_id": "20261214-1335-south-korea-to-launch-free-homegrown-ai"
+   "story_id": "20261214-1715-aws-working-to-add-100mw-of-new-data-cen"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-14T13:37:42+08:00",
-   "secs": 4.1,
+   "last_myt": "2026-12-14T17:17:00+08:00",
+   "secs": 2.9,
    "action": "Looks good",
-   "story_id": "20261214-1335-south-korea-to-launch-free-homegrown-ai"
+   "story_id": "20261214-1715-aws-working-to-add-100mw-of-new-data-cen"
   },
   "publisher": {
    "status": "ok",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T12:11:53+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261214-1210-microsoft-azure-hit-by-global-outage-aff"
-  },
-  {
-   "at": "2026-12-14T12:12:54+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 43.5,
-   "story_id": "20261214-1210-microsoft-azure-hit-by-global-outage-aff"
-  },
-  {
-   "at": "2026-12-14T12:12:59+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The main picture is a rough, oddly cut-out architectural render of a building and car park. It looks",
-   "secs": 4.9,
-   "story_id": "20261214-1210-microsoft-azure-hit-by-global-outage-aff"
-  },
-  {
-   "at": "2026-12-14T12:13:08+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261214-1210-microsoft-azure-hit-by-global-outage-aff"
-  },
-  {
-   "at": "2026-12-14T12:13:10+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 1.8,
-   "story_id": "20261214-1210-microsoft-azure-hit-by-global-outage-aff"
-  },
   {
    "at": "2026-12-14T12:13:10+08:00",
    "agent": "reviewer",
@@ -525,6 +485,46 @@
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "secs": 15.4,
    "story_id": null
+  },
+  {
+   "at": "2026-12-14T17:16:06+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: AWS working to add 100MW of new data centre capacity in Singapore (2 outlet(s), AI: deal 4/5)",
+   "secs": 22.1,
+   "story_id": "20261214-1715-aws-working-to-add-100mw-of-new-data-cen"
+  },
+  {
+   "at": "2026-12-14T17:16:20+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The 100MW data centre capacity figure is the single striking number. · AWS and EDB signing an MOU for 100MW in Singapore sta",
+   "secs": 9.0,
+   "story_id": "20261214-1715-aws-working-to-add-100mw-of-new-data-cen"
+  },
+  {
+   "at": "2026-12-14T17:16:20+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261214-1715-aws-working-to-add-100mw-of-new-data-cen"
+  },
+  {
+   "at": "2026-12-14T17:16:57+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 25.6,
+   "story_id": "20261214-1715-aws-working-to-add-100mw-of-new-data-cen"
+  },
+  {
+   "at": "2026-12-14T17:17:00+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 2.9,
+   "story_id": "20261214-1715-aws-working-to-add-100mw-of-new-data-cen"
   }
  ]
 }

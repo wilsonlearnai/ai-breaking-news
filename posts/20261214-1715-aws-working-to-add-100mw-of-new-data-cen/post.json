@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "14 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "AWS 争取新增\n100MW\n新加坡数据中心",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-1715-aws-working-to-add-100mw-of-new-data-cen/web_bc59ae22.jpg",
+   "credit": "图片：AWS",
+   "_src": "https://aws.amazon.com/trust-center/data-center/",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-1715-aws-working-to-add-100mw-of-new-data-cen/web_164532d6.jpg",
+   "bg_credit": "背景：TechNode Global",
+   "_bg_src": "https://technode.global/tag/singapore-economic-development-board/",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-1715-aws-working-to-add-100mw-of-new-data-cen/cut_main.png"
+  }
+ ]
+}

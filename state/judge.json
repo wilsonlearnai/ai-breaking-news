@@ -383,5 +383,12 @@
   "audience_fit": 3,
   "reason": "JLL forecast report on data centre demand; projection, not a concrete new event.",
   "outlets": 5
+ },
+ "100mw-capacity-centre-singapore-working": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "AWS and Singapore EDB sign MOU for 100MW new data centre capacity, relevant regionally.",
+  "outlets": 2
  }
 }

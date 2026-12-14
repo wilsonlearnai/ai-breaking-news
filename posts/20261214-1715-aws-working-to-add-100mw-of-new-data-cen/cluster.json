@@ -1,0 +1,43 @@
+{
+ "key": "100mw-capacity-centre-singapore-working",
+ "score": 14.7,
+ "outlets": 2,
+ "tech": 4,
+ "my": false,
+ "age_h": 3.3,
+ "headline": "AWS working to add 100MW of new data centre capacity in Singapore",
+ "first_seen": "2026-12-14T06:00:00+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "AWS working to add 100MW of new data centre capacity in Singapore",
+   "url": "https://www.channelnewsasia.com/singapore/aws-expand-data-centre-capacity-ai-adoption-mou-6714666",
+   "date": "2026-12-14T09:08:20+00:00",
+   "summary": "The Amazon subsidiary and Singapore Economic Development Board (EDB) have signed a Memorandum of Understanding (MOU) for the proposed allocation.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--NIPKWncM--/c_crop,h_1125,w_2000,x_0,y_16/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/14/2026_12_13_singaporeedbmousigning_mia_3018.jpg?itok=HDRKouH5",
+   "readable": true,
+   "rel": 1.08
+  },
+  {
+   "outlet": "Straits Times Tech",
+   "title": "AWS and EDB sign Memorandum of Understanding on proposed 100MW of new data centre capacity in Singapore",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQMXdoam5PbWhMTU00SHRycmlVSk1fcUZjX2dIdGR2MFdETmd2U2IzNFBiYzlFNE9sSzlELTNZcjZKVUxKNVY3YlBMQzE0UFhpM0tSbHB3TkpaQXRITWYxR3ZYbWZ3am1xRUY3S2lySTB1T1JHNy00eU13dW9pd0lwZU81cXNubXhaOERvcGJEMUtRR2VjRkZMWjVxc2RCYk0xbWRqSUpQSXFHRktMc0dRY09GcmZSMGhjWjNWOThHLTBWQWZHck1WOTZIZW53WUhPMzZseWNmUFFNODZhT1VwenBsb01pTFpjSFVSRmdaQTZucGs?oc=5",
+   "date": "2026-12-14T06:00:00+00:00",
+   "summary": "AWS and EDB sign Memorandum of Understanding on proposed 100MW of new data centre capacity in Singapore The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "AWS and Singapore EDB sign MOU for 100MW new data centre capacity, relevant regionally.",
+  "outlets": 2
+ }
+}

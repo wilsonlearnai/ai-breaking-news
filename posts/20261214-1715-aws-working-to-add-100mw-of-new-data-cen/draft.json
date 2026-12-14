@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The 100MW data centre capacity figure is the single striking number.",
+ "slide_plan_reason": "AWS and EDB signing an MOU for 100MW in Singapore stands on its own as one fact.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "AWS 争取新增\n100MW\n新加坡数据中心",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / The Straits Times",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Amazon Web Services data centre Singapore",
+   "bg_query": "Singapore Economic Development Board building",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月14日 —— Amazon Web Services（AWS）和新加坡 Economic Development Board（EDB）宣布签署 MOU，AWS 正争取在新加坡新增 100MW 数据中心容量。",
+  "双方表示，这项拟议的容量分配仍在敲定条款。新增容量将服务新加坡企业、公共机构及服务区域市场公司对 cloud 和 AI 服务日益增长的需求。",
+  "「这是重要的一步。」新加坡能源及工业部长 Tan See Leng 在签约现场迈阿密出席，并在 Facebook 帖文中如此表示。",
+  "此前，新加坡在 2024 年表示，将至少扩大三分之一的数据中心容量，并新增至少 300MW。",
+  "来源：CNA / The Straits Times"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#数据中心"
+ ],
+ "facts": [
+  {
+   "claim": "AWS working to secure 100MW of data centre capacity in Singapore",
+   "verbatim": "Amazon Web Services (AWS) is working to secure 100MW of data centre capacity in Singapore",
+   "url": "https://www.channelnewsasia.com/singapore/aws-expand-data-centre-capacity-ai-adoption-mou-6714666"
+  },
+  {
+   "claim": "AWS and EDB signed MOU, finalising terms, announced Monday Dec 14",
+   "verbatim": "said on Monday (Dec 14) that they signed a Memorandum of Understanding (MOU) for the proposed allocation and were working to finalise the terms",
+   "url": "https://www.channelnewsasia.com/singapore/aws-expand-data-centre-capacity-ai-adoption-mou-6714666"
+  },
+  {
+   "claim": "Capacity serves demand from businesses, public sector and regional companies",
+   "verbatim": "The additional capacity will serve growing demand for cloud and AI services from Singapore businesses, public sector agencies and companies serving the region",
+   "url": "https://www.channelnewsasia.com/singapore/aws-expand-data-centre-capacity-ai-adoption-mou-6714666"
+  },
+  {
+   "claim": "Tan See Leng present at signing in Miami and called it a significant step",
+   "verbatim": "who was present for the signing in Miami, hailed the agreement as “a significant step”",
+   "url": "https://www.channelnewsasia.com/singapore/aws-expand-data-centre-capacity-ai-adoption-mou-6714666"
+  },
+  {
+   "claim": "2024 Singapore plan to expand capacity by one-third and add 300MW",
+   "verbatim": "In 2024, Singapore said it would expand its data centre capacity by at least one-third and add at least 300MW over the next few years.",
+   "url": "https://www.channelnewsasia.com/singapore/aws-expand-data-centre-capacity-ai-adoption-mou-6714666"
+  }
+ ]
+}
