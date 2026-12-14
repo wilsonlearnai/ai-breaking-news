@@ -250,6 +250,9 @@ def main():
         sl.update(layout=lay, source=credit_src(s.get("source")))
         if lay == "poster":  # front subject + faint real image behind (Wilson's rule, 12 Dec); no real photo -> held
             fph, bph, cut = poster_images(s, pool, out, src_txt)
+            if not fph and os.environ.get("OUTAGE_NO_PHOTO", "off") == "on" and re.search(r"outage|went down|\bdown\b|disruption|incident|unavailable|service issue", (s.get("headline", "") + " " + " ".join(d.get("facts") and [f.get("fact", "") for f in d["facts"]] or [])), re.I):
+                # Wilson's exception (OFF by default, switch on with repo variable OUTAGE_NO_PHOTO=on): outage/incident stories may use the plain headline panel
+                sl["outage_panel"] = True; slides.append(sl); continue
             if not fph:
                 print("POSTER_NO_PHOTO: no real photo found for this poster; held", file=sys.stderr); sys.exit(3)
             sl.update(cutout_kind=s.get("front_kind") or "object", photo=fph["path"], credit=fph["credit"], _src=fph["_src"], crop=[100, 50, 15] if fph.get("face") else [100, 50, 50])
