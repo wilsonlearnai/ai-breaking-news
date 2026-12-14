@@ -376,5 +376,12 @@
   "audience_fit": 3,
   "reason": "Analyst opinion suggesting Nvidia should cut guidance; speculative, not a concrete new event.",
   "outlets": 1
+ },
+ "innovation-microsoft-president-public-trust": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Executive warning and call for action; opinion-style, no concrete new event.",
+  "outlets": 1
  }
 }

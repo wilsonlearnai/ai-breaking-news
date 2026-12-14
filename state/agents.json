@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-14T14:41:03+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49228867117",
+ "generated_myt": "2026-12-14T15:16:07+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49233649276",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-14T14:41:03+08:00",
-   "secs": 20.7,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-14T15:16:07+08:00",
+   "secs": 21.2,
+   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T12:03:01+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261214-1201-microsoft-flags-outage-in-azure-services"
-  },
   {
    "at": "2026-12-14T12:06:04+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "secs": 20.7,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-14T15:16:07+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
+   "secs": 21.2,
    "story_id": null
   }
  ]
