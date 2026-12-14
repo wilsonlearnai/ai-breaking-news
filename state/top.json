@@ -1,19 +1,12 @@
 {
- "generated_myt": "2026-12-14T22:05+08:00",
+ "generated_myt": "2026-12-14T22:10+08:00",
  "top": [
   {
-   "key": "challenge-foreign-homegrown-launch-service",
+   "key": "challenge-foreign-homegrown-rivals-service",
    "headline": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
    "score": 39,
    "bar": 12,
    "outlets": 6
-  },
-  {
-   "key": "almost-behind-burnham-certain-cyberattack",
-   "headline": "UK 'almost certain' Russia behind energy cyberattack, Burnham says",
-   "score": 38,
-   "bar": 12,
-   "outlets": 5
   },
   {
    "key": "anthropic-know-models-warns-work",
@@ -23,16 +16,23 @@
    "outlets": 5
   },
   {
+   "key": "australian-control-cyberattacks-human-minister",
+   "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
+   "score": 29,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
    "key": "dinner-florida-hosts-leaders-summit",
    "headline": "Trump hosts Florida G20 summit with Mar-a-Lago dinner, but key leaders stay away",
-   "score": 29.1,
+   "score": 29.0,
    "bar": 12,
    "outlets": 3
   },
   {
-   "key": "australian-control-cyberattacks-human-minister",
-   "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
-   "score": 29,
+   "key": "agencies-energy-hacking-patent-space",
+   "headline": "US space, energy and patent agencies hit by new AI hacking wave, data shows",
+   "score": 28.9,
    "bar": 12,
    "outlets": 4
   }
