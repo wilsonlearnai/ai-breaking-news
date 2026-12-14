@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-14T19:37:53+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49277001993",
+ "generated_myt": "2026-12-14T19:41:18+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49277852937",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-14T19:36:10+08:00",
-   "secs": 23.3,
-   "action": "Picked: EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows (2 outlet(s), AI: security 4/5)",
-   "story_id": "20261214-1935-exclusive-us-space-energy-and-patent-age"
+   "last_myt": "2026-12-14T19:41:18+08:00",
+   "secs": 19.8,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T13:36:44+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single fact is South Korea's government launching a free homegrown AI service, \"AI for All\". · One poster states who lau",
-   "secs": 16.7,
-   "story_id": "20261214-1335-south-korea-to-launch-free-homegrown-ai"
-  },
   {
    "at": "2026-12-14T13:36:44+08:00",
    "agent": "checker",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261214-1935-exclusive-us-space-energy-and-patent-age"
+  },
+  {
+   "at": "2026-12-14T19:41:18+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "secs": 19.8,
+   "story_id": null
   }
  ]
 }
