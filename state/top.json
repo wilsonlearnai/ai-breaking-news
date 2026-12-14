@@ -1,17 +1,17 @@
 {
- "generated_myt": "2026-12-14T10:25+08:00",
+ "generated_myt": "2026-12-14T10:30+08:00",
  "top": [
   {
-   "key": "cancels-flights-microsoft-outage-services",
-   "headline": "IndiGo cancels flights amid Microsoft services outage",
-   "score": 25.3,
+   "key": "disrupts-flights-indigo-microsoft-outage",
+   "headline": "Microsoft Azure Outage Disrupts IndiGo Flights",
+   "score": 25.6,
    "bar": 12,
    "outlets": 3
   },
   {
-   "key": "australian-control-cyberattacks-minister-prime",
+   "key": "australian-control-cyberattacks-human-minister",
    "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
-   "score": 23.1,
+   "score": 23.0,
    "bar": 12,
    "outlets": 3
   },
@@ -32,7 +32,7 @@
   {
    "key": "australia-cyberattack-millions-sales-woolworths",
    "headline": "Australia’s Woolworths says cyberattack costs millions in sales",
-   "score": 17.3,
+   "score": 17.2,
    "bar": 12,
    "outlets": 2
   }
