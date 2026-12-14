@@ -1,0 +1,61 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Oracle's 38% second-quarter revenue growth to US$22.1B is the single concrete number.",
+ "slide_plan_reason": "One poster states the quarter's revenue growth and figure.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Oracle 第二季\n营收增长38%\n至US$22.1B",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Oracle Abilene data center campus",
+   "bg_query": "Oracle Cloud Infrastructure",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月14日 —— Oracle 公布截至11月30日的第二季营收增长 38%，达 US$22.1B。",
+  "据 LSEG 汇编的数据，分析师预估为 US$21.32B。",
+  "Oracle 预计第三季营收增长 36% 至 40%，即 US$23.38B 至 US$24.07B，分析师预估为 US$23.35B。",
+  "Oracle 同日表示，已完成位于美国 Texas 州 Abilene 的 AI data center campus。",
+  "来源：CNA / Reuters / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Oracle"
+ ],
+ "facts": [
+  {
+   "claim": "Q2 revenue rose 38% to $22.1B, ended Nov 30",
+   "verbatim": "Revenue in the second quarter ended November 30 rose 38 per cent to $22.1 billion, compared with analysts' estimate of $21.32 billion, according to data compiled by LSEG.",
+   "url": "https://www.channelnewsasia.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-6716081"
+  },
+  {
+   "claim": "Q3 forecast",
+   "verbatim": "The company forecast third-quarter revenue growth of 36 per cent to 40 per cent, or $23.38 billion to $24.07 billion, compared with analysts' estimate of $23.35 billion.",
+   "url": "https://www.channelnewsasia.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-6716081"
+  },
+  {
+   "claim": "Abilene campus completed",
+   "verbatim": "Oracle also said on Monday it had completed its AI data center campus in Abilene, Texas",
+   "url": "https://www.channelnewsasia.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-6716081"
+  }
+ ]
+}

@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-15T05:22:57+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49395635360",
+ "generated_myt": "2026-12-15T05:27:32+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49396625252",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-15T05:21:28+08:00",
-   "secs": 26.9,
-   "action": "Picked: Apple indefinitely delays launch of some AI-powered smartwatch features, Bloomberg News re (4 outlet(s), AI: launch 4/5)",
-   "story_id": "20261215-0521-apple-indefinitely-delays-launch-of-some"
+   "last_myt": "2026-12-15T05:26:10+08:00",
+   "secs": 24.4,
+   "action": "Picked: Oracle forecasts third-quarter revenue above estimates on AI cloud demand (3 outlet(s), AI: market 4/5)",
+   "story_id": "20261215-0525-oracle-forecasts-third-quarter-revenue-a"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-15T05:22:33+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261215-0521-apple-indefinitely-delays-launch-of-some"
+   "last_myt": "2026-12-15T05:26:27+08:00",
+   "secs": 12.0,
+   "action": "Wrote 1 poster + caption (numbers · Oracle's 38% second-quarter revenue growth to US$22.1B is the single concrete number. · One poster states the quarter's reve",
+   "story_id": "20261215-0525-oracle-forecasts-third-quarter-revenue-a"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-15T05:22:33+08:00",
+   "last_myt": "2026-12-15T05:26:27+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261215-0521-apple-indefinitely-delays-launch-of-some"
+   "story_id": "20261215-0525-oracle-forecasts-third-quarter-revenue-a"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-15T05:22:21+08:00",
-   "secs": 23.9,
+   "last_myt": "2026-12-15T05:27:27+08:00",
+   "secs": 42.5,
    "action": "Rendered 1 slides",
-   "story_id": "20261215-0521-apple-indefinitely-delays-launch-of-some"
+   "story_id": "20261215-0525-oracle-forecasts-third-quarter-revenue-a"
   },
   "reviewer": {
-   "status": "held",
-   "last_myt": "2026-12-15T05:22:50+08:00",
-   "secs": 5.6,
-   "action": "Held: slide 1 bad_photo: The photo is a tilted, low-quality shot of the original Apple Watch Sport display in a store. It is an old model, not the",
-   "story_id": "20261215-0521-apple-indefinitely-delays-launch-of-some"
+   "status": "ok",
+   "last_myt": "2026-12-15T05:27:32+08:00",
+   "secs": 4.9,
+   "action": "Looks good",
+   "story_id": "20261215-0525-oracle-forecasts-third-quarter-revenue-a"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T23:02:23+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 3.1,
-   "story_id": "20261214-2300-us-supreme-court-turns-down-apple-watch"
-  },
-  {
-   "at": "2026-12-14T23:02:29+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; IG auto-post off",
-   "secs": null,
-   "story_id": "20261214-2300-us-supreme-court-turns-down-apple-watch"
-  },
-  {
-   "at": "2026-12-14T23:05:58+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 17.2,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-14T23:46:10+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Nvidia invests 2.19 bln rupees in India's L&T unit LTN Compute (2 outlet(s), AI: funding 3/5)",
-   "secs": 23.3,
-   "story_id": "20261214-2345-nvidia-invests-2-19-bln-rupees-in-india"
-  },
-  {
-   "at": "2026-12-14T23:46:22+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standout fact is Nvidia's 14.04% stake in LTN Compute for 2.19 billion rupees. · One poster: Nvidia buys a 14.04%",
-   "secs": 6.1,
-   "story_id": "20261214-2345-nvidia-invests-2-19-bln-rupees-in-india"
-  },
   {
    "at": "2026-12-14T23:46:22+08:00",
    "agent": "checker",
@@ -525,6 +485,46 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261215-0521-apple-indefinitely-delays-launch-of-some"
+  },
+  {
+   "at": "2026-12-15T05:26:10+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Oracle forecasts third-quarter revenue above estimates on AI cloud demand (3 outlet(s), AI: market 4/5)",
+   "secs": 24.4,
+   "story_id": "20261215-0525-oracle-forecasts-third-quarter-revenue-a"
+  },
+  {
+   "at": "2026-12-15T05:26:27+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · Oracle's 38% second-quarter revenue growth to US$22.1B is the single concrete number. · One poster states the quarter's reve",
+   "secs": 12.0,
+   "story_id": "20261215-0525-oracle-forecasts-third-quarter-revenue-a"
+  },
+  {
+   "at": "2026-12-15T05:26:27+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261215-0525-oracle-forecasts-third-quarter-revenue-a"
+  },
+  {
+   "at": "2026-12-15T05:27:27+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 42.5,
+   "story_id": "20261215-0525-oracle-forecasts-third-quarter-revenue-a"
+  },
+  {
+   "at": "2026-12-15T05:27:32+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 4.9,
+   "story_id": "20261215-0525-oracle-forecasts-third-quarter-revenue-a"
   }
  ]
 }

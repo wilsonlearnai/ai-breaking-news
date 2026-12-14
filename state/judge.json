@@ -586,5 +586,12 @@
   "audience_fit": 4,
   "reason": "Oracle guides Q3 revenue above estimates on AI cloud demand; big-tech earnings.",
   "outlets": 3
+ },
+ "bandwidth-limited-models-sharpen-windows": {
+  "breaking": false,
+  "type": "pr",
+  "audience_fit": 2,
+  "reason": "Microsoft blog-style feature on small AI video models; marketing, not a concrete major event.",
+  "outlets": 1
  }
 }

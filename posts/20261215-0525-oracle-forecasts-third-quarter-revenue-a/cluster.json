@@ -1,0 +1,53 @@
+{
+ "key": "demand-estimates-forecasts-quarter-revenue",
+ "score": 26.7,
+ "outlets": 3,
+ "tech": 10,
+ "my": false,
+ "age_h": 0.3,
+ "headline": "Oracle forecasts third-quarter revenue above estimates on AI cloud demand",
+ "first_seen": "2026-12-14T21:07:18+00:00",
+ "sources": [
+  {
+   "outlet": "Reuters",
+   "title": "Oracle forecasts third-quarter revenue above estimates on AI cloud demand",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMzJCNlR6ZHQyckxfOVZLMWEzUjBBR0pVaVpjSERMTGg1WjJVU2I2b3J6ZGtIS3hrV0NRcmd2NklLREQwWXJKUWozZUx4YmUta3o1MV9ZREZGME1KalB5aU1CMDIzckVaeDJyOUdVdEtRcmRMb1c0clgzT3ZfTTU1Z29XUHhlNWphRzREVlJvUi1mWWx2RmJVODdoeUpwVE1FRVZ6TE0zN180cDFqa1hsQ2J4cG1kZw?oc=5",
+   "date": "2026-12-14T21:07:18+00:00",
+   "summary": "Oracle forecasts third-quarter revenue above estimates on AI cloud demand Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.9
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "Oracle forecasts third-quarter revenue above estimates on AI cloud demand",
+   "url": "https://www.channelnewsasia.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-6716081",
+   "date": "2026-12-14T21:13:03+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--V0aCcVsR--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-14T211244Z_1_LYNXNPEMBD20P_RTROPTP_3_GLOBAL-TAX.JPG?itok=V64bflWE",
+   "readable": true,
+   "rel": 0.9
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "Oracle Reports Revenue That Tops Estimates on Cloud Demand",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-reports-revenue-that-tops-estimates-on-cloud-demand",
+   "date": "2026-12-14T21:09:11+00:00",
+   "summary": "Oracle Corp. reported cloud growth that topped analysts’ estimates, suggesting the company is successfully delivering on massive data center projects for customers like OpenAI.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.79
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 4,
+  "reason": "Oracle guides Q3 revenue above estimates on AI cloud demand; big-tech earnings.",
+  "outlets": 3
+ }
+}

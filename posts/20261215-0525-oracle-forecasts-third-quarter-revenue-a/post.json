@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "15 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Oracle 第二季\n营收增长38%\n至US$221亿",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261215-0525-oracle-forecasts-third-quarter-revenue-a/web_36671c83.jpg",
+   "credit": "图片：Datacenters.com",
+   "_src": "https://www.datacenters.com/oracle-cloud-infrastructure-abilene-texas",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261215-0525-oracle-forecasts-third-quarter-revenue-a/web_140b36a8.jpg",
+   "bg_credit": "背景：ERP Today",
+   "_bg_src": "https://erp.today/oracle-plans-50b-capital-raise-to-support-cloud-infrastructure-demand/",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261215-0525-oracle-forecasts-third-quarter-revenue-a/cut_main.png"
+  }
+ ]
+}
