@@ -85,7 +85,7 @@ PROMPT = """You review ONE breaking AI-news Instagram POSTER (Malaysian Mandarin
 Read the image file sheet.jpg in this folder: the poster. The poster JSON it was rendered from is below. Report only real problems a reader would notice:
 - text_cut: a word or line cut off, overflowing its box, or overlapping other text; the headline must be fully readable
 - blank_area: a large empty part of the poster that looks unfinished
-- raw_english: an English sentence that should have been translated (names, product terms and short labels are fine)
+- raw_english: an English sentence that should have been translated (names, product terms, short labels and common tech terms such as data centre, chip, cloud, server, app, AI, GPU or cyberattack are fine: Malaysian Mandarin keeps them in English; only flag a full English sentence or a run of 4+ plain English words)
 - wrong_face: a face that is not the person named in the headline, or a face that has nothing to do with the story; also a person's face on a poster about something else
 - bad_photo: a magazine cover, logo or wordmark (especially cut off or cropped), screenshot of text, watermark, stock-photo watermark, ghosted double image, or a photo unrelated to the story used as the picture. Always severity "major" when a word/logo is cut off or the photo does not fit the story.
 - weak_hook: the headline does not make a reader stop (no clear who + striking fact)
