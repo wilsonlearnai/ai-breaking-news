@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-15T05:27:39+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49396625252",
+ "generated_myt": "2026-12-15T05:31:07+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49397679041",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-15T05:26:10+08:00",
-   "secs": 24.4,
-   "action": "Picked: Oracle forecasts third-quarter revenue above estimates on AI cloud demand (3 outlet(s), AI: market 4/5)",
-   "story_id": "20261215-0525-oracle-forecasts-third-quarter-revenue-a"
+   "status": "skipped",
+   "last_myt": "2026-12-15T05:31:07+08:00",
+   "secs": 16.1,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T23:47:28+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 31.3,
-   "story_id": "20261214-2345-nvidia-invests-2-19-bln-rupees-in-india"
-  },
   {
    "at": "2026-12-14T23:47:32+08:00",
    "agent": "reviewer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; IG auto-post off",
    "secs": null,
    "story_id": "20261215-0525-oracle-forecasts-third-quarter-revenue-a"
+  },
+  {
+   "at": "2026-12-15T05:31:07+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 16.1,
+   "story_id": null
   }
  ]
 }
