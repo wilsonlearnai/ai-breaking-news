@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-14T22:51+08:00",
+ "generated_myt": "2026-12-14T23:47+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-14T22:50+08:00",
+ "last_run_myt": "2026-12-14T23:45+08:00",
  "runs_24h": 290,
  "failed_runs_24h": 0,
  "avg_gap_min": 5.0,
  "max_gap_min": 5.5,
  "stories_24h": {
-  "held": 11,
-  "ready": 5
+  "held": 12,
+  "ready": 6
  },
  "stories": [
-  {
-   "at": "2026-12-13T23:01+08:00",
-   "status": "held",
-   "headline": "Researchers derailed AI cyberattacks with video games",
-   "why": "no real photo found for the poster"
-  },
   {
    "at": "2026-12-14T03:35+08:00",
    "status": "held",
@@ -107,10 +101,26 @@
    "status": "held",
    "headline": "EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows",
    "why": "Reviewer: slide 1 bad_photo: The picture is a generic office building pasted onto an aerial photo of a campus (Oak Ridge background). The cut-out building has hard, unnatural edges and looks like a ghosted composite. Nothing in it identifies NASA or a hack, so it doesn't fit the story."
+  },
+  {
+   "at": "2026-12-14T22:55+08:00",
+   "status": "held",
+   "headline": "Apollo's Athene reveals data breach as AI-fuelled hacks surge",
+   "why": "no real photo found for the poster"
+  },
+  {
+   "at": "2026-12-14T23:00+08:00",
+   "status": "ready",
+   "headline": "US Supreme Court turns down Apple Watch import ban case",
+   "why": ""
+  },
+  {
+   "at": "2026-12-14T23:45+08:00",
+   "status": "held",
+   "headline": "Nvidia invests 2.19 bln rupees in India's L&T unit LTN Compute",
+   "why": "no real photo found for the poster"
   }
  ],
- "failing_feeds": {
-  "Lowyat.NET": "The read operation timed out"
- },
+ "failing_feeds": {},
  "open_problems": {}
 }
