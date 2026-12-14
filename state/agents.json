@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-15T05:22:50+08:00",
+ "generated_myt": "2026-12-15T05:22:57+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49395635360",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261215-0521-apple-indefinitely-delays-launch-of-some"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-15T04:18:14+08:00",
+   "status": "held",
+   "last_myt": "2026-12-15T05:22:57+08:00",
    "secs": null,
-   "action": "Telegram sent; IG auto-post off",
-   "story_id": "20261215-0416-uk-s-competition-watchdog-orders-meta-to"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261215-0521-apple-indefinitely-delays-launch-of-some"
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T23:02:20+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 25.1,
-   "story_id": "20261214-2300-us-supreme-court-turns-down-apple-watch"
-  },
   {
    "at": "2026-12-14T23:02:23+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "Held: slide 1 bad_photo: The photo is a tilted, low-quality shot of the original Apple Watch Sport display in a store. It is an old model, not the",
    "secs": 5.6,
+   "story_id": "20261215-0521-apple-indefinitely-delays-launch-of-some"
+  },
+  {
+   "at": "2026-12-15T05:22:57+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261215-0521-apple-indefinitely-delays-launch-of-some"
   }
  ]
