@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-14T18:52:17+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49269132107",
+ "generated_myt": "2026-12-14T18:55:58+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49269982377",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-14T18:51:06+08:00",
-   "secs": 20.6,
-   "action": "Picked: Can’t send photos on WhatsApp? Meta’s apps are acting up (2 outlet(s), AI: security 5/5)",
-   "story_id": "20261214-1850-can-t-send-photos-on-whatsapp-meta-s-app"
+   "status": "skipped",
+   "last_myt": "2026-12-14T18:55:58+08:00",
+   "secs": 16.1,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T13:26:09+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Our systems are up and running, and our services a' (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261214-1325-indigo-cancels-flights-amid-microsoft-se"
-  },
   {
    "at": "2026-12-14T13:27:14+08:00",
    "agent": "designer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; IG auto-post off",
    "secs": null,
    "story_id": "20261214-1850-can-t-send-photos-on-whatsapp-meta-s-app"
+  },
+  {
+   "at": "2026-12-14T18:55:58+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 16.1,
+   "story_id": null
   }
  ]
 }
