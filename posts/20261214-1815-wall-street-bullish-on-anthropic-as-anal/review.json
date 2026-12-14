@@ -1,0 +1,42 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable, with no text cut and no raw English. The picture is the problem. It is a laptop screenshot of the Claude Artifacts UI over a blurry, cropped Anthropic sign, and it does not fit the story. The hook is also fairly generic. The automatic fact-check items (banned phrases and the untranslated caption) are separate and still need fixing.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: caption has an untranslated English phrase: 'AI is the defining tech wave of our lifetime, and ' (translate it into Chinese)",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: banned phrase: 买入",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: banned phrase: 目标价",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 0,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The main picture is a laptop screenshot of the Claude 'Artifacts' app UI. It is small-text screenshot content that says nothing about the investment banks story. The background is a blurry, cropped Anthropic building sign with partly cut-off lettering.",
+   "fix": "Use a clean, relevant photo instead, such as an Anthropic office or building shot, a Wall Street or bank scene, or a clear Anthropic logo that is not cropped. Remove the UI screenshot."
+  },
+  {
+   "slide": 0,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "The headline names no banks and gives no striking fact, such as valuation or IPO context. '4家投行启动覆盖' reads as routine news.",
+   "fix": "Add a concrete who and fact, e.g. name the banks or the context (IPO / valuation), so the headline stops a reader."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

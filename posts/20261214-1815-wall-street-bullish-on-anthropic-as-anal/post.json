@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "14 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "4家投行启动\n覆盖 Anthropic\n均予买入评级",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "object",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-1815-wall-street-bullish-on-anthropic-as-anal/web_8465c0dc.jpg",
+   "credit": "图片：The Verge",
+   "_src": "https://www.theverge.com/news/693342/anthropic-claude-ai-apps-artifact",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-1815-wall-street-bullish-on-anthropic-as-anal/photo1.jpg",
+   "bg_credit": "背景：CNA Tech",
+   "_bg_src": "https://dam.mediacorp.sg/image/upload/s--GkHcFOCq--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-14T100545Z_1_LYNXNPEMBD0SR_RTROPTP_3_ANTHROPIC-STOCKS-RESEARCH.JPG?itok=l4ymrKSo",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261214-1815-wall-street-bullish-on-anthropic-as-anal/cut_main.png"
+  }
+ ]
+}

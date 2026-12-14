@@ -397,5 +397,12 @@
   "audience_fit": 4,
   "reason": "UK blames Russia for energy-sector cyberattack; fresh attribution reported hours ago by many outlets.",
   "outlets": 5
+ },
+ "analysts-anthropic-bullish-coverage-initiate": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 5,
+  "reason": "Analysts initiate coverage on newly listed Anthropic after IPO; major AI market event, multiple outlets.",
+  "outlets": 4
  }
 }

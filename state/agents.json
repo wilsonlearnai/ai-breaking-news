@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-14T18:11:11+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49262062444",
+ "generated_myt": "2026-12-14T18:17:52+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49262965617",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-14T18:11:11+08:00",
-   "secs": 19.6,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-14T18:16:05+08:00",
+   "secs": 20.0,
+   "action": "Picked: Wall Street bullish on Anthropic as analysts initiate coverage after IPO (4 outlet(s), AI: market 5/5)",
+   "story_id": "20261214-1815-wall-street-bullish-on-anthropic-as-anal"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-14T17:37:29+08:00",
+   "last_myt": "2026-12-14T18:17:51+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
+   "story_id": "20261214-1815-wall-street-bullish-on-anthropic-as-anal"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-14T17:37:29+08:00",
+   "last_myt": "2026-12-14T18:17:51+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
+   "story_id": "20261214-1815-wall-street-bullish-on-anthropic-as-anal"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-14T17:37:32+08:00",
-   "secs": 3.4,
+   "last_myt": "2026-12-14T18:17:52+08:00",
+   "secs": 0.8,
    "action": "no real photo found for the poster",
-   "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
+   "story_id": "20261214-1815-wall-street-bullish-on-anthropic-as-anal"
   },
   "reviewer": {
    "status": "error",
-   "last_myt": "2026-12-14T17:37:32+08:00",
+   "last_myt": "2026-12-14T18:17:52+08:00",
    "secs": 0.0,
    "action": "Review failed: no slides to review",
-   "story_id": "20261214-1735-britain-almost-certain-russia-behind-ene"
+   "story_id": "20261214-1815-wall-street-bullish-on-anthropic-as-anal"
   },
   "publisher": {
    "status": "held",
@@ -46,78 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-14T12:36:11+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261214-1235-australia-s-wesfarmers-flags-further-cus"
-  },
-  {
-   "at": "2026-12-14T12:36:44+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 22.8,
-   "story_id": "20261214-1235-australia-s-wesfarmers-flags-further-cus"
-  },
-  {
-   "at": "2026-12-14T12:36:48+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 3.5,
-   "story_id": "20261214-1235-australia-s-wesfarmers-flags-further-cus"
-  },
-  {
-   "at": "2026-12-14T12:36:54+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; IG auto-post off",
-   "secs": null,
-   "story_id": "20261214-1235-australia-s-wesfarmers-flags-further-cus"
-  },
-  {
-   "at": "2026-12-14T12:41:14+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 24.2,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-14T12:50:58+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 15.8,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-14T13:21:08+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Meta outage: WhatsApp, Facebook and Instagram issues (5 outlet(s), AI: security 5/5)",
-   "secs": 21.7,
-   "story_id": "20261214-1320-meta-outage-whatsapp-facebook-and-instag"
-  },
-  {
-   "at": "2026-12-14T13:21:26+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · One concrete number: more than 32,900 Instagram users reported problems on Downdetector. · The outage with the Downdetector ",
-   "secs": 12.7,
-   "story_id": "20261214-1320-meta-outage-whatsapp-facebook-and-instag"
-  },
-  {
-   "at": "2026-12-14T13:21:26+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261214-1320-meta-outage-whatsapp-facebook-and-instag"
-  },
   {
    "at": "2026-12-14T13:21:57+08:00",
    "agent": "designer",
@@ -525,6 +453,78 @@
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "secs": 19.6,
    "story_id": null
+  },
+  {
+   "at": "2026-12-14T18:16:05+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Wall Street bullish on Anthropic as analysts initiate coverage after IPO (4 outlet(s), AI: market 5/5)",
+   "secs": 20.0,
+   "story_id": "20261214-1815-wall-street-bullish-on-anthropic-as-anal"
+  },
+  {
+   "at": "2026-12-14T18:16:26+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · Four underwriters initiating coverage with buy-equivalent ratings is the single concrete fact. · One poster states the four ",
+   "secs": 15.6,
+   "story_id": "20261214-1815-wall-street-bullish-on-anthropic-as-anal"
+  },
+  {
+   "at": "2026-12-14T18:16:27+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'AI is the defining tech wave of our lifetime, and ' (translate it into Chinese) - banne",
+   "secs": 0.0,
+   "story_id": "20261214-1815-wall-street-bullish-on-anthropic-as-anal"
+  },
+  {
+   "at": "2026-12-14T18:17:26+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 48.8,
+   "story_id": "20261214-1815-wall-street-bullish-on-anthropic-as-anal"
+  },
+  {
+   "at": "2026-12-14T18:17:32+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'AI is the defining tech wave of our lifetime,",
+   "secs": 6.0,
+   "story_id": "20261214-1815-wall-street-bullish-on-anthropic-as-anal"
+  },
+  {
+   "at": "2026-12-14T18:17:51+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261214-1815-wall-street-bullish-on-anthropic-as-anal"
+  },
+  {
+   "at": "2026-12-14T18:17:51+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261214-1815-wall-street-bullish-on-anthropic-as-anal"
+  },
+  {
+   "at": "2026-12-14T18:17:52+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 0.8,
+   "story_id": "20261214-1815-wall-street-bullish-on-anthropic-as-anal"
+  },
+  {
+   "at": "2026-12-14T18:17:52+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.0,
+   "story_id": "20261214-1815-wall-street-bullish-on-anthropic-as-anal"
   }
  ]
 }

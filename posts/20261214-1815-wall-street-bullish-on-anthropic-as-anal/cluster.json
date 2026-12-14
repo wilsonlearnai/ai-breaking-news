@@ -1,0 +1,63 @@
+{
+ "key": "analysts-anthropic-bullish-coverage-initiate",
+ "score": 27.7,
+ "outlets": 4,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.3,
+ "headline": "Wall Street bullish on Anthropic as analysts initiate coverage after IPO",
+ "first_seen": "2026-12-14T09:58:47+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Wall Street bullish on Anthropic as analysts initiate coverage after IPO",
+   "url": "https://www.channelnewsasia.com/business/wall-street-bullish-anthropic-analysts-initiate-coverage-after-ipo-6714831",
+   "date": "2026-12-14T09:58:47+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--YYmFLl4f--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-14T100545Z_1_LYNXNPEMBD0SR_RTROPTP_3_ANTHROPIC-STOCKS-RESEARCH.JPG?itok=l_sAjIzq",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Wall Street bullish on Anthropic as analysts initiate coverage after IPO",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNjlVQzZtV19yNURCWkFyU0NNbnBrTWk2UlQyWmkzMmc2a0hzSmhxY05HUVFVMUN5U1RvTzdHc0xfbVZDTnNIRWk4OVFtWUpXMlpxdWlQUkNMVmU4MFdHX1ZsSXFPblloTmlpaW9TMFN1ZzZCMUtfUU9Da3UyWi16RUZCbndDRDR6Vm1nVlBKcHdnWVFRQW9IVjUxbzVZZGxMekVMUFFIZEJiWVdoMUhpdA?oc=5",
+   "date": "2026-12-14T09:58:56+00:00",
+   "summary": "Wall Street bullish on Anthropic as analysts initiate coverage after IPO Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star",
+   "title": "Wall Street bullish on Anthropic as analysts initiate coverage after IPO",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc08zQUxGOVd1M1IyV1FUY0V3UGVybzNTMzY0dG9jT0VLTHdBLXl2RkctbWxrUm1YcU9IQ0piMW5vM0RCaERkNUJydXJEX2pmbmZ4SVhoNG05SUtNclpDRV9fODUyVTk3cWlFS0c2Y2xIVm1pSjRxX3dlRDlMWUY4V3ZTbWhWaWwzN0V0NU9tSGdFNVh2NDJCdmdkb2t4dU43WjhiRWFJc2x6eGdVM0xhODFQQnhBSXJtS2tKWEVSTzVCejQ?oc=5",
+   "date": "2026-12-14T10:01:00+00:00",
+   "summary": "Wall Street bullish on Anthropic as analysts initiate coverage after IPO The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "Wall Street bullish on Anthropic as analysts initiate coverage after IPO",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc08zQUxGOVd1M1IyV1FUY0V3UGVybzNTMzY0dG9jT0VLTHdBLXl2RkctbWxrUm1YcU9IQ0piMW5vM0RCaERkNUJydXJEX2pmbmZ4SVhoNG05SUtNclpDRV9fODUyVTk3cWlFS0c2Y2xIVm1pSjRxX3dlRDlMWUY4V3ZTbWhWaWwzN0V0NU9tSGdFNVh2NDJCdmdkb2t4dU43WjhiRWFJc2x6eGdVM0xhODFQQnhBSXJtS2tKWEVSTzVCejQ?oc=5",
+   "date": "2026-12-14T10:01:00+00:00",
+   "summary": "Wall Street bullish on Anthropic as analysts initiate coverage after IPO The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 5,
+  "reason": "Analysts initiate coverage on newly listed Anthropic after IPO; major AI market event, multiple outlets.",
+  "outlets": 4
+ }
+}
