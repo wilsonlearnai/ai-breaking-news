@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-16T07:22:47+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49672701429",
+ "generated_myt": "2026-12-16T07:26:00+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49673546894",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-16T07:21:32+08:00",
-   "secs": 35.6,
-   "action": "Picked: Allstate investigates AI-driven cyberattacks, sees no material financial impact (2 outlet(s), AI: security 3/5)",
-   "story_id": "20261216-0720-allstate-investigates-ai-driven-cyberatt"
+   "last_myt": "2026-12-16T07:26:00+08:00",
+   "secs": 15.4,
+   "action": "32/32 feeds ok · 8 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T01:31:51+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single striking number is Oracle shares gaining about 11 per cent. · One poster states the 11% share jump after cloud gr",
-   "secs": 15.4,
-   "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
-  },
   {
    "at": "2026-12-16T01:31:51+08:00",
    "agent": "checker",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261216-0720-allstate-investigates-ai-driven-cyberatt"
+  },
+  {
+   "at": "2026-12-16T07:26:00+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 8 candidate(s), AI judge: none breaking",
+   "secs": 15.4,
+   "story_id": null
   }
  ]
 }
