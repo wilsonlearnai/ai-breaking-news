@@ -817,5 +817,12 @@
   "audience_fit": 3,
   "reason": "Coinbase new stock perpetual futures product; finance/crypto trading, little AI or tech angle.",
   "outlets": 1
+ },
+ "life-tech": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Vague BBC programme blurb; platform unnamed, no concrete confirmed event or details.",
+  "outlets": 1
  }
 }
