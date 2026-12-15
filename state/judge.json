@@ -754,5 +754,12 @@
   "audience_fit": 3,
   "reason": "Sainsbury's customer data accessed in cyber-attack via Christmas pre-order site.",
   "outlets": 1
+ },
+ "accelerate-gemini-helping-research-scientists": {
+  "breaking": false,
+  "type": "pr",
+  "audience_fit": 2,
+  "reason": "Google blog showcasing how Gemini 4 is used in science; marketing feature, not new event.",
+  "outlets": 1
  }
 }

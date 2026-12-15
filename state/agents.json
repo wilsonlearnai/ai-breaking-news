@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-16T01:36:44+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49603204797",
+ "generated_myt": "2026-12-16T01:42:13+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49605295103",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-16T01:31:30+08:00",
-   "secs": 28.7,
-   "action": "Picked: Oracle shares jump as cloud growth, funding plans calm AI payoff concerns (4 outlet(s), AI: market 4/5)",
-   "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
+   "last_myt": "2026-12-16T01:41:18+08:00",
+   "secs": 23.9,
+   "action": "Picked: UK's Sainsbury's says customer data exposed in cyberattack (4 outlet(s), AI: security 4/5)",
+   "story_id": "20261216-0140-uk-s-sainsbury-s-says-customer-data-expo"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-16T01:35:19+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
+   "last_myt": "2026-12-16T01:41:32+08:00",
+   "secs": 9.6,
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Sainsbury's confirming a data incident that may have exposed customer · One poster: Sainsbury'",
+   "story_id": "20261216-0140-uk-s-sainsbury-s-says-customer-data-expo"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-16T01:35:19+08:00",
+   "last_myt": "2026-12-16T01:41:33+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
+   "story_id": "20261216-0140-uk-s-sainsbury-s-says-customer-data-expo"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-16T01:36:39+08:00",
-   "secs": 80.5,
-   "action": "no real photo found for the poster",
-   "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
+   "status": "ok",
+   "last_myt": "2026-12-16T01:42:09+08:00",
+   "secs": 24.5,
+   "action": "Rendered 1 slides",
+   "story_id": "20261216-0140-uk-s-sainsbury-s-says-customer-data-expo"
   },
   "reviewer": {
-   "status": "error",
-   "last_myt": "2026-12-16T01:36:39+08:00",
-   "secs": 0.0,
-   "action": "Review failed: no slides to review",
-   "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
+   "status": "ok",
+   "last_myt": "2026-12-16T01:42:13+08:00",
+   "secs": 3.6,
+   "action": "Looks good",
+   "story_id": "20261216-0140-uk-s-sainsbury-s-says-customer-data-expo"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-15T06:21:47+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · One concrete action: Google launched a Gemini agent that handles emails and errands. · The single standalone fact is Google'",
-   "secs": 23.9,
-   "story_id": "20261215-0621-google-launches-gemini-ai-assistant-to-h"
-  },
-  {
-   "at": "2026-12-15T06:21:47+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261215-0621-google-launches-gemini-ai-assistant-to-h"
-  },
-  {
-   "at": "2026-12-15T06:22:27+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 30.6,
-   "story_id": "20261215-0621-google-launches-gemini-ai-assistant-to-h"
-  },
-  {
-   "at": "2026-12-15T06:22:31+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 3.9,
-   "story_id": "20261215-0621-google-launches-gemini-ai-assistant-to-h"
-  },
-  {
-   "at": "2026-12-15T06:22:39+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; IG auto-post off",
-   "secs": null,
-   "story_id": "20261215-0621-google-launches-gemini-ai-assistant-to-h"
-  },
   {
    "at": "2026-12-15T06:25:59+08:00",
    "agent": "scout",
@@ -525,6 +485,46 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
+  },
+  {
+   "at": "2026-12-16T01:41:18+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: UK's Sainsbury's says customer data exposed in cyberattack (4 outlet(s), AI: security 4/5)",
+   "secs": 23.9,
+   "story_id": "20261216-0140-uk-s-sainsbury-s-says-customer-data-expo"
+  },
+  {
+   "at": "2026-12-16T01:41:32+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Sainsbury's confirming a data incident that may have exposed customer · One poster: Sainsbury'",
+   "secs": 9.6,
+   "story_id": "20261216-0140-uk-s-sainsbury-s-says-customer-data-expo"
+  },
+  {
+   "at": "2026-12-16T01:41:33+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261216-0140-uk-s-sainsbury-s-says-customer-data-expo"
+  },
+  {
+   "at": "2026-12-16T01:42:09+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 24.5,
+   "story_id": "20261216-0140-uk-s-sainsbury-s-says-customer-data-expo"
+  },
+  {
+   "at": "2026-12-16T01:42:13+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.6,
+   "story_id": "20261216-0140-uk-s-sainsbury-s-says-customer-data-expo"
   }
  ]
 }

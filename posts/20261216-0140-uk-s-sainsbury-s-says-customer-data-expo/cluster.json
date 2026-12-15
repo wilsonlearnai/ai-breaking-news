@@ -1,0 +1,63 @@
+{
+ "key": "customer-cyberattack-data-exposed-sainsbury",
+ "score": 22,
+ "outlets": 4,
+ "tech": 3,
+ "my": false,
+ "age_h": 4.6,
+ "headline": "UK's Sainsbury's says customer data exposed in cyberattack",
+ "first_seen": "2026-12-15T13:03:47+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "UK's Sainsbury's says customer data exposed in cyberattack",
+   "url": "https://www.channelnewsasia.com/business/uks-sainsburys-says-customer-data-exposed-in-cyberattack-6717856",
+   "date": "2026-12-15T13:03:47+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--jDh3-_yl--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-15T130632Z_3_LYNXNPEMBE1BF_RTROPTP_3_SAINSBURY-S-OUTLOOK-HOLIDAYSHOPPING.JPG?itok=30bZlO0O",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star",
+   "title": "UK's Sainsbury's says customer data exposed in cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSV9zRE9uQ0lLeWtQWk8xNlNEaEM0WFdNZnRpYUJpUE8taWd2QmVVam5ES3pRemhUTzhhcGxQRklRbmYycnkyam5rTmpGY2FMVkRjdGVobF80dlFiZjFCUFZPS2ducU5Za2RJdklveHRxbkN5NHlFYTQ4SFhTYlphX0VsMW1QMnpocGtlOTc0MVlQbEQtX0d2Uk5iQTdtZlVpb1I5RVRpUkt1cmpTMm9YOV93MTZHdw?oc=5",
+   "date": "2026-12-15T13:11:00+00:00",
+   "summary": "UK's Sainsbury's says customer data exposed in cyberattack The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "UK's Sainsbury's says customer data exposed in cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSV9zRE9uQ0lLeWtQWk8xNlNEaEM0WFdNZnRpYUJpUE8taWd2QmVVam5ES3pRemhUTzhhcGxQRklRbmYycnkyam5rTmpGY2FMVkRjdGVobF80dlFiZjFCUFZPS2ducU5Za2RJdklveHRxbkN5NHlFYTQ4SFhTYlphX0VsMW1QMnpocGtlOTc0MVlQbEQtX0d2Uk5iQTdtZlVpb1I5RVRpUkt1cmpTMm9YOV93MTZHdw?oc=5",
+   "date": "2026-12-15T13:11:00+00:00",
+   "summary": "UK's Sainsbury's says customer data exposed in cyberattack The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "UK's Sainsbury's says customer data exposed in cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRWR0dmk2cnh1X2lCekMyRXJ3dGY2bHVpOFZiTXM2cjMxVlN1MFBoczVISDM0WEMwRmw4cmdlNUNsR0ViQV94QUdhYnA5SGlzNW9mVVVKUnVSbUlkbmRSLW0tZEVOWXVmQ1dMNkhoTkk1YmRjTHdtLUdhOTJfN2tmaTdIMmktRG1xb3V1aU5xcW1oMGNXNzZ0SGo1R0dNaW1HVXFxTDVib0VXUQ?oc=5",
+   "date": "2026-12-15T13:29:49+00:00",
+   "summary": "UK's Sainsbury's says customer data exposed in cyberattack Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Sainsbury's confirms customer data exposed in cyberattack.",
+  "outlets": 3
+ }
+}

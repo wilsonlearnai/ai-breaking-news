@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "16 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Sainsbury's\n遭网络攻击\n客户资料外泄",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261216-0140-uk-s-sainsbury-s-says-customer-data-expo/web_69e1a07f.jpg",
+   "credit": "图片：The Guardian",
+   "_src": "https://www.theguardian.com/business/2015/oct/23/sainsburys-tests-out-micro-stores-for-shoppers-in-a-rush",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

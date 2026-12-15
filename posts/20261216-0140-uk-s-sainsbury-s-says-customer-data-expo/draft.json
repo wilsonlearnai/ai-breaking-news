@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is Sainsbury's confirming a data incident that may have exposed customer information.",
+ "slide_plan_reason": "One poster: Sainsbury's Food to Order website incident with customer data possibly accessed.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Sainsbury's\n遭网络攻击\n客户资料外泄",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Sainsbury's supermarket store",
+   "bg_query": "Sainsbury's Food to Order website",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "伦敦，12月15日 —— 英国超市集团 Sainsbury's 宣布，旗下“Food to Order”网站发生数据安全事件，客户资料可能在未经授权下被访问。",
+  "Sainsbury's 表示，passwords、Nectar loyalty card 详情和 payment card 号码没有被访问，订单也未受影响。",
+  "Sainsbury's 发言人说，公司已迅速控制并解决事件，Food to Order 网站目前安全，客户可照常下单、领取或接收订单。",
+  "此前，2025年4月，一次网络攻击令 Marks & Spencer 的线上销售瘫痪，造成约 £300 million（$385 million）利润损失。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Sainsbury's revealed a cyberattack on Tuesday, Dec 15",
+   "verbatim": "British supermarket group Sainsbury’s has become the latest major retailer to reveal it has been hit by a cyberattack, it said on Tuesday.",
+   "url": "https://www.channelnewsasia.com/business/uks-sainsburys-says-customer-data-exposed-in-cyberattack-6717856"
+  },
+  {
+   "claim": "Food to Order website incident, customer info may have been accessed",
+   "verbatim": "it had recently identified a data security incident involving its \"Food to Order\" website, which may have resulted in customer information being accessed without authorisation.",
+   "url": "https://www.channelnewsasia.com/business/uks-sainsburys-says-customer-data-exposed-in-cyberattack-6717856"
+  },
+  {
+   "claim": "Passwords, Nectar and payment card numbers not accessed",
+   "verbatim": "Sainsbury's said passwords, Nectar loyalty card details and payment card numbers were not accessed and orders were not affected.",
+   "url": "https://www.channelnewsasia.com/business/uks-sainsburys-says-customer-data-exposed-in-cyberattack-6717856"
+  },
+  {
+   "claim": "Spokesperson said incident contained and website secure",
+   "verbatim": "We acted quickly to contain and resolve the incident, and the Food to Order website is secure, so customers can continue to place orders and collect or receive existing ones as normal,",
+   "url": "https://www.channelnewsasia.com/business/uks-sainsburys-says-customer-data-exposed-in-cyberattack-6717856"
+  },
+  {
+   "claim": "M&S background",
+   "verbatim": "In April 2025, a cyberattack paralysed Marks & Spencer's online sales, costing about £300 million ($385 million) in lost profit.",
+   "url": "https://www.channelnewsasia.com/business/uks-sainsburys-says-customer-data-exposed-in-cyberattack-6717856"
+  }
+ ]
+}
