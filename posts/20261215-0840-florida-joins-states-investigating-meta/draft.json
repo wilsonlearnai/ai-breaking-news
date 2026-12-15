@@ -1,0 +1,65 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single concrete action is Florida's subpoena to Meta over Muse AI agent.",
+ "slide_plan_reason": "One poster states Florida AG sent Meta a subpoena over Muse.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Florida 向 Meta\n发传票调查\nMuse AI 隐私",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "James_Uthmeier",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Meta Platforms headquarters Menlo Park",
+   "bg_query": "Meta Muse AI agent",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "12月14日 —— Florida 总检察长 James Uthmeier 表示，其办公室已向 Meta Platforms 发出传票，涉及 Meta 新推出的 AI agent Muse。",
+  "Florida 加入其他州的行列，调查该平台是否不当存取用户的个人数据。",
+  "「我们非常重视安全与保障，并已通过大量员工测试、agentic red teaming 以及私人 bug bounty 计划强化 Muse。我们期待向 Attorney General Uthmeier 提供更多信息。」Meta 发言人说。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Meta"
+ ],
+ "facts": [
+  {
+   "claim": "Florida AG sent Meta a subpoena over Muse; Uthmeier said on Monday",
+   "verbatim": "Florida Attorney General James Uthmeier said on Monday his office had sent Meta Platforms a subpoena over its new AI agent Muse",
+   "url": "https://www.channelnewsasia.com/business/florida-joins-states-investigating-metas-muse-ai-agent-over-privacy-concerns-6716211"
+  },
+  {
+   "claim": "Joins other states investigating improper access to personal data",
+   "verbatim": "joining other states in investigating whether the platform has improperly accessed users' personal data",
+   "url": "https://www.channelnewsasia.com/business/florida-joins-states-investigating-metas-muse-ai-agent-over-privacy-concerns-6716211"
+  },
+  {
+   "claim": "Meta spokesperson statement",
+   "verbatim": "Safety and security are a huge priority for us, and we’ve strengthened Muse based on extensive employee testing, agentic red teaming, and through our private bug bounty program",
+   "url": "https://www.channelnewsasia.com/business/florida-joins-states-investigating-metas-muse-ai-agent-over-privacy-concerns-6716211"
+  },
+  {
+   "claim": "Meta looks forward to sharing more with AG",
+   "verbatim": "We look forward to sharing more with Attorney General Uthmeier.",
+   "url": "https://www.channelnewsasia.com/business/florida-joins-states-investigating-metas-muse-ai-agent-over-privacy-concerns-6716211"
+  }
+ ]
+}

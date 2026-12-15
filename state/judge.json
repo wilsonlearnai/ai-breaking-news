@@ -649,5 +649,12 @@
   "audience_fit": 4,
   "reason": "OpenAI launches Skydive voice interface for controlling a computer.",
   "outlets": 1
+ },
+ "chip-makers-nvidia-rival-scandal": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Speculative analysis of rivals' prospects; the scandal itself isn't detailed as a new event.",
+  "outlets": 1
  }
 }

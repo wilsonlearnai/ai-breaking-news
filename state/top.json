@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-15T08:35+08:00",
+ "generated_myt": "2026-12-15T08:40+08:00",
  "top": [
   {
    "key": "challenge-foreign-homegrown-launch-service",
@@ -23,18 +23,18 @@
    "outlets": 5
   },
   {
-   "key": "billion-cloudflare-forecasts-raises-revenue",
-   "headline": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts",
-   "score": 29.7,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
    "key": "concerns-indexes-persist-street-wall",
    "headline": "Wall Street indexes fall 1% as AI concerns persist",
-   "score": 28.7,
+   "score": 28.6,
    "bar": 12,
    "outlets": 4
+  },
+  {
+   "key": "agent-gemini-google-meta-takes",
+   "headline": "Google Takes on Meta’s Muse With Gemini Agent",
+   "score": 28,
+   "bar": 12,
+   "outlets": 5
   }
  ]
 }

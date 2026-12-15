@@ -1,0 +1,43 @@
+{
+ "key": "concerns-florida-investigating-privacy-states",
+ "score": 16.4,
+ "outlets": 2,
+ "tech": 6,
+ "my": false,
+ "age_h": 1.6,
+ "headline": "Florida joins states investigating Meta's Muse AI agent over privacy concerns",
+ "first_seen": "2026-12-14T23:07:35+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Florida joins states investigating Meta's Muse AI agent over privacy concerns",
+   "url": "https://www.channelnewsasia.com/business/florida-joins-states-investigating-metas-muse-ai-agent-over-privacy-concerns-6716211",
+   "date": "2026-12-14T23:07:35+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--MEaZOVhH--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-14T230735Z_2_LYNXNPEMBD264_RTROPTP_3_META-MUSE-INVESTIGATIONS.JPG?itok=1gkdwQef",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Florida joins states investigating Meta's Muse AI agent over privacy concerns",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcHZBRkhLQWdFYUdyZTB3OVBGSExfUWFnVU9ReWtKYkVuOEM3bDVjWHFLMV9RSjFiVnJFaDlaRl90Z0dyUEFiWV9BLWdnZS1qWjAtcUNQWmZXcWZFcHNURVF0Z04yb3QyaDR0aHhuclBtZzVNWVZscGF1OU5vUkk4WjdOdkFCVlh5bEtwZXFJLVBEQ2FldWh3VllVMFV3T1NZamlIMmQwcVpPOGhGMTV0Qm9XUFNUQXgxR094NE9kMFBrb1diNXpObA?oc=5",
+   "date": "2026-12-14T23:10:00+00:00",
+   "summary": "Florida joins states investigating Meta's Muse AI agent over privacy concerns Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 4,
+  "reason": "Florida joins states investigating Meta's Muse AI agent over privacy concerns.",
+  "outlets": 2
+ }
+}

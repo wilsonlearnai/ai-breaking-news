@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-15T08:02:24+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49424948056",
+ "generated_myt": "2026-12-15T08:42:27+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49431203519",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-15T08:02:24+08:00",
-   "secs": 75.8,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-15T08:41:03+08:00",
+   "secs": 19.9,
+   "action": "Picked: Florida joins states investigating Meta's Muse AI agent over privacy concerns (2 outlet(s), AI: legal 4/5)",
+   "story_id": "20261215-0840-florida-joins-states-investigating-meta"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-15T07:56:26+08:00",
-   "secs": 13.4,
-   "action": "Wrote 1 poster + caption (numbers · Kodiak 的无人卡车在没有安全员的情况下每天为 Ikea 载货，是最清晰的单一事实。 · 两份来源对无人卡车数量说法不一，所以海报只写双方一致的事实：无安全员为 Ikea 载货。)",
-   "story_id": "20261215-0755-kodiak-ai-makes-the-leap-to-commercial-d"
+   "last_myt": "2026-12-15T08:41:21+08:00",
+   "secs": 13.0,
+   "action": "Wrote 1 poster + caption (numbers · The single concrete action is Florida's subpoena to Meta over Muse AI agent. · One poster states Florida AG sent Meta a subp",
+   "story_id": "20261215-0840-florida-joins-states-investigating-meta"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-15T07:56:26+08:00",
+   "last_myt": "2026-12-15T08:41:21+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261215-0755-kodiak-ai-makes-the-leap-to-commercial-d"
+   "story_id": "20261215-0840-florida-joins-states-investigating-meta"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-15T07:58:23+08:00",
-   "secs": 51.0,
+   "last_myt": "2026-12-15T08:42:24+08:00",
+   "secs": 52.1,
    "action": "Rendered 1 slides",
-   "story_id": "20261215-0755-kodiak-ai-makes-the-leap-to-commercial-d"
+   "story_id": "20261215-0840-florida-joins-states-investigating-meta"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-15T07:58:26+08:00",
-   "secs": 3.1,
+   "last_myt": "2026-12-15T08:42:27+08:00",
+   "secs": 3.0,
    "action": "Looks good",
-   "story_id": "20261215-0755-kodiak-ai-makes-the-leap-to-commercial-d"
+   "story_id": "20261215-0840-florida-joins-states-investigating-meta"
   },
   "publisher": {
    "status": "ok",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-15T04:18:05+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 46.6,
-   "story_id": "20261215-0416-uk-s-competition-watchdog-orders-meta-to"
-  },
-  {
-   "at": "2026-12-15T04:18:08+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 3.2,
-   "story_id": "20261215-0416-uk-s-competition-watchdog-orders-meta-to"
-  },
-  {
-   "at": "2026-12-15T04:18:14+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; IG auto-post off",
-   "secs": null,
-   "story_id": "20261215-0416-uk-s-competition-watchdog-orders-meta-to"
-  },
-  {
-   "at": "2026-12-15T04:21:03+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 16.9,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-15T05:21:28+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Apple indefinitely delays launch of some AI-powered smartwatch features, Bloomberg News re (4 outlet(s), AI: launch 4/5)",
-   "secs": 26.9,
-   "story_id": "20261215-0521-apple-indefinitely-delays-launch-of-some"
-  },
   {
    "at": "2026-12-15T05:21:44+08:00",
    "agent": "writer",
@@ -525,6 +485,46 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 75.8,
    "story_id": null
+  },
+  {
+   "at": "2026-12-15T08:41:03+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Florida joins states investigating Meta's Muse AI agent over privacy concerns (2 outlet(s), AI: legal 4/5)",
+   "secs": 19.9,
+   "story_id": "20261215-0840-florida-joins-states-investigating-meta"
+  },
+  {
+   "at": "2026-12-15T08:41:21+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single concrete action is Florida's subpoena to Meta over Muse AI agent. · One poster states Florida AG sent Meta a subp",
+   "secs": 13.0,
+   "story_id": "20261215-0840-florida-joins-states-investigating-meta"
+  },
+  {
+   "at": "2026-12-15T08:41:21+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261215-0840-florida-joins-states-investigating-meta"
+  },
+  {
+   "at": "2026-12-15T08:42:24+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 52.1,
+   "story_id": "20261215-0840-florida-joins-states-investigating-meta"
+  },
+  {
+   "at": "2026-12-15T08:42:27+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.0,
+   "story_id": "20261215-0840-florida-joins-states-investigating-meta"
   }
  ]
 }

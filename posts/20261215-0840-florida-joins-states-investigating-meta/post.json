@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "15 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Florida 向 Meta\n发传票调查\nMuse AI 隐私",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "person",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261215-0840-florida-joins-states-investigating-meta/web_96d76980.jpg",
+   "credit": "图片：POLITICO Pro",
+   "_src": "https://subscriber.politicopro.com/article/2025/01/florida-attorney-general-james-uthmeier-00198660",
+   "crop": [
+    100,
+    50,
+    15
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261215-0840-florida-joins-states-investigating-meta/web_0375acdf.jpg",
+   "bg_credit": "背景：Marketplace",
+   "_bg_src": "https://www.marketplace.org/episode/2026/09/25/metas-new-muse-ai-agent-gives-investors-the-warmnfuzzies",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261215-0840-florida-joins-states-investigating-meta/cut_main.png"
+  }
+ ]
+}
