@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-15T07:12+08:00",
+ "generated_myt": "2026-12-15T08:11+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-15T07:10+08:00",
+ "last_run_myt": "2026-12-15T08:10+08:00",
  "runs_24h": 289,
  "failed_runs_24h": 0,
  "avg_gap_min": 5.0,
- "max_gap_min": 5.5,
+ "max_gap_min": 5.4,
  "stories_24h": {
   "held": 14,
-  "ready": 13
+  "ready": 14
  },
  "stories": [
   {
@@ -173,10 +173,14 @@
    "status": "ready",
    "headline": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts",
    "why": ""
+  },
+  {
+   "at": "2026-12-15T07:55+08:00",
+   "status": "ready",
+   "headline": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+   "why": ""
   }
  ],
- "failing_feeds": {
-  "CNBC": "HTTP Error 403: Forbidden"
- },
+ "failing_feeds": {},
  "open_problems": {}
 }
