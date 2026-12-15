@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-16T00:48:18+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49593368993",
+ "generated_myt": "2026-12-16T00:51:14+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49594465522",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-16T00:46:41+08:00",
-   "secs": 37.3,
-   "action": "Picked: New York Times signs expanded AI content deal with Google (4 outlet(s), AI: deal 4/5)",
-   "story_id": "20261216-0046-new-york-times-signs-expanded-ai-content"
+   "status": "skipped",
+   "last_myt": "2026-12-16T00:51:14+08:00",
+   "secs": 20.6,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-15T06:12:12+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
-  },
   {
    "at": "2026-12-15T06:16:16+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; IG auto-post off",
    "secs": null,
    "story_id": "20261216-0046-new-york-times-signs-expanded-ai-content"
+  },
+  {
+   "at": "2026-12-16T00:51:14+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 20.6,
+   "story_id": null
   }
  ]
 }
