@@ -1,40 +1,40 @@
 {
- "generated_myt": "2026-12-15T08:55+08:00",
+ "generated_myt": "2026-12-15T09:10+08:00",
  "top": [
   {
-   "key": "agent-gemini-google-meta-takes",
-   "headline": "Google Takes on Meta’s Muse With Gemini Agent",
-   "score": 28,
+   "key": "challenge-foreign-homegrown-rivals-service",
+   "headline": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
+   "score": 39,
+   "bar": 12,
+   "outlets": 6
+  },
+  {
+   "key": "anthropic-know-models-warns-work",
+   "headline": "Anthropic CEO warns ‘we don’t know how’ AI models work",
+   "score": 36,
    "bar": 12,
    "outlets": 5
   },
   {
-   "key": "brings-control-openai-privacy-skydive",
-   "headline": "OpenAI’s Skydive Brings Mac Voice Control, Privacy Risks",
-   "score": 19,
+   "key": "bloomberg-concerns-features-privacy-smartwatch",
+   "headline": "Apple delays some AI smartwatch features over privacy concerns, Bloomberg News reports",
+   "score": 31.1,
    "bar": 12,
-   "outlets": 2
+   "outlets": 5
   },
   {
-   "key": "helping-house-nvidia-played-reassure",
-   "headline": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
-   "score": 15.5,
+   "key": "concerns-fall-indexes-persist-street",
+   "headline": "Wall Street indexes fall 1% as AI concerns persist",
+   "score": 28.2,
    "bar": 12,
-   "outlets": 1
+   "outlets": 4
   },
   {
-   "key": "chip-makers-nvidia-rival-scandal",
-   "headline": "Will the Nvidia scandal help rival chip makers?",
-   "score": 15.1,
+   "key": "agent-gemini-google-muse-takes",
+   "headline": "Google Takes on Meta’s Muse With Gemini Agent",
+   "score": 28,
    "bar": 12,
-   "outlets": 1
-  },
-  {
-   "key": "albanese-anthropic-controls-gambling-survival",
-   "headline": "‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses",
-   "score": 15,
-   "bar": 12,
-   "outlets": 1
+   "outlets": 5
   }
  ]
 }
