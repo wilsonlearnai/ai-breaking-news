@@ -71,7 +71,7 @@ def flat_card(im):
     return sum(c for c, _ in counts[:2]) / 4096 > 0.55
 
 def ahash(im):
-    g = im.resize((8, 8)).convert("L"); px = list(g.getdata()); m = sum(px) / 64
+    g = im.convert("RGB").resize((8, 8)).convert("L"); px = list(g.tobytes()); m = sum(px) / 64
     return sum(1 << i for i, p in enumerate(px) if p > m)
 
 def article_photos(out, names):

@@ -179,7 +179,10 @@ def designer():
         why = "no real photo found for the poster"
         agents.record("designer", "held", why, time.time() - t0, c["pid"]); return ctx(status="held", why=why)
     if a.returncode:
-        why = last_line(a, "render failed")
+        err = [l for l in (a.stderr or a.stdout).strip().splitlines() if l.strip() and not re.search(r"Warning|warn|onnxruntime|device_discovery|^\s+(g|px|im) ?=", l)]
+        why = f"render failed (exit {a.returncode}): " + (err[-1].strip() if err else "no error text")[:200]
+        try: why += retry_later(out)  # a renderer crash is usually transient: try the story again at the next check (max 2 more)
+        except Exception: pass
         agents.record("designer", "error", why, time.time() - t0, c["pid"]); return ctx(status="error", why=why)
     n = len(list(out.glob("slide*.jpg")))
     agents.record("designer", "ok", f"Rendered {n} slides", time.time() - t0, c["pid"])
