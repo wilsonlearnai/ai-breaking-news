@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-16T01:36:39+08:00",
+ "generated_myt": "2026-12-16T01:36:44+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49603204797",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-16T00:48:18+08:00",
+   "status": "held",
+   "last_myt": "2026-12-16T01:36:44+08:00",
    "secs": null,
-   "action": "Telegram sent; IG auto-post off",
-   "story_id": "20261216-0046-new-york-times-signs-expanded-ai-content"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
   }
  },
  "history": [
-  {
-   "at": "2026-12-15T06:21:18+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Google launches Gemini AI assistant to handle emails and errands (2 outlet(s), AI: launch 5/5)",
-   "secs": 15.7,
-   "story_id": "20261215-0621-google-launches-gemini-ai-assistant-to-h"
-  },
   {
    "at": "2026-12-15T06:21:47+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "error",
    "action": "Review failed: no slides to review",
    "secs": 0.0,
+   "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
+  },
+  {
+   "at": "2026-12-16T01:36:44+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
   }
  ]
