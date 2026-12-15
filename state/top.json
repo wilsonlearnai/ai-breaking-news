@@ -1,38 +1,38 @@
 {
- "generated_myt": "2026-12-16T03:16+08:00",
+ "generated_myt": "2026-12-16T03:20+08:00",
  "top": [
   {
    "key": "approval-assisted-driving-gets-tesla",
    "headline": "Tesla gets EU approval for assisted driving",
-   "score": 52,
+   "score": 42,
    "bar": 12,
-   "outlets": 8
+   "outlets": 7
   },
   {
-   "key": "another-anthropic-australian-centre-lease",
-   "headline": "Anthropic signs 15-year lease for another Australian data centre",
-   "score": 35,
+   "key": "across-assisted-driving-software-tesla",
+   "headline": "Tesla gets green light to sell its assisted driving software across the EU",
+   "score": 33,
    "bar": 12,
    "outlets": 5
   },
   {
-   "key": "amazon-chips-nvidia-offers-year",
-   "headline": "Nvidia offers Amazon up to a year to pay for AI chips, FT reports",
-   "score": 32,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "concerns-indexes-persist-street-wall",
-   "headline": "Wall Street indexes fall 1% as AI concerns persist",
+   "key": "another-anthropic-australian-centre-lease",
+   "headline": "Anthropic signs 15-year lease for another Australian data centre",
    "score": 27,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "bloomberg-concerns-features-privacy-smartwatch",
-   "headline": "Apple delays some AI smartwatch features over privacy concerns, Bloomberg News reports",
+   "key": "british-competition-operate-watchdog-whatsapp",
+   "headline": "British competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
    "score": 26,
+   "bar": 12,
+   "outlets": 5
+  },
+  {
+   "key": "computer-introduces-openai-operate-skydive",
+   "headline": "OpenAI Introduces Skydive, An AI Agent That Can Operate Your Computer",
+   "score": 24,
    "bar": 12,
    "outlets": 4
   }
