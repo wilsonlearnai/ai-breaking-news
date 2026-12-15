@@ -376,5 +376,12 @@
   "status": "error",
   "headline": "Nvidia provided Oracle's $15.7 billion equipment financing, Semafor reports",
   "why": "  g = im.resize((8, 8)).convert(\"L\"); px = list(g.getdata()); m = sum(px) / 64"
+ },
+ {
+  "id": "20261216-0720-allstate-investigates-ai-driven-cyberatt",
+  "at": "2026-12-16T07:20+08:00",
+  "status": "held",
+  "headline": "Allstate investigates AI-driven cyberattacks, sees no material financial impact",
+  "why": "no real photo found for the poster"
  }
 ]

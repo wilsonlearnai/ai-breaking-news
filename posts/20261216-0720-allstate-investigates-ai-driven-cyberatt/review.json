@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and has a clear hook. The photo is the problem: it shows a Caterpillar-signed building, not Allstate, so it must be replaced. The caption's untranslated English was already flagged by the automatic checker.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: caption has an untranslated English phrase: \"The company's investigation is ongoing, and the fu\" (translate it into Chinese)",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 0,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The photo shows a building with a visible \"CATERPILLAR\" sign, not an Allstate building. It is unrelated to the story and would mislead readers.",
+   "fix": "Replace it with a photo that clearly shows Allstate (an Allstate-branded building or logo signage), or a neutral cyberattack image with no other company's name."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

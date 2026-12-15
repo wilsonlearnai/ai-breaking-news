@@ -1,0 +1,43 @@
+{
+ "key": "allstate-cyberattacks-financial-investigates-material",
+ "score": 17.8,
+ "outlets": 2,
+ "tech": 6,
+ "my": false,
+ "age_h": 0.2,
+ "headline": "Allstate investigates AI-driven cyberattacks, sees no material financial impact",
+ "first_seen": "2026-12-15T23:09:13+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Allstate investigates AI-driven cyberattacks, sees no material financial impact",
+   "url": "https://www.channelnewsasia.com/business/allstate-investigates-ai-driven-cyberattacks-sees-no-material-financial-impact-6718881",
+   "date": "2026-12-15T23:09:13+00:00",
+   "summary": "",
+   "image_url": "",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Allstate investigates AI-driven cyberattacks, sees no material financial impact",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaG1IOFpQTmhZS25Nb28zMGJfY24yQ0lFWklZN1A0ZXBxOHVhc05Yem5sSm9iTWhwczlrdFM5MGw0Z2p4cTV0T0ZvNFBYNHJHNTBvb2hhRHlmVjdGa3pIYmdKcHFuR25kOGtvWGlZVjJBSk9PT0F5ZE03cGw3Z1ZtNnpsSmtTeXhFS3J3aFg5bFo4Z3h5QTZjOGF0WG53Um9nVFg0aXp5cWpNV21XT2w4cjhPLTZIM1dEZDFkeDhNd09vUGFGd0lIdHgxbw?oc=5",
+   "date": "2026-12-15T23:10:11+00:00",
+   "summary": "Allstate investigates AI-driven cyberattacks, sees no material financial impact Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Major US insurer Allstate probes AI-driven cyberattacks; new disclosure, no material financial impact expected.",
+  "outlets": 2
+ }
+}

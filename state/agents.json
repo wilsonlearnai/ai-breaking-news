@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-16T06:51:01+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49667425912",
+ "generated_myt": "2026-12-16T07:22:42+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49672701429",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-16T06:51:01+08:00",
-   "secs": 15.8,
-   "action": "32/32 feeds ok · 8 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-16T07:21:32+08:00",
+   "secs": 35.6,
+   "action": "Picked: Allstate investigates AI-driven cyberattacks, sees no material financial impact (2 outlet(s), AI: security 3/5)",
+   "story_id": "20261216-0720-allstate-investigates-ai-driven-cyberatt"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-16T06:46:38+08:00",
-   "secs": 22.4,
-   "action": "Wrote 1 poster + caption (numbers · One sourced number: US$15.7B financing reportedly supplied by Nvidia to Oracle. · The poster states only the unconfirmed Sem",
-   "story_id": "20261216-0645-nvidia-provided-oracle-s-15-7-billion-eq"
+   "last_myt": "2026-12-16T07:22:41+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261216-0720-allstate-investigates-ai-driven-cyberatt"
   },
   "checker": {
-   "status": "held",
-   "last_myt": "2026-12-16T06:46:38+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-16T07:22:41+08:00",
    "secs": 0.0,
-   "action": "Held: HOLD: - allegation story with fewer than 2 readable outlets",
-   "story_id": "20261216-0645-nvidia-provided-oracle-s-15-7-billion-eq"
+   "action": "All facts found in sources",
+   "story_id": "20261216-0720-allstate-investigates-ai-driven-cyberatt"
   },
   "designer": {
-   "status": "error",
-   "last_myt": "2026-12-16T06:46:59+08:00",
-   "secs": 6.9,
-   "action": "g = im.resize((8, 8)).convert(\"L\"); px = list(g.getdata()); m = sum(px) / 64",
-   "story_id": "20261216-0645-nvidia-provided-oracle-s-15-7-billion-eq"
+   "status": "held",
+   "last_myt": "2026-12-16T07:22:42+08:00",
+   "secs": 0.9,
+   "action": "no real photo found for the poster",
+   "story_id": "20261216-0720-allstate-investigates-ai-driven-cyberatt"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-16T05:58:15+08:00",
-   "secs": 5.3,
-   "action": "Fixed after 1 rewrite (1 small notes)",
-   "story_id": "20261216-0556-trump-tells-g20-us-totally-rejects-globa"
+   "status": "error",
+   "last_myt": "2026-12-16T07:22:42+08:00",
+   "secs": 0.0,
+   "action": "Review failed: no slides to review",
+   "story_id": "20261216-0720-allstate-investigates-ai-driven-cyberatt"
   },
   "publisher": {
    "status": "skipped",
@@ -46,78 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T00:46:41+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: New York Times signs expanded AI content deal with Google (4 outlet(s), AI: deal 4/5)",
-   "secs": 37.3,
-   "story_id": "20261216-0046-new-york-times-signs-expanded-ai-content"
-  },
-  {
-   "at": "2026-12-16T00:46:53+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is NYT expanding its AI content licensing deal with Google. · The sources only support one fact: ",
-   "secs": 6.8,
-   "story_id": "20261216-0046-new-york-times-signs-expanded-ai-content"
-  },
-  {
-   "at": "2026-12-16T00:46:53+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261216-0046-new-york-times-signs-expanded-ai-content"
-  },
-  {
-   "at": "2026-12-16T00:47:44+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 37.8,
-   "story_id": "20261216-0046-new-york-times-signs-expanded-ai-content"
-  },
-  {
-   "at": "2026-12-16T00:47:49+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The front image is a cut-out of billboards showing swimsuit models and unrelated ads. It floats awkwa",
-   "secs": 4.6,
-   "story_id": "20261216-0046-new-york-times-signs-expanded-ai-content"
-  },
-  {
-   "at": "2026-12-16T00:47:54+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261216-0046-new-york-times-signs-expanded-ai-content"
-  },
-  {
-   "at": "2026-12-16T00:48:11+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Fixed after 1 rewrite",
-   "secs": 4.6,
-   "story_id": "20261216-0046-new-york-times-signs-expanded-ai-content"
-  },
-  {
-   "at": "2026-12-16T00:48:18+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; IG auto-post off",
-   "secs": null,
-   "story_id": "20261216-0046-new-york-times-signs-expanded-ai-content"
-  },
-  {
-   "at": "2026-12-16T00:51:14+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 20.6,
-   "story_id": null
-  },
   {
    "at": "2026-12-16T01:31:30+08:00",
    "agent": "scout",
@@ -525,6 +453,78 @@
    "action": "32/32 feeds ok · 8 candidate(s), AI judge: none breaking",
    "secs": 15.8,
    "story_id": null
+  },
+  {
+   "at": "2026-12-16T07:21:32+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Allstate investigates AI-driven cyberattacks, sees no material financial impact (2 outlet(s), AI: security 3/5)",
+   "secs": 35.6,
+   "story_id": "20261216-0720-allstate-investigates-ai-driven-cyberatt"
+  },
+  {
+   "at": "2026-12-16T07:21:52+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · One fact: Allstate is investigating AI-driven cyberattacks and expects no material financial impact. · The poster states All",
+   "secs": 14.3,
+   "story_id": "20261216-0720-allstate-investigates-ai-driven-cyberatt"
+  },
+  {
+   "at": "2026-12-16T07:21:52+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: \"The company's investigation is ongoing, and the fu\" (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261216-0720-allstate-investigates-ai-driven-cyberatt"
+  },
+  {
+   "at": "2026-12-16T07:22:28+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 18.4,
+   "story_id": "20261216-0720-allstate-investigates-ai-driven-cyberatt"
+  },
+  {
+   "at": "2026-12-16T07:22:32+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: \"The company's investigation is ongoing, and th",
+   "secs": 3.7,
+   "story_id": "20261216-0720-allstate-investigates-ai-driven-cyberatt"
+  },
+  {
+   "at": "2026-12-16T07:22:41+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261216-0720-allstate-investigates-ai-driven-cyberatt"
+  },
+  {
+   "at": "2026-12-16T07:22:41+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261216-0720-allstate-investigates-ai-driven-cyberatt"
+  },
+  {
+   "at": "2026-12-16T07:22:42+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 0.9,
+   "story_id": "20261216-0720-allstate-investigates-ai-driven-cyberatt"
+  },
+  {
+   "at": "2026-12-16T07:22:42+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.0,
+   "story_id": "20261216-0720-allstate-investigates-ai-driven-cyberatt"
   }
  ]
 }

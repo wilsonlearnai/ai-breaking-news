@@ -852,5 +852,12 @@
   "audience_fit": 4,
   "reason": "Nvidia stock drops 3.1% to lowest close since May 2025, erasing gains.",
   "outlets": 1
+ },
+ "allstate-cyberattacks-financial-investigates-material": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Major US insurer Allstate probes AI-driven cyberattacks; new disclosure, no material financial impact expected.",
+  "outlets": 2
  }
 }

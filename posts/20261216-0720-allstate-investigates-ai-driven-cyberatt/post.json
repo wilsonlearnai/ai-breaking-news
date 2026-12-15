@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "16 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Allstate 调查\nAI 驱动网络攻击\n预计无重大财务影响",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261216-0720-allstate-investigates-ai-driven-cyberatt/web_7f63bf40.jpg",
+   "credit": "图片：Chicago Tribune",
+   "_src": "https://www.chicagotribune.com/2023/01/04/chicago-lost-some-big-corporate-headquarters-in-2022-allstate-in-no-hurry-for-new-one-after-selling-its-suburban-campus/",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}
