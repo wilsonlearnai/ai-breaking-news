@@ -1,29 +1,17 @@
 {
- "generated_myt": "2026-12-16T04:51+08:00",
+ "generated_myt": "2026-12-16T05:46+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-16T04:50+08:00",
+ "last_run_myt": "2026-12-16T05:45+08:00",
  "runs_24h": 288,
  "failed_runs_24h": 0,
  "avg_gap_min": 5.0,
  "max_gap_min": 10.1,
  "stories_24h": {
-  "held": 4,
-  "ready": 11
+  "held": 3,
+  "ready": 10
  },
  "stories": [
-  {
-   "at": "2026-12-15T05:21+08:00",
-   "status": "held",
-   "headline": "Apple indefinitely delays launch of some AI-powered smartwatch features, Bloomberg News reports",
-   "why": "Reviewer: slide 1 bad_photo: The photo is a tilted, low-quality shot of the original Apple Watch Sport display in a store. It is an old model, not the Series 12 and not related to delayed Siri Recap or Live Rewind software features. It also shows a visible \"WATCH SPORT\" wordmark."
-  },
-  {
-   "at": "2026-12-15T05:25+08:00",
-   "status": "ready",
-   "headline": "Oracle forecasts third-quarter revenue above estimates on AI cloud demand",
-   "why": ""
-  },
   {
    "at": "2026-12-15T06:10+08:00",
    "status": "held",
