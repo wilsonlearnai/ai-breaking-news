@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-16T01:40+08:00",
+ "generated_myt": "2026-12-16T01:46+08:00",
  "top": [
   {
    "key": "approval-assisted-driving-gets-tesla",
    "headline": "Tesla gets EU approval for assisted driving",
-   "score": 56,
+   "score": 52,
    "bar": 12,
-   "outlets": 9
+   "outlets": 8
   },
   {
-   "key": "another-anthropic-australian-centre-lease",
+   "key": "another-anthropic-australian-centre-signs",
    "headline": "Anthropic signs 15-year lease for another Australian data centre",
    "score": 35,
    "bar": 12,
@@ -23,7 +23,7 @@
    "outlets": 4
   },
   {
-   "key": "assistant-errands-gemini-handle-launches",
+   "key": "assistant-emails-errands-google-launches",
    "headline": "Google launches Gemini AI assistant to handle emails and errands",
    "score": 27,
    "bar": 12,

@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-16T01:42:19+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49605295103",
+ "generated_myt": "2026-12-16T01:46:26+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49606343168",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-16T01:41:18+08:00",
-   "secs": 23.9,
-   "action": "Picked: UK's Sainsbury's says customer data exposed in cyberattack (4 outlet(s), AI: security 4/5)",
-   "story_id": "20261216-0140-uk-s-sainsbury-s-says-customer-data-expo"
+   "status": "skipped",
+   "last_myt": "2026-12-16T01:46:26+08:00",
+   "secs": 15.7,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-15T07:11:16+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Cloudflare signs $8.6 billion AI deal, raises revenue forecasts (3 outlet(s), AI: deal 4/5)",
-   "secs": 23.8,
-   "story_id": "20261215-0710-cloudflare-signs-8-6-billion-ai-deal-rai"
-  },
   {
    "at": "2026-12-15T07:11:28+08:00",
    "agent": "writer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; IG auto-post off",
    "secs": null,
    "story_id": "20261216-0140-uk-s-sainsbury-s-says-customer-data-expo"
+  },
+  {
+   "at": "2026-12-16T01:46:26+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 15.7,
+   "story_id": null
   }
  ]
 }
