@@ -796,5 +796,12 @@
   "audience_fit": 3,
   "reason": "Central bank warning about AI financing risks; commentary, not a concrete new event.",
   "outlets": 2
+ },
+ "according-data-really-scientists-use": {
+  "breaking": false,
+  "type": "research",
+  "audience_fit": 2,
+  "reason": "Company blog research on scientists' AI use; feature-style, not a major new event.",
+  "outlets": 1
  }
 }
