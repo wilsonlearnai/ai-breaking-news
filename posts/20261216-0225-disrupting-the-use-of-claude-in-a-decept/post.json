@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "16 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Anthropic 封禁\n至少12个账号\n涉俄欺骗招募",
+   "layout": "poster",
+   "source": "Anthropic",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261216-0225-disrupting-the-use-of-claude-in-a-decept/web_b5242cbf.jpg",
+   "credit": "图片：Wikipedia",
+   "_src": "https://en.wikipedia.org/wiki/Anthropic",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

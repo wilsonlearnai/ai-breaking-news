@@ -1,0 +1,33 @@
+{
+ "key": "deceptive-disrupting-operation-recruitment-ukraine",
+ "score": 13.9,
+ "outlets": 1,
+ "tech": 3,
+ "my": false,
+ "age_h": 1.1,
+ "headline": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+ "first_seen": "2026-12-15T17:20:50.206968+00:00",
+ "sources": [
+  {
+   "outlet": "Anthropic",
+   "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "date": "2026-12-15T17:20:50.206968+00:00",
+   "summary": "",
+   "image_url": "",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Anthropic disrupted Claude misuse in deceptive Russian recruitment operation for Ukraine war.",
+  "outlets": 1
+ }
+}

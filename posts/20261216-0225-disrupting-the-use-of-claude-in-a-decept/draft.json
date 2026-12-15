@@ -1,0 +1,86 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standout fact is Anthropic's finding that the banned account was one of at least 12 in the recruitment operation.",
+ "slide_plan_reason": "One poster states Anthropic's disruption of at least 12 accounts tied to the deceptive recruitment operation.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Anthropic 封禁\n至少12个账号\n涉俄欺骗招募",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Anthropic",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Anthropic headquarters",
+   "bg_query": "Claude AI app interface",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月16日 —— Anthropic 宣布，已封禁至少 12 个被用于欺骗招募外国人加入俄罗斯军队的 Claude 账号。",
+  "Anthropic 称，该行动由至少 52 人组成的团队运作，他们任职于一家在莫斯科注册的软件公司。Anthropic 表示调查发现，这家公司是招募活动的幌子。",
+  "据 Anthropic，行动针对津巴布韦、刚果民主共和国和厄瓜多尔等低收入国家的求职者，承诺一次性付款约 US$15,000 和月薪约 US$2,500。Anthropic 称，这些招募是欺骗性的。",
+  "Anthropic 称，有证据显示至少 15 名招募对象已前往俄罗斯。Anthropic、OpenAI 和 Meta 均已封禁或停用相关账号。",
+  "来源：Anthropic"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Anthropic"
+ ],
+ "facts": [
+  {
+   "claim": "Account was one of at least 12 accounts in the recruitment operation",
+   "verbatim": "they found that it was one of at least 12 accounts being used in a larger operation to recruit foreign nationals into the Russian Armed Forces",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+  },
+  {
+   "claim": "At least 52 people at a Moscow-registered software company",
+   "verbatim": "The operation was run by a team of at least 52 people who worked for a software company registered in Moscow",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+  },
+  {
+   "claim": "Front for recruitment",
+   "verbatim": "which our investigation found was serving as a front for the recruitment activity",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+  },
+  {
+   "claim": "Targeted countries",
+   "verbatim": "low-income countries such as Zimbabwe, the Democratic Republic of Congo, and Ecuador",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+  },
+  {
+   "claim": "Payment promises",
+   "verbatim": "promising a one-time payment of around $15,000 USD and a monthly salary of around $2,500",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+  },
+  {
+   "claim": "Offers were deceptive",
+   "verbatim": "The offers were deceptive: based on the records we reviewed, the operation never intended to make the one-time payment in full",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+  },
+  {
+   "claim": "At least 15 traveled to Russia",
+   "verbatim": "we have evidence suggesting that at least 15 of them traveled to Russia",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+  },
+  {
+   "claim": "Three companies banned accounts",
+   "verbatim": "Anthropic, OpenAI, and Meta banned or suspended the accounts involved",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+  }
+ ]
+}

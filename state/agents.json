@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-16T01:46:26+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49606343168",
+ "generated_myt": "2026-12-16T02:27:22+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49614617129",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-16T01:46:26+08:00",
-   "secs": 15.7,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-16T02:26:06+08:00",
+   "secs": 24.0,
+   "action": "Picked: Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukra (1 outlet(s), AI: security 4/5)",
+   "story_id": "20261216-0225-disrupting-the-use-of-claude-in-a-decept"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-16T01:41:32+08:00",
-   "secs": 9.6,
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Sainsbury's confirming a data incident that may have exposed customer · One poster: Sainsbury'",
-   "story_id": "20261216-0140-uk-s-sainsbury-s-says-customer-data-expo"
+   "last_myt": "2026-12-16T02:26:25+08:00",
+   "secs": 14.2,
+   "action": "Wrote 1 poster + caption (numbers · The single standout fact is Anthropic's finding that the banned account was one of at least 12 in th · One poster states Ant",
+   "story_id": "20261216-0225-disrupting-the-use-of-claude-in-a-decept"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-16T01:41:33+08:00",
+   "last_myt": "2026-12-16T02:26:25+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261216-0140-uk-s-sainsbury-s-says-customer-data-expo"
+   "story_id": "20261216-0225-disrupting-the-use-of-claude-in-a-decept"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-16T01:42:09+08:00",
-   "secs": 24.5,
+   "last_myt": "2026-12-16T02:27:19+08:00",
+   "secs": 39.5,
    "action": "Rendered 1 slides",
-   "story_id": "20261216-0140-uk-s-sainsbury-s-says-customer-data-expo"
+   "story_id": "20261216-0225-disrupting-the-use-of-claude-in-a-decept"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-16T01:42:13+08:00",
-   "secs": 3.6,
+   "last_myt": "2026-12-16T02:27:22+08:00",
+   "secs": 3.3,
    "action": "Looks good",
-   "story_id": "20261216-0140-uk-s-sainsbury-s-says-customer-data-expo"
+   "story_id": "20261216-0225-disrupting-the-use-of-claude-in-a-decept"
   },
   "publisher": {
    "status": "ok",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-15T07:11:28+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The US$8.6B seven-year deal is the one striking number that stands on its own. · One poster: Cloudflare signed a deal worth ",
-   "secs": 7.4,
-   "story_id": "20261215-0710-cloudflare-signs-8-6-billion-ai-deal-rai"
-  },
-  {
-   "at": "2026-12-15T07:11:28+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261215-0710-cloudflare-signs-8-6-billion-ai-deal-rai"
-  },
-  {
-   "at": "2026-12-15T07:11:53+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 16.5,
-   "story_id": "20261215-0710-cloudflare-signs-8-6-billion-ai-deal-rai"
-  },
-  {
-   "at": "2026-12-15T07:11:57+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 4.0,
-   "story_id": "20261215-0710-cloudflare-signs-8-6-billion-ai-deal-rai"
-  },
-  {
-   "at": "2026-12-15T07:12:03+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; IG auto-post off",
-   "secs": null,
-   "story_id": "20261215-0710-cloudflare-signs-8-6-billion-ai-deal-rai"
-  },
   {
    "at": "2026-12-15T07:16:00+08:00",
    "agent": "scout",
@@ -525,6 +485,46 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 15.7,
    "story_id": null
+  },
+  {
+   "at": "2026-12-16T02:26:06+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukra (1 outlet(s), AI: security 4/5)",
+   "secs": 24.0,
+   "story_id": "20261216-0225-disrupting-the-use-of-claude-in-a-decept"
+  },
+  {
+   "at": "2026-12-16T02:26:25+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standout fact is Anthropic's finding that the banned account was one of at least 12 in th · One poster states Ant",
+   "secs": 14.2,
+   "story_id": "20261216-0225-disrupting-the-use-of-claude-in-a-decept"
+  },
+  {
+   "at": "2026-12-16T02:26:25+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261216-0225-disrupting-the-use-of-claude-in-a-decept"
+  },
+  {
+   "at": "2026-12-16T02:27:19+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 39.5,
+   "story_id": "20261216-0225-disrupting-the-use-of-claude-in-a-decept"
+  },
+  {
+   "at": "2026-12-16T02:27:22+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.3,
+   "story_id": "20261216-0225-disrupting-the-use-of-claude-in-a-decept"
   }
  ]
 }
