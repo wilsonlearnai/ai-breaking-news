@@ -790,13 +790,6 @@
   "reason": "Essay-style opinion on human judgement and superintelligent AI.",
   "outlets": 1
  },
- "amplify-canada-correction-financing-vulnerabilities": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 3,
-  "reason": "Central bank warning about AI financing risks; commentary, not a concrete new event.",
-  "outlets": 2
- },
  "according-data-really-scientists-use": {
   "breaking": false,
   "type": "research",
@@ -859,5 +852,12 @@
   "audience_fit": 3,
   "reason": "Major US insurer Allstate probes AI-driven cyberattacks; new disclosure, no material financial impact expected.",
   "outlets": 2
+ },
+ "amplify-canada-correction-financing-vulnerabilities": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Central bank warning about AI financing risk; commentary, not a concrete new event.",
+  "outlets": 4
  }
 }
