@@ -1,0 +1,53 @@
+{
+ "key": "concerns-falls-linger-stocks-street",
+ "score": 16.4,
+ "outlets": 3,
+ "tech": 5,
+ "my": false,
+ "age_h": 3.6,
+ "headline": "Wall Street falls with chip stocks; AI concerns linger",
+ "first_seen": "2026-12-14T21:48:00+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Wall Street falls with chip stocks; AI concerns linger",
+   "url": "https://www.channelnewsasia.com/world/wall-street-us-stocks-chip-ai-6716111",
+   "date": "2026-12-14T21:48:00+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--8YooF0z0--/c_crop,h_1125,w_2000,x_0,y_1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/15/2026-12-14t131156z_455002640_rc2p5pas4u1j_rtrmadp_3_usa-stocks-uncertainty.jpg?itok=TQyZLDBc",
+   "readable": true,
+   "rel": 0.81
+  },
+  {
+   "outlet": "The Star",
+   "title": "Wall Street falls with chip stocks; AI concerns linger",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYlVrY2d4cVFTcHRJY2l4aUJiYU5RWl9ndlA0bnk3amFnQjZJRUN0YzRSRzNGRXZiRXBkd2ROOG1tam53LWc4d0dDNVRGRXRkSjZkUjJKYXlRVHlYek5KdzhCV202NUxfZzU4V0lZTGltZGg5VFQ1MVFZQ1UwMlNkOEphVUN0Z2RJMUpsQlVDY1ZRb09qd2JraV9WbG5haWIxT2VPcFQtWVowWnRGOGJLYzZMQnM?oc=5",
+   "date": "2026-12-15T00:32:00+00:00",
+   "summary": "Wall Street falls with chip stocks; AI concerns linger The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.81
+  },
+  {
+   "outlet": "Straits Times Tech",
+   "title": "US stocks close lower with chip stocks; AI concerns linger",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWGpGNVFjaXlIUFp2bGpDVm1BRmFWYVVyQVdzdkZlXzBFbTJ2dzFBUmlOc3hxdUZ0ZG45TXlBcjdCeXBUS3RjaDU5cFJNZDREX0EyYkRmT1NjS0xlWTMycVo0WndZZTAxaHF0cE9scllOMF9TLUU3M2ZZaEM5SV9KNXNwOUp0N2hJaW82cDJKME13bUh5UlhUUXB1c01fVTVPdHBDZFRSMXdMVWRrM1BqemV4UXZfcGM1eDU4?oc=5",
+   "date": "2026-12-14T22:23:00+00:00",
+   "summary": "US stocks close lower with chip stocks; AI concerns linger The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.62
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 4,
+  "reason": "Wall Street drops as chip stocks fall on lingering AI concerns, today.",
+  "outlets": 2
+ }
+}

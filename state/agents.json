@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-15T08:46:24+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49431986035",
+ "generated_myt": "2026-12-15T09:26:41+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49438061782",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-15T08:46:24+08:00",
-   "secs": 20.1,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-15T09:26:01+08:00",
+   "secs": 22.0,
+   "action": "Picked: Wall Street falls with chip stocks; AI concerns linger (3 outlet(s), AI: market 4/5)",
+   "story_id": "20261215-0925-wall-street-falls-with-chip-stocks-ai-co"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-15T08:41:21+08:00",
-   "secs": 13.0,
-   "action": "Wrote 1 poster + caption (numbers · The single concrete action is Florida's subpoena to Meta over Muse AI agent. · One poster states Florida AG sent Meta a subp",
-   "story_id": "20261215-0840-florida-joins-states-investigating-meta"
+   "last_myt": "2026-12-15T09:26:18+08:00",
+   "secs": 11.9,
+   "action": "Wrote 1 poster + caption (numbers · One concrete scheduled action: Lutnick to appear before senators on Thursday over China's access to · The poster states only",
+   "story_id": "20261215-0925-wall-street-falls-with-chip-stocks-ai-co"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-15T08:41:21+08:00",
+   "last_myt": "2026-12-15T09:26:18+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261215-0840-florida-joins-states-investigating-meta"
+   "story_id": "20261215-0925-wall-street-falls-with-chip-stocks-ai-co"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-15T08:42:24+08:00",
-   "secs": 52.1,
+   "last_myt": "2026-12-15T09:26:37+08:00",
+   "secs": 8.6,
    "action": "Rendered 1 slides",
-   "story_id": "20261215-0840-florida-joins-states-investigating-meta"
+   "story_id": "20261215-0925-wall-street-falls-with-chip-stocks-ai-co"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-15T08:42:27+08:00",
-   "secs": 3.0,
-   "action": "Looks good",
-   "story_id": "20261215-0840-florida-joins-states-investigating-meta"
+   "last_myt": "2026-12-15T09:26:41+08:00",
+   "secs": 4.3,
+   "action": "Looks good (1 small notes)",
+   "story_id": "20261215-0925-wall-street-falls-with-chip-stocks-ai-co"
   },
   "publisher": {
    "status": "ok",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-15T05:22:21+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 23.9,
-   "story_id": "20261215-0521-apple-indefinitely-delays-launch-of-some"
-  },
-  {
-   "at": "2026-12-15T05:22:25+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'Both features will remain in the developer and",
-   "secs": 3.9,
-   "story_id": "20261215-0521-apple-indefinitely-delays-launch-of-some"
-  },
-  {
-   "at": "2026-12-15T05:22:33+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261215-0521-apple-indefinitely-delays-launch-of-some"
-  },
-  {
-   "at": "2026-12-15T05:22:33+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261215-0521-apple-indefinitely-delays-launch-of-some"
-  },
-  {
-   "at": "2026-12-15T05:22:50+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Held: slide 1 bad_photo: The photo is a tilted, low-quality shot of the original Apple Watch Sport display in a store. It is an old model, not the",
-   "secs": 5.6,
-   "story_id": "20261215-0521-apple-indefinitely-delays-launch-of-some"
-  },
   {
    "at": "2026-12-15T05:22:57+08:00",
    "agent": "publisher",
@@ -525,6 +485,46 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 20.1,
    "story_id": null
+  },
+  {
+   "at": "2026-12-15T09:26:01+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Wall Street falls with chip stocks; AI concerns linger (3 outlet(s), AI: market 4/5)",
+   "secs": 22.0,
+   "story_id": "20261215-0925-wall-street-falls-with-chip-stocks-ai-co"
+  },
+  {
+   "at": "2026-12-15T09:26:18+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · One concrete scheduled action: Lutnick to appear before senators on Thursday over China's access to · The poster states only",
+   "secs": 11.9,
+   "story_id": "20261215-0925-wall-street-falls-with-chip-stocks-ai-co"
+  },
+  {
+   "at": "2026-12-15T09:26:18+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261215-0925-wall-street-falls-with-chip-stocks-ai-co"
+  },
+  {
+   "at": "2026-12-15T09:26:37+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 8.6,
+   "story_id": "20261215-0925-wall-street-falls-with-chip-stocks-ai-co"
+  },
+  {
+   "at": "2026-12-15T09:26:41+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good (1 small notes)",
+   "secs": 4.3,
+   "story_id": "20261215-0925-wall-street-falls-with-chip-stocks-ai-co"
   }
  ]
 }

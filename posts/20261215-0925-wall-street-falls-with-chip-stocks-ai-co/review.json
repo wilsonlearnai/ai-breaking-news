@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "Layout is clean: the headline is fully readable, the photo is of Howard Lutnick as named, and there are no blank areas or raw English sentences. The only problem is a minor one: the headline is vague and could carry a more concrete fact.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "Headline is vague: '向参议员说明中国获 AI chip' doesn't say what is striking (what was explained, which chips, how many). Reader may not stop.",
+   "fix": "Add a concrete striking fact, e.g. which Nvidia chip China got or why the senators are being briefed, naming Lutnick's title (美国商务部长)."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

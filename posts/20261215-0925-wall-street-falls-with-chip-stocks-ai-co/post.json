@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "15 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Lutnick 周四\n向参议员说明\n中国获 AI chip",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "person",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261215-0925-wall-street-falls-with-chip-stocks-ai-co/face_HowardLutnick.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/9/93/Howard_Lutnick_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "crop": [
+    100,
+    50,
+    15
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261215-0925-wall-street-falls-with-chip-stocks-ai-co/web_e9a4b6f6.jpg",
+   "bg_credit": "背景：The Registry SF",
+   "_bg_src": "https://news.theregistrysf.com/santa-clara-approves-nvidias-693000-sqft-walsh-avenue-office-building-the-fourth-phase-of-its-headquarters-campus/",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261215-0925-wall-street-falls-with-chip-stocks-ai-co/cut_main.png"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One concrete scheduled action: Lutnick to appear before senators on Thursday over China's access to Nvidia chips.",
+ "slide_plan_reason": "The poster states only that Lutnick will explain to senators on Thursday his agency's part in China's access to Nvidia AI chips.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Lutnick 周四\n向参议员说明\n中国获 AI chip",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Howard_Lutnick",
+   "source": "CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Howard Lutnick Commerce Secretary",
+   "bg_query": "Nvidia headquarters Santa Clara",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "纽约，12月14日 —— 美国商务部长 Howard Lutnick 将在周四向参议员说明，商务部在中国取得 Nvidia 部分最佳 AI chip 一事上的角色。",
+  "据 CNA 报道，中国在美国限制下仍取得部分 Nvidia 最佳 AI chip。",
+  "报道指，Nvidia 出口管制的疑虑持续，起因是 CEO Jensen Huang 与一名被怀疑与中国情报机构有关联的科技高管的关系被披露。",
+  "来源：CNA"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "Lutnick will appear before senators Thursday over China's access to Nvidia chips",
+   "verbatim": "US Commerce Secretary Howard Lutnick will appear before senators on Thursday to explain his agency's part in China gaining access to some of Nvidia's best AI chips despite US curbs.",
+   "url": "https://www.channelnewsasia.com/world/wall-street-us-stocks-chip-ai-6716111"
+  },
+  {
+   "claim": "Nvidia export control doubts due to Huang's relationship with executive",
+   "verbatim": "with doubts over the company's export controls persisting following revelations of CEO Jensen Huang's relationship with a tech executive suspected of ties to Chinese intelligence.",
+   "url": "https://www.channelnewsasia.com/world/wall-street-us-stocks-chip-ai-6716111"
+  }
+ ]
+}
