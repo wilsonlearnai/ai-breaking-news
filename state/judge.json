@@ -789,5 +789,12 @@
   "audience_fit": 1,
   "reason": "Essay-style opinion on human judgement and superintelligent AI.",
   "outlets": 1
+ },
+ "amplify-canada-correction-financing-vulnerabilities": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Central bank warning about AI financing risks; commentary, not a concrete new event.",
+  "outlets": 2
  }
 }

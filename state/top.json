@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-16T03:50+08:00",
+ "generated_myt": "2026-12-16T03:56+08:00",
  "top": [
   {
    "key": "approval-assisted-driving-gets-tesla",
@@ -16,6 +16,13 @@
    "outlets": 5
   },
   {
+   "key": "facebook-hit-instagram-outage-whatsapp",
+   "headline": "Facebook, WhatsApp, Instagram hit by outage",
+   "score": 33,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
    "key": "amazon-chips-nvidia-offers-year",
    "headline": "Nvidia offers Amazon up to a year to pay for AI chips, FT reports",
    "score": 32,
@@ -26,13 +33,6 @@
    "key": "concerns-fall-indexes-persist-street",
    "headline": "Wall Street indexes fall 1% as AI concerns persist",
    "score": 27,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "bloomberg-concerns-features-privacy-smartwatch",
-   "headline": "Apple delays some AI smartwatch features over privacy concerns, Bloomberg News reports",
-   "score": 26,
    "bar": 12,
    "outlets": 4
   }
