@@ -1,41 +1,17 @@
 {
- "generated_myt": "2026-12-15T12:01+08:00",
+ "generated_myt": "2026-12-15T13:01+08:00",
  "workflow_state": "active",
- "runs_1h": 13,
- "last_run_myt": "2026-12-15T12:00+08:00",
+ "runs_1h": 12,
+ "last_run_myt": "2026-12-15T13:00+08:00",
  "runs_24h": 290,
  "failed_runs_24h": 0,
  "avg_gap_min": 5.0,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 13,
-  "ready": 16
+  "held": 10,
+  "ready": 15
  },
  "stories": [
-  {
-   "at": "2026-12-14T12:01+08:00",
-   "status": "held",
-   "headline": "Microsoft flags outage in Azure services",
-   "why": "no real photo found for the poster"
-  },
-  {
-   "at": "2026-12-14T12:10+08:00",
-   "status": "held",
-   "headline": "Microsoft Azure hit by global outage affecting over 60 regions including Malaysia",
-   "why": "no real photo found for the poster"
-  },
-  {
-   "at": "2026-12-14T12:20+08:00",
-   "status": "held",
-   "headline": "Microsoft Azure Faces Outage Across Multiple Regions",
-   "why": "no real photo found for the poster"
-  },
-  {
-   "at": "2026-12-14T12:35+08:00",
-   "status": "ready",
-   "headline": "Australia's Wesfarmers flags further customer data breach at Bunnings",
-   "why": ""
-  },
   {
    "at": "2026-12-14T13:20+08:00",
    "status": "held",
