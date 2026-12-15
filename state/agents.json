@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-15T09:26:48+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49438061782",
+ "generated_myt": "2026-12-15T09:30:52+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49438822988",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-15T09:26:01+08:00",
-   "secs": 22.0,
-   "action": "Picked: Wall Street falls with chip stocks; AI concerns linger (3 outlet(s), AI: market 4/5)",
-   "story_id": "20261215-0925-wall-street-falls-with-chip-stocks-ai-co"
+   "status": "skipped",
+   "last_myt": "2026-12-15T09:30:52+08:00",
+   "secs": 0.0,
+   "action": "Daily cap reached (10 posters today)",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-15T05:26:10+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Oracle forecasts third-quarter revenue above estimates on AI cloud demand (3 outlet(s), AI: market 4/5)",
-   "secs": 24.4,
-   "story_id": "20261215-0525-oracle-forecasts-third-quarter-revenue-a"
-  },
   {
    "at": "2026-12-15T05:26:27+08:00",
    "agent": "writer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; IG auto-post off",
    "secs": null,
    "story_id": "20261215-0925-wall-street-falls-with-chip-stocks-ai-co"
+  },
+  {
+   "at": "2026-12-15T09:30:52+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Daily cap reached (10 posters today)",
+   "secs": 0.0,
+   "story_id": null
   }
  ]
 }
