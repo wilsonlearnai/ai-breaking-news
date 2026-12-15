@@ -1,0 +1,43 @@
+{
+ "key": "billion-equipment-financing-provided-semafor",
+ "score": 18.8,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 1.2,
+ "headline": "Nvidia provided Oracle's $15.7 billion equipment financing, Semafor reports",
+ "first_seen": "2026-12-15T21:36:21+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Nvidia provided Oracle's $15.7 billion equipment financing, Semafor reports",
+   "url": "https://www.channelnewsasia.com/business/nvidia-provided-oracles-157-billion-equipment-financing-semafor-reports-6718741",
+   "date": "2026-12-15T21:36:21+00:00",
+   "summary": "",
+   "image_url": "",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Nvidia provided Oracle's $15.7 billion equipment financing, Semafor reports",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNGlRcDc1aXNlVk93SVdWeGFJZkxpSmg1ZXBOYzgtN0VUTlZ1cEpmcTB0OUZvSXBpcGVXWkxiV1lVcGhMMWh1NEFyaXVyS2pac2JYZ3ZpVkprMHFHeW04dTI2TGY4TC1vOTFUZXpvWTk1YTRRM1cwX1pkTVpfclM5QlE3OW85a2UzTlhKdGs5TTFzOFlDMUMxc1NUQkk0RDhBQjhfVm1Va2YwbG1EWDdseVV4Y3hUZktfTmdlR3RIWmJNZ2Zib0g5Q2kyR0Y?oc=5",
+   "date": "2026-12-15T21:36:35+00:00",
+   "summary": "Nvidia provided Oracle's $15.7 billion equipment financing, Semafor reports Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "Report: Nvidia provided Oracle's $15.7 billion equipment financing, a major AI infrastructure deal.",
+  "outlets": 2
+ }
+}

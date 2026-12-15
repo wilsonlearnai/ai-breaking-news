@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": true,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One sourced number: US$15.7B financing reportedly supplied by Nvidia to Oracle.",
+ "slide_plan_reason": "The poster states only the unconfirmed Semafor report of Nvidia's US$15.7B financing for Oracle.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Nvidia 据报\n提供 Oracle\nUS$15.7B 融资",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / CNA / Semafor",
+   "hero": "",
+   "sub": "指控，未证实",
+   "bg_wiki": "",
+   "front_query": "Nvidia headquarters Santa Clara",
+   "bg_query": "Oracle headquarters Austin",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月15日 —— 据 Semafor 周二报道，Nvidia 是 Oracle 本周披露的 US$15.7B 融资安排背后的供应商。",
+  "Reuters 无法独立核实该报道。Nvidia 未立即回应置评请求，Oracle 拒绝置评。",
+  "Oracle 周一在第二季度财报电话会议上披露这项有抵押的融资，但没有点名供应商。CFO Hilary Maxson 说，这笔借款固定利率 5.5%，分五年偿还，并以所融资的设备作抵押，Oracle 没有必须使用的义务。",
+  "Semafor 还报道，这笔交易是在 Jensen Huang 复任 Nvidia CEO 后敲定的。",
+  "此前，Nvidia 已通过 OpenAI 投资、对 neocloud 供应商的承诺，以及最高 US$105B、与 Ohio data centre 园区相关的担保，为购买其 chip 的客户提供融资或支持。",
+  "来源：Reuters / CNA / Semafor"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "Semafor reported Nvidia is the supplier behind Oracle's US$15.7B financing",
+   "verbatim": "Nvidia is the supplier behind a $15.7 billion financing facility that Oracle disclosed this week, Semafor reported on Tuesday",
+   "url": "https://www.channelnewsasia.com/business/nvidia-provided-oracles-157-billion-equipment-financing-semafor-reports-6718741"
+  },
+  {
+   "claim": "Nvidia no response, Oracle declined, Reuters could not verify",
+   "verbatim": "Nvidia did not immediately respond to a request for comment and Oracle declined to comment. Reuters could not independently verify the report.",
+   "url": "https://www.channelnewsasia.com/business/nvidia-provided-oracles-157-billion-equipment-financing-semafor-reports-6718741"
+  },
+  {
+   "claim": "Oracle disclosed facility Monday on earnings call; terms",
+   "verbatim": "Oracle disclosed the secured facility on Monday during its second-quarter earnings call without naming the supplier.",
+   "url": "https://www.channelnewsasia.com/business/nvidia-provided-oracles-157-billion-equipment-financing-semafor-reports-6718741"
+  },
+  {
+   "claim": "CFO terms of borrowing",
+   "verbatim": "Chief Financial Officer Hilary Maxson said the borrowing would carry a 5.5 per cent fixed rate, be repaid over five years and be backed by the financed equipment, and that Oracle is not required to use it.",
+   "url": "https://www.channelnewsasia.com/business/nvidia-provided-oracles-157-billion-equipment-financing-semafor-reports-6718741"
+  },
+  {
+   "claim": "Deal finalized after Huang reinstated",
+   "verbatim": "The deal was finalized after Jensen Huang was reinstated as Nvidia's CEO, Semafor reported.",
+   "url": "https://www.channelnewsasia.com/business/nvidia-provided-oracles-157-billion-equipment-financing-semafor-reports-6718741"
+  },
+  {
+   "claim": "Background of Nvidia financing customers",
+   "verbatim": "Nvidia has increasingly financed or backed customers that buy its chips, including through OpenAI investments, commitments to neocloud providers and guarantees of up to $105 billion tied to an Ohio data-center campus",
+   "url": "https://www.channelnewsasia.com/business/nvidia-provided-oracles-157-billion-equipment-financing-semafor-reports-6718741"
+  }
+ ]
+}

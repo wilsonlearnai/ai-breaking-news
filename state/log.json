@@ -369,5 +369,12 @@
   "status": "ready",
   "headline": "Trump tells G20 US 'totally rejects' global AI oversight",
   "why": "HOLD: - caption has an untranslated English phrase: 'The United States totally rejects any attempt to c' (translate it into Chinese)"
+ },
+ {
+  "id": "20261216-0645-nvidia-provided-oracle-s-15-7-billion-eq",
+  "at": "2026-12-16T06:45+08:00",
+  "status": "error",
+  "headline": "Nvidia provided Oracle's $15.7 billion equipment financing, Semafor reports",
+  "why": "  g = im.resize((8, 8)).convert(\"L\"); px = list(g.getdata()); m = sum(px) / 64"
  }
 ]
