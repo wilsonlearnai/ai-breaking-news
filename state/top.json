@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-15T08:40+08:00",
+ "generated_myt": "2026-12-15T08:50+08:00",
  "top": [
   {
-   "key": "challenge-foreign-homegrown-launch-service",
+   "key": "challenge-foreign-homegrown-rivals-service",
    "headline": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
    "score": 39,
    "bar": 12,
@@ -18,14 +18,14 @@
   {
    "key": "bloomberg-concerns-features-privacy-smartwatch",
    "headline": "Apple delays some AI smartwatch features over privacy concerns, Bloomberg News reports",
-   "score": 31.6,
+   "score": 31.4,
    "bar": 12,
    "outlets": 5
   },
   {
-   "key": "concerns-indexes-persist-street-wall",
+   "key": "concerns-fall-indexes-persist-street",
    "headline": "Wall Street indexes fall 1% as AI concerns persist",
-   "score": 28.6,
+   "score": 28.5,
    "bar": 12,
    "outlets": 4
   },
