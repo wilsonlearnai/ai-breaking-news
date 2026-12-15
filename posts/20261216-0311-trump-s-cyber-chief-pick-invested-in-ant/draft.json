@@ -1,0 +1,92 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The fact is that Trump's cyber director pick disclosed Anthropic stock six days after its IPO.",
+ "slide_plan_reason": "One poster states who Davies is and what stock she disclosed, leaving out everything else.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "网络总监人选\nDavies 持有\nAnthropic 股票",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Pentagon building aerial",
+   "bg_query": "Anthropic Claude app interface",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿，12月15日 —— 据 CNBC 查阅的联邦记录，特朗普提名的国家网络总监人选 Kirsten Davies 披露持有 Anthropic 股票，价值介于 US$1,001 至 US$15,000。",
+  "Davies 现任五角大楼 chief information officer。该财务披露于 11月25日签署，即 Anthropic IPO 后六天。",
+  "五角大楼代理副新闻秘书 Jacob Bliss 对 CNBC 表示，所有官员包括 Davies 都「完全遵守所有道德法律和法规」。",
+  "此前，Davies 在 3月6日发出备忘录，要求军方在 180 天内移除 Anthropic 的技术。她已承诺，若获确认，将在 90 天内出售所持 Anthropic 及其他 25 家公司的股票。",
+  "CNBC 查阅的记录并未证实 Davies 违反规定或利用非公开信息交易。Davies 和白宫未回应置评请求。",
+  "来源：CNBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Anthropic"
+ ],
+ "facts": [
+  {
+   "claim": "Davies reported Anthropic stock between $1,001 and $15,000, disclosure signed Nov. 25, six days after IPO",
+   "verbatim": "reported holding between $1,001 and $15,000 in Anthropic stock in a newly released financial disclosure signed Nov. 25, just six days after the Claude maker's blockbuster stock market debut",
+   "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html"
+  },
+  {
+   "claim": "Davies is Pentagon chief information officer",
+   "verbatim": "Kirsten Davies , the Pentagon's chief information officer, reported holding between $1,001 and $15,000 in Anthropic stock",
+   "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html"
+  },
+  {
+   "claim": "Trump's pick for national cyber director",
+   "verbatim": "President Donald Trump 's pick to lead the nation's cybersecurity efforts disclosed owning stock in Anthropic",
+   "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html"
+  },
+  {
+   "claim": "Bliss statement",
+   "verbatim": "all department officials, including Davies, are \"in full compliance with all ethical laws and regulations.",
+   "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html"
+  },
+  {
+   "claim": "March 6 memo gave military 180 days",
+   "verbatim": "On March 6, Davies issued a memorandum giving the military 180 days to remove Anthropic's technology from its systems",
+   "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html"
+  },
+  {
+   "claim": "Divest pledge within 90 days of confirmation, 25 other companies",
+   "verbatim": "Davies has pledged to divest her holdings in Anthropic and 25 other companies, including cybersecurity firms CrowdStrike , Cloudflare and Fortinet , within 90 days of confirmation.",
+   "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html"
+  },
+  {
+   "claim": "Records do not establish violation",
+   "verbatim": "The records reviewed by CNBC do not establish that Davies violated those rules or traded on nonpublic information.",
+   "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html"
+  },
+  {
+   "claim": "No response from Davies and White House",
+   "verbatim": "Davies and the White House did not respond to requests for comment.",
+   "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html"
+  },
+  {
+   "claim": "Bliss is Department of War Deputy Press Secretary",
+   "verbatim": "Department of War Deputy Press Secretary Jacob Bliss told CNBC that the Pentagon maintains",
+   "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html"
+  }
+ ]
+}

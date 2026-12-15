@@ -1,0 +1,33 @@
+{
+ "key": "anthropic-blacklist-helping-invested-pentagon",
+ "score": 14.3,
+ "outlets": 1,
+ "tech": 7,
+ "my": false,
+ "age_h": 0.7,
+ "headline": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+ "first_seen": "2026-12-15T18:28:58+00:00",
+ "sources": [
+  {
+   "outlet": "CNBC",
+   "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+   "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
+   "date": "2026-12-15T18:28:58+00:00",
+   "summary": "The Trump administration’s fight with Anthropic escalated after Pete Hegseth blacklisted the AI company over restrictions on military use of its technology.",
+   "image_url": "",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Trump cyber chief pick invested in Anthropic after Pentagon blacklisting of the company.",
+  "outlets": 1
+ }
+}

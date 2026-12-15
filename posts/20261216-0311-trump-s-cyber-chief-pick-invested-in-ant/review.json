@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "Layout is clean: the headline is fully readable, there are no blank areas, and the Pentagon aerial photo fits the story (a US cyber post). The only issue is a minor one: the headline hook is vague.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "Headline is vague: 'Cyber director nominee Davies holds Anthropic stock' lacks a striking fact (which country/role, why it matters) and Davies is unidentified. Hook is weak for a reader scrolling.",
+   "fix": "Name the country/post and the stake, e.g. '美国网络总监人选 Davies 被曝持有 Anthropic 股票', or add the amount/conflict angle."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
