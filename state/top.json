@@ -1,40 +1,40 @@
 {
- "generated_myt": "2026-12-16T02:35+08:00",
+ "generated_myt": "2026-12-16T02:41+08:00",
  "top": [
   {
-   "key": "approval-assisted-driving-gets-tesla",
-   "headline": "Tesla gets EU approval for assisted driving",
-   "score": 60,
+   "key": "europe-green-light-rollout-tesla",
+   "headline": "Tesla gets the green light for FSD rollout in Europe",
+   "score": 21.3,
    "bar": 12,
-   "outlets": 10
+   "outlets": 3
   },
   {
-   "key": "another-anthropic-australian-centre-signs",
-   "headline": "Anthropic signs 15-year lease for another Australian data centre",
-   "score": 35,
+   "key": "accelerate-gemini-helping-research-scientists",
+   "headline": "How Gemini 4 is helping scientists accelerate their research",
+   "score": 20.8,
    "bar": 12,
-   "outlets": 5
+   "outlets": 2
   },
   {
-   "key": "amazon-chips-nvidia-offers-year",
-   "headline": "Nvidia offers Amazon up to a year to pay for AI chips, FT reports",
-   "score": 32,
+   "key": "better-compete-gemini-google-overhauls",
+   "headline": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+   "score": 16,
    "bar": 12,
-   "outlets": 4
+   "outlets": 2
   },
   {
-   "key": "concerns-fall-indexes-persist-street",
-   "headline": "Wall Street indexes fall 1% as AI concerns persist",
-   "score": 27,
+   "key": "computer-control-openai-rolls-talking",
+   "headline": "OpenAI rolls out AI that lets users control a computer by talking to it",
+   "score": 15,
    "bar": 12,
-   "outlets": 4
+   "outlets": 2
   },
   {
-   "key": "bloomberg-concerns-features-privacy-smartwatch",
-   "headline": "Apple delays some AI smartwatch features over privacy concerns, Bloomberg News reports",
-   "score": 26,
+   "key": "anthropic-breaches-million-startup-testing",
+   "headline": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+   "score": 15,
    "bar": 12,
-   "outlets": 4
+   "outlets": 1
   }
  ]
 }
