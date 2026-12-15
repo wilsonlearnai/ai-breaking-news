@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-16T06:47:03+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49666533600",
+ "generated_myt": "2026-12-16T06:51:01+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49667425912",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-16T06:46:10+08:00",
-   "secs": 20.8,
-   "action": "Picked: Nvidia provided Oracle's $15.7 billion equipment financing, Semafor reports (2 outlet(s), AI: deal 4/5)",
-   "story_id": "20261216-0645-nvidia-provided-oracle-s-15-7-billion-eq"
+   "last_myt": "2026-12-16T06:51:01+08:00",
+   "secs": 15.8,
+   "action": "32/32 feeds ok · 8 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T00:06:25+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 20.5,
-   "story_id": null
-  },
   {
    "at": "2026-12-16T00:46:41+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (error)",
    "secs": null,
    "story_id": "20261216-0645-nvidia-provided-oracle-s-15-7-billion-eq"
+  },
+  {
+   "at": "2026-12-16T06:51:01+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 8 candidate(s), AI judge: none breaking",
+   "secs": 15.8,
+   "story_id": null
   }
  ]
 }
