@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "EU 成员国投票批准 Tesla 辅助驾驶系统是最清楚、可独立成立的单一事实。",
+ "slide_plan_reason": "一张海报只讲 EU 国家投票批准 Tesla Assisted Driving 这一件事。",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "EU 国家投票\n批准 Tesla\n辅助驾驶系统",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC / BBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Tesla Model Y",
+   "bg_query": "European Commission Berlaymont building",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月16日 —— EU 成员国投票批准 Tesla 的辅助驾驶系统，让该技术可在整个欧盟推出。",
+  "European Commission 确认，多数成员国已投票授权这套辅助驾驶软件。Tesla 表示，一旦 European Commission 公布批准，就会开始推出。",
+  "European Commission 发言人说，Commission 将在 1 月通过决定，授权荷兰发出 EU type-approval。",
+  "此前，该软件已在荷兰当局于 4 月批准后，于 12 个欧洲国家获准使用。",
+  "来源：CNBC / BBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Tesla"
+ ],
+ "facts": [
+  {
+   "claim": "EU voted to approve Tesla assisted driving across the bloc",
+   "verbatim": "Tesla shares rose on Tuesday after Elon Musk 's company said the European Union voted to approve assisted driving across the bloc.",
+   "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html"
+  },
+  {
+   "claim": "Commission confirmed majority of member states voted",
+   "verbatim": "The European Commission confirmed Tuesday that a majority of member states voted to authorize the assisted driving software.",
+   "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html"
+  },
+  {
+   "claim": "Rollout begins once Commission publishes approval",
+   "verbatim": "Rollout will begin once the European Commission publishes approval – the software is ready to go,",
+   "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html"
+  },
+  {
+   "claim": "Commission to adopt Decision in January",
+   "verbatim": "The Commission will now adopt a Decision authorising the Netherlands to grant an EU type-approval to the Tesla Assisted Driving system in January",
+   "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html"
+  },
+  {
+   "claim": "Already allowed in 12 European countries after Dutch approval in April",
+   "verbatim": "is currently allowed in 12 European countries after being approved by Dutch authorities in April.",
+   "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss"
+  }
+ ]
+}

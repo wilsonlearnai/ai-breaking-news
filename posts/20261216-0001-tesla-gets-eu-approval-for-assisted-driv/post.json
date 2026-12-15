@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "16 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "EU 国家投票\n批准 Tesla\n辅助驾驶系统",
+   "layout": "poster",
+   "source": "CNBC / BBC",
+   "cutout_kind": "object",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261216-0001-tesla-gets-eu-approval-for-assisted-driv/web_72dcfd8e.jpg",
+   "credit": "图片：Wikipedia",
+   "_src": "https://en.wikipedia.org/wiki/Tesla_Model_Y",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261216-0001-tesla-gets-eu-approval-for-assisted-driv/web_a5e8a8d9.jpg",
+   "bg_credit": "背景：Wikimedia Commons - Wikimedia.",
+   "_bg_src": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_european_commission.jpg",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261216-0001-tesla-gets-eu-approval-for-assisted-driv/cut_main.png"
+  }
+ ]
+}

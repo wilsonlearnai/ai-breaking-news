@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-15T09:30:52+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49438822988",
+ "generated_myt": "2026-12-16T00:02:45+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49583443737",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-15T09:30:52+08:00",
-   "secs": 0.0,
-   "action": "Daily cap reached (10 posters today)",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-16T00:01:30+08:00",
+   "secs": 26.3,
+   "action": "Picked: Tesla gets EU approval for assisted driving (7 outlet(s), AI: policy 5/5)",
+   "story_id": "20261216-0001-tesla-gets-eu-approval-for-assisted-driv"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-15T09:26:18+08:00",
-   "secs": 11.9,
-   "action": "Wrote 1 poster + caption (numbers · One concrete scheduled action: Lutnick to appear before senators on Thursday over China's access to · The poster states only",
-   "story_id": "20261215-0925-wall-street-falls-with-chip-stocks-ai-co"
+   "last_myt": "2026-12-16T00:01:48+08:00",
+   "secs": 13.0,
+   "action": "Wrote 1 poster + caption (numbers · EU 成员国投票批准 Tesla 辅助驾驶系统是最清楚、可独立成立的单一事实。 · 一张海报只讲 EU 国家投票批准 Tesla Assisted Driving 这一件事。)",
+   "story_id": "20261216-0001-tesla-gets-eu-approval-for-assisted-driv"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-15T09:26:18+08:00",
+   "last_myt": "2026-12-16T00:01:48+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261215-0925-wall-street-falls-with-chip-stocks-ai-co"
+   "story_id": "20261216-0001-tesla-gets-eu-approval-for-assisted-driv"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-15T09:26:37+08:00",
-   "secs": 8.6,
+   "last_myt": "2026-12-16T00:02:42+08:00",
+   "secs": 37.1,
    "action": "Rendered 1 slides",
-   "story_id": "20261215-0925-wall-street-falls-with-chip-stocks-ai-co"
+   "story_id": "20261216-0001-tesla-gets-eu-approval-for-assisted-driv"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-15T09:26:41+08:00",
-   "secs": 4.3,
-   "action": "Looks good (1 small notes)",
-   "story_id": "20261215-0925-wall-street-falls-with-chip-stocks-ai-co"
+   "last_myt": "2026-12-16T00:02:45+08:00",
+   "secs": 3.2,
+   "action": "Looks good",
+   "story_id": "20261216-0001-tesla-gets-eu-approval-for-assisted-driv"
   },
   "publisher": {
    "status": "ok",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-15T05:26:27+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · Oracle's 38% second-quarter revenue growth to US$22.1B is the single concrete number. · One poster states the quarter's reve",
-   "secs": 12.0,
-   "story_id": "20261215-0525-oracle-forecasts-third-quarter-revenue-a"
-  },
-  {
-   "at": "2026-12-15T05:26:27+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261215-0525-oracle-forecasts-third-quarter-revenue-a"
-  },
-  {
-   "at": "2026-12-15T05:27:27+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 42.5,
-   "story_id": "20261215-0525-oracle-forecasts-third-quarter-revenue-a"
-  },
-  {
-   "at": "2026-12-15T05:27:32+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 4.9,
-   "story_id": "20261215-0525-oracle-forecasts-third-quarter-revenue-a"
-  },
-  {
-   "at": "2026-12-15T05:27:39+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; IG auto-post off",
-   "secs": null,
-   "story_id": "20261215-0525-oracle-forecasts-third-quarter-revenue-a"
-  },
   {
    "at": "2026-12-15T05:31:07+08:00",
    "agent": "scout",
@@ -525,6 +485,46 @@
    "action": "Daily cap reached (10 posters today)",
    "secs": 0.0,
    "story_id": null
+  },
+  {
+   "at": "2026-12-16T00:01:30+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Tesla gets EU approval for assisted driving (7 outlet(s), AI: policy 5/5)",
+   "secs": 26.3,
+   "story_id": "20261216-0001-tesla-gets-eu-approval-for-assisted-driv"
+  },
+  {
+   "at": "2026-12-16T00:01:48+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · EU 成员国投票批准 Tesla 辅助驾驶系统是最清楚、可独立成立的单一事实。 · 一张海报只讲 EU 国家投票批准 Tesla Assisted Driving 这一件事。)",
+   "secs": 13.0,
+   "story_id": "20261216-0001-tesla-gets-eu-approval-for-assisted-driv"
+  },
+  {
+   "at": "2026-12-16T00:01:48+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261216-0001-tesla-gets-eu-approval-for-assisted-driv"
+  },
+  {
+   "at": "2026-12-16T00:02:42+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 37.1,
+   "story_id": "20261216-0001-tesla-gets-eu-approval-for-assisted-driv"
+  },
+  {
+   "at": "2026-12-16T00:02:45+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.2,
+   "story_id": "20261216-0001-tesla-gets-eu-approval-for-assisted-driv"
   }
  ]
 }

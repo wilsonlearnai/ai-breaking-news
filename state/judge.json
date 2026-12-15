@@ -663,5 +663,54 @@
   "audience_fit": 2,
   "reason": "CEO interview with opinion and prediction, no concrete new event.",
   "outlets": 1
+ },
+ "fined-french-million-practices-watchdog": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 4,
+  "reason": "French regulator fines Meta €275 million over online advertising dominance abuse.",
+  "outlets": 5
+ },
+ "content-expanded-google-signs-times": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "New York Times expands AI content licensing deal with Google.",
+  "outlets": 4
+ },
+ "funding-growth-linger-oracle-worries": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 4,
+  "reason": "Oracle shares rise on cloud growth, easing AI funding worries.",
+  "outlets": 4
+ },
+ "altman-brockman-openai-regulation-shape": {
+  "breaking": false,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "OpenAI leaders to share regulation vision; upcoming testimony, no concrete new event yet.",
+  "outlets": 1
+ },
+ "anthropic-breaches-million-startup-testing": {
+  "breaking": true,
+  "type": "funding",
+  "audience_fit": 3,
+  "reason": "AI security testing startup Irregular raises $200 million.",
+  "outlets": 1
+ },
+ "customer-cyberattack-data-exposed-sainsbury": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Sainsbury's confirms customer data exposed in cyberattack.",
+  "outlets": 3
+ },
+ "assisted-driving-member-states-tesla": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "EU member states vote to approve Tesla assisted driving; duplicate of story 0.",
+  "outlets": 2
  }
 }

@@ -1,0 +1,93 @@
+{
+ "key": "approval-assisted-driving-gets-tesla",
+ "score": 48,
+ "outlets": 7,
+ "tech": 5,
+ "my": false,
+ "age_h": 5.1,
+ "headline": "Tesla gets EU approval for assisted driving",
+ "first_seen": "2026-12-15T10:53:00+00:00",
+ "sources": [
+  {
+   "outlet": "NST",
+   "title": "Tesla gets EU approval for assisted driving",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObmtBSjhGendRZGxpdWIyYjFjM2pJUW9vMmQxd2tkb2ZRcmM1anlxNThRbjAxVFJSVUpYeWFJN1I1NktDMGNKU3dKYUFQV2NqcFlVdjlDbXJPMFE1NE9pT0dUa0FCY3FEMmd6amhHdzdFbTgwNlNkZnJzWkpQcXVRMFc4dFVFVVV5R3NQX3BHS09kUlRQcWF5TjFDSWR2d9IBowFBVV95cUxNNUQ5V3FYWjg3d0hTTFRGeGNReTVRN09nZ0dBeFJ0SDh2LWxaeGk1NlRKNlZBZ2xxQXJVc0N6UlVuUnFYT2owVmRFcFVIY0xfM19YUFhjT0I2TlpGUlRUUXZ5aGxTM1dqNEJ2N2FjUTJ4djBZeHFPd3ZmbDRneVJPejNUXzJNYmZwNTRDRWlPY1pFMHJReHlwTXFmOW11aTlQenlr?oc=5",
+   "date": "2026-12-15T13:05:11+00:00",
+   "summary": "Tesla gets EU approval for assisted driving NST Online",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.77
+  },
+  {
+   "outlet": "The Star",
+   "title": "Tesla's assisted driving system wins EU-wide approval",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeFgxZ0JlZnlOUVpqOURCSEowSEpmUjNaQXpaV1lyelU2ZVRUSDRLTlp3Uy1sTnZMbDQ5MUpKX2FzTFJBbjVHdkFMYUlTWDZaMGpxWWNMdUNzcm1UeTJUeURpYU9VZFRHQ0dkVl90eGtKU0h1Y2x1dzNJdHFSNlV4MzlSdlhCQzhaUkdYSHpMNEJXVzJodFdycjRVRW5ESjBxU2tZR1FwLVdodEtF?oc=5",
+   "date": "2026-12-15T10:53:00+00:00",
+   "summary": "Tesla's assisted driving system wins EU-wide approval The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.7
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "Tesla's assisted driving system wins EU-wide approval",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeFgxZ0JlZnlOUVpqOURCSEowSEpmUjNaQXpaV1lyelU2ZVRUSDRLTlp3Uy1sTnZMbDQ5MUpKX2FzTFJBbjVHdkFMYUlTWDZaMGpxWWNMdUNzcm1UeTJUeURpYU9VZFRHQ0dkVl90eGtKU0h1Y2x1dzNJdHFSNlV4MzlSdlhCQzhaUkdYSHpMNEJXVzJodFdycjRVRW5ESjBxU2tZR1FwLVdodEtF?oc=5",
+   "date": "2026-12-15T10:53:00+00:00",
+   "summary": "Tesla's assisted driving system wins EU-wide approval The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.7
+  },
+  {
+   "outlet": "CNBC",
+   "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+   "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+   "date": "2026-12-15T15:24:59+00:00",
+   "summary": "Tesla said European Union countries had voted in favor of its assisted driving.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.64
+  },
+  {
+   "outlet": "The Edge Malaysia",
+   "title": "Tesla secures approval to launch assisted driving across the EU",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tbG5ES3RPZzRrVGVCZ2kxQ0M4VUdZYUpORlJMQ0R1Vkczc1BwblQxVXZmcHN0UVJXWGFnQ0V0RWJhVl9Db00wTzQwWEJxeWV6?oc=5",
+   "date": "2026-12-15T12:24:36+00:00",
+   "summary": "Tesla secures approval to launch assisted driving across the EU The Edge Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.56
+  },
+  {
+   "outlet": "BBC",
+   "title": "Tesla's self-driving system approved for whole of EU",
+   "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-15T14:06:38+00:00",
+   "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/252a/live/9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg",
+   "readable": true,
+   "rel": 0.5
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Tesla wins key EU nod for assisted driving tech, a boost in EV battle",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnpVa3NRMGN3OUJpOHpVZGZIWDFSWTc2RXlDLUJ5Njl0emMyTnNQUlJSSWpsT3VxNjdDemw1MWZYNldCRWxMZXRCeUp1eEpiQnRyUzZkcjREcnlZQ1dNOVZQb0owNmEyQV9EWDhQbmZNM09KQ2U1NnhBeEVvazh1dGZFSWMwNi0zcHFFQ3lYVDNvaTRJcEtYZHNtcGV3Ym9pQVU5MHRWZ1dUWWVn?oc=5",
+   "date": "2026-12-15T14:52:49+00:00",
+   "summary": "Tesla wins key EU nod for assisted driving tech, a boost in EV battle Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.45
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 5,
+  "reason": "EU-wide approval for Tesla's assisted driving system, widely covered, new today.",
+  "outlets": 7
+ }
+}
