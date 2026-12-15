@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "16 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Trump 在 G20\n表示美国全面\n拒绝全球 AI 监管",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "person",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261216-0556-trump-tells-g20-us-totally-rejects-globa/face_DonaldTrump.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "crop": [
+    100,
+    50,
+    15
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261216-0556-trump-tells-g20-us-totally-rejects-globa/web_753fc5cd.jpg",
+   "bg_credit": "背景：Wikimedia Commons",
+   "_bg_src": "https://upload.wikimedia.org/wikipedia/commons/d/da/DoralGolfResortNovember2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261216-0556-trump-tells-g20-us-totally-rejects-globa/cut_main.png"
+  }
+ ]
+}

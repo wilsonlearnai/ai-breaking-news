@@ -1,0 +1,81 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Trump's on-record rejection of global AI regulation at the G20 is the single standalone fact.",
+ "slide_plan_reason": "One clear named actor and action: Trump tells G20 the US totally rejects global AI oversight.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Trump 在 G20\n表示美国全面\n拒绝全球 AI 监管",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Donald_Trump",
+   "source": "CNA / Straits Times / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Donald Trump G20 summit Doral",
+   "bg_query": "Trump National Doral Miami",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "多拉尔，12月15日 —— 美国总统 Trump 在 G20 领导人讨论 AI 与能源的会议上表示，美国全面拒绝建立全球性机制来监管 AI。",
+  "Trump 说，美国全面拒绝任何建立“globalist regime”来限制或过度监管 super intelligence 的企图。他倾向由美国和中国这两大经济体发挥主导作用。",
+  "「美国全面拒绝任何建立全球主义体制来限制或过度监管超级智能的企图。」Trump 在 G20 会议上对各国领导人说。",
+  "英国首相 Andy Burnham 周一表示，英国将把制定全球 AI 规则列为紧急优先事项，英国明年接任 G20 轮值主席国。巴西总统 Lula 称目前缺乏监管是“recipe for disaster”，法国总统 Macron 则表示需要国际监管标准。",
+  "来源：CNA / Straits Times / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#G20"
+ ],
+ "facts": [
+  {
+   "claim": "Trump rebuffed global AI regulation attempts at G20 on Dec 15",
+   "verbatim": "US President Donald Trump on Tuesday (Dec 15) rebuffed any attempts to create a \"globalist regime\" to regulate AI",
+   "url": "https://www.channelnewsasia.com/world/trump-g20-summit-ai-safety-rules-6718726"
+  },
+  {
+   "claim": "Trump quote rejecting globalist regime",
+   "verbatim": "The United States totally rejects any attempt to construct a globalist regime to restrict or over-regulate super intelligence,",
+   "url": "https://www.channelnewsasia.com/world/trump-g20-summit-ai-safety-rules-6718726"
+  },
+  {
+   "claim": "Trump leaning to US and China leading",
+   "verbatim": "Trump, however, signalled Tuesday that he was leaning towards having the world's two biggest economies, the United States and China, play a leading role.",
+   "url": "https://www.channelnewsasia.com/world/trump-g20-summit-ai-safety-rules-6718726"
+  },
+  {
+   "claim": "Burnham says UK will prioritise global AI rules; UK takes G20 presidency",
+   "verbatim": "British Prime Minister Andy Burnham, whose country takes over the G20 presidency next year, said Monday that the UK will make forging global rules on AI an urgent priority.",
+   "url": "https://www.channelnewsasia.com/world/trump-g20-summit-ai-safety-rules-6718726"
+  },
+  {
+   "claim": "Lula comment",
+   "verbatim": "Brazilian President Luiz Inacio Lula da Silva cautioning that the current lack of regulation was a \"recipe for disaster.\"",
+   "url": "https://www.channelnewsasia.com/world/trump-g20-summit-ai-safety-rules-6718726"
+  },
+  {
+   "claim": "Macron comment",
+   "verbatim": "French President Emmanuel Macron said it was important to have \"a safe AI that we can trust,\" which calls for international regulatory standards.",
+   "url": "https://www.channelnewsasia.com/world/trump-g20-summit-ai-safety-rules-6718726"
+  },
+  {
+   "claim": "Discussions on AI and energy at Doral",
+   "verbatim": "Trump told his counterparts during discussions on artificial intelligence and energy.",
+   "url": "https://www.channelnewsasia.com/world/trump-g20-summit-ai-safety-rules-6718726"
+  }
+ ]
+}

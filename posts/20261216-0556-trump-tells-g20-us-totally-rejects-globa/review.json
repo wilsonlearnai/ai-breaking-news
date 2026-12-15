@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The poster is mostly fine. The headline is fully readable, the face matches Trump named in the headline, and there is no raw English or blank area. The only problem is a crude face cutout with jagged edges, which is minor polish.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "minor",
+   "detail": "The Trump face is a rough cutout with jagged, hard edges around the hair and head. It looks pasted onto the golf-course background and is oversized.",
+   "fix": "Use a cleaner cutout with soft edges, or a natural photo crop. Scale the face down slightly so it blends with the background."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

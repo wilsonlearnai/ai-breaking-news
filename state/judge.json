@@ -831,5 +831,19 @@
   "audience_fit": 2,
   "reason": "Company policy principles paper; no concrete new event, niche audience.",
   "outlets": 1
+ },
+ "global-oversight-rejects-totally-trump": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Trump rejects global AI oversight at G20; other leaders urge cooperation and safety rules.",
+  "outlets": 3
+ },
+ "billion-equipment-financing-provided-semafor": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "Report: Nvidia provided Oracle's $15.7 billion equipment financing, a major AI infrastructure deal.",
+  "outlets": 2
  }
 }

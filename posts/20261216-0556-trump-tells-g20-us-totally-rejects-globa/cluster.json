@@ -1,0 +1,53 @@
+{
+ "key": "global-oversight-rejects-totally-trump",
+ "score": 20,
+ "outlets": 3,
+ "tech": 3,
+ "my": false,
+ "age_h": 5.3,
+ "headline": "Trump tells G20 US 'totally rejects' global AI oversight",
+ "first_seen": "2026-12-15T16:35:41+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Trump tells G20 US 'totally rejects' global AI oversight",
+   "url": "https://www.channelnewsasia.com/world/trump-g20-summit-ai-safety-rules-6718726",
+   "date": "2026-12-15T21:51:16+00:00",
+   "summary": "Other world leaders, including the UK, Brazil and France, called for international cooperation and stronger safety rules to reduce the risks of AI.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--cMF7tade--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/16/afp_20261215_e2lt2xp_v1_midres_776603215.jpg?itok=Kjj2MwdI",
+   "readable": true,
+   "rel": 0.9
+  },
+  {
+   "outlet": "Straits Times Tech",
+   "title": "Trump tells G20 US ‘totally rejects’ global AI oversight",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTThDb0JYUEQ2VEhBa1M5Z1h1NjZib1NmMlZHMzBUYVFKYmpfbHlISVBJOXFHRndLTHVKd1V4dUdVSnZuN1BwUE1rVldYMFFRMktHQ2I2Q0xKQ3VmYWZhc056UDRtOXlRMDh4NTdaSnlXZUJjaU5CVkRSVXdVZzJ2VGt5QmlCX0hpbG04SGpqS0tfQ0pkVi1JWUo4QTNNR093M2JGbVc1U29rY1FrQ21ndUcxMDdNQlpObnVF?oc=5",
+   "date": "2026-12-15T16:47:00+00:00",
+   "summary": "Trump tells G20 US ‘totally rejects’ global AI oversight The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.75
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Trump tells world leaders US rejects over-regulation of AI",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5",
+   "date": "2026-12-15T16:35:41+00:00",
+   "summary": "Trump tells world leaders US rejects over-regulation of AI Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.64
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Trump rejects global AI oversight at G20; other leaders urge cooperation and safety rules.",
+  "outlets": 3
+ }
+}
