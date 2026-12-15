@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-15T19:31+08:00",
+ "generated_myt": "2026-12-15T20:26+08:00",
  "workflow_state": "active",
- "runs_1h": 12,
- "last_run_myt": "2026-12-15T19:30+08:00",
- "runs_24h": 289,
+ "runs_1h": 11,
+ "last_run_myt": "2026-12-15T20:25+08:00",
+ "runs_24h": 288,
  "failed_runs_24h": 0,
  "avg_gap_min": 5.0,
- "max_gap_min": 5.4,
+ "max_gap_min": 10.1,
  "stories_24h": {
-  "held": 6,
+  "held": 5,
   "ready": 12
  },
  "stories": [
-  {
-   "at": "2026-12-14T19:35+08:00",
-   "status": "held",
-   "headline": "EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows",
-   "why": "Reviewer: slide 1 bad_photo: The picture is a generic office building pasted onto an aerial photo of a campus (Oak Ridge background). The cut-out building has hard, unnatural edges and looks like a ghosted composite. Nothing in it identifies NASA or a hack, so it doesn't fit the story."
-  },
   {
    "at": "2026-12-14T22:55+08:00",
    "status": "held",
@@ -121,15 +115,6 @@
    "why": ""
   }
  ],
- "failing_feeds": {
-  "The Star": "HTTP Error 503: Service Unavailable",
-  "Reuters": "HTTP Error 503: Service Unavailable",
-  "Straits Times Tech": "HTTP Error 503: Service Unavailable",
-  "NST": "HTTP Error 503: Service Unavailable",
-  "BusinessToday": "HTTP Error 503: Service Unavailable",
-  "The Star Tech": "HTTP Error 503: Service Unavailable",
-  "Outage news": "HTTP Error 503: Service Unavailable",
-  "The Edge Malaysia": "HTTP Error 503: Service Unavailable"
- },
+ "failing_feeds": {},
  "open_problems": {}
 }
