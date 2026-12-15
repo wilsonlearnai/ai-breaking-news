@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-15T08:42:27+08:00",
+ "generated_myt": "2026-12-15T08:42:33+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49431203519",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "ok",
-   "last_myt": "2026-12-15T07:58:32+08:00",
+   "last_myt": "2026-12-15T08:42:33+08:00",
    "secs": null,
    "action": "Telegram sent; IG auto-post off",
-   "story_id": "20261215-0755-kodiak-ai-makes-the-leap-to-commercial-d"
+   "story_id": "20261215-0840-florida-joins-states-investigating-meta"
   }
  },
  "history": [
-  {
-   "at": "2026-12-15T05:21:44+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single fact is Apple delaying Siri Recap and Live Rewind on Apple Watch. · One standalone fact: Apple delays two AI list",
-   "secs": 10.4,
-   "story_id": "20261215-0521-apple-indefinitely-delays-launch-of-some"
-  },
   {
    "at": "2026-12-15T05:21:44+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 3.0,
+   "story_id": "20261215-0840-florida-joins-states-investigating-meta"
+  },
+  {
+   "at": "2026-12-15T08:42:33+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; IG auto-post off",
+   "secs": null,
    "story_id": "20261215-0840-florida-joins-states-investigating-meta"
   }
  ]
