@@ -845,5 +845,12 @@
   "audience_fit": 4,
   "reason": "Report: Nvidia provided Oracle's $15.7 billion equipment financing, a major AI infrastructure deal.",
   "outlets": 2
+ },
+ "close-lowest-nvidia-shares-since": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 4,
+  "reason": "Nvidia stock drops 3.1% to lowest close since May 2025, erasing gains.",
+  "outlets": 1
  }
 }
