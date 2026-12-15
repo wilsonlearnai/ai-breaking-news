@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-15T09:26:41+08:00",
+ "generated_myt": "2026-12-15T09:26:48+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49438061782",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "ok",
-   "last_myt": "2026-12-15T08:42:33+08:00",
+   "last_myt": "2026-12-15T09:26:48+08:00",
    "secs": null,
    "action": "Telegram sent; IG auto-post off",
-   "story_id": "20261215-0840-florida-joins-states-investigating-meta"
+   "story_id": "20261215-0925-wall-street-falls-with-chip-stocks-ai-co"
   }
  },
  "history": [
-  {
-   "at": "2026-12-15T05:22:57+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261215-0521-apple-indefinitely-delays-launch-of-some"
-  },
   {
    "at": "2026-12-15T05:26:10+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good (1 small notes)",
    "secs": 4.3,
+   "story_id": "20261215-0925-wall-street-falls-with-chip-stocks-ai-co"
+  },
+  {
+   "at": "2026-12-15T09:26:48+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; IG auto-post off",
+   "secs": null,
    "story_id": "20261215-0925-wall-street-falls-with-chip-stocks-ai-co"
   }
  ]
