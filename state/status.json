@@ -1,35 +1,17 @@
 {
- "generated_myt": "2026-12-15T13:01+08:00",
+ "generated_myt": "2026-12-15T14:01+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-15T13:00+08:00",
+ "last_run_myt": "2026-12-15T14:00+08:00",
  "runs_24h": 290,
  "failed_runs_24h": 0,
  "avg_gap_min": 5.0,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 10,
-  "ready": 15
+  "ready": 14,
+  "held": 8
  },
  "stories": [
-  {
-   "at": "2026-12-14T13:20+08:00",
-   "status": "held",
-   "headline": "Meta outage: WhatsApp, Facebook and Instagram issues",
-   "why": "no real photo found for the poster"
-  },
-  {
-   "at": "2026-12-14T13:25+08:00",
-   "status": "held",
-   "headline": "IndiGo cancels flights amid Microsoft services outage",
-   "why": "no real photo found for the poster"
-  },
-  {
-   "at": "2026-12-14T13:35+08:00",
-   "status": "ready",
-   "headline": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
-   "why": ""
-  },
   {
    "at": "2026-12-14T17:15+08:00",
    "status": "ready",
