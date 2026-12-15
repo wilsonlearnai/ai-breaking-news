@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-16T02:10+08:00",
+ "generated_myt": "2026-12-16T02:15+08:00",
  "top": [
   {
    "key": "approval-assisted-driving-gets-tesla",
    "headline": "Tesla gets EU approval for assisted driving",
-   "score": 52,
+   "score": 60,
    "bar": 12,
-   "outlets": 8
+   "outlets": 10
   },
   {
-   "key": "another-anthropic-australian-centre-lease",
+   "key": "another-anthropic-australian-centre-signs",
    "headline": "Anthropic signs 15-year lease for another Australian data centre",
    "score": 35,
    "bar": 12,
@@ -23,16 +23,16 @@
    "outlets": 4
   },
   {
-   "key": "assistant-emails-errands-gemini-launches",
-   "headline": "Google launches Gemini AI assistant to handle emails and errands",
+   "key": "concerns-fall-indexes-persist-street",
+   "headline": "Wall Street indexes fall 1% as AI concerns persist",
    "score": 27,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "concerns-indexes-persist-street-wall",
-   "headline": "Wall Street indexes fall 1% as AI concerns persist",
-   "score": 27,
+   "key": "bloomberg-concerns-features-privacy-smartwatch",
+   "headline": "Apple delays some AI smartwatch features over privacy concerns, Bloomberg News reports",
+   "score": 26,
    "bar": 12,
    "outlets": 4
   }
