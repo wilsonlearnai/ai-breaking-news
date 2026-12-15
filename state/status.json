@@ -1,29 +1,17 @@
 {
- "generated_myt": "2026-12-15T17:35+08:00",
+ "generated_myt": "2026-12-15T18:31+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-15T17:35+08:00",
+ "last_run_myt": "2026-12-15T18:30+08:00",
  "runs_24h": 289,
  "failed_runs_24h": 0,
  "avg_gap_min": 5.0,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 8,
-  "ready": 13
+  "ready": 13,
+  "held": 6
  },
  "stories": [
-  {
-   "at": "2026-12-14T17:35+08:00",
-   "status": "held",
-   "headline": "Britain ‘almost certain’ Russia behind energy cyberattack, PM Burnham says",
-   "why": "no real photo found for the poster"
-  },
-  {
-   "at": "2026-12-14T18:15+08:00",
-   "status": "held",
-   "headline": "Wall Street bullish on Anthropic as analysts initiate coverage after IPO",
-   "why": "no real photo found for the poster"
-  },
   {
    "at": "2026-12-14T18:50+08:00",
    "status": "ready",
