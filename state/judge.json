@@ -712,5 +712,19 @@
   "audience_fit": 4,
   "reason": "EU member states vote to approve Tesla assisted driving; duplicate of story 0.",
   "outlets": 2
+ },
+ "huang-jensen-nvidia-returned-shares": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 5,
+  "reason": "Nvidia stock falls 3.1% to lowest close since May 2025, erasing CEO-return gains.",
+  "outlets": 1
+ },
+ "content-criminalise-designing-lawmakers-produces": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "EU lawmakers criminalise designing or possessing AI systems that generate child abuse material.",
+  "outlets": 2
  }
 }

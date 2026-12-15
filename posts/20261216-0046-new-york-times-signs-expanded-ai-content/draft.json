@@ -1,0 +1,58 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is NYT expanding its AI content licensing deal with Google.",
+ "slide_plan_reason": "The sources only support one fact: the expanded licensing agreement between New York Times and Google.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "New York Times\n扩大授权\nGoogle用内容",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters / The Star",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "The New York Times Building Manhattan",
+   "bg_query": "Google headquarters Mountain View",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月15日 —— New York Times 宣布，将在扩大的授权协议下，允许 Google 在其 AI 产品和服务中使用 New York Times 的内容。",
+  "New York Times 周二表示，这是 AI 开发商与寻求新闻内容使用补偿的出版商之间一系列协议中的最新一项。",
+  "来源：CNA / Reuters / The Star"
+ ],
+ "hashtags": [
+  "#AI快讯"
+ ],
+ "facts": [
+  {
+   "claim": "New York Times said it would allow Google to use its content in AI products and services under an expanded licensing agreement",
+   "verbatim": "The New York Times said on Tuesday it would allow Google to use its content in the tech company's AI products and services under an expanded licensing agreement",
+   "url": "https://www.channelnewsasia.com/business/new-york-times-signs-expanded-ai-content-deal-google-6718016"
+  },
+  {
+   "claim": "Latest in a series of deals between AI developers and publishers seeking compensation",
+   "verbatim": "the latest in a series of deals between AI developers and publishers seeking compensation for the use of their journalism",
+   "url": "https://www.channelnewsasia.com/business/new-york-times-signs-expanded-ai-content-deal-google-6718016"
+  },
+  {
+   "claim": "Date Dec 15",
+   "verbatim": "Dec 15 : The New York Times said on Tuesday",
+   "url": "https://www.channelnewsasia.com/business/new-york-times-signs-expanded-ai-content-deal-google-6718016"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "key": "content-expanded-google-signs-times",
+ "score": 23.5,
+ "outlets": 4,
+ "tech": 5,
+ "my": false,
+ "age_h": 2.5,
+ "headline": "New York Times signs expanded AI content deal with Google",
+ "first_seen": "2026-12-15T14:13:35+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "New York Times signs expanded AI content deal with Google",
+   "url": "https://www.channelnewsasia.com/business/new-york-times-signs-expanded-ai-content-deal-google-6718016",
+   "date": "2026-12-15T14:13:35+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--8YVGYldi--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-15T163034Z_3_LYNXNPEMBE1FR_RTROPTP_3_SPIRIT-GOOGLE.JPG?itok=ImRQZBbS",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "New York Times signs expanded AI content deal with Google",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV0NWcGV4Sl8xLXhXb2Q1WVhHTU9HMHZLZ0FTWDRMWVpVcld6MEFSdjZ2dnZFbTdGdnZsWTJ0NlZxX3Z0amUxc25kLXU5XzBEMmdTcjNOZ1AxN21TMWdsNzBXWm5tNUxtMlZDVFlMVjJGZURPQUJCd3BpQXB0VjVtR2pmV2lVQ3EwMm5KbUNFSVB5RzlRbFphQ2daeUQwamRVY0kwRFVwVDFrVkxTaksw?oc=5",
+   "date": "2026-12-15T14:13:45+00:00",
+   "summary": "New York Times signs expanded AI content deal with Google Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "New York Times signs expanded AI content deal with Google",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMzg5T05jc2hQR2hHMENhRlVmWFc2VlNPRDNOczRndnVrUFBQd0QtZmd1MUVORElaYlJmRjh5Zm1XMXNnRDIyQ3ZyTFJMTldTV2RJbUVDdTg2TkstOVBTdU9ZOXdNZWYwVWsyYzNsZUxiMV84Y2d1bGY4XzhrbzNFSjZEb1dkZ1FnZ3A4U25BRHgxNm9Dc2xTYlhOM0dRX05pLWxNeG4xU3BrdXRSQTQw?oc=5",
+   "date": "2026-12-15T14:18:00+00:00",
+   "summary": "New York Times signs expanded AI content deal with Google The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star",
+   "title": "New York Times signs expanded AI content deal with Google",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMzg5T05jc2hQR2hHMENhRlVmWFc2VlNPRDNOczRndnVrUFBQd0QtZmd1MUVORElaYlJmRjh5Zm1XMXNnRDIyQ3ZyTFJMTldTV2RJbUVDdTg2TkstOVBTdU9ZOXdNZWYwVWsyYzNsZUxiMV84Y2d1bGY4XzhrbzNFSjZEb1dkZ1FnZ3A4U25BRHgxNm9Dc2xTYlhOM0dRX05pLWxNeG4xU3BrdXRSQTQw?oc=5",
+   "date": "2026-12-15T14:18:00+00:00",
+   "summary": "New York Times signs expanded AI content deal with Google The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "New York Times expands AI content licensing deal with Google.",
+  "outlets": 4
+ }
+}

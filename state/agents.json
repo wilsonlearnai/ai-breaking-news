@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-16T00:06:25+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49584503030",
+ "generated_myt": "2026-12-16T00:48:11+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49593368993",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-16T00:06:25+08:00",
-   "secs": 20.5,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-16T00:46:41+08:00",
+   "secs": 37.3,
+   "action": "Picked: New York Times signs expanded AI content deal with Google (4 outlet(s), AI: deal 4/5)",
+   "story_id": "20261216-0046-new-york-times-signs-expanded-ai-content"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-16T00:01:48+08:00",
-   "secs": 13.0,
-   "action": "Wrote 1 poster + caption (numbers · EU 成员国投票批准 Tesla 辅助驾驶系统是最清楚、可独立成立的单一事实。 · 一张海报只讲 EU 国家投票批准 Tesla Assisted Driving 这一件事。)",
-   "story_id": "20261216-0001-tesla-gets-eu-approval-for-assisted-driv"
+   "last_myt": "2026-12-16T00:47:54+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261216-0046-new-york-times-signs-expanded-ai-content"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-16T00:01:48+08:00",
+   "last_myt": "2026-12-16T00:46:53+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261216-0001-tesla-gets-eu-approval-for-assisted-driv"
+   "story_id": "20261216-0046-new-york-times-signs-expanded-ai-content"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-16T00:02:42+08:00",
-   "secs": 37.1,
+   "last_myt": "2026-12-16T00:47:44+08:00",
+   "secs": 37.8,
    "action": "Rendered 1 slides",
-   "story_id": "20261216-0001-tesla-gets-eu-approval-for-assisted-driv"
+   "story_id": "20261216-0046-new-york-times-signs-expanded-ai-content"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-16T00:02:45+08:00",
-   "secs": 3.2,
-   "action": "Looks good",
-   "story_id": "20261216-0001-tesla-gets-eu-approval-for-assisted-driv"
+   "last_myt": "2026-12-16T00:48:11+08:00",
+   "secs": 4.6,
+   "action": "Fixed after 1 rewrite",
+   "story_id": "20261216-0046-new-york-times-signs-expanded-ai-content"
   },
   "publisher": {
    "status": "ok",
@@ -46,62 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-15T06:11:20+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single striking fact is OpenAI's Skydive being more than 10 times faster than its existing compu · One poster: OpenAI la",
-   "secs": 9.5,
-   "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
-  },
-  {
-   "at": "2026-12-15T06:11:20+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'You can work with your computer in a totally new w' (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
-  },
-  {
-   "at": "2026-12-15T06:11:51+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 20.8,
-   "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
-  },
-  {
-   "at": "2026-12-15T06:11:54+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'You can work with your computer in a totally n",
-   "secs": 3.4,
-   "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
-  },
-  {
-   "at": "2026-12-15T06:12:02+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
-  },
-  {
-   "at": "2026-12-15T06:12:02+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
-  },
-  {
-   "at": "2026-12-15T06:12:07+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 5.0,
-   "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
-  },
   {
    "at": "2026-12-15T06:12:07+08:00",
    "agent": "reviewer",
@@ -525,6 +469,62 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 20.5,
    "story_id": null
+  },
+  {
+   "at": "2026-12-16T00:46:41+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: New York Times signs expanded AI content deal with Google (4 outlet(s), AI: deal 4/5)",
+   "secs": 37.3,
+   "story_id": "20261216-0046-new-york-times-signs-expanded-ai-content"
+  },
+  {
+   "at": "2026-12-16T00:46:53+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is NYT expanding its AI content licensing deal with Google. · The sources only support one fact: ",
+   "secs": 6.8,
+   "story_id": "20261216-0046-new-york-times-signs-expanded-ai-content"
+  },
+  {
+   "at": "2026-12-16T00:46:53+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261216-0046-new-york-times-signs-expanded-ai-content"
+  },
+  {
+   "at": "2026-12-16T00:47:44+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 37.8,
+   "story_id": "20261216-0046-new-york-times-signs-expanded-ai-content"
+  },
+  {
+   "at": "2026-12-16T00:47:49+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The front image is a cut-out of billboards showing swimsuit models and unrelated ads. It floats awkwa",
+   "secs": 4.6,
+   "story_id": "20261216-0046-new-york-times-signs-expanded-ai-content"
+  },
+  {
+   "at": "2026-12-16T00:47:54+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261216-0046-new-york-times-signs-expanded-ai-content"
+  },
+  {
+   "at": "2026-12-16T00:48:11+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Fixed after 1 rewrite",
+   "secs": 4.6,
+   "story_id": "20261216-0046-new-york-times-signs-expanded-ai-content"
   }
  ]
 }
