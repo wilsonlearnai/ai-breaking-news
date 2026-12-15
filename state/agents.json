@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-16T00:48:11+08:00",
+ "generated_myt": "2026-12-16T00:48:18+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49593368993",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "ok",
-   "last_myt": "2026-12-16T00:02:52+08:00",
+   "last_myt": "2026-12-16T00:48:18+08:00",
    "secs": null,
    "action": "Telegram sent; IG auto-post off",
-   "story_id": "20261216-0001-tesla-gets-eu-approval-for-assisted-driv"
+   "story_id": "20261216-0046-new-york-times-signs-expanded-ai-content"
   }
  },
  "history": [
-  {
-   "at": "2026-12-15T06:12:07+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.0,
-   "story_id": "20261215-0610-openai-s-skydive-will-let-users-control"
-  },
   {
    "at": "2026-12-15T06:12:12+08:00",
    "agent": "publisher",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Fixed after 1 rewrite",
    "secs": 4.6,
+   "story_id": "20261216-0046-new-york-times-signs-expanded-ai-content"
+  },
+  {
+   "at": "2026-12-16T00:48:18+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; IG auto-post off",
+   "secs": null,
    "story_id": "20261216-0046-new-york-times-signs-expanded-ai-content"
   }
  ]
