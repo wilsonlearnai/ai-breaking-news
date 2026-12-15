@@ -803,5 +803,12 @@
   "audience_fit": 2,
   "reason": "Company blog research on scientists' AI use; feature-style, not a major new event.",
   "outlets": 1
+ },
+ "chatgpt-load-plugin-private-skills": {
+  "breaking": false,
+  "type": "security",
+  "audience_fit": 1,
+  "reason": "Minor status-page issue affecting some private plugin skills; fix already rolling out.",
+  "outlets": 1
  }
 }
