@@ -219,6 +219,7 @@ def finish():
     c = ctx()
     if not c.get("found"): return emit(status="none", reason=c.get("reason", ""))
     st, why = c.get("status", "error"), c.get("why", "")
+    if st in ("ready", "posted") and why: why = "fixed by rewrite (first pass: " + why[:200] + ")"  # the ready post is the corrected one; keep the first-pass note clearly labelled
     log = json.loads((STATE / "log.json").read_text()) if (STATE / "log.json").exists() else []
     log.append({"id": c["pid"], "at": c["at"], "status": st, "headline": c["headline"], "why": why[:300]})
     (STATE / "log.json").write_text(json.dumps(log[-500:], ensure_ascii=False, indent=1), "utf-8")
