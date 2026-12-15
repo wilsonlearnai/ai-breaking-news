@@ -1,9 +1,9 @@
 {
- "generated_myt": "2026-12-15T08:01+08:00",
+ "generated_myt": "2026-12-15T08:06+08:00",
  "top": [
   {
-   "key": "challenge-foreign-homegrown-launch-service",
-   "headline": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
+   "key": "foreign-homegrown-rivals-service-taking",
+   "headline": "South Korea to launch free homegrown AI service taking on foreign rivals",
    "score": 39,
    "bar": 12,
    "outlets": 6
@@ -23,16 +23,16 @@
    "outlets": 5
   },
   {
-   "key": "assistant-emails-errands-handle-launches",
+   "key": "assistant-errands-google-handle-launches",
    "headline": "Google launches Gemini AI assistant to handle emails and errands",
    "score": 27,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "concerns-indexes-persist-street-wall",
+   "key": "concerns-fall-indexes-persist-street",
    "headline": "Wall Street indexes fall 1% as AI concerns persist",
-   "score": 25.2,
+   "score": 25.1,
    "bar": 12,
    "outlets": 3
   }
