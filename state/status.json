@@ -1,29 +1,17 @@
 {
- "generated_myt": "2026-12-15T23:15+08:00",
+ "generated_myt": "2026-12-16T00:11+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-15T23:15+08:00",
+ "last_run_myt": "2026-12-16T00:10+08:00",
  "runs_24h": 288,
  "failed_runs_24h": 0,
  "avg_gap_min": 5.0,
  "max_gap_min": 10.1,
  "stories_24h": {
-  "held": 4,
-  "ready": 11
+  "ready": 11,
+  "held": 3
  },
  "stories": [
-  {
-   "at": "2026-12-14T23:45+08:00",
-   "status": "held",
-   "headline": "Nvidia invests 2.19 bln rupees in India's L&T unit LTN Compute",
-   "why": "no real photo found for the poster"
-  },
-  {
-   "at": "2026-12-14T23:51+08:00",
-   "status": "ready",
-   "headline": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
-   "why": "HOLD: - caption has an untranslated English phrase: 'Multilateral Alignment of Technology Controls on H' (translate it into Chinese)"
-  },
   {
    "at": "2026-12-15T01:36+08:00",
    "status": "ready",
@@ -100,6 +88,12 @@
    "at": "2026-12-15T09:25+08:00",
    "status": "ready",
    "headline": "Wall Street falls with chip stocks; AI concerns linger",
+   "why": ""
+  },
+  {
+   "at": "2026-12-16T00:01+08:00",
+   "status": "ready",
+   "headline": "Tesla gets EU approval for assisted driving",
    "why": ""
   }
  ],
