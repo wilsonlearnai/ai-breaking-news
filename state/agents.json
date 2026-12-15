@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-16T02:27:28+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49614617129",
+ "generated_myt": "2026-12-16T02:31:17+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49615699880",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-16T02:26:06+08:00",
-   "secs": 24.0,
-   "action": "Picked: Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukra (1 outlet(s), AI: security 4/5)",
-   "story_id": "20261216-0225-disrupting-the-use-of-claude-in-a-decept"
+   "status": "skipped",
+   "last_myt": "2026-12-16T02:31:17+08:00",
+   "secs": 16.7,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-15T07:56:07+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Kodiak AI makes the leap to commercial driverless trucking on public highways (3 outlet(s), AI: launch 4/5)",
-   "secs": 23.4,
-   "story_id": "20261215-0755-kodiak-ai-makes-the-leap-to-commercial-d"
-  },
   {
    "at": "2026-12-15T07:56:26+08:00",
    "agent": "writer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; IG auto-post off",
    "secs": null,
    "story_id": "20261216-0225-disrupting-the-use-of-claude-in-a-decept"
+  },
+  {
+   "at": "2026-12-16T02:31:17+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 16.7,
+   "story_id": null
   }
  ]
 }
