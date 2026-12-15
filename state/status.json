@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-16T01:06+08:00",
+ "generated_myt": "2026-12-16T02:02+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-16T01:05+08:00",
+ "last_run_myt": "2026-12-16T02:00+08:00",
  "runs_24h": 288,
  "failed_runs_24h": 0,
  "avg_gap_min": 5.0,
  "max_gap_min": 10.1,
  "stories_24h": {
   "ready": 12,
-  "held": 3
+  "held": 4
  },
  "stories": [
-  {
-   "at": "2026-12-15T01:36+08:00",
-   "status": "ready",
-   "headline": "Google Takes on Meta’s Muse With Gemini Agent",
-   "why": ""
-  },
   {
    "at": "2026-12-15T02:25+08:00",
    "status": "ready",
@@ -100,6 +94,18 @@
    "at": "2026-12-16T00:46+08:00",
    "status": "ready",
    "headline": "New York Times signs expanded AI content deal with Google",
+   "why": ""
+  },
+  {
+   "at": "2026-12-16T01:31+08:00",
+   "status": "held",
+   "headline": "Oracle shares jump as cloud growth, funding plans calm AI payoff concerns",
+   "why": "no real photo found for the poster"
+  },
+  {
+   "at": "2026-12-16T01:40+08:00",
+   "status": "ready",
+   "headline": "UK's Sainsbury's says customer data exposed in cyberattack",
    "why": ""
   }
  ],
