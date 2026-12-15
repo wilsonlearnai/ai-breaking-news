@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-15T18:31+08:00",
+ "generated_myt": "2026-12-15T19:31+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-15T18:30+08:00",
+ "last_run_myt": "2026-12-15T19:30+08:00",
  "runs_24h": 289,
  "failed_runs_24h": 0,
  "avg_gap_min": 5.0,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "ready": 13,
-  "held": 6
+  "held": 6,
+  "ready": 12
  },
  "stories": [
-  {
-   "at": "2026-12-14T18:50+08:00",
-   "status": "ready",
-   "headline": "Can’t send photos on WhatsApp? Meta’s apps are acting up",
-   "why": ""
-  },
   {
    "at": "2026-12-14T19:35+08:00",
    "status": "held",
@@ -127,6 +121,15 @@
    "why": ""
   }
  ],
- "failing_feeds": {},
+ "failing_feeds": {
+  "The Star": "HTTP Error 503: Service Unavailable",
+  "Reuters": "HTTP Error 503: Service Unavailable",
+  "Straits Times Tech": "HTTP Error 503: Service Unavailable",
+  "NST": "HTTP Error 503: Service Unavailable",
+  "BusinessToday": "HTTP Error 503: Service Unavailable",
+  "The Star Tech": "HTTP Error 503: Service Unavailable",
+  "Outage news": "HTTP Error 503: Service Unavailable",
+  "The Edge Malaysia": "HTTP Error 503: Service Unavailable"
+ },
  "open_problems": {}
 }
