@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-15T07:55+08:00",
+ "generated_myt": "2026-12-15T08:01+08:00",
  "top": [
   {
    "key": "challenge-foreign-homegrown-launch-service",
@@ -23,18 +23,18 @@
    "outlets": 5
   },
   {
-   "key": "disruptions-resolved-service-thousands-whatsapp",
-   "headline": "WhatsApp and other Meta service disruptions resolved after outage affects thousands of S’pore users",
-   "score": 27,
-   "bar": 12,
-   "outlets": 3
-  },
-  {
-   "key": "assistant-errands-gemini-handle-launches",
+   "key": "assistant-emails-errands-handle-launches",
    "headline": "Google launches Gemini AI assistant to handle emails and errands",
    "score": 27,
    "bar": 12,
    "outlets": 4
+  },
+  {
+   "key": "concerns-indexes-persist-street-wall",
+   "headline": "Wall Street indexes fall 1% as AI concerns persist",
+   "score": 25.2,
+   "bar": 12,
+   "outlets": 3
   }
  ]
 }

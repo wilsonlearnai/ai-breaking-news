@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-15T07:58:32+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49424087717",
+ "generated_myt": "2026-12-15T08:02:24+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49424948056",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-15T07:56:07+08:00",
-   "secs": 23.4,
-   "action": "Picked: Kodiak AI makes the leap to commercial driverless trucking on public highways (3 outlet(s), AI: launch 4/5)",
-   "story_id": "20261215-0755-kodiak-ai-makes-the-leap-to-commercial-d"
+   "status": "skipped",
+   "last_myt": "2026-12-15T08:02:24+08:00",
+   "secs": 75.8,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-15T04:17:07+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261215-0416-uk-s-competition-watchdog-orders-meta-to"
-  },
   {
    "at": "2026-12-15T04:18:05+08:00",
    "agent": "designer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; IG auto-post off",
    "secs": null,
    "story_id": "20261215-0755-kodiak-ai-makes-the-leap-to-commercial-d"
+  },
+  {
+   "at": "2026-12-15T08:02:24+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 75.8,
+   "story_id": null
   }
  ]
 }
