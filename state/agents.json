@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-16T00:51:14+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49594465522",
+ "generated_myt": "2026-12-16T01:36:39+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49603204797",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-16T00:51:14+08:00",
-   "secs": 20.6,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-16T01:31:30+08:00",
+   "secs": 28.7,
+   "action": "Picked: Oracle shares jump as cloud growth, funding plans calm AI payoff concerns (4 outlet(s), AI: market 4/5)",
+   "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-16T00:47:54+08:00",
+   "last_myt": "2026-12-16T01:35:19+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261216-0046-new-york-times-signs-expanded-ai-content"
+   "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-16T00:46:53+08:00",
+   "last_myt": "2026-12-16T01:35:19+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261216-0046-new-york-times-signs-expanded-ai-content"
+   "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-16T00:47:44+08:00",
-   "secs": 37.8,
-   "action": "Rendered 1 slides",
-   "story_id": "20261216-0046-new-york-times-signs-expanded-ai-content"
+   "status": "held",
+   "last_myt": "2026-12-16T01:36:39+08:00",
+   "secs": 80.5,
+   "action": "no real photo found for the poster",
+   "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-16T00:48:11+08:00",
-   "secs": 4.6,
-   "action": "Fixed after 1 rewrite",
-   "story_id": "20261216-0046-new-york-times-signs-expanded-ai-content"
+   "status": "error",
+   "last_myt": "2026-12-16T01:36:39+08:00",
+   "secs": 0.0,
+   "action": "Review failed: no slides to review",
+   "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
   },
   "publisher": {
    "status": "ok",
@@ -46,78 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-15T06:16:16+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Kodiak AI launches driverless trucking service for IKEA in Texas (2 outlet(s), AI: launch 4/5)",
-   "secs": 26.1,
-   "story_id": "20261215-0615-kodiak-ai-launches-driverless-trucking-s"
-  },
-  {
-   "at": "2026-12-15T06:16:36+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · Kodiak removing safety drivers on public highways for Ikea is the single concrete action. · One poster: Kodiak pulled human ",
-   "secs": 14.6,
-   "story_id": "20261215-0615-kodiak-ai-launches-driverless-trucking-s"
-  },
-  {
-   "at": "2026-12-15T06:16:36+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261215-0615-kodiak-ai-launches-driverless-trucking-s"
-  },
-  {
-   "at": "2026-12-15T06:17:26+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 36.8,
-   "story_id": "20261215-0615-kodiak-ai-launches-driverless-trucking-s"
-  },
-  {
-   "at": "2026-12-15T06:17:30+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The IKEA sign in the background is cropped and partly hidden behind the truck. Only 'IK' is visible,",
-   "secs": 4.3,
-   "story_id": "20261215-0615-kodiak-ai-launches-driverless-trucking-s"
-  },
-  {
-   "at": "2026-12-15T06:17:39+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261215-0615-kodiak-ai-launches-driverless-trucking-s"
-  },
-  {
-   "at": "2026-12-15T06:17:42+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 3.1,
-   "story_id": "20261215-0615-kodiak-ai-launches-driverless-trucking-s"
-  },
-  {
-   "at": "2026-12-15T06:17:42+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.1,
-   "story_id": "20261215-0615-kodiak-ai-launches-driverless-trucking-s"
-  },
-  {
-   "at": "2026-12-15T06:17:46+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261215-0615-kodiak-ai-launches-driverless-trucking-s"
-  },
   {
    "at": "2026-12-15T06:21:18+08:00",
    "agent": "scout",
@@ -525,6 +453,78 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 20.6,
    "story_id": null
+  },
+  {
+   "at": "2026-12-16T01:31:30+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Oracle shares jump as cloud growth, funding plans calm AI payoff concerns (4 outlet(s), AI: market 4/5)",
+   "secs": 28.7,
+   "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
+  },
+  {
+   "at": "2026-12-16T01:31:51+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single striking number is Oracle shares gaining about 11 per cent. · One poster states the 11% share jump after cloud gr",
+   "secs": 15.4,
+   "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
+  },
+  {
+   "at": "2026-12-16T01:31:51+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: \"Oracle's results show that there's still ample dem\" (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
+  },
+  {
+   "at": "2026-12-16T01:35:03+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 165.6,
+   "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
+  },
+  {
+   "at": "2026-12-16T01:35:10+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: \"Oracle's results show that there's still ample",
+   "secs": 6.5,
+   "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
+  },
+  {
+   "at": "2026-12-16T01:35:19+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
+  },
+  {
+   "at": "2026-12-16T01:35:19+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
+  },
+  {
+   "at": "2026-12-16T01:36:39+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 80.5,
+   "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
+  },
+  {
+   "at": "2026-12-16T01:36:39+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.0,
+   "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
   }
  ]
 }

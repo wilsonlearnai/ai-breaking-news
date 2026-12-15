@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "16 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Oracle 股价\n大涨约 11%",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261216-0131-oracle-shares-jump-as-cloud-growth-fundi/web_b7b794f1.jpg",
+   "credit": "图片：CNN",
+   "_src": "https://www.cnn.com/2020/12/11/tech/oracle-headquarters-austin-texas-california/index.html",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261216-0131-oracle-shares-jump-as-cloud-growth-fundi/web_f11119c6.jpg",
+   "bg_credit": "背景：Bloomberg.com",
+   "_bg_src": "https://www.bloomberg.com/news/articles/2026-03-27/microsoft-rents-data-center-project-developed-for-oracle-openai",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261216-0131-oracle-shares-jump-as-cloud-growth-fundi/cut_main.png"
+  }
+ ]
+}

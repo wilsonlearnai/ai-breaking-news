@@ -1,0 +1,78 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single striking number is Oracle shares gaining about 11 per cent.",
+ "slide_plan_reason": "One poster states the 11% share jump after cloud growth and funding news.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Oracle 股价\n大涨约 11%",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Oracle headquarters Austin",
+   "bg_query": "Oracle Abilene data center",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月15日 —— Oracle 股价上涨约 11%，因云端业务增长强劲，加上融资路径更清晰，缓解了市场对 AI 投资回报的担忧。",
+  "Oracle 股价今年截至上一个收盘已下跌约 49%。若早盘涨幅守住，市值将增加约 US$350亿。",
+  "Oracle 在第二季签下 US$420亿新云端合约，自由现金流为负 US$244亿。",
+  "Oracle 表示，位于 Texas Abilene 的 gigawatt 级 AI data center campus 已完工。",
+  "Emarketer 分析师 Jacob Bourne 表示，Oracle 的业绩显示，尽管整体 AI 行业面临挑战，市场对 AI infrastructure 的需求依然充足。",
+  "此前，Oracle 于11月初通过大致各半的股票与债券发行筹资 US$200亿，股价定为每股 US$116。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Oracle"
+ ],
+ "facts": [
+  {
+   "claim": "Oracle shares gained about 11 per cent on cloud growth and funding path",
+   "verbatim": "Shares of Oracle gained about 11 per cent on Tuesday, as strong cloud growth and a clearer funding path helped ease concerns over whether massive AI investments will deliver lasting returns.",
+   "url": "https://www.channelnewsasia.com/business/oracle-shares-jump-cloud-growth-funding-plans-calm-ai-payoff-concerns-6718011"
+  },
+  {
+   "claim": "stock down 49% this year; add about $35B market value",
+   "verbatim": "The stock, which had declined about 49 per cent this year through the last close, is set to add about $35 billion in market value if the early gains hold.",
+   "url": "https://www.channelnewsasia.com/business/oracle-shares-jump-cloud-growth-funding-plans-calm-ai-payoff-concerns-6718011"
+  },
+  {
+   "claim": "$42B new cloud contracts; free cash flow negative $24.4B",
+   "verbatim": "despite signing $42 billion in new cloud contracts in the second quarter. Free cash flow was negative $24.4 billion.",
+   "url": "https://www.channelnewsasia.com/business/oracle-shares-jump-cloud-growth-funding-plans-calm-ai-payoff-concerns-6718011"
+  },
+  {
+   "claim": "Abilene campus completed",
+   "verbatim": "it has completed its gigawatt-scale AI data center campus in Abilene, Texas",
+   "url": "https://www.channelnewsasia.com/business/oracle-shares-jump-cloud-growth-funding-plans-calm-ai-payoff-concerns-6718011"
+  },
+  {
+   "claim": "Bourne said demand for AI infrastructure remains ample",
+   "verbatim": "\"Oracle's results show that there's still ample demand for AI infrastructure despite the challenges facing the broader AI industry,\" said Jacob Bourne, analyst at Emarketer.",
+   "url": "https://www.channelnewsasia.com/business/oracle-shares-jump-cloud-growth-funding-plans-calm-ai-payoff-concerns-6718011"
+  },
+  {
+   "claim": "$20B raise at $116 per share",
+   "verbatim": "The company raised $20 billion in early November through a roughly even split of stock and bond sales, pricing its shares at $116 each.",
+   "url": "https://www.channelnewsasia.com/business/oracle-shares-jump-cloud-growth-funding-plans-calm-ai-payoff-concerns-6718011"
+  }
+ ]
+}

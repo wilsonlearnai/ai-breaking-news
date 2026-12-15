@@ -1,0 +1,63 @@
+{
+ "key": "concerns-funding-growth-payoff-shares",
+ "score": 20.6,
+ "outlets": 4,
+ "tech": 5,
+ "my": false,
+ "age_h": 3.4,
+ "headline": "Oracle shares jump as cloud growth, funding plans calm AI payoff concerns",
+ "first_seen": "2026-12-15T14:05:55+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Oracle shares jump as cloud growth, funding plans calm AI payoff concerns",
+   "url": "https://www.channelnewsasia.com/business/oracle-shares-jump-cloud-growth-funding-plans-calm-ai-payoff-concerns-6718011",
+   "date": "2026-12-15T14:05:55+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--KW1rEP-d--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-15T155934Z_1_LYNXNPEMBE1OK_RTROPTP_3_ORACLE-RESULTS.JPG?itok=cjoc2f52",
+   "readable": true,
+   "rel": 0.68
+  },
+  {
+   "outlet": "The Star",
+   "title": "Oracle jumps as cloud growth, funding ease AI worries",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTHRkbjNjNFRidzFCOUV1a0N3dEt4YnZBZGpsQjRqdzdsTjQzdzY0cVQ1SV9EZVdBQXBhNFZra2xPZlEtaVptSk9qamxFamZvNDF3enVXVFNMS2ROT21JNzhvVTZobDhmSVJQbGtXSV9ZZGZEQ2h6VzVBNjhWUXhMV0kwcFN5VFozVlNGRVVLNl8xTkdwLTA5ZVlkVG9INm5BWENGZWY2dUI4SllXMkk1RWpJaExZYkZpaWlreXgtMmc?oc=5",
+   "date": "2026-12-15T14:16:00+00:00",
+   "summary": "Oracle jumps as cloud growth, funding ease AI worries The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.68
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "Oracle jumps as cloud growth, funding ease AI worries",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTHRkbjNjNFRidzFCOUV1a0N3dEt4YnZBZGpsQjRqdzdsTjQzdzY0cVQ1SV9EZVdBQXBhNFZra2xPZlEtaVptSk9qamxFamZvNDF3enVXVFNMS2ROT21JNzhvVTZobDhmSVJQbGtXSV9ZZGZEQ2h6VzVBNjhWUXhMV0kwcFN5VFozVlNGRVVLNl8xTkdwLTA5ZVlkVG9INm5BWENGZWY2dUI4SllXMkk1RWpJaExZYkZpaWlreXgtMmc?oc=5",
+   "date": "2026-12-15T14:16:00+00:00",
+   "summary": "Oracle jumps as cloud growth, funding ease AI worries The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.68
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Oracle shares jump as cloud growth, funding plans calm AI payoff concerns",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSzFvTXhPb0UzUUZhcDJodFo1clhROUthbkFYM1pxSnRrVDlpMENsb2ZIMGoyazhBOUtHNGxqdnpBLVIzZUFUY2xFc2NyLUhEblFXclFXS3F3ajJEVWhkSy02dkdBNWJHU3hSdHh0Z0ltTTQtUUFiblVDc1lmRWc1RGdYWEJlSlUzTXQ2b0hBdzh1b0FuRVBoSkV6M0ZIbEF6Q2VGOGEwbnZxaHZw?oc=5",
+   "date": "2026-12-15T17:09:23+00:00",
+   "summary": "Oracle shares jump as cloud growth, funding plans calm AI payoff concerns Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.68
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 4,
+  "reason": "Oracle shares surge on cloud growth and funding plans easing AI worries.",
+  "outlets": 4
+ }
+}

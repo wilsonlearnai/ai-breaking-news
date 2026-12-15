@@ -726,5 +726,33 @@
   "audience_fit": 4,
   "reason": "EU lawmakers criminalise designing or possessing AI systems that generate child abuse material.",
   "outlets": 2
+ },
+ "concerns-funding-growth-payoff-shares": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 4,
+  "reason": "Oracle shares surge on cloud growth and funding plans easing AI worries.",
+  "outlets": 4
+ },
+ "deceptive-disrupting-operation-recruitment-ukraine": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Anthropic disrupted Claude misuse in deceptive Russian recruitment operation for Ukraine war.",
+  "outlets": 1
+ },
+ "anthropic-blacklist-helping-invested-pentagon": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Trump cyber chief pick invested in Anthropic after Pentagon blacklisting of the company.",
+  "outlets": 1
+ },
+ "access-customers-hackers-personal-sainsbury": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Sainsbury's customer data accessed in cyber-attack via Christmas pre-order site.",
+  "outlets": 1
  }
 }

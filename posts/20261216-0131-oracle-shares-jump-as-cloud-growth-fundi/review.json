@@ -1,0 +1,28 @@
+{
+ "pass": false,
+ "summary": "The poster isn't ready to post. The headline's Chinese characters and the footer source text show as empty boxes because of a missing CJK font. The collage photo is also rough, but that is minor.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: caption has an untranslated English phrase: \"Oracle's results show that there's still ample dem\" (translate it into Chinese)",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 0,
+   "kind": "text_cut",
+   "severity": "major",
+   "detail": "The headline's Chinese characters render as empty tofu boxes (ORACLE □□ / □□□ 11%). Only 'ORACLE' and '11%' are readable, so the headline can't be read. The footer source line has the same problem: the Chinese characters are boxes between 'CNA Tech', 'CNN' and 'Bloomberg.com'.",
+   "fix": "Render the headline and source line with a CJK-capable font (e.g. Noto Sans CJK SC) so '股价大涨约' and the source labels display. Re-render and check."
+  },
+  {
+   "slide": 0,
+   "kind": "bad_photo",
+   "severity": "minor",
+   "detail": "The front image is a rough cut-out of the Oracle towers pasted onto the aerial data-centre photo. The edges are jagged, the scale is odd, and it looks like a collage.",
+   "fix": "Use a cleaner cut-out, or a single photo of the Abilene site or Oracle HQ."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
