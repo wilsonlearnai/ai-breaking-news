@@ -824,5 +824,12 @@
   "audience_fit": 2,
   "reason": "Vague BBC programme blurb; platform unnamed, no concrete confirmed event or details.",
   "outlets": 1
+ },
+ "companies-embedding-evaluators-independent-principles": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Company policy principles paper; no concrete new event, niche audience.",
+  "outlets": 1
  }
 }
