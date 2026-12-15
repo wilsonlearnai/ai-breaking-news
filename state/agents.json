@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-16T01:42:13+08:00",
+ "generated_myt": "2026-12-16T01:42:19+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49605295103",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261216-0140-uk-s-sainsbury-s-says-customer-data-expo"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-16T01:36:44+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-16T01:42:19+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
+   "action": "Telegram sent; IG auto-post off",
+   "story_id": "20261216-0140-uk-s-sainsbury-s-says-customer-data-expo"
   }
  },
  "history": [
-  {
-   "at": "2026-12-15T06:25:59+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 16.2,
-   "story_id": null
-  },
   {
    "at": "2026-12-15T07:11:16+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 3.6,
+   "story_id": "20261216-0140-uk-s-sainsbury-s-says-customer-data-expo"
+  },
+  {
+   "at": "2026-12-16T01:42:19+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; IG auto-post off",
+   "secs": null,
    "story_id": "20261216-0140-uk-s-sainsbury-s-says-customer-data-expo"
   }
  ]
