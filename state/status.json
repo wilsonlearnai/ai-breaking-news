@@ -1,23 +1,18 @@
 {
- "generated_myt": "2026-12-16T06:41+08:00",
+ "generated_myt": "2026-12-16T07:36+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-16T06:40+08:00",
+ "last_run_myt": "2026-12-16T07:35+08:00",
  "runs_24h": 288,
  "failed_runs_24h": 0,
  "avg_gap_min": 5.0,
  "max_gap_min": 10.1,
  "stories_24h": {
-  "ready": 10,
-  "held": 1
+  "ready": 9,
+  "held": 2,
+  "error": 1
  },
  "stories": [
-  {
-   "at": "2026-12-15T07:10+08:00",
-   "status": "ready",
-   "headline": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts",
-   "why": ""
-  },
   {
    "at": "2026-12-15T07:55+08:00",
    "status": "ready",
@@ -77,6 +72,18 @@
    "status": "ready",
    "headline": "Trump tells G20 US 'totally rejects' global AI oversight",
    "why": "HOLD: - caption has an untranslated English phrase: 'The United States totally rejects any attempt to c' (translate it into Chinese)"
+  },
+  {
+   "at": "2026-12-16T06:45+08:00",
+   "status": "error",
+   "headline": "Nvidia provided Oracle's $15.7 billion equipment financing, Semafor reports",
+   "why": "  g = im.resize((8, 8)).convert(\"L\"); px = list(g.getdata()); m = sum(px) / 64"
+  },
+  {
+   "at": "2026-12-16T07:20+08:00",
+   "status": "held",
+   "headline": "Allstate investigates AI-driven cyberattacks, sees no material financial impact",
+   "why": "no real photo found for the poster"
   }
  ],
  "failing_feeds": {},
