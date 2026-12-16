@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-17T00:07:30+08:00",
+ "generated_myt": "2026-12-17T00:07:34+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49841243120",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-17T00:03:31+08:00",
+   "last_myt": "2026-12-17T00:07:34+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
+   "story_id": "20261217-0005-micron-apple-expand-partnership-with-8-5"
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T13:52:51+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The main picture is a yellow vintage sports car (looks like a De Tomaso Pantera) on a stand. It has n",
-   "secs": 4.5,
-   "story_id": "20261216-1350-meta-launches-muse-ai-agent-in-india-day"
-  },
   {
    "at": "2026-12-16T13:52:58+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "error",
    "action": "Review failed: no slides to review",
    "secs": 0.0,
+   "story_id": "20261217-0005-micron-apple-expand-partnership-with-8-5"
+  },
+  {
+   "at": "2026-12-17T00:07:34+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261217-0005-micron-apple-expand-partnership-with-8-5"
   }
  ]
