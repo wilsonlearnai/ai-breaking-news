@@ -1,0 +1,64 @@
+[
+ {
+  "headline": "What is OpenAI’s Skydive, and how does it let ChatGPT run your computer?",
+  "outlets": [
+   "Straits Times Tech",
+   "Reuters",
+   "The Star Tech",
+   "The Star",
+   "BusinessToday",
+   "VentureBeat",
+   "The Verge",
+   "CNBC"
+  ],
+  "dir": "what-is-openai-s-skydive-and-how-does-it",
+  "gate": {
+   "score": 51,
+   "bar": 8,
+   "outlets": 8,
+   "tech": 7,
+   "age_h": 42.2,
+   "readable": [
+    "VentureBeat",
+    "The Verge",
+    "CNBC"
+   ],
+   "unreadable": [
+    "Straits Times Tech",
+    "Reuters",
+    "The Star Tech",
+    "The Star",
+    "BusinessToday"
+   ],
+   "seen_similar": [
+    "chatgpt-claims-computer-openai-skydive"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One concrete product launch: OpenAI's Skydive lets ChatGPT operate a Mac by voice.",
+  "slide_plan_reason": "The single standalone fact is the Skydive launch inside the ChatGPT macOS app.",
+  "stage_secs": {
+   "write": 18.2,
+   "verify": 0.0,
+   "assemble": 42.9,
+   "review": 10.3
+  },
+  "detect_secs": 15.4,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]

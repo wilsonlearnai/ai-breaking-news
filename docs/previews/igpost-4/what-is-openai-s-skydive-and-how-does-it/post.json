@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "16 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "OpenAI 推出\nSkydive\n可语音操控 Mac",
+   "layout": "poster",
+   "source": "The Verge",
+   "cutout_kind": "object",
+   "photo": "/tmp/dry/what-is-openai-s-skydive-and-how-does-it/web_54f361a1.jpg",
+   "credit": "图片：Best Buy",
+   "_src": "https://www.bestbuy.com/product/macbook-pro-16-laptop-apple-m1-pro-chip-16gb-memory-1tb-ssd-space-gray/JJ8ZHS9V3J",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}
