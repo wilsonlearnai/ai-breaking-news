@@ -1,24 +1,18 @@
 {
- "generated_myt": "2026-12-17T00:23+08:00",
+ "generated_myt": "2026-12-17T01:21+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-17T00:20+08:00",
+ "last_run_myt": "2026-12-17T01:20+08:00",
  "runs_24h": 290,
  "failed_runs_24h": 0,
  "avg_gap_min": 5.0,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "ready": 10,
   "held": 10,
+  "ready": 10,
   "error": 1
  },
  "stories": [
-  {
-   "at": "2026-12-16T00:46+08:00",
-   "status": "ready",
-   "headline": "New York Times signs expanded AI content deal with Google",
-   "why": ""
-  },
   {
    "at": "2026-12-16T01:31+08:00",
    "status": "held",
@@ -138,6 +132,12 @@
    "status": "held",
    "headline": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
    "why": "no real photo found for the poster"
+  },
+  {
+   "at": "2026-12-17T00:55+08:00",
+   "status": "ready",
+   "headline": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+   "why": ""
   }
  ],
  "failing_feeds": {},
