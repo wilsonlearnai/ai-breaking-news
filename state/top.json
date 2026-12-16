@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-16T08:25+08:00",
+ "generated_myt": "2026-12-16T08:30+08:00",
  "top": [
   {
    "key": "approval-assisted-driving-gets-tesla",
@@ -23,16 +23,16 @@
    "outlets": 5
   },
   {
+   "key": "allstate-caused-cyberattacks-finally-massive",
+   "headline": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+   "score": 33.0,
+   "bar": 12,
+   "outlets": 5
+  },
+  {
    "key": "amazon-chips-nvidia-offers-year",
    "headline": "Nvidia offers Amazon up to a year to pay for AI chips, FT reports",
    "score": 32,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "allstate-cyberattacks-financial-investigates-material",
-   "headline": "Allstate investigates AI-driven cyberattacks, sees no material financial impact",
-   "score": 29.1,
    "bar": 12,
    "outlets": 4
   }
