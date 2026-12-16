@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-17T07:36:47+08:00",
+ "generated_myt": "2026-12-17T07:37:06+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49932998047",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "ok",
-   "last_myt": "2026-12-17T06:52:48+08:00",
+   "last_myt": "2026-12-17T07:37:06+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhBuEmQIYru/",
-   "story_id": "20261217-0650-nvidia-boss-huang-admitted-more-sexual-e"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhBzJcbHz6m/",
+   "story_id": "20261217-0735-exclusive-spacex-developing-in-house-ai"
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T03:36:10+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Incoming House Speaker Jeffries backs mandatory AI safety tests (2 outlet(s), AI: policy 4/5)",
-   "secs": 16.2,
-   "story_id": "20261217-0335-incoming-house-speaker-jeffries-backs-ma"
-  },
   {
    "at": "2026-12-17T03:36:34+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 3.2,
+   "story_id": "20261217-0735-exclusive-spacex-developing-in-house-ai"
+  },
+  {
+   "at": "2026-12-17T07:37:06+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhBzJcbHz6m/",
+   "secs": null,
    "story_id": "20261217-0735-exclusive-spacex-developing-in-house-ai"
   }
  ]
