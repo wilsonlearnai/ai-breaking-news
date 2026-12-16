@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-16T11:26:09+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49709833137",
+ "generated_myt": "2026-12-16T11:35:55+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49711236157",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-16T11:26:09+08:00",
-   "secs": 16.2,
-   "action": "31/32 feeds ok · 8 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-16T11:35:55+08:00",
+   "secs": 15.3,
+   "action": "32/32 feeds ok · 8 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T03:11:21+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant (1 outlet(s), AI: policy 4/5)",
-   "secs": 20.3,
-   "story_id": "20261216-0311-trump-s-cyber-chief-pick-invested-in-ant"
-  },
   {
    "at": "2026-12-16T03:11:51+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "31/32 feeds ok · 8 candidate(s), AI judge: none breaking",
    "secs": 16.2,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-16T11:35:55+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 8 candidate(s), AI judge: none breaking",
+   "secs": 15.3,
    "story_id": null
   }
  ]
