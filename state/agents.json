@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-16T13:07:07+08:00",
+ "generated_myt": "2026-12-16T13:07:14+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49723453559",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-16T12:43:12+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-16T13:07:14+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261216-1240-nvidia-s-huang-admitted-to-affairs-with"
+   "action": "Telegram sent; IG auto-post off",
+   "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T06:46:10+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Nvidia provided Oracle's $15.7 billion equipment financing, Semafor reports (2 outlet(s), AI: deal 4/5)",
-   "secs": 20.8,
-   "story_id": "20261216-0645-nvidia-provided-oracle-s-15-7-billion-eq"
-  },
   {
    "at": "2026-12-16T06:46:38+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Fixed after 1 rewrite",
    "secs": 3.2,
+   "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
+  },
+  {
+   "at": "2026-12-16T13:07:14+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; IG auto-post off",
+   "secs": null,
    "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
   }
  ]
