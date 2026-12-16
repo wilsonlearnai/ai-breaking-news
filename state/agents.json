@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-16T16:27:46+08:00",
+ "generated_myt": "2026-12-16T16:27:55+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49753063621",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "ok",
-   "last_myt": "2026-12-16T15:42:25+08:00",
+   "last_myt": "2026-12-16T16:27:55+08:00",
    "secs": null,
    "action": "Telegram sent; IG auto-post off",
-   "story_id": "20261216-1540-china-us-agree-to-cooperate-on-chips"
+   "story_id": "20261216-1625-ai-cyberattacks-could-freeze-bank-accoun"
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T12:42:52+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261216-1240-nvidia-s-huang-admitted-to-affairs-with"
-  },
   {
    "at": "2026-12-16T12:42:52+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 3.4,
+   "story_id": "20261216-1625-ai-cyberattacks-could-freeze-bank-accoun"
+  },
+  {
+   "at": "2026-12-16T16:27:55+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; IG auto-post off",
+   "secs": null,
    "story_id": "20261216-1625-ai-cyberattacks-could-freeze-bank-accoun"
   }
  ]
