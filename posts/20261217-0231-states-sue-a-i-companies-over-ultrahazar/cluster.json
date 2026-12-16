@@ -1,0 +1,43 @@
+{
+ "key": "a.i.-activity-companies-states-ultrahazardous",
+ "score": 26.4,
+ "outlets": 2,
+ "tech": 9,
+ "my": false,
+ "age_h": 1.6,
+ "headline": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’",
+ "first_seen": "2026-12-16T16:58:15+00:00",
+ "sources": [
+  {
+   "outlet": "NYT",
+   "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’",
+   "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
+   "date": "2026-12-16T16:58:15+00:00",
+   "summary": "A group of states led by New Mexico urged a federal court to force OpenAI, Anthropic and others to more safely develop technology they compared to nuclear weapons.",
+   "image_url": "https://static01.nyt.com/images/2026/12/15/multimedia/15biz-AI-SUIT-jqpm/15biz-AI-SUIT-jqpm-mediumSquareAt3X.jpg",
+   "readable": false,
+   "rel": 0.73
+  },
+  {
+   "outlet": "BBC",
+   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T18:25:15+00:00",
+   "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
+   "readable": true,
+   "rel": 0.73
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 5,
+  "reason": "Multiple states sue OpenAI, Anthropic and others seeking mandated AI safety measures and liability.",
+  "outlets": 2
+ }
+}

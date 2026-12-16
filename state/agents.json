@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-17T01:51:19+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49864144014",
+ "generated_myt": "2026-12-17T02:32:59+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49872623024",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-17T01:51:19+08:00",
-   "secs": 16.9,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-17T02:31:41+08:00",
+   "secs": 25.4,
+   "action": "Picked: States Sue A.I. Companies Over ‘Ultrahazardous Activity’ (2 outlet(s), AI: legal 5/5)",
+   "story_id": "20261217-0231-states-sue-a-i-companies-over-ultrahazar"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-17T01:47:28+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261217-0145-anthropic-in-talks-for-17-billion-financ"
+   "last_myt": "2026-12-17T02:32:02+08:00",
+   "secs": 15.7,
+   "action": "Wrote 1 poster + caption (numbers · Four US states suing major AI firms is the single clearest fact. · One poster: 4 states file a joint complaint against AI fi",
+   "story_id": "20261217-0231-states-sue-a-i-companies-over-ultrahazar"
   },
   "checker": {
-   "status": "ok",
-   "last_myt": "2026-12-17T01:46:35+08:00",
+   "status": "held",
+   "last_myt": "2026-12-17T02:32:02+08:00",
    "secs": 0.0,
-   "action": "All facts found in sources",
-   "story_id": "20261217-0145-anthropic-in-talks-for-17-billion-financ"
+   "action": "Held: HOLD: - allegation story with fewer than 2 readable outlets",
+   "story_id": "20261217-0231-states-sue-a-i-companies-over-ultrahazar"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-17T01:47:15+08:00",
-   "secs": 29.5,
+   "last_myt": "2026-12-17T02:32:56+08:00",
+   "secs": 35.1,
    "action": "Rendered 1 slides",
-   "story_id": "20261217-0145-anthropic-in-talks-for-17-billion-financ"
+   "story_id": "20261217-0231-states-sue-a-i-companies-over-ultrahazar"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-17T01:47:46+08:00",
-   "secs": 4.2,
-   "action": "Fixed after 1 rewrite",
-   "story_id": "20261217-0145-anthropic-in-talks-for-17-billion-financ"
+   "last_myt": "2026-12-17T02:32:59+08:00",
+   "secs": 3.3,
+   "action": "Looks good",
+   "story_id": "20261217-0231-states-sue-a-i-companies-over-ultrahazar"
   },
   "publisher": {
    "status": "ok",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T00:03:10+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'The AI race poses immediate danger to our stat",
-   "secs": 5.6,
-   "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
-  },
-  {
-   "at": "2026-12-17T00:03:24+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
-  },
-  {
-   "at": "2026-12-17T00:03:24+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
-  },
-  {
-   "at": "2026-12-17T00:03:26+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 2.6,
-   "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
-  },
-  {
-   "at": "2026-12-17T00:03:26+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.0,
-   "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
-  },
   {
    "at": "2026-12-17T00:03:31+08:00",
    "agent": "publisher",
@@ -525,6 +485,46 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 16.9,
    "story_id": null
+  },
+  {
+   "at": "2026-12-17T02:31:41+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: States Sue A.I. Companies Over ‘Ultrahazardous Activity’ (2 outlet(s), AI: legal 5/5)",
+   "secs": 25.4,
+   "story_id": "20261217-0231-states-sue-a-i-companies-over-ultrahazar"
+  },
+  {
+   "at": "2026-12-17T02:32:02+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · Four US states suing major AI firms is the single clearest fact. · One poster: 4 states file a joint complaint against AI fi",
+   "secs": 15.7,
+   "story_id": "20261217-0231-states-sue-a-i-companies-over-ultrahazar"
+  },
+  {
+   "at": "2026-12-17T02:32:02+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - allegation story with fewer than 2 readable outlets",
+   "secs": 0.0,
+   "story_id": "20261217-0231-states-sue-a-i-companies-over-ultrahazar"
+  },
+  {
+   "at": "2026-12-17T02:32:56+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 35.1,
+   "story_id": "20261217-0231-states-sue-a-i-companies-over-ultrahazar"
+  },
+  {
+   "at": "2026-12-17T02:32:59+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.3,
+   "story_id": "20261217-0231-states-sue-a-i-companies-over-ultrahazar"
   }
  ]
 }

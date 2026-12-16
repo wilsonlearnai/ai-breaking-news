@@ -1,0 +1,87 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": true,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Four US states suing major AI firms is the single clearest fact.",
+ "slide_plan_reason": "One poster: 4 states file a joint complaint against AI firms including OpenAI, labelled as an unproven claim.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "美国4州起诉\nOpenAI 等公司\n指 AI 超高危",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "BBC / NYT",
+   "hero": "",
+   "sub": "指控，未证实",
+   "bg_wiki": "",
+   "front_query": "OpenAI ChatGPT app",
+   "bg_query": "Anthropic Claude interface",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月17日 —— 美国肯塔基、新罕布什尔、新墨西哥和罗得岛4个州的 attorneys general 提交联合联邦诉状，要求法院阻止大型公司开发他们所称的 “ultrahazardous” AI。",
+  "诉状点名 Anthropic、Google 母公司 Alphabet、Meta、OpenAI 和 SpaceX，以及中国 AI 公司 Alibaba、DeepSeek、Moonshot AI 和 Z.ai。",
+  "4州指控，最先进的 AI model 可能对人类构成 “ultrahazardous” 风险，并指控涉及 negligence、public nuisance 和侵犯儿童隐私。以上均为指控，未证实。",
+  "4州要求法院阻止公司继续训练和发布 “high-risk AI”，直到独立验证 model “are reasonably safe”；并要求公司至少拨出 “at least 10% of computing power” 用于安全研究。",
+  "该诉讼不寻求任何经济处罚。",
+  "Anthropic 表示同意 AI 需要强有力的政府监管，但不同意诉状中的指控。",
+  "来源：BBC / NYT"
+ ],
+ "hashtags": [
+  "#AI快讯"
+ ],
+ "facts": [
+  {
+   "claim": "Four states filed joint federal complaint",
+   "verbatim": "Four US states have filed a joint federal complaint seeking to block major firms from developing what they call \"ultrahazardous\" AI which could hurt humans.",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "States named",
+   "verbatim": "Attorneys general from Kentucky, New Hampshire, New Mexico and Rhode Island are asking a court to mandate several safety measures",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Companies named",
+   "verbatim": "The companies named in the complaint are US firms Anthropic, Google parent Alphabet, Meta, OpenAI and SpaceX, as well as the Chinese AI companies Alibaba, DeepSeek, Moonshot AI and Z.ai.",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Anthropic response",
+   "verbatim": "Anthropic said it agreed that AI needs strong government oversight but that it disagreed with the claims in the lawsuit.",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Claims of negligence etc.",
+   "verbatim": "It also claims there are issues of negligence, public nuisance, and violations of children's privacy.",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Ask to stop training until safe",
+   "verbatim": "stop firms from continuing to train and release \"high-risk AI\" until it can be independently verified that the models \"are reasonably safe\".",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "10% computing power",
+   "verbatim": "They want \"at least 10% of computing power\" from the firms to be used specifically for safety research",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "No financial penalties",
+   "verbatim": "The lawsuit is focused on the risks posed by AI and is not seeking any financial penalties or restraint of commonly used commercial AI.",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+  }
+ ]
+}

@@ -1097,5 +1097,26 @@
   "audience_fit": 2,
   "reason": "NYC delivery safety bill affecting Amazon logistics; mostly operations, little tech angle.",
   "outlets": 2
+ },
+ "a.i.-activity-companies-states-ultrahazardous": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 5,
+  "reason": "Multiple states sue OpenAI, Anthropic and others seeking mandated AI safety measures and liability.",
+  "outlets": 2
+ },
+ "fallout-healthcare-huang-moves-nvidia": {
+  "breaking": true,
+  "type": "people",
+  "audience_fit": 4,
+  "reason": "Nvidia executive on leave after CEO affair revelations; responsibilities reassigned.",
+  "outlets": 2
+ },
+ "incoming-jeffries-mandatory-safety-speaker": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Incoming House Speaker Jeffries backs mandatory AI safety tests, a notable US policy signal.",
+  "outlets": 2
  }
 }

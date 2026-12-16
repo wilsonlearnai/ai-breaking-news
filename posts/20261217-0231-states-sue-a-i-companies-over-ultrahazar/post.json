@@ -1,0 +1,24 @@
+{
+ "meta": {
+  "date": "17 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "美国4州起诉\nOpenAI 等公司\n指 AI 超高危",
+   "sub": "指控，未证实",
+   "layout": "poster",
+   "source": "BBC",
+   "cutout_kind": "object",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261217-0231-states-sue-a-i-companies-over-ultrahazar/web_52e33fc5.jpg",
+   "credit": "图片：Ars Technica",
+   "_src": "https://arstechnica.com/ai/2024/10/openai-releases-chatgpt-app-for-windows/",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}
