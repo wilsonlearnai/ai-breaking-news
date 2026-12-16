@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-16T12:46:08+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49720780010",
+ "generated_myt": "2026-12-16T12:56:04+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49722099722",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-16T12:46:08+08:00",
-   "secs": 22.0,
-   "action": "31/32 feeds ok · 8 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-16T12:56:04+08:00",
+   "secs": 15.5,
+   "action": "32/32 feeds ok · 8 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T05:56:37+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Trump tells G20 US 'totally rejects' global AI oversight (3 outlet(s), AI: policy 4/5)",
-   "secs": 28.6,
-   "story_id": "20261216-0556-trump-tells-g20-us-totally-rejects-globa"
-  },
   {
    "at": "2026-12-16T05:56:57+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "31/32 feeds ok · 8 candidate(s), AI judge: none breaking",
    "secs": 22.0,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-16T12:56:04+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 8 candidate(s), AI judge: none breaking",
+   "secs": 15.5,
    "story_id": null
   }
  ]
