@@ -1,30 +1,18 @@
 {
- "generated_myt": "2026-12-17T01:21+08:00",
+ "generated_myt": "2026-12-17T02:16+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-17T01:20+08:00",
+ "last_run_myt": "2026-12-17T02:15+08:00",
  "runs_24h": 290,
  "failed_runs_24h": 0,
  "avg_gap_min": 5.0,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 10,
   "ready": 10,
-  "error": 1
+  "error": 1,
+  "held": 10
  },
  "stories": [
-  {
-   "at": "2026-12-16T01:31+08:00",
-   "status": "held",
-   "headline": "Oracle shares jump as cloud growth, funding plans calm AI payoff concerns",
-   "why": "no real photo found for the poster"
-  },
-  {
-   "at": "2026-12-16T01:40+08:00",
-   "status": "ready",
-   "headline": "UK's Sainsbury's says customer data exposed in cyberattack",
-   "why": ""
-  },
   {
    "at": "2026-12-16T02:25+08:00",
    "status": "ready",
@@ -137,6 +125,18 @@
    "at": "2026-12-17T00:55+08:00",
    "status": "ready",
    "headline": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+   "why": ""
+  },
+  {
+   "at": "2026-12-17T01:40+08:00",
+   "status": "held",
+   "headline": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+   "why": "HOLD: - allegation story with fewer than 2 readable outlets"
+  },
+  {
+   "at": "2026-12-17T01:45+08:00",
+   "status": "ready",
+   "headline": "Anthropic in talks for $17 billion financing to buy Nvidia chips, Bloomberg News reports",
    "why": ""
   }
  ],
