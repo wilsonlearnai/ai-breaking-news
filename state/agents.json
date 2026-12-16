@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-16T15:42:19+08:00",
+ "generated_myt": "2026-12-16T15:42:25+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49745862821",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261216-1540-china-us-agree-to-cooperate-on-chips"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-16T15:28:04+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-16T15:42:25+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261216-1525-stmicroelectronics-strikes-multibillion"
+   "action": "Telegram sent; IG auto-post off",
+   "story_id": "20261216-1540-china-us-agree-to-cooperate-on-chips"
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T11:26:09+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "31/32 feeds ok · 8 candidate(s), AI judge: none breaking",
-   "secs": 16.2,
-   "story_id": null
-  },
   {
    "at": "2026-12-16T11:35:55+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 3.8,
+   "story_id": "20261216-1540-china-us-agree-to-cooperate-on-chips"
+  },
+  {
+   "at": "2026-12-16T15:42:25+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; IG auto-post off",
+   "secs": null,
    "story_id": "20261216-1540-china-us-agree-to-cooperate-on-chips"
   }
  ]
