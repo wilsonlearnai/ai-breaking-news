@@ -1,0 +1,43 @@
+{
+ "key": "california-million-stolen-tractor-trailers",
+ "score": 18,
+ "outlets": 2,
+ "tech": 8,
+ "my": false,
+ "age_h": 4.4,
+ "headline": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+ "first_seen": "2026-12-16T14:59:53+00:00",
+ "sources": [
+  {
+   "outlet": "The Verge",
+   "title": "Over $200 million of stolen Nvidia chips recovered from cargo heist",
+   "url": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california",
+   "date": "2026-12-16T14:59:53+00:00",
+   "summary": "The Fontana, California police department says that after tracking down a stolen tractor-trailer full of Nvidia chips last week as the driver fled on the freeway, it's now located a second stolen truckload of chips in Palmdale, California. Altogether they're said to be worth over $200 million at retail. However, the reports didn't specify what […]",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.78
+  },
+  {
+   "outlet": "CNBC",
+   "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+   "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+   "date": "2026-12-16T17:52:01+00:00",
+   "summary": "Nvidia is already facing questions from Congress about the distribution and sales of its AI chips in the wake of the Jensen Huang scandal.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.78
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "$200M of Nvidia chips found in stolen trucks; Congress scrutiny of chip distribution.",
+  "outlets": 2
+ }
+}

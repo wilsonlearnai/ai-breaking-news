@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The layout is clean and the headline is fully readable. The police car and the background photo fit the story, and there are no cut-off words or blank areas. The only polish item is the headline: the currency format is awkward and the headline never says the chips were stolen. I did not repeat the automatic English-phrase check, which concerns the caption rather than the poster image.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: caption has an untranslated English phrase: 'taking, damaging or destroying property exceeding' (translate it into Chinese)",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 0,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "Headline is readable and relevant, but 'US$20000万' mixes number formats and is awkward; the striking fact (stolen chips recovered) is not clear, since no theft is mentioned.",
+   "fix": "Rewrite, e.g. '加州警方寻回被盗Nvidia芯片 价值逾2亿美元', and use one consistent currency format."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

@@ -1125,5 +1125,26 @@
   "audience_fit": 3,
   "reason": "House Democratic leader unveils AI 'bill of rights' regulation plan; US policy, new today.",
   "outlets": 1
+ },
+ "cyberattacks-department-justice-powered-targeted": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "AI-powered cyberattacks reportedly targeted US Justice Department, per Forbes via Reuters.",
+  "outlets": 2
+ },
+ "billion-fintech-investors-soars-valuation": {
+  "breaking": true,
+  "type": "funding",
+  "audience_fit": 4,
+  "reason": "Ramp valuation jumps to $78 billion on AI fintech investor demand.",
+  "outlets": 2
+ },
+ "destroy-documents-planned-systems-train": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 4,
+  "reason": "Documents reveal Meta planned destructive scanning of up to 20m books for AI training.",
+  "outlets": 1
  }
 }

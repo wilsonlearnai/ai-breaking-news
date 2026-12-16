@@ -1,0 +1,87 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One concrete number: over US$200M of Nvidia chips recovered from two stolen trucks.",
+ "slide_plan_reason": "The recovery of stolen Nvidia chips worth over US$200M stands alone as the single fact.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "加州警方寻回\nNvidia chip\n逾US$200M",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC / The Verge",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Fontana Police Department California",
+   "bg_query": "Nvidia headquarters Santa Clara",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月16日 —— 美国南加州警方宣布，从两辆被盗的 tractor-trailer 中寻回价值逾 US$200M 的 Nvidia chip。",
+  "警方在 Ontario 市拦停一辆逃逸的 tractor-trailer，逮捕 25 岁的 Amrinder Singh。第二辆被盗拖车随后在 Palmdale 被寻获，36 岁的 Partap Rana Bhanu 也被逮捕。",
+  "Fontana Police Department 的 Sgt. Nathan Weiske 对 ABC7 表示，这起劫案看似是「sophisticated criminal syndicate」所为。",
+  "据 The New York Times 引述法庭记录，两人被控 grand theft，以及 taking, damaging or destroying property exceeding $3 million。",
+  "警方表示调查仍在进行。Nvidia 暂未回应置评请求。The Verge 指，报道没有说明车内是哪些 chip，也没有说明从何处被盗。",
+  "来源：CNBC / The Verge"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "Police recovered more than $200M of Nvidia chips in two stolen tractor-trailers, announced Tuesday",
+   "verbatim": "Police in Southern California recovered more than $200 million worth of Nvidia chips in two stolen tractor-trailers, officials said Tuesday.",
+   "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html"
+  },
+  {
+   "claim": "Ontario police pulled over fleeing truck and arrested Amrinder Singh, 25",
+   "verbatim": "Police in the city of Ontario, which is east of Los Angeles, pulled over a fleeing tractor-trailer last week and arrested Amrinder Singh, 25",
+   "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html"
+  },
+  {
+   "claim": "Second trailer recovered in Palmdale; Bhanu, 36, arrested; investigation ongoing",
+   "verbatim": "Investigators later identified a second stolen trailer, which was recovered in Palmdale, a city north of Los Angeles.",
+   "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html"
+  },
+  {
+   "claim": "Bhanu 36 arrested, investigation ongoing",
+   "verbatim": "Partap Rana Bhanu, 36, was also arrested in connection with the stolen trailers, and police said the investigation remains ongoing.",
+   "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html"
+  },
+  {
+   "claim": "Weiske said heist appeared the work of a sophisticated criminal syndicate",
+   "verbatim": "Fontana Police Department Sgt. Nathan Weiske told ABC7 on Tuesday that the heist appeared to be the work of a \"sophisticated criminal syndicate.\"",
+   "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html"
+  },
+  {
+   "claim": "Nvidia did not respond",
+   "verbatim": "Nvidia did not immediately respond to a request for comment.",
+   "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html"
+  },
+  {
+   "claim": "Charges per court records via NYT",
+   "verbatim": "charged with grand theft and with taking, damaging or destroying property exceeding $3 million.",
+   "url": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california"
+  },
+  {
+   "claim": "Reports did not specify chips or origin",
+   "verbatim": "However, the reports didn’t specify what chips were inside the trucks, or where they were taken from.",
+   "url": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california"
+  }
+ ]
+}

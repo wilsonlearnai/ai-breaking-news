@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "17 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "加州警方寻回\nNvidia chip\n逾US$20000万",
+   "layout": "poster",
+   "source": "The Verge / CNBC",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261217-0320-200-million-worth-of-nvidia-chips-found/web_1a3c58e5.jpg",
+   "credit": "图片：City of Fontana",
+   "_src": "https://www.fontanaca.gov/206/Patrol-Unit",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261217-0320-200-million-worth-of-nvidia-chips-found/web_8fbf4d9e.jpg",
+   "bg_credit": "背景：Office Snapshots",
+   "_bg_src": "https://officesnapshots.com/2018/10/15/nvidia-headquarters-santa-clara/",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261217-0320-200-million-worth-of-nvidia-chips-found/cut_main.png"
+  }
+ ]
+}
