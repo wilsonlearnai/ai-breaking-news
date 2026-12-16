@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-17T00:57:40+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49852271648",
+ "generated_myt": "2026-12-17T01:01:36+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49853398561",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-17T00:56:07+08:00",
-   "secs": 21.3,
-   "action": "Picked: EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement (4 outlet(s), AI: legal 5/5)",
-   "story_id": "20261217-0055-exclusive-google-to-pay-1-billion-let-sc"
+   "status": "skipped",
+   "last_myt": "2026-12-17T01:01:36+08:00",
+   "secs": 21.0,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T15:41:12+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: China, US Agree To Cooperate On Chips (4 outlet(s), AI: policy 5/5)",
-   "secs": 22.3,
-   "story_id": "20261216-1540-china-us-agree-to-cooperate-on-chips"
-  },
   {
    "at": "2026-12-16T15:41:30+08:00",
    "agent": "writer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; IG auto-post off",
    "secs": null,
    "story_id": "20261217-0055-exclusive-google-to-pay-1-billion-let-sc"
+  },
+  {
+   "at": "2026-12-17T01:01:36+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 21.0,
+   "story_id": null
   }
  ]
 }
