@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-16T16:27:55+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49753063621",
+ "generated_myt": "2026-12-16T16:31:16+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49753956062",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-16T16:26:16+08:00",
-   "secs": 31.6,
-   "action": "Picked: AI Cyberattacks Could Freeze Bank Accounts, UK’s Burnham Warns (2 outlet(s), AI: security 4/5)",
-   "story_id": "20261216-1625-ai-cyberattacks-could-freeze-bank-accoun"
+   "status": "skipped",
+   "last_myt": "2026-12-16T16:31:16+08:00",
+   "secs": 0.0,
+   "action": "Daily cap reached (10 posters today)",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T12:42:52+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261216-1240-nvidia-s-huang-admitted-to-affairs-with"
-  },
   {
    "at": "2026-12-16T12:43:06+08:00",
    "agent": "reviewer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; IG auto-post off",
    "secs": null,
    "story_id": "20261216-1625-ai-cyberattacks-could-freeze-bank-accoun"
+  },
+  {
+   "at": "2026-12-16T16:31:16+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Daily cap reached (10 posters today)",
+   "secs": 0.0,
+   "story_id": null
   }
  ]
 }
