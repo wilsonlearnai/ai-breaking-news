@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-17T00:12:40+08:00",
+ "generated_myt": "2026-12-17T00:12:48+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49842388564",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261217-0010-exclusive-openai-faces-resistance-from-b"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-17T00:07:34+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-17T00:12:48+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261217-0005-micron-apple-expand-partnership-with-8-5"
+   "action": "Telegram sent; IG auto-post off",
+   "story_id": "20261217-0010-exclusive-openai-faces-resistance-from-b"
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T13:57:45+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 69.3,
-   "story_id": "20261216-1355-personal-data-of-about-80-000-customers"
-  },
   {
    "at": "2026-12-16T13:57:49+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Fixed after 1 rewrite (1 small notes)",
    "secs": 4.5,
+   "story_id": "20261217-0010-exclusive-openai-faces-resistance-from-b"
+  },
+  {
+   "at": "2026-12-17T00:12:48+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; IG auto-post off",
+   "secs": null,
    "story_id": "20261217-0010-exclusive-openai-faces-resistance-from-b"
   }
  ]
