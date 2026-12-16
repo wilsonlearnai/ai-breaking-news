@@ -950,5 +950,12 @@
   "audience_fit": 1,
   "reason": "Minor UK sign-language glossary; niche, low relevance to Malaysian audience, not major news.",
   "outlets": 1
+ },
+ "amazon-centre-multibillion-stmicroelectronics-strikes": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "New multibillion-dollar Amazon–STMicro deal for AI data centre laser chips, reported by Reuters.",
+  "outlets": 2
  }
 }

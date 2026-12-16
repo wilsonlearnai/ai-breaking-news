@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "16 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "ST 与 Amazon\n签数十亿美元\n激光 chip 合约",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "object",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261216-1525-stmicroelectronics-strikes-multibillion/web_d8c130da.jpg",
+   "credit": "图片：Traders Union",
+   "_src": "https://tradersunion.com/news/companies/show/4723340-stmicroelectronics-almae-laser-chip-technology/",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

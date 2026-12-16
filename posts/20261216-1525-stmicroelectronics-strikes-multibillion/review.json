@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and the chip-on-wafer photo fits the story. The one problem is a cropped logo and an orange strip at the top-right of the photo, which need cleaning up.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "A cropped, partly hidden logo (green/orange circle with a letter) shows at the top-right edge next to the BREAKING NEWS badge. An orange strip of another image also shows along the top edge.",
+   "fix": "Use a clean photo crop without the stray logo or orange strip, or crop or shift the image so they are gone."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

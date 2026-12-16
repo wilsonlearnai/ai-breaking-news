@@ -1,0 +1,43 @@
+{
+ "key": "amazon-centre-multibillion-stmicroelectronics-strikes",
+ "score": 17.7,
+ "outlets": 2,
+ "tech": 9,
+ "my": false,
+ "age_h": 1.3,
+ "headline": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips",
+ "first_seen": "2026-12-16T06:08:59+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips",
+   "url": "https://www.channelnewsasia.com/business/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-chips-6719766",
+   "date": "2026-12-16T06:08:59+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--CuEI3WSL--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-16T071237Z_2_LYNXNPEMBF0GI_RTROPTP_3_STMICROELECTRONICS-DATACENTERS.JPG?itok=jzfJixSP",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbnBBWFd6c2dERmY3cXoyM3JiTFgxV3RSaVdoUTVnemd3Y21xM0R3YmN0S2ZMSm1Sb3pIa2JLN3FGWTh3ME1ENFFyZE5WZWhMd29EQm5vbnJ2VEFuUWY1WEExTkpoa2dIZDFMci1oaTllS3VoRDA2STFXMjNoV2hhdTdHYUtsLTh6UHNWV1FkbHVUcGh6X09fTENpUllsYjBVci1Od1NwZ3BLam53SDlaMlJzdy1KYVMySXhMaVpXdERTNlBHQll3eWlWV2lGX1RVSkRSWFhVMA?oc=5",
+   "date": "2026-12-16T07:16:48+00:00",
+   "summary": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "New multibillion-dollar Amazon–STMicro deal for AI data centre laser chips, reported by Reuters.",
+  "outlets": 2
+ }
+}

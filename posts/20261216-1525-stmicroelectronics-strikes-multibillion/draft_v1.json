@@ -1,0 +1,78 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The multibillion-dollar Amazon laser chip deal is the single standalone fact.",
+ "slide_plan_reason": "One poster: STMicroelectronics signs a multibillion-dollar laser chip deal with Amazon's cloud business.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "ST 与 Amazon\n签数十亿美元\n激光 chip 合约",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "STMicroelectronics laser chip",
+   "bg_query": "Amazon Web Services data center",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月16日 —— 欧洲芯片商 STMicroelectronics 宣布，已达成数十亿美元协议，向 Amazon 的云计算业务供应专用激光 chip。",
+  "这项为期多年的协议由 Amazon Web Services 签下，用于 AI data centre 市场。ST 也向 Amazon 授予认股权，可再购入 ST 1.5% 股权，价值约 US$5.55亿。",
+  "新认股权使 Amazon 的潜在持股相当于 ST 已发行股份的 4.3%。",
+  "ST 同日另行宣布，将向法国 Almae Technologies 收购激光技术和制造产能，金额未披露。",
+  "ST 数字芯片业务负责人 Rémi El-Ouazzane 对 Reuters 表示，ST 将在未来几年于法国 Tours 工厂投资逾 US$2.5亿，生产数以亿计的激光 chip。",
+  "此前，2月宣布的协议已涵盖向 Amazon 供应 silicon photonics 和 power semiconductors 等 chip。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#STMicroelectronics"
+ ],
+ "facts": [
+  {
+   "claim": "ST struck multibillion-dollar deal to supply laser chips to Amazon cloud business",
+   "verbatim": "said on Wednesday it had struck a multibillion-dollar deal to supply specialised laser chips to Amazon's cloud computing business",
+   "url": "https://www.channelnewsasia.com/business/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-chips-6719766"
+  },
+  {
+   "claim": "Warrants for 1.5% stake worth about $555 million",
+   "verbatim": "ST also granted Amazon warrants to acquire a further 1.5 per cent stake in the chipmaker for around $555 million.",
+   "url": "https://www.channelnewsasia.com/business/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-chips-6719766"
+  },
+  {
+   "claim": "4.3% potential holdings",
+   "verbatim": "The new warrants bring Amazon's potential holdings to the equivalent of 4.3 per cent of ST's outstanding shares.",
+   "url": "https://www.channelnewsasia.com/business/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-chips-6719766"
+  },
+  {
+   "claim": "Almae acquisition undisclosed sum",
+   "verbatim": "ST said it had agreed to acquire laser technology and manufacturing capacity from France's Almae Technologies for an undisclosed sum.",
+   "url": "https://www.channelnewsasia.com/business/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-chips-6719766"
+  },
+  {
+   "claim": "Invest more than $250 million at Tours plant",
+   "verbatim": "invest more than $250 million in the coming years at its plant in Tours, France, to produce hundreds of millions of lasers",
+   "url": "https://www.channelnewsasia.com/business/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-chips-6719766"
+  },
+  {
+   "claim": "February deal background",
+   "verbatim": "builds on a deal announced in February to supply Amazon with chips including silicon photonics and power semiconductors.",
+   "url": "https://www.channelnewsasia.com/business/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-chips-6719766"
+  }
+ ]
+}
