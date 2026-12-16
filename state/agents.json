@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-17T04:22:22+08:00",
+ "generated_myt": "2026-12-17T04:22:43+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49895604064",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "ok",
-   "last_myt": "2026-12-17T03:38:12+08:00",
+   "last_myt": "2026-12-17T04:22:43+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhBXzOsGs9R/",
-   "story_id": "20261217-0335-incoming-house-speaker-jeffries-backs-ma"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhBc5Z8Glj-/",
+   "story_id": "20261217-0420-pushing-the-frontier-of-natural-conversa"
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T01:46:35+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single striking fact is the about US$17B financing Anthropic is reportedly negotiating to buy Nv · One poster states who",
-   "secs": 20.4,
-   "story_id": "20261217-0145-anthropic-in-talks-for-17-billion-financ"
-  },
   {
    "at": "2026-12-17T01:46:35+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 4.3,
+   "story_id": "20261217-0420-pushing-the-frontier-of-natural-conversa"
+  },
+  {
+   "at": "2026-12-17T04:22:43+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhBc5Z8Glj-/",
+   "secs": null,
    "story_id": "20261217-0420-pushing-the-frontier-of-natural-conversa"
   }
  ]
