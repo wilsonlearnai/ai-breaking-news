@@ -36,7 +36,7 @@ jobs:
               w = os.environ.get("WILSON_IG_USER_ID", "").strip()
               if w:
                   try:
-                      wu = publish.api("GET", w, fields="username,account_type").get("username", "")
+                      wu = publish.api("GET", w, fields="username").get("username", "")
                       print("personal account username is wilson.beyondai:", wu.lower() == "wilson.beyondai", "| lookup worked")
                   except SystemExit as e2:
                       print("personal account lookup failed:", str(e2)[:200])
