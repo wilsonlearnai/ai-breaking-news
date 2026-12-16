@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-17T00:23:24+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49844647653",
+ "generated_myt": "2026-12-17T00:26:20+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49845724562",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-17T00:21:43+08:00",
-   "secs": 24.5,
-   "action": "Picked: Samsung ups Texas investment to $133 billion, will build three more chip fabs (3 outlet(s), AI: deal 5/5)",
-   "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
+   "status": "skipped",
+   "last_myt": "2026-12-17T00:26:20+08:00",
+   "secs": 24.2,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T15:27:44+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 67.7,
-   "story_id": "20261216-1525-stmicroelectronics-strikes-multibillion"
-  },
   {
    "at": "2026-12-16T15:27:49+08:00",
    "agent": "reviewer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
+  },
+  {
+   "at": "2026-12-17T00:26:20+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 24.2,
+   "story_id": null
   }
  ]
 }
