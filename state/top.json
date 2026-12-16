@@ -1,19 +1,12 @@
 {
- "generated_myt": "2026-12-17T01:05+08:00",
+ "generated_myt": "2026-12-17T01:10+08:00",
  "top": [
   {
    "key": "chinese-demand-giants-oversight-states",
    "headline": "Four states sue US and Chinese AI giants in demand for safety oversight",
-   "score": 60.1,
+   "score": 60.0,
    "bar": 12,
    "outlets": 8
-  },
-  {
-   "key": "admitted-affairs-foreign-nationals-sources",
-   "headline": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-   "score": 48,
-   "bar": 12,
-   "outlets": 7
   },
   {
    "key": "billion-expand-memory-micron-partnership",
@@ -23,6 +16,13 @@
    "outlets": 7
   },
   {
+   "key": "admitted-affairs-foreign-nationals-sources",
+   "headline": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+   "score": 44,
+   "bar": 12,
+   "outlets": 6
+  },
+  {
    "key": "crisis-financial-huang-jensen-nvidia",
    "headline": "Trump says he had to back Nvidia CEO Jensen Huang to avoid financial crisis",
    "score": 34,
@@ -30,7 +30,7 @@
    "outlets": 4
   },
   {
-   "key": "agents-booting-india-launches-whatsapp",
+   "key": "agents-booting-launches-rival-whatsapp",
    "headline": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
    "score": 34,
    "bar": 12,
