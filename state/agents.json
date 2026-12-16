@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-16T13:53:00+08:00",
+ "generated_myt": "2026-12-16T13:53:05+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49729699909",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261216-1350-meta-launches-muse-ai-agent-in-india-day"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-16T13:07:14+08:00",
+   "status": "held",
+   "last_myt": "2026-12-16T13:53:05+08:00",
    "secs": null,
-   "action": "Telegram sent; IG auto-post off",
-   "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261216-1350-meta-launches-muse-ai-agent-in-india-day"
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T07:22:32+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: \"The company's investigation is ongoing, and th",
-   "secs": 3.7,
-   "story_id": "20261216-0720-allstate-investigates-ai-driven-cyberatt"
-  },
   {
    "at": "2026-12-16T07:22:41+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "error",
    "action": "Review failed: no slides to review",
    "secs": 0.0,
+   "story_id": "20261216-1350-meta-launches-muse-ai-agent-in-india-day"
+  },
+  {
+   "at": "2026-12-16T13:53:05+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261216-1350-meta-launches-muse-ai-agent-in-india-day"
   }
  ]
