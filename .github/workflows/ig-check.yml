@@ -37,7 +37,7 @@ jobs:
               if w:
                   try:
                       wu = publish.api("GET", w, fields="username").get("username", "")
-                      print("personal account username is wilson.beyondai:", wu.lower() == "wilson.beyondai", "| lookup worked")
+                      print("personal account username is wilson.beyondai:", wu.lower() == "wilson.beyondai", "| is wilson.learn.ai:", wu.lower() == "wilson.learn.ai", "| length:", len(wu), "| starts with wilson:", wu.lower().startswith("wilson"))
                   except SystemExit as e2:
                       print("personal account lookup failed:", str(e2)[:200])
           except SystemExit as e:
