@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "16 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "据中国官媒报道\n习近平与特朗普\n同意芯片合作",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "person",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261216-1540-china-us-agree-to-cooperate-on-chips/web_8c52f1d6.jpg",
+   "credit": "图片：IE University",
+   "_src": "https://www.ie.edu/insights/articles/xi-jinping-the-man-shaping-the-21st-century/",
+   "crop": [
+    100,
+    50,
+    15
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261216-1540-china-us-agree-to-cooperate-on-chips/web_33a1e848.jpg",
+   "bg_credit": "背景：Ars Technica",
+   "_bg_src": "https://arstechnica.com/information-technology/2023/06/nvidias-new-ai-superchip-combines-cpu-and-gpu-to-train-monster-ai-systems/",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261216-1540-china-us-agree-to-cooperate-on-chips/cut_main.png"
+  }
+ ]
+}

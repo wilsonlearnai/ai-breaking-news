@@ -957,5 +957,12 @@
   "audience_fit": 4,
   "reason": "New multibillion-dollar Amazon–STMicro deal for AI data centre laser chips, reported by Reuters.",
   "outlets": 2
+ },
+ "agree-china-chips-cooperate": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 5,
+  "reason": "New US-China agreement to cooperate on chips, reported by multiple outlets including Malaysian ones.",
+  "outlets": 4
  }
 }

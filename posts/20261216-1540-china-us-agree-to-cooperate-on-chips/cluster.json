@@ -1,0 +1,63 @@
+{
+ "key": "agree-china-chips-cooperate",
+ "score": 23.9,
+ "outlets": 4,
+ "tech": 4,
+ "my": true,
+ "age_h": 3.1,
+ "headline": "China, US Agree To Cooperate On Chips",
+ "first_seen": "2026-12-16T04:33:00+00:00",
+ "sources": [
+  {
+   "outlet": "BusinessToday",
+   "title": "China, US Agree To Cooperate On Chips",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZnNmRVphRVZ2N2NfUHFKazIySlVfRXA4TDgyRWo0MWtpMDFWbHZRZWtmaS1sQ1QxdHhfVUhwZWF5WllCMzdsTUxybmFnekxLM3oySHFjX0s1ZUwyRVhlcVBPNTZSaWoxOWpaQWJ6dGkxc3FLMUU5QUh6djlIM01JX09CdS1sOUphTWZOV1lad1d3VHByYzg5WEpNak9Ma3pUS2JUS1VRS0l0SFhhVHZoeS1TSmJWZ2FlUzhzcWRFVmZPMGN1MFNpVk0tWXljck1SdnB3Q2dITDg0aGR0cFZOdE56MWQwcklBSWZqYmVOMFk3Vzg?oc=5",
+   "date": "2026-12-16T07:33:07+00:00",
+   "summary": "China, US Agree To Cooperate On Chips BusinessToday Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.77
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "China, US agree to cooperate on chips in Xi-Trump talks",
+   "url": "https://www.channelnewsasia.com/east-asia/china-us-trump-xi-talks-ai-chip-coorperation-6719536",
+   "date": "2026-12-16T04:33:00+00:00",
+   "summary": "China and the US should \"remain committed to their constructive relationship of strategic stability\", President Xi Jinping was quoted by Xinhua as saying.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--BbiM42Tr--/c_crop,h_1125,w_2000,x_0,y_62/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/16/afp_20261215_e2mb6rh_v2_highres_776603215_mod.jpg?itok=-VZ-1Nt_",
+   "readable": true,
+   "rel": 0.71
+  },
+  {
+   "outlet": "The Edge Malaysia",
+   "title": "China says Trump vowed to ‘cooperate’ on chips during Xi dinner",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tYzVFQlV2UjNHZzI3ZHNHX0VieHN4Q29lVVVSOUdXRE1mSHJSV05rTUc1aVhRRHVFTzluQ1NVdWRvM0NHM3R1OEJtTFFrNDIy?oc=5",
+   "date": "2026-12-16T05:02:12+00:00",
+   "summary": "China says Trump vowed to ‘cooperate’ on chips during Xi dinner The Edge Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.52
+  },
+  {
+   "outlet": "Straits Times Tech",
+   "title": "Xi, Trump agree to cooperate in semiconductor sector: Chinese state media",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYUZJV2pwQ2s3RWotcUlCVlE0VEY3RDE1dzF5UEhDV29kamVXQ1N2T2xLdnl6MXpETFk2dlBpMXlFX1lUZW90NElxWnJJVEZVSFc0a2tfekV1enFlaWk4bFA5ejdRSUdxVW1RaWRFRFUyNzRleTRjREcxelFNQ2VkT1VCTHc3aF9ER1FZdEd4RmNvbGluY3BiQmRubHNvTTNWc3poNkp4bFBWTFVTTUg5VU11SVJzUQ?oc=5",
+   "date": "2026-12-16T05:10:00+00:00",
+   "summary": "Xi, Trump agree to cooperate in semiconductor sector: Chinese state media The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.46
+  }
+ ],
+ "lane": "multi",
+ "bar": 8,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 5,
+  "reason": "New US-China agreement to cooperate on chips, reported by multiple outlets including Malaysian ones.",
+  "outlets": 4
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One concrete action: Xi and Trump agreed to cooperate on chips, per Xinhua.",
+ "slide_plan_reason": "The poster states the single chip-cooperation agreement reported by Chinese state media.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "据中国官媒报道\n习近平与特朗普\n同意芯片合作",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Xi_Jinping",
+   "source": "CNA / Xinhua",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Xi Jinping Donald Trump meeting",
+   "bg_query": "Nvidia GPU chip",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "北京，12月16日 —— 据中国官方媒体新华社报道，国家主席习近平与美国总统特朗普同意在半导体领域合作。",
+  "新华社称，双方在佛罗里达州会面，「同意在芯片领域合作，实现互利共赢」。",
+  "新华社还说，两国元首就中美关系及共同关切的问题深入交换意见，并达成重要共识。这是两人今年的第四次面对面会晤。",
+  "此前，美国一直设法阻止中国取得最先进的芯片，以延缓北京在人工智能技术上的进展。",
+  "来源：CNA / Xinhua"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#芯片"
+ ],
+ "facts": [
+  {
+   "claim": "Xi and Trump agreed to cooperate in semiconductors during meeting in Florida, per Chinese state media",
+   "verbatim": "agreed to cooperate\" in the semiconductors sector during a meeting in Florida, Chinese state media reported on Wednesday (Dec 16)",
+   "url": "https://www.channelnewsasia.com/east-asia/china-us-trump-xi-talks-ai-chip-coorperation-6719536"
+  },
+  {
+   "claim": "Xinhua quote on chip cooperation",
+   "verbatim": "Both sides agreed to cooperate in the chip sector to achieve mutual benefit and win-win outcomes,\" state news agency Xinhua said",
+   "url": "https://www.channelnewsasia.com/east-asia/china-us-trump-xi-talks-ai-chip-coorperation-6719536"
+  },
+  {
+   "claim": "in-depth exchange and consensus",
+   "verbatim": "had an in-depth exchange on China–US relations and issues of mutual concern, and reached important consensus",
+   "url": "https://www.channelnewsasia.com/east-asia/china-us-trump-xi-talks-ai-chip-coorperation-6719536"
+  },
+  {
+   "claim": "fourth face-to-face meeting of the year",
+   "verbatim": "After their fourth face-to-face meeting of the year, Xi hailed 2026",
+   "url": "https://www.channelnewsasia.com/east-asia/china-us-trump-xi-talks-ai-chip-coorperation-6719536"
+  },
+  {
+   "claim": "US sought to stop China acquiring advanced chips",
+   "verbatim": "The United States has sought to stop China acquiring the most advanced chips in an effort to hold back Beijing's progress in artificial intelligence technology",
+   "url": "https://www.channelnewsasia.com/east-asia/china-us-trump-xi-talks-ai-chip-coorperation-6719536"
+  }
+ ]
+}
