@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-17T05:18:09+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49906684666",
+ "generated_myt": "2026-12-17T05:21:03+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49907682139",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-17T05:16:10+08:00",
-   "secs": 24.3,
-   "action": "Picked: Google launches its most powerful cyber AI model as rival labs weigh hacking risks (1 outlet(s), AI: launch 4/5)",
-   "story_id": "20261217-0515-google-launches-its-most-powerful-cyber"
+   "status": "skipped",
+   "last_myt": "2026-12-17T05:21:03+08:00",
+   "secs": 16.1,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T03:22:58+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 1.7,
-   "story_id": "20261217-0320-200-million-worth-of-nvidia-chips-found"
-  },
   {
    "at": "2026-12-17T03:22:58+08:00",
    "agent": "reviewer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhBjPRjjQBE/",
    "secs": null,
    "story_id": "20261217-0515-google-launches-its-most-powerful-cyber"
+  },
+  {
+   "at": "2026-12-17T05:21:03+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 16.1,
+   "story_id": null
   }
  ]
 }
