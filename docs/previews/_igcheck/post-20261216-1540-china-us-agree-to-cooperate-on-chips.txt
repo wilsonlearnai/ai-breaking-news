@@ -1,2 +1,2 @@
 @news_beyondai ok, 1 slides
-IG API error on 17841424470244483/media: {"error":{"message":"Invalid user id","code":110,"type":"OAuthException","error_subcode":2207018,"is_transient":false,"error_user_msg":"The following user(s) cannot be accessed: wilson.learn.ai","error_user_title":"Cannot load user with a private profile or invalid username","fbtrace_id":"AsBf9gRvmrluYbsh1FAnkwy"}}
+IG API error on 17841424470244483/media: {"error":{"message":"Invalid user id","code":110,"type":"OAuthException","error_subcode":2207018,"is_transient":false,"error_user_msg":"The following user(s) cannot be accessed: wilson.beyondai","error_user_title":"Cannot load user with a private profile or invalid username","fbtrace_id":"AaYwj-DdSM4DCMMIJHcu0Xq"}}
