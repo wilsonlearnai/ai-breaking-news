@@ -880,5 +880,12 @@
   "audience_fit": 2,
   "reason": "Video hands-on trial of a government chatbot; feature, not a concrete new event.",
   "outlets": 1
+ },
+ "acknowledged-affairs-foreigners-nvidia-sources": {
+  "breaking": true,
+  "type": "analysis",
+  "audience_fit": 4,
+  "reason": "Reuters sources on Nvidia CEO's personal affairs and national security scrutiny; personal, not tech product news.",
+  "outlets": 2
  }
 }
