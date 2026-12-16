@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-17T00:10+08:00",
+ "generated_myt": "2026-12-17T00:16+08:00",
  "top": [
   {
    "key": "chinese-demand-oversight-safety-states",
@@ -11,7 +11,7 @@
   {
    "key": "billion-expand-memory-micron-partnership",
    "headline": "Micron, Apple expand partnership with $8.5 billion deal for US-made memory chips",
-   "score": 48.2,
+   "score": 48.1,
    "bar": 12,
    "outlets": 7
   },
@@ -23,18 +23,18 @@
    "outlets": 6
   },
   {
-   "key": "agents-booting-india-launches-whatsapp",
+   "key": "avoid-crisis-financial-jensen-nvidia",
+   "headline": "Trump says he had to back Nvidia CEO Jensen Huang to avoid financial crisis",
+   "score": 34,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "agents-booting-launches-rival-whatsapp",
    "headline": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
    "score": 34,
    "bar": 12,
    "outlets": 6
-  },
-  {
-   "key": "china-guardrails-may-set-trump",
-   "headline": "Trump says he may set up AI guardrails with China's Xi",
-   "score": 28,
-   "bar": 12,
-   "outlets": 4
   }
  ]
 }

@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-17T00:12:48+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49842388564",
+ "generated_myt": "2026-12-17T00:16:18+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49843527900",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-17T00:11:20+08:00",
-   "secs": 25.6,
-   "action": "Picked: EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say (4 outlet(s), AI: funding 4/5)",
-   "story_id": "20261217-0010-exclusive-openai-faces-resistance-from-b"
+   "status": "skipped",
+   "last_myt": "2026-12-17T00:16:18+08:00",
+   "secs": 16.2,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T13:57:49+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 4.2,
-   "story_id": "20261216-1355-personal-data-of-about-80-000-customers"
-  },
   {
    "at": "2026-12-16T13:57:55+08:00",
    "agent": "publisher",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; IG auto-post off",
    "secs": null,
    "story_id": "20261217-0010-exclusive-openai-faces-resistance-from-b"
+  },
+  {
+   "at": "2026-12-17T00:16:18+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 16.2,
+   "story_id": null
   }
  ]
 }
