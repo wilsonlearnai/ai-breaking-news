@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-17T01:48:06+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49863103786",
+ "generated_myt": "2026-12-17T01:51:19+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49864144014",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-17T01:46:09+08:00",
-   "secs": 16.1,
-   "action": "Picked: Anthropic in talks for $17 billion financing to buy Nvidia chips, Bloomberg News reports (2 outlet(s), AI: funding 4/5)",
-   "story_id": "20261217-0145-anthropic-in-talks-for-17-billion-financ"
+   "status": "skipped",
+   "last_myt": "2026-12-17T01:51:19+08:00",
+   "secs": 16.9,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T00:03:05+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 15.3,
-   "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
-  },
   {
    "at": "2026-12-17T00:03:10+08:00",
    "agent": "reviewer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhBLNEzCaZk/",
    "secs": null,
    "story_id": "20261217-0145-anthropic-in-talks-for-17-billion-financ"
+  },
+  {
+   "at": "2026-12-17T01:51:19+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 16.9,
+   "story_id": null
   }
  ]
 }
