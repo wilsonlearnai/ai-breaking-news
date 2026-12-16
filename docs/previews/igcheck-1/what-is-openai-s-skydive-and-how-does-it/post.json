@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "16 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "OpenAI 推出\nSkydive\n语音控制电脑",
+   "layout": "poster",
+   "source": "CNBC",
+   "cutout_kind": "person",
+   "photo": "/tmp/dry/what-is-openai-s-skydive-and-how-does-it/web_945398d4.jpg",
+   "credit": "图片：WSJ",
+   "_src": "https://www.wsj.com/tech/ai/openai-sam-altman-investments-004fc785",
+   "crop": [
+    100,
+    50,
+    15
+   ],
+   "bg": "/tmp/dry/what-is-openai-s-skydive-and-how-does-it/web_9d099c68.jpg",
+   "bg_credit": "背景：MakeUseOf",
+   "_bg_src": "https://www.makeuseof.com/features-make-chatgpt-desktop-app-better-than-website/",
+   "cutout": "/tmp/dry/what-is-openai-s-skydive-and-how-does-it/cut_main.png"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+[
+ {
+  "headline": "What is OpenAI’s Skydive, and how does it let ChatGPT run your computer?",
+  "outlets": [
+   "Straits Times Tech",
+   "Reuters",
+   "The Star Tech",
+   "The Star",
+   "BusinessToday",
+   "VentureBeat",
+   "CNBC"
+  ],
+  "dir": "what-is-openai-s-skydive-and-how-does-it",
+  "gate": {
+   "score": 47,
+   "bar": 8,
+   "outlets": 7,
+   "tech": 6,
+   "age_h": 41.9,
+   "readable": [
+    "VentureBeat",
+    "CNBC"
+   ],
+   "unreadable": [
+    "Straits Times Tech",
+    "Reuters",
+    "The Star Tech",
+    "The Star",
+    "BusinessToday"
+   ],
+   "seen_similar": [
+    "chatgpt-claims-computer-openai-skydive"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "OpenAI 推出 Skydive，据称比现有 computer use 快 10 倍以上。",
+  "slide_plan_reason": "One concrete action: OpenAI launches Skydive for voice control of a computer, with the 10x speed claim.",
+  "stage_secs": {
+   "write": 22.2,
+   "verify": 0.0,
+   "assemble": 66.4,
+   "review": 6.9
+  },
+  "detect_secs": 16.3,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]
