@@ -1,19 +1,12 @@
 {
- "generated_myt": "2026-12-16T15:30+08:00",
+ "generated_myt": "2026-12-16T15:35+08:00",
  "top": [
   {
    "key": "approval-assisted-driving-gets-tesla",
    "headline": "Tesla gets EU approval for assisted driving",
-   "score": 50,
+   "score": 56,
    "bar": 12,
-   "outlets": 8
-  },
-  {
-   "key": "admitted-affairs-foreign-nationals-sources",
-   "headline": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-   "score": 44,
-   "bar": 12,
-   "outlets": 6
+   "outlets": 9
   },
   {
    "key": "chatgpt-computer-does-openai-skydive",
@@ -35,6 +28,13 @@
    "score": 34,
    "bar": 12,
    "outlets": 6
+  },
+  {
+   "key": "$22.6-billion-chipmaking-plant-texas",
+   "headline": "TSMC Picks Site for $22.6 Billion Chipmaking Plant in Texas",
+   "score": 34,
+   "bar": 12,
+   "outlets": 4
   }
  ]
 }
