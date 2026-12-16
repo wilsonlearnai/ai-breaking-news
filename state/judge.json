@@ -1062,5 +1062,40 @@
   "audience_fit": 4,
   "reason": "Meta and partners disrupt Myanmar scam centre connectivity; relevant to Southeast Asia scam concerns.",
   "outlets": 1
+ },
+ "bloomberg-duties-kimberly-nvidia-powell": {
+  "breaking": false,
+  "type": "people",
+  "audience_fit": 3,
+  "reason": "Nvidia executive on leave, duties shifted; minor personnel reshuffle, limited public impact.",
+  "outlets": 4
+ },
+ "anthropic-google-openai-states-ultrahazardous": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 5,
+  "reason": "US states sue OpenAI, Anthropic, Google demanding AI safety mandates and liability.",
+  "outlets": 2
+ },
+ "anthropic-billion-bloomberg-financing-nvidia": {
+  "breaking": true,
+  "type": "funding",
+  "audience_fit": 4,
+  "reason": "Anthropic reportedly in talks for $17B financing to buy Nvidia chips.",
+  "outlets": 2
+ },
+ "california-million-nvidia-tractor-trailers": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "$200M of Nvidia chips found in stolen trucks; Congress scrutiny of chip distribution.",
+  "outlets": 2
+ },
+ "amazon-delivery-disrupt-model-safety": {
+  "breaking": false,
+  "type": "policy",
+  "audience_fit": 2,
+  "reason": "NYC delivery safety bill affecting Amazon logistics; mostly operations, little tech angle.",
+  "outlets": 2
  }
 }

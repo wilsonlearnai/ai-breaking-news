@@ -1,0 +1,88 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": true,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Four US states suing nine AI companies is the single standalone fact.",
+ "slide_plan_reason": "One poster: 4 states file a joint federal complaint naming 9 AI companies.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "美国4州起诉\nOpenAI 等9家\nAI 公司",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "BBC / NYT",
+   "hero": "",
+   "sub": "指控，未证实",
+   "bg_wiki": "",
+   "front_query": "OpenAI office San Francisco",
+   "bg_query": "Alphabet Googleplex headquarters Mountain View",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月16日 —— 美国肯塔基州、新罕布什尔州、新墨西哥州和罗得岛州的总检察长提交联合联邦诉状，要求法院阻止大型公司开发他们所称的 “ultrahazardous” AI。",
+  "诉状点名 Anthropic、Google 母公司 Alphabet、Meta、OpenAI、SpaceX，以及中国的 Alibaba、DeepSeek、Moonshot AI 和 Z.ai。",
+  "总检察长要求法院下令实施多项安全措施，包括独立监督，并让公司为其模型造成的伤害承担责任。他们也要求这些公司把“至少 10% 的算力”用于安全研究。",
+  "诉状指控这些公司存在疏忽、公共妨害（public nuisance）以及侵犯儿童隐私。以上均为指控，未证实。",
+  "「AI race 对我们的州和社会构成迫在眉睫的危险，行动不能等。」罗得岛州总检察长 Peter Neronha 说。",
+  "诉讼聚焦 AI 带来的风险，不寻求任何经济处罚，也不限制常用的商业 AI。BBC 已就此联系被点名的公司置评。",
+  "来源：BBC / NYT"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#AI监管"
+ ],
+ "facts": [
+  {
+   "claim": "Four states filed joint federal complaint against firms",
+   "verbatim": "Four US states have filed a joint federal complaint seeking to block major firms from developing what they call \"ultrahazardous\" AI which could hurt humans.",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "States named",
+   "verbatim": "Attorneys general from Kentucky, New Hampshire, New Mexico and Rhode Island are asking a court to mandate several safety measures",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Companies named",
+   "verbatim": "The companies named in the complaint are US firms Anthropic, Google parent Alphabet, Meta, OpenAI and SpaceX, as well as the Chinese AI companies Alibaba, DeepSeek, Moonshot AI and Z.ai.",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Neronha quote",
+   "verbatim": "The AI race poses immediate danger to our state and our society, and action cannot wait,\" said Rhode Island AG Peter Neronha.",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Negligence, nuisance, children's privacy claims",
+   "verbatim": "It also claims there are issues of negligence, public nuisance, and violations of children's privacy.",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "10% computing power",
+   "verbatim": "They want \"at least 10% of computing power\" from the firms to be used specifically for safety research",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "No financial penalties",
+   "verbatim": "The lawsuit is focused on the risks posed by AI and is not seeking any financial penalties or restraint of commonly used commercial AI.",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "BBC approached firms",
+   "verbatim": "The BBC has approached the firms named in the complaint for comment.",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+  }
+ ]
+}
