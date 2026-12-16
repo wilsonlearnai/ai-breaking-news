@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-16T14:36+08:00",
+ "generated_myt": "2026-12-16T15:31+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-16T14:35+08:00",
+ "last_run_myt": "2026-12-16T15:30+08:00",
  "runs_24h": 288,
  "failed_runs_24h": 0,
  "avg_gap_min": 5.0,
  "max_gap_min": 10.1,
  "stories_24h": {
   "ready": 8,
-  "held": 6,
+  "held": 7,
   "error": 1
  },
  "stories": [
@@ -102,6 +102,12 @@
    "status": "ready",
    "headline": "Personal data of about 80,000 customers of Chan Brothers Group exposed after data breach; PDPC investigating",
    "why": ""
+  },
+  {
+   "at": "2026-12-16T15:25+08:00",
+   "status": "held",
+   "headline": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips",
+   "why": "no real photo found for the poster"
   }
  ],
  "failing_feeds": {},
