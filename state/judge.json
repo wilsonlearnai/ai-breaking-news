@@ -1027,5 +1027,12 @@
   "audience_fit": 3,
   "reason": "CNBC analysis of Apple tying advanced Siri AI to paid iCloud+ tiers.",
   "outlets": 1
+ },
+ "commerce-lutnick-questions-scandal-secretary": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Preview of upcoming Senate testimony; questions list, not a concrete new event.",
+  "outlets": 1
  }
 }

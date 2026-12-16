@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "No real problems found. The headline is fully visible with no cut-off or overlap. The photo is a fab facility that fits the Micron story. No blank area, no raw English sentence, and no face problem. The caption fact_check finding concerns text that isn't on the poster image, so I left it alone.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: caption has an untranslated English phrase: 'While memory for consumer products remains constra' (translate it into Chinese)",
+   "fix": "change the slide so this rule passes, using only the sources"
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-17T00:03:31+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49840180340",
+ "generated_myt": "2026-12-17T00:07:30+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49841243120",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-17T00:02:13+08:00",
-   "secs": 70.0,
-   "action": "Picked: Four states sue US and Chinese AI giants in demand for safety oversight (8 outlet(s), AI: legal 5/5)",
-   "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
+   "last_myt": "2026-12-17T00:06:12+08:00",
+   "secs": 25.3,
+   "action": "Picked: Micron, Apple expand partnership with $8.5 billion deal for US-made memory chips (7 outlet(s), AI: deal 4/5)",
+   "story_id": "20261217-0005-micron-apple-expand-partnership-with-8-5"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-17T00:03:24+08:00",
+   "last_myt": "2026-12-17T00:07:28+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
+   "story_id": "20261217-0005-micron-apple-expand-partnership-with-8-5"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-17T00:03:24+08:00",
+   "last_myt": "2026-12-17T00:07:28+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
+   "story_id": "20261217-0005-micron-apple-expand-partnership-with-8-5"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-17T00:03:26+08:00",
-   "secs": 2.6,
+   "last_myt": "2026-12-17T00:07:29+08:00",
+   "secs": 1.2,
    "action": "no real photo found for the poster",
-   "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
+   "story_id": "20261217-0005-micron-apple-expand-partnership-with-8-5"
   },
   "reviewer": {
    "status": "error",
-   "last_myt": "2026-12-17T00:03:26+08:00",
+   "last_myt": "2026-12-17T00:07:30+08:00",
    "secs": 0.0,
    "action": "Review failed: no slides to review",
-   "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
+   "story_id": "20261217-0005-micron-apple-expand-partnership-with-8-5"
   },
   "publisher": {
    "status": "held",
@@ -46,78 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T13:07:01+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
-  },
-  {
-   "at": "2026-12-16T13:07:01+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
-  },
-  {
-   "at": "2026-12-16T13:07:07+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Fixed after 1 rewrite",
-   "secs": 3.2,
-   "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
-  },
-  {
-   "at": "2026-12-16T13:07:14+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; IG auto-post off",
-   "secs": null,
-   "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
-  },
-  {
-   "at": "2026-12-16T13:11:22+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 19.6,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-16T13:51:25+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp (3 outlet(s), AI: launch 4/5)",
-   "secs": 26.8,
-   "story_id": "20261216-1350-meta-launches-muse-ai-agent-in-india-day"
-  },
-  {
-   "at": "2026-12-16T13:51:46+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · Meta 在拥有逾5亿 WhatsApp 用户的印度推出 Muse，是单一且清楚的新闻事实。 · 海报只讲 Meta 在印度推出 Muse AI agent 这一件事。)",
-   "secs": 15.0,
-   "story_id": "20261216-1350-meta-launches-muse-ai-agent-in-india-day"
-  },
-  {
-   "at": "2026-12-16T13:51:46+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261216-1350-meta-launches-muse-ai-agent-in-india-day"
-  },
-  {
-   "at": "2026-12-16T13:52:46+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 45.5,
-   "story_id": "20261216-1350-meta-launches-muse-ai-agent-in-india-day"
-  },
   {
    "at": "2026-12-16T13:52:51+08:00",
    "agent": "reviewer",
@@ -525,6 +453,78 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
+  },
+  {
+   "at": "2026-12-17T00:06:12+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Micron, Apple expand partnership with $8.5 billion deal for US-made memory chips (7 outlet(s), AI: deal 4/5)",
+   "secs": 25.3,
+   "story_id": "20261217-0005-micron-apple-expand-partnership-with-8-5"
+  },
+  {
+   "at": "2026-12-17T00:06:27+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The US$8.5B Apple-Micron deal is the one striking number that stands alone. · One poster: Apple and Micron's US$8.5B deal fo",
+   "secs": 10.1,
+   "story_id": "20261217-0005-micron-apple-expand-partnership-with-8-5"
+  },
+  {
+   "at": "2026-12-17T00:06:27+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'While memory for consumer products remains constra' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261217-0005-micron-apple-expand-partnership-with-8-5"
+  },
+  {
+   "at": "2026-12-17T00:07:14+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 23.7,
+   "story_id": "20261217-0005-micron-apple-expand-partnership-with-8-5"
+  },
+  {
+   "at": "2026-12-17T00:07:18+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'While memory for consumer products remains con",
+   "secs": 4.0,
+   "story_id": "20261217-0005-micron-apple-expand-partnership-with-8-5"
+  },
+  {
+   "at": "2026-12-17T00:07:28+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261217-0005-micron-apple-expand-partnership-with-8-5"
+  },
+  {
+   "at": "2026-12-17T00:07:28+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261217-0005-micron-apple-expand-partnership-with-8-5"
+  },
+  {
+   "at": "2026-12-17T00:07:29+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 1.2,
+   "story_id": "20261217-0005-micron-apple-expand-partnership-with-8-5"
+  },
+  {
+   "at": "2026-12-17T00:07:30+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.0,
+   "story_id": "20261217-0005-micron-apple-expand-partnership-with-8-5"
   }
  ]
 }

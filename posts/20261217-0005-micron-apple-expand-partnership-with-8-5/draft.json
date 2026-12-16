@@ -1,0 +1,76 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The US$8.5B Apple-Micron deal is the one striking number that stands alone.",
+ "slide_plan_reason": "One poster: Apple and Micron's US$8.5B deal for US-made memory chips.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Apple 与 Micron\n宣布 US$8.5B\n美国产芯片合作",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC / CNA / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Micron Virginia facility Manassas",
+   "bg_query": "Apple Park Cupertino headquarters",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月16日 —— Apple 与 Micron 宣布扩大合作，涉及价值 US$8.5B 的资金承诺，在美国制造 memory chip。",
+  "Micron 与 Apple 将共同开发用于 iPhone 制造商自家 5G cellular modem 的 memory chip，预计 2028 年开始生产。Micron 将在 Virginia 工厂投资超过 US$1B 扩充产能。",
+  "「虽然消费级产品的 memory 依然供应紧张，但我们今天的宣布是朝生产全新美国制造 memory 迈出的一步。」Apple CEO John Ternus 在声明中说。",
+  "此前，Micron 已宣布计划到 2035 年在美国 memory 制造与研发投资超过 US$250B，Apple 则承诺在美国供应链投资 US$600B。",
+  "来源：CNBC / CNA / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Apple"
+ ],
+ "facts": [
+  {
+   "claim": "US$8.5B deal to make memory chips in US",
+   "verbatim": "Micron and Apple said on Wednesday they have expanded their partnership with financial commitments worth $8.5 billion to manufacture memory chips in the United States.",
+   "url": "https://www.channelnewsasia.com/business/micron-apple-expand-partnership-85-billion-deal-us-made-memory-chips-6720786"
+  },
+  {
+   "claim": "5G modems, production 2028",
+   "verbatim": "Micron and Apple will together develop memory chips for the iPhone maker's in-house 5G cellular modems, with production expected to begin in 2028 and continue beyond 2030.",
+   "url": "https://www.channelnewsasia.com/business/micron-apple-expand-partnership-85-billion-deal-us-made-memory-chips-6720786"
+  },
+  {
+   "claim": "Virginia investment over US$1B",
+   "verbatim": "Micron will invest more than $1 billion to expand capacity at its Virginia facility",
+   "url": "https://www.channelnewsasia.com/business/micron-apple-expand-partnership-85-billion-deal-us-made-memory-chips-6720786"
+  },
+  {
+   "claim": "Micron US$250B plan through 2035",
+   "verbatim": "Micron's previously announced plans to invest more than $250 billion in US memory manufacturing and research and development through 2035.",
+   "url": "https://www.channelnewsasia.com/business/micron-apple-expand-partnership-85-billion-deal-us-made-memory-chips-6720786"
+  },
+  {
+   "claim": "Apple US$600B commitment",
+   "verbatim": "Apple, meanwhile, has committed to invest $600 billion in its US supply chain.",
+   "url": "https://www.channelnewsasia.com/business/micron-apple-expand-partnership-85-billion-deal-us-made-memory-chips-6720786"
+  },
+  {
+   "claim": "Ternus quote",
+   "verbatim": "While memory for consumer products remains constrained, our announcement today is a step forward in producing new American-made memory",
+   "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "17 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Apple 与 Micron\n宣布 US$85亿\n美国产芯片合作",
+   "layout": "poster",
+   "source": "CNBC",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261217-0005-micron-apple-expand-partnership-with-8-5/web_913bc6af.jpg",
+   "credit": "图片：Manufacturing Dive",
+   "_src": "https://www.manufacturingdive.com/news/micron-technology-plans-2-17-billion-manassas-virginia-plant-expansion/736275/",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}
