@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-16T15:28:00+08:00",
+ "generated_myt": "2026-12-16T15:28:04+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49743573927",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261216-1525-stmicroelectronics-strikes-multibillion"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-16T13:57:55+08:00",
+   "status": "held",
+   "last_myt": "2026-12-16T15:28:04+08:00",
    "secs": null,
-   "action": "Telegram sent; IG auto-post off",
-   "story_id": "20261216-1355-personal-data-of-about-80-000-customers"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261216-1525-stmicroelectronics-strikes-multibillion"
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T08:37:08+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 29.9,
-   "story_id": "20261216-0835-french-lawmakers-pass-bill-expanding-cyb"
-  },
   {
    "at": "2026-12-16T08:37:16+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "error",
    "action": "Review failed: no slides to review",
    "secs": 0.0,
+   "story_id": "20261216-1525-stmicroelectronics-strikes-multibillion"
+  },
+  {
+   "at": "2026-12-16T15:28:04+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261216-1525-stmicroelectronics-strikes-multibillion"
   }
  ]
