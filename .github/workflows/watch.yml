@@ -129,8 +129,8 @@ jobs:
         id: ig
         if: steps.run.outputs.status == 'ready' && vars.AUTO_POST == 'on' && inputs.dry != true
         env:
-          IG_TOKEN: ${{ secrets.IG_TOKEN }}
-          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_TOKEN: ${{ secrets.WILSON_IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.NEWS_IG_USER_ID }}
           PUBLISH_SHA: ${{ steps.save.outputs.sha }}
         run: |
           python breaking/publish.py "${{ steps.run.outputs.post_dir }}"

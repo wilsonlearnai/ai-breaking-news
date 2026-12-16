@@ -15,8 +15,8 @@ jobs:
         with: { fetch-depth: 2 }
       - name: Check token and account
         env:
-          IG_TOKEN: ${{ secrets.IG_TOKEN }}
-          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_TOKEN: ${{ secrets.WILSON_IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.NEWS_IG_USER_ID }}
         run: |
           mkdir -p docs/previews/_igcheck
           F=$(git diff --name-only HEAD~1 HEAD -- 'dryrun-requests/igcheck-*.json' | tail -1)
