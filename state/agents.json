@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-17T06:55:54+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49925939357",
+ "generated_myt": "2026-12-17T07:36:47+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49932998047",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-17T06:55:54+08:00",
-   "secs": 16.1,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-17T07:35:52+08:00",
+   "secs": 15.8,
+   "action": "Picked: EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say (2 outlet(s), AI: deal 4/5)",
+   "story_id": "20261217-0735-exclusive-spacex-developing-in-house-ai"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-17T06:51:35+08:00",
-   "secs": 13.9,
-   "action": "Wrote 1 poster + caption (numbers · The most solid, confirmed fact is that New York's attorney general opened an investigation into Nvid · One poster states the",
-   "story_id": "20261217-0650-nvidia-boss-huang-admitted-more-sexual-e"
+   "last_myt": "2026-12-17T07:36:12+08:00",
+   "secs": 15.2,
+   "action": "Wrote 1 poster + caption (numbers · The single fact is SpaceX developing an in-house AI chip with Broadcom, per two sources. · One standalone fact: SpaceX and B",
+   "story_id": "20261217-0735-exclusive-spacex-developing-in-house-ai"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-17T06:51:35+08:00",
+   "last_myt": "2026-12-17T07:36:12+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261217-0650-nvidia-boss-huang-admitted-more-sexual-e"
+   "story_id": "20261217-0735-exclusive-spacex-developing-in-house-ai"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-17T06:52:20+08:00",
-   "secs": 31.6,
+   "last_myt": "2026-12-17T07:36:44+08:00",
+   "secs": 18.4,
    "action": "Rendered 1 slides",
-   "story_id": "20261217-0650-nvidia-boss-huang-admitted-more-sexual-e"
+   "story_id": "20261217-0735-exclusive-spacex-developing-in-house-ai"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-17T06:52:25+08:00",
-   "secs": 5.0,
-   "action": "Looks good (1 small notes)",
-   "story_id": "20261217-0650-nvidia-boss-huang-admitted-more-sexual-e"
+   "last_myt": "2026-12-17T07:36:47+08:00",
+   "secs": 3.2,
+   "action": "Looks good",
+   "story_id": "20261217-0735-exclusive-spacex-developing-in-house-ai"
   },
   "publisher": {
    "status": "ok",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T03:32:15+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The picture is a cropped screenshot of the Ramp app's dashboard. It is full of small UI text, and the",
-   "secs": 4.4,
-   "story_id": "20261217-0331-ramp-s-valuation-soars-to-78-billion-as"
-  },
-  {
-   "at": "2026-12-17T03:32:26+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261217-0331-ramp-s-valuation-soars-to-78-billion-as"
-  },
-  {
-   "at": "2026-12-17T03:32:27+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 1.1,
-   "story_id": "20261217-0331-ramp-s-valuation-soars-to-78-billion-as"
-  },
-  {
-   "at": "2026-12-17T03:32:27+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.1,
-   "story_id": "20261217-0331-ramp-s-valuation-soars-to-78-billion-as"
-  },
-  {
-   "at": "2026-12-17T03:32:30+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261217-0331-ramp-s-valuation-soars-to-78-billion-as"
-  },
   {
    "at": "2026-12-17T03:36:10+08:00",
    "agent": "scout",
@@ -525,6 +485,46 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 16.1,
    "story_id": null
+  },
+  {
+   "at": "2026-12-17T07:35:52+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say (2 outlet(s), AI: deal 4/5)",
+   "secs": 15.8,
+   "story_id": "20261217-0735-exclusive-spacex-developing-in-house-ai"
+  },
+  {
+   "at": "2026-12-17T07:36:12+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single fact is SpaceX developing an in-house AI chip with Broadcom, per two sources. · One standalone fact: SpaceX and B",
+   "secs": 15.2,
+   "story_id": "20261217-0735-exclusive-spacex-developing-in-house-ai"
+  },
+  {
+   "at": "2026-12-17T07:36:12+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261217-0735-exclusive-spacex-developing-in-house-ai"
+  },
+  {
+   "at": "2026-12-17T07:36:44+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 18.4,
+   "story_id": "20261217-0735-exclusive-spacex-developing-in-house-ai"
+  },
+  {
+   "at": "2026-12-17T07:36:47+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.2,
+   "story_id": "20261217-0735-exclusive-spacex-developing-in-house-ai"
   }
  ]
 }

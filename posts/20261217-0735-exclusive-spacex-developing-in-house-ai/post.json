@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "17 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "SpaceX 联手\nBroadcom\n自研 AI chip",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "object",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261217-0735-exclusive-spacex-developing-in-house-ai/web_bbb4119c.jpg",
+   "credit": "图片：MIT Technology Review",
+   "_src": "https://www.technologyreview.com/2021/12/07/1041420/spacex-starship-rocket-solar-system-exploration/",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single fact is SpaceX developing an in-house AI chip with Broadcom, per two sources.",
+ "slide_plan_reason": "One standalone fact: SpaceX and Broadcom are developing an AI chip, with production as early as mid-2028.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "SpaceX 联手\nBroadcom\n自研 AI chip",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "SpaceX Starship rocket",
+   "bg_query": "Broadcom headquarters Palo Alto",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "旧金山，12月16日 —— 据两名知情人士透露，SpaceX 正与 Broadcom 开发一款 AI chip。",
+  "消息人士称，SpaceX 计划最早在 2028 年中生产这款 chip。",
+  "两人也表示，SpaceX 和 Broadcom 的 chip 设计有可能要到 2029 年才准备好进行 fabrication。",
+  "来源：Reuters / CNA"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#SpaceX"
+ ],
+ "facts": [
+  {
+   "claim": "SpaceX is developing an AI chip with Broadcom, per two people briefed",
+   "verbatim": "SpaceX is developing an AI chip with Broadcom, according to two people briefed on the plans",
+   "url": "https://www.channelnewsasia.com/business/exclusive-spacex-developing-in-house-ai-chip-broadcom-sources-say-6721486"
+  },
+  {
+   "claim": "Production as early as mid-2028",
+   "verbatim": "SpaceX plans to produce the chip as early as mid-2028, one of the people said.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-spacex-developing-in-house-ai-chip-broadcom-sources-say-6721486"
+  },
+  {
+   "claim": "Design may not be ready until 2029",
+   "verbatim": "it is possible SpaceX and Broadcom will not have the chip design ready for fabrication until 2029, both people said",
+   "url": "https://www.channelnewsasia.com/business/exclusive-spacex-developing-in-house-ai-chip-broadcom-sources-say-6721486"
+  }
+ ]
+}

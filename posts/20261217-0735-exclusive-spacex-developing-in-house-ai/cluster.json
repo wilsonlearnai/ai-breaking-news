@@ -1,0 +1,43 @@
+{
+ "key": "broadcom-developing-exclusive-sources-spacex",
+ "score": 15.5,
+ "outlets": 2,
+ "tech": 7,
+ "my": false,
+ "age_h": 2.5,
+ "headline": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say",
+ "first_seen": "2026-12-16T21:05:41+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Exclusive-SpaceX developing in-house AI chip with Broadcom, sources say",
+   "url": "https://www.channelnewsasia.com/business/exclusive-spacex-developing-in-house-ai-chip-broadcom-sources-say-6721486",
+   "date": "2026-12-16T21:05:41+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--Bc4rOPjJ--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-16T210541Z_1_LYNXNPEMBF25V_RTROPTP_3_SPACEX-CHIP-BROADCOM.JPG?itok=44iJXpKk",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw?oc=5",
+   "date": "2026-12-16T22:28:54+00:00",
+   "summary": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "Reuters exclusive: SpaceX building in-house AI chip with Broadcom.",
+  "outlets": 2
+ }
+}
