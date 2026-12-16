@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "17 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Anthropic 联手\nArm 推 MHS 标准\n让 AI 操作设备",
+   "layout": "poster",
+   "source": "Anthropic",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261217-0235-anthropic-arm-partner-on-standard-for-ai/web_763acd4c.jpg",
+   "credit": "图片：Wikipedia",
+   "_src": "https://en.wikipedia.org/wiki/Arm_Holdings",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

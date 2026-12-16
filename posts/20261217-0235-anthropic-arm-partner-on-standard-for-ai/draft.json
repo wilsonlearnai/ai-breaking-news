@@ -1,0 +1,82 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single concrete fact is Anthropic and Arm advancing the MHS standard so AI agents can operate physical devices.",
+ "slide_plan_reason": "One poster states the Anthropic and Arm MHS partnership and leaves out partner details.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Anthropic 联手\nArm 推 MHS 标准\n让 AI 操作设备",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Anthropic / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Arm Holdings headquarters Cambridge",
+   "bg_query": "Anthropic Claude app interface",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月17日 —— Anthropic 宣布与 Arm 等合作，推进 Model Hardware Standard（MHS），让 AI agents 操作实体设备。",
+  "据 Anthropic 声明，MHS 是一项规格，让 AI agents 能安全操作实体设备。MHS 目前处于 research preview 阶段。",
+  "Anthropic 称，AWS 正为 Strands Agents 加入 MHS 支持，Infineon 正让其 chip 兼容 MHS。",
+  "Anthropic 表示，将与 Arm 和 HHMI Janelia 筹备把该标准开源。",
+  "此前，Anthropic 和 HHMI Janelia Research Campus 过去一年一直与 Arm 合作，把 MHS 推广到更多设备。",
+  "来源：Anthropic / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Anthropic"
+ ],
+ "facts": [
+  {
+   "claim": "MHS lets AI agents safely operate physical devices",
+   "verbatim": "MHS is a specification that allows AI agents to safely operate physical devices.",
+   "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+  },
+  {
+   "claim": "Anthropic and HHMI Janelia have worked with Arm for the past year",
+   "verbatim": "Anthropic and HHMI Janelia Research Campus have been working with the compute platform company Arm",
+   "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+  },
+  {
+   "claim": "MHS is in research preview",
+   "verbatim": "MHS, currently in research preview, lets agents control different devices from a single interface",
+   "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+  },
+  {
+   "claim": "AWS adding MHS support to Strands Agents",
+   "verbatim": "AWS is adding MHS support to Strands Agents, its open-source toolkit for building AI agents",
+   "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+  },
+  {
+   "claim": "Infineon making chips compatible with MHS",
+   "verbatim": "Infineon is making its chips compatible with MHS",
+   "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+  },
+  {
+   "claim": "Preparing to make the standard open source",
+   "verbatim": "we’re preparing to make the standard open source so anyone building hardware can connect their devices to AI agents",
+   "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+  },
+  {
+   "claim": "Anthropic partnering with Arm on a software standard",
+   "verbatim": "Anthropic PBC is partnering with Arm Holdings Plc on a software standard",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices"
+  }
+ ]
+}

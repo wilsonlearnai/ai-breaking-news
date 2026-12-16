@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-17T02:33:08+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49872623024",
+ "generated_myt": "2026-12-17T02:37:07+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49873624697",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-17T02:31:41+08:00",
-   "secs": 25.4,
-   "action": "Picked: States Sue A.I. Companies Over ‘Ultrahazardous Activity’ (2 outlet(s), AI: legal 5/5)",
-   "story_id": "20261217-0231-states-sue-a-i-companies-over-ultrahazar"
+   "last_myt": "2026-12-17T02:36:18+08:00",
+   "secs": 26.2,
+   "action": "Picked: Anthropic, Arm Partner on Standard for AI to Operate Devices (2 outlet(s), AI: deal 4/5)",
+   "story_id": "20261217-0235-anthropic-arm-partner-on-standard-for-ai"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-17T02:32:02+08:00",
-   "secs": 15.7,
-   "action": "Wrote 1 poster + caption (numbers · Four US states suing major AI firms is the single clearest fact. · One poster: 4 states file a joint complaint against AI fi",
-   "story_id": "20261217-0231-states-sue-a-i-companies-over-ultrahazar"
+   "last_myt": "2026-12-17T02:36:35+08:00",
+   "secs": 12.4,
+   "action": "Wrote 1 poster + caption (numbers · The single concrete fact is Anthropic and Arm advancing the MHS standard so AI agents can operate ph · One poster states the",
+   "story_id": "20261217-0235-anthropic-arm-partner-on-standard-for-ai"
   },
   "checker": {
-   "status": "held",
-   "last_myt": "2026-12-17T02:32:02+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-17T02:36:35+08:00",
    "secs": 0.0,
-   "action": "Held: HOLD: - allegation story with fewer than 2 readable outlets",
-   "story_id": "20261217-0231-states-sue-a-i-companies-over-ultrahazar"
+   "action": "All facts found in sources",
+   "story_id": "20261217-0235-anthropic-arm-partner-on-standard-for-ai"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-17T02:32:56+08:00",
-   "secs": 35.1,
+   "last_myt": "2026-12-17T02:37:04+08:00",
+   "secs": 20.1,
    "action": "Rendered 1 slides",
-   "story_id": "20261217-0231-states-sue-a-i-companies-over-ultrahazar"
+   "story_id": "20261217-0235-anthropic-arm-partner-on-standard-for-ai"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-17T02:32:59+08:00",
+   "last_myt": "2026-12-17T02:37:07+08:00",
    "secs": 3.3,
    "action": "Looks good",
-   "story_id": "20261217-0231-states-sue-a-i-companies-over-ultrahazar"
+   "story_id": "20261217-0235-anthropic-arm-partner-on-standard-for-ai"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T00:06:12+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Micron, Apple expand partnership with $8.5 billion deal for US-made memory chips (7 outlet(s), AI: deal 4/5)",
-   "secs": 25.3,
-   "story_id": "20261217-0005-micron-apple-expand-partnership-with-8-5"
-  },
-  {
-   "at": "2026-12-17T00:06:27+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The US$8.5B Apple-Micron deal is the one striking number that stands alone. · One poster: Apple and Micron's US$8.5B deal fo",
-   "secs": 10.1,
-   "story_id": "20261217-0005-micron-apple-expand-partnership-with-8-5"
-  },
-  {
-   "at": "2026-12-17T00:06:27+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'While memory for consumer products remains constra' (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261217-0005-micron-apple-expand-partnership-with-8-5"
-  },
-  {
-   "at": "2026-12-17T00:07:14+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 23.7,
-   "story_id": "20261217-0005-micron-apple-expand-partnership-with-8-5"
-  },
-  {
-   "at": "2026-12-17T00:07:18+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'While memory for consumer products remains con",
-   "secs": 4.0,
-   "story_id": "20261217-0005-micron-apple-expand-partnership-with-8-5"
-  },
   {
    "at": "2026-12-17T00:07:28+08:00",
    "agent": "writer",
@@ -525,6 +485,46 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261217-0231-states-sue-a-i-companies-over-ultrahazar"
+  },
+  {
+   "at": "2026-12-17T02:36:18+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Anthropic, Arm Partner on Standard for AI to Operate Devices (2 outlet(s), AI: deal 4/5)",
+   "secs": 26.2,
+   "story_id": "20261217-0235-anthropic-arm-partner-on-standard-for-ai"
+  },
+  {
+   "at": "2026-12-17T02:36:35+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single concrete fact is Anthropic and Arm advancing the MHS standard so AI agents can operate ph · One poster states the",
+   "secs": 12.4,
+   "story_id": "20261217-0235-anthropic-arm-partner-on-standard-for-ai"
+  },
+  {
+   "at": "2026-12-17T02:36:35+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261217-0235-anthropic-arm-partner-on-standard-for-ai"
+  },
+  {
+   "at": "2026-12-17T02:37:04+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 20.1,
+   "story_id": "20261217-0235-anthropic-arm-partner-on-standard-for-ai"
+  },
+  {
+   "at": "2026-12-17T02:37:07+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.3,
+   "story_id": "20261217-0235-anthropic-arm-partner-on-standard-for-ai"
   }
  ]
 }

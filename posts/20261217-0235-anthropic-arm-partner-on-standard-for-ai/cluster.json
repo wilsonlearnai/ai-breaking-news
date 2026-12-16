@@ -1,0 +1,43 @@
+{
+ "key": "anthropic-devices-operate-partner-standard",
+ "score": 20.4,
+ "outlets": 2,
+ "tech": 12,
+ "my": false,
+ "age_h": 2.6,
+ "headline": "Anthropic, Arm Partner on Standard for AI to Operate Devices",
+ "first_seen": "2026-12-16T16:00:00+00:00",
+ "sources": [
+  {
+   "outlet": "Bloomberg",
+   "title": "Anthropic, Arm Partner on Standard for AI to Operate Devices",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices",
+   "date": "2026-12-16T16:00:00+00:00",
+   "summary": "Anthropic PBC is partnering with Arm Holdings Plc on a software standard that allows artificial intelligence tools like Claude to work better with robotics, science, manufacturing and other hardware, letting its technology control devices across industries.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.63
+  },
+  {
+   "outlet": "Anthropic",
+   "title": "Advancing the Model Hardware Standard with Arm",
+   "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+   "date": "2026-12-16T16:01:04.231665+00:00",
+   "summary": "",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.63
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "Anthropic and Arm partner on standard letting Claude operate hardware and robotics.",
+  "outlets": 2
+ }
+}

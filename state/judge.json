@@ -1118,5 +1118,12 @@
   "audience_fit": 4,
   "reason": "Incoming House Speaker Jeffries backs mandatory AI safety tests, a notable US policy signal.",
   "outlets": 2
+ },
+ "democrats-jeffries-regulate-releases-technology": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "House Democratic leader unveils AI 'bill of rights' regulation plan; US policy, new today.",
+  "outlets": 1
  }
 }
