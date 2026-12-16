@@ -1,0 +1,64 @@
+[
+ {
+  "headline": "What is OpenAI’s Skydive, and how does it let ChatGPT run your computer?",
+  "outlets": [
+   "Straits Times Tech",
+   "Reuters",
+   "The Star Tech",
+   "The Star",
+   "BusinessToday",
+   "VentureBeat",
+   "The Verge",
+   "CNBC"
+  ],
+  "dir": "what-is-openai-s-skydive-and-how-does-it",
+  "gate": {
+   "score": 51,
+   "bar": 8,
+   "outlets": 8,
+   "tech": 7,
+   "age_h": 42.1,
+   "readable": [
+    "VentureBeat",
+    "The Verge",
+    "CNBC"
+   ],
+   "unreadable": [
+    "Straits Times Tech",
+    "Reuters",
+    "The Star Tech",
+    "The Star",
+    "BusinessToday"
+   ],
+   "seen_similar": [
+    "chatgpt-claims-computer-openai-skydive"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "held",
+  "checker": "OK",
+  "review": {
+   "pass": false,
+   "major": 1,
+   "minor": 0,
+   "why": "slide 1 bad_photo: The background logo behind the laptop is a cropped, ghosted OpenAI logo and wordmark, partly cut off at the edges. The laptop screen also shows glitchy vertical stripes, like a broken display, instead of a clean Mac screen. This doesn't suit a story about a voice-controlled Mac."
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One concrete action: OpenAI launches Skydive, voice control of a Mac inside ChatGPT.",
+  "slide_plan_reason": "The poster states one fact: Skydive lets ChatGPT control a Mac by voice.",
+  "stage_secs": {
+   "write": 18.5,
+   "verify": 0.0,
+   "assemble": 58.7,
+   "review": 9.2
+  },
+  "detect_secs": 16.3,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]

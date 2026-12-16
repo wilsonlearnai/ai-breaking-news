@@ -1,0 +1,66 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One concrete action: OpenAI launches Skydive, voice control of a Mac inside ChatGPT.",
+ "slide_plan_reason": "The poster states one fact: Skydive lets ChatGPT control a Mac by voice.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "OpenAI 推出\nSkydive\n语音控制 Mac",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "VentureBeat / The Verge",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "MacBook Pro laptop",
+   "bg_query": "OpenAI ChatGPT logo screen",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月16日 —— OpenAI 推出 Skydive，内置于 ChatGPT desktop app 的 macOS 版本，可通过语音控制电脑。",
+  "据 VentureBeat，Skydive 通过连续的实时视频画面查看用户的屏幕，并实时操作用户的鼠标和键盘。",
+  "据 The Verge，Skydive 目前只支持 macOS，用户需要 Pro 账户或以上才能使用。",
+  "据 The Verge，OpenAI 表示不会保存用户屏幕上的图像或视频。",
+  "来源：VentureBeat / The Verge"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#OpenAI"
+ ],
+ "facts": [
+  {
+   "claim": "Skydive is built into ChatGPT desktop app for macOS and watches the screen via live video",
+   "verbatim": "a new computer-use interface built directly into the ChatGPT desktop app for macOS that watches a user's screen via a continuous live video feed",
+   "url": "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime"
+  },
+  {
+   "claim": "Skydive operates mouse and keyboard in real time",
+   "verbatim": "operates their mouse and keyboard in real time",
+   "url": "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime"
+  },
+  {
+   "claim": "Only on macOS and needs Pro account or higher",
+   "verbatim": "Skydive is part of ChatGPT's desktop app, and it's available only for MacOS right now. You need a Pro account ($100/mo) or higher to access it",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"
+  },
+  {
+   "claim": "OpenAI says it doesn't save images or video",
+   "verbatim": "OpenAI says it doesn't save images or video of what's on your screen",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"
+  }
+ ]
+}

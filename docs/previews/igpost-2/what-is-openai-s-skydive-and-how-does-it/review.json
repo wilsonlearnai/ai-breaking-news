@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and the hook is fine. The picture is the problem: a cropped, ghosted OpenAI logo sits behind a laptop whose screen shows glitchy stripes.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The background logo behind the laptop is a cropped, ghosted OpenAI logo and wordmark, partly cut off at the edges. The laptop screen also shows glitchy vertical stripes, like a broken display, instead of a clean Mac screen. This doesn't suit a story about a voice-controlled Mac.",
+   "fix": "Use a clean photo of a Mac with a normal screen. Remove the cropped logo background, or use a full uncropped OpenAI logo on a plain background."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
