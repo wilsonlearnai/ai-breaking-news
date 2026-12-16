@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-17T06:03:40+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49915581552",
+ "generated_myt": "2026-12-17T06:05:57+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49916505519",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-17T06:02:05+08:00",
-   "secs": 59.9,
-   "action": "Picked: Advancing frontier cyber defense with Gemini Titanium (3 outlet(s), AI: launch 4/5)",
-   "story_id": "20261217-0601-advancing-frontier-cyber-defense-with-ge"
+   "status": "skipped",
+   "last_myt": "2026-12-17T06:05:57+08:00",
+   "secs": 16.2,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T03:27:30+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The background is a screenshot of a Windows Server / IIS 8.0 page. It shows a browser bar, the large",
-   "secs": 5.0,
-   "story_id": "20261217-0326-us-justice-department-targeted-in-ai-pow"
-  },
   {
    "at": "2026-12-17T03:27:39+08:00",
    "agent": "writer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhBocteEf_u/",
    "secs": null,
    "story_id": "20261217-0601-advancing-frontier-cyber-defense-with-ge"
+  },
+  {
+   "at": "2026-12-17T06:05:57+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 16.2,
+   "story_id": null
   }
  ]
 }
