@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "16 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "OpenAI 推出\nSkydive 功能\n语音控制 Mac",
+   "layout": "poster",
+   "source": "The Verge",
+   "cutout_kind": "object",
+   "photo": "/tmp/dry/what-is-openai-s-skydive-and-how-does-it/web_df02bc6b.jpg",
+   "credit": "图片：WIRED",
+   "_src": "https://www.wired.com/review/apple-macbook-pro-oled-2026/",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/what-is-openai-s-skydive-and-how-does-it/web_0b51ae79.jpg",
+   "bg_credit": "背景：Mashable",
+   "_bg_src": "https://mashable.com/tech/openai-chatgpt-intelligent-ui-interactive-visual-graphics",
+   "cutout": "/tmp/dry/what-is-openai-s-skydive-and-how-does-it/cut_main.png"
+  }
+ ]
+}

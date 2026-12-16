@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and the hook is fine. The photo is the problem: the OpenAI logo in the background is cropped, and the laptop screen looks glitched.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The background is a cropped, dark OpenAI logo that is cut off at the edges and only partly readable, so it looks like a cropped wordmark. The laptop screen also looks glitchy or corrupted, with vertical streaks. That reads as a broken display rather than a Mac voice-control feature.",
+   "fix": "Use a clean MacBook photo with a normal screen. Replace the cropped logo background with a clear, uncropped OpenAI/ChatGPT visual, or a plain dark background."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

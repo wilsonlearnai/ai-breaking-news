@@ -1,0 +1,55 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One concrete action: OpenAI unveils Skydive, which operates a Mac's mouse and keyboard from inside ChatGPT.",
+ "slide_plan_reason": "The poster states one fact: OpenAI's Skydive operates the mouse and keyboard on macOS.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "OpenAI 推出\nSkydive 功能\n语音控制 Mac",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "VentureBeat / The Verge",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "MacBook Pro laptop",
+   "bg_query": "OpenAI ChatGPT logo screen",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月16日 —— OpenAI 推出 Skydive，这是内置于 ChatGPT desktop app（macOS 版）的新 computer-use interface。",
+  "据 VentureBeat 报道，Skydive 通过连续的 live video feed 观看用户的屏幕，并实时操作用户的 mouse 和 keyboard。",
+  "据 The Verge 报道，Skydive 目前只支持 macOS。",
+  "来源：VentureBeat / The Verge"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#OpenAI"
+ ],
+ "facts": [
+  {
+   "claim": "OpenAI unveiled Skydive, built into the ChatGPT desktop app for macOS, watching the screen and operating mouse and keyboard in real time",
+   "verbatim": "Skydive, a new computer-use interface built directly into the ChatGPT desktop app for macOS that watches a user's screen via a continuous live video feed and operates their mouse and keyboard in real time",
+   "url": "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime"
+  },
+  {
+   "claim": "Skydive is available only on macOS",
+   "verbatim": "Skydive is part of ChatGPT’s desktop app, and it’s available only for MacOS right now.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"
+  }
+ ]
+}
