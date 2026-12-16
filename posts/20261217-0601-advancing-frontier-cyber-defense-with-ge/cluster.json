@@ -1,0 +1,53 @@
+{
+ "key": "advancing-defense-frontier-gemini-titanium",
+ "score": 23,
+ "outlets": 3,
+ "tech": 12,
+ "my": false,
+ "age_h": 6.0,
+ "headline": "Advancing frontier cyber defense with Gemini Titanium",
+ "first_seen": "2026-12-16T16:00:00+00:00",
+ "sources": [
+  {
+   "outlet": "Google AI blog",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "date": "2026-12-16T16:00:00+00:00",
+   "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+   "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp",
+   "readable": true,
+   "rel": 0.81
+  },
+  {
+   "outlet": "Google DeepMind",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "date": "2026-12-16T16:00:35+00:00",
+   "summary": "",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.66
+  },
+  {
+   "outlet": "VentureBeat",
+   "title": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours",
+   "url": "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours",
+   "date": "2026-12-16T16:00:00+00:00",
+   "summary": "“I’m bulletproof, nothing to lose … I am Titanium.” Read more",
+   "image_url": "https://images.ctfassets.net/jdtwqhzvc2n1/4iRuX3oCrXvZsGVjJPqmkx/a2ebd4bc5ca7e13b01ef9aa25c232ec8/Retro_CRT_neon_G_with_padlock.png?w=1200&q=80",
+   "readable": true,
+   "rel": 0.47
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "Google unveils Gemini Titanium, a frontier cybersecurity model, announced today.",
+  "outlets": 3
+ }
+}

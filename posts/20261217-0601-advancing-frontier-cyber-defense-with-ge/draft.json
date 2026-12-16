@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The 48-hour test that turned up more than 100 zero-days is the most concrete number in Google's announcement.",
+ "slide_plan_reason": "One fact stands alone: five researchers found more than 100 zero-days in 48 hours using Gemini Titanium.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Google AI 模型\n48小时助找出\n100多个漏洞",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Google / Google DeepMind / VentureBeat",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Google Gemini Titanium cybersecurity model",
+   "bg_query": "Googleplex headquarters Mountain View",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月17日 —— Google 宣布推出网络安全模型 Gemini Titanium。",
+  "据 Google，在早期测试计划中，5 组顶尖 cyber 研究员和研究团队使用 Titanium 48 小时，发现并通报了 100 多个互联网关键系统上的 zero-day。",
+  "Google 称，所有发现都在进行 responsible disclosure。",
+  "Google 表示，Titanium 通过新的 Fairwind Beacon 层级提供给获批准的合作伙伴。",
+  "来源：Google / Google DeepMind / VentureBeat"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Google introduced Gemini Titanium cybersecurity model",
+   "verbatim": "Today, we’re introducing Gemini Titanium, our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  },
+  {
+   "claim": "48 hours, five researchers",
+   "verbatim": "we shared Titanium for 48 hours with five leading cyber researchers and research groups to collect feedback.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  },
+  {
+   "claim": "more than 100 zero-days reported",
+   "verbatim": "discovering and reporting more than 100 zero-days on critical systems across the internet using Titanium.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  },
+  {
+   "claim": "responsible disclosure",
+   "verbatim": "All findings are going through responsible disclosure.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  },
+  {
+   "claim": "available via Fairwind Beacon tier",
+   "verbatim": "Titanium is available to approved partners through the new Fairwind Beacon tier",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  }
+ ]
+}

@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-17T05:21:03+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49907682139",
+ "generated_myt": "2026-12-17T06:03:19+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49915581552",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-17T05:21:03+08:00",
-   "secs": 16.1,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-17T06:02:05+08:00",
+   "secs": 59.9,
+   "action": "Picked: Advancing frontier cyber defense with Gemini Titanium (3 outlet(s), AI: launch 4/5)",
+   "story_id": "20261217-0601-advancing-frontier-cyber-defense-with-ge"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-17T05:16:37+08:00",
-   "secs": 21.3,
-   "action": "Wrote 1 poster + caption (numbers · One concrete action: Google launched Gemini Titanium, a cybersecurity AI model. · The launch of a vulnerability-finding mode",
-   "story_id": "20261217-0515-google-launches-its-most-powerful-cyber"
+   "last_myt": "2026-12-17T06:02:27+08:00",
+   "secs": 16.5,
+   "action": "Wrote 1 poster + caption (numbers · The 48-hour test that turned up more than 100 zero-days is the most concrete number in Google's anno · One fact stands alone",
+   "story_id": "20261217-0601-advancing-frontier-cyber-defense-with-ge"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-17T05:16:37+08:00",
+   "last_myt": "2026-12-17T06:02:27+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261217-0515-google-launches-its-most-powerful-cyber"
+   "story_id": "20261217-0601-advancing-frontier-cyber-defense-with-ge"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-17T05:17:42+08:00",
-   "secs": 46.0,
+   "last_myt": "2026-12-17T06:03:16+08:00",
+   "secs": 31.5,
    "action": "Rendered 1 slides",
-   "story_id": "20261217-0515-google-launches-its-most-powerful-cyber"
+   "story_id": "20261217-0601-advancing-frontier-cyber-defense-with-ge"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-17T05:17:48+08:00",
-   "secs": 5.8,
+   "last_myt": "2026-12-17T06:03:19+08:00",
+   "secs": 3.5,
    "action": "Looks good",
-   "story_id": "20261217-0515-google-launches-its-most-powerful-cyber"
+   "story_id": "20261217-0601-advancing-frontier-cyber-defense-with-ge"
   },
   "publisher": {
    "status": "ok",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T03:22:58+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.0,
-   "story_id": "20261217-0320-200-million-worth-of-nvidia-chips-found"
-  },
-  {
-   "at": "2026-12-17T03:23:04+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261217-0320-200-million-worth-of-nvidia-chips-found"
-  },
-  {
-   "at": "2026-12-17T03:26:34+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: US Justice Department targeted in AI-powered cyberattacks, Forbes reports (2 outlet(s), AI: security 4/5)",
-   "secs": 23.7,
-   "story_id": "20261217-0326-us-justice-department-targeted-in-ai-pow"
-  },
-  {
-   "at": "2026-12-17T03:26:53+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Forbes' report that the US Justice Department was hit by AI-powered cy · One poster states who",
-   "secs": 13.7,
-   "story_id": "20261217-0326-us-justice-department-targeted-in-ai-pow"
-  },
-  {
-   "at": "2026-12-17T03:26:53+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - allegation story with fewer than 2 readable outlets",
-   "secs": 0.0,
-   "story_id": "20261217-0326-us-justice-department-targeted-in-ai-pow"
-  },
   {
    "at": "2026-12-17T03:27:25+08:00",
    "agent": "designer",
@@ -525,6 +485,46 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 16.1,
    "story_id": null
+  },
+  {
+   "at": "2026-12-17T06:02:05+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Advancing frontier cyber defense with Gemini Titanium (3 outlet(s), AI: launch 4/5)",
+   "secs": 59.9,
+   "story_id": "20261217-0601-advancing-frontier-cyber-defense-with-ge"
+  },
+  {
+   "at": "2026-12-17T06:02:27+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The 48-hour test that turned up more than 100 zero-days is the most concrete number in Google's anno · One fact stands alone",
+   "secs": 16.5,
+   "story_id": "20261217-0601-advancing-frontier-cyber-defense-with-ge"
+  },
+  {
+   "at": "2026-12-17T06:02:27+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261217-0601-advancing-frontier-cyber-defense-with-ge"
+  },
+  {
+   "at": "2026-12-17T06:03:16+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 31.5,
+   "story_id": "20261217-0601-advancing-frontier-cyber-defense-with-ge"
+  },
+  {
+   "at": "2026-12-17T06:03:19+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.5,
+   "story_id": "20261217-0601-advancing-frontier-cyber-defense-with-ge"
   }
  ]
 }

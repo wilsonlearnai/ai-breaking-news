@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "17 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Google AI 模型\n48小时助找出\n100多个漏洞",
+   "layout": "poster",
+   "source": "Google DeepMind",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261217-0601-advancing-frontier-cyber-defense-with-ge/web_590775b0.jpg",
+   "credit": "图片：Google Blog",
+   "_src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

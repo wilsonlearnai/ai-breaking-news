@@ -1181,5 +1181,33 @@
   "audience_fit": 3,
   "reason": "Meta rolling out Muse AI assistant beta on smart glasses in the US.",
   "outlets": 3
+ },
+ "advancing-defense-frontier-gemini-titanium": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "Google unveils Gemini Titanium, a frontier cybersecurity model, announced today.",
+  "outlets": 3
+ },
+ "broadcom-developing-exclusive-sources-spacex": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "Reuters exclusive: SpaceX building in-house AI chip with Broadcom.",
+  "outlets": 2
+ },
+ "children-google-pushing-record-schools": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 5,
+  "reason": "Google to pay record $1bn over AI tools pushed on children and schools.",
+  "outlets": 1
+ },
+ "losing-pressure-record-robotaxi-streak": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 3,
+  "reason": "Uber shares hit record losing streak amid analyst downgrades over robotaxi competition.",
+  "outlets": 1
  }
 }
