@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-16T13:53:05+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49729699909",
+ "generated_myt": "2026-12-16T13:57:49+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49730360387",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-16T13:51:25+08:00",
-   "secs": 26.8,
-   "action": "Picked: Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp (3 outlet(s), AI: launch 4/5)",
-   "story_id": "20261216-1350-meta-launches-muse-ai-agent-in-india-day"
+   "last_myt": "2026-12-16T13:56:00+08:00",
+   "secs": 16.1,
+   "action": "Picked: Personal data of about 80,000 customers of Chan Brothers Group exposed after data breach; (2 outlet(s), AI: security 3/5)",
+   "story_id": "20261216-1355-personal-data-of-about-80-000-customers"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-16T13:52:58+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261216-1350-meta-launches-muse-ai-agent-in-india-day"
+   "last_myt": "2026-12-16T13:56:24+08:00",
+   "secs": 17.5,
+   "action": "Wrote 1 poster + caption (numbers · The 8万 customers affected is the single striking number. · One poster: Chan Brothers data of about 80,000 customers extracte",
+   "story_id": "20261216-1355-personal-data-of-about-80-000-customers"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-16T13:51:46+08:00",
+   "last_myt": "2026-12-16T13:56:24+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261216-1350-meta-launches-muse-ai-agent-in-india-day"
+   "story_id": "20261216-1355-personal-data-of-about-80-000-customers"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-16T13:53:00+08:00",
-   "secs": 1.9,
-   "action": "no real photo found for the poster",
-   "story_id": "20261216-1350-meta-launches-muse-ai-agent-in-india-day"
+   "status": "ok",
+   "last_myt": "2026-12-16T13:57:45+08:00",
+   "secs": 69.3,
+   "action": "Rendered 1 slides",
+   "story_id": "20261216-1355-personal-data-of-about-80-000-customers"
   },
   "reviewer": {
-   "status": "error",
-   "last_myt": "2026-12-16T13:53:00+08:00",
-   "secs": 0.0,
-   "action": "Review failed: no slides to review",
-   "story_id": "20261216-1350-meta-launches-muse-ai-agent-in-india-day"
+   "status": "ok",
+   "last_myt": "2026-12-16T13:57:49+08:00",
+   "secs": 4.2,
+   "action": "Looks good",
+   "story_id": "20261216-1355-personal-data-of-about-80-000-customers"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T07:22:41+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261216-0720-allstate-investigates-ai-driven-cyberatt"
-  },
-  {
-   "at": "2026-12-16T07:22:41+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261216-0720-allstate-investigates-ai-driven-cyberatt"
-  },
-  {
-   "at": "2026-12-16T07:22:42+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 0.9,
-   "story_id": "20261216-0720-allstate-investigates-ai-driven-cyberatt"
-  },
-  {
-   "at": "2026-12-16T07:22:42+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.0,
-   "story_id": "20261216-0720-allstate-investigates-ai-driven-cyberatt"
-  },
-  {
-   "at": "2026-12-16T07:22:47+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261216-0720-allstate-investigates-ai-driven-cyberatt"
-  },
   {
    "at": "2026-12-16T07:26:00+08:00",
    "agent": "scout",
@@ -525,6 +485,46 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261216-1350-meta-launches-muse-ai-agent-in-india-day"
+  },
+  {
+   "at": "2026-12-16T13:56:00+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Personal data of about 80,000 customers of Chan Brothers Group exposed after data breach; (2 outlet(s), AI: security 3/5)",
+   "secs": 16.1,
+   "story_id": "20261216-1355-personal-data-of-about-80-000-customers"
+  },
+  {
+   "at": "2026-12-16T13:56:24+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The 8万 customers affected is the single striking number. · One poster: Chan Brothers data of about 80,000 customers extracte",
+   "secs": 17.5,
+   "story_id": "20261216-1355-personal-data-of-about-80-000-customers"
+  },
+  {
+   "at": "2026-12-16T13:56:24+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261216-1355-personal-data-of-about-80-000-customers"
+  },
+  {
+   "at": "2026-12-16T13:57:45+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 69.3,
+   "story_id": "20261216-1355-personal-data-of-about-80-000-customers"
+  },
+  {
+   "at": "2026-12-16T13:57:49+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 4.2,
+   "story_id": "20261216-1355-personal-data-of-about-80-000-customers"
   }
  ]
 }

@@ -1,0 +1,93 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The 8万 customers affected is the single striking number.",
+ "slide_plan_reason": "One poster: Chan Brothers data of about 80,000 customers extracted in a breach.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Chan Brothers\n约8万客户\n个人数据被盗",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / The Straits Times",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Chan Brothers Travel Singapore",
+   "bg_query": "Chan Brothers Travel office Singapore",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "新加坡，12月16日 —— Chan Brothers Group of Companies 宣布，旗下 Chan Brothers Travel 和 Chan's World Holidays 约 80,000 名客户的个人数据在一起网络安全事件中被提取。",
+  "事件涉及一家第三方服务供应商运营的服务器遭未经授权访问，该服务器支持其订票相关系统。事件于 12月10日 被发现。",
+  "可能外泄的信息包括护照资料、电邮地址和联络号码，具体数据因客户而异。受影响者中约 5% 持外国护照。",
+  "Chan Brothers 表示，信用卡资料和银行账户信息没有被牵涉，集团的旅游服务不受影响。",
+  "Personal Data Protection Commission 发言人回应 CNA 询问时表示，已知悉此事并正在调查。",
+  "Chan Brothers 说，已向相关当局报案，并聘请外部网络安全专家调查，受影响客户正被直接通知。",
+  "来源：CNA / The Straits Times"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#数据外泄"
+ ],
+ "facts": [
+  {
+   "claim": "About 80,000 customers' data extracted in incident involving third-party provider",
+   "verbatim": "The personal data of about 80,000 customers of Chan Brothers Travel and Chan's World Holidays was extracted in a cybersecurity incident involving a third-party service provider.",
+   "url": "https://www.channelnewsasia.com/singapore/chan-brothers-80-thousand-customers-affected-data-breach-6719566"
+  },
+  {
+   "claim": "Discovered Dec 10, announced Dec 16, server of third-party provider",
+   "verbatim": "The incident, discovered on Dec 10, involved unauthorised access to a server operated by a third-party service provider that supported its booking-related systems",
+   "url": "https://www.channelnewsasia.com/singapore/chan-brothers-80-thousand-customers-affected-data-breach-6719566"
+  },
+  {
+   "claim": "5 per cent foreign passports",
+   "verbatim": "Among those affected, about 5 per cent held foreign passports.",
+   "url": "https://www.channelnewsasia.com/singapore/chan-brothers-80-thousand-customers-affected-data-breach-6719566"
+  },
+  {
+   "claim": "Data that may be exposed",
+   "verbatim": "Information that may have been exposed includes passport details, email addresses and contact numbers, although the specific data varies between customers.",
+   "url": "https://www.channelnewsasia.com/singapore/chan-brothers-80-thousand-customers-affected-data-breach-6719566"
+  },
+  {
+   "claim": "No card or bank details",
+   "verbatim": "No credit card details or bank account information were involved.",
+   "url": "https://www.channelnewsasia.com/singapore/chan-brothers-80-thousand-customers-affected-data-breach-6719566"
+  },
+  {
+   "claim": "Travel services unaffected",
+   "verbatim": "The group's travel services remain unaffected by the incident, Chan Brothers added.",
+   "url": "https://www.channelnewsasia.com/singapore/chan-brothers-80-thousand-customers-affected-data-breach-6719566"
+  },
+  {
+   "claim": "PDPC investigating",
+   "verbatim": "a spokesperson for the Personal Data Protection Commission said it was aware of the incident and was investigating.",
+   "url": "https://www.channelnewsasia.com/singapore/chan-brothers-80-thousand-customers-affected-data-breach-6719566"
+  },
+  {
+   "claim": "Reported to authorities, engaged specialists",
+   "verbatim": "It also reported the matter to the relevant authorities and engaged external cybersecurity specialists to investigate the incident and assess the extent of the data exposure.",
+   "url": "https://www.channelnewsasia.com/singapore/chan-brothers-80-thousand-customers-affected-data-breach-6719566"
+  },
+  {
+   "claim": "Customers notified directly",
+   "verbatim": "affected customers are being notified directly and being advised on precautionary measures to take.",
+   "url": "https://www.channelnewsasia.com/singapore/chan-brothers-80-thousand-customers-affected-data-breach-6719566"
+  }
+ ]
+}

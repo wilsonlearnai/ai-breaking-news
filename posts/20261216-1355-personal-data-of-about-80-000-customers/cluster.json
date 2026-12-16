@@ -1,0 +1,43 @@
+{
+ "key": "brothers-customers-exposed-investigating-personal",
+ "score": 16.8,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 2.2,
+ "headline": "Personal data of about 80,000 customers of Chan Brothers Group exposed after data breach; PDPC investigating",
+ "first_seen": "2026-12-16T03:41:00+00:00",
+ "sources": [
+  {
+   "outlet": "Straits Times Tech",
+   "title": "Personal data of about 80,000 customers of Chan Brothers Group exposed after data breach; PDPC investigating",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdzNTWUdtUTZZRjBic1pyZ0h1d0hGQzlyZnB5eU5NQWM2ZUNVLUNjLTdMeXpCWmRlRkI3RWxBd2NYNUZvVHE2bnhGWk4xSEhtcXA3c1VWa3M4bHBYcUNWQnJ5cHFyYk9VTjQyNzNnZkItUXFaY0RtQWNvSUs4bXBuUVVqNHFlb0t6VUs4czVUeGxrbWtjZEJFWk1tZUZyZks0TVJGSk43cWRIWlhkY3ZwcUhkeFZobzhiOVNvMC0zOWNOMGN2WXVZMlVSVkVZMmxvVUZR?oc=5",
+   "date": "2026-12-16T03:41:00+00:00",
+   "summary": "Personal data of about 80,000 customers of Chan Brothers Group exposed after data breach; PDPC investigating The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.85
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "Personal data of about 80,000 Chan Brothers customers compromised in cybersecurity incident",
+   "url": "https://www.channelnewsasia.com/singapore/chan-brothers-80-thousand-customers-affected-data-breach-6719566",
+   "date": "2026-12-16T05:25:00+00:00",
+   "summary": "Passport details, email addresses and contact numbers may have been exposed after unauthorised access to a server operated by a third-party service provider, the Chan Brothers Group of Companies said.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--_-Gp1Ymf--/c_crop,h_631,w_1123,x_1,y_1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/16/image_7.png?itok=1rRmBAbe",
+   "readable": true,
+   "rel": 0.85
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Data breach exposed passport details of 80,000 Chan Brothers customers; regulator investigating.",
+  "outlets": 2
+ }
+}

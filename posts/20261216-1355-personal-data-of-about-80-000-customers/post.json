@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "16 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Chan Brothers\n约8万客户\n个人数据被盗",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261216-1355-personal-data-of-about-80-000-customers/web_d5e8e93c.jpg",
+   "credit": "图片：Tripadvisor",
+   "_src": "https://www.tripadvisor.com/Attraction_Review-g298558-d33321356-Reviews-Chan_Brothers-Kunming_Yunnan.html",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261216-1355-personal-data-of-about-80-000-customers/web_776e12be.jpg",
+   "bg_credit": "背景：The Straits Times",
+   "_bg_src": "https://www.straitstimes.com/singapore/travel-firm-catered-to-locals-from-the-get-go",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261216-1355-personal-data-of-about-80-000-customers/cut_main.png"
+  }
+ ]
+}
