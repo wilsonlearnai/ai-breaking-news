@@ -19,9 +19,15 @@ def _get(url, timeout=25):
 def _json(url):
     return json.loads(_get(url, 20))
 
+ERRORS = []  # search failures this run (quota, bad key...), shown in the hold reason
+
 def serp(query, key):
     q = urllib.parse.urlencode({"engine": "google_images", "q": query, "api_key": key, "imgsz": "l", "safe": "active", "hl": "en"})
-    r = _json(f"https://serpapi.com/search.json?{q}")
+    try: r = _json(f"https://serpapi.com/search.json?{q}")
+    except urllib.error.HTTPError as e:
+        msg = f"SerpAPI HTTP {e.code}: " + e.read().decode("utf-8", "replace")[:150]; ERRORS.append(msg); raise RuntimeError(msg)
+    if r.get("error") and "hasn't returned any results" not in r["error"]:  # e.g. out of searches, bad key: say so instead of looking like "no photo"
+        ERRORS.append("SerpAPI: " + str(r["error"])[:150]); raise RuntimeError(r["error"])
     out = []
     for i in (r.get("images_results") or [])[:14]:
         dom = re.sub(r"\s*[-–]\s*Wikimedia\.?$", "", (i.get("source") or "")) or urllib.parse.urlparse(i.get("link") or "").netloc

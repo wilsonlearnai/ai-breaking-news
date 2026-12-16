@@ -1,0 +1,36 @@
+name: serp-check
+# SerpAPI quota/health check (nothing posted): push dryrun-requests/serpcheck-<n>.json. Result: docs/previews/_igcheck/serp-<n>.txt (key never printed)
+on:
+  push:
+    branches: [main]
+    paths: ["dryrun-requests/serpcheck-*.json"]
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - name: Check SerpAPI
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+        run: |
+          mkdir -p docs/previews/_igcheck
+          F=$(git diff --name-only HEAD~1 HEAD -- 'dryrun-requests/serpcheck-*.json' | tail -1)
+          N=$(basename "$F" .json)
+          python - > "docs/previews/_igcheck/$N.txt" 2>&1 <<'PY'
+          import os, json, urllib.request, urllib.parse
+          k = os.environ.get("SERPAPI_KEY", "").strip()
+          print("key set:", bool(k))
+          def get(u):
+              try: return json.loads(urllib.request.urlopen(u, timeout=40).read())
+              except urllib.error.HTTPError as e: return {"http_error": e.code, "body": e.read().decode("utf-8", "replace")[:200]}
+          a = get("https://serpapi.com/account?" + urllib.parse.urlencode({"api_key": k}))
+          print("account:", {x: a.get(x) for x in ("plan_name", "searches_per_month", "this_month_usage", "plan_searches_left", "total_searches_left", "account_rate_limit_per_hour", "http_error", "body", "error")})
+          r = get("https://serpapi.com/search.json?" + urllib.parse.urlencode({"engine": "google_images", "q": "Samsung Texas semiconductor fab", "api_key": k, "imgsz": "l"}))
+          print("test search: results", len(r.get("images_results") or []), "| error:", r.get("error") or r.get("http_error"), r.get("body", ""))
+          PY
+          git config user.name "breaking-news-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/previews/_igcheck && git commit -qm "serpcheck: $N" && git pull -q --rebase && git push -q

@@ -170,6 +170,11 @@ def entity_of(s):
     m = re.search(r"[A-Z][A-Za-z0-9&.-]+(?: [A-Z][A-Za-z0-9&.-]+)*", re.sub(r"\[\[|\]\]", "", s.get("headline", "")))
     return m.group(0) if m else ""
 
+def imgsearch_errors():
+    try:
+        import imgsearch; return list(dict.fromkeys(imgsearch.ERRORS))
+    except Exception: return []
+
 def poster_images(s, pool, out, src_txt):
     """Front = the prominent person's real photo (when the Writer named one), else the specific subject found by search (never a generic symbol).
     Back = a different real image of the place/product/brand at the centre of the issue, under the cut-out subject.
@@ -254,6 +259,7 @@ def main():
                 # Wilson's exception (OFF by default, switch on with repo variable OUTAGE_NO_PHOTO=on): outage/incident stories may use the plain headline panel
                 sl["outage_panel"] = True; slides.append(sl); continue
             if not fph:
+                if imgsearch_errors(): print("SEARCH_ERROR:", "; ".join(imgsearch_errors()[:2]), file=sys.stderr)
                 print("POSTER_NO_PHOTO: no real photo found for this poster; held", file=sys.stderr); sys.exit(3)
             sl.update(cutout_kind=s.get("front_kind") or "object", photo=fph["path"], credit=fph["credit"], _src=fph["_src"], crop=[100, 50, 15] if fph.get("face") else [100, 50, 50])
             if bph and cut:  # overlay: related image under the whole, un-faded cut-out subject

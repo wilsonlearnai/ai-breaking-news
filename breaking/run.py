@@ -177,6 +177,8 @@ def designer():
         os.environ["NO_CUTOUT"] = "1"; a = py(ROOT / "breaking/assemble.py", out); os.environ.pop("NO_CUTOUT", None); print(a.stdout, a.stderr, file=sys.stderr)
     if a.returncode == 3:  # no real photo found: the story is held, never posted as a number-only panel
         why = "no real photo found for the poster"
+        se = [l for l in (a.stderr or "").splitlines() if l.startswith("SEARCH_ERROR:")]
+        if se: why = "photo search FAILED (" + se[-1][13:160].strip() + "), not a missing photo"
         agents.record("designer", "held", why, time.time() - t0, c["pid"]); return ctx(status="held", why=why)
     if a.returncode:
         err = [l for l in (a.stderr or a.stdout).strip().splitlines() if l.strip() and not re.search(r"Warning|warn|onnxruntime|device_discovery|^\s+(g|px|im) ?=", l)]
