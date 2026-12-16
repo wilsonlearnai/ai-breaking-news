@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-17T01:47:46+08:00",
+ "generated_myt": "2026-12-17T01:48:06+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49863103786",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261217-0145-anthropic-in-talks-for-17-billion-financ"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-17T01:43:14+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-17T01:48:06+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261217-0140-us-states-sue-openai-anthropic-and-googl"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhBLNEzCaZk/",
+   "story_id": "20261217-0145-anthropic-in-talks-for-17-billion-financ"
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T00:02:37+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'The AI race poses immediate danger to our state an' (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
-  },
   {
    "at": "2026-12-17T00:03:05+08:00",
    "agent": "designer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Fixed after 1 rewrite",
    "secs": 4.2,
+   "story_id": "20261217-0145-anthropic-in-talks-for-17-billion-financ"
+  },
+  {
+   "at": "2026-12-17T01:48:06+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhBLNEzCaZk/",
+   "secs": null,
    "story_id": "20261217-0145-anthropic-in-talks-for-17-billion-financ"
   }
  ]
