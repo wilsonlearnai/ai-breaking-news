@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-17T02:16+08:00",
+ "generated_myt": "2026-12-17T03:11+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-17T02:15+08:00",
+ "last_run_myt": "2026-12-17T03:10+08:00",
  "runs_24h": 290,
  "failed_runs_24h": 0,
  "avg_gap_min": 5.0,
@@ -10,15 +10,9 @@
  "stories_24h": {
   "ready": 10,
   "error": 1,
-  "held": 10
+  "held": 11
  },
  "stories": [
-  {
-   "at": "2026-12-16T02:25+08:00",
-   "status": "ready",
-   "headline": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
-   "why": ""
-  },
   {
    "at": "2026-12-16T03:11+08:00",
    "status": "ready",
@@ -137,6 +131,18 @@
    "at": "2026-12-17T01:45+08:00",
    "status": "ready",
    "headline": "Anthropic in talks for $17 billion financing to buy Nvidia chips, Bloomberg News reports",
+   "why": ""
+  },
+  {
+   "at": "2026-12-17T02:31+08:00",
+   "status": "held",
+   "headline": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’",
+   "why": "HOLD: - allegation story with fewer than 2 readable outlets"
+  },
+  {
+   "at": "2026-12-17T02:35+08:00",
+   "status": "ready",
+   "headline": "Anthropic, Arm Partner on Standard for AI to Operate Devices",
    "why": ""
   }
  ],
