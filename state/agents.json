@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-17T01:43:06+08:00",
+ "generated_myt": "2026-12-17T01:43:14+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49862051248",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261217-0140-us-states-sue-openai-anthropic-and-googl"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-17T00:57:40+08:00",
+   "status": "held",
+   "last_myt": "2026-12-17T01:43:14+08:00",
    "secs": null,
-   "action": "Telegram sent; IG auto-post off",
-   "story_id": "20261217-0055-exclusive-google-to-pay-1-billion-let-sc"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261217-0140-us-states-sue-openai-anthropic-and-googl"
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T16:26:35+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · One named actor and one concrete warning: UK PM Burnham says cyber-attacks could leave people unable · The poster states onl",
-   "secs": 13.5,
-   "story_id": "20261216-1625-ai-cyberattacks-could-freeze-bank-accoun"
-  },
   {
    "at": "2026-12-16T16:26:35+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Fixed after 1 rewrite",
    "secs": 3.8,
+   "story_id": "20261217-0140-us-states-sue-openai-anthropic-and-googl"
+  },
+  {
+   "at": "2026-12-17T01:43:14+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261217-0140-us-states-sue-openai-anthropic-and-googl"
   }
  ]
