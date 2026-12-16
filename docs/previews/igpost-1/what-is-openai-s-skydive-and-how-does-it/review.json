@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and has a clear hook, and there are no layout problems. The photo is the issue: it shows an Uber-branded building, not OpenAI, so it must be replaced before posting.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The photo is a glass office building with an 'Uber' sign at street level (Uber HQ), not OpenAI. It is unrelated to the story and would mislead readers. The credit line says San Francisco Chronicle.",
+   "fix": "Replace it with a photo that clearly shows OpenAI (real OpenAI office or ChatGPT/Mac app visual), with no other company's signage."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

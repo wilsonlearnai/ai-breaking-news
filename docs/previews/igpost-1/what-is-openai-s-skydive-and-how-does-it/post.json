@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "16 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "OpenAI 推出\nSkydive 模式\n语音控制 Mac",
+   "layout": "poster",
+   "source": "The Verge",
+   "cutout_kind": "place",
+   "photo": "/tmp/dry/what-is-openai-s-skydive-and-how-does-it/web_47fa0eac.jpg",
+   "credit": "图片：San Francisco Chronicle",
+   "_src": "https://www.sfchronicle.com/realestate/article/openai-s-f-uber-lease-18451102.php",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

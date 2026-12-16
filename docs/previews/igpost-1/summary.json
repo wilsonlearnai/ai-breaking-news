@@ -1,0 +1,64 @@
+[
+ {
+  "headline": "What is OpenAI’s Skydive, and how does it let ChatGPT run your computer?",
+  "outlets": [
+   "Straits Times Tech",
+   "Reuters",
+   "The Star Tech",
+   "The Star",
+   "BusinessToday",
+   "VentureBeat",
+   "The Verge",
+   "CNBC"
+  ],
+  "dir": "what-is-openai-s-skydive-and-how-does-it",
+  "gate": {
+   "score": 51,
+   "bar": 8,
+   "outlets": 8,
+   "tech": 7,
+   "age_h": 42.0,
+   "readable": [
+    "VentureBeat",
+    "The Verge",
+    "CNBC"
+   ],
+   "unreadable": [
+    "Straits Times Tech",
+    "Reuters",
+    "The Star Tech",
+    "The Star",
+    "BusinessToday"
+   ],
+   "seen_similar": [
+    "chatgpt-claims-computer-openai-skydive"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "held",
+  "checker": "OK",
+  "review": {
+   "pass": false,
+   "major": 1,
+   "minor": 0,
+   "why": "slide 1 bad_photo: The photo is a glass office building with an 'Uber' sign at street level (Uber HQ), not OpenAI. It is unrelated to the story and would mislead readers. The credit line says San Francisco Chronicle."
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single standalone fact is OpenAI unveiling Skydive, a voice-controlled computer-use mode in the ChatGPT Mac app.",
+  "slide_plan_reason": "One poster: OpenAI unveils Skydive to control a Mac by voice, with a clean OpenAI visual.",
+  "stage_secs": {
+   "write": 18.7,
+   "verify": 0.0,
+   "assemble": 27.4,
+   "review": 9.2
+  },
+  "detect_secs": 15.8,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]
