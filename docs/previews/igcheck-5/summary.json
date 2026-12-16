@@ -1,0 +1,42 @@
+[
+ {
+  "headline": "What is OpenAI’s Skydive, and how does it let ChatGPT run your computer?",
+  "outlets": [
+   "Straits Times Tech",
+   "Reuters",
+   "The Star",
+   "The Star Tech",
+   "BusinessToday",
+   "VentureBeat",
+   "The Verge",
+   "CNBC"
+  ],
+  "dir": "what-is-openai-s-skydive-and-how-does-it",
+  "gate": {
+   "score": 51,
+   "bar": 8,
+   "outlets": 8,
+   "tech": 7,
+   "age_h": 42.2,
+   "readable": [
+    "VentureBeat",
+    "The Verge",
+    "CNBC"
+   ],
+   "unreadable": [
+    "Straits Times Tech",
+    "Reuters",
+    "The Star",
+    "The Star Tech",
+    "BusinessToday"
+   ],
+   "seen_similar": [
+    "chatgpt-claims-computer-openai-skydive"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "render error",
+  "why": "exit -11: ures/_base.py\", line 451 in result\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/concurrent/futures/_base.py\", line 317 in _result_or_cancel\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/concurrent/futures/_base.py\", line 619 in result_iterator\n  File \"/home/runner/work/ai-breaking-news/ai-breaking-news/breaking/imgsearch.py\", line 120 in find\n  File \"/home/runner/work/ai-breaking-news/ai-breaking-news/breaking/assemble.py\", line 163 in web_photo\n  File \"/home/runner/work/ai-breaking-news/ai-breaking-news/breaking/assemble.py\", line 195 in poster_images\n  File \"/home/runner/work/ai-breaking-news/ai-breaking-news/breaking/assemble.py\", line 252 in main\n  File \"/home/runner/work/ai-breaking-news/ai-breaking-news/breaking/assemble.py\", line 346 in <module>\n\nExtension modules: PIL._imaging, numpy._core._multiarray_umath, numpy.linalg._umath_linalg (total: 3)"
+ }
+]

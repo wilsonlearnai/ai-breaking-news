@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and the layout is fine. One major problem: the smudged, partly illegible menu screenshot on the right looks messy and unrelated to the Skydive voice feature. It needs replacing before posting.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The right-hand picture is a smudged, blurred screenshot of a ChatGPT menu (My plan, Settings, Log out, etc.). The text is partly illegible and it looks like a messy, ghosted overlay. It does not show the Skydive voice feature.",
+   "fix": "Remove the smudged menu screenshot. Use a clean ChatGPT/Mac app visual or a single clear product image instead."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

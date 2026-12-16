@@ -1,0 +1,15 @@
+{
+ "run": "igcheck-5",
+ "stories": [
+  {
+   "dir": "what-is-openai-s-skydive-and-how-does-it",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg"
+   ]
+  }
+ ]
+}

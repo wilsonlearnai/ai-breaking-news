@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "16 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "ChatGPT 新增\nSkydive 功能\n语音控制 Mac",
+   "layout": "poster",
+   "source": "The Verge",
+   "cutout_kind": "place",
+   "photo": "/tmp/dry/what-is-openai-s-skydive-and-how-does-it/web_9d099c68.jpg",
+   "credit": "图片：MakeUseOf",
+   "_src": "https://www.makeuseof.com/features-make-chatgpt-desktop-app-better-than-website/",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/what-is-openai-s-skydive-and-how-does-it/web_42873e29.jpg",
+   "bg_credit": "背景：Wikipedia",
+   "_bg_src": "https://en.wikipedia.org/wiki/OpenAI",
+   "cutout": "/tmp/dry/what-is-openai-s-skydive-and-how-does-it/cut_main.png"
+  }
+ ]
+}
