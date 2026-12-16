@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-16T13:41+08:00",
+ "generated_myt": "2026-12-16T14:36+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-16T13:40+08:00",
+ "last_run_myt": "2026-12-16T14:35+08:00",
  "runs_24h": 288,
  "failed_runs_24h": 0,
  "avg_gap_min": 5.0,
  "max_gap_min": 10.1,
  "stories_24h": {
-  "ready": 7,
-  "held": 5,
+  "ready": 8,
+  "held": 6,
   "error": 1
  },
  "stories": [
@@ -90,6 +90,18 @@
    "status": "ready",
    "headline": "South Korea turns to AI, robots to guard border with North Korea as troop numbers shrink",
    "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'Right now, troops walk these operation routes on f' (translate it into Chinese))"
+  },
+  {
+   "at": "2026-12-16T13:50+08:00",
+   "status": "held",
+   "headline": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
+   "why": "no real photo found for the poster"
+  },
+  {
+   "at": "2026-12-16T13:55+08:00",
+   "status": "ready",
+   "headline": "Personal data of about 80,000 customers of Chan Brothers Group exposed after data breach; PDPC investigating",
+   "why": ""
   }
  ],
  "failing_feeds": {},
