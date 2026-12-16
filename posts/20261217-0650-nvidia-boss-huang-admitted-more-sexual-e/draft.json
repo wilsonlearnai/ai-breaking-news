@@ -1,0 +1,76 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The most solid, confirmed fact is that New York's attorney general opened an investigation into Nvidia and subpoenaed it.",
+ "slide_plan_reason": "One poster states the New York attorney general's Nvidia probe and subpoena.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "纽约总检察长\n调查 Nvidia\n上月发传票",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Letitia_James",
+   "source": "BBC / New York Times / Wall Street Journal",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Letitia James New York attorney general",
+   "bg_query": "Nvidia headquarters",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "12月17日 —— 据 New York Times 和 Wall Street Journal 报道，纽约总检察长已对 Nvidia 展开调查。",
+  "Letitia James 的办公室上月向 Nvidia 发出传票。知情人士向两家媒体表示，她要求董事会说明他们对 Huang 与 Alice Huang 关系的了解程度。",
+  "一名知情人士向 BBC 证实，上述报道属实。",
+  "此前，Nvidia CEO Jensen Huang 在 11月辞职，之后获董事会复职。Alice Huang 曾任 Megaspeed 高管，该公司是 Nvidia 客户。",
+  "来源：BBC / New York Times / Wall Street Journal"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "NY attorney general opened an investigation into Nvidia, per NYT and WSJ",
+   "verbatim": "New York's attorney general has also opened an investigation into Nvidia, according to reports in the New York Times and the Wall Street Journal.",
+   "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Subpoena last month; seeking answers from board",
+   "verbatim": "Letitia James's office subpoenaed the company last month, with sources telling both news outlets that she was seeking answers from the board about what they knew of Huang's relationship with Alice Huang.",
+   "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "BBC source confirmed reports",
+   "verbatim": "A source familiar with the matter confirmed to the BBC that the reports were accurate.",
+   "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Huang resigned in November and was reinstated",
+   "verbatim": "Huang resigned in November after revelations of an affair with an alleged Chinese spy.",
+   "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Alice Huang was Megaspeed executive; Megaspeed an Nvidia customer",
+   "verbatim": "The Singapore-based data centre firm was an Nvidia customer and is under investigation by authorities in the US and Singapore",
+   "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Reinstated as CEO",
+   "verbatim": "weeks after he was reinstated as the AI giant's chief executive after its board came under pressure from US President Donald Trump.",
+   "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+  }
+ ]
+}

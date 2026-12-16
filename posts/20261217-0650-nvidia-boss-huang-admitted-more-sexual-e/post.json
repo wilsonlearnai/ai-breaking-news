@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "17 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "纽约总检察长\n调查 Nvidia\n上月发传票",
+   "layout": "poster",
+   "source": "BBC",
+   "cutout_kind": "person",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261217-0650-nvidia-boss-huang-admitted-more-sexual-e/web_5a2901d4.jpg",
+   "credit": "图片：WSJ",
+   "_src": "https://www.wsj.com/opinion/letitia-james-lawfare-donald-trump-federal-housing-finance-agency-criminal-referral-8b16392b",
+   "crop": [
+    100,
+    50,
+    15
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261217-0650-nvidia-boss-huang-admitted-more-sexual-e/web_6c309875.jpg",
+   "bg_credit": "背景：Wikipedia",
+   "_bg_src": "https://en.wikipedia.org/wiki/Nvidia",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261217-0650-nvidia-boss-huang-admitted-more-sexual-e/cut_main.png"
+  }
+ ]
+}

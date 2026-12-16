@@ -1209,5 +1209,19 @@
   "audience_fit": 3,
   "reason": "Uber shares hit record losing streak amid analyst downgrades over robotaxi competition.",
   "outlets": 1
+ },
+ "bringing-budgets-costs-information-january": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 3,
+  "reason": "Meta reportedly introducing AI token budgets in January to control costs, per The Information.",
+  "outlets": 2
+ },
+ "admitted-encounters-foreigners-hearing-nvidia": {
+  "breaking": true,
+  "type": "people",
+  "audience_fit": 4,
+  "reason": "New report on Nvidia CEO Huang's closed hearing admissions, weeks after reinstatement; scrutiny rising.",
+  "outlets": 1
  }
 }

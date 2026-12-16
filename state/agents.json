@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-17T06:05:57+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49916505519",
+ "generated_myt": "2026-12-17T06:52:25+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49925066096",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-17T06:05:57+08:00",
-   "secs": 16.2,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-17T06:51:16+08:00",
+   "secs": 25.1,
+   "action": "Picked: Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing (1 outlet(s), AI: people 4/5)",
+   "story_id": "20261217-0650-nvidia-boss-huang-admitted-more-sexual-e"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-17T06:02:27+08:00",
-   "secs": 16.5,
-   "action": "Wrote 1 poster + caption (numbers · The 48-hour test that turned up more than 100 zero-days is the most concrete number in Google's anno · One fact stands alone",
-   "story_id": "20261217-0601-advancing-frontier-cyber-defense-with-ge"
+   "last_myt": "2026-12-17T06:51:35+08:00",
+   "secs": 13.9,
+   "action": "Wrote 1 poster + caption (numbers · The most solid, confirmed fact is that New York's attorney general opened an investigation into Nvid · One poster states the",
+   "story_id": "20261217-0650-nvidia-boss-huang-admitted-more-sexual-e"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-17T06:02:27+08:00",
+   "last_myt": "2026-12-17T06:51:35+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261217-0601-advancing-frontier-cyber-defense-with-ge"
+   "story_id": "20261217-0650-nvidia-boss-huang-admitted-more-sexual-e"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-17T06:03:16+08:00",
-   "secs": 31.5,
+   "last_myt": "2026-12-17T06:52:20+08:00",
+   "secs": 31.6,
    "action": "Rendered 1 slides",
-   "story_id": "20261217-0601-advancing-frontier-cyber-defense-with-ge"
+   "story_id": "20261217-0650-nvidia-boss-huang-admitted-more-sexual-e"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-17T06:03:19+08:00",
-   "secs": 3.5,
-   "action": "Looks good",
-   "story_id": "20261217-0601-advancing-frontier-cyber-defense-with-ge"
+   "last_myt": "2026-12-17T06:52:25+08:00",
+   "secs": 5.0,
+   "action": "Looks good (1 small notes)",
+   "story_id": "20261217-0650-nvidia-boss-huang-admitted-more-sexual-e"
   },
   "publisher": {
    "status": "ok",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T03:27:39+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261217-0326-us-justice-department-targeted-in-ai-pow"
-  },
-  {
-   "at": "2026-12-17T03:27:56+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Held: slide 1 bad_photo: The Justice Department building cutout has a ragged, melted lower edge with fragments floating over the plaza. The Capito",
-   "secs": 4.8,
-   "story_id": "20261217-0326-us-justice-department-targeted-in-ai-pow"
-  },
-  {
-   "at": "2026-12-17T03:28:03+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261217-0326-us-justice-department-targeted-in-ai-pow"
-  },
-  {
-   "at": "2026-12-17T03:31:20+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Ramp's valuation soars to $78 billion as investors bet big on AI fintech (2 outlet(s), AI: funding 4/5)",
-   "secs": 16.2,
-   "story_id": "20261217-0331-ramp-s-valuation-soars-to-78-billion-as"
-  },
-  {
-   "at": "2026-12-17T03:31:39+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · Ramp's US$78B valuation after a US$3B raise is the single striking number. · One poster states the US$3B raise at a US$78B v",
-   "secs": 13.3,
-   "story_id": "20261217-0331-ramp-s-valuation-soars-to-78-billion-as"
-  },
   {
    "at": "2026-12-17T03:31:39+08:00",
    "agent": "checker",
@@ -525,6 +485,46 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 16.2,
    "story_id": null
+  },
+  {
+   "at": "2026-12-17T06:51:16+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing (1 outlet(s), AI: people 4/5)",
+   "secs": 25.1,
+   "story_id": "20261217-0650-nvidia-boss-huang-admitted-more-sexual-e"
+  },
+  {
+   "at": "2026-12-17T06:51:35+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The most solid, confirmed fact is that New York's attorney general opened an investigation into Nvid · One poster states the",
+   "secs": 13.9,
+   "story_id": "20261217-0650-nvidia-boss-huang-admitted-more-sexual-e"
+  },
+  {
+   "at": "2026-12-17T06:51:35+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261217-0650-nvidia-boss-huang-admitted-more-sexual-e"
+  },
+  {
+   "at": "2026-12-17T06:52:20+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 31.6,
+   "story_id": "20261217-0650-nvidia-boss-huang-admitted-more-sexual-e"
+  },
+  {
+   "at": "2026-12-17T06:52:25+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good (1 small notes)",
+   "secs": 5.0,
+   "story_id": "20261217-0650-nvidia-boss-huang-admitted-more-sexual-e"
   }
  ]
 }

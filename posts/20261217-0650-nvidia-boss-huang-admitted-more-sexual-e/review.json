@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The layout is clean: the headline is fully readable, there are no blank areas, and no raw English sentences. The face appears to match the named official, and the Nvidia-style building background fits the story. The only issue is a minor one: the headline is generic and does not name the person or give a striking fact.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "The headline names no one and gives no striking fact. \"纽约总检察长\" is a title only, and \"上月发传票\" is vague. A reader may not know who is investigating or why it matters.",
+   "fix": "Name Letitia James in the headline and add a concrete hook, for example what the subpoena demands."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
