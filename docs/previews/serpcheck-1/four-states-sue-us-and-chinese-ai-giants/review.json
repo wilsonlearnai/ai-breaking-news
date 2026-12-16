@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and has a clear hook. The one real problem is the main photo, which is a ghosted double image of a courthouse overlapping a glass building. It needs replacing with a single clean image.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is a ghosted double exposure. A courthouse is blended with a glass office building and its reflection, so it looks muddy and distorted. The two images overlap and the glass tower seems to float under the courthouse. It looks like an error, not a deliberate design.",
+   "fix": "Use one clean photo, either the courthouse or the OpenAI building. Do not blend two photos. If both are needed, place them in separate, clearly divided areas."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

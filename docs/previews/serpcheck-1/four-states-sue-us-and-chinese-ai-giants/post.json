@@ -1,0 +1,28 @@
+{
+ "meta": {
+  "date": "17 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "美国4个州起诉\nOpenAI等公司\n要求安全监督",
+   "sub": "指控，未证实",
+   "layout": "poster",
+   "source": "The Guardian / The Verge / BBC",
+   "cutout_kind": "place",
+   "photo": "/tmp/dry/four-states-sue-us-and-chinese-ai-giants/web_8b392763.jpg",
+   "credit": "图片：Wikipedia",
+   "_src": "https://en.wikipedia.org/wiki/Federal_Building_(Providence,_Rhode_Island)",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/four-states-sue-us-and-chinese-ai-giants/web_47fa0eac.jpg",
+   "bg_credit": "背景：San Francisco Chronicle",
+   "_bg_src": "https://www.sfchronicle.com/realestate/article/openai-s-f-uber-lease-18451102.php",
+   "cutout": "/tmp/dry/four-states-sue-us-and-chinese-ai-giants/cut_main.png"
+  }
+ ]
+}

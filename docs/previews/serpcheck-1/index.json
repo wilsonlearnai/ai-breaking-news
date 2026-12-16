@@ -1,0 +1,16 @@
+{
+ "run": "serpcheck-1",
+ "stories": [
+  {
+   "dir": "four-states-sue-us-and-chinese-ai-giants",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  }
+ ]
+}

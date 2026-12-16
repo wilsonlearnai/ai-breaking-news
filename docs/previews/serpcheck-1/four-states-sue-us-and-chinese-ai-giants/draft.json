@@ -1,0 +1,93 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": true,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Four US states suing named AI companies is the single standalone fact.",
+ "slide_plan_reason": "One poster states who sued whom and what they demand.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "美国4个州起诉\nOpenAI等公司\n要求安全监督",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Guardian / BBC / The Verge",
+   "hero": "",
+   "sub": "指控，未证实",
+   "bg_wiki": "",
+   "front_query": "United States District Court Providence Rhode Island courthouse",
+   "bg_query": "OpenAI headquarters San Francisco",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月16日 —— 美国 Kentucky、New Mexico、New Hampshire 和 Rhode Island 4个州的总检察长起诉多家 AI 公司，要求法院实施独立安全监督。",
+  "诉讼在 Rhode Island 联邦地区法院提交，被告包括 Anthropic、Alphabet、Meta、OpenAI、SpaceX，以及中国公司 Alibaba、DeepSeek、Moonshot AI 和 Z.ai。",
+  "4个州不寻求金钱赔偿，要求法院下令在独立验证模型“合理安全”之前，停止训练和发布高风险 AI。",
+  "起诉书指称，最先进的 AI 模型属于“超危险”活动。以上均为州政府的指控，未证实。",
+  "「AI 竞赛对我们的州和社会构成迫在眉睫的危险，行动不能等待。」Rhode Island 总检察长 Peter Neronha 说。",
+  "此前，California 上个月已对 OpenAI 提出范围较窄的诉讼。被告公司暂未公开回应。",
+  "来源：The Guardian / BBC / The Verge"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#AI监管"
+ ],
+ "facts": [
+  {
+   "claim": "Four states' AGs filed suit in Rhode Island on Wednesday",
+   "verbatim": "The attorneys general of Kentucky, New Mexico, New Hampshire and Rhode Island filed the suit on Wednesday",
+   "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety"
+  },
+  {
+   "claim": "Named defendants",
+   "verbatim": "The companies named in the complaint are US firms Anthropic, Google parent Alphabet, Meta, OpenAI and SpaceX, as well as the Chinese AI companies Alibaba, DeepSeek, Moonshot AI and Z.ai.",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "No monetary damages",
+   "verbatim": "They are not seeking monetary damages.",
+   "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety"
+  },
+  {
+   "claim": "Independent oversight demanded",
+   "verbatim": "are asking a court to mandate several safety measures, including independent oversight",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Stop training and release until verified safe",
+   "verbatim": "stop firms from continuing to train and release \"high-risk AI\" until it can be independently verified that the models \"are reasonably safe\"",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Ultrahazardous claim",
+   "verbatim": "The lawsuit claims the most advanced AI models could be \"ultrahazardous\" in their risk to people",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Neronha quote",
+   "verbatim": "\"The AI race poses immediate danger to our state and our society, and action cannot wait,\" said Rhode Island AG Peter Neronha.",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "California earlier suit",
+   "verbatim": "follows a narrower suit filed by California last month against OpenAI",
+   "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety"
+  },
+  {
+   "claim": "Companies have not commented",
+   "verbatim": "The companies have not yet commented publicly on the suit.",
+   "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety"
+  }
+ ]
+}

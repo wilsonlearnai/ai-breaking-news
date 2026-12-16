@@ -1,0 +1,64 @@
+[
+ {
+  "headline": "Four states sue US and Chinese AI giants in demand for safety oversight",
+  "outlets": [
+   "The Guardian",
+   "The Star Tech",
+   "The Star",
+   "Reuters",
+   "The Verge",
+   "BBC",
+   "CNBC",
+   "NYT"
+  ],
+  "dir": "four-states-sue-us-and-chinese-ai-giants",
+  "gate": {
+   "score": 60.6,
+   "bar": 12,
+   "outlets": 8,
+   "tech": 9,
+   "age_h": 3.4,
+   "readable": [
+    "The Guardian",
+    "The Verge",
+    "BBC",
+    "CNBC"
+   ],
+   "unreadable": [
+    "The Star Tech",
+    "The Star",
+    "Reuters",
+    "NYT"
+   ],
+   "seen_similar": [
+    "chinese-demand-giants-oversight-safety"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "held",
+  "checker": "OK",
+  "review": {
+   "pass": false,
+   "major": 1,
+   "minor": 0,
+   "why": "slide 1 bad_photo: The picture is a ghosted double exposure. A courthouse is blended with a glass office building and its reflection, so it looks muddy and distorted. The two images overlap and the glass tower seems to float under the courthouse. It looks like an error, not a deliberate design."
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "Four US states suing named AI companies is the single standalone fact.",
+  "slide_plan_reason": "One poster states who sued whom and what they demand.",
+  "stage_secs": {
+   "write": 31.3,
+   "verify": 0.0,
+   "assemble": 65.8,
+   "review": 10.1
+  },
+  "detect_secs": 15.5,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]
