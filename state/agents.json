@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-17T00:23:16+08:00",
+ "generated_myt": "2026-12-17T00:23:24+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49844647653",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-17T00:12:48+08:00",
+   "status": "held",
+   "last_myt": "2026-12-17T00:23:24+08:00",
    "secs": null,
-   "action": "Telegram sent; IG auto-post off",
-   "story_id": "20261217-0010-exclusive-openai-faces-resistance-from-b"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T15:26:25+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261216-1525-stmicroelectronics-strikes-multibillion"
-  },
   {
    "at": "2026-12-16T15:27:44+08:00",
    "agent": "designer",
@@ -524,6 +516,14 @@
    "status": "error",
    "action": "Review failed: no slides to review",
    "secs": 0.0,
+   "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
+  },
+  {
+   "at": "2026-12-17T00:23:24+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
   }
  ]
