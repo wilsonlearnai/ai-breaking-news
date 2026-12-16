@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "17 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "众议院下任议长\nJeffries 支持\n强制AI安全测试",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "person",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261217-0335-incoming-house-speaker-jeffries-backs-ma/web_7149e4d2.jpg",
+   "credit": "图片：CNN",
+   "_src": "https://www.cnn.com/2023/01/04/politics/hakeem-jeffries-history-first-black-party-leader",
+   "crop": [
+    100,
+    50,
+    15
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261217-0335-incoming-house-speaker-jeffries-backs-ma/web_eccc6443.jpg",
+   "bg_credit": "背景：Wikipedia",
+   "_bg_src": "https://en.wikipedia.org/wiki/United_States_Capitol_Complex",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261217-0335-incoming-house-speaker-jeffries-backs-ma/cut_main.png"
+  }
+ ]
+}

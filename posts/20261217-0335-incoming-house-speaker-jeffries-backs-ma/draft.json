@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Jeffries 支持强制 AI 安全测试是这则新闻最具体的单一事实。",
+ "slide_plan_reason": "一张海报只讲 Jeffries 支持对先进 AI model 进行强制独立安全测试。",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "众议院下任议长\nJeffries 支持\n强制AI安全测试",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Hakeem_Jeffries",
+   "source": "Reuters / CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Hakeem Jeffries",
+   "bg_query": "United States Capitol",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿，12月16日 —— 美国众议院下任议长、民主党的 Hakeem Jeffries 周三表态支持对先进 AI model 进行强制独立安全测试。",
+  "Jeffries 同时支持禁止 AI 驱动的 surveillance pricing，并认可民主党议员提出的 10 项原则。这些原则由 Ted Lieu、Josh Gottheimer 和 Valerie Foushee 拟定。",
+  "Jeffries 办公室说，众议院预计在「early in the 120th Congress」投票决定是否认可这些原则。民主党也计划举行 AI 听证会。",
+  "此前，Donald Trump 曾多次拒绝新的 AI 监管要求。他在9月与 Anthropic、Google 和 OpenAI 等公司达成自愿协议，使用外部审核员评估 AI 保障措施。",
+  "来源：Reuters / CNA"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#AI监管"
+ ],
+ "facts": [
+  {
+   "claim": "Jeffries backed mandatory independent safety testing for advanced AI models and a ban on AI-powered surveillance pricing on Wednesday",
+   "verbatim": "Incoming US House Speaker Hakeem Jeffries, a Democrat, backed mandatory independent safety testing for advanced AI models and a ban on AI-powered surveillance pricing on Wednesday",
+   "url": "https://www.channelnewsasia.com/business/incoming-house-speaker-jeffries-backs-mandatory-ai-safety-tests-6721171"
+  },
+  {
+   "claim": "Jeffries endorsed 10 principles developed by Lieu, Gottheimer and Foushee",
+   "verbatim": "Jeffries endorsed 10 principles developed by Democratic US Representatives Ted Lieu of California, Josh Gottheimer of New Jersey and Valerie Foushee of North Carolina",
+   "url": "https://www.channelnewsasia.com/business/incoming-house-speaker-jeffries-backs-mandatory-ai-safety-tests-6721171"
+  },
+  {
+   "claim": "House expected to vote on endorsing the principles; Democrats plan hearings",
+   "verbatim": "The US House is expected to vote on whether to endorse the principles \"early in the 120th Congress,\" according to a statement from Jeffries' office.",
+   "url": "https://www.channelnewsasia.com/business/incoming-house-speaker-jeffries-backs-mandatory-ai-safety-tests-6721171"
+  },
+  {
+   "claim": "Trump repeatedly rejected new AI regulations",
+   "verbatim": "He has repeatedly rejected calls for new AI regulations, saying existing laws are sufficient to police the technology.",
+   "url": "https://www.channelnewsasia.com/business/incoming-house-speaker-jeffries-backs-mandatory-ai-safety-tests-6721171"
+  },
+  {
+   "claim": "September voluntary agreement with Anthropic, Google, OpenAI for outside auditors",
+   "verbatim": "In September, he reached a voluntary agreement with leading AI developers Anthropic, Google and OpenAI, among other companies, to use outside auditors",
+   "url": "https://www.channelnewsasia.com/business/incoming-house-speaker-jeffries-backs-mandatory-ai-safety-tests-6721171"
+  }
+ ]
+}

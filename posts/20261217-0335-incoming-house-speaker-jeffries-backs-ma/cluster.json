@@ -1,0 +1,43 @@
+{
+ "key": "incoming-jeffries-mandatory-safety-speaker",
+ "score": 14.4,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 1.6,
+ "headline": "Incoming House Speaker Jeffries backs mandatory AI safety tests",
+ "first_seen": "2026-12-16T18:01:14+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Incoming House Speaker Jeffries backs mandatory AI safety tests",
+   "url": "https://www.channelnewsasia.com/business/incoming-house-speaker-jeffries-backs-mandatory-ai-safety-tests-6721171",
+   "date": "2026-12-16T18:01:14+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--CqYfryIJ--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-16T180624Z_2_LYNXNPEMBF1VK_RTROPTP_3_USA-CONGRESS.JPG?itok=BmZhri5G",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Incoming House Speaker Jeffries backs mandatory AI safety tests",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX3JEa0ZUb01kcm9hNjNLRVV0QnFkR0ZEMFotQjQ0U2tVcUowek5rU3BwaU9aWGZTNHBrUTdVdFFDX3ppY2lRSGNQd0thQjhFd3E5OEczaUN1SjNQbU05dXgtUW56WlI5ZXQ2RUJsSEE0aVdCRUVvOU9CeVZfNy15RXByTlRMV1ZiSVlBdGV5dTA1UmlEaDdyaEItMW4zQWtsZXB1RmQxOHQ?oc=5",
+   "date": "2026-12-16T18:06:42+00:00",
+   "summary": "Incoming House Speaker Jeffries backs mandatory AI safety tests Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Incoming House Speaker Jeffries backs mandatory AI safety tests, a notable US policy signal.",
+  "outlets": 2
+ }
+}

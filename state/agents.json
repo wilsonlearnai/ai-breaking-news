@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-17T03:32:30+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49885195626",
+ "generated_myt": "2026-12-17T03:37:49+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49886181152",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-17T03:31:20+08:00",
+   "last_myt": "2026-12-17T03:36:10+08:00",
    "secs": 16.2,
-   "action": "Picked: Ramp's valuation soars to $78 billion as investors bet big on AI fintech (2 outlet(s), AI: funding 4/5)",
-   "story_id": "20261217-0331-ramp-s-valuation-soars-to-78-billion-as"
+   "action": "Picked: Incoming House Speaker Jeffries backs mandatory AI safety tests (2 outlet(s), AI: policy 4/5)",
+   "story_id": "20261217-0335-incoming-house-speaker-jeffries-backs-ma"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-17T03:32:26+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261217-0331-ramp-s-valuation-soars-to-78-billion-as"
+   "last_myt": "2026-12-17T03:36:34+08:00",
+   "secs": 18.8,
+   "action": "Wrote 1 poster + caption (numbers · Jeffries 支持强制 AI 安全测试是这则新闻最具体的单一事实。 · 一张海报只讲 Jeffries 支持对先进 AI model 进行强制独立安全测试。)",
+   "story_id": "20261217-0335-incoming-house-speaker-jeffries-backs-ma"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-17T03:31:39+08:00",
+   "last_myt": "2026-12-17T03:36:34+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261217-0331-ramp-s-valuation-soars-to-78-billion-as"
+   "story_id": "20261217-0335-incoming-house-speaker-jeffries-backs-ma"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-17T03:32:27+08:00",
-   "secs": 1.1,
-   "action": "no real photo found for the poster",
-   "story_id": "20261217-0331-ramp-s-valuation-soars-to-78-billion-as"
+   "status": "ok",
+   "last_myt": "2026-12-17T03:37:46+08:00",
+   "secs": 38.6,
+   "action": "Rendered 1 slides",
+   "story_id": "20261217-0335-incoming-house-speaker-jeffries-backs-ma"
   },
   "reviewer": {
-   "status": "error",
-   "last_myt": "2026-12-17T03:32:27+08:00",
-   "secs": 0.1,
-   "action": "Review failed: no slides to review",
-   "story_id": "20261217-0331-ramp-s-valuation-soars-to-78-billion-as"
+   "status": "ok",
+   "last_myt": "2026-12-17T03:37:49+08:00",
+   "secs": 3.1,
+   "action": "Looks good",
+   "story_id": "20261217-0335-incoming-house-speaker-jeffries-backs-ma"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T00:57:33+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 3.6,
-   "story_id": "20261217-0055-exclusive-google-to-pay-1-billion-let-sc"
-  },
-  {
-   "at": "2026-12-17T00:57:40+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; IG auto-post off",
-   "secs": null,
-   "story_id": "20261217-0055-exclusive-google-to-pay-1-billion-let-sc"
-  },
-  {
-   "at": "2026-12-17T01:01:36+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 21.0,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-17T01:41:35+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI (2 outlet(s), AI: legal 5/5)",
-   "secs": 36.1,
-   "story_id": "20261217-0140-us-states-sue-openai-anthropic-and-googl"
-  },
-  {
-   "at": "2026-12-17T01:41:58+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · Four US states suing nine AI companies is the single standalone fact. · One poster: 4 states file a joint federal complaint ",
-   "secs": 17.5,
-   "story_id": "20261217-0140-us-states-sue-openai-anthropic-and-googl"
-  },
   {
    "at": "2026-12-17T01:41:58+08:00",
    "agent": "checker",
@@ -525,6 +485,46 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261217-0331-ramp-s-valuation-soars-to-78-billion-as"
+  },
+  {
+   "at": "2026-12-17T03:36:10+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Incoming House Speaker Jeffries backs mandatory AI safety tests (2 outlet(s), AI: policy 4/5)",
+   "secs": 16.2,
+   "story_id": "20261217-0335-incoming-house-speaker-jeffries-backs-ma"
+  },
+  {
+   "at": "2026-12-17T03:36:34+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · Jeffries 支持强制 AI 安全测试是这则新闻最具体的单一事实。 · 一张海报只讲 Jeffries 支持对先进 AI model 进行强制独立安全测试。)",
+   "secs": 18.8,
+   "story_id": "20261217-0335-incoming-house-speaker-jeffries-backs-ma"
+  },
+  {
+   "at": "2026-12-17T03:36:34+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261217-0335-incoming-house-speaker-jeffries-backs-ma"
+  },
+  {
+   "at": "2026-12-17T03:37:46+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 38.6,
+   "story_id": "20261217-0335-incoming-house-speaker-jeffries-backs-ma"
+  },
+  {
+   "at": "2026-12-17T03:37:49+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.1,
+   "story_id": "20261217-0335-incoming-house-speaker-jeffries-backs-ma"
   }
  ]
 }
