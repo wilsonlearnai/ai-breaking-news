@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-16T13:57:49+08:00",
+ "generated_myt": "2026-12-16T13:57:55+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49730360387",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261216-1355-personal-data-of-about-80-000-customers"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-16T13:53:05+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-16T13:57:55+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261216-1350-meta-launches-muse-ai-agent-in-india-day"
+   "action": "Telegram sent; IG auto-post off",
+   "story_id": "20261216-1355-personal-data-of-about-80-000-customers"
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T07:26:00+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 8 candidate(s), AI judge: none breaking",
-   "secs": 15.4,
-   "story_id": null
-  },
   {
    "at": "2026-12-16T08:20:48+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 4.2,
+   "story_id": "20261216-1355-personal-data-of-about-80-000-customers"
+  },
+  {
+   "at": "2026-12-16T13:57:55+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; IG auto-post off",
+   "secs": null,
    "story_id": "20261216-1355-personal-data-of-about-80-000-customers"
   }
  ]
