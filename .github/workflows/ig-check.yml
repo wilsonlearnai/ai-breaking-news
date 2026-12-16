@@ -1,0 +1,41 @@
+name: ig-check
+# Dry check of the Instagram secrets (no post): push dryrun-requests/igcheck-<n>.json. Result file: docs/previews/_igcheck/<name>.txt (never contains the token).
+on:
+  push:
+    branches: [main]
+    paths: ["dryrun-requests/igcheck-*.json"]
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - name: Check token and account
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          mkdir -p docs/previews/_igcheck
+          F=$(git diff --name-only HEAD~1 HEAD -- 'dryrun-requests/igcheck-*.json' | tail -1)
+          N=$(basename "${F:-igcheck-manual.json}" .json)
+          python - > "docs/previews/_igcheck/$N.txt" 2>&1 <<'PY'
+          import os, sys
+          sys.path.insert(0, "breaking")
+          print("IG_TOKEN set:", bool(os.environ.get("IG_TOKEN", "").strip()), "| IG_USER_ID set:", bool(os.environ.get("IG_USER_ID", "").strip()))
+          try:
+              import publish
+              print("token type:", "Instagram login (IG...)" if publish.TOKEN.startswith("IG") else "Facebook/Page login")
+              uid = publish.account()
+              print("OK: token works and belongs to @news_beyondai (account id ends ..." + str(uid)[-4:] + ")")
+              pm = publish.api("GET", str(uid), fields="media_count,followers_count")
+              print("media_count:", pm.get("media_count"), "| followers:", pm.get("followers_count"))
+          except SystemExit as e:
+              print("FAILED:", str(e).replace(os.environ.get("IG_TOKEN", "x"), "***")[:400])
+          except Exception as e:
+              print("FAILED:", type(e).__name__, str(e).replace(os.environ.get("IG_TOKEN", "x"), "***")[:300])
+          PY
+          git config user.name "breaking-news-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/previews/_igcheck && git commit -qm "igcheck: $N" && git pull -q --rebase && git push -q
