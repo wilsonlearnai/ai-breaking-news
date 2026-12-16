@@ -32,7 +32,7 @@ jobs:
           if [ "$IG_COLLABORATORS" = "wilson-auto" ]; then  # look up the current username of the personal account from its ID (not printed)
             IG_COLLABORATORS=$(python -c "import sys;sys.path.insert(0,'breaking');import publish,os;print(publish.api('GET',os.environ['WILSON_IG_USER_ID'].strip(),fields='username')['username'])" 2>/dev/null || true)
             export IG_COLLABORATORS
-            [ -n "$IG_COLLABORATORS" ] && echo "collab: personal account username resolved" >> "docs/previews/_igcheck/post-$P.txt" || echo "collab: could not resolve the personal account username" >> "docs/previews/_igcheck/post-$P.txt"
+            [ -n "$IG_COLLABORATORS" ] && echo "collab: personal account username resolved: $IG_COLLABORATORS" >> "docs/previews/_igcheck/post-$P.txt" || echo "collab: could not resolve the personal account username" >> "docs/previews/_igcheck/post-$P.txt"
           fi
           python breaking/publish.py "posts/$P" > "docs/previews/_igcheck/post-$P.txt" 2>&1 || true
           cat "docs/previews/_igcheck/post-$P.txt"
@@ -43,7 +43,7 @@ jobs:
           import publish
           mid = json.load(open(f"posts/{os.environ['P_DIR']}/posted.json"))["media_id"]
           wid = os.environ.get("WILSON_IG_USER_ID", "").strip()
-          print("collab: invite sent to the personal account")
+          print("collab: invite sent to", os.environ["IG_COLLABORATORS"])
           try:
               time.sleep(5)
               print("collab: auto-accept result:", publish.api("POST", f"{wid}/collaboration_invites", media_id=mid, accept="true"))
