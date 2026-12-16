@@ -1,24 +1,18 @@
 {
- "generated_myt": "2026-12-16T23:28+08:00",
+ "generated_myt": "2026-12-17T00:23+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-16T23:25+08:00",
+ "last_run_myt": "2026-12-17T00:20+08:00",
  "runs_24h": 290,
  "failed_runs_24h": 0,
  "avg_gap_min": 5.0,
  "max_gap_min": 5.4,
  "stories_24h": {
   "ready": 10,
-  "held": 7,
+  "held": 10,
   "error": 1
  },
  "stories": [
-  {
-   "at": "2026-12-16T00:01+08:00",
-   "status": "ready",
-   "headline": "Tesla gets EU approval for assisted driving",
-   "why": ""
-  },
   {
    "at": "2026-12-16T00:46+08:00",
    "status": "ready",
@@ -120,6 +114,30 @@
    "status": "ready",
    "headline": "AI Cyberattacks Could Freeze Bank Accounts, UK’s Burnham Warns",
    "why": ""
+  },
+  {
+   "at": "2026-12-17T00:01+08:00",
+   "status": "held",
+   "headline": "Four states sue US and Chinese AI giants in demand for safety oversight",
+   "why": "no real photo found for the poster"
+  },
+  {
+   "at": "2026-12-17T00:05+08:00",
+   "status": "held",
+   "headline": "Micron, Apple expand partnership with $8.5 billion deal for US-made memory chips",
+   "why": "no real photo found for the poster"
+  },
+  {
+   "at": "2026-12-17T00:10+08:00",
+   "status": "ready",
+   "headline": "EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say",
+   "why": ""
+  },
+  {
+   "at": "2026-12-17T00:21+08:00",
+   "status": "held",
+   "headline": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+   "why": "no real photo found for the poster"
   }
  ],
  "failing_feeds": {},
