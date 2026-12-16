@@ -894,5 +894,12 @@
   "audience_fit": 2,
   "reason": "Australian music copyright spat over a PM's video; minor, little tech substance, not relevant to Malaysia.",
   "outlets": 1
+ },
+ "brilliant-geniuses-international-rejects-restrictions": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "Trump rejects AI restrictions as UK pushes voluntary international AI safety pact; new policy clash.",
+  "outlets": 1
  }
 }
