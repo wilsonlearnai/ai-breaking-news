@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-17T00:03:26+08:00",
+ "generated_myt": "2026-12-17T00:03:31+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49840180340",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-16T16:27:55+08:00",
+   "status": "held",
+   "last_myt": "2026-12-17T00:03:31+08:00",
    "secs": null,
-   "action": "Telegram sent; IG auto-post off",
-   "story_id": "20261216-1625-ai-cyberattacks-could-freeze-bank-accoun"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T13:06:51+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'Right now, troops walk these operation routes",
-   "secs": 3.7,
-   "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
-  },
   {
    "at": "2026-12-16T13:07:01+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "error",
    "action": "Review failed: no slides to review",
    "secs": 0.0,
+   "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
+  },
+  {
+   "at": "2026-12-17T00:03:31+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
   }
  ]
