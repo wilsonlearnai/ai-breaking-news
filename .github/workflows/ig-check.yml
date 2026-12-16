@@ -33,9 +33,11 @@ jobs:
               pm = publish.api("GET", str(uid), fields="media_count,followers_count")
               print("media_count:", pm.get("media_count"), "| followers:", pm.get("followers_count"))
           except SystemExit as e:
-              print("FAILED:", str(e).replace(os.environ.get("IG_TOKEN", "x"), "***")[:400])
+              t = os.environ.get("IG_TOKEN", "").strip(); m = str(e)
+              print("FAILED:", (m.replace(t, "***") if t else m)[:400])
           except Exception as e:
-              print("FAILED:", type(e).__name__, str(e).replace(os.environ.get("IG_TOKEN", "x"), "***")[:300])
+              t = os.environ.get("IG_TOKEN", "").strip(); m = str(e)
+              print("FAILED:", type(e).__name__, (m.replace(t, "***") if t else m)[:300])
           PY
           git config user.name "breaking-news-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/previews/_igcheck && git commit -qm "igcheck: $N" && git pull -q --rebase && git push -q
