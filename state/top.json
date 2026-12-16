@@ -1,19 +1,19 @@
 {
- "generated_myt": "2026-12-17T02:45+08:00",
+ "generated_myt": "2026-12-17T02:50+08:00",
  "top": [
-  {
-   "key": "billion-google-mode-schools-settlement",
-   "headline": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-   "score": 52.0,
-   "bar": 12,
-   "outlets": 9
-  },
   {
    "key": "admitted-affairs-foreign-nationals-sources",
    "headline": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-   "score": 48,
+   "score": 52,
    "bar": 12,
-   "outlets": 7
+   "outlets": 8
+  },
+  {
+   "key": "billion-google-mode-schools-settlement",
+   "headline": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+   "score": 51.9,
+   "bar": 12,
+   "outlets": 9
   },
   {
    "key": "billion-expand-memory-micron-partnership",
@@ -23,7 +23,7 @@
    "outlets": 6
   },
   {
-   "key": "chinese-giants-oversight-safety-states",
+   "key": "chinese-demand-giants-oversight-safety",
    "headline": "Four states sue US and Chinese AI giants in demand for safety oversight",
    "score": 40,
    "bar": 12,
