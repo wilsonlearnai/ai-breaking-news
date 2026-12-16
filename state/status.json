@@ -1,14 +1,14 @@
 {
- "generated_myt": "2026-12-17T04:06+08:00",
+ "generated_myt": "2026-12-17T05:02+08:00",
  "workflow_state": "active",
- "runs_1h": 13,
- "last_run_myt": "2026-12-17T04:05+08:00",
+ "runs_1h": 12,
+ "last_run_myt": "2026-12-17T05:00+08:00",
  "runs_24h": 291,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "ready": 10,
+  "ready": 11,
   "error": 1,
   "held": 14
  },
@@ -162,8 +162,16 @@
    "status": "ready",
    "headline": "Incoming House Speaker Jeffries backs mandatory AI safety tests",
    "why": ""
+  },
+  {
+   "at": "2026-12-17T04:20+08:00",
+   "status": "ready",
+   "headline": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "why": ""
   }
  ],
- "failing_feeds": {},
+ "failing_feeds": {
+  "Lowyat.NET": "The read operation timed out"
+ },
  "open_problems": {}
 }
