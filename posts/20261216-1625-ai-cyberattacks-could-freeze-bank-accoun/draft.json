@@ -1,0 +1,82 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One named actor and one concrete warning: UK PM Burnham says cyber-attacks could leave people unable to withdraw cash.",
+ "slide_plan_reason": "The poster states only Burnham's warning about bank account access, which stands on its own.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "英国首相警告\n网络攻击或令\n民众无法提款",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Andy_Burnham",
+   "source": "The Guardian / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Andy Burnham prime minister",
+   "bg_query": "Bank of England Threadneedle Street",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "迈阿密，12月16日 —— 英国首相 Andy Burnham 警告，网络攻击可能切断英国民众使用银行账户的渠道，黑客有可能令人无法提取现金。",
+  "Burnham 在迈阿密 G20 峰会后向记者表示，他多次从其他国家领导人口中听到，威胁数量正急剧增加。他说，未来数周内有可能发生灾难性事件。",
+  "「这不是要吓唬大家，但有些情景我们必须防止发生。」Burnham 在峰会后对记者说。",
+  "Burnham 对 GB News 表示，他没有关于银行遭袭击的具体情报。Bloomberg 报道称，银行可能成为 AI 网络攻击的目标。",
+  "早前，Burnham 已表示将在明年于曼彻斯特主办 G20 峰会，目标是就 AI 安全标准达成全球协议，由各国自愿采用。",
+  "来源：The Guardian / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Burnham warned cyber-attacks could cut off access to bank accounts in Britain and leave people unable to withdraw cash",
+   "verbatim": "Cyber-attacks could cut off access to bank accounts in Britain, Andy Burnham has warned, saying it was possible that hackers could leave people unable to withdraw cash.",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning"
+  },
+  {
+   "claim": "Spoke after G20 summit in Miami; heard from other leaders threats increasing; potential catastrophic event within weeks",
+   "verbatim": "Speaking to reporters after the G20 summit in Miami, Burnham said he had heard repeatedly from other world leaders that the number of threats was dramatically increasing",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning"
+  },
+  {
+   "claim": "warned potential for catastrophic event within weeks",
+   "verbatim": "warned there was potential for a catastrophic event to happen within weeks",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning"
+  },
+  {
+   "claim": "Burnham quote",
+   "verbatim": "This is not to alarm people, but there are scenarios that we need to prevent happening",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning"
+  },
+  {
+   "claim": "No specific intelligence about attack on banks",
+   "verbatim": "Burmham told GB News he had no specific intelligence about an attack on banks",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning"
+  },
+  {
+   "claim": "Bloomberg: banks could be targeted by AI-enabled cyberattacks",
+   "verbatim": "Banks could be targeted by AI-enabled cyberattacks, leaving people unable to withdraw money from their accounts, UK Prime Minister Andy Burnham warned.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/ai-cyberattacks-could-freeze-bank-accounts-uk-s-burnham-warns"
+  },
+  {
+   "claim": "Burnham will host G20 in Manchester next year for AI safety standards agreement",
+   "verbatim": "Burnham has said he will host the G20 summit in Manchester next year, with the aim of a global agreement on AI safety standards that countries would voluntarily apply.",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning"
+  }
+ ]
+}

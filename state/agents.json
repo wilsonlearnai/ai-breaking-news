@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-16T15:46:07+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49746625712",
+ "generated_myt": "2026-12-16T16:27:46+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49753063621",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-16T15:46:07+08:00",
-   "secs": 16.4,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-16T16:26:16+08:00",
+   "secs": 31.6,
+   "action": "Picked: AI Cyberattacks Could Freeze Bank Accounts, UK’s Burnham Warns (2 outlet(s), AI: security 4/5)",
+   "story_id": "20261216-1625-ai-cyberattacks-could-freeze-bank-accoun"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-16T15:41:30+08:00",
-   "secs": 13.3,
-   "action": "Wrote 1 poster + caption (numbers · One concrete action: Xi and Trump agreed to cooperate on chips, per Xinhua. · The poster states the single chip-cooperation ",
-   "story_id": "20261216-1540-china-us-agree-to-cooperate-on-chips"
+   "last_myt": "2026-12-16T16:26:35+08:00",
+   "secs": 13.5,
+   "action": "Wrote 1 poster + caption (numbers · One named actor and one concrete warning: UK PM Burnham says cyber-attacks could leave people unable · The poster states onl",
+   "story_id": "20261216-1625-ai-cyberattacks-could-freeze-bank-accoun"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-16T15:41:30+08:00",
+   "last_myt": "2026-12-16T16:26:35+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261216-1540-china-us-agree-to-cooperate-on-chips"
+   "story_id": "20261216-1625-ai-cyberattacks-could-freeze-bank-accoun"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-16T15:42:15+08:00",
-   "secs": 32.7,
+   "last_myt": "2026-12-16T16:27:43+08:00",
+   "secs": 52.6,
    "action": "Rendered 1 slides",
-   "story_id": "20261216-1540-china-us-agree-to-cooperate-on-chips"
+   "story_id": "20261216-1625-ai-cyberattacks-could-freeze-bank-accoun"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-16T15:42:19+08:00",
-   "secs": 3.8,
+   "last_myt": "2026-12-16T16:27:46+08:00",
+   "secs": 3.4,
    "action": "Looks good",
-   "story_id": "20261216-1540-china-us-agree-to-cooperate-on-chips"
+   "story_id": "20261216-1625-ai-cyberattacks-could-freeze-bank-accoun"
   },
   "publisher": {
    "status": "ok",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T12:41:16+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Nvidia’s Huang admitted to affairs with more foreign nationals, sources say (6 outlet(s), AI: people 4/5)",
-   "secs": 24.7,
-   "story_id": "20261216-1240-nvidia-s-huang-admitted-to-affairs-with"
-  },
-  {
-   "at": "2026-12-16T12:41:41+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · One fact: anonymous sources say Huang admitted more affairs with foreign nationals to the House Inte · The poster states the",
-   "secs": 19.4,
-   "story_id": "20261216-1240-nvidia-s-huang-admitted-to-affairs-with"
-  },
-  {
-   "at": "2026-12-16T12:41:41+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: \"Jensen Huang's HFAC testimony that he did not have\" (translate it into Chinese) - slide",
-   "secs": 0.0,
-   "story_id": "20261216-1240-nvidia-s-huang-admitted-to-affairs-with"
-  },
-  {
-   "at": "2026-12-16T12:42:31+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 33.5,
-   "story_id": "20261216-1240-nvidia-s-huang-admitted-to-affairs-with"
-  },
-  {
-   "at": "2026-12-16T12:42:37+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: \"Jensen Huang's HFAC testimony that he did not",
-   "secs": 6.1,
-   "story_id": "20261216-1240-nvidia-s-huang-admitted-to-affairs-with"
-  },
   {
    "at": "2026-12-16T12:42:52+08:00",
    "agent": "writer",
@@ -525,6 +485,46 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 16.4,
    "story_id": null
+  },
+  {
+   "at": "2026-12-16T16:26:16+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: AI Cyberattacks Could Freeze Bank Accounts, UK’s Burnham Warns (2 outlet(s), AI: security 4/5)",
+   "secs": 31.6,
+   "story_id": "20261216-1625-ai-cyberattacks-could-freeze-bank-accoun"
+  },
+  {
+   "at": "2026-12-16T16:26:35+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · One named actor and one concrete warning: UK PM Burnham says cyber-attacks could leave people unable · The poster states onl",
+   "secs": 13.5,
+   "story_id": "20261216-1625-ai-cyberattacks-could-freeze-bank-accoun"
+  },
+  {
+   "at": "2026-12-16T16:26:35+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261216-1625-ai-cyberattacks-could-freeze-bank-accoun"
+  },
+  {
+   "at": "2026-12-16T16:27:43+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 52.6,
+   "story_id": "20261216-1625-ai-cyberattacks-could-freeze-bank-accoun"
+  },
+  {
+   "at": "2026-12-16T16:27:46+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.4,
+   "story_id": "20261216-1625-ai-cyberattacks-could-freeze-bank-accoun"
   }
  ]
 }

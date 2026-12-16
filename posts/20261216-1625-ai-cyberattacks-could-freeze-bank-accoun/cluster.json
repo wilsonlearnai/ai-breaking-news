@@ -1,0 +1,43 @@
+{
+ "key": "accounts-burnham-cyberattacks-freeze-warns",
+ "score": 20.6,
+ "outlets": 2,
+ "tech": 6,
+ "my": false,
+ "age_h": 2.4,
+ "headline": "AI Cyberattacks Could Freeze Bank Accounts, UK’s Burnham Warns",
+ "first_seen": "2026-12-16T06:00:00+00:00",
+ "sources": [
+  {
+   "outlet": "Bloomberg",
+   "title": "AI Cyberattacks Could Freeze Bank Accounts, UK’s Burnham Warns",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/ai-cyberattacks-could-freeze-bank-accounts-uk-s-burnham-warns",
+   "date": "2026-12-16T06:00:00+00:00",
+   "summary": "Banks could be targeted by AI-enabled cyberattacks, leaving people unable to withdraw money from their accounts, UK Prime Minister Andy Burnham warned.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.82
+  },
+  {
+   "outlet": "The Guardian",
+   "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
+   "date": "2026-12-16T06:02:47+00:00",
+   "summary": "Speaking to reporters after the G20 summit in Miami, the UK prime minister warned there was potential for a catastrophic event to happen within weeks Cyber-attacks could cut off access to bank accounts in Britain, Andy Burnham has warned, saying it was possible that hackers could leave people unable to withdraw cash. Speaking to reporters after the G20 summit in Miami, Burnham said he had heard repeatedly from other world leaders that the number of threats was dramatically increasing and warned ",
+   "image_url": "https://i.guim.co.uk/img/media/e168084c746402a0c0b7a38329c75d51ef00927d/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=87f63eeb4a0e034c208b072393581ad8",
+   "readable": true,
+   "rel": 0.82
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "UK PM warns AI-enabled cyberattacks could freeze bank accounts within weeks.",
+  "outlets": 2
+ }
+}

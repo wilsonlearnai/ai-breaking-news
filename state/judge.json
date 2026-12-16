@@ -964,5 +964,12 @@
   "audience_fit": 5,
   "reason": "New US-China agreement to cooperate on chips, reported by multiple outlets including Malaysian ones.",
   "outlets": 4
+ },
+ "accounts-burnham-cyberattacks-freeze-warns": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "UK PM warns AI-enabled cyberattacks could freeze bank accounts within weeks.",
+  "outlets": 2
  }
 }
