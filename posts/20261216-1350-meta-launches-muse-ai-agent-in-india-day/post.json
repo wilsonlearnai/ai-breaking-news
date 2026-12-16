@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "16 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Meta 在印度\n推出 Muse\nAI agent",
+   "layout": "poster",
+   "source": "TechCrunch",
+   "cutout_kind": "object",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261216-1350-meta-launches-muse-ai-agent-in-india-day/web_cc91a0af.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Orphan_Cars_or_Are_They%3F_%28Information_below_or_tap_%28i%29_on_phone_apps%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261216-1350-meta-launches-muse-ai-agent-in-india-day/web_ab9ef1e2.jpg",
+   "bg_credit": "背景：Palo Alto Online",
+   "_bg_src": "https://www.paloaltoonline.com/news/2022/02/03/how-to-access-meta-park-menlo-parks-newest-public-open-space/",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261216-1350-meta-launches-muse-ai-agent-in-india-day/cut_main.png"
+  }
+ ]
+}

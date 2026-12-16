@@ -1,0 +1,53 @@
+{
+ "key": "agent-agents-booting-launches-whatsapp",
+ "score": 20.9,
+ "outlets": 3,
+ "tech": 5,
+ "my": false,
+ "age_h": 2.1,
+ "headline": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
+ "first_seen": "2026-12-16T03:42:00+00:00",
+ "sources": [
+  {
+   "outlet": "Reuters",
+   "title": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUTk2U21zNTJ3MU9odTI4ZXBJVW1UTXlxU3NOZjJ1Z0cxZHZyVzVoOHRYNGRiVDZvNkNFblFlUHVHZERtQmozLXB5ZUZhQlVCQm5qR0lMMDM0TDRvb1d0ck0zZzd5QXRsZjJRUWdUZElHUXdtQWFSZ0xmdmkzZTlCQmdBeFJaUDYyZFR4SHVDTkU0X2p0VEt5RmFPaVBlSU84ajVlc1JnS3NjaXNpWnZabGlHbjBwbFNQYUVndnNYTWttQzB3?oc=5",
+   "date": "2026-12-16T05:37:29+00:00",
+   "summary": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.76
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
+   "url": "https://www.channelnewsasia.com/business/meta-launches-muse-ai-agent-in-india-days-after-booting-rival-agents-whatsapp-6719701",
+   "date": "2026-12-16T05:39:07+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--_c-Lgc2V--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-16T054008Z_3_LYNXNPEMBF0F6_RTROPTP_3_META-MUSE-INVESTIGATIONS.JPG?itok=C828gc0l",
+   "readable": true,
+   "rel": 0.76
+  },
+  {
+   "outlet": "TechCrunch",
+   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+   "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+   "date": "2026-12-16T03:42:00+00:00",
+   "summary": "Muse app will be available only on iOS in India at launch",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.51
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "Meta launches Muse AI agent in India after removing rival agents from WhatsApp.",
+  "outlets": 3
+ }
+}

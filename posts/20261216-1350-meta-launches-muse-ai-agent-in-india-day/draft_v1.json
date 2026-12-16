@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Meta 在拥有逾5亿 WhatsApp 用户的印度推出 Muse，是单一且清楚的新闻事实。",
+ "slide_plan_reason": "海报只讲 Meta 在印度推出 Muse AI agent 这一件事。",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Meta 在印度\n推出 Muse\nAI agent",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / TechCrunch / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "WhatsApp app on iPhone",
+   "bg_query": "Meta headquarters Menlo Park",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "班加罗尔，12月16日 —— Meta 在印度推出 Muse AI agent，可通过 app 和 WhatsApp 为用户购物、订旅行和发送电邮。",
+  "印度有逾5亿 WhatsApp 用户，是 Muse 迄今最大的用户群。Muse 目前已在 Apple iPhone 上线，Android 版本将随后推出。",
+  "Meta CEO Mark Zuckerberg 在帖文中确认 Muse 已在 iPhone 上线。",
+  "此前，Muse 已于9月在美国首发。周一，包括 Instinct 在内的竞争对手 AI agent 在印度及大部分其他市场失去 WhatsApp 使用权限。",
+  "来源：CNA / TechCrunch / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Meta"
+ ],
+ "facts": [
+  {
+   "claim": "Meta launched Muse in India, can shop, book travel, send emails via app and WhatsApp",
+   "verbatim": "Meta launched its Muse AI agent in India on Wednesday, bringing a tool that can shop, book travel and send emails for users through an app and WhatsApp in its biggest market",
+   "url": "https://www.channelnewsasia.com/business/meta-launches-muse-ai-agent-in-india-days-after-booting-rival-agents-whatsapp-6719701"
+  },
+  {
+   "claim": "More than 500 million WhatsApp users in India",
+   "verbatim": "With more than 500 million WhatsApp users, India gives Muse its biggest audience yet",
+   "url": "https://www.channelnewsasia.com/business/meta-launches-muse-ai-agent-in-india-days-after-booting-rival-agents-whatsapp-6719701"
+  },
+  {
+   "claim": "Live on iPhone, Android to follow",
+   "verbatim": "Zuckerberg said in a post that Muse is live for Apple iPhone users, with a launch for Android users to follow soon.",
+   "url": "https://www.channelnewsasia.com/business/meta-launches-muse-ai-agent-in-india-days-after-booting-rival-agents-whatsapp-6719701"
+  },
+  {
+   "claim": "Rival agents lost WhatsApp access Monday",
+   "verbatim": "Rival AI agents including Instinct lost access to WhatsApp in India and most other markets on Monday",
+   "url": "https://www.channelnewsasia.com/business/meta-launches-muse-ai-agent-in-india-days-after-booting-rival-agents-whatsapp-6719701"
+  },
+  {
+   "claim": "September US debut",
+   "verbatim": "The India launch comes months after its September debut in the United States.",
+   "url": "https://www.channelnewsasia.com/business/meta-launches-muse-ai-agent-in-india-days-after-booting-rival-agents-whatsapp-6719701"
+  }
+ ]
+}

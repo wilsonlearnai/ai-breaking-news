@@ -411,5 +411,12 @@
   "status": "ready",
   "headline": "South Korea turns to AI, robots to guard border with North Korea as troop numbers shrink",
   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'Right now, troops walk these operation routes on f' (translate it into Chinese))"
+ },
+ {
+  "id": "20261216-1350-meta-launches-muse-ai-agent-in-india-day",
+  "at": "2026-12-16T13:50+08:00",
+  "status": "held",
+  "headline": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
+  "why": "no real photo found for the poster"
  }
 ]

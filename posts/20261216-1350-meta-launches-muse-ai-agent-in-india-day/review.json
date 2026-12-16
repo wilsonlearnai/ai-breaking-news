@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and clear. The poster has one major problem: the main photo is an unrelated yellow vintage car, so the picture must be replaced.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The main picture is a yellow vintage sports car (looks like a De Tomaso Pantera) on a stand. It has nothing to do with Meta, Muse, an AI agent or India. The story is about WhatsApp/Meta AI, and the car looks like a wrong image-search result.",
+   "fix": "Replace it with a relevant photo, such as the WhatsApp or Meta AI app on a phone, Meta's logo or building, or a clear Meta AI visual. Don't use the car."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

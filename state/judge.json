@@ -915,5 +915,26 @@
   "audience_fit": 3,
   "reason": "South Korea plans AI and robots to cut border troops from 22,000 to 6,000 by 2040.",
   "outlets": 2
+ },
+ "agent-agents-booting-launches-whatsapp": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "Meta launches Muse AI agent in India after removing rival agents from WhatsApp.",
+  "outlets": 3
+ },
+ "brothers-customers-exposed-investigating-personal": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Data breach exposed passport details of 80,000 Chan Brothers customers; regulator investigating.",
+  "outlets": 2
+ },
+ "available-everyone-first-personal-world": {
+  "breaking": false,
+  "type": "pr",
+  "audience_fit": 3,
+  "reason": "Meta's own newsroom post duplicating the India launch; promotional, covered by id 0.",
+  "outlets": 1
  }
 }

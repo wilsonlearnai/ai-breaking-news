@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-16T13:11:22+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49724159126",
+ "generated_myt": "2026-12-16T13:53:00+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49729699909",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-16T13:11:22+08:00",
-   "secs": 19.6,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-16T13:51:25+08:00",
+   "secs": 26.8,
+   "action": "Picked: Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp (3 outlet(s), AI: launch 4/5)",
+   "story_id": "20261216-1350-meta-launches-muse-ai-agent-in-india-day"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-16T13:07:01+08:00",
+   "last_myt": "2026-12-16T13:52:58+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
+   "story_id": "20261216-1350-meta-launches-muse-ai-agent-in-india-day"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-16T13:07:01+08:00",
+   "last_myt": "2026-12-16T13:51:46+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
+   "story_id": "20261216-1350-meta-launches-muse-ai-agent-in-india-day"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-16T13:06:47+08:00",
-   "secs": 20.6,
-   "action": "Rendered 1 slides",
-   "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
+   "status": "held",
+   "last_myt": "2026-12-16T13:53:00+08:00",
+   "secs": 1.9,
+   "action": "no real photo found for the poster",
+   "story_id": "20261216-1350-meta-launches-muse-ai-agent-in-india-day"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-16T13:07:07+08:00",
-   "secs": 3.2,
-   "action": "Fixed after 1 rewrite",
-   "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
+   "status": "error",
+   "last_myt": "2026-12-16T13:53:00+08:00",
+   "secs": 0.0,
+   "action": "Review failed: no slides to review",
+   "story_id": "20261216-1350-meta-launches-muse-ai-agent-in-india-day"
   },
   "publisher": {
    "status": "ok",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T06:46:38+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - allegation story with fewer than 2 readable outlets",
-   "secs": 0.0,
-   "story_id": "20261216-0645-nvidia-provided-oracle-s-15-7-billion-eq"
-  },
-  {
-   "at": "2026-12-16T06:46:59+08:00",
-   "agent": "designer",
-   "status": "error",
-   "action": "g = im.resize((8, 8)).convert(\"L\"); px = list(g.getdata()); m = sum(px) / 64",
-   "secs": 6.9,
-   "story_id": "20261216-0645-nvidia-provided-oracle-s-15-7-billion-eq"
-  },
-  {
-   "at": "2026-12-16T06:47:03+08:00",
-   "agent": "publisher",
-   "status": "skipped",
-   "action": "Telegram sent; not posted (error)",
-   "secs": null,
-   "story_id": "20261216-0645-nvidia-provided-oracle-s-15-7-billion-eq"
-  },
-  {
-   "at": "2026-12-16T06:51:01+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 8 candidate(s), AI judge: none breaking",
-   "secs": 15.8,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-16T07:21:32+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Allstate investigates AI-driven cyberattacks, sees no material financial impact (2 outlet(s), AI: security 3/5)",
-   "secs": 35.6,
-   "story_id": "20261216-0720-allstate-investigates-ai-driven-cyberatt"
-  },
-  {
-   "at": "2026-12-16T07:21:52+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · One fact: Allstate is investigating AI-driven cyberattacks and expects no material financial impact. · The poster states All",
-   "secs": 14.3,
-   "story_id": "20261216-0720-allstate-investigates-ai-driven-cyberatt"
-  },
-  {
-   "at": "2026-12-16T07:21:52+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: \"The company's investigation is ongoing, and the fu\" (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261216-0720-allstate-investigates-ai-driven-cyberatt"
-  },
-  {
-   "at": "2026-12-16T07:22:28+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 18.4,
-   "story_id": "20261216-0720-allstate-investigates-ai-driven-cyberatt"
-  },
   {
    "at": "2026-12-16T07:22:32+08:00",
    "agent": "reviewer",
@@ -525,6 +461,70 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 19.6,
    "story_id": null
+  },
+  {
+   "at": "2026-12-16T13:51:25+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp (3 outlet(s), AI: launch 4/5)",
+   "secs": 26.8,
+   "story_id": "20261216-1350-meta-launches-muse-ai-agent-in-india-day"
+  },
+  {
+   "at": "2026-12-16T13:51:46+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · Meta 在拥有逾5亿 WhatsApp 用户的印度推出 Muse，是单一且清楚的新闻事实。 · 海报只讲 Meta 在印度推出 Muse AI agent 这一件事。)",
+   "secs": 15.0,
+   "story_id": "20261216-1350-meta-launches-muse-ai-agent-in-india-day"
+  },
+  {
+   "at": "2026-12-16T13:51:46+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261216-1350-meta-launches-muse-ai-agent-in-india-day"
+  },
+  {
+   "at": "2026-12-16T13:52:46+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 45.5,
+   "story_id": "20261216-1350-meta-launches-muse-ai-agent-in-india-day"
+  },
+  {
+   "at": "2026-12-16T13:52:51+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The main picture is a yellow vintage sports car (looks like a De Tomaso Pantera) on a stand. It has n",
+   "secs": 4.5,
+   "story_id": "20261216-1350-meta-launches-muse-ai-agent-in-india-day"
+  },
+  {
+   "at": "2026-12-16T13:52:58+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261216-1350-meta-launches-muse-ai-agent-in-india-day"
+  },
+  {
+   "at": "2026-12-16T13:53:00+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 1.9,
+   "story_id": "20261216-1350-meta-launches-muse-ai-agent-in-india-day"
+  },
+  {
+   "at": "2026-12-16T13:53:00+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.0,
+   "story_id": "20261216-1350-meta-launches-muse-ai-agent-in-india-day"
   }
  ]
 }
