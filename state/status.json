@@ -1,24 +1,18 @@
 {
- "generated_myt": "2026-12-17T05:02+08:00",
+ "generated_myt": "2026-12-17T06:03+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-17T05:00+08:00",
+ "last_run_myt": "2026-12-17T06:00+08:00",
  "runs_24h": 291,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "ready": 11,
   "error": 1,
-  "held": 14
+  "held": 16,
+  "ready": 12
  },
  "stories": [
-  {
-   "at": "2026-12-16T05:56+08:00",
-   "status": "ready",
-   "headline": "Trump tells G20 US 'totally rejects' global AI oversight",
-   "why": "HOLD: - caption has an untranslated English phrase: 'The United States totally rejects any attempt to c' (translate it into Chinese)"
-  },
   {
    "at": "2026-12-16T06:45+08:00",
    "status": "error",
@@ -168,10 +162,32 @@
    "status": "ready",
    "headline": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
    "why": ""
+  },
+  {
+   "at": "2026-12-17T05:05+08:00",
+   "status": "held",
+   "headline": "You can talk to Muse on Meta’s AI smart glasses now",
+   "why": "no real photo found for the poster"
+  },
+  {
+   "at": "2026-12-17T05:10+08:00",
+   "status": "held",
+   "headline": "Meta planned to scan and destroy books to train AI systems, documents show",
+   "why": "no real photo found for the poster"
+  },
+  {
+   "at": "2026-12-17T05:15+08:00",
+   "status": "ready",
+   "headline": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+   "why": ""
+  },
+  {
+   "at": "2026-12-17T06:01+08:00",
+   "status": "ready",
+   "headline": "Advancing frontier cyber defense with Gemini Titanium",
+   "why": ""
   }
  ],
- "failing_feeds": {
-  "Lowyat.NET": "The read operation timed out"
- },
+ "failing_feeds": {},
  "open_problems": {}
 }
