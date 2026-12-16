@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-16T13:07:14+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49723453559",
+ "generated_myt": "2026-12-16T13:11:22+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49724159126",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-16T13:06:04+08:00",
-   "secs": 22.3,
-   "action": "Picked: South Korea turns to AI, robots to guard border with North Korea as troop numbers shrink (2 outlet(s), AI: policy 3/5)",
-   "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
+   "status": "skipped",
+   "last_myt": "2026-12-16T13:11:22+08:00",
+   "secs": 19.6,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T06:46:38+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · One sourced number: US$15.7B financing reportedly supplied by Nvidia to Oracle. · The poster states only the unconfirmed Sem",
-   "secs": 22.4,
-   "story_id": "20261216-0645-nvidia-provided-oracle-s-15-7-billion-eq"
-  },
   {
    "at": "2026-12-16T06:46:38+08:00",
    "agent": "checker",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; IG auto-post off",
    "secs": null,
    "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
+  },
+  {
+   "at": "2026-12-16T13:11:22+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 19.6,
+   "story_id": null
   }
  ]
 }
