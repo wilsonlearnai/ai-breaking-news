@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-17T07:37:06+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49932998047",
+ "generated_myt": "2026-12-17T07:40:53+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49933845939",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-17T07:35:52+08:00",
-   "secs": 15.8,
-   "action": "Picked: EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say (2 outlet(s), AI: deal 4/5)",
-   "story_id": "20261217-0735-exclusive-spacex-developing-in-house-ai"
+   "status": "skipped",
+   "last_myt": "2026-12-17T07:40:53+08:00",
+   "secs": 0.0,
+   "action": "Daily cap reached (10 posters today)",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T03:36:34+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · Jeffries 支持强制 AI 安全测试是这则新闻最具体的单一事实。 · 一张海报只讲 Jeffries 支持对先进 AI model 进行强制独立安全测试。)",
-   "secs": 18.8,
-   "story_id": "20261217-0335-incoming-house-speaker-jeffries-backs-ma"
-  },
   {
    "at": "2026-12-17T03:36:34+08:00",
    "agent": "checker",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhBzJcbHz6m/",
    "secs": null,
    "story_id": "20261217-0735-exclusive-spacex-developing-in-house-ai"
+  },
+  {
+   "at": "2026-12-17T07:40:53+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Daily cap reached (10 posters today)",
+   "secs": 0.0,
+   "story_id": null
   }
  ]
 }
