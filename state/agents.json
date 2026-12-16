@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-17T00:16:18+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49843527900",
+ "generated_myt": "2026-12-17T00:23:16+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49844647653",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-17T00:16:18+08:00",
-   "secs": 16.2,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-17T00:21:43+08:00",
+   "secs": 24.5,
+   "action": "Picked: Samsung ups Texas investment to $133 billion, will build three more chip fabs (3 outlet(s), AI: deal 5/5)",
+   "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-17T00:12:30+08:00",
+   "last_myt": "2026-12-17T00:23:15+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261217-0010-exclusive-openai-faces-resistance-from-b"
+   "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-17T00:11:40+08:00",
+   "last_myt": "2026-12-17T00:23:15+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261217-0010-exclusive-openai-faces-resistance-from-b"
+   "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-17T00:12:17+08:00",
-   "secs": 23.1,
-   "action": "Rendered 1 slides",
-   "story_id": "20261217-0010-exclusive-openai-faces-resistance-from-b"
+   "status": "held",
+   "last_myt": "2026-12-17T00:23:16+08:00",
+   "secs": 1.7,
+   "action": "no real photo found for the poster",
+   "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-17T00:12:40+08:00",
-   "secs": 4.5,
-   "action": "Fixed after 1 rewrite (1 small notes)",
-   "story_id": "20261217-0010-exclusive-openai-faces-resistance-from-b"
+   "status": "error",
+   "last_myt": "2026-12-17T00:23:16+08:00",
+   "secs": 0.0,
+   "action": "Review failed: no slides to review",
+   "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
   },
   "publisher": {
    "status": "ok",
@@ -46,78 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T13:57:55+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; IG auto-post off",
-   "secs": null,
-   "story_id": "20261216-1355-personal-data-of-about-80-000-customers"
-  },
-  {
-   "at": "2026-12-16T14:01:27+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 16.1,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-16T14:11:21+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 28.4,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-16T14:16:10+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 20.4,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-16T14:41:13+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 8 candidate(s), AI judge: none breaking",
-   "secs": 25.6,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-16T15:16:24+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 7 candidate(s), AI judge: none breaking",
-   "secs": 33.1,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-16T15:21:07+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
-   "secs": 15.9,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-16T15:26:06+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips (2 outlet(s), AI: deal 4/5)",
-   "secs": 20.6,
-   "story_id": "20261216-1525-stmicroelectronics-strikes-multibillion"
-  },
-  {
-   "at": "2026-12-16T15:26:25+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The multibillion-dollar Amazon laser chip deal is the single standalone fact. · One poster: STMicroelectronics signs a multi",
-   "secs": 13.5,
-   "story_id": "20261216-1525-stmicroelectronics-strikes-multibillion"
-  },
   {
    "at": "2026-12-16T15:26:25+08:00",
    "agent": "checker",
@@ -525,6 +453,78 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 16.2,
    "story_id": null
+  },
+  {
+   "at": "2026-12-17T00:21:43+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Samsung ups Texas investment to $133 billion, will build three more chip fabs (3 outlet(s), AI: deal 5/5)",
+   "secs": 24.5,
+   "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
+  },
+  {
+   "at": "2026-12-17T00:22:00+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The US$133B Texas investment is the single striking number of the story. · One poster: Samsung raises Texas spend to US$133B",
+   "secs": 11.5,
+   "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
+  },
+  {
+   "at": "2026-12-17T00:22:00+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'With this investment, we are opening a new chapter' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
+  },
+  {
+   "at": "2026-12-17T00:22:59+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 41.2,
+   "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
+  },
+  {
+   "at": "2026-12-17T00:23:05+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'With this investment, we are opening a new cha",
+   "secs": 6.4,
+   "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
+  },
+  {
+   "at": "2026-12-17T00:23:15+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
+  },
+  {
+   "at": "2026-12-17T00:23:15+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
+  },
+  {
+   "at": "2026-12-17T00:23:16+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 1.7,
+   "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
+  },
+  {
+   "at": "2026-12-17T00:23:16+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.0,
+   "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
   }
  ]
 }

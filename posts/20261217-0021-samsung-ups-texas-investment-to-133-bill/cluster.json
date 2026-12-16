@@ -1,0 +1,53 @@
+{
+ "key": "billion-build-investment-samsung-texas",
+ "score": 30.6,
+ "outlets": 3,
+ "tech": 4,
+ "my": false,
+ "age_h": 0.4,
+ "headline": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+ "first_seen": "2026-12-16T15:56:37+00:00",
+ "sources": [
+  {
+   "outlet": "CNBC",
+   "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+   "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+   "date": "2026-12-16T15:57:09+00:00",
+   "summary": "Samsung ups Texas spend to $133 billion for three new U.S. chip plants as Texas fab race heats up.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.63
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Samsung to increase chips investment in Texas to $133 billion",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeV9GTHVsUEc3WTRuTnpkNjBnbVBkVFdYRjdYNVFLM1J5bnhHYlVHdTJrWjVqS203eFg3TTFqWUNOYXBpX1VaVHpJZ2E3ZGVpX2p0QlY1UFo2UWNBblNBMDQtaFlEbWZ3bE1pbm8yazdWTlF1cFJuSGUwbzJvS0huZm1VcFBJSmtMbnplZExsblBoNmNkZjc1TGZueGM?oc=5",
+   "date": "2026-12-16T16:11:06+00:00",
+   "summary": "Samsung to increase chips investment in Texas to $133 billion Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.56
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "Samsung to Spend Up to $133 Billion to Expand US Chipmaking Operations",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/samsung-to-spend-up-to-133-billion-to-expand-us-chipmaking-operations",
+   "date": "2026-12-16T15:56:37+00:00",
+   "summary": "Samsung Electronics Co. plans to spend as much as $133 billion on new US chipmaking operations, expanding on a previous pledge of more than $37 billion.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.5
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 5,
+  "reason": "Samsung raises Texas chip investment to $133B with three more fabs, reported by major outlets.",
+  "outlets": 3
+ }
+}

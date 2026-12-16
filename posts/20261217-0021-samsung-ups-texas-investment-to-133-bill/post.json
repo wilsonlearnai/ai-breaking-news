@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "17 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Samsung 宣布\n德州投资增至\nUS$1330亿",
+   "layout": "poster",
+   "source": "CNBC",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261217-0021-samsung-ups-texas-investment-to-133-bill/web_c2638372.jpg",
+   "credit": "图片：Austin American-Statesman",
+   "_src": "https://www.statesman.com/business/technology/article/samsung-taylor-semiconductor-plant-21101818.php",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261217-0021-samsung-ups-texas-investment-to-133-bill/web_0c4e0a96.jpg",
+   "bg_credit": "背景：Samsung Semiconductor",
+   "_bg_src": "https://semiconductor.samsung.com/sas/local-news/samsung-austin-semiconductors-two-campuses-inject-10-9b-into-central-texas-economy-in-2025/",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261217-0021-samsung-ups-texas-investment-to-133-bill/cut_main.png"
+  }
+ ]
+}

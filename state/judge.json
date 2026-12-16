@@ -1014,13 +1014,6 @@
   "reason": "Adobe enterprise AI agent launch is a niche, minor product update.",
   "outlets": 2
  },
- "billion-build-investment-samsung-three": {
-  "breaking": true,
-  "type": "deal",
-  "audience_fit": 4,
-  "reason": "Samsung raises Texas investment to $133B with three more chip fabs.",
-  "outlets": 1
- },
  "apple-capping-gives-reasons-users": {
   "breaking": false,
   "type": "analysis",
@@ -1048,5 +1041,12 @@
   "audience_fit": 4,
   "reason": "Anthropic and Arm partner on standard letting Claude operate hardware and robotics.",
   "outlets": 2
+ },
+ "billion-build-investment-samsung-texas": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 5,
+  "reason": "Samsung raises Texas chip investment to $133B with three more fabs, reported by major outlets.",
+  "outlets": 3
  }
 }

@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable, and the hook (Samsung, Texas, US$1330亿) is clear. There are no blank areas and no untranslated English sentences on the poster. The main problem is the picture, which is a ghosted composite of two building photos. The caption's English phrase from the automatic check is not visible on the poster image.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: caption has an untranslated English phrase: 'With this investment, we are opening a new chapter' (translate it into Chinese)",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is a blend of two images. A cut-out Samsung office building is pasted over a darker, semi-transparent background building. The edges look ghosted and double-exposed, and the building has a visible halo. It reads as a messy composite, not a clean photo. The photo is also an office building, not the Taylor fab named in the story.",
+   "fix": "Use one clean, sharp photo of the Samsung Taylor/Texas fab. Or fade the background layer much more so there is no ghosted double image."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

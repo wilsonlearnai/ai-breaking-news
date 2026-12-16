@@ -1,0 +1,87 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "US$133B 的德州投资是这则新闻最突出的数字。",
+ "slide_plan_reason": "一张海报：Samsung 将德州投资增至 US$133B，并新增三座 fab。",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Samsung 宣布\n德州投资增至\nUS$133B",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC / Bloomberg / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Samsung Taylor Texas semiconductor fab",
+   "bg_query": "",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月16日 —— Samsung 宣布将德州投资从 US$37B 增加到最高 US$133B，并新建三座芯片厂（fab）。",
+  "据 CNBC，新 fab 将生产 2-nanometer 或更先进的 chip。Samsung 在 Taylor 已有两座先进 fab 在建。",
+  "Samsung 的宣布确认，将在 Taylor 生产 HBM 的 base dies。",
+  "「通过这项投资，我们正开启新篇章，协助美国客户把先进技术推向市场，强化美国半导体供应链，并为我们所在的社区创造长久的机会。」Samsung device solutions 部门副主席兼 CEO Young Hyun Jun 说。",
+  "此前，Samsung 宣布了 Taylor 的首两座 fab。Fab 1 已投入运作，Fab  2 在建，目标 2030 年前开始生产。",
+  "来源：CNBC / Bloomberg / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Samsung"
+ ],
+ "facts": [
+  {
+   "claim": "Samsung raising Texas investment to $133 billion from $37 billion, three more fabs",
+   "verbatim": "Samsung said it would increase its spend in Texas from $37 billion to $133 billion, adding three more chip fabrication facilities.",
+   "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
+  },
+  {
+   "claim": "announced on Wednesday, up to $133 billion, three more plants",
+   "verbatim": "Samsung is boosting its Texas buildout investment to up to $133 billion and will build three more chip fabrication plants, the company announced on Wednesday.",
+   "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
+  },
+  {
+   "claim": "2-nanometer node",
+   "verbatim": "The new fabs will make advanced chips at the 2-nanometer node or better, the South Korean chipmaker said.",
+   "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
+  },
+  {
+   "claim": "two facilities underway in Taylor",
+   "verbatim": "adding to its two advanced facilities already underway in Taylor, Texas.",
+   "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
+  },
+  {
+   "claim": "HBM base dies in Taylor",
+   "verbatim": "Samsung's announcement on Wednesday confirmed that it will make base dies for HBM in Taylor.",
+   "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
+  },
+  {
+   "claim": "quote by Young Hyun Jun",
+   "verbatim": "\"With this investment, we are opening a new chapter to facilitate our U.S. customers bring advanced technologies to market, strengthen the U.S. semiconductor supply chain and create lasting opportunities for the communities we call home,\" said Young Hyun Jun, vice chairman and CEO of Samsung's device solutions division.",
+   "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
+  },
+  {
+   "claim": "Fab 1 operational, Fab 2 goal 2030",
+   "verbatim": "Fab 1 is now operational, and Fab 2 is under construction with a goal of starting production by 2030.",
+   "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
+  },
+  {
+   "claim": "Five years ago first two Taylor fabs announced",
+   "verbatim": "Five years ago, Samsung announced the first two Taylor fabs, its first for manufacturing advanced chips on U.S. soil.",
+   "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
+  }
+ ]
+}
