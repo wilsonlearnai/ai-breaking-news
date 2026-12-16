@@ -21,7 +21,14 @@ def _json(url):
 
 ERRORS = []  # search failures this run (quota, bad key...), shown in the hold reason
 
+_SERP_CACHE = {}
+
 def serp(query, key):
+    """One paid SerpAPI search per distinct query per run (the plain-photo fallback re-asks the same query)."""
+    if query not in _SERP_CACHE: _SERP_CACHE[query] = _serp(query, key)
+    return _SERP_CACHE[query]
+
+def _serp(query, key):
     q = urllib.parse.urlencode({"engine": "google_images", "q": query, "api_key": key, "imgsz": "l", "safe": "active", "hl": "en"})
     try: r = _json(f"https://serpapi.com/search.json?{q}")
     except urllib.error.HTTPError as e:
