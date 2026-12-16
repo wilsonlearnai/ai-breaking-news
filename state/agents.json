@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-16T13:57:55+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49730360387",
+ "generated_myt": "2026-12-16T14:01:27+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49731082756",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-16T13:56:00+08:00",
+   "status": "skipped",
+   "last_myt": "2026-12-16T14:01:27+08:00",
    "secs": 16.1,
-   "action": "Picked: Personal data of about 80,000 customers of Chan Brothers Group exposed after data breach; (2 outlet(s), AI: security 3/5)",
-   "story_id": "20261216-1355-personal-data-of-about-80-000-customers"
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T08:20:48+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Allstate finally admits massive tech outage was caused by AI-driven cyberattacks (3 outlet(s), AI: security 4/5)",
-   "secs": 583.7,
-   "story_id": "20261216-0811-allstate-finally-admits-massive-tech-out"
-  },
   {
    "at": "2026-12-16T08:21:08+08:00",
    "agent": "writer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; IG auto-post off",
    "secs": null,
    "story_id": "20261216-1355-personal-data-of-about-80-000-customers"
+  },
+  {
+   "at": "2026-12-16T14:01:27+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 16.1,
+   "story_id": null
   }
  ]
 }
