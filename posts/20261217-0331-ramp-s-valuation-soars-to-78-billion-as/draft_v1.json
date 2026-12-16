@@ -1,0 +1,66 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Ramp's US$78B valuation after a US$3B raise is the single striking number.",
+ "slide_plan_reason": "One poster states the US$3B raise at a US$78B valuation.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Ramp 融资\nUS$30亿\n估值达US$780亿",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Ramp expense management app",
+   "bg_query": "Ramp New York office",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月16日 —— 费用管理初创公司 Ramp 宣布完成 US$3B 融资，估值达 US$78B。",
+  "这轮融资由 Coatue Management 领投，Thrive Capital、Founders Fund 和 TPG 共同领投，ICONIQ 和 GS Alternatives 等参与。",
+  "Ramp 表示，资金将用于扩展金融平台和 AI 产品，并服务全球更多企业。",
+  "此前，Ramp 在 10月的融资中估值为 US$60B，估值在两个月内上升 30%。",
+  "来源：Reuters / CNA"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Fintech"
+ ],
+ "facts": [
+  {
+   "claim": "Ramp raised $3B at $78B valuation, 30% jump in two months",
+   "verbatim": "it had raised $3 billion in a funding round valuing the AI-driven fintech firm at $78 billion — a 30 per cent jump in just two months",
+   "url": "https://www.channelnewsasia.com/business/ramps-valuation-soars-78-billion-investors-bet-big-ai-fintech-6721306"
+  },
+  {
+   "claim": "Round leaders and participants",
+   "verbatim": "The round was led by Coatue Management and co-led by Thrive Capital, Founders Fund and TPG, with participation from ICONIQ and GS Alternatives",
+   "url": "https://www.channelnewsasia.com/business/ramps-valuation-soars-78-billion-investors-bet-big-ai-fintech-6721306"
+  },
+  {
+   "claim": "Use of proceeds",
+   "verbatim": "Ramp said it would use the proceeds to expand its financial platform and artificial intelligence products and reach more businesses globally.",
+   "url": "https://www.channelnewsasia.com/business/ramps-valuation-soars-78-billion-investors-bet-big-ai-fintech-6721306"
+  },
+  {
+   "claim": "Prior valuation $60B in October",
+   "verbatim": "The New York-based startup, valued at $60 billion in its October funding round",
+   "url": "https://www.channelnewsasia.com/business/ramps-valuation-soars-78-billion-investors-bet-big-ai-fintech-6721306"
+  }
+ ]
+}

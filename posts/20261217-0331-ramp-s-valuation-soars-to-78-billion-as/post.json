@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "17 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Ramp 融资\nUS$30亿\n估值达US$780亿",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261217-0331-ramp-s-valuation-soars-to-78-billion-as/web_1bc17201.jpg",
+   "credit": "图片：Gartner",
+   "_src": "https://www.gartner.com/reviews/product/ramp-388364686",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and gives a clear hook: Ramp, a US$30亿 raise, a US$780亿 valuation. The background image is the problem. It is a cropped screenshot of the app UI with a cut-off 'amp Card' title, so it needs replacing before posting.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is a cropped screenshot of the Ramp app's dashboard. It is full of small UI text, and the 'Ramp Card' title is cut off at the left edge, reading 'amp Card'. It is a screenshot of text, not a photo that fits the story, and the cut-off wordmark is a defect.",
+   "fix": "Replace it with a clean photo, such as the Ramp office, team or founders, or an uncropped image with no cut-off wordmark or UI text."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

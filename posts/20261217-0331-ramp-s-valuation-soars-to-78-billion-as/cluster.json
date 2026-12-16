@@ -1,0 +1,43 @@
+{
+ "key": "billion-fintech-investors-soars-valuation",
+ "score": 16.3,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.7,
+ "headline": "Ramp's valuation soars to $78 billion as investors bet big on AI fintech",
+ "first_seen": "2026-12-16T18:51:16+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Ramp's valuation soars to $78 billion as investors bet big on AI fintech",
+   "url": "https://www.channelnewsasia.com/business/ramps-valuation-soars-78-billion-investors-bet-big-ai-fintech-6721306",
+   "date": "2026-12-16T18:51:16+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--ccrausgm--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-16T185116Z_1_LYNXNPEMBF1YX_RTROPTP_3_AI-HEALTH-ANXIETY.JPG?itok=o1YpIqKS",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Ramp's valuation soars to $78 billion as investors bet big on AI fintech",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbUR3Nk5SQ1Q0eXFJR1RmMEl5c1FxcFp3d2VLZFFIcEhzeGg0LU1ibElXb0s5UFEtLVVMRDBWT3lkR3RJcXdYaFhLUFV5MXU2eHI2bld3bGNRa3IxM2NGdW1tQXI0MUJiTVRLWUdlc3Y5WmNtN09hTjRVM21hTFFxMHItSXVRZXY3TzV5MHluWTQyelBpYkZIc1NBWWFqcmJiLXd1ZlkxeUtHZFBH?oc=5",
+   "date": "2026-12-16T18:51:27+00:00",
+   "summary": "Ramp's valuation soars to $78 billion as investors bet big on AI fintech Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "funding",
+  "audience_fit": 4,
+  "reason": "Ramp valuation jumps to $78 billion on AI fintech investor demand.",
+  "outlets": 2
+ }
+}

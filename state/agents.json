@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-17T03:28:03+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49884116374",
+ "generated_myt": "2026-12-17T03:32:27+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49885195626",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-17T03:26:34+08:00",
-   "secs": 23.7,
-   "action": "Picked: US Justice Department targeted in AI-powered cyberattacks, Forbes reports (2 outlet(s), AI: security 4/5)",
-   "story_id": "20261217-0326-us-justice-department-targeted-in-ai-pow"
+   "last_myt": "2026-12-17T03:31:20+08:00",
+   "secs": 16.2,
+   "action": "Picked: Ramp's valuation soars to $78 billion as investors bet big on AI fintech (2 outlet(s), AI: funding 4/5)",
+   "story_id": "20261217-0331-ramp-s-valuation-soars-to-78-billion-as"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-17T03:27:39+08:00",
+   "last_myt": "2026-12-17T03:32:26+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261217-0326-us-justice-department-targeted-in-ai-pow"
+   "story_id": "20261217-0331-ramp-s-valuation-soars-to-78-billion-as"
   },
   "checker": {
-   "status": "held",
-   "last_myt": "2026-12-17T03:26:53+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-17T03:31:39+08:00",
    "secs": 0.0,
-   "action": "Held: HOLD: - allegation story with fewer than 2 readable outlets",
-   "story_id": "20261217-0326-us-justice-department-targeted-in-ai-pow"
+   "action": "All facts found in sources",
+   "story_id": "20261217-0331-ramp-s-valuation-soars-to-78-billion-as"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-17T03:27:25+08:00",
-   "secs": 23.6,
-   "action": "Rendered 1 slides",
-   "story_id": "20261217-0326-us-justice-department-targeted-in-ai-pow"
+   "status": "held",
+   "last_myt": "2026-12-17T03:32:27+08:00",
+   "secs": 1.1,
+   "action": "no real photo found for the poster",
+   "story_id": "20261217-0331-ramp-s-valuation-soars-to-78-billion-as"
   },
   "reviewer": {
-   "status": "held",
-   "last_myt": "2026-12-17T03:27:56+08:00",
-   "secs": 4.8,
-   "action": "Held: slide 1 bad_photo: The Justice Department building cutout has a ragged, melted lower edge with fragments floating over the plaza. The Capito",
-   "story_id": "20261217-0326-us-justice-department-targeted-in-ai-pow"
+   "status": "error",
+   "last_myt": "2026-12-17T03:32:27+08:00",
+   "secs": 0.1,
+   "action": "Review failed: no slides to review",
+   "story_id": "20261217-0331-ramp-s-valuation-soars-to-78-billion-as"
   },
   "publisher": {
    "status": "held",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T00:23:15+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
-  },
-  {
-   "at": "2026-12-17T00:23:16+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 1.7,
-   "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
-  },
-  {
-   "at": "2026-12-17T00:23:16+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.0,
-   "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
-  },
-  {
-   "at": "2026-12-17T00:23:24+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
-  },
-  {
-   "at": "2026-12-17T00:26:20+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 24.2,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-17T00:56:07+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement (4 outlet(s), AI: legal 5/5)",
-   "secs": 21.3,
-   "story_id": "20261217-0055-exclusive-google-to-pay-1-billion-let-sc"
-  },
-  {
-   "at": "2026-12-17T00:56:25+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · Google 同意付 US$1B 和解是最具体、可独立成立的事实。 · 一张海报只讲 Google 与 FTC 的 US$1B 和解。)",
-   "secs": 13.2,
-   "story_id": "20261217-0055-exclusive-google-to-pay-1-billion-let-sc"
-  },
-  {
-   "at": "2026-12-17T00:56:25+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261217-0055-exclusive-google-to-pay-1-billion-let-sc"
-  },
   {
    "at": "2026-12-17T00:57:30+08:00",
    "agent": "designer",
@@ -525,6 +461,70 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261217-0326-us-justice-department-targeted-in-ai-pow"
+  },
+  {
+   "at": "2026-12-17T03:31:20+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Ramp's valuation soars to $78 billion as investors bet big on AI fintech (2 outlet(s), AI: funding 4/5)",
+   "secs": 16.2,
+   "story_id": "20261217-0331-ramp-s-valuation-soars-to-78-billion-as"
+  },
+  {
+   "at": "2026-12-17T03:31:39+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · Ramp's US$78B valuation after a US$3B raise is the single striking number. · One poster states the US$3B raise at a US$78B v",
+   "secs": 13.3,
+   "story_id": "20261217-0331-ramp-s-valuation-soars-to-78-billion-as"
+  },
+  {
+   "at": "2026-12-17T03:31:39+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261217-0331-ramp-s-valuation-soars-to-78-billion-as"
+  },
+  {
+   "at": "2026-12-17T03:32:10+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 15.0,
+   "story_id": "20261217-0331-ramp-s-valuation-soars-to-78-billion-as"
+  },
+  {
+   "at": "2026-12-17T03:32:15+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The picture is a cropped screenshot of the Ramp app's dashboard. It is full of small UI text, and the",
+   "secs": 4.4,
+   "story_id": "20261217-0331-ramp-s-valuation-soars-to-78-billion-as"
+  },
+  {
+   "at": "2026-12-17T03:32:26+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261217-0331-ramp-s-valuation-soars-to-78-billion-as"
+  },
+  {
+   "at": "2026-12-17T03:32:27+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 1.1,
+   "story_id": "20261217-0331-ramp-s-valuation-soars-to-78-billion-as"
+  },
+  {
+   "at": "2026-12-17T03:32:27+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.1,
+   "story_id": "20261217-0331-ramp-s-valuation-soars-to-78-billion-as"
   }
  ]
 }
