@@ -46,13 +46,14 @@ def main():
     if not 1 <= len(jpgs) <= 10: raise SystemExit(f"need 1-10 slides, found {len(jpgs)}")
     uid = account(); print(f"@{ACCOUNT} ok, {len(jpgs)} slides")
     if dry: print("dry run, stopping"); return
+    collab = {"collaborators": json.dumps([c.strip().lstrip("@") for c in os.environ["IG_COLLABORATORS"].split(",") if c.strip()][:3])} if os.environ.get("IG_COLLABORATORS", "").strip() else {}  # e.g. wilson.learn.ai (max 3); the invitee must accept
     raw = f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/{os.environ['PUBLISH_SHA']}"
     if len(jpgs) == 1:  # single-poster post: one image, no carousel
-        car = api("POST", f"{uid}/media", image_url=f"{raw}/{jpgs[0].relative_to(ROOT).as_posix()}", caption=cap)["id"]; wait(car)
+        car = api("POST", f"{uid}/media", image_url=f"{raw}/{jpgs[0].relative_to(ROOT).as_posix()}", caption=cap, **collab)["id"]; wait(car)
     else:
         kids = [api("POST", f"{uid}/media", image_url=f"{raw}/{j.relative_to(ROOT).as_posix()}", is_carousel_item="true")["id"] for j in jpgs]
         for k in kids: wait(k)
-        car = api("POST", f"{uid}/media", media_type="CAROUSEL", children=",".join(kids), caption=cap)["id"]; wait(car)
+        car = api("POST", f"{uid}/media", media_type="CAROUSEL", children=",".join(kids), caption=cap, **collab)["id"]; wait(car)
     mid = api("POST", f"{uid}/media_publish", creation_id=car)["id"]
     link = api("GET", mid, fields="permalink").get("permalink")
     log.write_text(json.dumps({"media_id": mid, "permalink": link, "posted_at": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime())}, indent=1))

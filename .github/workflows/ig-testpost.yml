@@ -19,6 +19,7 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.WILSON_IG_TOKEN }}
           IG_USER_ID: ${{ secrets.NEWS_IG_USER_ID }}
+          IG_COLLABORATORS: ${{ vars.IG_COLLABORATORS }}
           PUBLISH_SHA: ${{ github.sha }}
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: |
