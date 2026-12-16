@@ -1,13 +1,6 @@
 {
- "generated_myt": "2026-12-17T04:45+08:00",
+ "generated_myt": "2026-12-17T04:50+08:00",
  "top": [
-  {
-   "key": "admitted-affairs-foreign-nationals-sources",
-   "headline": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-   "score": 64,
-   "bar": 12,
-   "outlets": 9
-  },
   {
    "key": "billion-google-mode-schools-settlement",
    "headline": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
@@ -16,14 +9,21 @@
    "outlets": 8
   },
   {
-   "key": "chinese-demand-giants-oversight-states",
+   "key": "admitted-affairs-foreign-nationals-sources",
+   "headline": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+   "score": 44,
+   "bar": 12,
+   "outlets": 7
+  },
+  {
+   "key": "chinese-giants-oversight-safety-states",
    "headline": "Four states sue US and Chinese AI giants in demand for safety oversight",
    "score": 40,
    "bar": 12,
    "outlets": 5
   },
   {
-   "key": "avoid-crisis-financial-jensen-nvidia",
+   "key": "crisis-financial-jensen-nvidia-trump",
    "headline": "Trump says he had to back Nvidia CEO Jensen Huang to avoid financial crisis",
    "score": 34,
    "bar": 12,
