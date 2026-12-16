@@ -1,0 +1,82 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One concrete action: Google launched Gemini Titanium, a cybersecurity AI model.",
+ "slide_plan_reason": "The launch of a vulnerability-finding model stands on its own as a single fact.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Google 推出\nTitanium AI\n专找软件漏洞",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Google headquarters Mountain View",
+   "bg_query": "Wiz cloud security",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月17日 —— Alphabet 推出 Gemini Titanium，这是 Google 最先进的网络安全 AI 模型。",
+  "Titanium 用于找出软件漏洞、测试漏洞能否被利用，并编写补丁修复。Google DeepMind 高层向 CNBC 表示，该模型不会全面开放。",
+  "直接使用权限仅限少数合作伙伴，通过新的 Fairwind Beacon 层级提供。更广泛的企业用户将通过基于该模型的产品使用，包括目前处于 private preview 的 Wiz Red Agent。",
+  "据 Raluca Ada Popa 说，Wiz 用 Gemini 4 Neon 扫描一个关键 codebase 超过 400 小时，直到不再发现新漏洞；Titanium 在 10 小时内于同一 code 中找出更多漏洞。",
+  "此前，Google 以 US$32B 收购 Wiz。Google 没有透露定价。",
+  "来源：CNBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Alphabet launched Gemini Titanium, its most advanced AI model for cybersecurity",
+   "verbatim": "Alphabet on Wednesday launched Gemini Titanium, its most advanced artificial intelligence model for cybersecurity",
+   "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html"
+  },
+  {
+   "claim": "Titanium finds vulnerabilities, tests exploitability, writes patches",
+   "verbatim": "Titanium is designed to find software vulnerabilities, test whether they can be exploited and write patches to fix them.",
+   "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html"
+  },
+  {
+   "claim": "Not generally available; limited access via Fairwind Beacon",
+   "verbatim": "direct access will be limited to a small group of partners through Fairwind Beacon, a new tier of Google's cyber defense program",
+   "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html"
+  },
+  {
+   "claim": "Wiz Red Agent in private preview; no pricing",
+   "verbatim": "including Wiz's Red Agent, an AI testing tool now in private preview. Google didn't disclose pricing.",
+   "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html"
+  },
+  {
+   "claim": "400 hours vs 10 hours",
+   "verbatim": "Popa said Wiz had spent more than 400 hours scanning a critical codebase with Gemini 4 Neon, Google's latest general purpose model, until it stopped turning up new flaws.",
+   "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html"
+  },
+  {
+   "claim": "Titanium surfaced more within 10 hours",
+   "verbatim": "Titanium surfaced additional vulnerabilities in the same code within 10 hours.",
+   "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html"
+  },
+  {
+   "claim": "Wiz bought for $32 billion",
+   "verbatim": "the security company it bought for $32 billion",
+   "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html"
+  }
+ ]
+}

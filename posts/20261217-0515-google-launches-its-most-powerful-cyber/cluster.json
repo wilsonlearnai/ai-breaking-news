@@ -1,0 +1,33 @@
+{
+ "key": "google-hacking-launches-powerful-weigh",
+ "score": 11,
+ "outlets": 1,
+ "tech": 9,
+ "my": false,
+ "age_h": 4.6,
+ "headline": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+ "first_seen": "2026-12-16T16:39:42+00:00",
+ "sources": [
+  {
+   "outlet": "CNBC",
+   "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+   "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+   "date": "2026-12-16T16:39:42+00:00",
+   "summary": "Google will limit access to Titanium to a small group of partners and will offer its capabilities to customers through the cybersecurity firm it acquired.",
+   "image_url": "",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "Google launches Titanium, its most powerful cyber AI model, with restricted partner access.",
+  "outlets": 1
+ }
+}

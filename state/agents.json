@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-17T05:12:32+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49905659385",
+ "generated_myt": "2026-12-17T05:17:48+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49906684666",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-17T05:11:07+08:00",
-   "secs": 16.6,
-   "action": "Picked: Meta planned to scan and destroy books to train AI systems, documents show (1 outlet(s), AI: legal 4/5)",
-   "story_id": "20261217-0510-meta-planned-to-scan-and-destroy-books-t"
+   "last_myt": "2026-12-17T05:16:10+08:00",
+   "secs": 24.3,
+   "action": "Picked: Google launches its most powerful cyber AI model as rival labs weigh hacking risks (1 outlet(s), AI: launch 4/5)",
+   "story_id": "20261217-0515-google-launches-its-most-powerful-cyber"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-17T05:12:23+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261217-0510-meta-planned-to-scan-and-destroy-books-t"
+   "last_myt": "2026-12-17T05:16:37+08:00",
+   "secs": 21.3,
+   "action": "Wrote 1 poster + caption (numbers · One concrete action: Google launched Gemini Titanium, a cybersecurity AI model. · The launch of a vulnerability-finding mode",
+   "story_id": "20261217-0515-google-launches-its-most-powerful-cyber"
   },
   "checker": {
-   "status": "held",
-   "last_myt": "2026-12-17T05:12:23+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-17T05:16:37+08:00",
    "secs": 0.0,
-   "action": "Held: HOLD: - allegation story with fewer than 2 readable outlets",
-   "story_id": "20261217-0510-meta-planned-to-scan-and-destroy-books-t"
+   "action": "All facts found in sources",
+   "story_id": "20261217-0515-google-launches-its-most-powerful-cyber"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-17T05:12:28+08:00",
-   "secs": 4.1,
-   "action": "no real photo found for the poster",
-   "story_id": "20261217-0510-meta-planned-to-scan-and-destroy-books-t"
+   "status": "ok",
+   "last_myt": "2026-12-17T05:17:42+08:00",
+   "secs": 46.0,
+   "action": "Rendered 1 slides",
+   "story_id": "20261217-0515-google-launches-its-most-powerful-cyber"
   },
   "reviewer": {
-   "status": "error",
-   "last_myt": "2026-12-17T05:12:28+08:00",
-   "secs": 0.1,
-   "action": "Review failed: no slides to review",
-   "story_id": "20261217-0510-meta-planned-to-scan-and-destroy-books-t"
+   "status": "ok",
+   "last_myt": "2026-12-17T05:17:48+08:00",
+   "secs": 5.8,
+   "action": "Looks good",
+   "story_id": "20261217-0515-google-launches-its-most-powerful-cyber"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T03:21:48+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · One concrete number: over US$200M of Nvidia chips recovered from two stolen trucks. · The recovery of stolen Nvidia chips wo",
-   "secs": 16.4,
-   "story_id": "20261217-0320-200-million-worth-of-nvidia-chips-found"
-  },
-  {
-   "at": "2026-12-17T03:21:48+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'taking, damaging or destroying property exceeding' (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261217-0320-200-million-worth-of-nvidia-chips-found"
-  },
-  {
-   "at": "2026-12-17T03:22:37+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 35.9,
-   "story_id": "20261217-0320-200-million-worth-of-nvidia-chips-found"
-  },
-  {
-   "at": "2026-12-17T03:22:42+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'taking, damaging or destroying property exceed",
-   "secs": 4.9,
-   "story_id": "20261217-0320-200-million-worth-of-nvidia-chips-found"
-  },
-  {
-   "at": "2026-12-17T03:22:56+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261217-0320-200-million-worth-of-nvidia-chips-found"
-  },
   {
    "at": "2026-12-17T03:22:56+08:00",
    "agent": "checker",
@@ -525,6 +485,46 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261217-0510-meta-planned-to-scan-and-destroy-books-t"
+  },
+  {
+   "at": "2026-12-17T05:16:10+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Google launches its most powerful cyber AI model as rival labs weigh hacking risks (1 outlet(s), AI: launch 4/5)",
+   "secs": 24.3,
+   "story_id": "20261217-0515-google-launches-its-most-powerful-cyber"
+  },
+  {
+   "at": "2026-12-17T05:16:37+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · One concrete action: Google launched Gemini Titanium, a cybersecurity AI model. · The launch of a vulnerability-finding mode",
+   "secs": 21.3,
+   "story_id": "20261217-0515-google-launches-its-most-powerful-cyber"
+  },
+  {
+   "at": "2026-12-17T05:16:37+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261217-0515-google-launches-its-most-powerful-cyber"
+  },
+  {
+   "at": "2026-12-17T05:17:42+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 46.0,
+   "story_id": "20261217-0515-google-launches-its-most-powerful-cyber"
+  },
+  {
+   "at": "2026-12-17T05:17:48+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 5.8,
+   "story_id": "20261217-0515-google-launches-its-most-powerful-cyber"
   }
  ]
 }

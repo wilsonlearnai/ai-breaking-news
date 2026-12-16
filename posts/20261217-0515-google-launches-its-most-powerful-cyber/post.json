@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "17 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Google 推出\nTitanium AI\n专找软件漏洞",
+   "layout": "poster",
+   "source": "CNBC",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261217-0515-google-launches-its-most-powerful-cyber/web_7a1d765e.jpg",
+   "credit": "图片：The Seattle Times",
+   "_src": "https://www.seattletimes.com/business/technology/google-opens-futuristic-mountain-view-campus-where-4000-will-work/",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}
