@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-17T06:52:48+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49925066096",
+ "generated_myt": "2026-12-17T06:55:54+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49925939357",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-17T06:51:16+08:00",
-   "secs": 25.1,
-   "action": "Picked: Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing (1 outlet(s), AI: people 4/5)",
-   "story_id": "20261217-0650-nvidia-boss-huang-admitted-more-sexual-e"
+   "status": "skipped",
+   "last_myt": "2026-12-17T06:55:54+08:00",
+   "secs": 16.1,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T03:32:10+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 15.0,
-   "story_id": "20261217-0331-ramp-s-valuation-soars-to-78-billion-as"
-  },
   {
    "at": "2026-12-17T03:32:15+08:00",
    "agent": "reviewer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhBuEmQIYru/",
    "secs": null,
    "story_id": "20261217-0650-nvidia-boss-huang-admitted-more-sexual-e"
+  },
+  {
+   "at": "2026-12-17T06:55:54+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 16.1,
+   "story_id": null
   }
  ]
 }
