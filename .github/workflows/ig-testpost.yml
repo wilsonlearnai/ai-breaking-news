@@ -21,13 +21,32 @@ jobs:
           IG_USER_ID: ${{ secrets.NEWS_IG_USER_ID }}
           IG_COLLABORATORS: ${{ vars.IG_COLLABORATORS }}
           PUBLISH_SHA: ${{ github.sha }}
+          WILSON_IG_USER_ID: ${{ secrets.WILSON_IG_USER_ID }}
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: |
           F=$(git diff --name-only HEAD~1 HEAD -- 'dryrun-requests/igpost-*.json' | tail -1)
           P=$(python -c "import json,re;p=json.load(open('$F'))['post'];assert re.fullmatch(r'[0-9a-z-]+',p);print(p)")
           mkdir -p docs/previews/_igcheck
+          export P_DIR="$P"
+          export IG_COLLABORATORS=$(python -c "import json;print(json.load(open('$F')).get('collab',''))")
           python breaking/publish.py "posts/$P" > "docs/previews/_igcheck/post-$P.txt" 2>&1 || true
           cat "docs/previews/_igcheck/post-$P.txt"
+          if [ -n "$IG_COLLABORATORS" ] && [ -f "posts/$P/posted.json" ]; then
+            python - >> "docs/previews/_igcheck/post-$P.txt" 2>&1 <<'PY'
+          import json, os, sys, time
+          sys.path.insert(0, "breaking")
+          import publish
+          mid = json.load(open(f"posts/{os.environ['P_DIR']}/posted.json"))["media_id"]
+          wid = os.environ.get("WILSON_IG_USER_ID", "").strip()
+          print("collab: invited", os.environ["IG_COLLABORATORS"])
+          try:
+              time.sleep(5)
+              print("collab: auto-accept result:", publish.api("POST", f"{wid}/collaboration_invites", media_id=mid, accept="true"))
+          except SystemExit as e:
+              t = os.environ.get("IG_TOKEN", "")
+              print("collab: auto-accept FAILED:", str(e).replace(t, "***")[:300] if t else str(e)[:300])
+          PY
+          fi
           git config user.name "breaking-news-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/previews/_igcheck "posts/$P/posted.json" 2>/dev/null || git add docs/previews/_igcheck
           git commit -qm "igpost: $P" && git pull -q --rebase && git push -q
