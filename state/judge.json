@@ -873,5 +873,12 @@
   "audience_fit": 3,
   "reason": "French parliament passed new cybersecurity law; recent regulation, limited Malaysian relevance.",
   "outlets": 3
+ },
+ "chatbot-korea-official-trying-watch": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Video hands-on trial of a government chatbot; feature, not a concrete new event.",
+  "outlets": 1
  }
 }
