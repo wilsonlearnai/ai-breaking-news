@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-16T15:40+08:00",
+ "generated_myt": "2026-12-16T15:45+08:00",
  "top": [
   {
    "key": "approval-assisted-driving-gets-tesla",
@@ -16,18 +16,18 @@
    "outlets": 6
   },
   {
-   "key": "chatgpt-computer-does-openai-skydive",
-   "headline": "What is OpenAI’s Skydive, and how does it let ChatGPT run your computer?",
-   "score": 40,
-   "bar": 12,
-   "outlets": 6
-  },
-  {
-   "key": "crippling-cyberattack-offline-until-woolworths",
-   "headline": "Woolworths to Be Offline Until 2027 After Crippling Cyberattack",
+   "key": "2027-crippling-offline-until-woolworths",
+   "headline": "Woolworths to Be Offline Until 2027 After Crippling Hack",
    "score": 38,
    "bar": 12,
-   "outlets": 6
+   "outlets": 5
+  },
+  {
+   "key": "chatgpt-computer-does-openai-skydive",
+   "headline": "What is OpenAI’s Skydive, and how does it let ChatGPT run your computer?",
+   "score": 35,
+   "bar": 12,
+   "outlets": 5
   },
   {
    "key": "content-expanded-google-signs-times",

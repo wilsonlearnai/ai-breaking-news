@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-16T15:42:25+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49745862821",
+ "generated_myt": "2026-12-16T15:46:07+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49746625712",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-16T15:41:12+08:00",
-   "secs": 22.3,
-   "action": "Picked: China, US Agree To Cooperate On Chips (4 outlet(s), AI: policy 5/5)",
-   "story_id": "20261216-1540-china-us-agree-to-cooperate-on-chips"
+   "status": "skipped",
+   "last_myt": "2026-12-16T15:46:07+08:00",
+   "secs": 16.4,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T11:35:55+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 8 candidate(s), AI judge: none breaking",
-   "secs": 15.3,
-   "story_id": null
-  },
   {
    "at": "2026-12-16T12:41:16+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; IG auto-post off",
    "secs": null,
    "story_id": "20261216-1540-china-us-agree-to-cooperate-on-chips"
+  },
+  {
+   "at": "2026-12-16T15:46:07+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 16.4,
+   "story_id": null
   }
  ]
 }
