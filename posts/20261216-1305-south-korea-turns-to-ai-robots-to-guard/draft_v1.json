@@ -1,0 +1,65 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The 22,000 to about 6,000 frontline troop cut by 2040 is the single striking number.",
+ "slide_plan_reason": "One poster states the military's goal to cut border outpost troops from 22,000 to about 6,000 by 2040.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "韩军拟2040年\n前线哨所兵力\n2.2万减至约6000",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "South Korea Demilitarized Zone border",
+   "bg_query": "Army AI Center South Korea",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月16日 —— 据 CNA 报道,韩国军方计划到 2040 年,将前线哨所的驻军人数从 22,000 减至约 6,000。",
+  "韩国国防部数据显示,现役兵力从 2019 年约 563,000 人,降至 2025 年 7月约 450,000 人,六年减少 20%。",
+  "韩国正探索用机器人、无人机和 AI 监控,接手部分边境任务。",
+  "「Right now, troops walk these operation routes on foot,」Army AI Center 的 AI 主管 Do Sang-Keun 说。",
+  "来源:CNA"
+ ],
+ "hashtags": [
+  "#AI快讯"
+ ],
+ "facts": [
+  {
+   "claim": "Military aims to cut frontline outpost troops from 22,000 to about 6,000 by 2040",
+   "verbatim": "The military aims to reduce the number of troops stationed at frontline outposts from 22,000 to about 6,000 by 2040.",
+   "url": "https://www.channelnewsasia.com/east-asia/south-korea-ai-robots-guard-border-6719201"
+  },
+  {
+   "claim": "Active-duty force fell 20 per cent from about 563,000 in 2019 to about 450,000 in July 2025",
+   "verbatim": "the country’s active-duty force fell by 20 per cent over six years, from about 563,000 in 2019 to about 450,000 in July 2025.",
+   "url": "https://www.channelnewsasia.com/east-asia/south-korea-ai-robots-guard-border-6719201"
+  },
+  {
+   "claim": "Quote from Do Sang-Keun",
+   "verbatim": "“Right now, troops walk these operation routes on foot,” said Do Sang-Keun, director of AI at the Army AI Center.",
+   "url": "https://www.channelnewsasia.com/east-asia/south-korea-ai-robots-guard-border-6719201"
+  },
+  {
+   "claim": "Robots, drones and AI could take over work",
+   "verbatim": "could eventually see much of their work taken over by robots, drones and artificial intelligence",
+   "url": "https://www.channelnewsasia.com/east-asia/south-korea-ai-robots-guard-border-6719201"
+  }
+ ]
+}

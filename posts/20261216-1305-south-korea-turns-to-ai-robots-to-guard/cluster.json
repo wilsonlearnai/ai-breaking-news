@@ -1,0 +1,43 @@
+{
+ "key": "border-korea-numbers-robots-shrink",
+ "score": 12.9,
+ "outlets": 2,
+ "tech": 5,
+ "my": true,
+ "age_h": 2.1,
+ "headline": "South Korea turns to AI, robots to guard border with North Korea as troop numbers shrink",
+ "first_seen": "2026-12-16T03:00:24+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "South Korea turns to AI, robots to guard border with North Korea as troop numbers shrink",
+   "url": "https://www.channelnewsasia.com/east-asia/south-korea-ai-robots-guard-border-6719201",
+   "date": "2026-12-16T03:00:24+00:00",
+   "summary": "The military wants to reduce the number of troops at frontline outposts from 22,000 to about 6,000 by 2040.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--5Rofx7Uv--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/10/22/000_d3tc863.jpg?itok=ciw3ERQi",
+   "readable": true,
+   "rel": 0.74
+  },
+  {
+   "outlet": "BusinessToday",
+   "title": "South Korea Turns To Unmanned Systems To Guard North Korea Border",
+   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQZFdLNWM4SlF5X29ZeGRVVzlPX3RHRDRGY0d4Tk9Oc2VCN19FTVJBTUxXc3lOaFNTVUJHckxQLVYtMHZqVjZuUVQ4aENQQ1RQZzIySy0wSTBXTGtXYnFZbmwtUVY5dEFKY2tYV005aWdrUnJGak00Q21HeDFNelltWnpuX1NkSzY5aEYtR24yWHJlSzR0ZHYzM3ZpUFpqbTA3VzJ1UWFWNHVTZGVKZExKV1dzcnN6dVZJSy1NUV94WC00MWRyMV9vT2I3bFBxU0c5LS1mY2QzVno4dU14MXZlRHBRVXNQeXNqZGRsOFR1MW1TTVA5WTRZc3dfYjZwMjBfdmxaRDd2OFJVM05UbUdULUNaTmk4M2trQWkzakJ4SDczY0xwd2p1eld5enM2Y1BBTTBmNDNTNHRZTlRoWEVIcg?oc=5",
+   "date": "2026-12-16T03:27:20+00:00",
+   "summary": "South Korea Turns To Unmanned Systems To Guard North Korea Border BusinessToday Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.74
+  }
+ ],
+ "lane": "multi",
+ "bar": 8,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "South Korea plans AI and robots to cut border troops from 22,000 to 6,000 by 2040.",
+  "outlets": 2
+ }
+}

@@ -908,5 +908,12 @@
   "audience_fit": 4,
   "reason": "Nvidia CEO disclosed more affairs to US lawmakers; reported by many outlets within hours.",
   "outlets": 6
+ },
+ "border-korea-numbers-robots-shrink": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "South Korea plans AI and robots to cut border troops from 22,000 to 6,000 by 2040.",
+  "outlets": 2
  }
 }

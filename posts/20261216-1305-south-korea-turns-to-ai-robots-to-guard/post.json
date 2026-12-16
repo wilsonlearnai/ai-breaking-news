@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "16 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "韩军2040年前\n哨所兵力减至\n约6000人",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261216-1305-south-korea-turns-to-ai-robots-to-guard/web_c315a66a.jpg",
+   "credit": "图片：rawpixel",
+   "_src": "https://www.rawpixel.com/image/8729567/photo-image-border-public-domain-family",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

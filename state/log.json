@@ -404,5 +404,12 @@
   "status": "held",
   "headline": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
   "why": "Reviewer: slide 1 bad_photo: The picture is a distorted fisheye shot of a road under an overpass, with blurry ghosted figures in the middle. The Nvidia building is small and hard to see in the background. It looks low quality and does not clearly show the story."
+ },
+ {
+  "id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard",
+  "at": "2026-12-16T13:05+08:00",
+  "status": "ready",
+  "headline": "South Korea turns to AI, robots to guard border with North Korea as troop numbers shrink",
+  "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'Right now, troops walk these operation routes on f' (translate it into Chinese))"
  }
 ]

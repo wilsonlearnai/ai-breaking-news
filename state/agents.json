@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-16T13:02:07+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49722803156",
+ "generated_myt": "2026-12-16T13:07:07+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49723453559",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-16T13:02:07+08:00",
-   "secs": 62.5,
-   "action": "31/32 feeds ok · 8 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-16T13:06:04+08:00",
+   "secs": 22.3,
+   "action": "Picked: South Korea turns to AI, robots to guard border with North Korea as troop numbers shrink (2 outlet(s), AI: policy 3/5)",
+   "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-16T12:42:52+08:00",
+   "last_myt": "2026-12-16T13:07:01+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261216-1240-nvidia-s-huang-admitted-to-affairs-with"
+   "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-16T12:42:52+08:00",
+   "last_myt": "2026-12-16T13:07:01+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261216-1240-nvidia-s-huang-admitted-to-affairs-with"
+   "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-16T12:42:31+08:00",
-   "secs": 33.5,
+   "last_myt": "2026-12-16T13:06:47+08:00",
+   "secs": 20.6,
    "action": "Rendered 1 slides",
-   "story_id": "20261216-1240-nvidia-s-huang-admitted-to-affairs-with"
+   "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
   },
   "reviewer": {
-   "status": "held",
-   "last_myt": "2026-12-16T12:43:06+08:00",
-   "secs": 4.7,
-   "action": "Held: slide 1 bad_photo: The picture is a distorted fisheye shot of a road under an overpass, with blurry ghosted figures in the middle. The Nvidi",
-   "story_id": "20261216-1240-nvidia-s-huang-admitted-to-affairs-with"
+   "status": "ok",
+   "last_myt": "2026-12-16T13:07:07+08:00",
+   "secs": 3.2,
+   "action": "Fixed after 1 rewrite",
+   "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
   },
   "publisher": {
    "status": "held",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T05:56:57+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'The United States totally rejects any attempt to c' (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261216-0556-trump-tells-g20-us-totally-rejects-globa"
-  },
-  {
-   "at": "2026-12-16T05:57:53+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 31.3,
-   "story_id": "20261216-0556-trump-tells-g20-us-totally-rejects-globa"
-  },
-  {
-   "at": "2026-12-16T05:57:56+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'The United States totally rejects any attempt",
-   "secs": 3.6,
-   "story_id": "20261216-0556-trump-tells-g20-us-totally-rejects-globa"
-  },
-  {
-   "at": "2026-12-16T05:58:05+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261216-0556-trump-tells-g20-us-totally-rejects-globa"
-  },
-  {
-   "at": "2026-12-16T05:58:05+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261216-0556-trump-tells-g20-us-totally-rejects-globa"
-  },
-  {
-   "at": "2026-12-16T05:58:15+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Fixed after 1 rewrite (1 small notes)",
-   "secs": 5.3,
-   "story_id": "20261216-0556-trump-tells-g20-us-totally-rejects-globa"
-  },
-  {
-   "at": "2026-12-16T05:58:24+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; IG auto-post off",
-   "secs": null,
-   "story_id": "20261216-0556-trump-tells-g20-us-totally-rejects-globa"
-  },
-  {
-   "at": "2026-12-16T06:01:38+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 33.0,
-   "story_id": null
-  },
   {
    "at": "2026-12-16T06:46:10+08:00",
    "agent": "scout",
@@ -525,6 +461,70 @@
    "action": "31/32 feeds ok · 8 candidate(s), AI judge: none breaking",
    "secs": 62.5,
    "story_id": null
+  },
+  {
+   "at": "2026-12-16T13:06:04+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: South Korea turns to AI, robots to guard border with North Korea as troop numbers shrink (2 outlet(s), AI: policy 3/5)",
+   "secs": 22.3,
+   "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
+  },
+  {
+   "at": "2026-12-16T13:06:17+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The 22,000 to about 6,000 frontline troop cut by 2040 is the single striking number. · One poster states the military's goal",
+   "secs": 7.7,
+   "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
+  },
+  {
+   "at": "2026-12-16T13:06:17+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Right now, troops walk these operation routes on f' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
+  },
+  {
+   "at": "2026-12-16T13:06:47+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 20.6,
+   "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
+  },
+  {
+   "at": "2026-12-16T13:06:51+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'Right now, troops walk these operation routes",
+   "secs": 3.7,
+   "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
+  },
+  {
+   "at": "2026-12-16T13:07:01+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
+  },
+  {
+   "at": "2026-12-16T13:07:01+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
+  },
+  {
+   "at": "2026-12-16T13:07:07+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Fixed after 1 rewrite",
+   "secs": 3.2,
+   "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
   }
  ]
 }
