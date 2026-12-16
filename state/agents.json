@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-16T14:11:21+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49732499145",
+ "generated_myt": "2026-12-16T14:16:10+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49733238529",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-16T14:11:21+08:00",
-   "secs": 28.4,
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "status": "skipped",
+   "last_myt": "2026-12-16T14:16:10+08:00",
+   "secs": 20.4,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T08:21:08+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: \"The company's investigation is ongoing, and the fu\" (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261216-0811-allstate-finally-admits-massive-tech-out"
-  },
   {
    "at": "2026-12-16T08:21:54+08:00",
    "agent": "designer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
    "secs": 28.4,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-16T14:16:10+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 20.4,
    "story_id": null
   }
  ]
