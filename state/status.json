@@ -1,14 +1,14 @@
 {
- "generated_myt": "2026-12-16T15:31+08:00",
+ "generated_myt": "2026-12-16T16:27+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-16T15:30+08:00",
+ "last_run_myt": "2026-12-16T16:25+08:00",
  "runs_24h": 288,
  "failed_runs_24h": 0,
  "avg_gap_min": 5.0,
  "max_gap_min": 10.1,
  "stories_24h": {
-  "ready": 8,
+  "ready": 10,
   "held": 7,
   "error": 1
  },
@@ -108,6 +108,18 @@
    "status": "held",
    "headline": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips",
    "why": "no real photo found for the poster"
+  },
+  {
+   "at": "2026-12-16T15:40+08:00",
+   "status": "ready",
+   "headline": "China, US Agree To Cooperate On Chips",
+   "why": ""
+  },
+  {
+   "at": "2026-12-16T16:25+08:00",
+   "status": "ready",
+   "headline": "AI Cyberattacks Could Freeze Bank Accounts, UK’s Burnham Warns",
+   "why": ""
   }
  ],
  "failing_feeds": {},
