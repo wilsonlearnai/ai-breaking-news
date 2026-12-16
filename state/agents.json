@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-16T12:43:12+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49720103266",
+ "generated_myt": "2026-12-16T12:46:08+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49720780010",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-16T12:41:16+08:00",
-   "secs": 24.7,
-   "action": "Picked: Nvidia’s Huang admitted to affairs with more foreign nationals, sources say (6 outlet(s), AI: people 4/5)",
-   "story_id": "20261216-1240-nvidia-s-huang-admitted-to-affairs-with"
+   "last_myt": "2026-12-16T12:46:08+08:00",
+   "secs": 22.0,
+   "action": "31/32 feeds ok · 8 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T03:56:28+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 8 candidate(s), AI judge: none breaking",
-   "secs": 27.3,
-   "story_id": null
-  },
   {
    "at": "2026-12-16T05:56:37+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261216-1240-nvidia-s-huang-admitted-to-affairs-with"
+  },
+  {
+   "at": "2026-12-16T12:46:08+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "31/32 feeds ok · 8 candidate(s), AI judge: none breaking",
+   "secs": 22.0,
+   "story_id": null
   }
  ]
 }
