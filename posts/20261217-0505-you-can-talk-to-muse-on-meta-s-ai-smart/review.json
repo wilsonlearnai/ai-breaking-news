@@ -1,0 +1,28 @@
+{
+ "pass": false,
+ "summary": "The poster is mostly clean. The headline is fully readable, there is no blank area, no wrong face and no raw English in the visible text. Two minor polish points remain: the background is busy with phone UI text, and the hook is a plain statement.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: caption has an untranslated English phrase: \"We're starting with a focused set of experiences r\" (translate it into Chinese)",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 0,
+   "kind": "bad_photo",
+   "severity": "minor",
+   "detail": "The Ray-Ban case and glasses sit over a phone screenshot with small UI text showing through, which looks cluttered. The Ray-Ban wordmark is clearly visible on the case and lenses.",
+   "fix": "Use a cleaner, blurred or darker background, or crop the phone UI so its text isn't legible behind the glasses."
+  },
+  {
+   "slide": 0,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "The headline is a flat statement of a launch, with no striking fact such as what the glasses do or who can use them.",
+   "fix": "Add a concrete hook, for example what Muse does on the glasses or why this beta matters."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

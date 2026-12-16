@@ -1,0 +1,82 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is Meta rolling out Muse on its smart glasses in the US as a beta.",
+ "slide_plan_reason": "One poster states Meta's Muse beta rollout on smart glasses in the US.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Meta 在美国\n推出 Muse\n智能眼镜 beta",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Verge / Engadget / TechCrunch",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Ray-Ban Meta smart glasses",
+   "bg_query": "Meta Muse app interface",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月17日 —— Meta 开始在美国为旗下 AI 智能眼镜推出 Muse，目前为 beta 测试版。",
+  "用户可用自己为 Muse 取的名字唤醒眼镜。Muse 可用于 Meta Glasses、Ray-Ban Meta 和 Oakley Meta 系列眼镜。",
+  "Meta 表示，眼镜一次只能启用一个 AI 助手，用户需在设置中于 Muse 和 Meta AI 之间切换。",
+  "「We're starting with a focused set of experiences rather than everything Meta AI can do today」Meta 在帮助中心文章中说。部分功能如 live AI、autocapture 和 navigation 暂不支持。",
+  "早前，Meta 在 9 月的 Connect conference 上宣布了 Muse。",
+  "来源：The Verge / Engadget / TechCrunch"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Meta"
+ ],
+ "facts": [
+  {
+   "claim": "Meta rolling out Muse on AI glasses in US as beta",
+   "verbatim": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+  },
+  {
+   "claim": "Wake up glasses with Muse's name",
+   "verbatim": "lets users wake up their glasses with their Muse’s name",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+  },
+  {
+   "claim": "Only one assistant at a time",
+   "verbatim": "you can only have one of the AI assistants active at a time",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+  },
+  {
+   "claim": "Quote and unsupported features",
+   "verbatim": "We're starting with a focused set of experiences rather than everything Meta AI can do today,\" the company explains in a help center article.",
+   "url": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/"
+  },
+  {
+   "claim": "Unsupported features",
+   "verbatim": "live AI, autocapture, and navigation experiences, aren't supported yet.",
+   "url": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/"
+  },
+  {
+   "claim": "Compatible glasses",
+   "verbatim": "people with a pair of Meta Glasses, Ray-Ban Meta or Oakley Meta frames can choose to use Muse",
+   "url": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/"
+  },
+  {
+   "claim": "Announced at Connect in September",
+   "verbatim": "When Meta announced Muse at its annual Connect conference in September",
+   "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+  }
+ ]
+}

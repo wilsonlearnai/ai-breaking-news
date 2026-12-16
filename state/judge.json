@@ -1174,5 +1174,12 @@
   "audience_fit": 3,
   "reason": "New US bill proposes FDA-like AI regulatory agency.",
   "outlets": 1
+ },
+ "glasses-meta-muse-smart-talk": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 3,
+  "reason": "Meta rolling out Muse AI assistant beta on smart glasses in the US.",
+  "outlets": 3
  }
 }

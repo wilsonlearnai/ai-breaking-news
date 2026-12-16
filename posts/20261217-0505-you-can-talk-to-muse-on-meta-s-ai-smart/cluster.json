@@ -1,0 +1,53 @@
+{
+ "key": "glasses-meta-muse-smart-talk",
+ "score": 15.4,
+ "outlets": 3,
+ "tech": 5,
+ "my": false,
+ "age_h": 2.6,
+ "headline": "You can talk to Muse on Meta’s AI smart glasses now",
+ "first_seen": "2026-12-16T18:30:00+00:00",
+ "sources": [
+  {
+   "outlet": "The Verge",
+   "title": "You can talk to Muse on Meta’s AI smart glasses now",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+   "date": "2026-12-16T18:30:00+00:00",
+   "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.97
+  },
+  {
+   "outlet": "Engadget",
+   "title": "Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can",
+   "url": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/",
+   "date": "2026-12-16T20:46:19+00:00",
+   "summary": "You'll have to choose between Meta's two AI assistants on the company's smartglasses.",
+   "image_url": "https://www.engadget.com/img/gallery/muse-is-starting-to-roll-out-to-metas-smart-glasses-but-it-cant-do-everything-meta-ai-can-do/l-intro-1797453870.jpg",
+   "readable": true,
+   "rel": 0.97
+  },
+  {
+   "outlet": "TechCrunch",
+   "title": "Muse arrives on Meta AI glasses in the US",
+   "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+   "date": "2026-12-16T20:38:07+00:00",
+   "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.71
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 3,
+  "reason": "Meta rolling out Muse AI assistant beta on smart glasses in the US.",
+  "outlets": 3
+ }
+}

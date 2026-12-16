@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "17 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Meta 在美国\n推出 Muse\n智能眼镜 beta",
+   "layout": "poster",
+   "source": "The Verge / Engadget / TechCrunch",
+   "cutout_kind": "object",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261217-0505-you-can-talk-to-muse-on-meta-s-ai-smart/web_6711fe5c.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/8/81/Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261217-0505-you-can-talk-to-muse-on-meta-s-ai-smart/web_6193c1cc.jpg",
+   "bg_credit": "背景：Recode China AI",
+   "_bg_src": "https://www.recodechinaai.com/p/why-metas-muse-has-chinese-tech-companies",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261217-0505-you-can-talk-to-muse-on-meta-s-ai-smart/cut_main.png"
+  }
+ ]
+}

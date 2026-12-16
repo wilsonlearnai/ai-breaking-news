@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-17T04:26:16+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49896621311",
+ "generated_myt": "2026-12-17T05:07:33+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49904630960",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-17T04:26:16+08:00",
-   "secs": 19.9,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-17T05:06:08+08:00",
+   "secs": 26.9,
+   "action": "Picked: You can talk to Muse on Meta’s AI smart glasses now (3 outlet(s), AI: launch 3/5)",
+   "story_id": "20261217-0505-you-can-talk-to-muse-on-meta-s-ai-smart"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-17T04:21:30+08:00",
-   "secs": 11.9,
-   "action": "Wrote 1 poster + caption (numbers · One concrete action: Google DeepMind launched its first full-duplex model that sees, listens and tal · The poster states onl",
-   "story_id": "20261217-0420-pushing-the-frontier-of-natural-conversa"
+   "last_myt": "2026-12-17T05:07:31+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261217-0505-you-can-talk-to-muse-on-meta-s-ai-smart"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-17T04:21:30+08:00",
+   "last_myt": "2026-12-17T05:07:31+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261217-0420-pushing-the-frontier-of-natural-conversa"
+   "story_id": "20261217-0505-you-can-talk-to-muse-on-meta-s-ai-smart"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-17T04:22:18+08:00",
-   "secs": 28.2,
-   "action": "Rendered 1 slides",
-   "story_id": "20261217-0420-pushing-the-frontier-of-natural-conversa"
+   "status": "held",
+   "last_myt": "2026-12-17T05:07:32+08:00",
+   "secs": 1.6,
+   "action": "no real photo found for the poster",
+   "story_id": "20261217-0505-you-can-talk-to-muse-on-meta-s-ai-smart"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-17T04:22:22+08:00",
-   "secs": 4.3,
-   "action": "Looks good",
-   "story_id": "20261217-0420-pushing-the-frontier-of-natural-conversa"
+   "status": "error",
+   "last_myt": "2026-12-17T05:07:33+08:00",
+   "secs": 0.0,
+   "action": "Review failed: no slides to review",
+   "story_id": "20261217-0505-you-can-talk-to-muse-on-meta-s-ai-smart"
   },
   "publisher": {
    "status": "ok",
@@ -46,78 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T01:47:15+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 29.5,
-   "story_id": "20261217-0145-anthropic-in-talks-for-17-billion-financ"
-  },
-  {
-   "at": "2026-12-17T01:47:19+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The background is a blurred phone screenshot showing unrelated text and a chart ('Q1 Finance Meeting",
-   "secs": 4.0,
-   "story_id": "20261217-0145-anthropic-in-talks-for-17-billion-financ"
-  },
-  {
-   "at": "2026-12-17T01:47:28+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261217-0145-anthropic-in-talks-for-17-billion-financ"
-  },
-  {
-   "at": "2026-12-17T01:47:46+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Fixed after 1 rewrite",
-   "secs": 4.2,
-   "story_id": "20261217-0145-anthropic-in-talks-for-17-billion-financ"
-  },
-  {
-   "at": "2026-12-17T01:48:06+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhBLNEzCaZk/",
-   "secs": null,
-   "story_id": "20261217-0145-anthropic-in-talks-for-17-billion-financ"
-  },
-  {
-   "at": "2026-12-17T01:51:19+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 16.9,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-17T02:31:41+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: States Sue A.I. Companies Over ‘Ultrahazardous Activity’ (2 outlet(s), AI: legal 5/5)",
-   "secs": 25.4,
-   "story_id": "20261217-0231-states-sue-a-i-companies-over-ultrahazar"
-  },
-  {
-   "at": "2026-12-17T02:32:02+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · Four US states suing major AI firms is the single clearest fact. · One poster: 4 states file a joint complaint against AI fi",
-   "secs": 15.7,
-   "story_id": "20261217-0231-states-sue-a-i-companies-over-ultrahazar"
-  },
-  {
-   "at": "2026-12-17T02:32:02+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - allegation story with fewer than 2 readable outlets",
-   "secs": 0.0,
-   "story_id": "20261217-0231-states-sue-a-i-companies-over-ultrahazar"
-  },
   {
    "at": "2026-12-17T02:32:56+08:00",
    "agent": "designer",
@@ -525,6 +453,78 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 19.9,
    "story_id": null
+  },
+  {
+   "at": "2026-12-17T05:06:08+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: You can talk to Muse on Meta’s AI smart glasses now (3 outlet(s), AI: launch 3/5)",
+   "secs": 26.9,
+   "story_id": "20261217-0505-you-can-talk-to-muse-on-meta-s-ai-smart"
+  },
+  {
+   "at": "2026-12-17T05:06:25+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Meta rolling out Muse on its smart glasses in the US as a beta. · One poster states Meta's Mus",
+   "secs": 12.1,
+   "story_id": "20261217-0505-you-can-talk-to-muse-on-meta-s-ai-smart"
+  },
+  {
+   "at": "2026-12-17T05:06:25+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: \"We're starting with a focused set of experiences r\" (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261217-0505-you-can-talk-to-muse-on-meta-s-ai-smart"
+  },
+  {
+   "at": "2026-12-17T05:07:18+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 40.2,
+   "story_id": "20261217-0505-you-can-talk-to-muse-on-meta-s-ai-smart"
+  },
+  {
+   "at": "2026-12-17T05:07:22+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: \"We're starting with a focused set of experienc",
+   "secs": 4.9,
+   "story_id": "20261217-0505-you-can-talk-to-muse-on-meta-s-ai-smart"
+  },
+  {
+   "at": "2026-12-17T05:07:31+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261217-0505-you-can-talk-to-muse-on-meta-s-ai-smart"
+  },
+  {
+   "at": "2026-12-17T05:07:31+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261217-0505-you-can-talk-to-muse-on-meta-s-ai-smart"
+  },
+  {
+   "at": "2026-12-17T05:07:32+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 1.6,
+   "story_id": "20261217-0505-you-can-talk-to-muse-on-meta-s-ai-smart"
+  },
+  {
+   "at": "2026-12-17T05:07:33+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.0,
+   "story_id": "20261217-0505-you-can-talk-to-muse-on-meta-s-ai-smart"
   }
  ]
 }
