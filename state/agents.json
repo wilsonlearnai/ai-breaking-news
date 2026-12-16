@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-16T08:37:41+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49684787500",
+ "generated_myt": "2026-12-16T08:41:16+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49685585325",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-16T08:36:07+08:00",
-   "secs": 23.9,
-   "action": "Picked: French lawmakers pass bill expanding cybersecurity obligations (3 outlet(s), AI: policy 3/5)",
-   "story_id": "20261216-0835-french-lawmakers-pass-bill-expanding-cyb"
+   "last_myt": "2026-12-16T08:41:16+08:00",
+   "secs": 21.1,
+   "action": "32/32 feeds ok · 8 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T02:27:28+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; IG auto-post off",
-   "secs": null,
-   "story_id": "20261216-0225-disrupting-the-use-of-claude-in-a-decept"
-  },
   {
    "at": "2026-12-16T02:31:17+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261216-0835-french-lawmakers-pass-bill-expanding-cyb"
+  },
+  {
+   "at": "2026-12-16T08:41:16+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 8 candidate(s), AI judge: none breaking",
+   "secs": 21.1,
+   "story_id": null
   }
  ]
 }
