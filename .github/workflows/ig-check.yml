@@ -17,6 +17,7 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.WILSON_IG_TOKEN }}
           IG_USER_ID: ${{ secrets.NEWS_IG_USER_ID }}
+          WILSON_IG_USER_ID: ${{ secrets.WILSON_IG_USER_ID }}
         run: |
           mkdir -p docs/previews/_igcheck
           F=$(git diff --name-only HEAD~1 HEAD -- 'dryrun-requests/igcheck-*.json' | tail -1)
@@ -32,6 +33,13 @@ jobs:
               print("OK: token works and belongs to @news_beyondai (account id ends ..." + str(uid)[-4:] + ")")
               pm = publish.api("GET", str(uid), fields="media_count,followers_count")
               print("media_count:", pm.get("media_count"), "| followers:", pm.get("followers_count"))
+              w = os.environ.get("WILSON_IG_USER_ID", "").strip()
+              if w:
+                  try:
+                      wu = publish.api("GET", w, fields="username,account_type").get("username", "")
+                      print("personal account username is wilson.beyondai:", wu.lower() == "wilson.beyondai", "| lookup worked")
+                  except SystemExit as e2:
+                      print("personal account lookup failed:", str(e2)[:200])
           except SystemExit as e:
               t = os.environ.get("IG_TOKEN", "").strip(); m = str(e)
               print("FAILED:", (m.replace(t, "***") if t else m)[:400])
