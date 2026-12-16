@@ -943,5 +943,12 @@
   "audience_fit": 4,
   "reason": "NYT report on Nvidia CEO's personal disclosures; covered widely but is personal conduct, not tech.",
   "outlets": 5
+ },
+ "among-deepfake-developed-terms-users": {
+  "breaking": false,
+  "type": "pr",
+  "audience_fit": 1,
+  "reason": "Minor UK sign-language glossary; niche, low relevance to Malaysian audience, not major news.",
+  "outlets": 1
  }
 }

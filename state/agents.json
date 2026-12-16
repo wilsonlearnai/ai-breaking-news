@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-16T14:16:10+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49733238529",
+ "generated_myt": "2026-12-16T14:41:13+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49736886546",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-16T14:16:10+08:00",
-   "secs": 20.4,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "status": "ok",
+   "last_myt": "2026-12-16T14:41:13+08:00",
+   "secs": 25.6,
+   "action": "32/32 feeds ok · 8 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T08:21:54+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 25.6,
-   "story_id": "20261216-0811-allstate-finally-admits-massive-tech-out"
-  },
   {
    "at": "2026-12-16T08:21:57+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "skipped",
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 20.4,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-16T14:41:13+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 8 candidate(s), AI judge: none breaking",
+   "secs": 25.6,
    "story_id": null
   }
  ]
