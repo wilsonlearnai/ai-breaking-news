@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The layout is clean. The headline is fully readable, there are no cut-off words, no blank areas and no raw English. The one real problem is the large Lecornu portrait: the headline doesn't mention him, so the face doesn't match a story about the National Assembly passing a cybersecurity law.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "wrong_face",
+   "severity": "major",
+   "detail": "The poster shows a large portrait of Sébastien Lecornu, but the headline is about the National Assembly passing a cybersecurity law and never names him. A reader has no reason to link the face to the story. A person's face on a poster about legislation is misleading.",
+   "fix": "Replace the portrait with a relevant image, such as the Palais Bourbon / National Assembly chamber or a cybersecurity visual. Only use a face if the headline names that person."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

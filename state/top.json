@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-16T08:30+08:00",
+ "generated_myt": "2026-12-16T08:35+08:00",
  "top": [
   {
    "key": "approval-assisted-driving-gets-tesla",
@@ -9,11 +9,11 @@
    "outlets": 8
   },
   {
-   "key": "chatgpt-computer-explainer-openai-skydive",
-   "headline": "Explainer: What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
-   "score": 40,
+   "key": "chatgpt-computer-does-openai-skydive",
+   "headline": "What is OpenAI’s Skydive, and how does it let ChatGPT run your computer?",
+   "score": 48,
    "bar": 12,
-   "outlets": 7
+   "outlets": 8
   },
   {
    "key": "another-anthropic-australian-centre-lease",
@@ -23,7 +23,7 @@
    "outlets": 5
   },
   {
-   "key": "allstate-caused-cyberattacks-finally-massive",
+   "key": "allstate-cyberattacks-driven-finally-massive",
    "headline": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
    "score": 33.0,
    "bar": 12,

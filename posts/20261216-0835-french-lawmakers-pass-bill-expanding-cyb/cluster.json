@@ -1,0 +1,53 @@
+{
+ "key": "cybersecurity-expanding-french-lawmakers-obligations",
+ "score": 13.7,
+ "outlets": 3,
+ "tech": 3,
+ "my": false,
+ "age_h": 2.3,
+ "headline": "French lawmakers pass bill expanding cybersecurity obligations",
+ "first_seen": "2026-12-15T22:19:49+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "French lawmakers pass bill expanding cybersecurity obligations",
+   "url": "https://www.channelnewsasia.com/business/french-lawmakers-pass-bill-expanding-cybersecurity-obligations-6718791",
+   "date": "2026-12-15T22:19:49+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--3MviCouq--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-16T002632Z_2_LYNXNPEMBE29Y_RTROPTP_3_FRANCE-BUDGET.JPG?itok=60h8nXpZ",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star",
+   "title": "French lawmakers pass bill expanding cybersecurity obligations",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT2dKQXE1aFVYQzZENnhkS1NjVEloNHpaYzZIQ05tSmMxYllMY0lJOTV5ZlljVlVzc1dyTUkyS2pSdnE1S0VDazB4SFY1Wkt4ckUtZDl0NFJKd09MSG1KdndCVkNqeGVQSHhxb1pEdmlNbkU3c2xqWUZLMWh3R2xOS2hTeFBsU3NpYmppYjZwY0tjNDJBcjZJejgyTHJ0eVV0MEs4ODBtUzc1ZE9nbjZ2LV9uNS1BUQ?oc=5",
+   "date": "2026-12-16T00:25:00+00:00",
+   "summary": "French lawmakers pass bill expanding cybersecurity obligations The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "French lawmakers pass bill expanding cybersecurity obligations",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT2dKQXE1aFVYQzZENnhkS1NjVEloNHpaYzZIQ05tSmMxYllMY0lJOTV5ZlljVlVzc1dyTUkyS2pSdnE1S0VDazB4SFY1Wkt4ckUtZDl0NFJKd09MSG1KdndCVkNqeGVQSHhxb1pEdmlNbkU3c2xqWUZLMWh3R2xOS2hTeFBsU3NpYmppYjZwY0tjNDJBcjZJejgyTHJ0eVV0MEs4ODBtUzc1ZE9nbjZ2LV9uNS1BUQ?oc=5",
+   "date": "2026-12-16T00:25:00+00:00",
+   "summary": "French lawmakers pass bill expanding cybersecurity obligations The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "French parliament passed new cybersecurity law; recent regulation, limited Malaysian relevance.",
+  "outlets": 3
+ }
+}

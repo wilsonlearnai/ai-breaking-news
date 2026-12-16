@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single striking fact is the jump in covered organisations from 500 to more than 15,000.",
+ "slide_plan_reason": "One poster states France's bill extending cybersecurity obligations to over 15,000 organisations.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "法国国会通过法案\n网络安全义务扩至\n逾1.5万机构",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Sébastien_Lecornu",
+   "source": "CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Sébastien Lecornu",
+   "bg_query": "French National Assembly Palais Bourbon",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "12月15日 —— 法国国会（National Assembly）周二通过法案，将网络安全义务从500个组织扩大到逾1.5万个组织。",
+  "总理 Sebastien Lecornu 表示，法案旨在加强法国抵御网络攻击的能力。法案也协助企业和地方政府为网络攻击做好准备并迅速恢复。",
+  "「Cybersecurity must be a top priority for business leaders, on an equal footing with the other strategic risks they face.」Lecornu 在 X 发文时说。",
+  "此前，10月，黑客夺取法国数百家超市的冷却设备控制权。本周早些时候，欧盟对3名与伊朗伊斯兰革命卫队有关的伊朗人及1个实体实施制裁，涉及该起网络攻击。",
+  "来源：CNA"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Bill expands obligations to more than 15,000 organisations from 500; adopted Tuesday; Lecornu said",
+   "verbatim": "France's National Assembly adopted a bill on Tuesday expanding cybersecurity obligations to more than 15,000 organisations from 500",
+   "url": "https://www.channelnewsasia.com/business/french-lawmakers-pass-bill-expanding-cybersecurity-obligations-6718791"
+  },
+  {
+   "claim": "Bill aims to help businesses and local authorities prepare and recover",
+   "verbatim": "The bill aims to help French businesses and local authorities prepare for cyberattacks and to recover quickly, Lecornu said in a post on X.",
+   "url": "https://www.channelnewsasia.com/business/french-lawmakers-pass-bill-expanding-cybersecurity-obligations-6718791"
+  },
+  {
+   "claim": "Lecornu quote",
+   "verbatim": "Cybersecurity must be a top priority for business leaders, on an equal footing with the other strategic risks they face,",
+   "url": "https://www.channelnewsasia.com/business/french-lawmakers-pass-bill-expanding-cybersecurity-obligations-6718791"
+  },
+  {
+   "claim": "October hack of supermarket cooling units",
+   "verbatim": "In October, hackers seized control of cooling units at hundreds of supermarkets in France",
+   "url": "https://www.channelnewsasia.com/business/french-lawmakers-pass-bill-expanding-cybersecurity-obligations-6718791"
+  },
+  {
+   "claim": "EU sanctions",
+   "verbatim": "the European Union adopted sanctions on three Iranians linked to the Islamic Revolutionary Guard",
+   "url": "https://www.channelnewsasia.com/business/french-lawmakers-pass-bill-expanding-cybersecurity-obligations-6718791"
+  }
+ ]
+}

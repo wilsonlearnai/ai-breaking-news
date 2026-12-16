@@ -866,5 +866,12 @@
   "audience_fit": 4,
   "reason": "Allstate confirms major outage caused by AI-driven cyberattacks; scope still under investigation.",
   "outlets": 3
+ },
+ "cybersecurity-expanding-french-lawmakers-obligations": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "French parliament passed new cybersecurity law; recent regulation, limited Malaysian relevance.",
+  "outlets": 3
  }
 }
