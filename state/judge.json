@@ -936,5 +936,12 @@
   "audience_fit": 3,
   "reason": "Meta's own newsroom post duplicating the India launch; promotional, covered by id 0.",
   "outlets": 1
+ },
+ "disclosed-encounters-foreign-nationals-nvidia": {
+  "breaking": true,
+  "type": "analysis",
+  "audience_fit": 4,
+  "reason": "NYT report on Nvidia CEO's personal disclosures; covered widely but is personal conduct, not tech.",
+  "outlets": 5
  }
 }
