@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-16T11:05+08:00",
+ "generated_myt": "2026-12-16T12:40+08:00",
  "top": [
   {
    "key": "approval-assisted-driving-gets-tesla",
@@ -7,6 +7,13 @@
    "score": 50,
    "bar": 12,
    "outlets": 8
+  },
+  {
+   "key": "admitted-affairs-foreign-nationals-sources",
+   "headline": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+   "score": 42.4,
+   "bar": 12,
+   "outlets": 6
   },
   {
    "key": "chatgpt-computer-does-openai-skydive",
@@ -28,13 +35,6 @@
    "score": 32,
    "bar": 12,
    "outlets": 4
-  },
-  {
-   "key": "china-huang-nvidia-spoke-trump",
-   "headline": "Trump says he spoke to China's Xi about Nvidia's Huang",
-   "score": 30,
-   "bar": 12,
-   "outlets": 3
   }
  ]
 }

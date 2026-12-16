@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and there are no text or translation problems. The photo is the one real problem: it is a distorted, ghosted fisheye shot of a road, and Nvidia HQ is barely visible in it.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is a distorted fisheye shot of a road under an overpass, with blurry ghosted figures in the middle. The Nvidia building is small and hard to see in the background. It looks low quality and does not clearly show the story.",
+   "fix": "Replace it with a sharp, clear photo of Nvidia headquarters or its signage, or a clean photo of the Capitol or a congressional hearing room. Avoid fisheye shots and ghosted figures."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

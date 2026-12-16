@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-16T11:35:55+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49711236157",
+ "generated_myt": "2026-12-16T12:43:06+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49720103266",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-16T11:35:55+08:00",
-   "secs": 15.3,
-   "action": "32/32 feeds ok · 8 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-16T12:41:16+08:00",
+   "secs": 24.7,
+   "action": "Picked: Nvidia’s Huang admitted to affairs with more foreign nationals, sources say (6 outlet(s), AI: people 4/5)",
+   "story_id": "20261216-1240-nvidia-s-huang-admitted-to-affairs-with"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-16T08:37:23+08:00",
+   "last_myt": "2026-12-16T12:42:52+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261216-0835-french-lawmakers-pass-bill-expanding-cyb"
+   "story_id": "20261216-1240-nvidia-s-huang-admitted-to-affairs-with"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-16T08:37:23+08:00",
+   "last_myt": "2026-12-16T12:42:52+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261216-0835-french-lawmakers-pass-bill-expanding-cyb"
+   "story_id": "20261216-1240-nvidia-s-huang-admitted-to-affairs-with"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-16T08:37:08+08:00",
-   "secs": 29.9,
+   "last_myt": "2026-12-16T12:42:31+08:00",
+   "secs": 33.5,
    "action": "Rendered 1 slides",
-   "story_id": "20261216-0835-french-lawmakers-pass-bill-expanding-cyb"
+   "story_id": "20261216-1240-nvidia-s-huang-admitted-to-affairs-with"
   },
   "reviewer": {
    "status": "held",
-   "last_myt": "2026-12-16T08:37:34+08:00",
-   "secs": 5.1,
-   "action": "Held: slide 1 wrong_face: The poster shows a large portrait of Sébastien Lecornu, but the headline is about the National Assembly passing a cybers",
-   "story_id": "20261216-0835-french-lawmakers-pass-bill-expanding-cyb"
+   "last_myt": "2026-12-16T12:43:06+08:00",
+   "secs": 4.7,
+   "action": "Held: slide 1 bad_photo: The picture is a distorted fisheye shot of a road under an overpass, with blurry ghosted figures in the middle. The Nvidi",
+   "story_id": "20261216-1240-nvidia-s-huang-admitted-to-affairs-with"
   },
   "publisher": {
    "status": "held",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T03:11:51+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single striking fact is the disclosed Anthropic stock holding of up to US$1.5万 by the cyber dire · One poster states Dav",
-   "secs": 24.9,
-   "story_id": "20261216-0311-trump-s-cyber-chief-pick-invested-in-ant"
-  },
-  {
-   "at": "2026-12-16T03:11:52+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'in full compliance with all ethical laws and regul' (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261216-0311-trump-s-cyber-chief-pick-invested-in-ant"
-  },
-  {
-   "at": "2026-12-16T03:12:35+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 34.9,
-   "story_id": "20261216-0311-trump-s-cyber-chief-pick-invested-in-ant"
-  },
-  {
-   "at": "2026-12-16T03:12:41+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'in full compliance with all ethical laws and r",
-   "secs": 5.4,
-   "story_id": "20261216-0311-trump-s-cyber-chief-pick-invested-in-ant"
-  },
-  {
-   "at": "2026-12-16T03:12:55+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261216-0311-trump-s-cyber-chief-pick-invested-in-ant"
-  },
-  {
-   "at": "2026-12-16T03:12:55+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261216-0311-trump-s-cyber-chief-pick-invested-in-ant"
-  },
-  {
-   "at": "2026-12-16T03:13:07+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Fixed after 1 rewrite (1 small notes)",
-   "secs": 4.4,
-   "story_id": "20261216-0311-trump-s-cyber-chief-pick-invested-in-ant"
-  },
-  {
-   "at": "2026-12-16T03:13:16+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; IG auto-post off",
-   "secs": null,
-   "story_id": "20261216-0311-trump-s-cyber-chief-pick-invested-in-ant"
-  },
   {
    "at": "2026-12-16T03:16:21+08:00",
    "agent": "scout",
@@ -525,6 +461,70 @@
    "action": "32/32 feeds ok · 8 candidate(s), AI judge: none breaking",
    "secs": 15.3,
    "story_id": null
+  },
+  {
+   "at": "2026-12-16T12:41:16+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Nvidia’s Huang admitted to affairs with more foreign nationals, sources say (6 outlet(s), AI: people 4/5)",
+   "secs": 24.7,
+   "story_id": "20261216-1240-nvidia-s-huang-admitted-to-affairs-with"
+  },
+  {
+   "at": "2026-12-16T12:41:41+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · One fact: anonymous sources say Huang admitted more affairs with foreign nationals to the House Inte · The poster states the",
+   "secs": 19.4,
+   "story_id": "20261216-1240-nvidia-s-huang-admitted-to-affairs-with"
+  },
+  {
+   "at": "2026-12-16T12:41:41+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: \"Jensen Huang's HFAC testimony that he did not have\" (translate it into Chinese) - slide",
+   "secs": 0.0,
+   "story_id": "20261216-1240-nvidia-s-huang-admitted-to-affairs-with"
+  },
+  {
+   "at": "2026-12-16T12:42:31+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 33.5,
+   "story_id": "20261216-1240-nvidia-s-huang-admitted-to-affairs-with"
+  },
+  {
+   "at": "2026-12-16T12:42:37+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: \"Jensen Huang's HFAC testimony that he did not",
+   "secs": 6.1,
+   "story_id": "20261216-1240-nvidia-s-huang-admitted-to-affairs-with"
+  },
+  {
+   "at": "2026-12-16T12:42:52+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261216-1240-nvidia-s-huang-admitted-to-affairs-with"
+  },
+  {
+   "at": "2026-12-16T12:42:52+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261216-1240-nvidia-s-huang-admitted-to-affairs-with"
+  },
+  {
+   "at": "2026-12-16T12:43:06+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Held: slide 1 bad_photo: The picture is a distorted fisheye shot of a road under an overpass, with blurry ghosted figures in the middle. The Nvidi",
+   "secs": 4.7,
+   "story_id": "20261216-1240-nvidia-s-huang-admitted-to-affairs-with"
   }
  ]
 }

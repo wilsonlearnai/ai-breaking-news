@@ -1,0 +1,24 @@
+{
+ "meta": {
+  "date": "16 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Nvidia CEO\n据报向国会承认\n更多外籍婚外情",
+   "sub": "指控，未证实",
+   "layout": "poster",
+   "source": "CNBC",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261216-1240-nvidia-s-huang-admitted-to-affairs-with/web_6e67e81d.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/San_Tomas_Expressway_at_Nvidia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

@@ -901,5 +901,12 @@
   "audience_fit": 3,
   "reason": "Trump rejects AI restrictions as UK pushes voluntary international AI safety pact; new policy clash.",
   "outlets": 1
+ },
+ "admitted-affairs-foreign-nationals-sources": {
+  "breaking": true,
+  "type": "people",
+  "audience_fit": 4,
+  "reason": "Nvidia CEO disclosed more affairs to US lawmakers; reported by many outlets within hours.",
+  "outlets": 6
  }
 }

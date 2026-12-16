@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": true,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One fact: anonymous sources say Nvidia CEO Huang told the House Intelligence Committee of more affairs with foreign nationals.",
+ "slide_plan_reason": "The poster states the single reported disclosure, labelled unconfirmed, with a neutral Nvidia HQ photo and no portrait.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Nvidia CEO\n据报向国会承认\n更多外籍婚外情",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC / Reuters",
+   "hero": "",
+   "sub": "指控，未证实",
+   "bg_wiki": "",
+   "front_query": "Nvidia headquarters Santa Clara",
+   "bg_query": "House Intelligence Committee Capitol",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿，12月16日 —— 据知情人士透露，Nvidia CEO Jensen Huang 在国会闭门听证会上承认与更多外籍人士有染。",
+  "CNBC 报道，消息人士称 Huang 向 House Intelligence Committee 表示，对象包括至少一名台湾女性和一名斯洛文尼亚女性。知情人士因听证会属闭门性质而要求匿名。",
+  "目前不清楚 Huang 是否透露了这些女性的身份或关系发生的时间。以上内容来自匿名消息人士，未获证实。",
+  "Nvidia 发言人 John Rizzo 在声明中说，Huang 在 HFAC 的证词称2023年后没有其他外籍婚外情，此说法属实，他的国会证词没有一项与此矛盾。",
+  "此前，Huang 于11月23日复任 Nvidia CEO。",
+  "来源：CNBC / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "Huang reportedly admitted more affairs with foreign nationals incl. Taiwan and Slovenia, to House lawmakers, per sources",
+   "verbatim": "Nvidia CEO Jensen Huang admitted to having sex with additional foreign nationals, including at least one woman from Taiwan and one from Slovenia, in a closed-door hearing with House lawmakers",
+   "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html"
+  },
+  {
+   "claim": "House Intelligence Committee",
+   "verbatim": "Huang made the new disclosure of his sexual relationships with the foreign nationals before the House Intelligence Committee",
+   "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html"
+  },
+  {
+   "claim": "Unclear whether identities or timing shared",
+   "verbatim": "It is unclear if Huang shared the identities of the women or the timing of the sexual relationships.",
+   "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html"
+  },
+  {
+   "claim": "Nvidia spokesperson John Rizzo statement",
+   "verbatim": "Jensen Huang's HFAC testimony that he did not have other affairs with foreign nationals after 2023 is accurate.",
+   "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html"
+  },
+  {
+   "claim": "None of testimony contradicts",
+   "verbatim": "None of his congressional testimony contradicts that.",
+   "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html"
+  },
+  {
+   "claim": "Huang returned to his post on Nov 23",
+   "verbatim": "Huang returned to his post on Nov 23.",
+   "url": "https://www.channelnewsasia.com/world/nvidia-ceo-jensen-huang-acknowledged-more-affairs-foreigners-6719036"
+  }
+ ]
+}

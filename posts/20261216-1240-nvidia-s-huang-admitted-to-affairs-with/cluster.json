@@ -1,0 +1,83 @@
+{
+ "key": "admitted-affairs-foreign-nationals-sources",
+ "score": 42.4,
+ "outlets": 6,
+ "tech": 3,
+ "my": false,
+ "age_h": 3.6,
+ "headline": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+ "first_seen": "2026-12-16T01:03:00+00:00",
+ "sources": [
+  {
+   "outlet": "CNBC",
+   "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+   "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+   "date": "2026-12-16T04:13:32+00:00",
+   "summary": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.75
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "Nvidia’s Huang Admits Sex With More Foreign Women, NYT Says",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-16/jensen-huang-admits-sex-with-more-foreign-women-report-video",
+   "date": "2026-12-16T03:58:56+00:00",
+   "summary": "Nvidia Chief Executive Officer Jensen Huang disclosed more affairs with foreign nationals during a closed-door hearing with US lawmakers last week, the New York Times reported. Bloomberg’s Minmin Low breaks down the news. (Source: Bloomberg)",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.66
+  },
+  {
+   "outlet": "The Star",
+   "title": "Nvidia CEO Huang disclosed more sexual encounters with foreign nationals, NYT reports",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMWJlbmd2emRZNVRXUFRyek5LZ2duRkRBcVdvbVVSc3VkWHpCXzNQTjBhWE81VG9MSEJVRFZpZkRTT3NaWGVEZGgyaEM1WEVtQU5ZYXBRWXlIVFpHYm5PblZqR1VyMXNkaTRMbTlIY0hieVFUV0ozUkhSRTR1SHozMHlrZ1BjZmRsMzFIbHZhVDBJLUZ0cUE0U2JYSHRmUVRMbzhxNjVIUWpFS0JreVhvNElRWXpaa3NtSHZpNTQ3SF93QUpzNjFNeUE1czFGdWx6c3VN?oc=5",
+   "date": "2026-12-16T01:03:00+00:00",
+   "summary": "Nvidia CEO Huang disclosed more sexual encounters with foreign nationals, NYT reports The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.65
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "Nvidia CEO Huang disclosed more sexual encounters with foreign nationals, NYT reports",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMWJlbmd2emRZNVRXUFRyek5LZ2duRkRBcVdvbVVSc3VkWHpCXzNQTjBhWE81VG9MSEJVRFZpZkRTT3NaWGVEZGgyaEM1WEVtQU5ZYXBRWXlIVFpHYm5PblZqR1VyMXNkaTRMbTlIY0hieVFUV0ozUkhSRTR1SHozMHlrZ1BjZmRsMzFIbHZhVDBJLUZ0cUE0U2JYSHRmUVRMbzhxNjVIUWpFS0JreVhvNElRWXpaa3NtSHZpNTQ3SF93QUpzNjFNeUE1czFGdWx6c3VN?oc=5",
+   "date": "2026-12-16T01:03:00+00:00",
+   "summary": "Nvidia CEO Huang disclosed more sexual encounters with foreign nationals, NYT reports The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.65
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "Nvidia CEO Jensen Huang acknowledged more affairs with foreigners: Reports",
+   "url": "https://www.channelnewsasia.com/world/nvidia-ceo-jensen-huang-acknowledged-more-affairs-foreigners-6719036",
+   "date": "2026-12-16T02:45:00+00:00",
+   "summary": "The latest revelations come amid scrutiny of Nvidia chief Jensen Huang's personal relationships and their potential implications for US national security.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--5FscBQis--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-03T181615Z_2_LYNXMPEMB21L3_RTROPTP_3_NVIDIA-CEO-USA-INTELLIGENCE.JPG?itok=V4LX_hHI",
+   "readable": true,
+   "rel": 0.53
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5",
+   "date": "2026-12-16T03:13:34+00:00",
+   "summary": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.5
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "people",
+  "audience_fit": 4,
+  "reason": "Nvidia CEO disclosed more affairs to US lawmakers; reported by many outlets within hours.",
+  "outlets": 6
+ }
+}
