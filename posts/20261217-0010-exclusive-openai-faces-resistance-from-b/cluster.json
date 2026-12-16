@@ -1,0 +1,63 @@
+{
+ "key": "additional-exclusive-openai-resistance-sources",
+ "score": 27.0,
+ "outlets": 4,
+ "tech": 3,
+ "my": false,
+ "age_h": 1.0,
+ "headline": "EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say",
+ "first_seen": "2026-12-16T15:12:39+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Exclusive-OpenAI faces resistance from banks in bid for additional credit, sources say",
+   "url": "https://www.channelnewsasia.com/business/exclusive-openai-faces-resistance-banks-in-bid-additional-credit-sources-say-6720906",
+   "date": "2026-12-16T15:12:39+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--bm8sjD9Z--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-16T152559Z_1_LYNXNPEMBF1L0_RTROPTP_3_OPENAI-SAFETY.JPG?itok=Ca-7qO9H",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star",
+   "title": "Exclusive-OpenAI faces resistance from banks in bid for additional credit, sources say",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVXN5aGdXdjNCUkphYnNjNDJ1NzJVdHByd2xJNVdBSldBZGFPUTBkdWptaFhaYjlGN0ppSXE3N2V2N0dnMC1pWFR5TlE4ZHlvNTNqU2JsYnpzSHhMcVVsaHVSSXNiMnJUUVRvNkhWdmxUTm5XbTk3YmRPZ0F6NXlCdGVSTjBPdVV1U213ZDVxRno2YThhR05LMl9Ga3B3Q0tuZzBISTlkTUNkbjBpdXVUOUpVaFU3MERUcmZTU3VOY2VhQTB3VVpB?oc=5",
+   "date": "2026-12-16T15:20:00+00:00",
+   "summary": "Exclusive-OpenAI faces resistance from banks in bid for additional credit, sources say The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "Exclusive-OpenAI faces resistance from banks in bid for additional credit, sources say",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVXN5aGdXdjNCUkphYnNjNDJ1NzJVdHByd2xJNVdBSldBZGFPUTBkdWptaFhaYjlGN0ppSXE3N2V2N0dnMC1pWFR5TlE4ZHlvNTNqU2JsYnpzSHhMcVVsaHVSSXNiMnJUUVRvNkhWdmxUTm5XbTk3YmRPZ0F6NXlCdGVSTjBPdVV1U213ZDVxRno2YThhR05LMl9Ga3B3Q0tuZzBISTlkTUNkbjBpdXVUOUpVaFU3MERUcmZTU3VOY2VhQTB3VVpB?oc=5",
+   "date": "2026-12-16T15:20:00+00:00",
+   "summary": "Exclusive-OpenAI faces resistance from banks in bid for additional credit, sources say The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHotY04xVXdXcWwzd3A1bjcxbUNBbGdNNzVFQ05kdmd5dU9YTUlVMGExbmhWYmR6YUZUY2xacDdYVVFiZnJwdFV3clJPT2ZZN2J2TTVWczdhb1BvYUdQend2Tl9vSzdRcmExcXNQbWRyS0hDbXNJaE9zdEJWMkVuS3FGWi1kLThheFVfWnk0TDUxME1wU1F2aFpCWHhpQXBZLXVnUWZDdEg?oc=5",
+   "date": "2026-12-16T15:26:22+00:00",
+   "summary": "EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "funding",
+  "audience_fit": 4,
+  "reason": "Exclusive: banks resist OpenAI's request for more credit, per sources.",
+  "outlets": 4
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single fact is that some banks are resisting OpenAI's bid to expand its credit facility before the IPO.",
+ "slide_plan_reason": "One Reuters exclusive fact stands alone: OpenAI seeks more credit and some banks resist.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "OpenAI 申请扩大\n循环信贷额度\n部分银行有顾虑",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "OpenAI headquarters San Francisco",
+   "bg_query": "OpenAI ChatGPT app interface",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "纽约，12月16日 —— 据 Reuters 引述两名知情人士，OpenAI 在筹备计划中的 IPO 之际寻求额外信贷，却遭到部分银行抵制。",
+  "OpenAI 近几周已接洽银行，希望扩大其价值数十亿美元的 revolving credit facility。部分银行对参与扩大贷款表示担忧，不愿增加对 OpenAI 的风险敞口。",
+  "此前，OpenAI 在3月取得这项信贷额度，到7月已增至约 US$5.2B，由包括 JPMorgan Chase、Citigroup、Goldman Sachs 和 Morgan Stanley 的银团支持。",
+  "OpenAI 拒绝置评。JPMorgan 和 Goldman Sachs 也拒绝置评。",
+  "来源：Reuters / CNA"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#OpenAI"
+ ],
+ "facts": [
+  {
+   "claim": "OpenAI faces resistance from some banks seeking additional credit ahead of planned IPO, per two sources",
+   "verbatim": "OpenAI is facing resistance from some banks as it seeks additional credit ahead of a planned initial public offering, two people familiar with the matter said.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-openai-faces-resistance-banks-in-bid-additional-credit-sources-say-6720906"
+  },
+  {
+   "claim": "OpenAI approached banks about expanding multibillion-dollar revolving credit facility",
+   "verbatim": "OpenAI has approached banks in recent weeks about expanding its multibillion-dollar revolving credit facility",
+   "url": "https://www.channelnewsasia.com/business/exclusive-openai-faces-resistance-banks-in-bid-additional-credit-sources-say-6720906"
+  },
+  {
+   "claim": "Some banks concerned about participating and increasing exposure",
+   "verbatim": "some banks have expressed concerns about participating in any expanded lending effort, wary of increasing their exposure to OpenAI",
+   "url": "https://www.channelnewsasia.com/business/exclusive-openai-faces-resistance-banks-in-bid-additional-credit-sources-say-6720906"
+  },
+  {
+   "claim": "Facility secured in March, grew to about $5.2 billion by July",
+   "verbatim": "existing, unused revolving credit facility that the company secured in March that by July had grown to approximately $5.2 billion.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-openai-faces-resistance-banks-in-bid-additional-credit-sources-say-6720906"
+  },
+  {
+   "claim": "Syndicate banks included JPMorgan Chase, Citigroup, Goldman Sachs, Morgan Stanley",
+   "verbatim": "The facility was backed by a syndicate of banks that included JPMorgan Chase, Citigroup, Goldman Sachs and Morgan Stanley, the company said.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-openai-faces-resistance-banks-in-bid-additional-credit-sources-say-6720906"
+  },
+  {
+   "claim": "OpenAI and JPMorgan, Goldman Sachs declined to comment",
+   "verbatim": "OpenAI declined to comment. JPMorgan and Goldman Sachs declined to comment",
+   "url": "https://www.channelnewsasia.com/business/exclusive-openai-faces-resistance-banks-in-bid-additional-credit-sources-say-6720906"
+  }
+ ]
+}

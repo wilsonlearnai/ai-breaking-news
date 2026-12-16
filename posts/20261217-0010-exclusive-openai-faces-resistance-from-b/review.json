@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The poster is mostly clean. The headline is fully readable, there is no blank area or raw English, and no face appears. The building photo is a plausible place image for the story, with a small watermark-like mark at mid-building that is barely visible. The only issue is a weak hook: the headline has no concrete number or detail.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "Headline names OpenAI but gives no striking fact (no amount of credit, no bank names), so it is vague and less likely to stop a reader.",
+   "fix": "Add the credit figure or a key detail, e.g. the size of the credit line, or which banks are worried."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

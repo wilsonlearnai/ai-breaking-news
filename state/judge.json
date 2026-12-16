@@ -1034,5 +1034,19 @@
   "audience_fit": 3,
   "reason": "Preview of upcoming Senate testimony; questions list, not a concrete new event.",
   "outlets": 1
+ },
+ "billion-chipmaking-expand-operations-samsung": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 5,
+  "reason": "Samsung boosts US chip investment to $133B for three new plants.",
+  "outlets": 2
+ },
+ "anthropic-devices-operate-partner-standard": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "Anthropic and Arm partner on standard letting Claude operate hardware and robotics.",
+  "outlets": 2
  }
 }
