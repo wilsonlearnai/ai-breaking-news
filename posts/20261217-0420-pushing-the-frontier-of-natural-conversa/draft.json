@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One concrete action: Google DeepMind launched its first full-duplex model that sees, listens and talks at once.",
+ "slide_plan_reason": "The poster states only the launch of the first full-duplex Gemini Live model.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Google 发布\nGemini 新模型\n可同时听说看",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Google DeepMind",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Gemini app on smartphone",
+   "bg_query": "Google DeepMind",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月17日 —— Google DeepMind 宣布推出 Gemini Live 1 和 Gemini Live Duplex 1 两款实时音频与视频对话模型。",
+  "据 Google DeepMind,Gemini Live Duplex 1 是公司首个 full-duplex 模型,可同时看、听和说话。",
+  "Gemini Live 1 支持 70+ 种语言和 2000+ 种声音。两款模型现可在 Google AI Studio 试用,Gemini Live 1 也已在 Gemini app 的手机版上线。",
+  "据 Google DeepMind,在 Artificial Analysis Speech-to-Speech Index 上,Gemini Live Duplex 1 首次亮相即排名第 1,Gemini Live 1 排名第 3。",
+  "来源:Google DeepMind"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Gemini"
+ ],
+ "facts": [
+  {
+   "claim": "Gemini Live Duplex 1 is Google's first full-duplex model that sees, listens and talks at once",
+   "verbatim": "Our first full-duplex model that can see, listen, and talk at the same time",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+  },
+  {
+   "claim": "Gemini Live 1 supports 70+ languages and 2000+ voices",
+   "verbatim": "to power voice agents at global scale across 70+ languages and 2000+ voices",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+  },
+  {
+   "claim": "Both models can be tried in Google AI Studio; Gemini Live 1 on mobile in the Gemini app",
+   "verbatim": "You can try both models today in Google AI Studio or use Gemini Live 1 on mobile in the Gemini app.",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+  },
+  {
+   "claim": "Gemini Live Duplex 1 debuts at #1 and Gemini Live 1 at #3 on the index",
+   "verbatim": "Gemini Live Duplex 1 debuts at #1 overall while Gemini Live 1 climbs to #3.",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+  },
+  {
+   "claim": "Index name",
+   "verbatim": "On the Artificial Analysis Speech-to-Speech Index , which measures audio dialogue models across task completion, reasoning, and human preference",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+  }
+ ]
+}

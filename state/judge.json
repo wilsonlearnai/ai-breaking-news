@@ -1153,5 +1153,26 @@
   "audience_fit": 2,
   "reason": "Minor internal duty reshuffle at Nvidia during a VP's leave; limited public impact.",
   "outlets": 4
+ },
+ "conversations-duplex-frontier-natural-pushing": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "Google DeepMind launches new Gemini Live models for natural voice conversations.",
+  "outlets": 1
+ },
+ "betting-boom.-laid-still-were": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Feature story on laid-off tech workers, not a new event.",
+  "outlets": 1
+ },
+ "agency-industry-oversight-proposes-regulatory": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "New US bill proposes FDA-like AI regulatory agency.",
+  "outlets": 1
  }
 }

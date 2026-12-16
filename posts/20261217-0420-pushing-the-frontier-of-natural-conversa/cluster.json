@@ -1,0 +1,33 @@
+{
+ "key": "conversations-duplex-frontier-natural-pushing",
+ "score": 13.7,
+ "outlets": 1,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.3,
+ "headline": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+ "first_seen": "2026-12-16T20:03:38+00:00",
+ "sources": [
+  {
+   "outlet": "Google DeepMind",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "date": "2026-12-16T20:03:38+00:00",
+   "summary": "",
+   "image_url": "",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "Google DeepMind launches new Gemini Live models for natural voice conversations.",
+  "outlets": 1
+ }
+}

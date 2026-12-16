@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-17T03:41:13+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49887252885",
+ "generated_myt": "2026-12-17T04:22:22+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49895604064",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-17T03:41:13+08:00",
-   "secs": 16.8,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-17T04:21:13+08:00",
+   "secs": 23.0,
+   "action": "Picked: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 (1 outlet(s), AI: launch 4/5)",
+   "story_id": "20261217-0420-pushing-the-frontier-of-natural-conversa"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-17T03:36:34+08:00",
-   "secs": 18.8,
-   "action": "Wrote 1 poster + caption (numbers · Jeffries 支持强制 AI 安全测试是这则新闻最具体的单一事实。 · 一张海报只讲 Jeffries 支持对先进 AI model 进行强制独立安全测试。)",
-   "story_id": "20261217-0335-incoming-house-speaker-jeffries-backs-ma"
+   "last_myt": "2026-12-17T04:21:30+08:00",
+   "secs": 11.9,
+   "action": "Wrote 1 poster + caption (numbers · One concrete action: Google DeepMind launched its first full-duplex model that sees, listens and tal · The poster states onl",
+   "story_id": "20261217-0420-pushing-the-frontier-of-natural-conversa"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-17T03:36:34+08:00",
+   "last_myt": "2026-12-17T04:21:30+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261217-0335-incoming-house-speaker-jeffries-backs-ma"
+   "story_id": "20261217-0420-pushing-the-frontier-of-natural-conversa"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-17T03:37:46+08:00",
-   "secs": 38.6,
+   "last_myt": "2026-12-17T04:22:18+08:00",
+   "secs": 28.2,
    "action": "Rendered 1 slides",
-   "story_id": "20261217-0335-incoming-house-speaker-jeffries-backs-ma"
+   "story_id": "20261217-0420-pushing-the-frontier-of-natural-conversa"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-17T03:37:49+08:00",
-   "secs": 3.1,
+   "last_myt": "2026-12-17T04:22:22+08:00",
+   "secs": 4.3,
    "action": "Looks good",
-   "story_id": "20261217-0335-incoming-house-speaker-jeffries-backs-ma"
+   "story_id": "20261217-0420-pushing-the-frontier-of-natural-conversa"
   },
   "publisher": {
    "status": "ok",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T01:42:41+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The main picture is a cut-out of a building with stray, glitchy fragments (antenna and scaffold piece",
-   "secs": 4.8,
-   "story_id": "20261217-0140-us-states-sue-openai-anthropic-and-googl"
-  },
-  {
-   "at": "2026-12-17T01:42:53+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261217-0140-us-states-sue-openai-anthropic-and-googl"
-  },
-  {
-   "at": "2026-12-17T01:43:06+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Fixed after 1 rewrite",
-   "secs": 3.8,
-   "story_id": "20261217-0140-us-states-sue-openai-anthropic-and-googl"
-  },
-  {
-   "at": "2026-12-17T01:43:14+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261217-0140-us-states-sue-openai-anthropic-and-googl"
-  },
-  {
-   "at": "2026-12-17T01:46:09+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Anthropic in talks for $17 billion financing to buy Nvidia chips, Bloomberg News reports (2 outlet(s), AI: funding 4/5)",
-   "secs": 16.1,
-   "story_id": "20261217-0145-anthropic-in-talks-for-17-billion-financ"
-  },
   {
    "at": "2026-12-17T01:46:35+08:00",
    "agent": "writer",
@@ -525,6 +485,46 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 16.8,
    "story_id": null
+  },
+  {
+   "at": "2026-12-17T04:21:13+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 (1 outlet(s), AI: launch 4/5)",
+   "secs": 23.0,
+   "story_id": "20261217-0420-pushing-the-frontier-of-natural-conversa"
+  },
+  {
+   "at": "2026-12-17T04:21:30+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · One concrete action: Google DeepMind launched its first full-duplex model that sees, listens and tal · The poster states onl",
+   "secs": 11.9,
+   "story_id": "20261217-0420-pushing-the-frontier-of-natural-conversa"
+  },
+  {
+   "at": "2026-12-17T04:21:30+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261217-0420-pushing-the-frontier-of-natural-conversa"
+  },
+  {
+   "at": "2026-12-17T04:22:18+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 28.2,
+   "story_id": "20261217-0420-pushing-the-frontier-of-natural-conversa"
+  },
+  {
+   "at": "2026-12-17T04:22:22+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 4.3,
+   "story_id": "20261217-0420-pushing-the-frontier-of-natural-conversa"
   }
  ]
 }
