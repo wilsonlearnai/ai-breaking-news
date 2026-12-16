@@ -1,0 +1,32 @@
+name: ig-testpost
+# Publish ONE already-made post to @news_beyondai by hand (Wilson's go-ahead). Push dryrun-requests/igpost-<n>.json {"post":"<folder name under posts/>"}.
+on:
+  push:
+    branches: [main]
+    paths: ["dryrun-requests/igpost-*.json"]
+permissions:
+  contents: write
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Publish
+        env:
+          IG_TOKEN: ${{ secrets.WILSON_IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.NEWS_IG_USER_ID }}
+          PUBLISH_SHA: ${{ github.sha }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          F=$(git diff --name-only HEAD~1 HEAD -- 'dryrun-requests/igpost-*.json' | tail -1)
+          P=$(python -c "import json,re;p=json.load(open('$F'))['post'];assert re.fullmatch(r'[0-9a-z-]+',p);print(p)")
+          mkdir -p docs/previews/_igcheck
+          python breaking/publish.py "posts/$P" > "docs/previews/_igcheck/post-$P.txt" 2>&1 || true
+          cat "docs/previews/_igcheck/post-$P.txt"
+          git config user.name "breaking-news-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/previews/_igcheck "posts/$P/posted.json" 2>/dev/null || git add docs/previews/_igcheck
+          git commit -qm "igpost: $P" && git pull -q --rebase && git push -q
