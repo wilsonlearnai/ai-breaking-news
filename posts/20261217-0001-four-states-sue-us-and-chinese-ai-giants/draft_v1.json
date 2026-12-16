@@ -1,0 +1,83 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": true,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Four US states suing named AI companies is the single concrete, sourced action.",
+ "slide_plan_reason": "One poster states who sued whom and what they demand.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "美国4州起诉\nOpenAI 等公司\n要求独立监督",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Guardian / BBC / The Verge",
+   "hero": "",
+   "sub": "指控，未证实",
+   "bg_wiki": "",
+   "front_query": "OpenAI headquarters",
+   "bg_query": "Anthropic headquarters",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月16日 —— 美国 Kentucky、New Mexico、New Hampshire 和 Rhode Island 4个州的 attorneys general 起诉多家 AI 公司，要求对高风险 AI 进行独立安全监督。",
+  "诉讼于周三在 Rhode Island 联邦法院提交。被告包括 Anthropic、Alphabet、Meta、OpenAI、SpaceX，以及 Alibaba、DeepSeek、Moonshot AI 和 Z.ai。",
+  "4个州指控这些公司开发“ultrahazardous”的 AI，指控未经证实。各州不寻求金钱赔偿，而是要求法院禁止公司在没有独立安全监督下开发或发布高风险 AI model。",
+  "起诉方还要求公司把至少 10% 的 computing power 用于安全研究。",
+  "「The AI race poses immediate danger to our state and our society, and action cannot wait.」Rhode Island AG Peter Neronha 说。",
+  "Guardian 报道，相关公司暂未公开回应此诉讼。",
+  "来源：The Guardian / BBC / The Verge"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#AI监管"
+ ],
+ "facts": [
+  {
+   "claim": "Four states' attorneys general filed the suit on Wednesday",
+   "verbatim": "The attorneys general of Kentucky, New Mexico, New Hampshire and Rhode Island filed the suit on Wednesday",
+   "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety"
+  },
+  {
+   "claim": "No monetary damages; seek injunction without independent safety oversight",
+   "verbatim": "They are not seeking monetary damages. Instead, they want an injunction preventing the companies from knowingly developing or releasing high-risk AI models without independent safety oversight.",
+   "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety"
+  },
+  {
+   "claim": "Named defendants",
+   "verbatim": "The companies named in the complaint are US firms Anthropic, Google parent Alphabet, Meta, OpenAI and SpaceX, as well as the Chinese AI companies Alibaba, DeepSeek, Moonshot AI and Z.ai.",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Neronha quote",
+   "verbatim": "\"The AI race poses immediate danger to our state and our society, and action cannot wait,\" said Rhode Island AG Peter Neronha.",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "10% computing power for safety research",
+   "verbatim": "They want \"at least 10% of computing power\" from the firms to be used specifically for safety research",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Companies have not commented",
+   "verbatim": "The companies have not yet commented publicly on the suit.",
+   "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety"
+  },
+  {
+   "claim": "Lawsuit calls AI ultrahazardous",
+   "verbatim": "The lawsuit claims the most advanced AI models could be \"ultrahazardous\" in their risk to people",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+  }
+ ]
+}

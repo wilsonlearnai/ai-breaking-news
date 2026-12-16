@@ -971,5 +971,61 @@
   "audience_fit": 4,
   "reason": "UK PM warns AI-enabled cyberattacks could freeze bank accounts within weeks.",
   "outlets": 2
+ },
+ "chinese-demand-giants-oversight-safety": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 5,
+  "reason": "Four US states sue OpenAI, Anthropic, Meta, Google and Chinese AI firms over safety.",
+  "outlets": 8
+ },
+ "billion-expand-memory-micron-partnership": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "Micron and Apple sign $8.5B deal for US-made memory chips.",
+  "outlets": 7
+ },
+ "additional-exclusive-openai-resistance-sources": {
+  "breaking": true,
+  "type": "funding",
+  "audience_fit": 4,
+  "reason": "Exclusive: banks resist OpenAI's request for more credit, per sources.",
+  "outlets": 4
+ },
+ "billion-exclusive-google-schools-settlement": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 5,
+  "reason": "Google to pay $1B in FTC settlement and let schools opt out of AI mode.",
+  "outlets": 4
+ },
+ "anxiety-existential-layoff-moves-worries": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Feature on public AI anxiety, not a concrete new event.",
+  "outlets": 4
+ },
+ "agents-brands-launches-personal-shopping": {
+  "breaking": false,
+  "type": "launch",
+  "audience_fit": 2,
+  "reason": "Adobe enterprise AI agent launch is a niche, minor product update.",
+  "outlets": 2
+ },
+ "billion-build-investment-samsung-three": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "Samsung raises Texas investment to $133B with three more chip fabs.",
+  "outlets": 1
+ },
+ "apple-capping-gives-reasons-users": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "CNBC analysis of Apple tying advanced Siri AI to paid iCloud+ tiers.",
+  "outlets": 1
  }
 }

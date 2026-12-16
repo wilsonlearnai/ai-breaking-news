@@ -1,0 +1,28 @@
+{
+ "meta": {
+  "date": "17 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "美国4州起诉\nOpenAI 等公司\n要求独立监督",
+   "sub": "指控，未证实",
+   "layout": "poster",
+   "source": "The Guardian / The Verge / BBC",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261217-0001-four-states-sue-us-and-chinese-ai-giants/web_39418644.jpg",
+   "credit": "图片：SFGATE",
+   "_src": "https://www.sfgate.com/tech/article/openai-san-francisco-headquarters-22259754.php",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261217-0001-four-states-sue-us-and-chinese-ai-giants/web_1f2b37ea.jpg",
+   "bg_credit": "背景：Bloomberg",
+   "_bg_src": "https://www.bloomberg.com/news/newsletters/2026-11-19/a-look-inside-the-wealth-boom-that-led-to-anthropic-s-ipo",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261217-0001-four-states-sue-us-and-chinese-ai-giants/cut_main.png"
+  }
+ ]
+}

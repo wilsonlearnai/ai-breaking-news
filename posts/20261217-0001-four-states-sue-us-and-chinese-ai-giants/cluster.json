@@ -1,0 +1,103 @@
+{
+ "key": "chinese-demand-giants-oversight-safety",
+ "score": 61.2,
+ "outlets": 8,
+ "tech": 9,
+ "my": false,
+ "age_h": 2.8,
+ "headline": "Four states sue US and Chinese AI giants in demand for safety oversight",
+ "first_seen": "2026-12-16T13:13:06+00:00",
+ "sources": [
+  {
+   "outlet": "The Guardian",
+   "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
+   "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+   "date": "2026-12-16T15:25:57+00:00",
+   "summary": "States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety, comparing AI to nuclear weapons A group of four US states ⁠sued leading American and Chinese AI ⁠companies on Wednesday, alleging that the danger of their technology is similar to that of nuclear weapons, and asked a federal court to “protect the public” from “risks more profound than perhaps any we have yet faced”. “This is not hyperbole. Defendants are playing Russian roulette wit",
+   "image_url": "https://i.guim.co.uk/img/media/b9aa4726255bbce369ecc6d76d08ef4827be059d/21_0_3663_2933/master/3663.jpg?width=140&quality=85&auto=format&fit=max&s=cf330c4251c3bcf38c3eeb132671b440",
+   "readable": true,
+   "rel": 0.89
+  },
+  {
+   "outlet": "The Star",
+   "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaGZza250T01OV3RCQmFyZXlPWEVTbEQxRHp2dHZVY3BjQkxvdXhxaTFSVWRVTFF2QjYwZTE4aWFvMEU2WGFLZy1ySHF2RzVLN01UWWxGeElYc0RjalFYMm9jeDNTcDJDY1F6ZWpLMkRERHdBNGlNVTBqWGplUUpQcFlnRzVJZjBmbHRZSjhtWkJoSmdod2hGNDJkMG1IaG44cXRaZW9vNjhQZGpFTlV4amhxdGZIZEtITEllVkpPMmM2RnM1NGNXSmFfVThrLVU?oc=5",
+   "date": "2026-12-16T13:19:00+00:00",
+   "summary": "Four US states sue American, Chinese AI giants, demand independent safety oversight The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.7
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaGZza250T01OV3RCQmFyZXlPWEVTbEQxRHp2dHZVY3BjQkxvdXhxaTFSVWRVTFF2QjYwZTE4aWFvMEU2WGFLZy1ySHF2RzVLN01UWWxGeElYc0RjalFYMm9jeDNTcDJDY1F6ZWpLMkRERHdBNGlNVTBqWGplUUpQcFlnRzVJZjBmbHRZSjhtWkJoSmdod2hGNDJkMG1IaG44cXRaZW9vNjhQZGpFTlV4amhxdGZIZEtITEllVkpPMmM2RnM1NGNXSmFfVThrLVU?oc=5",
+   "date": "2026-12-16T13:19:00+00:00",
+   "summary": "Four US states sue American, Chinese AI giants, demand independent safety oversight The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.7
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5",
+   "date": "2026-12-16T13:44:49+00:00",
+   "summary": "Four US states sue American, Chinese AI giants, demand independent safety oversight Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.7
+  },
+  {
+   "outlet": "The Verge",
+   "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+   "date": "2026-12-16T13:13:06+00:00",
+   "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.61
+  },
+  {
+   "outlet": "BBC",
+   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T14:46:00+00:00",
+   "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
+   "readable": true,
+   "rel": 0.6
+  },
+  {
+   "outlet": "CNBC",
+   "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+   "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+   "date": "2026-12-16T14:37:13+00:00",
+   "summary": "The AGs are seeking mandatory independent safety oversight and protections for whistleblowers, among other safety measures.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.41
+  },
+  {
+   "outlet": "NYT",
+   "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’",
+   "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
+   "date": "2026-12-16T15:25:46+00:00",
+   "summary": "A group of states led by New Mexico urged a federal court to force OpenAI, Anthropic and others to more safely develop technology they compared to nuclear weapons.",
+   "image_url": "https://static01.nyt.com/images/2026/12/15/multimedia/15biz-AI-SUIT-jqpm/15biz-AI-SUIT-jqpm-mediumSquareAt3X.jpg",
+   "readable": false,
+   "rel": 0.36
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 5,
+  "reason": "Four US states sue OpenAI, Anthropic, Meta, Google and Chinese AI firms over safety.",
+  "outlets": 8
+ }
+}

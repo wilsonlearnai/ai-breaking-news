@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-16T16:31:16+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49753956062",
+ "generated_myt": "2026-12-17T00:03:26+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49840180340",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-16T16:31:16+08:00",
-   "secs": 0.0,
-   "action": "Daily cap reached (10 posters today)",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-17T00:02:13+08:00",
+   "secs": 70.0,
+   "action": "Picked: Four states sue US and Chinese AI giants in demand for safety oversight (8 outlet(s), AI: legal 5/5)",
+   "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-16T16:26:35+08:00",
-   "secs": 13.5,
-   "action": "Wrote 1 poster + caption (numbers · One named actor and one concrete warning: UK PM Burnham says cyber-attacks could leave people unable · The poster states onl",
-   "story_id": "20261216-1625-ai-cyberattacks-could-freeze-bank-accoun"
+   "last_myt": "2026-12-17T00:03:24+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-16T16:26:35+08:00",
+   "last_myt": "2026-12-17T00:03:24+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261216-1625-ai-cyberattacks-could-freeze-bank-accoun"
+   "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-16T16:27:43+08:00",
-   "secs": 52.6,
-   "action": "Rendered 1 slides",
-   "story_id": "20261216-1625-ai-cyberattacks-could-freeze-bank-accoun"
+   "status": "held",
+   "last_myt": "2026-12-17T00:03:26+08:00",
+   "secs": 2.6,
+   "action": "no real photo found for the poster",
+   "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-16T16:27:46+08:00",
-   "secs": 3.4,
-   "action": "Looks good",
-   "story_id": "20261216-1625-ai-cyberattacks-could-freeze-bank-accoun"
+   "status": "error",
+   "last_myt": "2026-12-17T00:03:26+08:00",
+   "secs": 0.0,
+   "action": "Review failed: no slides to review",
+   "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
   },
   "publisher": {
    "status": "ok",
@@ -46,78 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T12:43:06+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Held: slide 1 bad_photo: The picture is a distorted fisheye shot of a road under an overpass, with blurry ghosted figures in the middle. The Nvidi",
-   "secs": 4.7,
-   "story_id": "20261216-1240-nvidia-s-huang-admitted-to-affairs-with"
-  },
-  {
-   "at": "2026-12-16T12:43:12+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261216-1240-nvidia-s-huang-admitted-to-affairs-with"
-  },
-  {
-   "at": "2026-12-16T12:46:08+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "31/32 feeds ok · 8 candidate(s), AI judge: none breaking",
-   "secs": 22.0,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-16T12:56:04+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 8 candidate(s), AI judge: none breaking",
-   "secs": 15.5,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-16T13:02:07+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "31/32 feeds ok · 8 candidate(s), AI judge: none breaking",
-   "secs": 62.5,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-16T13:06:04+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: South Korea turns to AI, robots to guard border with North Korea as troop numbers shrink (2 outlet(s), AI: policy 3/5)",
-   "secs": 22.3,
-   "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
-  },
-  {
-   "at": "2026-12-16T13:06:17+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The 22,000 to about 6,000 frontline troop cut by 2040 is the single striking number. · One poster states the military's goal",
-   "secs": 7.7,
-   "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
-  },
-  {
-   "at": "2026-12-16T13:06:17+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Right now, troops walk these operation routes on f' (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
-  },
-  {
-   "at": "2026-12-16T13:06:47+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 20.6,
-   "story_id": "20261216-1305-south-korea-turns-to-ai-robots-to-guard"
-  },
   {
    "at": "2026-12-16T13:06:51+08:00",
    "agent": "reviewer",
@@ -525,6 +453,78 @@
    "action": "Daily cap reached (10 posters today)",
    "secs": 0.0,
    "story_id": null
+  },
+  {
+   "at": "2026-12-17T00:02:13+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Four states sue US and Chinese AI giants in demand for safety oversight (8 outlet(s), AI: legal 5/5)",
+   "secs": 70.0,
+   "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
+  },
+  {
+   "at": "2026-12-17T00:02:37+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · Four US states suing named AI companies is the single concrete, sourced action. · One poster states who sued whom and what t",
+   "secs": 19.3,
+   "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
+  },
+  {
+   "at": "2026-12-17T00:02:37+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'The AI race poses immediate danger to our state an' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
+  },
+  {
+   "at": "2026-12-17T00:03:05+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 15.3,
+   "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
+  },
+  {
+   "at": "2026-12-17T00:03:10+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'The AI race poses immediate danger to our stat",
+   "secs": 5.6,
+   "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
+  },
+  {
+   "at": "2026-12-17T00:03:24+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
+  },
+  {
+   "at": "2026-12-17T00:03:24+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
+  },
+  {
+   "at": "2026-12-17T00:03:26+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 2.6,
+   "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
+  },
+  {
+   "at": "2026-12-17T00:03:26+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.0,
+   "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
   }
  ]
 }

@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and has a clear hook, with no raw English and no cut-off text. The one real problem is the photo: it looks like a ghosted double exposure of two buildings and should be replaced with a single clean image.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: caption has an untranslated English phrase: 'The AI race poses immediate danger to our state an' (translate it into Chinese)",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The photo looks like a ghosted double image. A lighter, semi-transparent building is blended over a darker one, so the glass facade looks smeared. It is dark and murky, and it is not clearly recognisable as OpenAI's HQ.",
+   "fix": "Use one clean, sharp photo of the OpenAI HQ or a relevant building. Do not blend the front and background images."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
