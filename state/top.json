@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-16T07:50+08:00",
+ "generated_myt": "2026-12-16T08:05+08:00",
  "top": [
   {
    "key": "approval-assisted-driving-gets-tesla",
@@ -9,9 +9,16 @@
    "outlets": 8
   },
   {
-   "key": "another-anthropic-australian-centre-signs",
+   "key": "another-anthropic-australian-centre-lease",
    "headline": "Anthropic signs 15-year lease for another Australian data centre",
    "score": 35,
+   "bar": 12,
+   "outlets": 5
+  },
+  {
+   "key": "chatgpt-computer-explainer-openai-skydive",
+   "headline": "Explainer: What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
+   "score": 32,
    "bar": 12,
    "outlets": 5
   },
@@ -25,16 +32,9 @@
   {
    "key": "allstate-cyberattacks-financial-investigates-material",
    "headline": "Allstate investigates AI-driven cyberattacks, sees no material financial impact",
-   "score": 29.7,
+   "score": 29.5,
    "bar": 12,
    "outlets": 4
-  },
-  {
-   "key": "content-expanded-google-signs-times",
-   "headline": "New York Times signs expanded AI content deal with Google",
-   "score": 26,
-   "bar": 12,
-   "outlets": 5
   }
  ]
 }
