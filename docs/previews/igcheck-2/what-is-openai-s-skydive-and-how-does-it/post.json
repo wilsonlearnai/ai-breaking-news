@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "16 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "ChatGPT 新增\nSkydive 模式\n语音控制 Mac",
+   "layout": "poster",
+   "source": "The Verge",
+   "cutout_kind": "object",
+   "photo": "/tmp/dry/what-is-openai-s-skydive-and-how-does-it/web_df02bc6b.jpg",
+   "credit": "图片：WIRED",
+   "_src": "https://www.wired.com/review/apple-macbook-pro-oled-2026/",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/what-is-openai-s-skydive-and-how-does-it/web_1e9b8896.jpg",
+   "bg_credit": "背景：SFGATE",
+   "_bg_src": "https://www.sfgate.com/tech/article/openai-san-francisco-headquarters-22259754.php",
+   "cutout": "/tmp/dry/what-is-openai-s-skydive-and-how-does-it/cut_main.png"
+  }
+ ]
+}
