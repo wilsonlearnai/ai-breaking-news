@@ -1,0 +1,43 @@
+{
+ "key": "anthropic-billion-bloomberg-financing-nvidia",
+ "score": 22.1,
+ "outlets": 2,
+ "tech": 5,
+ "my": false,
+ "age_h": 0.9,
+ "headline": "Anthropic in talks for $17 billion financing to buy Nvidia chips, Bloomberg News reports",
+ "first_seen": "2026-12-16T16:50:02+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, Bloomberg News reports",
+   "url": "https://www.channelnewsasia.com/business/anthropic-in-talks-17-billion-financing-buy-nvidia-chips-bloomberg-news-reports-6721006",
+   "date": "2026-12-16T16:50:02+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--3aMCxbkl--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-16T165002Z_2_LYNXNPEMBF1RC_RTROPTP_3_ANTHROPIC-STOCKS.JPG?itok=EdI41uLr",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, Bloomberg News reports",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5",
+   "date": "2026-12-16T17:02:51+00:00",
+   "summary": "Anthropic in talks for $17 billion financing to buy Nvidia chips, Bloomberg News reports Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "funding",
+  "audience_fit": 4,
+  "reason": "Anthropic reportedly in talks for $17B financing to buy Nvidia chips.",
+  "outlets": 2
+ }
+}

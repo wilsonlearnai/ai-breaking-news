@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-17T01:43:14+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49862051248",
+ "generated_myt": "2026-12-17T01:47:46+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49863103786",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-17T01:41:35+08:00",
-   "secs": 36.1,
-   "action": "Picked: US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI (2 outlet(s), AI: legal 5/5)",
-   "story_id": "20261217-0140-us-states-sue-openai-anthropic-and-googl"
+   "last_myt": "2026-12-17T01:46:09+08:00",
+   "secs": 16.1,
+   "action": "Picked: Anthropic in talks for $17 billion financing to buy Nvidia chips, Bloomberg News reports (2 outlet(s), AI: funding 4/5)",
+   "story_id": "20261217-0145-anthropic-in-talks-for-17-billion-financ"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-17T01:42:53+08:00",
+   "last_myt": "2026-12-17T01:47:28+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261217-0140-us-states-sue-openai-anthropic-and-googl"
+   "story_id": "20261217-0145-anthropic-in-talks-for-17-billion-financ"
   },
   "checker": {
-   "status": "held",
-   "last_myt": "2026-12-17T01:41:58+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-17T01:46:35+08:00",
    "secs": 0.0,
-   "action": "Held: HOLD: - allegation story with fewer than 2 readable outlets",
-   "story_id": "20261217-0140-us-states-sue-openai-anthropic-and-googl"
+   "action": "All facts found in sources",
+   "story_id": "20261217-0145-anthropic-in-talks-for-17-billion-financ"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-17T01:42:36+08:00",
-   "secs": 24.3,
+   "last_myt": "2026-12-17T01:47:15+08:00",
+   "secs": 29.5,
    "action": "Rendered 1 slides",
-   "story_id": "20261217-0140-us-states-sue-openai-anthropic-and-googl"
+   "story_id": "20261217-0145-anthropic-in-talks-for-17-billion-financ"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-17T01:43:06+08:00",
-   "secs": 3.8,
+   "last_myt": "2026-12-17T01:47:46+08:00",
+   "secs": 4.2,
    "action": "Fixed after 1 rewrite",
-   "story_id": "20261217-0140-us-states-sue-openai-anthropic-and-googl"
+   "story_id": "20261217-0145-anthropic-in-talks-for-17-billion-financ"
   },
   "publisher": {
    "status": "held",
@@ -46,62 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T16:26:35+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261216-1625-ai-cyberattacks-could-freeze-bank-accoun"
-  },
-  {
-   "at": "2026-12-16T16:27:43+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 52.6,
-   "story_id": "20261216-1625-ai-cyberattacks-could-freeze-bank-accoun"
-  },
-  {
-   "at": "2026-12-16T16:27:46+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 3.4,
-   "story_id": "20261216-1625-ai-cyberattacks-could-freeze-bank-accoun"
-  },
-  {
-   "at": "2026-12-16T16:27:55+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; IG auto-post off",
-   "secs": null,
-   "story_id": "20261216-1625-ai-cyberattacks-could-freeze-bank-accoun"
-  },
-  {
-   "at": "2026-12-16T16:31:16+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Daily cap reached (10 posters today)",
-   "secs": 0.0,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-17T00:02:13+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Four states sue US and Chinese AI giants in demand for safety oversight (8 outlet(s), AI: legal 5/5)",
-   "secs": 70.0,
-   "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
-  },
-  {
-   "at": "2026-12-17T00:02:37+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · Four US states suing named AI companies is the single concrete, sourced action. · One poster states who sued whom and what t",
-   "secs": 19.3,
-   "story_id": "20261217-0001-four-states-sue-us-and-chinese-ai-giants"
-  },
   {
    "at": "2026-12-17T00:02:37+08:00",
    "agent": "checker",
@@ -525,6 +469,62 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261217-0140-us-states-sue-openai-anthropic-and-googl"
+  },
+  {
+   "at": "2026-12-17T01:46:09+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Anthropic in talks for $17 billion financing to buy Nvidia chips, Bloomberg News reports (2 outlet(s), AI: funding 4/5)",
+   "secs": 16.1,
+   "story_id": "20261217-0145-anthropic-in-talks-for-17-billion-financ"
+  },
+  {
+   "at": "2026-12-17T01:46:35+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single striking fact is the about US$17B financing Anthropic is reportedly negotiating to buy Nv · One poster states who",
+   "secs": 20.4,
+   "story_id": "20261217-0145-anthropic-in-talks-for-17-billion-financ"
+  },
+  {
+   "at": "2026-12-17T01:46:35+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261217-0145-anthropic-in-talks-for-17-billion-financ"
+  },
+  {
+   "at": "2026-12-17T01:47:15+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 29.5,
+   "story_id": "20261217-0145-anthropic-in-talks-for-17-billion-financ"
+  },
+  {
+   "at": "2026-12-17T01:47:19+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The background is a blurred phone screenshot showing unrelated text and a chart ('Q1 Finance Meeting",
+   "secs": 4.0,
+   "story_id": "20261217-0145-anthropic-in-talks-for-17-billion-financ"
+  },
+  {
+   "at": "2026-12-17T01:47:28+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261217-0145-anthropic-in-talks-for-17-billion-financ"
+  },
+  {
+   "at": "2026-12-17T01:47:46+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Fixed after 1 rewrite",
+   "secs": 4.2,
+   "story_id": "20261217-0145-anthropic-in-talks-for-17-billion-financ"
   }
  ]
 }

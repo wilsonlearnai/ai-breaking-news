@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single striking fact is the about US$17B financing Anthropic is reportedly negotiating to buy Nvidia chips.",
+ "slide_plan_reason": "One poster states who, the US$17B figure and the purpose, attributed to Bloomberg.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "据报 Anthropic\n洽谈US$17B\n买Nvidia chip",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Nvidia GPU chip",
+   "bg_query": "Anthropic Claude app",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月16日 —— 据 Bloomberg News 报道，Anthropic 正与贷款方洽谈筹集约 US$17B，用于购买 Nvidia 的 chip。",
+  "报道引述知情人士称，Goldman Sachs、Apollo Global Management 和 Blackstone 正洽谈安排这笔交易。",
+  "报道说，这将是 Nvidia 今年早前宣布的 US$500B 合作计划下的首宗此类交易。Bloomberg 补充，融资仍处于早期阶段，规模和结构等细节可能改变。",
+  "Anthropic 拒绝置评，Nvidia、Goldman Sachs、Apollo 和 Blackstone 未立即回应 Reuters 的置评请求。",
+  "此前，Nvidia 在8月与六家金融公司宣布这项计划，目标为建立在其硬件上的 AI infrastructure 筹集逾 US$500B 的外部资金。",
+  "来源：CNA / Reuters / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Anthropic"
+ ],
+ "facts": [
+  {
+   "claim": "Anthropic in talks to raise about $17B to buy Nvidia chips, per Bloomberg",
+   "verbatim": "Anthropic is in talks with lenders to raise about $17 billion to buy chips from Nvidia, Bloomberg News reported on Wednesday, citing people familiar with the matter.",
+   "url": "https://www.channelnewsasia.com/business/anthropic-in-talks-17-billion-financing-buy-nvidia-chips-bloomberg-news-reports-6721006"
+  },
+  {
+   "claim": "Goldman Sachs, Apollo, Blackstone arranging",
+   "verbatim": "Goldman Sachs, Apollo Global Management and Blackstone were in talks to arrange the deal, according to the report.",
+   "url": "https://www.channelnewsasia.com/business/anthropic-in-talks-17-billion-financing-buy-nvidia-chips-bloomberg-news-reports-6721006"
+  },
+  {
+   "claim": "First deal from $500B partnership",
+   "verbatim": "It would be the first such deal out of a $500 billion partnership that Nvidia announced earlier this year, the report added.",
+   "url": "https://www.channelnewsasia.com/business/anthropic-in-talks-17-billion-financing-buy-nvidia-chips-bloomberg-news-reports-6721006"
+  },
+  {
+   "claim": "Early stage, details may change",
+   "verbatim": "The financing is at an early stage and details including its size and structure may change, Bloomberg added.",
+   "url": "https://www.channelnewsasia.com/business/anthropic-in-talks-17-billion-financing-buy-nvidia-chips-bloomberg-news-reports-6721006"
+  },
+  {
+   "claim": "Declined to comment / no response",
+   "verbatim": "Anthropic declined to comment, while Nvidia, Goldman Sachs, Apollo and Blackstone did not immediately respond to Reuters requests for comment.",
+   "url": "https://www.channelnewsasia.com/business/anthropic-in-talks-17-billion-financing-buy-nvidia-chips-bloomberg-news-reports-6721006"
+  },
+  {
+   "claim": "Nvidia announced initiative in August",
+   "verbatim": "Nvidia announced the initiative in August with six financial firms, including Goldman Sachs, Apollo and Blackstone, aiming to raise more than $500 billion in outside capital for AI infrastructure built on its hardware.",
+   "url": "https://www.channelnewsasia.com/business/anthropic-in-talks-17-billion-financing-buy-nvidia-chips-bloomberg-news-reports-6721006"
+  }
+ ]
+}

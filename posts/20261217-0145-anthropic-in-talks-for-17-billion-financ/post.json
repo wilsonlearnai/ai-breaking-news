@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "17 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "据报 Anthropic\n洽谈US$170亿\n买Nvidia chip",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "object",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261217-0145-anthropic-in-talks-for-17-billion-financ/web_7a155255.jpg",
+   "credit": "图片：rawpixel",
+   "_src": "https://www.rawpixel.com/image/11176651/computer-chip-technology-image",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261217-0145-anthropic-in-talks-for-17-billion-financ/web_b8933149.jpg",
+   "bg_credit": "背景：Wikimedia Commons",
+   "_bg_src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261217-0145-anthropic-in-talks-for-17-billion-financ/cut_main.png"
+  }
+ ]
+}
