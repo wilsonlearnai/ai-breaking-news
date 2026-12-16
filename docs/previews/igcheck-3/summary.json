@@ -1,0 +1,64 @@
+[
+ {
+  "headline": "What is OpenAI’s Skydive, and how does it let ChatGPT run your computer?",
+  "outlets": [
+   "Straits Times Tech",
+   "Reuters",
+   "The Star",
+   "The Star Tech",
+   "BusinessToday",
+   "VentureBeat",
+   "The Verge",
+   "CNBC"
+  ],
+  "dir": "what-is-openai-s-skydive-and-how-does-it",
+  "gate": {
+   "score": 51,
+   "bar": 8,
+   "outlets": 8,
+   "tech": 7,
+   "age_h": 42.1,
+   "readable": [
+    "VentureBeat",
+    "The Verge",
+    "CNBC"
+   ],
+   "unreadable": [
+    "Straits Times Tech",
+    "Reuters",
+    "The Star",
+    "The Star Tech",
+    "BusinessToday"
+   ],
+   "seen_similar": [
+    "chatgpt-claims-computer-openai-skydive"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "OpenAI's launch of Skydive, a voice-driven computer-control mode in the ChatGPT Mac app, is the one standalone fact.",
+  "slide_plan_reason": "One poster states that OpenAI unveiled Skydive, which controls a Mac by voice.",
+  "stage_secs": {
+   "write": 20.0,
+   "verify": 0.0,
+   "assemble": 53.0,
+   "review": 10.5
+  },
+  "detect_secs": 15.5,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]

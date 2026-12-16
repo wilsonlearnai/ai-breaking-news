@@ -1,0 +1,66 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "OpenAI's launch of Skydive, a voice-driven computer-control mode in the ChatGPT Mac app, is the one standalone fact.",
+ "slide_plan_reason": "One poster states that OpenAI unveiled Skydive, which controls a Mac by voice.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "OpenAI 推出\nSkydive 代理\n语音操控 Mac",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "VentureBeat / The Verge",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "MacBook Pro laptop",
+   "bg_query": "OpenAI headquarters San Francisco",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月16日 —— OpenAI 推出 Skydive，一个内置于 ChatGPT macOS 桌面应用的电脑操控界面，可通过语音控制整台电脑。",
+  "据 VentureBeat，Skydive 通过持续的实时视频画面查看用户的屏幕，并实时操作用户的鼠标和键盘。",
+  "据 The Verge，Skydive 目前只支持 macOS，需要 Pro 账户（US$100/月）或更高等级才能使用。",
+  "The Verge 报道，OpenAI 表示不会保存屏幕上的图像或视频。",
+  "来源：VentureBeat / The Verge"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#OpenAI"
+ ],
+ "facts": [
+  {
+   "claim": "OpenAI unveiled Skydive, which controls a computer by voice",
+   "verbatim": "OpenAI unveils Skydive, a persistent audio-visual agent that controls your entire computer by voice in near realtime",
+   "url": "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime"
+  },
+  {
+   "claim": "Skydive is built into the ChatGPT macOS desktop app, watches the screen and operates mouse and keyboard",
+   "verbatim": "a new computer-use interface built directly into the ChatGPT desktop app for macOS that watches a user's screen via a continuous live video feed and operates their mouse and keyboard in real time",
+   "url": "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime"
+  },
+  {
+   "claim": "Skydive is macOS-only and needs a Pro account at US$100/month or higher",
+   "verbatim": "it's available only for MacOS right now. You need a Pro account ($100/mo) or higher to access it",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"
+  },
+  {
+   "claim": "OpenAI says it does not save images or video of the screen",
+   "verbatim": "OpenAI says it doesn’t save images or video of what’s on your screen",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"
+  }
+ ]
+}

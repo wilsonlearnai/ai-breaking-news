@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "16 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "OpenAI 推出\nSkydive 代理\n语音操控 Mac",
+   "layout": "poster",
+   "source": "The Verge",
+   "cutout_kind": "object",
+   "photo": "/tmp/dry/what-is-openai-s-skydive-and-how-does-it/web_df02bc6b.jpg",
+   "credit": "图片：WIRED",
+   "_src": "https://www.wired.com/review/apple-macbook-pro-oled-2026/",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/what-is-openai-s-skydive-and-how-does-it/web_47fa0eac.jpg",
+   "bg_credit": "背景：San Francisco Chronicle",
+   "_bg_src": "https://www.sfchronicle.com/realestate/article/openai-s-f-uber-lease-18451102.php",
+   "cutout": "/tmp/dry/what-is-openai-s-skydive-and-how-does-it/cut_main.png"
+  }
+ ]
+}
