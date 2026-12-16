@@ -1,0 +1,24 @@
+{
+ "meta": {
+  "date": "17 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Meta 被指拟买\n2000万本书\n拆书脊扫描",
+   "sub": "指控，未证实",
+   "layout": "poster",
+   "source": "The Guardian",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261217-0510-meta-planned-to-scan-and-destroy-books-t/web_ab9ef1e2.jpg",
+   "credit": "图片：Palo Alto Online",
+   "_src": "https://www.paloaltoonline.com/news/2022/02/03/how-to-access-meta-park-menlo-parks-newest-public-open-space/",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

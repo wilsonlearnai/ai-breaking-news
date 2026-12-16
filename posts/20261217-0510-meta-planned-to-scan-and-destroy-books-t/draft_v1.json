@@ -1,0 +1,93 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": true,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single striking fact is the alleged plan to buy and scan up to 2000万 books.",
+ "slide_plan_reason": "One poster: unsealed lawsuit documents allege Meta planned to buy up to 20m books for destructive scanning.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Meta 被指拟买\n2000万本书\n拆书脊扫描",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Guardian",
+   "hero": "",
+   "sub": "指控，未证实",
+   "bg_wiki": "",
+   "front_query": "Meta headquarters Menlo Park",
+   "bg_query": "Meta Llama AI model",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月17日 —— 据一宗作者与出版商起诉 Meta 的诉讼中解封的文件，Meta 被指计划购买并数字化多达 2000万本书，用于训练 AI 系统。",
+  "文件显示，该计划代号 Project Vellum，书本会被切掉书脊以便扫描，实体书将被销毁。以上均为指控，未证实。",
+  "据 404 Media 发布的 Kadrey v Meta 案两份内部文件，到 2025年10月，Meta 被指已购买或订购 239万本书，并扫描了其中 123万本。",
+  "出版商指控，Meta 选择这条路线是因为购买实体书比支付授权费便宜。他们也指控，仍被封存的证据将显示 Mark Zuckerberg 有参与。",
+  "Meta 发言人对 The Guardian 表示：「Courts have found this practice to be fair use, as we've seen with Anthropic.」",
+  "此前，今年5月，Hachette、Macmillan、Cengage、McGraw Hill 和 Elsevier 等提起集体诉讼，指控 Meta 和 Zuckerberg 故意侵犯版权。",
+  "来源：The Guardian"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Meta"
+ ],
+ "facts": [
+  {
+   "claim": "Meta allegedly planned to buy and digitise up to 20m books",
+   "verbatim": "the company allegedly set out to buy and digitise as many as 20m books",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show"
+  },
+  {
+   "claim": "Project Vellum, documents unsealed in lawsuit",
+   "verbatim": "according to documents unsealed in a lawsuit brought against the company by authors and publishers",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show"
+  },
+  {
+   "claim": "Books destroyed by destructive scanning",
+   "verbatim": "The physical copies were set to be destroyed in a process known as “destructive scanning”",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show"
+  },
+  {
+   "claim": "2.39m bought or ordered, 1.23m scanned by October 2025",
+   "verbatim": "By October 2025, it is claimed Meta had bought or ordered 2.39m books and scanned 1.23m of them",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show"
+  },
+  {
+   "claim": "Publishers claim cheaper than licences and Zuckerberg involvement",
+   "verbatim": "The publishers suing Meta claim it went down this route because buying physical books was cheaper than paying for licences.",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show"
+  },
+  {
+   "claim": "Zuckerberg involvement alleged",
+   "verbatim": "They also allege that evidence still under seal will show Mark Zuckerberg was involved.",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show"
+  },
+  {
+   "claim": "Meta spokesperson quote",
+   "verbatim": "“Courts have found this practice to be fair use, as we’ve seen with Anthropic.",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show"
+  },
+  {
+   "claim": "May class action by publishers",
+   "verbatim": "In May, Hachette, Macmillan, Cengage, McGraw Hill and Elsevier, along with Scribe Inc and the novelist Scott Turow, filed a class action accusing Meta and Zuckerberg of wilful copyright infringement",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show"
+  },
+  {
+   "claim": "Project codename",
+   "verbatim": "Under the project, codenamed Project Vellum",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show"
+  }
+ ]
+}

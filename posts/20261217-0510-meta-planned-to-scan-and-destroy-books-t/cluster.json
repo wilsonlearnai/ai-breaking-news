@@ -1,0 +1,33 @@
+{
+ "key": "books-destroy-documents-planned-systems",
+ "score": 11.5,
+ "outlets": 1,
+ "tech": 6,
+ "my": false,
+ "age_h": 2.5,
+ "headline": "Meta planned to scan and destroy books to train AI systems, documents show",
+ "first_seen": "2026-12-16T18:39:55+00:00",
+ "sources": [
+  {
+   "outlet": "The Guardian",
+   "title": "Meta planned to scan and destroy books to train AI systems, documents show",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
+   "date": "2026-12-16T18:39:55+00:00",
+   "summary": "Tech company’s ‘destructive scanning’ project allegedly aimed to digitise as many as 20m books Meta drew up plans to strip millions of printed books of their spines and scan them to train its artificial intelligence systems, according to documents unsealed in a lawsuit brought against the company by authors and publishers. Under the project, codenamed Project Vellum, the company allegedly set out to buy and digitise as many as 20m books. The physical copies were set to be destroyed in a process ",
+   "image_url": "https://i.guim.co.uk/img/media/f08bc69f7c287bc38d47c342528b604b2f0d869b/178_0_1875_1500/master/1875.jpg?width=140&quality=85&auto=format&fit=max&s=b23d872e4fb4f0f35f1506e88007e2cb",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 4,
+  "reason": "Documents reveal Meta planned destructive scanning of up to 20m books for AI training.",
+  "outlets": 1
+ }
+}

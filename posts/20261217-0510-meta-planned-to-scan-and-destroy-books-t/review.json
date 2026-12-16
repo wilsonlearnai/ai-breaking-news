@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The poster looks fine. The headline is fully readable and nothing overlaps. The Meta Park sign photo fits the Meta story, with no face, watermark or cropped logo. The sub-line is short Chinese, so there is no raw English. I ignored the automatic caption flag because it concerns the caption, not the poster image.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: caption has an untranslated English phrase: 'Courts have found this practice to be fair use, as' (translate it into Chinese)",
+   "fix": "change the slide so this rule passes, using only the sources"
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

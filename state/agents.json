@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-17T05:07:37+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49904630960",
+ "generated_myt": "2026-12-17T05:12:28+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49905659385",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-17T05:06:08+08:00",
-   "secs": 26.9,
-   "action": "Picked: You can talk to Muse on Meta’s AI smart glasses now (3 outlet(s), AI: launch 3/5)",
-   "story_id": "20261217-0505-you-can-talk-to-muse-on-meta-s-ai-smart"
+   "last_myt": "2026-12-17T05:11:07+08:00",
+   "secs": 16.6,
+   "action": "Picked: Meta planned to scan and destroy books to train AI systems, documents show (1 outlet(s), AI: legal 4/5)",
+   "story_id": "20261217-0510-meta-planned-to-scan-and-destroy-books-t"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-17T05:07:31+08:00",
+   "last_myt": "2026-12-17T05:12:23+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261217-0505-you-can-talk-to-muse-on-meta-s-ai-smart"
+   "story_id": "20261217-0510-meta-planned-to-scan-and-destroy-books-t"
   },
   "checker": {
-   "status": "ok",
-   "last_myt": "2026-12-17T05:07:31+08:00",
+   "status": "held",
+   "last_myt": "2026-12-17T05:12:23+08:00",
    "secs": 0.0,
-   "action": "All facts found in sources",
-   "story_id": "20261217-0505-you-can-talk-to-muse-on-meta-s-ai-smart"
+   "action": "Held: HOLD: - allegation story with fewer than 2 readable outlets",
+   "story_id": "20261217-0510-meta-planned-to-scan-and-destroy-books-t"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-17T05:07:32+08:00",
-   "secs": 1.6,
+   "last_myt": "2026-12-17T05:12:28+08:00",
+   "secs": 4.1,
    "action": "no real photo found for the poster",
-   "story_id": "20261217-0505-you-can-talk-to-muse-on-meta-s-ai-smart"
+   "story_id": "20261217-0510-meta-planned-to-scan-and-destroy-books-t"
   },
   "reviewer": {
    "status": "error",
-   "last_myt": "2026-12-17T05:07:33+08:00",
-   "secs": 0.0,
+   "last_myt": "2026-12-17T05:12:28+08:00",
+   "secs": 0.1,
    "action": "Review failed: no slides to review",
-   "story_id": "20261217-0505-you-can-talk-to-muse-on-meta-s-ai-smart"
+   "story_id": "20261217-0510-meta-planned-to-scan-and-destroy-books-t"
   },
   "publisher": {
    "status": "held",
@@ -46,78 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T02:32:59+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 3.3,
-   "story_id": "20261217-0231-states-sue-a-i-companies-over-ultrahazar"
-  },
-  {
-   "at": "2026-12-17T02:33:08+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261217-0231-states-sue-a-i-companies-over-ultrahazar"
-  },
-  {
-   "at": "2026-12-17T02:36:18+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Anthropic, Arm Partner on Standard for AI to Operate Devices (2 outlet(s), AI: deal 4/5)",
-   "secs": 26.2,
-   "story_id": "20261217-0235-anthropic-arm-partner-on-standard-for-ai"
-  },
-  {
-   "at": "2026-12-17T02:36:35+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single concrete fact is Anthropic and Arm advancing the MHS standard so AI agents can operate ph · One poster states the",
-   "secs": 12.4,
-   "story_id": "20261217-0235-anthropic-arm-partner-on-standard-for-ai"
-  },
-  {
-   "at": "2026-12-17T02:36:35+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261217-0235-anthropic-arm-partner-on-standard-for-ai"
-  },
-  {
-   "at": "2026-12-17T02:37:04+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 20.1,
-   "story_id": "20261217-0235-anthropic-arm-partner-on-standard-for-ai"
-  },
-  {
-   "at": "2026-12-17T02:37:07+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 3.3,
-   "story_id": "20261217-0235-anthropic-arm-partner-on-standard-for-ai"
-  },
-  {
-   "at": "2026-12-17T02:37:29+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhBQ2iBD88N/",
-   "secs": null,
-   "story_id": "20261217-0235-anthropic-arm-partner-on-standard-for-ai"
-  },
-  {
-   "at": "2026-12-17T02:41:32+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 41.5,
-   "story_id": null
-  },
   {
    "at": "2026-12-17T03:21:27+08:00",
    "agent": "scout",
@@ -525,6 +453,78 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261217-0505-you-can-talk-to-muse-on-meta-s-ai-smart"
+  },
+  {
+   "at": "2026-12-17T05:11:07+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Meta planned to scan and destroy books to train AI systems, documents show (1 outlet(s), AI: legal 4/5)",
+   "secs": 16.6,
+   "story_id": "20261217-0510-meta-planned-to-scan-and-destroy-books-t"
+  },
+  {
+   "at": "2026-12-17T05:11:37+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single striking fact is the alleged plan to buy and scan up to 2000万 books. · One poster: unsealed lawsuit documents all",
+   "secs": 25.1,
+   "story_id": "20261217-0510-meta-planned-to-scan-and-destroy-books-t"
+  },
+  {
+   "at": "2026-12-17T05:11:37+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Courts have found this practice to be fair use, as' (translate it into Chinese) - alleg",
+   "secs": 0.0,
+   "story_id": "20261217-0510-meta-planned-to-scan-and-destroy-books-t"
+  },
+  {
+   "at": "2026-12-17T05:12:10+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 22.0,
+   "story_id": "20261217-0510-meta-planned-to-scan-and-destroy-books-t"
+  },
+  {
+   "at": "2026-12-17T05:12:14+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'Courts have found this practice to be fair use",
+   "secs": 3.2,
+   "story_id": "20261217-0510-meta-planned-to-scan-and-destroy-books-t"
+  },
+  {
+   "at": "2026-12-17T05:12:23+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261217-0510-meta-planned-to-scan-and-destroy-books-t"
+  },
+  {
+   "at": "2026-12-17T05:12:23+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - allegation story with fewer than 2 readable outlets",
+   "secs": 0.0,
+   "story_id": "20261217-0510-meta-planned-to-scan-and-destroy-books-t"
+  },
+  {
+   "at": "2026-12-17T05:12:28+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 4.1,
+   "story_id": "20261217-0510-meta-planned-to-scan-and-destroy-books-t"
+  },
+  {
+   "at": "2026-12-17T05:12:28+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.1,
+   "story_id": "20261217-0510-meta-planned-to-scan-and-destroy-books-t"
   }
  ]
 }
