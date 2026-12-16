@@ -1,0 +1,43 @@
+{
+ "key": "cyberattacks-department-justice-powered-targeted",
+ "score": 17.3,
+ "outlets": 2,
+ "tech": 6,
+ "my": false,
+ "age_h": 0.7,
+ "headline": "US Justice Department targeted in AI-powered cyberattacks, Forbes reports",
+ "first_seen": "2026-12-16T18:47:05+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "US Justice Department targeted in AI-powered cyberattacks, Forbes reports",
+   "url": "https://www.channelnewsasia.com/business/us-justice-department-targeted-in-ai-powered-cyberattacks-forbes-reports-6721296",
+   "date": "2026-12-16T18:47:05+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--xKVmn3Cg--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-16T184705Z_1_LYNXNPEMBF1YK_RTROPTP_3_USA-TRUMP.JPG?itok=3I2CuzN9",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "US Justice Department targeted in AI-powered cyberattacks, Forbes reports",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdTViOXJyaUdoaDhEN0tyYms1SXBKLVJVZldlWTBkM05TdkhrWURnVFJ3Z0YtWXRyWERQVmxyY1lyZFItaXo2N2tyODRZRWthNURMWF94WW4ySTVIMkE3NEhiWnk3Zk15M0VsdnQ4Qi1KeEZxMVBaZjJKelFaUTBkWlFHRUI2eXZGNkhjRmN0WEZJU051UnBxUGt2YXlCeFVSbXJMR3hfSWl2UklPX0xPZw?oc=5",
+   "date": "2026-12-16T18:47:43+00:00",
+   "summary": "US Justice Department targeted in AI-powered cyberattacks, Forbes reports Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "AI-powered cyberattacks reportedly targeted US Justice Department, per Forbes via Reuters.",
+  "outlets": 2
+ }
+}

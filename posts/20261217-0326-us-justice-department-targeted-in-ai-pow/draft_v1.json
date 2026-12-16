@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": true,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is Forbes' report that the US Justice Department was hit by AI-powered cyberattacks.",
+ "slide_plan_reason": "One poster states who was targeted and by what, attributed to Forbes since Reuters could not verify it.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "据 Forbes 报道\n美国司法部\n遭 AI 网络攻击",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / CNA",
+   "hero": "",
+   "sub": "指控，未证实",
+   "bg_wiki": "",
+   "front_query": "United States Department of Justice building",
+   "bg_query": "Microsoft Internet Information Services",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月16日 —— 据 Forbes 报道，黑客以 AI 驱动的网络攻击锁定美国司法部。",
+  "报道称，这波攻击利用多个政府机构 Microsoft 系统的漏洞，其中一起攻击目标是联邦危机通讯系统，该系统用于向人员发送紧急警报。",
+  "据 Forbes，黑客窃取了联邦执法人员的数据，并可能访问了包含政府雇员电话号码和短信通讯的数据库。报道称攻击发生在过去一周。",
+  "FBI 和司法部未回应置评请求。Reuters 无法独立证实这项报道。",
+  "此前，Reuters 星期一报道，约 80 个联邦、州和地方政府机构因 Microsoft 广泛使用的 Internet Information Services 软件的漏洞而遭入侵，该漏洞于12月9日披露。",
+  "来源：Reuters / CNA"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Forbes reported hackers targeted the US Justice Department in AI-powered cyberattacks exploiting Microsoft systems",
+   "verbatim": "Hackers targeted the US Justice Department as part of a wave of AI-powered cyberattacks exploiting vulnerable Microsoft systems at several government agencies, Forbes reported on Wednesday.",
+   "url": "https://www.channelnewsasia.com/business/us-justice-department-targeted-in-ai-powered-cyberattacks-forbes-reports-6721296"
+  },
+  {
+   "claim": "One attack targeted a federal crisis communications system; attacks occurred over the last week",
+   "verbatim": "One of the attacks targeted a federal crisis communications system, which is designed to send emergency alerts to personnel, the report said, adding that the attacks occurred over the last week.",
+   "url": "https://www.channelnewsasia.com/business/us-justice-department-targeted-in-ai-powered-cyberattacks-forbes-reports-6721296"
+  },
+  {
+   "claim": "No FBI or DOJ response",
+   "verbatim": "Neither the FBI nor Justice Department responded to requests for comment.",
+   "url": "https://www.channelnewsasia.com/business/us-justice-department-targeted-in-ai-powered-cyberattacks-forbes-reports-6721296"
+  },
+  {
+   "claim": "Stolen data on law enforcement personnel",
+   "verbatim": "the hackers stole data on federal law enforcement personnel, and possibly accessed databases containing government employee phone numbers and text communications.",
+   "url": "https://www.channelnewsasia.com/business/us-justice-department-targeted-in-ai-powered-cyberattacks-forbes-reports-6721296"
+  },
+  {
+   "claim": "Reuters could not verify",
+   "verbatim": "Reuters has not been able to independently verify the report.",
+   "url": "https://www.channelnewsasia.com/business/us-justice-department-targeted-in-ai-powered-cyberattacks-forbes-reports-6721296"
+  },
+  {
+   "claim": "About 80 agencies compromised via Microsoft IIS weakness disclosed December 9",
+   "verbatim": "Around 80 federal, state and local government agencies were compromised as a result of a weakness in Microsoft's widely used Internet Information Services software disclosed on December 9, Reuters reported on Monday.",
+   "url": "https://www.channelnewsasia.com/business/us-justice-department-targeted-in-ai-powered-cyberattacks-forbes-reports-6721296"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and there are no blank areas or raw English. The picture is the problem: the building cutout is broken and ghosted over the Capitol background, so it must be replaced before posting.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The Justice Department building cutout has a ragged, melted lower edge with fragments floating over the plaza. The Capitol background shows through the building, so it reads as a ghosted double image and looks like a rendering error.",
+   "fix": "Use a clean photo of the DOJ building with no cutout artefacts. Alternatively, use a single full-bleed photo without compositing it onto the Capitol background."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

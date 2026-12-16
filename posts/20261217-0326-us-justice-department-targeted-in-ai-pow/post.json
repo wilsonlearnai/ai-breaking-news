@@ -1,0 +1,28 @@
+{
+ "meta": {
+  "date": "17 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "据 Forbes 报道\n美国司法部\n遭 AI 网络攻击",
+   "sub": "指控，未证实",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261217-0326-us-justice-department-targeted-in-ai-pow/web_07af360f.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261217-0326-us-justice-department-targeted-in-ai-pow/web_5e954f95.jpg",
+   "bg_credit": "背景：rawpixel",
+   "_bg_src": "https://www.rawpixel.com/image/6076005/united-states-capitol-washington",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261217-0326-us-justice-department-targeted-in-ai-pow/cut_main.png"
+  }
+ ]
+}

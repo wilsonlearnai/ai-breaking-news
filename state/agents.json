@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-17T03:23:04+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49883090053",
+ "generated_myt": "2026-12-17T03:27:56+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49884116374",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-17T03:21:27+08:00",
-   "secs": 27.6,
-   "action": "Picked: $200 million worth of Nvidia chips found in stolen tractor-trailers in California (2 outlet(s), AI: security 4/5)",
-   "story_id": "20261217-0320-200-million-worth-of-nvidia-chips-found"
+   "last_myt": "2026-12-17T03:26:34+08:00",
+   "secs": 23.7,
+   "action": "Picked: US Justice Department targeted in AI-powered cyberattacks, Forbes reports (2 outlet(s), AI: security 4/5)",
+   "story_id": "20261217-0326-us-justice-department-targeted-in-ai-pow"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-17T03:22:56+08:00",
+   "last_myt": "2026-12-17T03:27:39+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261217-0320-200-million-worth-of-nvidia-chips-found"
+   "story_id": "20261217-0326-us-justice-department-targeted-in-ai-pow"
   },
   "checker": {
-   "status": "ok",
-   "last_myt": "2026-12-17T03:22:56+08:00",
+   "status": "held",
+   "last_myt": "2026-12-17T03:26:53+08:00",
    "secs": 0.0,
-   "action": "All facts found in sources",
-   "story_id": "20261217-0320-200-million-worth-of-nvidia-chips-found"
+   "action": "Held: HOLD: - allegation story with fewer than 2 readable outlets",
+   "story_id": "20261217-0326-us-justice-department-targeted-in-ai-pow"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-17T03:22:58+08:00",
-   "secs": 1.7,
-   "action": "no real photo found for the poster",
-   "story_id": "20261217-0320-200-million-worth-of-nvidia-chips-found"
+   "status": "ok",
+   "last_myt": "2026-12-17T03:27:25+08:00",
+   "secs": 23.6,
+   "action": "Rendered 1 slides",
+   "story_id": "20261217-0326-us-justice-department-targeted-in-ai-pow"
   },
   "reviewer": {
-   "status": "error",
-   "last_myt": "2026-12-17T03:22:58+08:00",
-   "secs": 0.0,
-   "action": "Review failed: no slides to review",
-   "story_id": "20261217-0320-200-million-worth-of-nvidia-chips-found"
+   "status": "held",
+   "last_myt": "2026-12-17T03:27:56+08:00",
+   "secs": 4.8,
+   "action": "Held: slide 1 bad_photo: The Justice Department building cutout has a ragged, melted lower edge with fragments floating over the plaza. The Capito",
+   "story_id": "20261217-0326-us-justice-department-targeted-in-ai-pow"
   },
   "publisher": {
    "status": "held",
@@ -46,62 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T00:12:48+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; IG auto-post off",
-   "secs": null,
-   "story_id": "20261217-0010-exclusive-openai-faces-resistance-from-b"
-  },
-  {
-   "at": "2026-12-17T00:16:18+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 16.2,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-17T00:21:43+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Samsung ups Texas investment to $133 billion, will build three more chip fabs (3 outlet(s), AI: deal 5/5)",
-   "secs": 24.5,
-   "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
-  },
-  {
-   "at": "2026-12-17T00:22:00+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The US$133B Texas investment is the single striking number of the story. · One poster: Samsung raises Texas spend to US$133B",
-   "secs": 11.5,
-   "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
-  },
-  {
-   "at": "2026-12-17T00:22:00+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'With this investment, we are opening a new chapter' (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
-  },
-  {
-   "at": "2026-12-17T00:22:59+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 41.2,
-   "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
-  },
-  {
-   "at": "2026-12-17T00:23:05+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'With this investment, we are opening a new cha",
-   "secs": 6.4,
-   "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
-  },
   {
    "at": "2026-12-17T00:23:15+08:00",
    "agent": "writer",
@@ -525,6 +469,62 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261217-0320-200-million-worth-of-nvidia-chips-found"
+  },
+  {
+   "at": "2026-12-17T03:26:34+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: US Justice Department targeted in AI-powered cyberattacks, Forbes reports (2 outlet(s), AI: security 4/5)",
+   "secs": 23.7,
+   "story_id": "20261217-0326-us-justice-department-targeted-in-ai-pow"
+  },
+  {
+   "at": "2026-12-17T03:26:53+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Forbes' report that the US Justice Department was hit by AI-powered cy · One poster states who",
+   "secs": 13.7,
+   "story_id": "20261217-0326-us-justice-department-targeted-in-ai-pow"
+  },
+  {
+   "at": "2026-12-17T03:26:53+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - allegation story with fewer than 2 readable outlets",
+   "secs": 0.0,
+   "story_id": "20261217-0326-us-justice-department-targeted-in-ai-pow"
+  },
+  {
+   "at": "2026-12-17T03:27:25+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 23.6,
+   "story_id": "20261217-0326-us-justice-department-targeted-in-ai-pow"
+  },
+  {
+   "at": "2026-12-17T03:27:30+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The background is a screenshot of a Windows Server / IIS 8.0 page. It shows a browser bar, the large",
+   "secs": 5.0,
+   "story_id": "20261217-0326-us-justice-department-targeted-in-ai-pow"
+  },
+  {
+   "at": "2026-12-17T03:27:39+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261217-0326-us-justice-department-targeted-in-ai-pow"
+  },
+  {
+   "at": "2026-12-17T03:27:56+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Held: slide 1 bad_photo: The Justice Department building cutout has a ragged, melted lower edge with fragments floating over the plaza. The Capito",
+   "secs": 4.8,
+   "story_id": "20261217-0326-us-justice-department-targeted-in-ai-pow"
   }
  ]
 }

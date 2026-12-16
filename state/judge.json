@@ -1146,5 +1146,12 @@
   "audience_fit": 4,
   "reason": "Documents reveal Meta planned destructive scanning of up to 20m books for AI training.",
   "outlets": 1
+ },
+ "healthcare-kelleher-nvidia-shifts-source": {
+  "breaking": false,
+  "type": "people",
+  "audience_fit": 2,
+  "reason": "Minor internal duty reshuffle at Nvidia during a VP's leave; limited public impact.",
+  "outlets": 4
  }
 }
