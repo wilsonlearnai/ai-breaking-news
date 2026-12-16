@@ -887,5 +887,12 @@
   "audience_fit": 4,
   "reason": "Reuters sources on Nvidia CEO's personal affairs and national security scrutiny; personal, not tech product news.",
   "outlets": 2
+ },
+ "albanese-another-decision-permission-promote": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Australian music copyright spat over a PM's video; minor, little tech substance, not relevant to Malaysia.",
+  "outlets": 1
  }
 }
