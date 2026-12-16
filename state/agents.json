@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-16T15:28:04+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49743573927",
+ "generated_myt": "2026-12-16T15:31:56+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49744359103",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-16T15:26:06+08:00",
-   "secs": 20.6,
-   "action": "Picked: STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips (2 outlet(s), AI: deal 4/5)",
-   "story_id": "20261216-1525-stmicroelectronics-strikes-multibillion"
+   "last_myt": "2026-12-16T15:31:56+08:00",
+   "secs": 57.5,
+   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T08:37:16+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'Cybersecurity must be a top priority for busin",
-   "secs": 8.2,
-   "story_id": "20261216-0835-french-lawmakers-pass-bill-expanding-cyb"
-  },
   {
    "at": "2026-12-16T08:37:23+08:00",
    "agent": "writer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261216-1525-stmicroelectronics-strikes-multibillion"
+  },
+  {
+   "at": "2026-12-16T15:31:56+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
+   "secs": 57.5,
+   "story_id": null
   }
  ]
 }

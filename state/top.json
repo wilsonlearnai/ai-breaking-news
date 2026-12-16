@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-16T15:10+08:00",
+ "generated_myt": "2026-12-16T15:30+08:00",
  "top": [
   {
    "key": "approval-assisted-driving-gets-tesla",
    "headline": "Tesla gets EU approval for assisted driving",
-   "score": 53,
+   "score": 50,
    "bar": 12,
-   "outlets": 9
+   "outlets": 8
   },
   {
    "key": "admitted-affairs-foreign-nationals-sources",
@@ -16,16 +16,16 @@
    "outlets": 6
   },
   {
-   "key": "china-huang-nvidia-spoke-trump",
-   "headline": "Trump says he spoke to China's Xi about Nvidia's Huang",
-   "score": 42,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
    "key": "chatgpt-computer-does-openai-skydive",
    "headline": "What is OpenAI’s Skydive, and how does it let ChatGPT run your computer?",
    "score": 40,
+   "bar": 12,
+   "outlets": 6
+  },
+  {
+   "key": "crippling-cyberattack-offline-until-woolworths",
+   "headline": "Woolworths to Be Offline Until 2027 After Crippling Cyberattack",
+   "score": 38,
    "bar": 12,
    "outlets": 6
   },
