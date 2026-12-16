@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-17T03:38:12+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49886181152",
+ "generated_myt": "2026-12-17T03:41:13+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49887252885",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-17T03:36:10+08:00",
-   "secs": 16.2,
-   "action": "Picked: Incoming House Speaker Jeffries backs mandatory AI safety tests (2 outlet(s), AI: policy 4/5)",
-   "story_id": "20261217-0335-incoming-house-speaker-jeffries-backs-ma"
+   "status": "skipped",
+   "last_myt": "2026-12-17T03:41:13+08:00",
+   "secs": 16.8,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T01:42:36+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 24.3,
-   "story_id": "20261217-0140-us-states-sue-openai-anthropic-and-googl"
-  },
   {
    "at": "2026-12-17T01:42:41+08:00",
    "agent": "reviewer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhBXzOsGs9R/",
    "secs": null,
    "story_id": "20261217-0335-incoming-house-speaker-jeffries-backs-ma"
+  },
+  {
+   "at": "2026-12-17T03:41:13+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 16.8,
+   "story_id": null
   }
  ]
 }
