@@ -859,5 +859,12 @@
   "audience_fit": 3,
   "reason": "Central bank warning about AI financing risk; commentary, not a concrete new event.",
   "outlets": 4
+ },
+ "admits-allstate-cyberattacks-finally-massive": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Allstate confirms major outage caused by AI-driven cyberattacks; scope still under investigation.",
+  "outlets": 3
  }
 }

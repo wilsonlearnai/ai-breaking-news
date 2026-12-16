@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-16T07:26:00+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49673546894",
+ "generated_myt": "2026-12-16T08:22:08+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49680848914",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-16T07:26:00+08:00",
-   "secs": 15.4,
-   "action": "32/32 feeds ok · 8 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-16T08:20:48+08:00",
+   "secs": 583.7,
+   "action": "Picked: Allstate finally admits massive tech outage was caused by AI-driven cyberattacks (3 outlet(s), AI: security 4/5)",
+   "story_id": "20261216-0811-allstate-finally-admits-massive-tech-out"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-16T07:22:41+08:00",
+   "last_myt": "2026-12-16T08:22:06+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261216-0720-allstate-investigates-ai-driven-cyberatt"
+   "story_id": "20261216-0811-allstate-finally-admits-massive-tech-out"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-16T07:22:41+08:00",
+   "last_myt": "2026-12-16T08:22:06+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261216-0720-allstate-investigates-ai-driven-cyberatt"
+   "story_id": "20261216-0811-allstate-finally-admits-massive-tech-out"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-16T07:22:42+08:00",
-   "secs": 0.9,
+   "last_myt": "2026-12-16T08:22:08+08:00",
+   "secs": 2.0,
    "action": "no real photo found for the poster",
-   "story_id": "20261216-0720-allstate-investigates-ai-driven-cyberatt"
+   "story_id": "20261216-0811-allstate-finally-admits-massive-tech-out"
   },
   "reviewer": {
    "status": "error",
-   "last_myt": "2026-12-16T07:22:42+08:00",
+   "last_myt": "2026-12-16T08:22:08+08:00",
    "secs": 0.0,
    "action": "Review failed: no slides to review",
-   "story_id": "20261216-0720-allstate-investigates-ai-driven-cyberatt"
+   "story_id": "20261216-0811-allstate-finally-admits-massive-tech-out"
   },
   "publisher": {
    "status": "held",
@@ -46,78 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T01:31:51+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: \"Oracle's results show that there's still ample dem\" (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
-  },
-  {
-   "at": "2026-12-16T01:35:03+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 165.6,
-   "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
-  },
-  {
-   "at": "2026-12-16T01:35:10+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: \"Oracle's results show that there's still ample",
-   "secs": 6.5,
-   "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
-  },
-  {
-   "at": "2026-12-16T01:35:19+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
-  },
-  {
-   "at": "2026-12-16T01:35:19+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
-  },
-  {
-   "at": "2026-12-16T01:36:39+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 80.5,
-   "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
-  },
-  {
-   "at": "2026-12-16T01:36:39+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.0,
-   "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
-  },
-  {
-   "at": "2026-12-16T01:36:44+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261216-0131-oracle-shares-jump-as-cloud-growth-fundi"
-  },
-  {
-   "at": "2026-12-16T01:41:18+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: UK's Sainsbury's says customer data exposed in cyberattack (4 outlet(s), AI: security 4/5)",
-   "secs": 23.9,
-   "story_id": "20261216-0140-uk-s-sainsbury-s-says-customer-data-expo"
-  },
   {
    "at": "2026-12-16T01:41:32+08:00",
    "agent": "writer",
@@ -525,6 +453,78 @@
    "action": "32/32 feeds ok · 8 candidate(s), AI judge: none breaking",
    "secs": 15.4,
    "story_id": null
+  },
+  {
+   "at": "2026-12-16T08:20:48+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Allstate finally admits massive tech outage was caused by AI-driven cyberattacks (3 outlet(s), AI: security 4/5)",
+   "secs": 583.7,
+   "story_id": "20261216-0811-allstate-finally-admits-massive-tech-out"
+  },
+  {
+   "at": "2026-12-16T08:21:08+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single clearest fact is Allstate's disclosure that it was hit by AI-driven cyberattacks. · One poster states Allstate's ",
+   "secs": 14.8,
+   "story_id": "20261216-0811-allstate-finally-admits-massive-tech-out"
+  },
+  {
+   "at": "2026-12-16T08:21:08+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: \"The company's investigation is ongoing, and the fu\" (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261216-0811-allstate-finally-admits-massive-tech-out"
+  },
+  {
+   "at": "2026-12-16T08:21:54+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 25.6,
+   "story_id": "20261216-0811-allstate-finally-admits-massive-tech-out"
+  },
+  {
+   "at": "2026-12-16T08:21:57+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: \"The company's investigation is ongoing, and th",
+   "secs": 3.2,
+   "story_id": "20261216-0811-allstate-finally-admits-massive-tech-out"
+  },
+  {
+   "at": "2026-12-16T08:22:06+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261216-0811-allstate-finally-admits-massive-tech-out"
+  },
+  {
+   "at": "2026-12-16T08:22:06+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261216-0811-allstate-finally-admits-massive-tech-out"
+  },
+  {
+   "at": "2026-12-16T08:22:08+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 2.0,
+   "story_id": "20261216-0811-allstate-finally-admits-massive-tech-out"
+  },
+  {
+   "at": "2026-12-16T08:22:08+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.0,
+   "story_id": "20261216-0811-allstate-finally-admits-massive-tech-out"
   }
  ]
 }

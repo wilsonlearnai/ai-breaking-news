@@ -1,0 +1,83 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The clearest standalone fact is Allstate's disclosure that it is investigating AI-driven cyberattacks first spotted on November 18.",
+ "slide_plan_reason": "One poster states Allstate's disclosure of AI-driven cyberattacks.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Allstate 披露\n遭 AI 驱动\n网络攻击",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "TechCrunch / CNA / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Allstate headquarters",
+   "bg_query": "Allstate website homepage",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月15日 —— 美国保险公司 Allstate 披露，公司正在调查 AI 驱动的网络攻击，预计不会有重大财务影响。",
+  "Allstate 表示，最早在 11月18日 发现可疑活动，并让 applications 下线、暂停部分系统的访问。",
+  "Allstate 在监管文件中说，调查仍在进行，事件的全面范围、性质和影响目前尚不清楚。",
+  "Allstate 已通知执法部门，并正在回应监管机构的查询。",
+  "Allstate 表示，受服务中断影响的客户不会失去保障，也不会被收取逾期费用，公司也承诺补救事件造成的任何损失。",
+  "此前，Athene 披露黑客窃取了“substantial”数量个人的个人信息，MetLife 也表示上月的 data breach 暴露了其美国 group benefits portals 的信息。",
+  "来源：TechCrunch / CNA / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Allstate disclosed AI-driven cyberattacks investigation, no material financial impact",
+   "verbatim": "Insurer Allstate disclosed on Tuesday that it is investigating AI-driven cyberattacks but expects no material financial impact",
+   "url": "https://www.channelnewsasia.com/business/allstate-investigates-ai-driven-cyberattacks-sees-no-material-financial-impact-6718881"
+  },
+  {
+   "claim": "First identified suspicious activity November 18, took applications offline",
+   "verbatim": "It first identified suspicious activity on November 18 and took applications offline, suspending access to certain systems.",
+   "url": "https://www.channelnewsasia.com/business/allstate-investigates-ai-driven-cyberattacks-sees-no-material-financial-impact-6718881"
+  },
+  {
+   "claim": "Investigation ongoing, scope not yet known",
+   "verbatim": "The company's investigation is ongoing, and the full scope, nature and impact of the incident are not yet known,",
+   "url": "https://www.channelnewsasia.com/business/allstate-investigates-ai-driven-cyberattacks-sees-no-material-financial-impact-6718881"
+  },
+  {
+   "claim": "Law enforcement notified, responding to regulators",
+   "verbatim": "The company said it has notified law enforcement and is responding to inquiries from regulatory authorities.",
+   "url": "https://www.channelnewsasia.com/business/allstate-investigates-ai-driven-cyberattacks-sees-no-material-financial-impact-6718881"
+  },
+  {
+   "claim": "Customers would not lose coverage or incur late fees; remediate losses",
+   "verbatim": "Allstate said it has taken steps to ensure that customers affected by the service interruptions would not lose coverage or incur late fees.",
+   "url": "https://www.channelnewsasia.com/business/allstate-investigates-ai-driven-cyberattacks-sees-no-material-financial-impact-6718881"
+  },
+  {
+   "claim": "Athene hackers stole personal information",
+   "verbatim": "Annuity and retirement services provider Athene also disclosed this week that hackers had stolen personal information belonging to a \"substantial\" number of individuals.",
+   "url": "https://www.channelnewsasia.com/business/allstate-investigates-ai-driven-cyberattacks-sees-no-material-financial-impact-6718881"
+  },
+  {
+   "claim": "MetLife data breach exposed info in US group benefits portals",
+   "verbatim": "life insurer MetLife said a data breach last month exposed information held in its US group benefits portals.",
+   "url": "https://www.channelnewsasia.com/business/allstate-investigates-ai-driven-cyberattacks-sees-no-material-financial-impact-6718881"
+  }
+ ]
+}

@@ -1,40 +1,40 @@
 {
- "generated_myt": "2026-12-16T08:05+08:00",
+ "generated_myt": "2026-12-16T08:11+08:00",
  "top": [
   {
-   "key": "approval-assisted-driving-gets-tesla",
-   "headline": "Tesla gets EU approval for assisted driving",
-   "score": 50,
+   "key": "admits-allstate-cyberattacks-finally-massive",
+   "headline": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+   "score": 21.4,
    "bar": 12,
-   "outlets": 8
+   "outlets": 3
   },
   {
-   "key": "another-anthropic-australian-centre-lease",
-   "headline": "Anthropic signs 15-year lease for another Australian data centre",
-   "score": 35,
+   "key": "facebook-instagram-outage-resolves-whatsapp",
+   "headline": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+   "score": 21,
    "bar": 12,
-   "outlets": 5
+   "outlets": 2
   },
   {
-   "key": "chatgpt-computer-explainer-openai-skydive",
-   "headline": "Explainer: What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
-   "score": 32,
+   "key": "across-assisted-driving-software-tesla",
+   "headline": "Tesla gets green light to sell its assisted-driving software across the EU",
+   "score": 21,
    "bar": 12,
-   "outlets": 5
+   "outlets": 3
   },
   {
-   "key": "amazon-chips-nvidia-offers-year",
-   "headline": "Nvidia offers Amazon up to a year to pay for AI chips, FT reports",
-   "score": 32,
+   "key": "decision-frontier-gemini-model",
+   "headline": "Gemini Decision 2: A frontier decision model",
+   "score": 18,
    "bar": 12,
-   "outlets": 4
+   "outlets": 2
   },
   {
-   "key": "allstate-cyberattacks-financial-investigates-material",
-   "headline": "Allstate investigates AI-driven cyberattacks, sees no material financial impact",
-   "score": 29.5,
+   "key": "accelerate-gemini-helping-research-scientists",
+   "headline": "How Gemini 4 is helping scientists accelerate their research",
+   "score": 18,
    "bar": 12,
-   "outlets": 4
+   "outlets": 2
   }
  ]
 }

@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "16 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Allstate 披露\n遭 AI 驱动\n网络攻击",
+   "layout": "poster",
+   "source": "TechCrunch",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261216-0811-allstate-finally-admits-massive-tech-out/web_8667ed9c.jpg",
+   "credit": "图片：Bloomberg",
+   "_src": "https://www.bloomberg.com/news/articles/2021-10-08/allstate-to-sell-chicago-hq-as-insurer-embraces-remote-work",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

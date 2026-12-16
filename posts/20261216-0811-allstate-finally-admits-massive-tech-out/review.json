@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The poster looks good. The headline is fully readable, and the Allstate headquarters photo fits the story. There is no blank area, raw English or wrong face. I ignored the automatic caption flag because the poster itself shows no English sentence.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: caption has an untranslated English phrase: \"The company's investigation is ongoing, and the fu\" (translate it into Chinese)",
+   "fix": "change the slide so this rule passes, using only the sources"
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
