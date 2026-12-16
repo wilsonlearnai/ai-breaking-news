@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-17T00:26:20+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49845724562",
+ "generated_myt": "2026-12-17T00:57:33+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49852271648",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-17T00:26:20+08:00",
-   "secs": 24.2,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-17T00:56:07+08:00",
+   "secs": 21.3,
+   "action": "Picked: EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement (4 outlet(s), AI: legal 5/5)",
+   "story_id": "20261217-0055-exclusive-google-to-pay-1-billion-let-sc"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-17T00:23:15+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
+   "last_myt": "2026-12-17T00:56:25+08:00",
+   "secs": 13.2,
+   "action": "Wrote 1 poster + caption (numbers · Google 同意付 US$1B 和解是最具体、可独立成立的事实。 · 一张海报只讲 Google 与 FTC 的 US$1B 和解。)",
+   "story_id": "20261217-0055-exclusive-google-to-pay-1-billion-let-sc"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-17T00:23:15+08:00",
+   "last_myt": "2026-12-17T00:56:25+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
+   "story_id": "20261217-0055-exclusive-google-to-pay-1-billion-let-sc"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-17T00:23:16+08:00",
-   "secs": 1.7,
-   "action": "no real photo found for the poster",
-   "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
+   "status": "ok",
+   "last_myt": "2026-12-17T00:57:30+08:00",
+   "secs": 48.6,
+   "action": "Rendered 1 slides",
+   "story_id": "20261217-0055-exclusive-google-to-pay-1-billion-let-sc"
   },
   "reviewer": {
-   "status": "error",
-   "last_myt": "2026-12-17T00:23:16+08:00",
-   "secs": 0.0,
-   "action": "Review failed: no slides to review",
-   "story_id": "20261217-0021-samsung-ups-texas-investment-to-133-bill"
+   "status": "ok",
+   "last_myt": "2026-12-17T00:57:33+08:00",
+   "secs": 3.6,
+   "action": "Looks good",
+   "story_id": "20261217-0055-exclusive-google-to-pay-1-billion-let-sc"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-16T15:27:49+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: A cropped, partly hidden logo (green/orange circle with a letter) shows at the top-right edge next to",
-   "secs": 5.2,
-   "story_id": "20261216-1525-stmicroelectronics-strikes-multibillion"
-  },
-  {
-   "at": "2026-12-16T15:27:58+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261216-1525-stmicroelectronics-strikes-multibillion"
-  },
-  {
-   "at": "2026-12-16T15:28:00+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 1.2,
-   "story_id": "20261216-1525-stmicroelectronics-strikes-multibillion"
-  },
-  {
-   "at": "2026-12-16T15:28:00+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.0,
-   "story_id": "20261216-1525-stmicroelectronics-strikes-multibillion"
-  },
-  {
-   "at": "2026-12-16T15:28:04+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261216-1525-stmicroelectronics-strikes-multibillion"
-  },
   {
    "at": "2026-12-16T15:31:56+08:00",
    "agent": "scout",
@@ -525,6 +485,46 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 24.2,
    "story_id": null
+  },
+  {
+   "at": "2026-12-17T00:56:07+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement (4 outlet(s), AI: legal 5/5)",
+   "secs": 21.3,
+   "story_id": "20261217-0055-exclusive-google-to-pay-1-billion-let-sc"
+  },
+  {
+   "at": "2026-12-17T00:56:25+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · Google 同意付 US$1B 和解是最具体、可独立成立的事实。 · 一张海报只讲 Google 与 FTC 的 US$1B 和解。)",
+   "secs": 13.2,
+   "story_id": "20261217-0055-exclusive-google-to-pay-1-billion-let-sc"
+  },
+  {
+   "at": "2026-12-17T00:56:25+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261217-0055-exclusive-google-to-pay-1-billion-let-sc"
+  },
+  {
+   "at": "2026-12-17T00:57:30+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 48.6,
+   "story_id": "20261217-0055-exclusive-google-to-pay-1-billion-let-sc"
+  },
+  {
+   "at": "2026-12-17T00:57:33+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.6,
+   "story_id": "20261217-0055-exclusive-google-to-pay-1-billion-let-sc"
   }
  ]
 }

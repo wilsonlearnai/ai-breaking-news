@@ -1,0 +1,63 @@
+{
+ "key": "billion-exclusive-google-schools-settlement",
+ "score": 25.8,
+ "outlets": 4,
+ "tech": 5,
+ "my": false,
+ "age_h": 1.2,
+ "headline": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+ "first_seen": "2026-12-16T15:43:50+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Exclusive-Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+   "url": "https://www.channelnewsasia.com/business/exclusive-google-pay-1-billion-let-schools-opt-out-ai-mode-in-ftc-settlement-6720971",
+   "date": "2026-12-16T15:43:50+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--uufWBPt6--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-16T154936Z_1_LYNXNPEMBF1MS_RTROPTP_3_SOCIALMEDIA-KIDS.JPG?itok=HfUg3UfM",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star",
+   "title": "Exclusive-Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaHZQR1dncExNT1dnd3lyRFVpWTlUYkNyM0RBd2pRT1dsTGpnWTdOYjNiZkR5czZYbFZWNEx4ZGJXNlVKMjJ1N2tKTUtGUDhPb2IzYTl4OWthYkhTUmdjbUNnbFZteEhQN2lpYk1qTXNkS1QyWUY4SE5aVHBjQ0lCUEJVU1Zic3JUbHoyZFRGYV8wOVNaS3dBVVpISWFYWTVFb0RaVk1TME1SSzV1LWVaVkRKdThqQVJZM1ZrWGlLY044NkZxWTZMTW1pcVFHa202?oc=5",
+   "date": "2026-12-16T15:56:00+00:00",
+   "summary": "Exclusive-Google to pay $1 billion, let schools opt out of AI mode in FTC settlement The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "Exclusive-Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaHZQR1dncExNT1dnd3lyRFVpWTlUYkNyM0RBd2pRT1dsTGpnWTdOYjNiZkR5czZYbFZWNEx4ZGJXNlVKMjJ1N2tKTUtGUDhPb2IzYTl4OWthYkhTUmdjbUNnbFZteEhQN2lpYk1qTXNkS1QyWUY4SE5aVHBjQ0lCUEJVU1Zic3JUbHoyZFRGYV8wOVNaS3dBVVpISWFYWTVFb0RaVk1TME1SSzV1LWVaVkRKdThqQVJZM1ZrWGlLY044NkZxWTZMTW1pcVFHa202?oc=5",
+   "date": "2026-12-16T15:56:00+00:00",
+   "summary": "Exclusive-Google to pay $1 billion, let schools opt out of AI mode in FTC settlement The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
+   "date": "2026-12-16T16:12:14+00:00",
+   "summary": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 5,
+  "reason": "Google to pay $1B in FTC settlement and let schools opt out of AI mode.",
+  "outlets": 4
+ }
+}

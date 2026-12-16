@@ -1,0 +1,66 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Google 同意付 US$1B 和解是最具体、可独立成立的事实。",
+ "slide_plan_reason": "一张海报只讲 Google 与 FTC 的 US$1B 和解。",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Google 同意\n付 US$1B\n与 FTC 和解",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Google headquarters Mountain View",
+   "bg_query": "Federal Trade Commission headquarters Washington",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月16日 —— Google 同意支付 US$1B，并让家长和学校使用没有 AI mode 的搜索引擎，以和解美国 Federal Trade Commission（FTC）的指控。",
+  "据一名 FTC 官员向 Reuters 透露，和解协议要求 Google 让家长和学校切换到 web search mode，即不含 AI 功能的 Google search 版本。",
+  "该官员说，家长也将能够关闭 Gemini。",
+  "此前，Google 今年因宣布默认关闭学校账户的 AI 工具，却没有提供让学校关闭搜索引擎内嵌 AI chatbot 界面的方法而受到批评。",
+  "来源：Reuters / CNA"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Google"
+ ],
+ "facts": [
+  {
+   "claim": "Google agreed to pay $1 billion and let parents and schools use search without AI mode to settle FTC claims",
+   "verbatim": "Alphabet's Google has agreed to pay $1 billion and let parents and schools use its online search engine without AI mode to settle claims by the US Federal Trade Commission",
+   "url": "https://www.channelnewsasia.com/business/exclusive-google-pay-1-billion-let-schools-opt-out-ai-mode-in-ftc-settlement-6720971"
+  },
+  {
+   "claim": "FTC official told Reuters; web search mode requirement",
+   "verbatim": "Google will be required to let parents and schools switch to web search mode, a version of Google search that does not include AI features, the FTC official said.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-google-pay-1-billion-let-schools-opt-out-ai-mode-in-ftc-settlement-6720971"
+  },
+  {
+   "claim": "Parents can disable Gemini",
+   "verbatim": "Parents will also be able to disable Gemini, the official said.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-google-pay-1-billion-let-schools-opt-out-ai-mode-in-ftc-settlement-6720971"
+  },
+  {
+   "claim": "Background: Google criticised earlier this year",
+   "verbatim": "Google came under fire this year when it announced it would turn off AI tools by default on school accounts, but provided no way for schools to turn off the AI chatbot interface embedded in its search engine.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-google-pay-1-billion-let-schools-opt-out-ai-mode-in-ftc-settlement-6720971"
+  }
+ ]
+}

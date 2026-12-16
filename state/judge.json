@@ -1048,5 +1048,19 @@
   "audience_fit": 5,
   "reason": "Samsung raises Texas chip investment to $133B with three more fabs, reported by major outlets.",
   "outlets": 3
+ },
+ "google-hacking-launches-powerful-weigh": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "Google launches Titanium, its most powerful cyber AI model, with restricted partner access.",
+  "outlets": 1
+ },
+ "behind-centers-connectivity-disrupting-myanmar": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Meta and partners disrupt Myanmar scam centre connectivity; relevant to Southeast Asia scam concerns.",
+  "outlets": 1
  }
 }
