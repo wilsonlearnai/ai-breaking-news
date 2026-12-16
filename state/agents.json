@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-17T02:37:29+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49873624697",
+ "generated_myt": "2026-12-17T02:41:32+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49874674310",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-17T02:36:18+08:00",
-   "secs": 26.2,
-   "action": "Picked: Anthropic, Arm Partner on Standard for AI to Operate Devices (2 outlet(s), AI: deal 4/5)",
-   "story_id": "20261217-0235-anthropic-arm-partner-on-standard-for-ai"
+   "status": "skipped",
+   "last_myt": "2026-12-17T02:41:32+08:00",
+   "secs": 41.5,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T00:07:28+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261217-0005-micron-apple-expand-partnership-with-8-5"
-  },
   {
    "at": "2026-12-17T00:07:29+08:00",
    "agent": "designer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhBQ2iBD88N/",
    "secs": null,
    "story_id": "20261217-0235-anthropic-arm-partner-on-standard-for-ai"
+  },
+  {
+   "at": "2026-12-17T02:41:32+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 41.5,
+   "story_id": null
   }
  ]
 }
