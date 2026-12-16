@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The poster is clean. The headline is fully readable and the ChatGPT phone photo fits the story. There is no blank area, no raw English and no wrong face. The only note is a minor one: the hook is weak because Skydive is not explained.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "Headline names OpenAI and a product, but 'Skydive' is unexplained and there is no striking fact. It reads like a plain announcement.",
+   "fix": "Add a concrete hook, e.g. 'OpenAI 新功能 Skydive 让你动口控制 Mac' with a short line saying what it does."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

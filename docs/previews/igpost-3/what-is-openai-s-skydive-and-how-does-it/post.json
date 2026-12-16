@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "16 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "OpenAI 推出\nSkydive\n语音操控 Mac",
+   "layout": "poster",
+   "source": "The Verge",
+   "cutout_kind": "place",
+   "photo": "/tmp/dry/what-is-openai-s-skydive-and-how-does-it/web_46ad2c54.jpg",
+   "credit": "图片：Reuters",
+   "_src": "https://www.reuters.com/technology/openai-unveils-chatgpt-teens-with-stronger-guardrails-parental-controls-2026-08-18/",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}
