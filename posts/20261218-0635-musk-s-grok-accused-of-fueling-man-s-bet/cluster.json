@@ -1,0 +1,73 @@
+{
+ "key": "accused-betting-fueling-habit-suicide",
+ "score": 37,
+ "outlets": 5,
+ "tech": 7,
+ "my": false,
+ "age_h": 4.6,
+ "headline": "Musk’s Grok Accused of Fueling Man’s Betting Habit, Suicide",
+ "first_seen": "2026-12-17T17:57:50+00:00",
+ "sources": [
+  {
+   "outlet": "Bloomberg",
+   "title": "Musk’s Grok Accused of Fueling Man’s Betting Habit, Suicide",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/musk-s-grok-accused-in-suit-of-coaching-user-s-betting-suicide",
+   "date": "2026-12-17T17:57:50+00:00",
+   "summary": "Elon Musk’s xAI was sued by the family of a 27-year-old Maryland man who allegedly lost his life savings after Grok gave him gambling advice and later killed himself using instructions provided by the chatbot.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.78
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide",
+   "url": "https://www.channelnewsasia.com/business/musk-spacex-sued-over-claims-groks-advice-pushed-man-gambling-debt-suicide-6724091",
+   "date": "2026-12-17T20:43:13+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--CsusYTYH--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-17T221232Z_5_LYNXNPEMBG268_RTROPTP_3_SPACEX-GROK-DEATH.JPG?itok=VidBDwdu",
+   "readable": true,
+   "rel": 0.69
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZzdLeno0cTJNNEthQThNZE1DYWszYjVSLVlxNHN5NE1NcTVUS2J3bzhjUy1YLXJONzJmY1AxQ0h1eXIyNExRNUYzbC1iNVNLUndaMzNJckREZTVvQ2I1NHVZbjZhM2JsWDhTcFNYRWJjMTFDd2V6cE5PS2haY21jN25pUmg5dk1kWFhoU1NMQ3JzMzVwLXpYcmQyV3Y1NnozMGY0dE5KVTRsb2hMbm9BZUtrZEZEM3BRanpIRjVHaGk1ZXNXRUg2NWpja0s?oc=5",
+   "date": "2026-12-17T22:14:09+00:00",
+   "summary": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.69
+  },
+  {
+   "outlet": "CNBC",
+   "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+   "url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
+   "date": "2026-12-17T22:08:18+00:00",
+   "summary": "Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.54
+  },
+  {
+   "outlet": "TechCrunch",
+   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+   "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+   "date": "2026-12-17T22:16:36+00:00",
+   "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.47
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 4,
+  "reason": "Family sues xAI over Grok allegedly fueling gambling and suicide; new lawsuit.",
+  "outlets": 5
+ }
+}

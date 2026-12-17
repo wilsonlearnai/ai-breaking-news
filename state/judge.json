@@ -1433,5 +1433,26 @@
   "audience_fit": 5,
   "reason": "Micron earnings beat, revenue over quadrupled on AI memory demand and price hikes.",
   "outlets": 1
+ },
+ "accused-betting-fueling-habit-suicide": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 4,
+  "reason": "Family sues xAI over Grok allegedly fueling gambling and suicide; new lawsuit.",
+  "outlets": 5
+ },
+ "anthropic-confirms-cyberattack-second-startup": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Mercor confirms second cyberattack this year, following Anthropic pause.",
+  "outlets": 2
+ },
+ "chairman-entire-military-oversight-scrutiny": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Lawmaker's SpaceX stake sale is political scrutiny; minor, limited tech angle.",
+  "outlets": 1
  }
 }

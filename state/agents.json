@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-18T05:56:03+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50166966011",
+ "generated_myt": "2026-12-18T06:37:32+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50174333116",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-18T05:56:03+08:00",
-   "secs": 18.8,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-18T06:36:21+08:00",
+   "secs": 36.4,
+   "action": "Picked: Musk’s Grok Accused of Fueling Man’s Betting Habit, Suicide (5 outlet(s), AI: legal 4/5)",
+   "story_id": "20261218-0635-musk-s-grok-accused-of-fueling-man-s-bet"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-18T05:51:28+08:00",
-   "secs": 14.5,
-   "action": "Wrote 1 poster + caption (numbers · The single fact is Lutnick being questioned by senators of both parties in a hearing of over three h · One standalone fact: ",
-   "story_id": "20261218-0550-that-s-not-nice-six-takeaways-from-howa"
+   "last_myt": "2026-12-18T06:37:31+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261218-0635-musk-s-grok-accused-of-fueling-man-s-bet"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-18T05:51:28+08:00",
+   "last_myt": "2026-12-18T06:37:31+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261218-0550-that-s-not-nice-six-takeaways-from-howa"
+   "story_id": "20261218-0635-musk-s-grok-accused-of-fueling-man-s-bet"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-18T05:51:48+08:00",
-   "secs": 9.4,
-   "action": "Rendered 1 slides",
-   "story_id": "20261218-0550-that-s-not-nice-six-takeaways-from-howa"
+   "status": "held",
+   "last_myt": "2026-12-18T06:37:32+08:00",
+   "secs": 1.0,
+   "action": "no real photo found for the poster",
+   "story_id": "20261218-0635-musk-s-grok-accused-of-fueling-man-s-bet"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-18T05:51:52+08:00",
-   "secs": 3.9,
-   "action": "Looks good (1 small notes)",
-   "story_id": "20261218-0550-that-s-not-nice-six-takeaways-from-howa"
+   "status": "error",
+   "last_myt": "2026-12-18T06:37:32+08:00",
+   "secs": 0.0,
+   "action": "Review failed: no slides to review",
+   "story_id": "20261218-0635-musk-s-grok-accused-of-fueling-man-s-bet"
   },
   "publisher": {
    "status": "ok",
@@ -46,78 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T03:22:51+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The main picture is a pasted Anthropic logo illustration inside a white head silhouette. It has smudg",
-   "secs": 9.2,
-   "story_id": "20261218-0321-anthropic-offers-scientists-up-to-100-mi"
-  },
-  {
-   "at": "2026-12-18T03:22:58+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261218-0321-anthropic-offers-scientists-up-to-100-mi"
-  },
-  {
-   "at": "2026-12-18T03:22:59+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 1.4,
-   "story_id": "20261218-0321-anthropic-offers-scientists-up-to-100-mi"
-  },
-  {
-   "at": "2026-12-18T03:22:59+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.1,
-   "story_id": "20261218-0321-anthropic-offers-scientists-up-to-100-mi"
-  },
-  {
-   "at": "2026-12-18T03:23:06+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261218-0321-anthropic-offers-scientists-up-to-100-mi"
-  },
-  {
-   "at": "2026-12-18T03:26:07+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Microsoft 365 Copilot quarterly subscriber growth slows sharply, The Information reports (2 outlet(s), AI: market 4/5)",
-   "secs": 21.4,
-   "story_id": "20261218-0325-microsoft-365-copilot-quarterly-subscrib"
-  },
-  {
-   "at": "2026-12-18T03:26:29+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · One concrete number: about 38 million Microsoft 365 Copilot subscribers, as reported by The Informat · The poster states the",
-   "secs": 16.2,
-   "story_id": "20261218-0325-microsoft-365-copilot-quarterly-subscrib"
-  },
-  {
-   "at": "2026-12-18T03:26:29+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261218-0325-microsoft-365-copilot-quarterly-subscrib"
-  },
-  {
-   "at": "2026-12-18T03:27:01+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 20.6,
-   "story_id": "20261218-0325-microsoft-365-copilot-quarterly-subscrib"
-  },
   {
    "at": "2026-12-18T03:27:05+08:00",
    "agent": "reviewer",
@@ -525,6 +453,78 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 18.8,
    "story_id": null
+  },
+  {
+   "at": "2026-12-18T06:36:21+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Musk’s Grok Accused of Fueling Man’s Betting Habit, Suicide (5 outlet(s), AI: legal 4/5)",
+   "secs": 36.4,
+   "story_id": "20261218-0635-musk-s-grok-accused-of-fueling-man-s-bet"
+  },
+  {
+   "at": "2026-12-18T06:36:42+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · One fact: family of a 27-year-old man sues Musk and SpaceX over Grok. · The lawsuit and its claim are the single standalone ",
+   "secs": 15.8,
+   "story_id": "20261218-0635-musk-s-grok-accused-of-fueling-man-s-bet"
+  },
+  {
+   "at": "2026-12-18T06:36:42+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - slide 1: allegation story, face only allowed on a quote / response slide",
+   "secs": 0.0,
+   "story_id": "20261218-0635-musk-s-grok-accused-of-fueling-man-s-bet"
+  },
+  {
+   "at": "2026-12-18T06:37:15+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 18.9,
+   "story_id": "20261218-0635-musk-s-grok-accused-of-fueling-man-s-bet"
+  },
+  {
+   "at": "2026-12-18T06:37:19+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 fact_check: Checker: slide 1: allegation story, face only allowed on a quote / response slide",
+   "secs": 3.9,
+   "story_id": "20261218-0635-musk-s-grok-accused-of-fueling-man-s-bet"
+  },
+  {
+   "at": "2026-12-18T06:37:31+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261218-0635-musk-s-grok-accused-of-fueling-man-s-bet"
+  },
+  {
+   "at": "2026-12-18T06:37:31+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261218-0635-musk-s-grok-accused-of-fueling-man-s-bet"
+  },
+  {
+   "at": "2026-12-18T06:37:32+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 1.0,
+   "story_id": "20261218-0635-musk-s-grok-accused-of-fueling-man-s-bet"
+  },
+  {
+   "at": "2026-12-18T06:37:32+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.0,
+   "story_id": "20261218-0635-musk-s-grok-accused-of-fueling-man-s-bet"
   }
  ]
 }

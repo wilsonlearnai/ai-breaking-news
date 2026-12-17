@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The poster is readable. The headline is fully visible, with no cut-off text or blank areas. The face is Musk, who is named in the headline. The text is Mandarin, with only names and product terms in English. I'm ignoring the automatic fact_check flag about a face on an allegation story, since it is outside this review's scope.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: slide 1: allegation story, face only allowed on a quote / response slide",
+   "fix": "change the slide so this rule passes, using only the sources"
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
