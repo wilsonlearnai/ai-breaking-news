@@ -684,5 +684,12 @@
   "status": "held",
   "headline": "Musk’s Grok Accused of Fueling Man’s Betting Habit, Suicide",
   "why": "no real photo found for the poster"
+ },
+ {
+  "id": "20261218-0640-ai-startup-mercor-confirms-second-cybera",
+  "at": "2026-12-18T06:40+08:00",
+  "status": "held",
+  "headline": "AI startup Mercor confirms second cyberattack this year after Anthropic pause",
+  "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
  }
 ]

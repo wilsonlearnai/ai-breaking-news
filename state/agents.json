@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-18T06:37:38+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50174333116",
+ "generated_myt": "2026-12-18T06:41:36+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50175215761",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-18T06:36:21+08:00",
-   "secs": 36.4,
-   "action": "Picked: Musk’s Grok Accused of Fueling Man’s Betting Habit, Suicide (5 outlet(s), AI: legal 4/5)",
-   "story_id": "20261218-0635-musk-s-grok-accused-of-fueling-man-s-bet"
+   "last_myt": "2026-12-18T06:41:00+08:00",
+   "secs": 17.2,
+   "action": "Picked: AI startup Mercor confirms second cyberattack this year after Anthropic pause (2 outlet(s), AI: security 4/5)",
+   "story_id": "20261218-0640-ai-startup-mercor-confirms-second-cybera"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-18T06:37:31+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261218-0635-musk-s-grok-accused-of-fueling-man-s-bet"
+   "last_myt": "2026-12-18T06:41:24+08:00",
+   "secs": 18.7,
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is that Mercor confirmed its second cyberattack this year. · One poster states the CEO's confirma",
+   "story_id": "20261218-0640-ai-startup-mercor-confirms-second-cybera"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-18T06:37:31+08:00",
+   "last_myt": "2026-12-18T06:41:24+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261218-0635-musk-s-grok-accused-of-fueling-man-s-bet"
+   "story_id": "20261218-0640-ai-startup-mercor-confirms-second-cybera"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-18T06:37:32+08:00",
-   "secs": 1.0,
-   "action": "no real photo found for the poster",
-   "story_id": "20261218-0635-musk-s-grok-accused-of-fueling-man-s-bet"
+   "last_myt": "2026-12-18T06:41:36+08:00",
+   "secs": 1.5,
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "story_id": "20261218-0640-ai-startup-mercor-confirms-second-cybera"
   },
   "reviewer": {
    "status": "error",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T03:27:29+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhD7Xt6GLOk/",
-   "secs": null,
-   "story_id": "20261218-0325-microsoft-365-copilot-quarterly-subscrib"
-  },
-  {
-   "at": "2026-12-18T03:31:53+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Senators Ask Nvidia’s Board and Others to Testify (4 outlet(s), AI: policy 4/5)",
-   "secs": 48.8,
-   "story_id": "20261218-0331-senators-ask-nvidia-s-board-and-others-t"
-  },
-  {
-   "at": "2026-12-18T03:32:21+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is that US senators asked Nvidia's chairman and three board members to te · One poster states the",
-   "secs": 23.3,
-   "story_id": "20261218-0331-senators-ask-nvidia-s-board-and-others-t"
-  },
-  {
-   "at": "2026-12-18T03:32:21+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261218-0331-senators-ask-nvidia-s-board-and-others-t"
-  },
   {
    "at": "2026-12-18T03:32:35+08:00",
    "agent": "designer",
@@ -525,6 +493,38 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261218-0635-musk-s-grok-accused-of-fueling-man-s-bet"
+  },
+  {
+   "at": "2026-12-18T06:41:00+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: AI startup Mercor confirms second cyberattack this year after Anthropic pause (2 outlet(s), AI: security 4/5)",
+   "secs": 17.2,
+   "story_id": "20261218-0640-ai-startup-mercor-confirms-second-cybera"
+  },
+  {
+   "at": "2026-12-18T06:41:24+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is that Mercor confirmed its second cyberattack this year. · One poster states the CEO's confirma",
+   "secs": 18.7,
+   "story_id": "20261218-0640-ai-startup-mercor-confirms-second-cybera"
+  },
+  {
+   "at": "2026-12-18T06:41:24+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261218-0640-ai-startup-mercor-confirms-second-cybera"
+  },
+  {
+   "at": "2026-12-18T06:41:36+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 1.5,
+   "story_id": "20261218-0640-ai-startup-mercor-confirms-second-cybera"
   }
  ]
 }

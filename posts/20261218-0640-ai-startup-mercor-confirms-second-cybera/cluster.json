@@ -1,0 +1,43 @@
+{
+ "key": "anthropic-confirms-cyberattack-mercor-startup",
+ "score": 20.4,
+ "outlets": 2,
+ "tech": 9,
+ "my": false,
+ "age_h": 0.6,
+ "headline": "AI startup Mercor confirms second cyberattack this year after Anthropic pause",
+ "first_seen": "2026-12-17T22:05:16+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "AI startup Mercor confirms second cyberattack this year after Anthropic pause",
+   "url": "https://www.channelnewsasia.com/business/ai-startup-mercor-confirms-second-cyberattack-year-after-anthropic-pause-6724221",
+   "date": "2026-12-17T22:05:16+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--BACeyUXq--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-17T220516Z_1_LYNXNPEMBG2AM_RTROPTP_3_AI-CYBERSECURITY.JPG?itok=x_2LjFvK",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "AI startup Mercor confirms second cyberattack this year after Anthropic pause",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYktnNGVWVmZVTWhBWDNmalhKYWtLWTF5S0tIMUo2amtWRGY4SGFIWU8tYVJvczI2VDE3RmRWTXNRRWZpQWVvZ2QzMUtJSC1iNmlZeXFMTkpFT3FvZ09FdFZnQVFMTU5kNHpwV2RHYkxld1dzZzJockM0cFk4MU5teVJVaklSZ0trZnlKZ0J1YjF6RDJCaHVMV3Vsc2RIYW9oZkxRSjc0TWRZWkJVNnN3N1BlNUhNbTd3QzdUclVpcnVOUTM2UzJfUUFB?oc=5",
+   "date": "2026-12-17T22:05:56+00:00",
+   "summary": "AI startup Mercor confirms second cyberattack this year after Anthropic pause Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Mercor confirms second cyberattack this year, following Anthropic pause.",
+  "outlets": 2
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is that Mercor confirmed its second cyberattack this year.",
+ "slide_plan_reason": "One poster states the CEO's confirmation of the second cyberattack of the year.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Mercor 确认\n再遭网络攻击\n今年第二次",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Mercor AI startup",
+   "bg_query": "Mercor company website",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月17日 —— AI 创业公司 Mercor 的 CEO Brendan Foody 周四确认，公司遭到网络攻击，这是 Mercor 今年第二次发生安全事件。",
+  "Foody 在 X 上发文说，事件影响了公司基础设施的有限部分。Mercor 的安全系统在 24 小时内控制了事件。Foody 没有披露事件性质和影响的更多细节。",
+  "据 Forbes 周二报道，事件发生在11月下旬，Anthropic 已暂停与 Mercor 的合作。Forbes 引述知情人士称，OpenAI 和 Google 等客户可能受到影响，Google 也暂停了合作。",
+  "「我们已与部分客户合作，暂时暂停一小部分项目，以完成与事件相关的安全审查。」Foody 在 X 上说。他表示，预计最快本周恢复大部分暂停的项目。",
+  "此前，Mercor 在3月通报过一起安全事件，涉及广泛使用的开源工具 LiteLLM。Mercor 在11月最新一轮融资后估值为 US$20B。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Mercor"
+ ],
+ "facts": [
+  {
+   "claim": "Mercor CEO confirmed cyberattack, second breach this year, after Anthropic pause",
+   "verbatim": "Mercor faced a cyberattack, its CEO said on Thursday, a day after Forbes reported that Anthropic suspended its work with the AI startup, marking a second instance of a security breach this year.",
+   "url": "https://www.channelnewsasia.com/business/ai-startup-mercor-confirms-second-cyberattack-year-after-anthropic-pause-6724221"
+  },
+  {
+   "claim": "Incident late November, OpenAI and Google affected, Google paused",
+   "verbatim": "The incident happened in late November and likely affected prominent customers, including OpenAI and Google, and caused Google to pause its work with the startup",
+   "url": "https://www.channelnewsasia.com/business/ai-startup-mercor-confirms-second-cyberattack-year-after-anthropic-pause-6724221"
+  },
+  {
+   "claim": "Foody quote on pausing projects",
+   "verbatim": "We worked with a few of our customers to temporarily pause a small subset of projects as we complete security reviews related to the incident",
+   "url": "https://www.channelnewsasia.com/business/ai-startup-mercor-confirms-second-cyberattack-year-after-anthropic-pause-6724221"
+  },
+  {
+   "claim": "Expect to resume projects this week; limited infrastructure affected",
+   "verbatim": "We expect to resume most paused projects as early as this week,\" he said, adding that the incident \"affected limited parts of our infrastructure\"",
+   "url": "https://www.channelnewsasia.com/business/ai-startup-mercor-confirms-second-cyberattack-year-after-anthropic-pause-6724221"
+  },
+  {
+   "claim": "Contained within 24 hours, no further details",
+   "verbatim": "Foody did not disclose any further details on the nature of the incident or its impact. Mercor's security systems contained the incident within 24 hours, he said.",
+   "url": "https://www.channelnewsasia.com/business/ai-startup-mercor-confirms-second-cyberattack-year-after-anthropic-pause-6724221"
+  },
+  {
+   "claim": "Valuation US$20B after November funding",
+   "verbatim": "was valued at $20 billion after its latest funding round in November",
+   "url": "https://www.channelnewsasia.com/business/ai-startup-mercor-confirms-second-cyberattack-year-after-anthropic-pause-6724221"
+  },
+  {
+   "claim": "March incident involving LiteLLM",
+   "verbatim": "Mercor previously reported a security incident in March, involving LiteLLM, a widely used open-source tool.",
+   "url": "https://www.channelnewsasia.com/business/ai-startup-mercor-confirms-second-cyberattack-year-after-anthropic-pause-6724221"
+  }
+ ]
+}
