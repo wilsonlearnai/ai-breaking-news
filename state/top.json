@@ -1,12 +1,19 @@
 {
- "generated_myt": "2026-12-18T00:15+08:00",
+ "generated_myt": "2026-12-18T00:20+08:00",
  "top": [
   {
-   "key": "allow-google-part-schools-turn",
+   "key": "allow-google-mode-schools-turn",
    "headline": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
    "score": 58,
    "bar": 12,
    "outlets": 8
+  },
+  {
+   "key": "alice-huang-indicted-lutnick-senate",
+   "headline": "Alice Huang to Be Indicted ‘Very Soon,’ Lutnick Tells Senate",
+   "score": 42.1,
+   "bar": 12,
+   "outlets": 5
   },
   {
    "key": "california-million-nvidia-police-stolen",
@@ -23,18 +30,11 @@
    "outlets": 4
   },
   {
-   "key": "against-australia-leaves-shelves-woolworths",
+   "key": "against-australia-buying-shelves-woolworths",
    "headline": "Australia warns against panic buying as Woolworths hack leaves some shelves bare",
    "score": 36,
    "bar": 12,
    "outlets": 6
-  },
-  {
-   "key": "broadcom-developing-house-sources-spacex",
-   "headline": "SpaceX developing in-house AI chip with Broadcom, sources say",
-   "score": 35,
-   "bar": 12,
-   "outlets": 5
   }
  ]
 }
