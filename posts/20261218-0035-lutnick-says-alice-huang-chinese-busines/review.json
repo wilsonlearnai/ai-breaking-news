@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The poster is good. The headline is fully readable and not cut off. The face is Lutnick, who is the person named in the headline. The background is a plausible aerial photo with no logo or watermark cut off. There is no large blank area and no untranslated English sentence. The automatic fact_check items are not visual problems, so I left them to the fact-check agent.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: caption has an untranslated English phrase: 'I think these are coming very, very soon' (translate it into Chinese)",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 1,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: slide 1: allegation story, face only allowed on a quote / response slide",
+   "fix": "change the slide so this rule passes, using only the sources"
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

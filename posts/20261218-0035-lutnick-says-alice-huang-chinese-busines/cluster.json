@@ -1,0 +1,73 @@
+{
+ "key": "businesswoman-chinese-indicted-lutnick-scandal",
+ "score": 41.9,
+ "outlets": 5,
+ "tech": 3,
+ "my": false,
+ "age_h": 2.1,
+ "headline": "Lutnick says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted",
+ "first_seen": "2026-12-17T14:28:41+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Lutnick says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted",
+   "url": "https://www.channelnewsasia.com/world/alice-huang-nvidia-megaspeed-says-howard-lutnick-indicted-soon-6723561",
+   "date": "2026-12-17T15:28:00+00:00",
+   "summary": "“I think these are coming very, very soon,” the US commerce secretary said during opening remarks to the Senate Banking Committee.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--_axcKz9w--/c_crop,h_448,w_798,x_0,y_0/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-17T140729Z_1_LYNXNPEMBG1HQ_RTROPTP_3_NVIDIA-CEO-LUTNICK.JPG?itok=0I68bbDd",
+   "readable": true,
+   "rel": 0.9
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "Alice Huang to Be Indicted ‘Very Soon,’ Lutnick Tells Senate",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/alice-huang-to-be-indicted-very-soon-lutnick-tells-senate",
+   "date": "2026-12-17T14:28:41+00:00",
+   "summary": "Commerce Secretary Howard Lutnick said he expects former Megaspeed International Pte executive Alice Huang, who played a central role in the Nvidia Corp. scandal, to be indicted “very soon.”",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.87
+  },
+  {
+   "outlet": "The Edge Malaysia",
+   "title": "Commerce Secretary Lutnick expects indictment of Alice Huang ‘very, very soon’",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40cHRMdGVZSWpsaFk5czZsUnlFOWY5QTd5MTk0RjdRMHFSbktTbE9QeDU4WXlwNGxZZFFDeEQyR2UxOFZ5T20zdEFYY2NZRk9X?oc=5",
+   "date": "2026-12-17T15:43:33+00:00",
+   "summary": "Commerce Secretary Lutnick expects indictment of Alice Huang ‘very, very soon’ The Edge Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.72
+  },
+  {
+   "outlet": "Straits Times Tech",
+   "title": "Lutnick says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZnpJTVhSOV9Nb0RXcF9nTmJQT0luNTUtdnlZcnRwZlNfWm0yeUlrS3hHU0EyWFZGTVRSTml3T3Z2bk5CUVhtQ3dFek5ZSmxiaUFnZU5haW8xQlN1U1F4TU1ZcUVWRmFkNEI4NkVibkp2UllTNkRieGtwZ05KZnFEM2NOcVpzQXB4U245c2NkbTN6T1VEdEhrdFhBY1dkVFBKR0N1dWwzLWo5NUo3MUUxdnR0enRZZ1JOY1FwYW8zdnpESU9jZzM1WVpYWmZDa2xt?oc=5",
+   "date": "2026-12-17T15:30:00+00:00",
+   "summary": "Lutnick says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.71
+  },
+  {
+   "outlet": "NYT",
+   "title": "Lutnick Says Indictments Coming for Alice Huang and Kang Wei",
+   "url": "https://www.nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html",
+   "date": "2026-12-17T16:31:05+00:00",
+   "summary": "During a Senate hearing, the commerce department secretary said that the Department of Justice would soon indict the woman at the center of a scandal embroiling Nvidia.",
+   "image_url": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-alice-kang-indictment-fgzt/17lutnick-live-alice-kang-indictment-fgzt-mediumSquareAt3X.jpg",
+   "readable": false,
+   "rel": 0.66
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 4,
+  "reason": "Lutnick says Megaspeed executive in Nvidia chip scandal will be indicted soon; new statement today.",
+  "outlets": 5
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": true,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is Lutnick telling the Senate that Alice Huang will soon be indicted.",
+ "slide_plan_reason": "One poster states Lutnick's Senate remark that Alice Huang will be indicted very soon.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Lutnick 称\nAlice Huang\n将很快被起诉",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Howard_Lutnick",
+   "source": "CNA / Bloomberg / NYT",
+   "hero": "",
+   "sub": "指控，未证实",
+   "bg_wiki": "",
+   "front_query": "Howard Lutnick Senate Banking Committee",
+   "bg_query": "Nvidia headquarters Santa Clara",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿，12月17日 —— 美国商务部长 Howard Lutnick 在参议院银行委员会听证会上表示，他预计 Alice Huang 将很快被美国司法部起诉。",
+  "Lutnick 说，他预计 Alice Huang 与同伙 Kang Wei 将在商务部和司法部的调查工作后被起诉。该说法属指控，未证实。",
+  "「I think these are coming very, very soon.」Lutnick 在参议院银行委员会的开场发言中对参议员说。",
+  "早前，Alice Huang 所任职的新加坡公司 Megaspeed 表示她已于去年离开公司。北京则驳斥她是中国间谍的说法，称这项指控「unsubstantiated」。",
+  "来源：CNA / Bloomberg / The New York Times"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "Lutnick said Alice Huang will soon be indicted by the Justice Department, on Dec 17",
+   "verbatim": "Commerce Secretary Howard Lutnick declared on Thursday (Dec 17) that Alice Huang, the Chinese businesswoman at the centre of the Nvidia artificial intelligence chips probe, will soon be indicted by the Justice Department.",
+   "url": "https://www.channelnewsasia.com/world/alice-huang-nvidia-megaspeed-says-howard-lutnick-indicted-soon-6723561"
+  },
+  {
+   "claim": "Lutnick expects Huang and Kang Wei to be indicted",
+   "verbatim": "He said he expects Huang and an associate, Kang Wei, will be indicted after investigative work by his department and the Department of Justice.",
+   "url": "https://www.channelnewsasia.com/world/alice-huang-nvidia-megaspeed-says-howard-lutnick-indicted-soon-6723561"
+  },
+  {
+   "claim": "Quote from Lutnick",
+   "verbatim": "I think these are coming very, very soon",
+   "url": "https://www.channelnewsasia.com/world/alice-huang-nvidia-megaspeed-says-howard-lutnick-indicted-soon-6723561"
+  },
+  {
+   "claim": "Senate Banking Committee opening remarks",
+   "verbatim": "the US commerce secretary said during opening remarks to the Senate Banking Committee.",
+   "url": "https://www.channelnewsasia.com/world/alice-huang-nvidia-megaspeed-says-howard-lutnick-indicted-soon-6723561"
+  },
+  {
+   "claim": "Megaspeed said she left last year",
+   "verbatim": "has said she left the company last year",
+   "url": "https://www.channelnewsasia.com/world/alice-huang-nvidia-megaspeed-says-howard-lutnick-indicted-soon-6723561"
+  },
+  {
+   "claim": "Beijing rebutted spy claim",
+   "verbatim": "Beijing has rebutted claims that Alice Huang was a Chinese spy, calling the allegation",
+   "url": "https://www.channelnewsasia.com/world/alice-huang-nvidia-megaspeed-says-howard-lutnick-indicted-soon-6723561"
+  }
+ ]
+}

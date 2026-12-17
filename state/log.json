@@ -593,5 +593,12 @@
   "status": "ready",
   "headline": "Alice Huang to Be Indicted ‘Very Soon,’ Lutnick Tells Senate",
   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'I think these are coming very, very soon' (translate it into Chinese))"
+ },
+ {
+  "id": "20261218-0035-lutnick-says-alice-huang-chinese-busines",
+  "at": "2026-12-18T00:35+08:00",
+  "status": "held",
+  "headline": "Lutnick says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted",
+  "why": "no real photo found for the poster"
  }
 ]

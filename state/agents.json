@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-18T00:05:58+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50096022202",
+ "generated_myt": "2026-12-18T00:37:39+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50102790820",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-18T00:05:58+08:00",
-   "secs": 17.0,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-18T00:36:24+08:00",
+   "secs": 24.6,
+   "action": "Picked: Lutnick says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted (5 outlet(s), AI: legal 4/5)",
+   "story_id": "20261218-0035-lutnick-says-alice-huang-chinese-busines"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-18T00:03:33+08:00",
+   "last_myt": "2026-12-18T00:37:37+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261218-0001-alice-huang-to-be-indicted-very-soon-lut"
+   "story_id": "20261218-0035-lutnick-says-alice-huang-chinese-busines"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-18T00:03:33+08:00",
+   "last_myt": "2026-12-18T00:37:37+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261218-0001-alice-huang-to-be-indicted-very-soon-lut"
+   "story_id": "20261218-0035-lutnick-says-alice-huang-chinese-busines"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-18T00:03:16+08:00",
-   "secs": 17.8,
-   "action": "Rendered 1 slides",
-   "story_id": "20261218-0001-alice-huang-to-be-indicted-very-soon-lut"
+   "status": "held",
+   "last_myt": "2026-12-18T00:37:39+08:00",
+   "secs": 2.3,
+   "action": "no real photo found for the poster",
+   "story_id": "20261218-0035-lutnick-says-alice-huang-chinese-busines"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-18T00:03:48+08:00",
-   "secs": 10.4,
-   "action": "Fixed after 1 rewrite (1 small notes)",
-   "story_id": "20261218-0001-alice-huang-to-be-indicted-very-soon-lut"
+   "status": "error",
+   "last_myt": "2026-12-18T00:37:39+08:00",
+   "secs": 0.0,
+   "action": "Review failed: no slides to review",
+   "story_id": "20261218-0035-lutnick-says-alice-huang-chinese-busines"
   },
   "publisher": {
    "status": "error",
@@ -46,78 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T04:22:43+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhBc5Z8Glj-/",
-   "secs": null,
-   "story_id": "20261217-0420-pushing-the-frontier-of-natural-conversa"
-  },
-  {
-   "at": "2026-12-17T04:26:16+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 19.9,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-17T05:06:08+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: You can talk to Muse on Meta’s AI smart glasses now (3 outlet(s), AI: launch 3/5)",
-   "secs": 26.9,
-   "story_id": "20261217-0505-you-can-talk-to-muse-on-meta-s-ai-smart"
-  },
-  {
-   "at": "2026-12-17T05:06:25+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Meta rolling out Muse on its smart glasses in the US as a beta. · One poster states Meta's Mus",
-   "secs": 12.1,
-   "story_id": "20261217-0505-you-can-talk-to-muse-on-meta-s-ai-smart"
-  },
-  {
-   "at": "2026-12-17T05:06:25+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: \"We're starting with a focused set of experiences r\" (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261217-0505-you-can-talk-to-muse-on-meta-s-ai-smart"
-  },
-  {
-   "at": "2026-12-17T05:07:18+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 40.2,
-   "story_id": "20261217-0505-you-can-talk-to-muse-on-meta-s-ai-smart"
-  },
-  {
-   "at": "2026-12-17T05:07:22+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: \"We're starting with a focused set of experienc",
-   "secs": 4.9,
-   "story_id": "20261217-0505-you-can-talk-to-muse-on-meta-s-ai-smart"
-  },
-  {
-   "at": "2026-12-17T05:07:31+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261217-0505-you-can-talk-to-muse-on-meta-s-ai-smart"
-  },
-  {
-   "at": "2026-12-17T05:07:31+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261217-0505-you-can-talk-to-muse-on-meta-s-ai-smart"
-  },
   {
    "at": "2026-12-17T05:07:32+08:00",
    "agent": "designer",
@@ -525,6 +453,78 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 17.0,
    "story_id": null
+  },
+  {
+   "at": "2026-12-18T00:36:24+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Lutnick says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted (5 outlet(s), AI: legal 4/5)",
+   "secs": 24.6,
+   "story_id": "20261218-0035-lutnick-says-alice-huang-chinese-busines"
+  },
+  {
+   "at": "2026-12-18T00:36:45+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Lutnick telling the Senate that Alice Huang will soon be indicted. · One poster states Lutnick",
+   "secs": 16.0,
+   "story_id": "20261218-0035-lutnick-says-alice-huang-chinese-busines"
+  },
+  {
+   "at": "2026-12-18T00:36:45+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'I think these are coming very, very soon' (translate it into Chinese) - slide 1: allega",
+   "secs": 0.0,
+   "story_id": "20261218-0035-lutnick-says-alice-huang-chinese-busines"
+  },
+  {
+   "at": "2026-12-18T00:37:19+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 25.4,
+   "story_id": "20261218-0035-lutnick-says-alice-huang-chinese-busines"
+  },
+  {
+   "at": "2026-12-18T00:37:23+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'I think these are coming very, very soon' (tra",
+   "secs": 4.6,
+   "story_id": "20261218-0035-lutnick-says-alice-huang-chinese-busines"
+  },
+  {
+   "at": "2026-12-18T00:37:37+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261218-0035-lutnick-says-alice-huang-chinese-busines"
+  },
+  {
+   "at": "2026-12-18T00:37:37+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261218-0035-lutnick-says-alice-huang-chinese-busines"
+  },
+  {
+   "at": "2026-12-18T00:37:39+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 2.3,
+   "story_id": "20261218-0035-lutnick-says-alice-huang-chinese-busines"
+  },
+  {
+   "at": "2026-12-18T00:37:39+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.0,
+   "story_id": "20261218-0035-lutnick-says-alice-huang-chinese-busines"
   }
  ]
 }

@@ -1279,5 +1279,12 @@
   "audience_fit": 3,
   "reason": "Spotify rolls out uploading personal audio files for cross-device streaming.",
   "outlets": 2
+ },
+ "businesswoman-chinese-indicted-lutnick-scandal": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 4,
+  "reason": "Lutnick says Megaspeed executive in Nvidia chip scandal will be indicted soon; new statement today.",
+  "outlets": 5
  }
 }
