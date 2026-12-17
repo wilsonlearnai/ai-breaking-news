@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-18T01:38:23+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50115548836",
+ "generated_myt": "2026-12-18T01:41:03+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50116568548",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-18T01:36:11+08:00",
-   "secs": 24.7,
-   "action": "Picked: Spotify will let you stream your own uploaded music and podcast files anywhere (3 outlet(s), AI: launch 4/5)",
-   "story_id": "20261218-0135-spotify-will-let-you-stream-your-own-upl"
+   "status": "skipped",
+   "last_myt": "2026-12-18T01:41:03+08:00",
+   "secs": 16.6,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T05:16:37+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261217-0515-google-launches-its-most-powerful-cyber"
-  },
   {
    "at": "2026-12-17T05:17:42+08:00",
    "agent": "designer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhDu4FEDNvW/",
    "secs": null,
    "story_id": "20261218-0135-spotify-will-let-you-stream-your-own-upl"
+  },
+  {
+   "at": "2026-12-18T01:41:03+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 16.6,
+   "story_id": null
   }
  ]
 }
