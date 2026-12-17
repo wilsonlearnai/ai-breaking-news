@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-17T07:07+08:00",
+ "generated_myt": "2026-12-17T08:05+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-17T07:05+08:00",
- "runs_24h": 291,
+ "last_run_myt": "2026-12-17T08:05+08:00",
+ "runs_24h": 290,
  "failed_runs_24h": 0,
- "avg_gap_min": 4.9,
- "max_gap_min": 5.4,
+ "avg_gap_min": 5.0,
+ "max_gap_min": 5.5,
  "stories_24h": {
-  "held": 16,
-  "ready": 13
+  "held": 15,
+  "ready": 14
  },
  "stories": [
-  {
-   "at": "2026-12-16T07:20+08:00",
-   "status": "held",
-   "headline": "Allstate investigates AI-driven cyberattacks, sees no material financial impact",
-   "why": "no real photo found for the poster"
-  },
   {
    "at": "2026-12-16T08:11+08:00",
    "status": "held",
@@ -185,10 +179,14 @@
    "status": "ready",
    "headline": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
    "why": ""
+  },
+  {
+   "at": "2026-12-17T07:35+08:00",
+   "status": "ready",
+   "headline": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say",
+   "why": ""
   }
  ],
- "failing_feeds": {
-  "SoyaCincau": "HTTP Error 403: Forbidden"
- },
+ "failing_feeds": {},
  "open_problems": {}
 }
