@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-18T03:32:40+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50138874732",
+ "generated_myt": "2026-12-18T03:35:57+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50139836950",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-18T03:31:53+08:00",
-   "secs": 48.8,
-   "action": "Picked: Senators Ask Nvidia’s Board and Others to Testify (4 outlet(s), AI: policy 4/5)",
-   "story_id": "20261218-0331-senators-ask-nvidia-s-board-and-others-t"
+   "status": "skipped",
+   "last_myt": "2026-12-18T03:35:57+08:00",
+   "secs": 16.4,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T00:03:22+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'I think these are coming very, very soon' (tra",
-   "secs": 6.1,
-   "story_id": "20261218-0001-alice-huang-to-be-indicted-very-soon-lut"
-  },
   {
    "at": "2026-12-18T00:03:33+08:00",
    "agent": "writer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261218-0331-senators-ask-nvidia-s-board-and-others-t"
+  },
+  {
+   "at": "2026-12-18T03:35:57+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 16.4,
+   "story_id": null
   }
  ]
 }
