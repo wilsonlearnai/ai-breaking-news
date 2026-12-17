@@ -691,5 +691,12 @@
   "status": "held",
   "headline": "AI startup Mercor confirms second cyberattack this year after Anthropic pause",
   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+ },
+ {
+  "id": "20261218-0645-elevated-errors-with-chatgpt-conversatio",
+  "at": "2026-12-18T06:45+08:00",
+  "status": "skipped",
+  "headline": "Elevated errors with ChatGPT conversations",
+  "why": "Source is only a routine status-page incident note with no numbers, dates, or concrete facts; the outage is already resolved and not a standalone news story."
  }
 ]

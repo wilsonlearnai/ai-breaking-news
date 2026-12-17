@@ -1,0 +1,33 @@
+{
+ "key": "chatgpt-conversations-elevated-errors",
+ "score": 11,
+ "outlets": 1,
+ "tech": 3,
+ "my": false,
+ "age_h": 4.3,
+ "headline": "Elevated errors with ChatGPT conversations",
+ "first_seen": "2026-12-17T18:25:41+00:00",
+ "sources": [
+  {
+   "outlet": "OpenAI status",
+   "title": "Elevated errors with ChatGPT conversations",
+   "url": "https://status.openai.com//incidents/01MA2FKGW2GF5JCKBP5WPB5PNC",
+   "date": "2026-12-17T18:25:41+00:00",
+   "summary": "Status: Resolved All affected services are operating normally again. Affected components Conversations (Operational)",
+   "image_url": "",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Ongoing ChatGPT degraded performance affecting conversations; users seeing responses cut off.",
+  "outlets": 1
+ }
+}

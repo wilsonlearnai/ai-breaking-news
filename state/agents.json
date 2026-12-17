@@ -1,20 +1,20 @@
 {
- "generated_myt": "2026-12-18T06:41:39+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50175215761",
+ "generated_myt": "2026-12-18T06:46:25+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50176097502",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-18T06:41:00+08:00",
-   "secs": 17.2,
-   "action": "Picked: AI startup Mercor confirms second cyberattack this year after Anthropic pause (2 outlet(s), AI: security 4/5)",
-   "story_id": "20261218-0640-ai-startup-mercor-confirms-second-cybera"
+   "last_myt": "2026-12-18T06:46:12+08:00",
+   "secs": 25.8,
+   "action": "Picked: Elevated errors with ChatGPT conversations (1 outlet(s), AI: security 4/5)",
+   "story_id": "20261218-0645-elevated-errors-with-chatgpt-conversatio"
   },
   "writer": {
-   "status": "ok",
-   "last_myt": "2026-12-18T06:41:24+08:00",
-   "secs": 18.7,
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is that Mercor confirmed its second cyberattack this year. · One poster states the CEO's confirma",
-   "story_id": "20261218-0640-ai-startup-mercor-confirms-second-cybera"
+   "status": "skipped",
+   "last_myt": "2026-12-18T06:46:25+08:00",
+   "secs": 7.9,
+   "action": "Skipped: Source is only a routine status-page incident note with no numbers, dates, or concrete facts; the outage is already resolved and not a standalone news ",
+   "story_id": "20261218-0645-elevated-errors-with-chatgpt-conversatio"
   },
   "checker": {
    "status": "ok",
@@ -46,22 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T03:32:40+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261218-0331-senators-ask-nvidia-s-board-and-others-t"
-  },
-  {
-   "at": "2026-12-18T03:35:57+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 16.4,
-   "story_id": null
-  },
   {
    "at": "2026-12-18T04:11:42+08:00",
    "agent": "scout",
@@ -525,6 +509,22 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261218-0640-ai-startup-mercor-confirms-second-cybera"
+  },
+  {
+   "at": "2026-12-18T06:46:12+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Elevated errors with ChatGPT conversations (1 outlet(s), AI: security 4/5)",
+   "secs": 25.8,
+   "story_id": "20261218-0645-elevated-errors-with-chatgpt-conversatio"
+  },
+  {
+   "at": "2026-12-18T06:46:25+08:00",
+   "agent": "writer",
+   "status": "skipped",
+   "action": "Skipped: Source is only a routine status-page incident note with no numbers, dates, or concrete facts; the outage is already resolved and not a standalone news ",
+   "secs": 7.9,
+   "story_id": "20261218-0645-elevated-errors-with-chatgpt-conversatio"
   }
  ]
 }

@@ -1,0 +1,14 @@
+{
+ "verdict": "skip",
+ "skip_reason": "Source is only a routine status-page incident note with no numbers, dates, or concrete facts; the outage is already resolved and not a standalone news story.",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "No single striking fact is supported by the source.",
+ "slide_plan_reason": "Skipped: status page gives no newsworthy specifics.",
+ "slides": [],
+ "caption_lines": [],
+ "hashtags": [],
+ "facts": []
+}

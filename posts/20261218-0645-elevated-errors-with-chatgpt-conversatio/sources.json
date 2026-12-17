@@ -1,0 +1,8 @@
+[
+ {
+  "outlet": "OpenAI status",
+  "url": "https://status.openai.com//incidents/01MA2FKGW2GF5JCKBP5WPB5PNC",
+  "title": "Elevated errors with ChatGPT conversations",
+  "text": "Availability metrics are reported at an aggregate level across all tiers, models and error types. Individual customer availability may vary depending on their subscription tier as well as the specific model and API features in use.\nAll affected services are operating normally again.\nAll affected services are operating normally again.\nSome ChatGPT responses may end early. We are monitoring recovery as error rates improve."
+ }
+]
