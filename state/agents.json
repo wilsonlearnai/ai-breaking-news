@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-18T02:23:49+08:00",
+ "generated_myt": "2026-12-18T02:24:10+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50124751975",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261218-0221-charles-schwab-says-thinkorswim-outage-c"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-18T01:38:23+08:00",
+   "status": "error",
+   "last_myt": "2026-12-18T02:24:10+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhDu4FEDNvW/",
-   "story_id": "20261218-0135-spotify-will-let-you-stream-your-own-upl"
+   "action": "Telegram FAILED; posted to Instagram https://www.instagram.com/p/DhD0H5-nfE3/",
+   "story_id": "20261218-0221-charles-schwab-says-thinkorswim-outage-c"
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T06:03:16+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 31.5,
-   "story_id": "20261217-0601-advancing-frontier-cyber-defense-with-ge"
-  },
   {
    "at": "2026-12-17T06:03:19+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Fixed after 1 rewrite",
    "secs": 6.1,
+   "story_id": "20261218-0221-charles-schwab-says-thinkorswim-outage-c"
+  },
+  {
+   "at": "2026-12-18T02:24:10+08:00",
+   "agent": "publisher",
+   "status": "error",
+   "action": "Telegram FAILED; posted to Instagram https://www.instagram.com/p/DhD0H5-nfE3/",
+   "secs": null,
    "story_id": "20261218-0221-charles-schwab-says-thinkorswim-outage-c"
   }
  ]
