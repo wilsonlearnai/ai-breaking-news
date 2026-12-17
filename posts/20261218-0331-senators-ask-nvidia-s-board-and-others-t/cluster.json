@@ -1,0 +1,63 @@
+{
+ "key": "board-nvidia-others-senators-testify",
+ "score": 33.7,
+ "outlets": 4,
+ "tech": 8,
+ "my": false,
+ "age_h": 2.3,
+ "headline": "Senators Ask Nvidia’s Board and Others to Testify",
+ "first_seen": "2026-12-17T17:11:42+00:00",
+ "sources": [
+  {
+   "outlet": "NYT",
+   "title": "Senators Ask Nvidia’s Board and Others to Testify",
+   "url": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html",
+   "date": "2026-12-17T17:41:16+00:00",
+   "summary": "Some are for closed-door interviews. The Senate Banking Committee also requested Nvidia’s general counsel and a Commerce Department official to appear in a public hearing.",
+   "image_url": "https://static01.nyt.com/images/2026/11/20/multimedia/17lutnick-live-Nvidia-testify/20biz-Nvidia-SEC-kblz-mediumSquareAt3X.jpg",
+   "readable": false,
+   "rel": 0.55
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "Nvidia Board, Top Attorney Summoned by US Senators to Testify",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-board-top-attorney-summoned-by-us-senators-to-testify",
+   "date": "2026-12-17T17:11:42+00:00",
+   "summary": "Several Nvidia Corp. board members and the chipmaker’s general counsel Tim Teter were summoned by US lawmakers to appear within the next six weeks at a public hearing as part of an ongoing investigation into the smuggling of advanced chips into China.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.5
+  },
+  {
+   "outlet": "TechCrunch",
+   "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+   "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+   "date": "2026-12-17T17:42:57+00:00",
+   "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.45
+  },
+  {
+   "outlet": "Reuters",
+   "title": "EXCLUSIVE: US Senate panel threatens to compel Nvidia board to testify on China chip exports",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdzdJaUdCUWV3VDJLTjQ3NVFTZGh6MGd0S2gwX2F6ejlDbUk3RzB0bS1fQ0NsNzhLT3RyTlREeG1qZ0Z4WktIc25lcFNqemh0SU0yWUpIWXF3RG5nYW50aGVWdHZ4ZFpxS3F1TWtfUkJ6V25wb0lYVEhWWHdJMlRQbXdDWHRQdzI2Zk1kOEpBZWFXVkNsRC1kNzFYTkNIWG95UEV4SDBVMEt4YUNJUll6LWdkX0s?oc=5",
+   "date": "2026-12-17T17:39:21+00:00",
+   "summary": "EXCLUSIVE: US Senate panel threatens to compel Nvidia board to testify on China chip exports Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.45
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "US Senate summons Nvidia board and counsel over chip smuggling investigation; hearing within six weeks.",
+  "outlets": 4
+ }
+}

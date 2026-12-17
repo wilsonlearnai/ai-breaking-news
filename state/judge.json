@@ -1370,5 +1370,12 @@
   "audience_fit": 4,
   "reason": "Mistral releases two new open-weight models to compete with Chinese rivals.",
   "outlets": 2
+ },
+ "board-nvidia-others-senators-testify": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "US Senate summons Nvidia board and counsel over chip smuggling investigation; hearing within six weeks.",
+  "outlets": 4
  }
 }
