@@ -1,35 +1,17 @@
 {
- "generated_myt": "2026-12-18T05:02+08:00",
+ "generated_myt": "2026-12-18T05:22+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-18T05:00+08:00",
+ "last_run_myt": "2026-12-18T05:20+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.5,
  "stories_24h": {
-  "held": 7,
-  "ready": 10
+  "ready": 10,
+  "held": 5
  },
  "stories": [
-  {
-   "at": "2026-12-17T05:05+08:00",
-   "status": "held",
-   "headline": "You can talk to Muse on Meta’s AI smart glasses now",
-   "why": "no real photo found for the poster"
-  },
-  {
-   "at": "2026-12-17T05:10+08:00",
-   "status": "held",
-   "headline": "Meta planned to scan and destroy books to train AI systems, documents show",
-   "why": "no real photo found for the poster"
-  },
-  {
-   "at": "2026-12-17T05:15+08:00",
-   "status": "ready",
-   "headline": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-   "why": ""
-  },
   {
    "at": "2026-12-17T06:01+08:00",
    "status": "ready",
@@ -113,6 +95,12 @@
    "status": "held",
    "headline": "Nvidia shares jump as Lutnick defends China chip controls",
    "why": "no real photo found for the poster"
+  },
+  {
+   "at": "2026-12-18T05:05+08:00",
+   "status": "ready",
+   "headline": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+   "why": ""
   }
  ],
  "failing_feeds": {},
