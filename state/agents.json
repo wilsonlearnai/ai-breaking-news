@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-18T03:22:59+08:00",
+ "generated_myt": "2026-12-18T03:23:06+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50136845063",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261218-0321-anthropic-offers-scientists-up-to-100-mi"
   },
   "publisher": {
-   "status": "error",
-   "last_myt": "2026-12-18T02:24:10+08:00",
+   "status": "held",
+   "last_myt": "2026-12-18T03:23:06+08:00",
    "secs": null,
-   "action": "Telegram FAILED; posted to Instagram https://www.instagram.com/p/DhD0H5-nfE3/",
-   "story_id": "20261218-0221-charles-schwab-says-thinkorswim-outage-c"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261218-0321-anthropic-offers-scientists-up-to-100-mi"
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T06:55:54+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 16.1,
-   "story_id": null
-  },
   {
    "at": "2026-12-17T07:35:52+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "error",
    "action": "Review failed: no slides to review",
    "secs": 0.1,
+   "story_id": "20261218-0321-anthropic-offers-scientists-up-to-100-mi"
+  },
+  {
+   "at": "2026-12-18T03:23:06+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261218-0321-anthropic-offers-scientists-up-to-100-mi"
   }
  ]
