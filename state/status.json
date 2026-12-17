@@ -1,23 +1,18 @@
 {
- "generated_myt": "2026-12-18T06:21+08:00",
+ "generated_myt": "2026-12-18T07:16+08:00",
  "workflow_state": "active",
- "runs_1h": 12,
- "last_run_myt": "2026-12-18T06:20+08:00",
- "runs_24h": 292,
+ "runs_1h": 13,
+ "last_run_myt": "2026-12-18T07:15+08:00",
+ "runs_24h": 293,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.5,
  "stories_24h": {
-  "ready": 10,
-  "held": 5
+  "ready": 9,
+  "held": 7,
+  "skipped": 1
  },
  "stories": [
-  {
-   "at": "2026-12-17T06:50+08:00",
-   "status": "ready",
-   "headline": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
-   "why": ""
-  },
   {
    "at": "2026-12-17T07:35+08:00",
    "status": "ready",
@@ -101,6 +96,24 @@
    "status": "ready",
    "headline": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
    "why": ""
+  },
+  {
+   "at": "2026-12-18T06:35+08:00",
+   "status": "held",
+   "headline": "Musk’s Grok Accused of Fueling Man’s Betting Habit, Suicide",
+   "why": "no real photo found for the poster"
+  },
+  {
+   "at": "2026-12-18T06:40+08:00",
+   "status": "held",
+   "headline": "AI startup Mercor confirms second cyberattack this year after Anthropic pause",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-18T06:45+08:00",
+   "status": "skipped",
+   "headline": "Elevated errors with ChatGPT conversations",
+   "why": "Source is only a routine status-page incident note with no numbers, dates, or concrete facts; the outage is already resolved and not a standalone news story."
   }
  ],
  "failing_feeds": {},
