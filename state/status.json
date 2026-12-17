@@ -1,29 +1,17 @@
 {
- "generated_myt": "2026-12-18T02:11+08:00",
+ "generated_myt": "2026-12-18T03:10+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-18T02:10+08:00",
+ "last_run_myt": "2026-12-18T03:10+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.5,
  "stories_24h": {
-  "held": 7,
+  "held": 6,
   "ready": 10
  },
  "stories": [
-  {
-   "at": "2026-12-17T02:31+08:00",
-   "status": "held",
-   "headline": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’",
-   "why": "HOLD: - allegation story with fewer than 2 readable outlets"
-  },
-  {
-   "at": "2026-12-17T02:35+08:00",
-   "status": "ready",
-   "headline": "Anthropic, Arm Partner on Standard for AI to Operate Devices",
-   "why": ""
-  },
   {
    "at": "2026-12-17T03:20+08:00",
    "status": "held",
@@ -113,8 +101,23 @@
    "status": "ready",
    "headline": "Spotify will let you stream your own uploaded music and podcast files anywhere",
    "why": ""
+  },
+  {
+   "at": "2026-12-18T02:21+08:00",
+   "status": "ready",
+   "headline": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+   "why": ""
   }
  ],
- "failing_feeds": {},
+ "failing_feeds": {
+  "The Star Tech": "HTTP Error 503: Service Unavailable",
+  "The Star": "HTTP Error 503: Service Unavailable",
+  "The Edge Malaysia": "HTTP Error 503: Service Unavailable",
+  "NST": "HTTP Error 503: Service Unavailable",
+  "Straits Times Tech": "HTTP Error 503: Service Unavailable",
+  "BusinessToday": "HTTP Error 503: Service Unavailable",
+  "Outage news": "HTTP Error 503: Service Unavailable",
+  "Reuters": "HTTP Error 503: Service Unavailable"
+ },
  "open_problems": {}
 }
