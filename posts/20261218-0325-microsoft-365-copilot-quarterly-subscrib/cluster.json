@@ -1,0 +1,43 @@
+{
+ "key": "information-microsoft-quarterly-sharply-subscriber",
+ "score": 17.0,
+ "outlets": 2,
+ "tech": 5,
+ "my": false,
+ "age_h": 1.0,
+ "headline": "Microsoft 365 Copilot quarterly subscriber growth slows sharply, The Information reports",
+ "first_seen": "2026-12-17T18:23:25+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Microsoft 365 Copilot quarterly subscriber growth slows sharply, The Information reports",
+   "url": "https://www.channelnewsasia.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-reports-6723876",
+   "date": "2026-12-17T18:23:25+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--9ZBS-rw2--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-17T182325Z_1_LYNXNPEMBG1Z5_RTROPTP_3_MICROSOFT-OUTAGES.JPG?itok=NveAsOnv",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Microsoft 365 Copilot quarterly subscriber growth slows sharply, The Information reports",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ3N6NUJ6X3I5eVEzbTVDUTYxY2JKN01GaXpoRVJNNXE3TEg0T0RMWWJkQWRpQURtVEQwQTExcVNwTFNXNGZTd1lfUkdPYnREN1VaM1dkVDh1M0R2SWNacjBhUkZYU3VWSlZWcE1NOG03SV9ZUTlsMklsdFVuUWlQTEtqR1hGdFhtc3NlSEUzbm4yb3o5TXRMOW05Tjg0NjhwcmMxZHZIQTVlVzlzaVhRcVlmNGtlRk5zekpEeA?oc=5",
+   "date": "2026-12-17T18:24:27+00:00",
+   "summary": "Microsoft 365 Copilot quarterly subscriber growth slows sharply, The Information reports Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 4,
+  "reason": "Report says Microsoft 365 Copilot subscriber growth slowed sharply; key AI revenue signal.",
+  "outlets": 2
+ }
+}

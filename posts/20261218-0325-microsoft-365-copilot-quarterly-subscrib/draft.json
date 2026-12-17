@@ -1,0 +1,66 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One concrete number: about 38 million Microsoft 365 Copilot subscribers, as reported by The Information.",
+ "slide_plan_reason": "The poster states the 38 million subscriber figure with attribution to The Information.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Microsoft\n据报 Copilot\n订阅约3800万",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Microsoft 365 Copilot",
+   "bg_query": "Microsoft headquarters Redmond",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月17日 —— 据 The Information 报道，Microsoft 365 Copilot 的订阅用户在9月底约有3800万。",
+  "The Information 引述两名知情人士称，该季度的增长明显放缓。",
+  "Microsoft 在10月的财报中没有披露这个数字，打破了过去三个季度的做法。",
+  "Microsoft 在职场 AI 工具市场面对来自 OpenAI、Anthropic 和 Google 的竞争。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Microsoft"
+ ],
+ "facts": [
+  {
+   "claim": "About 38 million subscribers at end of September, reported by The Information",
+   "verbatim": "Microsoft had about 38 million subscribers for its Microsoft 365 Copilot AI assistant at the end of September",
+   "url": "https://www.channelnewsasia.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-reports-6723876"
+  },
+  {
+   "claim": "Growth slowdown, citing two people",
+   "verbatim": "a sharp quarterly growth slowdown, The Information reported on Thursday, citing two people with knowledge of the figures",
+   "url": "https://www.channelnewsasia.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-reports-6723876"
+  },
+  {
+   "claim": "Figure not disclosed in October earnings report",
+   "verbatim": "The company did not disclose the figure in its October earnings report, breaking its practice over the previous three quarters",
+   "url": "https://www.channelnewsasia.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-reports-6723876"
+  },
+  {
+   "claim": "Competition from OpenAI, Anthropic and Google",
+   "verbatim": "as it faces growing competition from OpenAI, Anthropic and Google in the market for workplace AI tools",
+   "url": "https://www.channelnewsasia.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-reports-6723876"
+  }
+ ]
+}

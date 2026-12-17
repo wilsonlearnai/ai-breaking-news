@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-18T03:23:06+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50136845063",
+ "generated_myt": "2026-12-18T03:27:05+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50137843555",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-18T03:21:41+08:00",
-   "secs": 30.6,
-   "action": "Picked: Anthropic offers scientists up to $100 million in grants to test biology 'conjectures' (3 outlet(s), AI: funding 4/5)",
-   "story_id": "20261218-0321-anthropic-offers-scientists-up-to-100-mi"
+   "last_myt": "2026-12-18T03:26:07+08:00",
+   "secs": 21.4,
+   "action": "Picked: Microsoft 365 Copilot quarterly subscriber growth slows sharply, The Information reports (2 outlet(s), AI: market 4/5)",
+   "story_id": "20261218-0325-microsoft-365-copilot-quarterly-subscrib"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-18T03:22:58+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261218-0321-anthropic-offers-scientists-up-to-100-mi"
+   "last_myt": "2026-12-18T03:26:29+08:00",
+   "secs": 16.2,
+   "action": "Wrote 1 poster + caption (numbers · One concrete number: about 38 million Microsoft 365 Copilot subscribers, as reported by The Informat · The poster states the",
+   "story_id": "20261218-0325-microsoft-365-copilot-quarterly-subscrib"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-18T03:21:55+08:00",
+   "last_myt": "2026-12-18T03:26:29+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261218-0321-anthropic-offers-scientists-up-to-100-mi"
+   "story_id": "20261218-0325-microsoft-365-copilot-quarterly-subscrib"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-18T03:22:59+08:00",
-   "secs": 1.4,
-   "action": "no real photo found for the poster",
-   "story_id": "20261218-0321-anthropic-offers-scientists-up-to-100-mi"
+   "status": "ok",
+   "last_myt": "2026-12-18T03:27:01+08:00",
+   "secs": 20.6,
+   "action": "Rendered 1 slides",
+   "story_id": "20261218-0325-microsoft-365-copilot-quarterly-subscrib"
   },
   "reviewer": {
-   "status": "error",
-   "last_myt": "2026-12-18T03:22:59+08:00",
-   "secs": 0.1,
-   "action": "Review failed: no slides to review",
-   "story_id": "20261218-0321-anthropic-offers-scientists-up-to-100-mi"
+   "status": "ok",
+   "last_myt": "2026-12-18T03:27:05+08:00",
+   "secs": 3.4,
+   "action": "Looks good",
+   "story_id": "20261218-0325-microsoft-365-copilot-quarterly-subscrib"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T07:35:52+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say (2 outlet(s), AI: deal 4/5)",
-   "secs": 15.8,
-   "story_id": "20261217-0735-exclusive-spacex-developing-in-house-ai"
-  },
-  {
-   "at": "2026-12-17T07:36:12+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single fact is SpaceX developing an in-house AI chip with Broadcom, per two sources. · One standalone fact: SpaceX and B",
-   "secs": 15.2,
-   "story_id": "20261217-0735-exclusive-spacex-developing-in-house-ai"
-  },
-  {
-   "at": "2026-12-17T07:36:12+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261217-0735-exclusive-spacex-developing-in-house-ai"
-  },
-  {
-   "at": "2026-12-17T07:36:44+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 18.4,
-   "story_id": "20261217-0735-exclusive-spacex-developing-in-house-ai"
-  },
-  {
-   "at": "2026-12-17T07:36:47+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 3.2,
-   "story_id": "20261217-0735-exclusive-spacex-developing-in-house-ai"
-  },
   {
    "at": "2026-12-17T07:37:06+08:00",
    "agent": "publisher",
@@ -525,6 +485,46 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261218-0321-anthropic-offers-scientists-up-to-100-mi"
+  },
+  {
+   "at": "2026-12-18T03:26:07+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Microsoft 365 Copilot quarterly subscriber growth slows sharply, The Information reports (2 outlet(s), AI: market 4/5)",
+   "secs": 21.4,
+   "story_id": "20261218-0325-microsoft-365-copilot-quarterly-subscrib"
+  },
+  {
+   "at": "2026-12-18T03:26:29+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · One concrete number: about 38 million Microsoft 365 Copilot subscribers, as reported by The Informat · The poster states the",
+   "secs": 16.2,
+   "story_id": "20261218-0325-microsoft-365-copilot-quarterly-subscrib"
+  },
+  {
+   "at": "2026-12-18T03:26:29+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261218-0325-microsoft-365-copilot-quarterly-subscrib"
+  },
+  {
+   "at": "2026-12-18T03:27:01+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 20.6,
+   "story_id": "20261218-0325-microsoft-365-copilot-quarterly-subscrib"
+  },
+  {
+   "at": "2026-12-18T03:27:05+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.4,
+   "story_id": "20261218-0325-microsoft-365-copilot-quarterly-subscrib"
   }
  ]
 }
