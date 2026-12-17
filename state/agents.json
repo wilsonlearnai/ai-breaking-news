@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-18T00:37:46+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50102790820",
+ "generated_myt": "2026-12-18T00:41:10+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50103880972",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-18T00:36:24+08:00",
-   "secs": 24.6,
-   "action": "Picked: Lutnick says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted (5 outlet(s), AI: legal 4/5)",
-   "story_id": "20261218-0035-lutnick-says-alice-huang-chinese-busines"
+   "status": "skipped",
+   "last_myt": "2026-12-18T00:41:10+08:00",
+   "secs": 16.2,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T05:07:33+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.0,
-   "story_id": "20261217-0505-you-can-talk-to-muse-on-meta-s-ai-smart"
-  },
   {
    "at": "2026-12-17T05:07:37+08:00",
    "agent": "publisher",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261218-0035-lutnick-says-alice-huang-chinese-busines"
+  },
+  {
+   "at": "2026-12-18T00:41:10+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 16.2,
+   "story_id": null
   }
  ]
 }
