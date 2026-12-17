@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-18T03:27:05+08:00",
+ "generated_myt": "2026-12-18T03:27:29+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50137843555",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261218-0325-microsoft-365-copilot-quarterly-subscrib"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-18T03:23:06+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-18T03:27:29+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261218-0321-anthropic-offers-scientists-up-to-100-mi"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhD7Xt6GLOk/",
+   "story_id": "20261218-0325-microsoft-365-copilot-quarterly-subscrib"
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T07:37:06+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhBzJcbHz6m/",
-   "secs": null,
-   "story_id": "20261217-0735-exclusive-spacex-developing-in-house-ai"
-  },
   {
    "at": "2026-12-17T07:40:53+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 3.4,
+   "story_id": "20261218-0325-microsoft-365-copilot-quarterly-subscrib"
+  },
+  {
+   "at": "2026-12-18T03:27:29+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhD7Xt6GLOk/",
+   "secs": null,
    "story_id": "20261218-0325-microsoft-365-copilot-quarterly-subscrib"
   }
  ]
