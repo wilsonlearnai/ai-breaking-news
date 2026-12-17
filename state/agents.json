@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-18T05:51:52+08:00",
+ "generated_myt": "2026-12-18T05:52:17+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50166042912",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "ok",
-   "last_myt": "2026-12-18T05:07:18+08:00",
+   "last_myt": "2026-12-18T05:52:17+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhEGzGpDByK/",
-   "story_id": "20261218-0505-lutnick-faces-calls-to-quit-as-he-reject"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhEL8FapF3-/",
+   "story_id": "20261218-0550-that-s-not-nice-six-takeaways-from-howa"
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T03:21:55+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261218-0321-anthropic-offers-scientists-up-to-100-mi"
-  },
   {
    "at": "2026-12-18T03:22:41+08:00",
    "agent": "designer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good (1 small notes)",
    "secs": 3.9,
+   "story_id": "20261218-0550-that-s-not-nice-six-takeaways-from-howa"
+  },
+  {
+   "at": "2026-12-18T05:52:17+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhEL8FapF3-/",
+   "secs": null,
    "story_id": "20261218-0550-that-s-not-nice-six-takeaways-from-howa"
   }
  ]
