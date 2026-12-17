@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and has a clear hook. The face matches Lutnick, who is named in the headline. The one problem is the background, which is a ghosted, zoomed face and not a chip image. It must be replaced before posting.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The background is a huge, blurred close-up of a face (a hand, an eye and a bearded mouth) behind the Lutnick portrait. It reads as a ghosted double image or a second person. It does not show the H200 chip, so the background does not fit the story.",
+   "fix": "Replace the background with a clean Nvidia H200 / chip image, or a plain dark gradient. Remove the enlarged face."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "key": "controls-defends-lutnick-nvidia-shares",
+ "score": 17.2,
+ "outlets": 2,
+ "tech": 8,
+ "my": false,
+ "age_h": 1.8,
+ "headline": "Nvidia shares jump as Lutnick defends China chip controls",
+ "first_seen": "2026-12-17T19:11:30+00:00",
+ "sources": [
+  {
+   "outlet": "Reuters",
+   "title": "Nvidia shares jump as Lutnick defends China chip controls",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmJLemlPaE03SzVpaGVvSWNBaGZ3SDZ4MXZMa09fc2pjVW9FZ292WGl5aEZlQ3hQNHVOSTB6REdoNUl3MGIwMFNXN2diZG16eFM0WHdMV3ZMWGhMd3FydU9VWTJlR3VUTVA1SVhHSmVfOHRCYWJyRUloWHgwdE5ZSkQ1T0NhRk16RzgtZEJvNlhaZFpzYmlWM0RkcXZzOFE2N2dBb2xfSVQ?oc=5",
+   "date": "2026-12-17T19:11:30+00:00",
+   "summary": "Nvidia shares jump as Lutnick defends China chip controls Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "Nvidia shares jump as Lutnick defends China chip controls",
+   "url": "https://www.channelnewsasia.com/business/nvidia-shares-jump-lutnick-defends-china-chip-controls-6723681",
+   "date": "2026-12-17T20:49:33+00:00",
+   "summary": "The rally reflected hopes that the AI bellwether could navigate a widening national security scandal without jeopardising its leadership in advanced chips.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--585qwgZH--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-17T170117Z_2_LYNXNPEMBG1PQ_RTROPTP_3_NVIDIA-CEO-LUTNICK.JPG?itok=lS14lRTd",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 4,
+  "reason": "Nvidia shares jump as Lutnick defends China chip export controls amid scandal.",
+  "outlets": 2
+ }
+}

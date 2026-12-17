@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "18 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Lutnick 称\nH200 获批售华\n约12.7万颗",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "person",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261218-0500-nvidia-shares-jump-as-lutnick-defends-ch/face_HowardLutnick.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/9/93/Howard_Lutnick_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "crop": [
+    100,
+    50,
+    15
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261218-0500-nvidia-shares-jump-as-lutnick-defends-ch/photo1.jpg",
+   "bg_credit": "背景：CNA Tech",
+   "_bg_src": "https://dam.mediacorp.sg/image/upload/s--YW3K6h2c--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-17T170117Z_2_LYNXNPEMBG1PQ_RTROPTP_3_NVIDIA-CEO-LUTNICK.JPG?itok=Jag4DMEr",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261218-0500-nvidia-shares-jump-as-lutnick-defends-ch/cut_main.png"
+  }
+ ]
+}
