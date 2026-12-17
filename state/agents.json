@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-18T05:07:18+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50157424064",
+ "generated_myt": "2026-12-18T05:11:27+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50158418817",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-18T05:06:10+08:00",
-   "secs": 23.7,
-   "action": "Picked: Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing (1 outlet(s), AI: policy 4/5)",
-   "story_id": "20261218-0505-lutnick-faces-calls-to-quit-as-he-reject"
+   "status": "skipped",
+   "last_myt": "2026-12-18T05:11:27+08:00",
+   "secs": 33.8,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T02:23:37+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261218-0221-charles-schwab-says-thinkorswim-outage-c"
-  },
   {
    "at": "2026-12-18T02:23:49+08:00",
    "agent": "reviewer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhEGzGpDByK/",
    "secs": null,
    "story_id": "20261218-0505-lutnick-faces-calls-to-quit-as-he-reject"
+  },
+  {
+   "at": "2026-12-18T05:11:27+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 33.8,
+   "story_id": null
   }
  ]
 }
