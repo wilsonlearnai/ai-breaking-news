@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-18T04:06+08:00",
+ "generated_myt": "2026-12-18T05:02+08:00",
  "workflow_state": "active",
- "runs_1h": 13,
- "last_run_myt": "2026-12-18T04:05+08:00",
+ "runs_1h": 12,
+ "last_run_myt": "2026-12-18T05:00+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.5,
  "stories_24h": {
-  "ready": 10,
-  "held": 5
+  "held": 7,
+  "ready": 10
  },
  "stories": [
-  {
-   "at": "2026-12-17T04:20+08:00",
-   "status": "ready",
-   "headline": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "why": ""
-  },
   {
    "at": "2026-12-17T05:05+08:00",
    "status": "held",
@@ -101,6 +95,24 @@
    "status": "held",
    "headline": "Senators Ask Nvidia’s Board and Others to Testify",
    "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-18T04:10+08:00",
+   "status": "ready",
+   "headline": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
+   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'The president runs it, and the trade team makes de' (translate it into Chinese))"
+  },
+  {
+   "at": "2026-12-18T04:55+08:00",
+   "status": "held",
+   "headline": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide",
+   "why": "no real photo found for the poster"
+  },
+  {
+   "at": "2026-12-18T05:00+08:00",
+   "status": "held",
+   "headline": "Nvidia shares jump as Lutnick defends China chip controls",
+   "why": "no real photo found for the poster"
   }
  ],
  "failing_feeds": {},
