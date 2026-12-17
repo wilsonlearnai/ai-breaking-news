@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-18T05:06:59+08:00",
+ "generated_myt": "2026-12-18T05:07:18+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50157424064",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261218-0505-lutnick-faces-calls-to-quit-as-he-reject"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-18T05:02:51+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-18T05:07:18+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261218-0500-nvidia-shares-jump-as-lutnick-defends-ch"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhEGzGpDByK/",
+   "story_id": "20261218-0505-lutnick-faces-calls-to-quit-as-he-reject"
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T02:23:29+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The background is an old typed document or archival photo with visible text and a ghosted image behin",
-   "secs": 5.9,
-   "story_id": "20261218-0221-charles-schwab-says-thinkorswim-outage-c"
-  },
   {
    "at": "2026-12-18T02:23:37+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 3.2,
+   "story_id": "20261218-0505-lutnick-faces-calls-to-quit-as-he-reject"
+  },
+  {
+   "at": "2026-12-18T05:07:18+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhEGzGpDByK/",
+   "secs": null,
    "story_id": "20261218-0505-lutnick-faces-calls-to-quit-as-he-reject"
   }
  ]
