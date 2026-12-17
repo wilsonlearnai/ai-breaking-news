@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-18T05:52:17+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50166042912",
+ "generated_myt": "2026-12-18T05:56:03+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50166966011",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-18T05:51:08+08:00",
-   "secs": 24.8,
-   "action": "Picked: 'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel (1 outlet(s), AI: policy 4/5)",
-   "story_id": "20261218-0550-that-s-not-nice-six-takeaways-from-howa"
+   "status": "skipped",
+   "last_myt": "2026-12-18T05:56:03+08:00",
+   "secs": 18.8,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T03:22:41+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 31.2,
-   "story_id": "20261218-0321-anthropic-offers-scientists-up-to-100-mi"
-  },
   {
    "at": "2026-12-18T03:22:51+08:00",
    "agent": "reviewer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhEL8FapF3-/",
    "secs": null,
    "story_id": "20261218-0550-that-s-not-nice-six-takeaways-from-howa"
+  },
+  {
+   "at": "2026-12-18T05:56:03+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 18.8,
+   "story_id": null
   }
  ]
 }
