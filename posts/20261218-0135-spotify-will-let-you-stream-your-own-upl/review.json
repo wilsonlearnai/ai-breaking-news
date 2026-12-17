@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The poster is mostly good. The headline is fully readable, and the Spotify app photo fits the story. There are no blank areas, no cut-off text and no raw English. The only issue is a minor one: the headline wording is ambiguous about who gets the 100 hours.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "The headline is ambiguous. \"Premium 100小时\" doesn't say who gets the 100 hours or what the limit applies to, so the striking fact is unclear.",
+   "fix": "Reword so the limit is clear, e.g. \"Spotify Premium 用户可上传 100 小时个人音频\"."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

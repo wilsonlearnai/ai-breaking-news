@@ -1307,5 +1307,33 @@
   "audience_fit": 3,
   "reason": "Feature on fired Apple workers forming a co-op; no concrete major new event.",
   "outlets": 1
+ },
+ "expected-investors-openai-posting-retail": {
+  "breaking": true,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Job posting hints OpenAI courting retail investors before expected IPO; signal, not confirmed filing.",
+  "outlets": 1
+ },
+ "chatgpt-conversations-elevated-errors": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Ongoing ChatGPT degraded performance affecting conversations; users seeing responses cut off.",
+  "outlets": 1
+ },
+ "election-global-post": {
+  "breaking": false,
+  "type": "pr",
+  "audience_fit": 2,
+  "reason": "OpenAI self-published election report; retrospective, company messaging.",
+  "outlets": 1
+ },
+ "ardian-cybersecurity-incident-investment-manager": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Major cybersecurity incident at Ardian, a large French investment firm, reported today.",
+  "outlets": 2
  }
 }

@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "18 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Spotify 开放\n上传个人音频\nPremium 100小时",
+   "layout": "poster",
+   "source": "The Verge / TechCrunch / Engadget",
+   "cutout_kind": "object",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261218-0135-spotify-will-let-you-stream-your-own-upl/web_1deddb99.jpg",
+   "credit": "图片：PCMag",
+   "_src": "https://www.pcmag.com/news/spotifys-ios-app-just-got-a-lot-more-useful",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

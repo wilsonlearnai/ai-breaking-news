@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single striking fact is Spotify's new upload limits of 10 hours for Free and 100 hours for Premium.",
+ "slide_plan_reason": "One poster: Spotify lets users upload own audio, with 10 and 100 hour limits.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Spotify 开放\n上传个人音频\nPremium 100小时",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "TechCrunch / Engadget / The Verge",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Spotify app on smartphone",
+   "bg_query": "Spotify headquarters Stockholm",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月18日 —— Spotify 宣布，用户现在可以上传并在不同设备上串流自己的音频文件。",
+  "Free 用户可上传 10 小时音频，Premium 用户为 100 小时。用户可与最多 10 人分享这些文件。",
+  "上传的音频不会出现在搜索、推荐或排行榜，也无法获得版税或变现。",
+  "此前，用户只能在上传文件的同一设备上收听 Local Files。已有的 Local Files 不计入上传限额。",
+  "新功能正在向部分市场 18 岁以上的 Free 和 Premium 用户推出，支持手机和桌面版。",
+  "来源：TechCrunch / Engadget / The Verge"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Spotify"
+ ],
+ "facts": [
+  {
+   "claim": "Free 10 hours, Premium 100 hours",
+   "verbatim": "Free users getting 10 hours of audio while Premium users get 100 hours",
+   "url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/"
+  },
+  {
+   "claim": "Share with up to 10 people",
+   "verbatim": "Users can share their audio files with up to 10 people",
+   "url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/"
+  },
+  {
+   "claim": "No royalties, not in search, recommendations, charts",
+   "verbatim": "imported audio doesn’t earn royalties and can’t be monetized. Uploaded files don’t appear in search, recommendations, or charts",
+   "url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/"
+  },
+  {
+   "claim": "Previously only same device",
+   "verbatim": "they could only listen to them on the same device they were uploaded from",
+   "url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/"
+  },
+  {
+   "claim": "Existing local files not counted",
+   "verbatim": "which won’t count toward the upload limit and will continue playing on the devices where they were originally added",
+   "url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/"
+  },
+  {
+   "claim": "Rollout markets and ages",
+   "verbatim": "rolling out on mobile and desktop to Free and Premium listeners aged 18+ in select markets",
+   "url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/"
+  }
+ ]
+}

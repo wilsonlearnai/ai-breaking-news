@@ -1,0 +1,53 @@
+{
+ "key": "anywhere-podcast-spotify-stream-uploaded",
+ "score": 15.1,
+ "outlets": 3,
+ "tech": 4,
+ "my": false,
+ "age_h": 2.9,
+ "headline": "Spotify will let you stream your own uploaded music and podcast files anywhere",
+ "first_seen": "2026-12-17T14:39:21+00:00",
+ "sources": [
+  {
+   "outlet": "The Verge",
+   "title": "Spotify will let you stream your own uploaded music and podcast files anywhere",
+   "url": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
+   "date": "2026-12-17T15:41:55+00:00",
+   "summary": "Spotify is rolling out a local files update on mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so you can listen to it on other devices, like your phone, smart home speaker, TV, or anywhere else where you can stream Spotify. Uploaded audio won't […]",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.92
+  },
+  {
+   "outlet": "TechCrunch",
+   "title": "Spotify now lets users upload and stream their own audio across devices",
+   "url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/",
+   "date": "2026-12-17T14:39:21+00:00",
+   "summary": "With this update, Spotify is playing catchup with its rivals YouTube Music and Apple Music, both of which already offer ways for users to upload and access their personal music libraries across devices.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.76
+  },
+  {
+   "outlet": "Engadget",
+   "title": "Spotify will let you stream imported audio files on other devices",
+   "url": "https://www.engadget.com/2349286/spotify-will-let-you-stream-imported-audio-files-on-other-devices/",
+   "date": "2026-12-17T16:14:32+00:00",
+   "summary": "Spotify is revamping its Local Files feature, which will let you share uploads with up to 10 other people.",
+   "image_url": "https://www.engadget.com/img/gallery/spotify-will-let-you-stream-imported-audio-files-on-other-devices/l-intro-1797523938.jpg",
+   "readable": true,
+   "rel": 0.67
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "Spotify rolls out cloud upload of local files for all users, catching up to rivals.",
+  "outlets": 3
+ }
+}
