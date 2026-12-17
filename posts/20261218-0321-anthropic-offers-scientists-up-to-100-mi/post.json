@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "18 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Anthropic 拨\nUS$10000万 资助\n科学家验证",
+   "layout": "poster",
+   "source": "Wired",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261218-0321-anthropic-offers-scientists-up-to-100-mi/web_3089782c.jpg",
+   "credit": "图片：Notebookcheck",
+   "_src": "https://www.notebookcheck.net/Anthropic-launches-free-Android-AI-chatbot-app-powered-by-Claude-3-5-Sonnet.865019.0.html",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261218-0321-anthropic-offers-scientists-up-to-100-mi/web_acdf40b8.jpg",
+   "bg_credit": "背景：The Batlin Group",
+   "_bg_src": "https://batlingroup.com/blog/anthropic-crosses-1-million-sq-ft-in-san-francisco-ai-giants-massive-office-expansion-on-ai-alley-2026",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261218-0321-anthropic-offers-scientists-up-to-100-mi/cut_main.png"
+  }
+ ]
+}

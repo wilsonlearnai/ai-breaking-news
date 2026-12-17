@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and has a clear hook. The main problem is the smudged, ghosted logo graphic used as the picture. The 'US$10000万' amount is also awkward and worth tidying.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The main picture is a pasted Anthropic logo illustration inside a white head silhouette. It has smudged, ghosted edges and looks like a low-quality graphic placed on a dark building photo. It doesn't look like a real news photo.",
+   "fix": "Replace it with a clean, sharp photo (e.g. Anthropic office or a scientist in a lab), or use a crisp official logo without smudging."
+  },
+  {
+   "slide": 1,
+   "kind": "other",
+   "severity": "minor",
+   "detail": "The headline reads 'US$10000万', which is an awkward mix of Arabic digits and 万. Readers will stumble on it.",
+   "fix": "Write it as 'US$1亿' or 'US$100M' so the amount reads naturally."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

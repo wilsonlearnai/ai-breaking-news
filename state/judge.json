@@ -1342,5 +1342,33 @@
   "audience_fit": 3,
   "reason": "Minor product feature update (dictation, more languages), not major news; solid industry interest only.",
   "outlets": 2
+ },
+ "anthropic-biology-conjectures-million-scientists": {
+  "breaking": true,
+  "type": "funding",
+  "audience_fit": 4,
+  "reason": "Anthropic announces up to $100 million science grants for biology research.",
+  "outlets": 3
+ },
+ "information-microsoft-quarterly-sharply-subscriber": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 4,
+  "reason": "Report says Microsoft 365 Copilot subscriber growth slowed sharply; key AI revenue signal.",
+  "outlets": 2
+ },
+ "finance-google-insights.-instant-market": {
+  "breaking": false,
+  "type": "launch",
+  "audience_fit": 2,
+  "reason": "Minor app expansion: Google Finance app arrives on iOS.",
+  "outlets": 2
+ },
+ "china-dominance-mistral-models-takes": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "Mistral releases two new open-weight models to compete with Chinese rivals.",
+  "outlets": 2
  }
 }

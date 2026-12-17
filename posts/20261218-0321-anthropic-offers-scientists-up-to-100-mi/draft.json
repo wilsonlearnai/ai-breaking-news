@@ -1,0 +1,67 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The up to US$100M grant figure is the single striking number that stands on its own.",
+ "slide_plan_reason": "One poster: Anthropic offers up to US$100M in grants for scientists to test biology conjectures.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Anthropic 提供\n最高 US$100M\n资助科学家",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters / Wired",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Anthropic office building",
+   "bg_query": "Anthropic headquarters San Francisco",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月17日 —— Anthropic 周四推出 Claude Conjectures,提供最高 US$100M 的资助,让科学家测试 AI 找出的生物学研究候选项目。",
+  "Claude Conjectures 是一个公开目录,收录数百个由 AI 找出的生物学研究候选项目。",
+  "据 CNA 报道,Anthropic 的 molecular biology 团队过去两个月使用数千个 Claude agents 分析公开的 genomics 数据,把数万条线索缩减为尚未经实验证实的「conjectures」。",
+  "据 Wired 报道,每个获接受的项目将获得 US$120,000 现金,另加 US$100,000 的 Claude credits。",
+  "此前,Wired 报道这些 conjectures 需要通过实验室实验来确认。",
+  "来源:CNA / Reuters / Wired"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Anthropic"
+ ],
+ "facts": [
+  {
+   "claim": "Anthropic launched Claude Conjectures offering up to $100 million in grants",
+   "verbatim": "Anthropic on Thursday launched Claude Conjectures, an open catalog of several hundred AI-identified biological research candidates, offering up to $100 million in grants for scientists to test them.",
+   "url": "https://www.channelnewsasia.com/business/anthropic-offers-scientists-up-100-million-in-grants-test-biology-conjectures-6723886"
+  },
+  {
+   "claim": "Thousands of Claude agents mined genomics data over two months",
+   "verbatim": "Anthropic's molecular biology team used thousands of Claude agents to mine public genomics data, narrowing tens of thousands of leads into refined \"conjectures\" not yet confirmed by experiment.",
+   "url": "https://www.channelnewsasia.com/business/anthropic-offers-scientists-up-100-million-in-grants-test-biology-conjectures-6723886"
+  },
+  {
+   "claim": "Each accepted project gets $120,000 cash plus $100,000 Claude credits",
+   "verbatim": "Each accepted project will get an initial cash award of $120,000 plus $100,000 in Claude credits.",
+   "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+  },
+  {
+   "claim": "Conjectures need lab confirmation",
+   "verbatim": "The conjectures need to be confirmed by actual lab experiments, though, and Anthropic is offering grants to researchers",
+   "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+  }
+ ]
+}

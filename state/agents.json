@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-18T02:26:00+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50125762143",
+ "generated_myt": "2026-12-18T03:22:59+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50136845063",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-18T02:26:00+08:00",
-   "secs": 17.0,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-18T03:21:41+08:00",
+   "secs": 30.6,
+   "action": "Picked: Anthropic offers scientists up to $100 million in grants to test biology 'conjectures' (3 outlet(s), AI: funding 4/5)",
+   "story_id": "20261218-0321-anthropic-offers-scientists-up-to-100-mi"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-18T02:23:37+08:00",
+   "last_myt": "2026-12-18T03:22:58+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261218-0221-charles-schwab-says-thinkorswim-outage-c"
+   "story_id": "20261218-0321-anthropic-offers-scientists-up-to-100-mi"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-18T02:22:01+08:00",
+   "last_myt": "2026-12-18T03:21:55+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261218-0221-charles-schwab-says-thinkorswim-outage-c"
+   "story_id": "20261218-0321-anthropic-offers-scientists-up-to-100-mi"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-18T02:23:23+08:00",
-   "secs": 67.1,
-   "action": "Rendered 1 slides",
-   "story_id": "20261218-0221-charles-schwab-says-thinkorswim-outage-c"
+   "status": "held",
+   "last_myt": "2026-12-18T03:22:59+08:00",
+   "secs": 1.4,
+   "action": "no real photo found for the poster",
+   "story_id": "20261218-0321-anthropic-offers-scientists-up-to-100-mi"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-18T02:23:49+08:00",
-   "secs": 6.1,
-   "action": "Fixed after 1 rewrite",
-   "story_id": "20261218-0221-charles-schwab-says-thinkorswim-outage-c"
+   "status": "error",
+   "last_myt": "2026-12-18T03:22:59+08:00",
+   "secs": 0.1,
+   "action": "Review failed: no slides to review",
+   "story_id": "20261218-0321-anthropic-offers-scientists-up-to-100-mi"
   },
   "publisher": {
    "status": "error",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T06:03:40+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhBocteEf_u/",
-   "secs": null,
-   "story_id": "20261217-0601-advancing-frontier-cyber-defense-with-ge"
-  },
-  {
-   "at": "2026-12-17T06:05:57+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 16.2,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-17T06:51:16+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing (1 outlet(s), AI: people 4/5)",
-   "secs": 25.1,
-   "story_id": "20261217-0650-nvidia-boss-huang-admitted-more-sexual-e"
-  },
-  {
-   "at": "2026-12-17T06:51:35+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The most solid, confirmed fact is that New York's attorney general opened an investigation into Nvid · One poster states the",
-   "secs": 13.9,
-   "story_id": "20261217-0650-nvidia-boss-huang-admitted-more-sexual-e"
-  },
-  {
-   "at": "2026-12-17T06:51:35+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261217-0650-nvidia-boss-huang-admitted-more-sexual-e"
-  },
-  {
-   "at": "2026-12-17T06:52:20+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 31.6,
-   "story_id": "20261217-0650-nvidia-boss-huang-admitted-more-sexual-e"
-  },
-  {
-   "at": "2026-12-17T06:52:25+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good (1 small notes)",
-   "secs": 5.0,
-   "story_id": "20261217-0650-nvidia-boss-huang-admitted-more-sexual-e"
-  },
-  {
-   "at": "2026-12-17T06:52:48+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhBuEmQIYru/",
-   "secs": null,
-   "story_id": "20261217-0650-nvidia-boss-huang-admitted-more-sexual-e"
-  },
   {
    "at": "2026-12-17T06:55:54+08:00",
    "agent": "scout",
@@ -525,6 +461,70 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 17.0,
    "story_id": null
+  },
+  {
+   "at": "2026-12-18T03:21:41+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Anthropic offers scientists up to $100 million in grants to test biology 'conjectures' (3 outlet(s), AI: funding 4/5)",
+   "secs": 30.6,
+   "story_id": "20261218-0321-anthropic-offers-scientists-up-to-100-mi"
+  },
+  {
+   "at": "2026-12-18T03:21:55+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The US$100M grant figure is the single striking number that stands on its own. · One poster: Anthropic offers up to US$100M ",
+   "secs": 9.3,
+   "story_id": "20261218-0321-anthropic-offers-scientists-up-to-100-mi"
+  },
+  {
+   "at": "2026-12-18T03:21:55+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261218-0321-anthropic-offers-scientists-up-to-100-mi"
+  },
+  {
+   "at": "2026-12-18T03:22:41+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 31.2,
+   "story_id": "20261218-0321-anthropic-offers-scientists-up-to-100-mi"
+  },
+  {
+   "at": "2026-12-18T03:22:51+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The main picture is a pasted Anthropic logo illustration inside a white head silhouette. It has smudg",
+   "secs": 9.2,
+   "story_id": "20261218-0321-anthropic-offers-scientists-up-to-100-mi"
+  },
+  {
+   "at": "2026-12-18T03:22:58+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261218-0321-anthropic-offers-scientists-up-to-100-mi"
+  },
+  {
+   "at": "2026-12-18T03:22:59+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 1.4,
+   "story_id": "20261218-0321-anthropic-offers-scientists-up-to-100-mi"
+  },
+  {
+   "at": "2026-12-18T03:22:59+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.1,
+   "story_id": "20261218-0321-anthropic-offers-scientists-up-to-100-mi"
   }
  ]
 }
