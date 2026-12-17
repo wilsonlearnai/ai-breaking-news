@@ -1,0 +1,33 @@
+{
+ "key": "before-defense-howard-lutnick-takeaways",
+ "score": 15.4,
+ "outlets": 1,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.6,
+ "headline": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+ "first_seen": "2026-12-17T21:15:30+00:00",
+ "sources": [
+  {
+   "outlet": "CNBC",
+   "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+   "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+   "date": "2026-12-17T21:15:30+00:00",
+   "summary": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.",
+   "image_url": "",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Commerce Secretary testifies in Senate probe of Nvidia scandal, a new hearing today.",
+  "outlets": 1
+ }
+}

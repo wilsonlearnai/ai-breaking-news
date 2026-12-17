@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "Layout, text, face and photo are fine: the face looks like Lutnick and the background is a hearing room. The only problem is a minor weak hook, because the headline has no title or specific topic.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "Headline names Lutnick but gives no title or concrete striking fact (what was he questioned about?). It reads generic.",
+   "fix": "Add his title (美国商务部长) and the specific issue he was grilled on, e.g. 美商务部长Lutnick遭两党追问芯片出口."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

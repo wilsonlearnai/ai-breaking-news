@@ -1,0 +1,76 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single fact is Lutnick being questioned by senators of both parties in a hearing of over three hours.",
+ "slide_plan_reason": "One standalone fact: Lutnick came under fire from both parties at a Senate hearing on Nvidia and China chips.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Lutnick 出席\n参议院听证\n遭两党质疑",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Howard_Lutnick",
+   "source": "CNBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Howard Lutnick Commerce Secretary",
+   "bg_query": "United States Senate hearing room",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "12月17日 —— 美国商务部长 Howard Lutnick 在参议院委员会作证时，遭两党参议员质疑。",
+  "听证会历时三个多小时，议员追问他与 Nvidia CEO Jensen Huang 的关系，以及先进 AI chip 被转运到中国一事。",
+  "议员也追问，为何 Commerce 直到 Nvidia 事件曝光后，才把新加坡公司 Megaspeed 列入 entity list。",
+  "委员会主席 Tim Scott 宣布，将传召 Nvidia general counsel Tim Teter 和 BIS 负责人 Jeffrey Kessler 作证。",
+  "来源：CNBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "Lutnick came under fire from senators of both parties while testifying about Jensen Huang relationship and chips diverted to China",
+   "verbatim": "Commerce Secretary Howard Lutnick came under fire from senators of both parties as he testified about his relationship to Nvidia CEO Jensen Huang",
+   "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
+  },
+  {
+   "claim": "Hearing lasted a little over three hours",
+   "verbatim": "Lutnick was frequently defensive in the hearing, which lasted a little over three hours",
+   "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
+  },
+  {
+   "claim": "Diversion of AI chips to China",
+   "verbatim": "his department's perceived failure to clamp down on advanced AI chips diverted to China",
+   "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
+  },
+  {
+   "claim": "Megaspeed Singapore-based, entity list timing",
+   "verbatim": "lawmakers sought answers on why Commerce didn't put Megaspeed on a trade blacklist until after the Nvidia scandal broke",
+   "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
+  },
+  {
+   "claim": "Megaspeed is Singapore-based",
+   "verbatim": "Megaspeed , the Singapore-based company at the center of the Jensen Huang scandal",
+   "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
+  },
+  {
+   "claim": "Scott to call Teter and Kessler",
+   "verbatim": "committee Chair Tim Scott , R-S.C., announced he was calling Teter and Jeffrey Kessler, who leads BIS, to testify",
+   "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
+  }
+ ]
+}

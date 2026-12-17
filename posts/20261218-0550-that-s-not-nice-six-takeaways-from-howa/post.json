@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "18 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Lutnick 出席\n参议院听证\n遭两党质疑",
+   "layout": "poster",
+   "source": "CNBC",
+   "cutout_kind": "person",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261218-0550-that-s-not-nice-six-takeaways-from-howa/face_HowardLutnick.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/9/93/Howard_Lutnick_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "crop": [
+    100,
+    50,
+    15
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261218-0550-that-s-not-nice-six-takeaways-from-howa/web_2694205f.jpg",
+   "bg_credit": "背景：Wikimedia Commons",
+   "_bg_src": "https://upload.wikimedia.org/wikipedia/commons/8/86/Crowd_jams_Senate_hearing_room_to_hear_former_Secretary_of_State_criticize_Neutrality_Act._Washington%2C_D.C.%2C_April_5._Before_a_well_packed_hearing_room_today_former_Secretary_of_State_Henry_LCCN2016875383.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261218-0550-that-s-not-nice-six-takeaways-from-howa/cut_main.png"
+  }
+ ]
+}

@@ -1419,5 +1419,19 @@
   "audience_fit": 3,
   "reason": "HSBC blocks AI agents from customer accounts, citing safety risks; new bank policy.",
   "outlets": 1
+ },
+ "before-defense-howard-lutnick-takeaways": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Commerce Secretary testifies in Senate probe of Nvidia scandal, a new hearing today.",
+  "outlets": 1
+ },
+ "beats-earnings-micron-quadruples-revenue": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 5,
+  "reason": "Micron earnings beat, revenue over quadrupled on AI memory demand and price hikes.",
+  "outlets": 1
  }
 }
