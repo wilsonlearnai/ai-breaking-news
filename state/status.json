@@ -1,29 +1,17 @@
 {
- "generated_myt": "2026-12-17T08:05+08:00",
+ "generated_myt": "2026-12-17T09:01+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-17T08:05+08:00",
+ "last_run_myt": "2026-12-17T09:00+08:00",
  "runs_24h": 290,
  "failed_runs_24h": 0,
  "avg_gap_min": 5.0,
  "max_gap_min": 5.5,
  "stories_24h": {
-  "held": 15,
+  "held": 13,
   "ready": 14
  },
  "stories": [
-  {
-   "at": "2026-12-16T08:11+08:00",
-   "status": "held",
-   "headline": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-   "why": "no real photo found for the poster"
-  },
-  {
-   "at": "2026-12-16T08:35+08:00",
-   "status": "held",
-   "headline": "French lawmakers pass bill expanding cybersecurity obligations",
-   "why": "Reviewer: slide 1 wrong_face: The poster shows a large portrait of Sébastien Lecornu, but the headline is about the National Assembly passing a cybersecurity law and never names him. A reader has no reason to link the face to the story. A person's face on a poster about legislation is misleading."
-  },
   {
    "at": "2026-12-16T12:40+08:00",
    "status": "held",
