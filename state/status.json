@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-17T10:00+08:00",
+ "generated_myt": "2026-12-17T10:55+08:00",
  "workflow_state": "active",
- "runs_1h": 13,
- "last_run_myt": "2026-12-17T10:00+08:00",
+ "runs_1h": 12,
+ "last_run_myt": "2026-12-17T10:55+08:00",
  "runs_24h": 291,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
@@ -175,6 +175,8 @@
    "why": ""
   }
  ],
- "failing_feeds": {},
+ "failing_feeds": {
+  "Lowyat.NET": "HTTP Error 502: Bad Gateway"
+ },
  "open_problems": {}
 }
