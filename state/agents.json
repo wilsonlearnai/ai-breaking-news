@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-18T05:02:47+08:00",
+ "generated_myt": "2026-12-18T05:02:51+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50156502613",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-18T04:57:48+08:00",
+   "last_myt": "2026-12-18T05:02:51+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261218-0455-musk-spacex-sued-over-claims-grok-s-advi"
+   "story_id": "20261218-0500-nvidia-shares-jump-as-lutnick-defends-ch"
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T01:38:23+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhDu4FEDNvW/",
-   "secs": null,
-   "story_id": "20261218-0135-spotify-will-let-you-stream-your-own-upl"
-  },
   {
    "at": "2026-12-18T01:41:03+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "error",
    "action": "Review failed: no slides to review",
    "secs": 0.0,
+   "story_id": "20261218-0500-nvidia-shares-jump-as-lutnick-defends-ch"
+  },
+  {
+   "at": "2026-12-18T05:02:51+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261218-0500-nvidia-shares-jump-as-lutnick-defends-ch"
   }
  ]
