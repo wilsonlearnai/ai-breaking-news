@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-18T00:04:09+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50095431993",
+ "generated_myt": "2026-12-18T00:05:58+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50096022202",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-18T00:02:24+08:00",
-   "secs": 82.3,
-   "action": "Picked: Alice Huang to Be Indicted ‘Very Soon,’ Lutnick Tells Senate (4 outlet(s), AI: legal 4/5)",
-   "story_id": "20261218-0001-alice-huang-to-be-indicted-very-soon-lut"
+   "status": "skipped",
+   "last_myt": "2026-12-18T00:05:58+08:00",
+   "secs": 17.0,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T04:22:22+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 4.3,
-   "story_id": "20261217-0420-pushing-the-frontier-of-natural-conversa"
-  },
   {
    "at": "2026-12-17T04:22:43+08:00",
    "agent": "publisher",
@@ -525,6 +517,14 @@
    "action": "Telegram FAILED; posted to Instagram https://www.instagram.com/p/DhDkGYwjSHJ/",
    "secs": null,
    "story_id": "20261218-0001-alice-huang-to-be-indicted-very-soon-lut"
+  },
+  {
+   "at": "2026-12-18T00:05:58+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 17.0,
+   "story_id": null
   }
  ]
 }
