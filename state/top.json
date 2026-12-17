@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-18T06:05+08:00",
+ "generated_myt": "2026-12-18T06:11+08:00",
  "top": [
   {
    "key": "addictive-billion-design-fined-tiktok",
@@ -9,7 +9,7 @@
    "outlets": 11
   },
   {
-   "key": "$1bn-allow-deal-google-schools",
+   "key": "allow-deal-google-part-schools",
    "headline": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
    "score": 46,
    "bar": 12,
@@ -23,16 +23,16 @@
    "outlets": 6
   },
   {
+   "key": "bipartisan-commerce-deflects-lutnick-secretary",
+   "headline": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal",
+   "score": 46,
+   "bar": 12,
+   "outlets": 6
+  },
+  {
    "key": "commerce-expects-indictment-lutnick-secretary",
    "headline": "Commerce Secretary Lutnick expects indictment of Alice Huang ‘very, very soon’",
    "score": 44,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
-   "key": "lutnick-megaspeed-nvidia-takeaways-testimony",
-   "headline": "Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed",
-   "score": 42,
    "bar": 12,
    "outlets": 5
   }
