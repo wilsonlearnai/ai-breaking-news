@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-18T04:13:13+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50146761185",
+ "generated_myt": "2026-12-18T04:16:16+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50147771350",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-18T04:11:42+08:00",
-   "secs": 44.2,
-   "action": "Picked: Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China (2 outlet(s), AI: policy 4/5)",
-   "story_id": "20261218-0410-lutnick-blames-bessent-and-everyone-but"
+   "status": "skipped",
+   "last_myt": "2026-12-18T04:16:16+08:00",
+   "secs": 17.9,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T00:37:23+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'I think these are coming very, very soon' (tra",
-   "secs": 4.6,
-   "story_id": "20261218-0035-lutnick-says-alice-huang-chinese-busines"
-  },
   {
    "at": "2026-12-18T00:37:37+08:00",
    "agent": "writer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhEAmz8j6ah/",
    "secs": null,
    "story_id": "20261218-0410-lutnick-blames-bessent-and-everyone-but"
+  },
+  {
+   "at": "2026-12-18T04:16:16+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 17.9,
+   "story_id": null
   }
  ]
 }
