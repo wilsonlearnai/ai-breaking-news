@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-17T07:40:53+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/49933845939",
+ "generated_myt": "2026-12-18T00:03:48+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50095431993",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-17T07:40:53+08:00",
-   "secs": 0.0,
-   "action": "Daily cap reached (10 posters today)",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-18T00:02:24+08:00",
+   "secs": 82.3,
+   "action": "Picked: Alice Huang to Be Indicted ‘Very Soon,’ Lutnick Tells Senate (4 outlet(s), AI: legal 4/5)",
+   "story_id": "20261218-0001-alice-huang-to-be-indicted-very-soon-lut"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-17T07:36:12+08:00",
-   "secs": 15.2,
-   "action": "Wrote 1 poster + caption (numbers · The single fact is SpaceX developing an in-house AI chip with Broadcom, per two sources. · One standalone fact: SpaceX and B",
-   "story_id": "20261217-0735-exclusive-spacex-developing-in-house-ai"
+   "last_myt": "2026-12-18T00:03:33+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261218-0001-alice-huang-to-be-indicted-very-soon-lut"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-17T07:36:12+08:00",
+   "last_myt": "2026-12-18T00:03:33+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261217-0735-exclusive-spacex-developing-in-house-ai"
+   "story_id": "20261218-0001-alice-huang-to-be-indicted-very-soon-lut"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-17T07:36:44+08:00",
-   "secs": 18.4,
+   "last_myt": "2026-12-18T00:03:16+08:00",
+   "secs": 17.8,
    "action": "Rendered 1 slides",
-   "story_id": "20261217-0735-exclusive-spacex-developing-in-house-ai"
+   "story_id": "20261218-0001-alice-huang-to-be-indicted-very-soon-lut"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-17T07:36:47+08:00",
-   "secs": 3.2,
-   "action": "Looks good",
-   "story_id": "20261217-0735-exclusive-spacex-developing-in-house-ai"
+   "last_myt": "2026-12-18T00:03:48+08:00",
+   "secs": 10.4,
+   "action": "Fixed after 1 rewrite (1 small notes)",
+   "story_id": "20261218-0001-alice-huang-to-be-indicted-very-soon-lut"
   },
   "publisher": {
    "status": "ok",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T03:36:34+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261217-0335-incoming-house-speaker-jeffries-backs-ma"
-  },
-  {
-   "at": "2026-12-17T03:37:46+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 38.6,
-   "story_id": "20261217-0335-incoming-house-speaker-jeffries-backs-ma"
-  },
-  {
-   "at": "2026-12-17T03:37:49+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 3.1,
-   "story_id": "20261217-0335-incoming-house-speaker-jeffries-backs-ma"
-  },
-  {
-   "at": "2026-12-17T03:38:12+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhBXzOsGs9R/",
-   "secs": null,
-   "story_id": "20261217-0335-incoming-house-speaker-jeffries-backs-ma"
-  },
-  {
-   "at": "2026-12-17T03:41:13+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 16.8,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-17T04:21:13+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 (1 outlet(s), AI: launch 4/5)",
-   "secs": 23.0,
-   "story_id": "20261217-0420-pushing-the-frontier-of-natural-conversa"
-  },
-  {
-   "at": "2026-12-17T04:21:30+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · One concrete action: Google DeepMind launched its first full-duplex model that sees, listens and tal · The poster states onl",
-   "secs": 11.9,
-   "story_id": "20261217-0420-pushing-the-frontier-of-natural-conversa"
-  },
-  {
-   "at": "2026-12-17T04:21:30+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261217-0420-pushing-the-frontier-of-natural-conversa"
-  },
   {
    "at": "2026-12-17T04:22:18+08:00",
    "agent": "designer",
@@ -525,6 +461,70 @@
    "action": "Daily cap reached (10 posters today)",
    "secs": 0.0,
    "story_id": null
+  },
+  {
+   "at": "2026-12-18T00:02:24+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Alice Huang to Be Indicted ‘Very Soon,’ Lutnick Tells Senate (4 outlet(s), AI: legal 4/5)",
+   "secs": 82.3,
+   "story_id": "20261218-0001-alice-huang-to-be-indicted-very-soon-lut"
+  },
+  {
+   "at": "2026-12-18T00:02:46+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · Lutnick 在参议院听证会上说 Alice Huang 将很快被起诉，是最清晰的单一事实。 · 一张海报只讲 Lutnick 预计 Alice Huang 将被起诉这一事实。)",
+   "secs": 17.6,
+   "story_id": "20261218-0001-alice-huang-to-be-indicted-very-soon-lut"
+  },
+  {
+   "at": "2026-12-18T00:02:46+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'I think these are coming very, very soon' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261218-0001-alice-huang-to-be-indicted-very-soon-lut"
+  },
+  {
+   "at": "2026-12-18T00:03:16+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 17.8,
+   "story_id": "20261218-0001-alice-huang-to-be-indicted-very-soon-lut"
+  },
+  {
+   "at": "2026-12-18T00:03:22+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'I think these are coming very, very soon' (tra",
+   "secs": 6.1,
+   "story_id": "20261218-0001-alice-huang-to-be-indicted-very-soon-lut"
+  },
+  {
+   "at": "2026-12-18T00:03:33+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261218-0001-alice-huang-to-be-indicted-very-soon-lut"
+  },
+  {
+   "at": "2026-12-18T00:03:33+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261218-0001-alice-huang-to-be-indicted-very-soon-lut"
+  },
+  {
+   "at": "2026-12-18T00:03:48+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Fixed after 1 rewrite (1 small notes)",
+   "secs": 10.4,
+   "story_id": "20261218-0001-alice-huang-to-be-indicted-very-soon-lut"
   }
  ]
 }

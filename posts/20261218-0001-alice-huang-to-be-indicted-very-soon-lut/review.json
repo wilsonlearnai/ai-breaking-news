@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The poster is mostly good. The face matches Lutnick, the headline is fully readable, and there are no blank areas or cut-off text. The only note is a minor one: Alice Huang is not identified, so the hook lacks context.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "The headline names Alice Huang but gives no context. A reader doesn't know who she is, what company or topic is involved, or why she would be prosecuted. The striking fact is there, but the \"who\" is unclear.",
+   "fix": "Add a short identifier to the headline, for example her company or role (Nvidia, chip export case), so readers know why it matters."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

@@ -1223,5 +1223,61 @@
   "audience_fit": 4,
   "reason": "New report on Nvidia CEO Huang's closed hearing admissions, weeks after reinstatement; scrutiny rising.",
   "outlets": 1
+ },
+ "huang-indicted-lutnick-senate-tells": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 4,
+  "reason": "Lutnick says Megaspeed exec tied to Nvidia chip scandal will be indicted soon.",
+  "outlets": 4
+ },
+ "cyberattack-czech-lithuanian-operations-trading": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Cyberattack hits Orlen gas trading and Czech, Lithuanian operations.",
+  "outlets": 4
+ },
+ "achievable-andy-britain-burnham-year": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 1,
+  "reason": "UK political plan explainer, no tech angle.",
+  "outlets": 3
+ },
+ "activity-charles-cybersecurity-suspicious-thinkorswim": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Schwab Thinkorswim outage tied to suspicious activity found in cybersecurity review.",
+  "outlets": 2
+ },
+ "government-involvement-opposition-overwhelming-picking": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Survey on government role in picking CEOs; opinion-style, little tech.",
+  "outlets": 1
+ },
+ "finnish-government-intelligence-russia-service": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Finnish intelligence says Russia targeted government Signal users with hacking.",
+  "outlets": 2
+ },
+ "firm-israeli-spyware-users-wechat": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Spyware firm Candiru used AI to exploit WeChat vulnerability, researchers say.",
+  "outlets": 2
+ },
+ "across-devices-spotify-stream-upload": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 3,
+  "reason": "Spotify rolls out uploading personal audio files for cross-device streaming.",
+  "outlets": 2
  }
 }

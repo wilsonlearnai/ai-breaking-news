@@ -1,0 +1,66 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Lutnick 在参议院听证会上说 Alice Huang 将很快被起诉，是最清晰的单一事实。",
+ "slide_plan_reason": "一张海报只讲 Lutnick 预计 Alice Huang 将被起诉这一事实。",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Lutnick 称\nAlice Huang\n将很快被起诉",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Howard_Lutnick",
+   "source": "CNA / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Howard Lutnick Commerce Secretary",
+   "bg_query": "Senate Banking Committee hearing room",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿，12月17日 —— 美国商务部长 Howard Lutnick 表示，与 Nvidia AI chip 调查相关的 Alice Huang 将很快被美国司法部起诉。",
+  "Lutnick 是在参议院银行委员会听证会的开场发言中透露此事。他说，预计 Huang 和一名同伙 Kang Wei 将在商务部与司法部的调查工作后被起诉。",
+  "「I think these are coming very, very soon.」Lutnick 在听证会上对参议员说。",
+  "此前，Alice Huang 被指是 Nvidia chip 调查的核心人物。参议员正在调查 Nvidia 的 AI chip 如何流入中国。",
+  "来源：CNA / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "Lutnick declared Alice Huang will soon be indicted by the Justice Department on Dec 17",
+   "verbatim": "Commerce Secretary Howard Lutnick declared on Thursday (Dec 17) that Alice Huang, the Chinese businesswoman at the centre of the Nvidia artificial intelligence chips probe, will soon be indicted by the Justice Department.",
+   "url": "https://www.channelnewsasia.com/world/alice-huang-nvidia-megaspeed-says-howard-lutnick-indicted-soon-6723561"
+  },
+  {
+   "claim": "He expects Huang and Kang Wei to be indicted after investigative work by Commerce and DOJ",
+   "verbatim": "He said he expects Huang and an associate, Kang Wei, will be indicted after investigative work by his department and the Department of Justice.",
+   "url": "https://www.channelnewsasia.com/world/alice-huang-nvidia-megaspeed-says-howard-lutnick-indicted-soon-6723561"
+  },
+  {
+   "claim": "Quote from Lutnick",
+   "verbatim": "I think these are coming very, very soon,” Lutnick told senators.",
+   "url": "https://www.channelnewsasia.com/world/alice-huang-nvidia-megaspeed-says-howard-lutnick-indicted-soon-6723561"
+  },
+  {
+   "claim": "Remarks made at Senate Banking Committee as senators probe how Nvidia chips reached China",
+   "verbatim": "Lutnick delivered the information during fiery opening remarks to the Senate Banking Committee as senators dig into how Nvidia’s high-powered AI chips made their way to China.",
+   "url": "https://www.channelnewsasia.com/world/alice-huang-nvidia-megaspeed-says-howard-lutnick-indicted-soon-6723561"
+  }
+ ]
+}

@@ -1,40 +1,40 @@
 {
- "generated_myt": "2026-12-17T07:35+08:00",
+ "generated_myt": "2026-12-18T00:01+08:00",
  "top": [
   {
-   "key": "admitted-affairs-foreign-nationals-sources",
-   "headline": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-   "score": 56,
+   "key": "$1bn-allow-google-mode-schools",
+   "headline": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
+   "score": 50,
    "bar": 12,
-   "outlets": 8
+   "outlets": 7
   },
   {
-   "key": "billion-google-limit-schools-searches",
-   "headline": "Google to Pay $1 Billion, Let Schools Limit AI in Searches",
-   "score": 55,
+   "key": "california-million-nvidia-police-stolen",
+   "headline": "California police nab more than $200 million in stolen Nvidia chips",
+   "score": 42,
    "bar": 12,
-   "outlets": 9
+   "outlets": 5
   },
   {
-   "key": "chinese-demand-giants-oversight-safety",
-   "headline": "Four states sue US and Chinese AI giants in demand for safety oversight",
-   "score": 48,
+   "key": "commerce-lutnick-questions-scandal-secretary",
+   "headline": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+   "score": 38,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "against-australia-leaves-shelves-woolworths",
+   "headline": "Australia warns against panic buying as Woolworths hack leaves some shelves bare",
+   "score": 36,
    "bar": 12,
    "outlets": 6
   },
   {
-   "key": "crisis-financial-huang-jensen-nvidia",
-   "headline": "Trump says he had to back Nvidia CEO Jensen Huang to avoid financial crisis",
-   "score": 34,
+   "key": "broadcom-developing-house-sources-spacex",
+   "headline": "SpaceX developing in-house AI chip with Broadcom, sources say",
+   "score": 35,
    "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "albanese-australia-criminal-cyberattacks-safeguards",
-   "headline": "Australia probes criminal links to cyberattacks, Albanese urges AI safeguards",
-   "score": 30,
-   "bar": 12,
-   "outlets": 4
+   "outlets": 5
   }
  ]
 }
