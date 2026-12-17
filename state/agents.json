@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-18T02:24:10+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50124751975",
+ "generated_myt": "2026-12-18T02:26:00+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50125762143",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-18T02:21:43+08:00",
-   "secs": 42.9,
-   "action": "Picked: Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersec (2 outlet(s), AI: security 3/5)",
-   "story_id": "20261218-0221-charles-schwab-says-thinkorswim-outage-c"
+   "status": "skipped",
+   "last_myt": "2026-12-18T02:26:00+08:00",
+   "secs": 17.0,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T06:03:19+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 3.5,
-   "story_id": "20261217-0601-advancing-frontier-cyber-defense-with-ge"
-  },
   {
    "at": "2026-12-17T06:03:40+08:00",
    "agent": "publisher",
@@ -525,6 +517,14 @@
    "action": "Telegram FAILED; posted to Instagram https://www.instagram.com/p/DhD0H5-nfE3/",
    "secs": null,
    "story_id": "20261218-0221-charles-schwab-says-thinkorswim-outage-c"
+  },
+  {
+   "at": "2026-12-18T02:26:00+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 17.0,
+   "story_id": null
   }
  ]
 }
