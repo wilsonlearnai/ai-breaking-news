@@ -1,0 +1,33 @@
+{
+ "key": "hearing-lutnick-nvidia-rejects-smuggling",
+ "score": 13.4,
+ "outlets": 1,
+ "tech": 5,
+ "my": false,
+ "age_h": 1.6,
+ "headline": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+ "first_seen": "2026-12-17T19:29:17+00:00",
+ "sources": [
+  {
+   "outlet": "BBC",
+   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-17T19:29:17+00:00",
+   "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Lutnick faces resignation calls at hearing over Nvidia chip smuggling to China.",
+  "outlets": 1
+ }
+}

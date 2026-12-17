@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-18T05:02:51+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50156502613",
+ "generated_myt": "2026-12-18T05:06:59+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50157424064",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-18T05:01:46+08:00",
-   "secs": 46.6,
-   "action": "Picked: Nvidia shares jump as Lutnick defends China chip controls (2 outlet(s), AI: market 4/5)",
-   "story_id": "20261218-0500-nvidia-shares-jump-as-lutnick-defends-ch"
+   "last_myt": "2026-12-18T05:06:10+08:00",
+   "secs": 23.7,
+   "action": "Picked: Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing (1 outlet(s), AI: policy 4/5)",
+   "story_id": "20261218-0505-lutnick-faces-calls-to-quit-as-he-reject"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-18T05:02:46+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261218-0500-nvidia-shares-jump-as-lutnick-defends-ch"
+   "last_myt": "2026-12-18T05:06:36+08:00",
+   "secs": 20.7,
+   "action": "Wrote 1 poster + caption (numbers · The standalone fact is Lutnick rejecting blame for AI chip smuggling at a Senate hearing where a sen · One poster: Lutnick d",
+   "story_id": "20261218-0505-lutnick-faces-calls-to-quit-as-he-reject"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-18T05:02:09+08:00",
+   "last_myt": "2026-12-18T05:06:36+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261218-0500-nvidia-shares-jump-as-lutnick-defends-ch"
+   "story_id": "20261218-0505-lutnick-faces-calls-to-quit-as-he-reject"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-18T05:02:47+08:00",
-   "secs": 0.7,
-   "action": "no real photo found for the poster",
-   "story_id": "20261218-0500-nvidia-shares-jump-as-lutnick-defends-ch"
+   "status": "ok",
+   "last_myt": "2026-12-18T05:06:56+08:00",
+   "secs": 6.7,
+   "action": "Rendered 1 slides",
+   "story_id": "20261218-0505-lutnick-faces-calls-to-quit-as-he-reject"
   },
   "reviewer": {
-   "status": "error",
-   "last_myt": "2026-12-18T05:02:47+08:00",
-   "secs": 0.0,
-   "action": "Review failed: no slides to review",
-   "story_id": "20261218-0500-nvidia-shares-jump-as-lutnick-defends-ch"
+   "status": "ok",
+   "last_myt": "2026-12-18T05:06:59+08:00",
+   "secs": 3.2,
+   "action": "Looks good",
+   "story_id": "20261218-0505-lutnick-faces-calls-to-quit-as-he-reject"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T01:41:03+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 16.6,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-18T02:21:43+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersec (2 outlet(s), AI: security 3/5)",
-   "secs": 42.9,
-   "story_id": "20261218-0221-charles-schwab-says-thinkorswim-outage-c"
-  },
-  {
-   "at": "2026-12-18T02:22:01+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · One concrete action: Schwab took the Thinkorswim desktop app offline after finding activity needing · The single standalone ",
-   "secs": 12.9,
-   "story_id": "20261218-0221-charles-schwab-says-thinkorswim-outage-c"
-  },
-  {
-   "at": "2026-12-18T02:22:01+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261218-0221-charles-schwab-says-thinkorswim-outage-c"
-  },
-  {
-   "at": "2026-12-18T02:23:23+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 67.1,
-   "story_id": "20261218-0221-charles-schwab-says-thinkorswim-outage-c"
-  },
   {
    "at": "2026-12-18T02:23:29+08:00",
    "agent": "reviewer",
@@ -525,6 +485,46 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261218-0500-nvidia-shares-jump-as-lutnick-defends-ch"
+  },
+  {
+   "at": "2026-12-18T05:06:10+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing (1 outlet(s), AI: policy 4/5)",
+   "secs": 23.7,
+   "story_id": "20261218-0505-lutnick-faces-calls-to-quit-as-he-reject"
+  },
+  {
+   "at": "2026-12-18T05:06:36+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The standalone fact is Lutnick rejecting blame for AI chip smuggling at a Senate hearing where a sen · One poster: Lutnick d",
+   "secs": 20.7,
+   "story_id": "20261218-0505-lutnick-faces-calls-to-quit-as-he-reject"
+  },
+  {
+   "at": "2026-12-18T05:06:36+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261218-0505-lutnick-faces-calls-to-quit-as-he-reject"
+  },
+  {
+   "at": "2026-12-18T05:06:56+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 6.7,
+   "story_id": "20261218-0505-lutnick-faces-calls-to-quit-as-he-reject"
+  },
+  {
+   "at": "2026-12-18T05:06:59+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.2,
+   "story_id": "20261218-0505-lutnick-faces-calls-to-quit-as-he-reject"
   }
  ]
 }

@@ -1,0 +1,76 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The standalone fact is Lutnick rejecting blame for AI chip smuggling at a Senate hearing where a senator called for him to resign.",
+ "slide_plan_reason": "One poster: Lutnick denies blame for chip smuggling at the Senate hearing.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Lutnick 拒担\nchip 走私责任\n议员促其辞职",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Howard_Lutnick",
+   "source": "BBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Howard Lutnick",
+   "bg_query": "United States Senate Banking Committee",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿，12月18日 —— 美国商务部长 Howard Lutnick 在参议院银行委员会听证会上否认须为先进 AI chip 走私到中国负责。",
+  "听证会历时三个多小时。Lutnick 承认 chip「smuggling happens」，但表示自己一直在努力堵住漏洞。",
+  "来自新泽西州的民主党参议员 Andy Kim 呼吁 Lutnick 辞职。",
+  "此前，参议员质疑商务部为何到上个月才把新加坡公司 Megaspeed 列入 US entity list。",
+  "来源：BBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "Lutnick rejected blame for AI chip smuggling to China",
+   "verbatim": "US Commerce Secretary Howard Lutnick has rejected blame for the smuggling of advanced AI chips to China",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Hearing lasted over three hours before Senate Banking Committee",
+   "verbatim": "Over three hours before the Senate Banking Committee, Lutnick pushed back on allegations",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Lutnick acknowledged smuggling happens and said he worked to close loopholes",
+   "verbatim": "Lutnick acknowledged that chip \"smuggling happens\", but insisted he had worked to close loopholes.",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Andy Kim called for Lutnick to resign",
+   "verbatim": "Democratic Senator Andy Kim of New Jersey went further, calling for Lutnick to resign.",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Senators questioned why Megaspeed was added to entity list only last month",
+   "verbatim": "Senators from both parties challenged Lutnick over why his agency had waited until last month to add Megaspeed to the so-called US entity list",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Megaspeed is a Singaporean company",
+   "verbatim": "Megaspeed, a Singaporean company at the heart of the congressional inquiry",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  }
+ ]
+}

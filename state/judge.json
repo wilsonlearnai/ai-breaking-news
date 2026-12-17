@@ -1412,5 +1412,12 @@
   "audience_fit": 4,
   "reason": "Nvidia shares jump as Lutnick defends China chip export controls amid scandal.",
   "outlets": 2
+ },
+ "accessing-accounts-agents-customer-prevents": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "HSBC blocks AI agents from customer accounts, citing safety risks; new bank policy.",
+  "outlets": 1
  }
 }
