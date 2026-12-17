@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-18T04:12:53+08:00",
+ "generated_myt": "2026-12-18T04:13:13+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50146761185",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261218-0410-lutnick-blames-bessent-and-everyone-but"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-18T03:32:40+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-18T04:13:13+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261218-0331-senators-ask-nvidia-s-board-and-others-t"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhEAmz8j6ah/",
+   "story_id": "20261218-0410-lutnick-blames-bessent-and-everyone-but"
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T00:37:19+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 25.4,
-   "story_id": "20261218-0035-lutnick-says-alice-huang-chinese-busines"
-  },
   {
    "at": "2026-12-18T00:37:23+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Fixed after 1 rewrite (1 small notes)",
    "secs": 5.4,
+   "story_id": "20261218-0410-lutnick-blames-bessent-and-everyone-but"
+  },
+  {
+   "at": "2026-12-18T04:13:13+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhEAmz8j6ah/",
+   "secs": null,
    "story_id": "20261218-0410-lutnick-blames-bessent-and-everyone-but"
   }
  ]
