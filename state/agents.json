@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-18T01:41:03+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50116568548",
+ "generated_myt": "2026-12-18T02:23:49+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50124751975",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-18T01:41:03+08:00",
-   "secs": 16.6,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-18T02:21:43+08:00",
+   "secs": 42.9,
+   "action": "Picked: Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersec (2 outlet(s), AI: security 3/5)",
+   "story_id": "20261218-0221-charles-schwab-says-thinkorswim-outage-c"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-18T01:36:25+08:00",
-   "secs": 8.6,
-   "action": "Wrote 1 poster + caption (numbers · The single striking fact is Spotify's new upload limits of 10 hours for Free and 100 hours for Premi · One poster: Spotify l",
-   "story_id": "20261218-0135-spotify-will-let-you-stream-your-own-upl"
+   "last_myt": "2026-12-18T02:23:37+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261218-0221-charles-schwab-says-thinkorswim-outage-c"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-18T01:36:25+08:00",
+   "last_myt": "2026-12-18T02:22:01+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261218-0135-spotify-will-let-you-stream-your-own-upl"
+   "story_id": "20261218-0221-charles-schwab-says-thinkorswim-outage-c"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-18T01:37:53+08:00",
-   "secs": 46.9,
+   "last_myt": "2026-12-18T02:23:23+08:00",
+   "secs": 67.1,
    "action": "Rendered 1 slides",
-   "story_id": "20261218-0135-spotify-will-let-you-stream-your-own-upl"
+   "story_id": "20261218-0221-charles-schwab-says-thinkorswim-outage-c"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-18T01:37:58+08:00",
-   "secs": 5.3,
-   "action": "Looks good (1 small notes)",
-   "story_id": "20261218-0135-spotify-will-let-you-stream-your-own-upl"
+   "last_myt": "2026-12-18T02:23:49+08:00",
+   "secs": 6.1,
+   "action": "Fixed after 1 rewrite",
+   "story_id": "20261218-0221-charles-schwab-says-thinkorswim-outage-c"
   },
   "publisher": {
    "status": "ok",
@@ -46,62 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T05:17:42+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 46.0,
-   "story_id": "20261217-0515-google-launches-its-most-powerful-cyber"
-  },
-  {
-   "at": "2026-12-17T05:17:48+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 5.8,
-   "story_id": "20261217-0515-google-launches-its-most-powerful-cyber"
-  },
-  {
-   "at": "2026-12-17T05:18:09+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhBjPRjjQBE/",
-   "secs": null,
-   "story_id": "20261217-0515-google-launches-its-most-powerful-cyber"
-  },
-  {
-   "at": "2026-12-17T05:21:03+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 16.1,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-17T06:02:05+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Advancing frontier cyber defense with Gemini Titanium (3 outlet(s), AI: launch 4/5)",
-   "secs": 59.9,
-   "story_id": "20261217-0601-advancing-frontier-cyber-defense-with-ge"
-  },
-  {
-   "at": "2026-12-17T06:02:27+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The 48-hour test that turned up more than 100 zero-days is the most concrete number in Google's anno · One fact stands alone",
-   "secs": 16.5,
-   "story_id": "20261217-0601-advancing-frontier-cyber-defense-with-ge"
-  },
-  {
-   "at": "2026-12-17T06:02:27+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261217-0601-advancing-frontier-cyber-defense-with-ge"
-  },
   {
    "at": "2026-12-17T06:03:16+08:00",
    "agent": "designer",
@@ -525,6 +469,62 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 16.6,
    "story_id": null
+  },
+  {
+   "at": "2026-12-18T02:21:43+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersec (2 outlet(s), AI: security 3/5)",
+   "secs": 42.9,
+   "story_id": "20261218-0221-charles-schwab-says-thinkorswim-outage-c"
+  },
+  {
+   "at": "2026-12-18T02:22:01+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · One concrete action: Schwab took the Thinkorswim desktop app offline after finding activity needing · The single standalone ",
+   "secs": 12.9,
+   "story_id": "20261218-0221-charles-schwab-says-thinkorswim-outage-c"
+  },
+  {
+   "at": "2026-12-18T02:22:01+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261218-0221-charles-schwab-says-thinkorswim-outage-c"
+  },
+  {
+   "at": "2026-12-18T02:23:23+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 67.1,
+   "story_id": "20261218-0221-charles-schwab-says-thinkorswim-outage-c"
+  },
+  {
+   "at": "2026-12-18T02:23:29+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The background is an old typed document or archival photo with visible text and a ghosted image behin",
+   "secs": 5.9,
+   "story_id": "20261218-0221-charles-schwab-says-thinkorswim-outage-c"
+  },
+  {
+   "at": "2026-12-18T02:23:37+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261218-0221-charles-schwab-says-thinkorswim-outage-c"
+  },
+  {
+   "at": "2026-12-18T02:23:49+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Fixed after 1 rewrite",
+   "secs": 6.1,
+   "story_id": "20261218-0221-charles-schwab-says-thinkorswim-outage-c"
   }
  ]
 }

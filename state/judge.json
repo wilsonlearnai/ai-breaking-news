@@ -1335,5 +1335,12 @@
   "audience_fit": 3,
   "reason": "Major cybersecurity incident at Ardian, a large French investment firm, reported today.",
   "outlets": 2
+ },
+ "anthropic-dictation-expands-language-support": {
+  "breaking": false,
+  "type": "launch",
+  "audience_fit": 3,
+  "reason": "Minor product feature update (dictation, more languages), not major news; solid industry interest only.",
+  "outlets": 2
  }
 }

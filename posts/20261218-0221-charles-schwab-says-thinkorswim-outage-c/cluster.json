@@ -1,0 +1,43 @@
+{
+ "key": "activity-charles-cybersecurity-suspicious-thinkorswim",
+ "score": 15,
+ "outlets": 2,
+ "tech": 5,
+ "my": false,
+ "age_h": 4.8,
+ "headline": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+ "first_seen": "2026-12-17T13:33:55+00:00",
+ "sources": [
+  {
+   "outlet": "Outage news",
+   "title": "What caused the thinkorswim outage? Schwab hasn't said, but the fault looks limited to the desktop app",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOazJzZnN2SHhVYnpuOWhIZHo1RGE2YmxnOVNQdTJsR0NScGxGRjlJZ0tObHJFZ1pMTTQybjdSUFZaaVNsYThsbkZpY3h6UDRqYmZWMEZ3SC1USzg4YlNpRUhZMk91UGl4eE1mb0s5MDRlYnozcFpHbDZELWhoN0hPYi0yVGw2ajFkY09fU2V1Um5xekJaZWthMEhEWkRzM1dEY0YzTW5pYnFGTmlZeVg0?oc=5",
+   "date": "2026-12-17T13:33:55+00:00",
+   "summary": "What caused the thinkorswim outage? Schwab hasn't said, but the fault looks limited to the desktop app Nacionale",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.57
+  },
+  {
+   "outlet": "CNBC",
+   "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+   "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+   "date": "2026-12-17T16:17:21+00:00",
+   "summary": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.57
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Schwab Thinkorswim outage tied to suspicious activity found in cybersecurity review.",
+  "outlets": 2
+ }
+}
