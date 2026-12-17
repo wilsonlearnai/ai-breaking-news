@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One standalone fact: Lutnick publicly called Bessent \"wrong\" over the Entity List at the Senate hearing.",
+ "slide_plan_reason": "The poster states one named actor and one concrete action from the hearing.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Lutnick 在听证\n称 Bessent\n关于黑名单说错",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Howard_Lutnick",
+   "source": "Wired / NYT",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Howard Lutnick Commerce Secretary",
+   "bg_query": "Dirksen Senate Office Building",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿，12月18日 —— 美国商务部长 Howard Lutnick 在参议院银行委员会听证会上称，财政部长 Scott Bessent 的说法是“wrong”。",
+  "Bessent 早前称，在 Entity List 事务上握有“the pen”的是 Lutnick。Lutnick 反驳此说法，并指 Bessent 说错。",
+  "Lutnick 表示，「The president runs it, and the trade team makes decisions」。",
+  "此前，Lutnick 因直到今年11月才把 Megaspeed 列入商务部 Entity List 而受到密切关注。",
+  "来源：Wired / NYT"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "Lutnick called Bessent wrong about holding the pen on the Entity List",
+   "verbatim": "Asked about Bessent’s recent claim that it was Lutnick who had “the pen” when it came to the Entity List, Lutnick pushed back, calling Bessent “wrong.”",
+   "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/"
+  },
+  {
+   "claim": "Lutnick said Bessent was wrong about export control blacklist handling",
+   "verbatim": "Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.",
+   "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html"
+  },
+  {
+   "claim": "Hearing was by the Senate Banking Committee",
+   "verbatim": "Commerce Secretary Howard Lutnick came in for an intense, bipartisan grilling by the Senate Banking Committee on Thursday morning",
+   "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/"
+  },
+  {
+   "claim": "Lutnick quote on the president and trade team",
+   "verbatim": "“The president runs it, and the trade team makes decisions,” said Lutnick.",
+   "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/"
+  },
+  {
+   "claim": "Megaspeed added to Entity List only in November",
+   "verbatim": "Lutnick has come under intense scrutiny for failing to place Megaspeed on the Commerce Department’s so-called Entity List, which would prevent it from acquiring advanced chips, until November this year",
+   "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/"
+  }
+ ]
+}

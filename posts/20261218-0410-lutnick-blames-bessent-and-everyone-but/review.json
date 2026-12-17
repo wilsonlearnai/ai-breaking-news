@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The layout is clean: the headline is fully readable, Lutnick's photo matches the headline, and there are no blank areas. The only issue is a minor weak hook. The headline names two officials and \"Entity List\" but gives no concrete fact for readers to react to.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "The headline \"Lutnick 称 Bessent 说错 Entity List\" has no striking fact. It doesn't say what Bessent got wrong or why it matters. It is mostly untranslated names and jargon, so a general reader has no reason to stop.",
+   "fix": "Rewrite the headline to state the concrete consequence. For example, say what was wrongly claimed about the Entity List and which companies or chips it affects, and add a short Chinese explanation of Entity List (e.g. 实体清单)."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

@@ -642,5 +642,12 @@
   "status": "held",
   "headline": "Senators Ask Nvidia’s Board and Others to Testify",
   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+ },
+ {
+  "id": "20261218-0410-lutnick-blames-bessent-and-everyone-but",
+  "at": "2026-12-18T04:10+08:00",
+  "status": "ready",
+  "headline": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
+  "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'The president runs it, and the trade team makes de' (translate it into Chinese))"
  }
 ]

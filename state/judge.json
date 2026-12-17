@@ -1377,5 +1377,26 @@
   "audience_fit": 4,
   "reason": "US Senate summons Nvidia board and counsel over chip smuggling investigation; hearing within six weeks.",
   "outlets": 4
+ },
+ "bessent-blames-everyone-himself-lutnick": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Lutnick grilled by senators over Nvidia chips sold to China, export controls.",
+  "outlets": 2
+ },
+ "hearing-lutnick-nvidia-rejects-smuggling": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Lutnick faces resignation calls at hearing over Nvidia chip smuggling to China.",
+  "outlets": 1
+ },
+ "changing-entertainment-influence-operations-propaganda": {
+  "breaking": false,
+  "type": "pr",
+  "audience_fit": 2,
+  "reason": "Microsoft blog post on AI and influence operations; feature-style, not new event.",
+  "outlets": 1
  }
 }

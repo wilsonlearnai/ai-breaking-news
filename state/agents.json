@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-18T03:35:57+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50139836950",
+ "generated_myt": "2026-12-18T04:12:53+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50146761185",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-18T03:35:57+08:00",
-   "secs": 16.4,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-18T04:11:42+08:00",
+   "secs": 44.2,
+   "action": "Picked: Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China (2 outlet(s), AI: policy 4/5)",
+   "story_id": "20261218-0410-lutnick-blames-bessent-and-everyone-but"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-18T03:32:21+08:00",
-   "secs": 23.3,
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is that US senators asked Nvidia's chairman and three board members to te · One poster states the",
-   "story_id": "20261218-0331-senators-ask-nvidia-s-board-and-others-t"
+   "last_myt": "2026-12-18T04:12:42+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261218-0410-lutnick-blames-bessent-and-everyone-but"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-18T03:32:21+08:00",
+   "last_myt": "2026-12-18T04:12:42+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261218-0331-senators-ask-nvidia-s-board-and-others-t"
+   "story_id": "20261218-0410-lutnick-blames-bessent-and-everyone-but"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-18T03:32:35+08:00",
-   "secs": 1.3,
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261218-0331-senators-ask-nvidia-s-board-and-others-t"
+   "status": "ok",
+   "last_myt": "2026-12-18T04:12:25+08:00",
+   "secs": 7.0,
+   "action": "Rendered 1 slides",
+   "story_id": "20261218-0410-lutnick-blames-bessent-and-everyone-but"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-18T03:27:05+08:00",
-   "secs": 3.4,
-   "action": "Looks good",
-   "story_id": "20261218-0325-microsoft-365-copilot-quarterly-subscrib"
+   "last_myt": "2026-12-18T04:12:53+08:00",
+   "secs": 5.4,
+   "action": "Fixed after 1 rewrite (1 small notes)",
+   "story_id": "20261218-0410-lutnick-blames-bessent-and-everyone-but"
   },
   "publisher": {
    "status": "held",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T00:03:33+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261218-0001-alice-huang-to-be-indicted-very-soon-lut"
-  },
-  {
-   "at": "2026-12-18T00:03:33+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261218-0001-alice-huang-to-be-indicted-very-soon-lut"
-  },
-  {
-   "at": "2026-12-18T00:03:48+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Fixed after 1 rewrite (1 small notes)",
-   "secs": 10.4,
-   "story_id": "20261218-0001-alice-huang-to-be-indicted-very-soon-lut"
-  },
-  {
-   "at": "2026-12-18T00:04:09+08:00",
-   "agent": "publisher",
-   "status": "error",
-   "action": "Telegram FAILED; posted to Instagram https://www.instagram.com/p/DhDkGYwjSHJ/",
-   "secs": null,
-   "story_id": "20261218-0001-alice-huang-to-be-indicted-very-soon-lut"
-  },
-  {
-   "at": "2026-12-18T00:05:58+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 17.0,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-18T00:36:24+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Lutnick says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted (5 outlet(s), AI: legal 4/5)",
-   "secs": 24.6,
-   "story_id": "20261218-0035-lutnick-says-alice-huang-chinese-busines"
-  },
-  {
-   "at": "2026-12-18T00:36:45+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Lutnick telling the Senate that Alice Huang will soon be indicted. · One poster states Lutnick",
-   "secs": 16.0,
-   "story_id": "20261218-0035-lutnick-says-alice-huang-chinese-busines"
-  },
-  {
-   "at": "2026-12-18T00:36:45+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'I think these are coming very, very soon' (translate it into Chinese) - slide 1: allega",
-   "secs": 0.0,
-   "story_id": "20261218-0035-lutnick-says-alice-huang-chinese-busines"
-  },
   {
    "at": "2026-12-18T00:37:19+08:00",
    "agent": "designer",
@@ -525,6 +461,70 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 16.4,
    "story_id": null
+  },
+  {
+   "at": "2026-12-18T04:11:42+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China (2 outlet(s), AI: policy 4/5)",
+   "secs": 44.2,
+   "story_id": "20261218-0410-lutnick-blames-bessent-and-everyone-but"
+  },
+  {
+   "at": "2026-12-18T04:12:04+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · One standalone fact: Lutnick publicly called Bessent \"wrong\" over the Entity List at the Senate hear · The poster states one",
+   "secs": 16.8,
+   "story_id": "20261218-0410-lutnick-blames-bessent-and-everyone-but"
+  },
+  {
+   "at": "2026-12-18T04:12:04+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'The president runs it, and the trade team makes de' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261218-0410-lutnick-blames-bessent-and-everyone-but"
+  },
+  {
+   "at": "2026-12-18T04:12:25+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 7.0,
+   "story_id": "20261218-0410-lutnick-blames-bessent-and-everyone-but"
+  },
+  {
+   "at": "2026-12-18T04:12:29+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'The president runs it, and the trade team make",
+   "secs": 4.6,
+   "story_id": "20261218-0410-lutnick-blames-bessent-and-everyone-but"
+  },
+  {
+   "at": "2026-12-18T04:12:42+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261218-0410-lutnick-blames-bessent-and-everyone-but"
+  },
+  {
+   "at": "2026-12-18T04:12:42+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261218-0410-lutnick-blames-bessent-and-everyone-but"
+  },
+  {
+   "at": "2026-12-18T04:12:53+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Fixed after 1 rewrite (1 small notes)",
+   "secs": 5.4,
+   "story_id": "20261218-0410-lutnick-blames-bessent-and-everyone-but"
   }
  ]
 }

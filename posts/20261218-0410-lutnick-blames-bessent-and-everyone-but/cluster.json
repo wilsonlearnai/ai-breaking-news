@@ -1,0 +1,43 @@
+{
+ "key": "bessent-blames-everyone-himself-lutnick",
+ "score": 19.2,
+ "outlets": 2,
+ "tech": 5,
+ "my": false,
+ "age_h": 0.8,
+ "headline": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
+ "first_seen": "2026-12-17T19:22:20+00:00",
+ "sources": [
+  {
+   "outlet": "NYT",
+   "title": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
+   "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
+   "date": "2026-12-17T19:22:20+00:00",
+   "summary": "Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.",
+   "image_url": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-bkzp/17lutnick-bkzp-mediumSquareAt3X.jpg",
+   "readable": false,
+   "rel": 0.52
+  },
+  {
+   "outlet": "Wired",
+   "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
+   "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
+   "date": "2026-12-17T19:36:49+00:00",
+   "summary": "The embattled commerce secretary tried to deflect blame to others in the Trump administration—but senators weren’t buying it.",
+   "image_url": "https://media.wired.com/photos/6b2419cae90a304bb7ec038a/master/pass/GettyImages-2310361638.jpg",
+   "readable": true,
+   "rel": 0.52
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Lutnick grilled by senators over Nvidia chips sold to China, export controls.",
+  "outlets": 2
+ }
+}
