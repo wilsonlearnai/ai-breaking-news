@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-18T06:46:28+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50176097502",
+ "generated_myt": "2026-12-18T06:51:06+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50176962298",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-18T06:46:12+08:00",
-   "secs": 25.8,
-   "action": "Picked: Elevated errors with ChatGPT conversations (1 outlet(s), AI: security 4/5)",
-   "story_id": "20261218-0645-elevated-errors-with-chatgpt-conversatio"
+   "last_myt": "2026-12-18T06:51:06+08:00",
+   "secs": 17.4,
+   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "skipped",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T04:12:04+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · One standalone fact: Lutnick publicly called Bessent \"wrong\" over the Entity List at the Senate hear · The poster states one",
-   "secs": 16.8,
-   "story_id": "20261218-0410-lutnick-blames-bessent-and-everyone-but"
-  },
   {
    "at": "2026-12-18T04:12:04+08:00",
    "agent": "checker",
@@ -525,6 +517,14 @@
    "action": "Telegram FAILED; not posted (skipped)",
    "secs": null,
    "story_id": "20261218-0645-elevated-errors-with-chatgpt-conversatio"
+  },
+  {
+   "at": "2026-12-18T06:51:06+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
+   "secs": 17.4,
+   "story_id": null
   }
  ]
 }
