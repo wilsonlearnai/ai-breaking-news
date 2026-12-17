@@ -1,29 +1,17 @@
 {
- "generated_myt": "2026-12-17T13:10+08:00",
+ "generated_myt": "2026-12-17T14:05+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-17T13:10+08:00",
+ "last_run_myt": "2026-12-17T14:05+08:00",
  "runs_24h": 291,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.5,
  "stories_24h": {
-  "held": 12,
-  "ready": 13
+  "held": 11,
+  "ready": 12
  },
  "stories": [
-  {
-   "at": "2026-12-16T13:50+08:00",
-   "status": "held",
-   "headline": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
-   "why": "no real photo found for the poster"
-  },
-  {
-   "at": "2026-12-16T13:55+08:00",
-   "status": "ready",
-   "headline": "Personal data of about 80,000 customers of Chan Brothers Group exposed after data breach; PDPC investigating",
-   "why": ""
-  },
   {
    "at": "2026-12-16T15:25+08:00",
    "status": "held",
