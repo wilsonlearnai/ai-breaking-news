@@ -1,19 +1,12 @@
 {
- "generated_myt": "2026-12-18T00:55+08:00",
+ "generated_myt": "2026-12-18T01:01+08:00",
  "top": [
   {
-   "key": "allow-deal-google-schools-turn",
+   "key": "$1bn-allow-google-mode-schools",
    "headline": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
    "score": 58,
    "bar": 12,
    "outlets": 8
-  },
-  {
-   "key": "alice-indicted-lutnick-senate-tells",
-   "headline": "Alice Huang to Be Indicted ‘Very Soon,’ Lutnick Tells Senate",
-   "score": 49.5,
-   "bar": 12,
-   "outlets": 6
   },
   {
    "key": "california-million-nvidia-police-stolen",
@@ -21,6 +14,13 @@
    "score": 46,
    "bar": 12,
    "outlets": 6
+  },
+  {
+   "key": "huang-indicted-lutnick-senate-tells",
+   "headline": "Alice Huang to Be Indicted ‘Very Soon,’ Lutnick Tells Senate",
+   "score": 41.5,
+   "bar": 12,
+   "outlets": 5
   },
   {
    "key": "commerce-lutnick-questions-scandal-secretary",
