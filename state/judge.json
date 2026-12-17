@@ -1286,5 +1286,26 @@
   "audience_fit": 4,
   "reason": "Lutnick says Megaspeed executive in Nvidia chip scandal will be indicted soon; new statement today.",
   "outlets": 5
+ },
+ "anywhere-podcast-spotify-stream-uploaded": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "Spotify rolls out cloud upload of local files for all users, catching up to rivals.",
+  "outlets": 3
+ },
+ "company-data-hacked-should-stolen": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Explainer advice piece on data breaches, not a new event.",
+  "outlets": 1
+ },
+ "company-employees-genius-rival-worker": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Feature on fired Apple workers forming a co-op; no concrete major new event.",
+  "outlets": 1
  }
 }

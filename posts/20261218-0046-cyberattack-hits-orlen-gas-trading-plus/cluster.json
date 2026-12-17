@@ -1,0 +1,63 @@
+{
+ "key": "cyberattack-lithuanian-operations-orlen-trading",
+ "score": 22,
+ "outlets": 4,
+ "tech": 3,
+ "my": false,
+ "age_h": 4.4,
+ "headline": "Cyberattack hits Orlen gas trading, plus Czech and Lithuanian operations",
+ "first_seen": "2026-12-17T12:21:06+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Cyberattack hits Orlen gas trading, plus Czech and Lithuanian operations",
+   "url": "https://www.channelnewsasia.com/business/cyberattack-hits-orlen-gas-trading-plus-czech-and-lithuanian-operations-6723206",
+   "date": "2026-12-17T12:21:06+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--2Zv2OcjA--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-17T131322Z_1_LYNXNPEMBG1C9_RTROPTP_3_POLAND-ORLEN-CYBERATTACK-GAS-TRADING.JPG?itok=ng39rCJZ",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star",
+   "title": "Cyberattack hits Orlen gas trading, plus Czech and Lithuanian operations",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOGdud28tVkNKTl80X2VNZDFrZzZLdzBiWGlxbVRwTEN4WVJWVW5taERCb3NLemtEVjVsNTg0RTZ4V1NVWklfUU40Wktqd1cxb21BRGkydE5RMzgxdEV3UDZVb3R4UXdSUmlVY0JMY1gyMDQ1bmYyUDJyLW1RRXhvcDdNTmpKYy1vUXBIbHFjd3pzTUhmZ1BoWEZWa2dIUl9hVDI0WHhBX2RfQQ?oc=5",
+   "date": "2026-12-17T12:27:00+00:00",
+   "summary": "Cyberattack hits Orlen gas trading, plus Czech and Lithuanian operations The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "Cyberattack hits Orlen gas trading, plus Czech and Lithuanian operations",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOGdud28tVkNKTl80X2VNZDFrZzZLdzBiWGlxbVRwTEN4WVJWVW5taERCb3NLemtEVjVsNTg0RTZ4V1NVWklfUU40Wktqd1cxb21BRGkydE5RMzgxdEV3UDZVb3R4UXdSUmlVY0JMY1gyMDQ1bmYyUDJyLW1RRXhvcDdNTmpKYy1vUXBIbHFjd3pzTUhmZ1BoWEZWa2dIUl9hVDI0WHhBX2RfQQ?oc=5",
+   "date": "2026-12-17T12:27:00+00:00",
+   "summary": "Cyberattack hits Orlen gas trading, plus Czech and Lithuanian operations The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Cyberattack hits Orlen gas trading, plus Czech and Lithuanian operations",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaWNieEg1aV9jTi1FdWstMS1xWjV2emg0V1dmclhmNEZvaWdSUWpSWHYwaTFYNmxXbDYyMWZvYVN4YkpEenV1TmFNaEdhRjJSTHJCNkNmQ21lQlNLQ3Q3TEdhcWFJaVp6TkZMUV9hQTVUa1dDNE8yeXljcFQyanhhQUxyUmtCd3dKTmlLeGlaRUdtd2RjOTIwTkRnS1paUVJwdEs3bm5ENnQ5Y280UTJRVTJQTQ?oc=5",
+   "date": "2026-12-17T14:39:14+00:00",
+   "summary": "Cyberattack hits Orlen gas trading, plus Czech and Lithuanian operations Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Cyberattack hits Orlen gas trading and Czech, Lithuanian operations.",
+  "outlets": 4
+ }
+}

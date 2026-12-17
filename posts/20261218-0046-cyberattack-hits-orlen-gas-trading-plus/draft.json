@@ -1,0 +1,87 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Orlen 遭网络攻击并暂停天然气交易是最具体、可独立成立的事实。",
+ "slide_plan_reason": "一张海报只讲 Orlen 被攻击、暂停天然气交易这一件事。",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Orlen 遭网络攻击\n暂停天然气交易",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Orlen Plock refinery",
+   "bg_query": "Orlen petrol station",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "华沙，12月17日 —— 波兰能源集团 Orlen 周四遭网络攻击，天然气交易受到干扰。",
+  "Orlen 的 Plock 炼油厂被迫与 IT 系统断开连接。公司表示已暂停在波兰电力交易所的天然气交易，部分加油站的付款也可能受影响。",
+  "路透社目击者称，华沙一间加油站的卡付款被封锁，但接受现金付款。Orlen 在捷克的子公司 Orlen Unipetrol 表示，处理批发客户燃料销售和调运请求的能力暂时受限，加油站供应充足。立陶宛的加油站也受到影响。",
+  "公司表示，炼油厂和集团的能源厂运作正常。波兰数字事务部长 Krzysztof Gawkowski 在 X 上说，波兰国家机构正为 Orlen 提供密集支援。",
+  "Orlen 是波兰主要的炼油商和天然气批发商，经营约 3,500 间加油站，其中近 2,000 间在波兰。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Orlen hit by cyberattack, Plock refinery disconnected, gas trading disrupted",
+   "verbatim": "Polish energy group Orlen was hit by a cyberattack on Thursday that forced its Plock refinery to disconnect from IT systems and disrupted gas trading",
+   "url": "https://www.channelnewsasia.com/business/cyberattack-hits-orlen-gas-trading-plus-czech-and-lithuanian-operations-6723206"
+  },
+  {
+   "claim": "Gas trading halted, payments at some stations may be affected",
+   "verbatim": "Orlen said it had halted gas trading on the Polish power exchange because of the attack and that payments at some petrol stations could also be affected.",
+   "url": "https://www.channelnewsasia.com/business/cyberattack-hits-orlen-gas-trading-plus-czech-and-lithuanian-operations-6723206"
+  },
+  {
+   "claim": "Card payments blocked in Warsaw, cash accepted",
+   "verbatim": "Card payments at a petrol station in Warsaw were blocked, but payments in cash were accepted, a Reuters witness said.",
+   "url": "https://www.channelnewsasia.com/business/cyberattack-hits-orlen-gas-trading-plus-czech-and-lithuanian-operations-6723206"
+  },
+  {
+   "claim": "Orlen Unipetrol restricted, supply sufficient",
+   "verbatim": "its ability to process requests from wholesale customers for sale and dispatch of fuel was restricted temporarily, adding that there was sufficient supply at service stations",
+   "url": "https://www.channelnewsasia.com/business/cyberattack-hits-orlen-gas-trading-plus-czech-and-lithuanian-operations-6723206"
+  },
+  {
+   "claim": "Lithuania stations affected",
+   "verbatim": "The group's service stations in Lithuania were also affected, press agency PAP reported.",
+   "url": "https://www.channelnewsasia.com/business/cyberattack-hits-orlen-gas-trading-plus-czech-and-lithuanian-operations-6723206"
+  },
+  {
+   "claim": "Refineries and plants normal",
+   "verbatim": "Refineries and the group's energy plants were operating normally, the company statement added.",
+   "url": "https://www.channelnewsasia.com/business/cyberattack-hits-orlen-gas-trading-plus-czech-and-lithuanian-operations-6723206"
+  },
+  {
+   "claim": "Minister said state support",
+   "verbatim": "Polish state authorities are providing intensive support to Orlen, Digital Affairs Minister Krzysztof Gawkowski said on X.",
+   "url": "https://www.channelnewsasia.com/business/cyberattack-hits-orlen-gas-trading-plus-czech-and-lithuanian-operations-6723206"
+  },
+  {
+   "claim": "Orlen stations count",
+   "verbatim": "Orlen, Poland's main oil refiner and gas wholesaler, operates about 3,500 petrol stations, including nearly 2,000 in Poland.",
+   "url": "https://www.channelnewsasia.com/business/cyberattack-hits-orlen-gas-trading-plus-czech-and-lithuanian-operations-6723206"
+  }
+ ]
+}

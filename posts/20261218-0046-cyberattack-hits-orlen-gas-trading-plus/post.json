@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "18 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Orlen 遭网络攻击\n暂停天然气交易",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261218-0046-cyberattack-hits-orlen-gas-trading-plus/web_4cba3d02.jpg",
+   "credit": "图片：MLQ.ai",
+   "_src": "https://mlq.ai/news/orlen-halts-gas-trading-and-cuts-plock-refinery-off-it-after-cyberattack/",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

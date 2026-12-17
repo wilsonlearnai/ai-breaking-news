@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-18T00:41:10+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50103880972",
+ "generated_myt": "2026-12-18T00:47:56+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50104934048",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-18T00:41:10+08:00",
-   "secs": 16.2,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-18T00:46:43+08:00",
+   "secs": 27.2,
+   "action": "Picked: Cyberattack hits Orlen gas trading, plus Czech and Lithuanian operations (4 outlet(s), AI: security 3/5)",
+   "story_id": "20261218-0046-cyberattack-hits-orlen-gas-trading-plus"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-18T00:37:37+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261218-0035-lutnick-says-alice-huang-chinese-busines"
+   "last_myt": "2026-12-18T00:47:06+08:00",
+   "secs": 16.7,
+   "action": "Wrote 1 poster + caption (numbers · Orlen 遭网络攻击并暂停天然气交易是最具体、可独立成立的事实。 · 一张海报只讲 Orlen 被攻击、暂停天然气交易这一件事。)",
+   "story_id": "20261218-0046-cyberattack-hits-orlen-gas-trading-plus"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-18T00:37:37+08:00",
+   "last_myt": "2026-12-18T00:47:06+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261218-0035-lutnick-says-alice-huang-chinese-busines"
+   "story_id": "20261218-0046-cyberattack-hits-orlen-gas-trading-plus"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-18T00:37:39+08:00",
-   "secs": 2.3,
-   "action": "no real photo found for the poster",
-   "story_id": "20261218-0035-lutnick-says-alice-huang-chinese-busines"
+   "status": "ok",
+   "last_myt": "2026-12-18T00:47:51+08:00",
+   "secs": 35.1,
+   "action": "Rendered 1 slides",
+   "story_id": "20261218-0046-cyberattack-hits-orlen-gas-trading-plus"
   },
   "reviewer": {
-   "status": "error",
-   "last_myt": "2026-12-18T00:37:39+08:00",
-   "secs": 0.0,
-   "action": "Review failed: no slides to review",
-   "story_id": "20261218-0035-lutnick-says-alice-huang-chinese-busines"
+   "status": "ok",
+   "last_myt": "2026-12-18T00:47:56+08:00",
+   "secs": 5.1,
+   "action": "Looks good",
+   "story_id": "20261218-0046-cyberattack-hits-orlen-gas-trading-plus"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T05:07:37+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261217-0505-you-can-talk-to-muse-on-meta-s-ai-smart"
-  },
-  {
-   "at": "2026-12-17T05:11:07+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Meta planned to scan and destroy books to train AI systems, documents show (1 outlet(s), AI: legal 4/5)",
-   "secs": 16.6,
-   "story_id": "20261217-0510-meta-planned-to-scan-and-destroy-books-t"
-  },
-  {
-   "at": "2026-12-17T05:11:37+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single striking fact is the alleged plan to buy and scan up to 2000万 books. · One poster: unsealed lawsuit documents all",
-   "secs": 25.1,
-   "story_id": "20261217-0510-meta-planned-to-scan-and-destroy-books-t"
-  },
-  {
-   "at": "2026-12-17T05:11:37+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Courts have found this practice to be fair use, as' (translate it into Chinese) - alleg",
-   "secs": 0.0,
-   "story_id": "20261217-0510-meta-planned-to-scan-and-destroy-books-t"
-  },
-  {
-   "at": "2026-12-17T05:12:10+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 22.0,
-   "story_id": "20261217-0510-meta-planned-to-scan-and-destroy-books-t"
-  },
   {
    "at": "2026-12-17T05:12:14+08:00",
    "agent": "reviewer",
@@ -525,6 +485,46 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 16.2,
    "story_id": null
+  },
+  {
+   "at": "2026-12-18T00:46:43+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Cyberattack hits Orlen gas trading, plus Czech and Lithuanian operations (4 outlet(s), AI: security 3/5)",
+   "secs": 27.2,
+   "story_id": "20261218-0046-cyberattack-hits-orlen-gas-trading-plus"
+  },
+  {
+   "at": "2026-12-18T00:47:06+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · Orlen 遭网络攻击并暂停天然气交易是最具体、可独立成立的事实。 · 一张海报只讲 Orlen 被攻击、暂停天然气交易这一件事。)",
+   "secs": 16.7,
+   "story_id": "20261218-0046-cyberattack-hits-orlen-gas-trading-plus"
+  },
+  {
+   "at": "2026-12-18T00:47:06+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261218-0046-cyberattack-hits-orlen-gas-trading-plus"
+  },
+  {
+   "at": "2026-12-18T00:47:51+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 35.1,
+   "story_id": "20261218-0046-cyberattack-hits-orlen-gas-trading-plus"
+  },
+  {
+   "at": "2026-12-18T00:47:56+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 5.1,
+   "story_id": "20261218-0046-cyberattack-hits-orlen-gas-trading-plus"
   }
  ]
 }
