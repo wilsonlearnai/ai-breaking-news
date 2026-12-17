@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-18T04:35+08:00",
+ "generated_myt": "2026-12-18T04:40+08:00",
  "top": [
   {
    "key": "addictive-billion-design-fined-tiktok",
@@ -9,7 +9,7 @@
    "outlets": 11
   },
   {
-   "key": "billion-features-google-penalty-schools",
+   "key": "billion-features-penalty-schools-search",
    "headline": "Google to pay US$1 billion penalty, let schools turn off AI search features",
    "score": 54,
    "bar": 12,
@@ -23,18 +23,18 @@
    "outlets": 6
   },
   {
-   "key": "businesswoman-chinese-indicted-lutnick-scandal",
-   "headline": "Lutnick says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted",
-   "score": 48,
-   "bar": 12,
-   "outlets": 6
-  },
-  {
    "key": "california-million-nvidia-police-stolen",
    "headline": "California police nab more than $200 million in stolen Nvidia chips",
    "score": 46,
    "bar": 12,
    "outlets": 6
+  },
+  {
+   "key": "commerce-expects-indictment-lutnick-secretary",
+   "headline": "Commerce Secretary Lutnick expects indictment of Alice Huang ‘very, very soon’",
+   "score": 44,
+   "bar": 12,
+   "outlets": 5
   }
  ]
 }
