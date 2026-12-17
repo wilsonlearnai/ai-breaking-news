@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-18T06:11+08:00",
+ "generated_myt": "2026-12-18T06:15+08:00",
  "top": [
   {
    "key": "addictive-billion-design-fined-tiktok",
@@ -7,13 +7,6 @@
    "score": 66,
    "bar": 12,
    "outlets": 11
-  },
-  {
-   "key": "allow-deal-google-part-schools",
-   "headline": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
-   "score": 46,
-   "bar": 12,
-   "outlets": 6
   },
   {
    "key": "california-million-nvidia-police-stolen",
@@ -33,6 +26,13 @@
    "key": "commerce-expects-indictment-lutnick-secretary",
    "headline": "Commerce Secretary Lutnick expects indictment of Alice Huang ‘very, very soon’",
    "score": 44,
+   "bar": 12,
+   "outlets": 5
+  },
+  {
+   "key": "allow-google-mode-schools-turn",
+   "headline": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
+   "score": 38,
    "bar": 12,
    "outlets": 5
   }
