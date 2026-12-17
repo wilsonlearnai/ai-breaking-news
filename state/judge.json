@@ -1398,5 +1398,19 @@
   "audience_fit": 2,
   "reason": "Microsoft blog post on AI and influence operations; feature-style, not new event.",
   "outlets": 1
+ },
+ "advice-gambling-pushed-spacex-suicide": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 4,
+  "reason": "New lawsuit against Musk and SpaceX over Grok AI advice allegedly causing suicide.",
+  "outlets": 3
+ },
+ "controls-defends-lutnick-nvidia-shares": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 4,
+  "reason": "Nvidia shares jump as Lutnick defends China chip export controls amid scandal.",
+  "outlets": 2
  }
 }

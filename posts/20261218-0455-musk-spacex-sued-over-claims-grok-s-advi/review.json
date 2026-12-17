@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The poster is clean. The headline is fully readable and nothing overlaps. The photo is Musk, who is named in the headline, and there is no blank area or stray English sentence. The hook is clear: Musk and SpaceX are sued by families who say Grok caused deaths. I did not repeat the automatic face-on-allegation-story flag.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: slide 1: allegation story, face only allowed on a quote / response slide",
+   "fix": "change the slide so this rule passes, using only the sources"
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

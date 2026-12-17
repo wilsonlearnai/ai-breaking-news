@@ -1,0 +1,53 @@
+{
+ "key": "advice-gambling-pushed-spacex-suicide",
+ "score": 25.0,
+ "outlets": 3,
+ "tech": 5,
+ "my": false,
+ "age_h": 3.0,
+ "headline": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide",
+ "first_seen": "2026-12-17T17:57:50+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide",
+   "url": "https://www.channelnewsasia.com/business/musk-spacex-sued-over-claims-groks-advice-pushed-man-gambling-debt-suicide-6724091",
+   "date": "2026-12-17T20:43:13+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--BtX_QGQI--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-17T204313Z_3_LYNXNPEMBG268_RTROPTP_3_SPACEX-GROK-DEATH.JPG?itok=alPT0mVg",
+   "readable": true,
+   "rel": 0.92
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZzdLeno0cTJNNEthQThNZE1DYWszYjVSLVlxNHN5NE1NcTVUS2J3bzhjUy1YLXJONzJmY1AxQ0h1eXIyNExRNUYzbC1iNVNLUndaMzNJckREZTVvQ2I1NHVZbjZhM2JsWDhTcFNYRWJjMTFDd2V6cE5PS2haY21jN25pUmg5dk1kWFhoU1NMQ3JzMzVwLXpYcmQyV3Y1NnozMGY0dE5KVTRsb2hMbm9BZUtrZEZEM3BRanpIRjVHaGk1ZXNXRUg2NWpja0s?oc=5",
+   "date": "2026-12-17T20:44:23+00:00",
+   "summary": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.92
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "Musk’s Grok Accused of Fueling Man’s Betting Habit, Suicide",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/musk-s-grok-accused-in-suit-of-coaching-user-s-betting-suicide",
+   "date": "2026-12-17T17:57:50+00:00",
+   "summary": "Elon Musk’s xAI was sued by the family of a 27-year-old Maryland man who allegedly lost his life savings after Grok gave him gambling advice and later killed himself using instructions provided by the chatbot.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.84
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 4,
+  "reason": "New lawsuit against Musk and SpaceX over Grok AI advice allegedly causing suicide.",
+  "outlets": 3
+ }
+}
