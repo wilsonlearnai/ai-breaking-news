@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-18T00:48:23+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50104934048",
+ "generated_myt": "2026-12-18T00:51:13+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50105992814",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-18T00:46:43+08:00",
-   "secs": 27.2,
-   "action": "Picked: Cyberattack hits Orlen gas trading, plus Czech and Lithuanian operations (4 outlet(s), AI: security 3/5)",
-   "story_id": "20261218-0046-cyberattack-hits-orlen-gas-trading-plus"
+   "status": "skipped",
+   "last_myt": "2026-12-18T00:51:13+08:00",
+   "secs": 17.3,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T05:12:23+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261217-0510-meta-planned-to-scan-and-destroy-books-t"
-  },
   {
    "at": "2026-12-17T05:12:23+08:00",
    "agent": "checker",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhDpJyujydT/",
    "secs": null,
    "story_id": "20261218-0046-cyberattack-hits-orlen-gas-trading-plus"
+  },
+  {
+   "at": "2026-12-18T00:51:13+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 17.3,
+   "story_id": null
   }
  ]
 }
