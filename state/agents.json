@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-18T06:46:25+08:00",
+ "generated_myt": "2026-12-18T06:46:28+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50176097502",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261218-0635-musk-s-grok-accused-of-fueling-man-s-bet"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-18T06:41:39+08:00",
+   "status": "skipped",
+   "last_myt": "2026-12-18T06:46:28+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261218-0640-ai-startup-mercor-confirms-second-cybera"
+   "action": "Telegram FAILED; not posted (skipped)",
+   "story_id": "20261218-0645-elevated-errors-with-chatgpt-conversatio"
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T04:11:42+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China (2 outlet(s), AI: policy 4/5)",
-   "secs": 44.2,
-   "story_id": "20261218-0410-lutnick-blames-bessent-and-everyone-but"
-  },
   {
    "at": "2026-12-18T04:12:04+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "skipped",
    "action": "Skipped: Source is only a routine status-page incident note with no numbers, dates, or concrete facts; the outage is already resolved and not a standalone news ",
    "secs": 7.9,
+   "story_id": "20261218-0645-elevated-errors-with-chatgpt-conversatio"
+  },
+  {
+   "at": "2026-12-18T06:46:28+08:00",
+   "agent": "publisher",
+   "status": "skipped",
+   "action": "Telegram FAILED; not posted (skipped)",
+   "secs": null,
    "story_id": "20261218-0645-elevated-errors-with-chatgpt-conversatio"
   }
  ]
