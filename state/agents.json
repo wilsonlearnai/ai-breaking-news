@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-18T00:03:48+08:00",
+ "generated_myt": "2026-12-18T00:04:09+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50095431993",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261218-0001-alice-huang-to-be-indicted-very-soon-lut"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-17T07:37:06+08:00",
+   "status": "error",
+   "last_myt": "2026-12-18T00:04:09+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhBzJcbHz6m/",
-   "story_id": "20261217-0735-exclusive-spacex-developing-in-house-ai"
+   "action": "Telegram FAILED; posted to Instagram https://www.instagram.com/p/DhDkGYwjSHJ/",
+   "story_id": "20261218-0001-alice-huang-to-be-indicted-very-soon-lut"
   }
  },
  "history": [
-  {
-   "at": "2026-12-17T04:22:18+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 28.2,
-   "story_id": "20261217-0420-pushing-the-frontier-of-natural-conversa"
-  },
   {
    "at": "2026-12-17T04:22:22+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Fixed after 1 rewrite (1 small notes)",
    "secs": 10.4,
+   "story_id": "20261218-0001-alice-huang-to-be-indicted-very-soon-lut"
+  },
+  {
+   "at": "2026-12-18T00:04:09+08:00",
+   "agent": "publisher",
+   "status": "error",
+   "action": "Telegram FAILED; posted to Instagram https://www.instagram.com/p/DhDkGYwjSHJ/",
+   "secs": null,
    "story_id": "20261218-0001-alice-huang-to-be-indicted-very-soon-lut"
   }
  ]
