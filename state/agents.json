@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-18T08:26:49+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50190612514",
+ "generated_myt": "2026-12-18T08:31:25+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50192919701",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-18T08:25:59+08:00",
-   "secs": 582.8,
-   "action": "Picked: Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch (1 outlet(s), AI: launch 4/5)",
-   "story_id": "20261218-0816-anthropic-announces-new-voice-features-d"
+   "last_myt": "2026-12-18T08:31:25+08:00",
+   "secs": 16.0,
+   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T04:16:16+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 17.9,
-   "story_id": null
-  },
   {
    "at": "2026-12-18T04:56:31+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261218-0816-anthropic-announces-new-voice-features-d"
+  },
+  {
+   "at": "2026-12-18T08:31:25+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
+   "secs": 16.0,
+   "story_id": null
   }
  ]
 }
