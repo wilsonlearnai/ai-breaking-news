@@ -1657,5 +1657,12 @@
   "audience_fit": 3,
   "reason": "OpenAI status: Codex reviews, ChatGPT Automations and API webhooks disrupted; partial outage under investigation.",
   "outlets": 1
+ },
+ "building-future-glasses-highlights-positive": {
+  "breaking": false,
+  "type": "pr",
+  "audience_fit": 2,
+  "reason": "Company year-in-review recap from Meta; marketing, not a concrete new event.",
+  "outlets": 1
  }
 }
