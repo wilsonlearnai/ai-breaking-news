@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-19T01:06:39+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50345314920",
+ "generated_myt": "2026-12-19T01:12:09+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50346274437",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-19T01:06:39+08:00",
-   "secs": 15.6,
-   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-19T01:11:18+08:00",
+   "secs": 22.3,
+   "action": "Picked: Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats (2 outlet(s), AI: security 4/5)",
+   "story_id": "20261219-0110-microsoft-speeds-up-post-quantum-encrypt"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-19T00:56:33+08:00",
-   "secs": 13.4,
-   "action": "Wrote 1 poster + caption (numbers · The single fact is the High Court dismissing Meta's challenge to Ofcom's fines of up to 10% of globa · One ruling with one s",
-   "story_id": "20261219-0046-meta-loses-legal-challenge-against-ofcom"
+   "last_myt": "2026-12-19T01:11:34+08:00",
+   "secs": 10.6,
+   "action": "Wrote 1 poster + caption (numbers · Microsoft's concrete action of speeding up post-quantum encryption after an NSA warning is the singl · One poster states Mic",
+   "story_id": "20261219-0110-microsoft-speeds-up-post-quantum-encrypt"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-19T00:56:33+08:00",
+   "last_myt": "2026-12-19T01:11:34+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261219-0046-meta-loses-legal-challenge-against-ofcom"
+   "story_id": "20261219-0110-microsoft-speeds-up-post-quantum-encrypt"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-19T00:56:54+08:00",
-   "secs": 2.0,
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261219-0046-meta-loses-legal-challenge-against-ofcom"
+   "status": "ok",
+   "last_myt": "2026-12-19T01:12:05+08:00",
+   "secs": 20.8,
+   "action": "Rendered 1 slides",
+   "story_id": "20261219-0110-microsoft-speeds-up-post-quantum-encrypt"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-18T18:06:53+08:00",
-   "secs": 3.2,
+   "last_myt": "2026-12-19T01:12:09+08:00",
+   "secs": 3.3,
    "action": "Looks good",
-   "story_id": "20261218-1805-some-cyberattacks-on-malaysia-launched-f"
+   "story_id": "20261219-0110-microsoft-speeds-up-post-quantum-encrypt"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T13:06:04+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 16.1,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-18T13:21:27+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 37.2,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-18T13:46:06+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 19.4,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-18T14:51:26+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Hong Kong interbank clearing operator briefly suspends website over cybersecurity concerns (2 outlet(s), AI: security 3/5)",
-   "secs": 27.6,
-   "story_id": "20261218-1450-hong-kong-interbank-clearing-operator-br"
-  },
-  {
-   "at": "2026-12-18T14:51:40+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is HKICL briefly suspending its website over cybersecurity concerns. · One concrete action by a n",
-   "secs": 8.8,
-   "story_id": "20261218-1450-hong-kong-interbank-clearing-operator-br"
-  },
   {
    "at": "2026-12-18T14:51:40+08:00",
    "agent": "checker",
@@ -525,6 +485,46 @@
    "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
    "secs": 15.6,
    "story_id": null
+  },
+  {
+   "at": "2026-12-19T01:11:18+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats (2 outlet(s), AI: security 4/5)",
+   "secs": 22.3,
+   "story_id": "20261219-0110-microsoft-speeds-up-post-quantum-encrypt"
+  },
+  {
+   "at": "2026-12-19T01:11:34+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · Microsoft's concrete action of speeding up post-quantum encryption after an NSA warning is the singl · One poster states Mic",
+   "secs": 10.6,
+   "story_id": "20261219-0110-microsoft-speeds-up-post-quantum-encrypt"
+  },
+  {
+   "at": "2026-12-19T01:11:34+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261219-0110-microsoft-speeds-up-post-quantum-encrypt"
+  },
+  {
+   "at": "2026-12-19T01:12:05+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 20.8,
+   "story_id": "20261219-0110-microsoft-speeds-up-post-quantum-encrypt"
+  },
+  {
+   "at": "2026-12-19T01:12:09+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.3,
+   "story_id": "20261219-0110-microsoft-speeds-up-post-quantum-encrypt"
   }
  ]
 }

@@ -1,0 +1,43 @@
+{
+ "key": "encryption-microsoft-overhaul-threats-warning",
+ "score": 17.8,
+ "outlets": 2,
+ "tech": 7,
+ "my": false,
+ "age_h": 0.2,
+ "headline": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
+ "first_seen": "2026-12-18T17:01:07+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
+   "url": "https://www.channelnewsasia.com/business/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-ai-threats-6726101",
+   "date": "2026-12-18T17:01:07+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--JKdT1eG1--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-18T170107Z_1_LYNXNPEMBH1OJ_RTROPTP_3_USA-CYBERSECURITY-AI.JPG?itok=MhJBJ01J",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcFBRLVIyUTU5LVM5blZGWDUxNWpyUHFSQ3p0bmlMV2FWSFM2aDE4ZUlncjczRDM3dHN5TVhhREtDdnhlWm1vQ3ljcDdpVy1YNkdoWlIwTklReEV4RWx5U1hpclZQOGVTVVZhMTQ4RUoybHhTc2puTEhsZGc0TXdUNjdqYlY0djVnN08zTlJ3enhVV1dZdEt1UW9nendnbGtSSjRtbXZHSkpCR0V3M3gwT2dFOG9pWGlzakp5Yg?oc=5",
+   "date": "2026-12-18T17:06:07+00:00",
+   "summary": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Microsoft accelerates post-quantum encryption migration after NSA warning on AI threats; reported by Reuters just now.",
+  "outlets": 2
+ }
+}

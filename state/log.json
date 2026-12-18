@@ -782,5 +782,12 @@
   "status": "held",
   "headline": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+ },
+ {
+  "id": "20261219-0110-microsoft-speeds-up-post-quantum-encrypt",
+  "at": "2026-12-19T01:10+08:00",
+  "status": "ready",
+  "headline": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
+  "why": ""
  }
 ]

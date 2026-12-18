@@ -1,0 +1,65 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Microsoft's concrete action of speeding up post-quantum encryption after an NSA warning is the single standalone fact.",
+ "slide_plan_reason": "One poster states Microsoft accelerating post-quantum encryption after the NSA warning.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Microsoft\n加快后量子加密\nNSA警告后",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Microsoft headquarters Redmond",
+   "bg_query": "National Security Agency headquarters Fort Meade",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月18日 —— Microsoft 宣布加快在其关键产品和服务中采用更强的后量子加密（post-quantum encryption）。",
+  "Microsoft 周五表示，此举是在美国 National Security Agency（NSA）警告 AI 突破对密码学构成重大威胁之后作出。",
+  "报道指，AI 可能削弱广泛使用的加密方法，促使科技公司加快转向可抵御强大量子电脑攻击的后量子密码学。",
+  "来源：Reuters / CNA"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Microsoft accelerating post-quantum encryption across critical products and services after NSA warning",
+   "verbatim": "Microsoft on Friday said it was accelerating plans to adopt stronger, post-quantum encryption across its critical products and services",
+   "url": "https://www.channelnewsasia.com/business/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-ai-threats-6726101"
+  },
+  {
+   "claim": "NSA warned AI breakthroughs posed significant threat to cryptography",
+   "verbatim": "following a US National Security Agency warning that AI breakthroughs posed a significant threat to cryptography",
+   "url": "https://www.channelnewsasia.com/business/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-ai-threats-6726101"
+  },
+  {
+   "claim": "Companies speeding transition to post-quantum cryptography",
+   "verbatim": "prompting technology companies to speed up their transition to post-quantum cryptography designed to withstand attacks from powerful quantum computers",
+   "url": "https://www.channelnewsasia.com/business/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-ai-threats-6726101"
+  },
+  {
+   "claim": "AI could undermine widely used encryption methods",
+   "verbatim": "growing concerns that AI could undermine widely used encryption methods",
+   "url": "https://www.channelnewsasia.com/business/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-ai-threats-6726101"
+  }
+ ]
+}
