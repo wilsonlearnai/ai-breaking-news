@@ -1622,5 +1622,12 @@
   "audience_fit": 4,
   "reason": "Microsoft accelerates post-quantum encryption migration after NSA warning on AI threats; reported by Reuters just now.",
   "outlets": 2
+ },
+ "congress-democrats-guardrails-putting-schumer": {
+  "breaking": false,
+  "type": "policy",
+  "audience_fit": 2,
+  "reason": "Political statement of agenda intent, not a concrete new regulation or action.»",
+  "outlets": 2
  }
 }
