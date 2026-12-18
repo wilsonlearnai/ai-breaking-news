@@ -1,24 +1,18 @@
 {
- "generated_myt": "2026-12-19T05:31+08:00",
+ "generated_myt": "2026-12-19T06:30+08:00",
  "workflow_state": "active",
- "runs_1h": 12,
- "last_run_myt": "2026-12-19T05:30+08:00",
- "runs_24h": 293,
+ "runs_1h": 13,
+ "last_run_myt": "2026-12-19T06:30+08:00",
+ "runs_24h": 294,
  "failed_runs_24h": 2,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "ready": 4,
   "held": 16,
-  "skipped": 1
+  "skipped": 1,
+  "ready": 3
  },
  "stories": [
-  {
-   "at": "2026-12-18T05:50+08:00",
-   "status": "ready",
-   "headline": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
-   "why": ""
-  },
   {
    "at": "2026-12-18T06:35+08:00",
    "status": "held",
