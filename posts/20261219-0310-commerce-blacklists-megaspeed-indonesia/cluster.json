@@ -1,0 +1,33 @@
+{
+ "key": "blacklists-commerce-entities-indonesia-megaspeed",
+ "score": 14.5,
+ "outlets": 1,
+ "tech": 5,
+ "my": false,
+ "age_h": 0.5,
+ "headline": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+ "first_seen": "2026-12-18T18:38:32+00:00",
+ "sources": [
+  {
+   "outlet": "CNBC",
+   "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+   "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+   "date": "2026-12-18T18:38:32+00:00",
+   "summary": "The Commerce Department has faced criticism over diversion of Nvidia advance chips to China.",
+   "image_url": "",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "US Commerce blacklists Megaspeed Indonesia and dozens more over Nvidia chip diversion to China.",
+  "outlets": 1
+ }
+}

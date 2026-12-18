@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "MY",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single striking number is 47 companies added to the US trade blacklist, with entities operating in Malaysia.",
+ "slide_plan_reason": "One poster states the Commerce Department adding 47 companies to the Entity List.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "美国商务部\n将47家公司\n列入黑名单",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "United States Department of Commerce headquarters",
+   "bg_query": "Megaspeed International data centre",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿，12月18日 —— 美国商务部宣布，将47家公司列入贸易黑名单，包括 Megaspeed 的 Indonesia 业务。",
+  "商务部表示，列入的理由是国家安全。部分公司位于中国。",
+  "Megaspeed International Indonesia、Aolani Cloud、ZData Computility 以及在 Malaysia 和 Singapore 设有业务的 ZData Cloud Technology Pte. Ltd. 被加入 Entity List。",
+  "Federal Register 通告称，原因是这些实体存在涉及转移先进计算商品的重大风险，包括向受关注的远程终端用户提供大量算力。",
+  "此前，商务部长 Howard Lutnick 周四在参议院银行委员会作证，议题涉及先进 Nvidia chip 被转移到中国的疑虑。参议员 Chris Van Hollen 说，2026年只有7家公司被加入 BIS 名单，2024年则有494家。",
+  "来源：CNBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "Commerce adding 47 companies including Megaspeed's Indonesia operation to trade blacklist on national security grounds",
+   "verbatim": "The Commerce Department is adding 47 companies, including Megaspeed 's Indonesia operation, to a trade blacklist on national security grounds, the department said Friday.",
+   "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
+  },
+  {
+   "claim": "Some companies are in China",
+   "verbatim": "Some of the companies added Friday to the Entity List maintained by Commerce's Bureau of Industry and Security are located in China.",
+   "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
+  },
+  {
+   "claim": "Named entities and Malaysia/Singapore operations, reason",
+   "verbatim": "Megaspeed International Indonesia, along with Aolani Cloud, ZData Computility and ZData Cloud Technology Pte. Ltd., with operations in Malaysia and Singapore, was added to the Entity List on Friday",
+   "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
+  },
+  {
+   "claim": "Federal Register reason",
+   "verbatim": "because of the significant risk of these entities being or becoming involved in the diversion of advanced computing commodities to end uses and end users of concern, including the provision of a significant volume of compute to remote end users of concern",
+   "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
+  },
+  {
+   "claim": "Lutnick testimony",
+   "verbatim": "The move comes a day after Commerce Secretary Howard Lutnick testified before the Senate banking committee over concerns about advanced Nvidia chips being diverted to China in violation of U.S. export restrictions.",
+   "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
+  },
+  {
+   "claim": "Van Hollen numbers",
+   "verbatim": "Van Hollen said that only seven companies had been added to BIS' list in 2026. In 2024, the final year of the Biden Administration, 494 companies were added.",
+   "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
+  }
+ ]
+}

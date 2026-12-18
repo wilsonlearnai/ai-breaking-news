@@ -1629,5 +1629,12 @@
   "audience_fit": 2,
   "reason": "Political statement of agenda intent, not a concrete new regulation or action.»",
   "outlets": 2
+ },
+ "blacklists-commerce-entities-indonesia-megaspeed": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "US Commerce blacklists Megaspeed Indonesia and dozens more over Nvidia chip diversion to China.",
+  "outlets": 1
  }
 }
