@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-19T05:02:03+08:00",
+ "generated_myt": "2026-12-19T05:02:12+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50385671221",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-19T03:46:53+08:00",
+   "last_myt": "2026-12-19T05:02:12+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261219-0345-advancedmd-takes-healthcare-software-use"
+   "story_id": "20261219-0451-microsoft-accelerates-post-quantum-crypt"
   }
  },
  "history": [
-  {
-   "at": "2026-12-19T00:06:47+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Spain hit by series of cyberattacks (3 outlet(s), AI: security 4/5)",
-   "secs": 23.9,
-   "story_id": "20261219-0006-spain-hit-by-series-of-cyberattacks"
-  },
   {
    "at": "2026-12-19T00:07:16+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "Held: slide 1 bad_photo: The picture is a generic park lawn with a pole and a few people in the distance. Nothing in it shows Microsoft, encryptio",
    "secs": 4.0,
+   "story_id": "20261219-0451-microsoft-accelerates-post-quantum-crypt"
+  },
+  {
+   "at": "2026-12-19T05:02:12+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261219-0451-microsoft-accelerates-post-quantum-crypt"
   }
  ]
