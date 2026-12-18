@@ -1496,5 +1496,12 @@
   "audience_fit": 2,
   "reason": "Advice-style explainer on managing teams with AI; no concrete new event.",
   "outlets": 1
+ },
+ "clearing-concerns-cybersecurity-interbank-suspends": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "HKICL briefly suspended website over cybersecurity concerns; resumed, other services unaffected.",
+  "outlets": 2
  }
 }

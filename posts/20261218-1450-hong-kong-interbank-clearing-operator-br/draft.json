@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is HKICL briefly suspending its website over cybersecurity concerns.",
+ "slide_plan_reason": "One concrete action by a named operator, with clearing systems confirmed unaffected, fits one poster.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "HKICL 因网络\n安全考虑\n暂停官网",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / The Edge Malaysia",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Hong Kong Interbank Clearing HKICL",
+   "bg_query": "Hong Kong Monetary Authority headquarters",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月18日 —— 香港银行同业结算系统营运商 Hong Kong Interbank Clearing（HKICL）宣布，因网络安全考虑，曾短暂暂停公众网站。",
+  "HKICL 在声明中说，网站已恢复运作，包括 interbank clearing and settlement systems 在内的其他服务正常，未受影响。",
+  "HKICL 表示，暂停网站是出于网络安全考虑的预防措施。目前不清楚网站在何时暂停以及暂停多久。",
+  "此前，Standard Chartered bank 在本月稍早检测到「unusual」活动后，暂停了 online banking 服务。",
+  "来源：CNA / The Edge Malaysia"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "HKICL briefly suspended its public website for cybersecurity reasons, said Dec 18",
+   "verbatim": "The operator of Hong Kong's bank clearing system said on Friday (Dec 18) it briefly suspended its public website",
+   "url": "https://www.channelnewsasia.com/east-asia/hong-kong-interbank-suspends-website-cybersecurity-6724991"
+  },
+  {
+   "claim": "Website resumed, other services unaffected",
+   "verbatim": "The company's website has resumed and normal operations of other services including the interbank clearing and settlement systems are not affected",
+   "url": "https://www.channelnewsasia.com/east-asia/hong-kong-interbank-suspends-website-cybersecurity-6724991"
+  },
+  {
+   "claim": "Suspension was precautionary",
+   "verbatim": "HKICL said the suspension was a precautionary measure taken for cybersecurity considerations.",
+   "url": "https://www.channelnewsasia.com/east-asia/hong-kong-interbank-suspends-website-cybersecurity-6724991"
+  },
+  {
+   "claim": "Unclear when and how long",
+   "verbatim": "It is not clear when the website was suspended and for how long.",
+   "url": "https://www.channelnewsasia.com/east-asia/hong-kong-interbank-suspends-website-cybersecurity-6724991"
+  },
+  {
+   "claim": "Standard Chartered suspended online banking earlier this month",
+   "verbatim": "Standard Chartered bank suspended online banking services earlier this month after detecting \"unusual\" activity.",
+   "url": "https://www.channelnewsasia.com/east-asia/hong-kong-interbank-suspends-website-cybersecurity-6724991"
+  }
+ ]
+}

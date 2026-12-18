@@ -1,0 +1,43 @@
+{
+ "key": "clearing-concerns-cybersecurity-interbank-suspends",
+ "score": 14.6,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 1.4,
+ "headline": "Hong Kong interbank clearing operator briefly suspends website over cybersecurity concerns",
+ "first_seen": "2026-12-18T05:24:00+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Hong Kong interbank clearing operator briefly suspends website over cybersecurity concerns",
+   "url": "https://www.channelnewsasia.com/east-asia/hong-kong-interbank-suspends-website-cybersecurity-6724991",
+   "date": "2026-12-18T05:24:00+00:00",
+   "summary": "The company's website has since resumed operations, while other services remain unaffected, Hong Kong Interbank Clearing (HKICL) said in a statement.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--sOJR4Wrz--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-10-28T234310Z_3_LYNXNPEM9R2KB_RTROPTP_3_CYBERSECURITY-PHP.JPG?itok=nDGCsluL",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Edge Malaysia",
+   "title": "Hong Kong interbank clearing operator briefly suspends website over cybersecurity concerns",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90YnNLYjNQRExRcEhNd2lZSmJGM2tWMndrQkE0RFo3NmlFbi01X09feEtmcDc4WDhaWHZUazJQSERPYjJaSURheHpPY0NZSTZN?oc=5",
+   "date": "2026-12-18T05:50:05+00:00",
+   "summary": "Hong Kong interbank clearing operator briefly suspends website over cybersecurity concerns The Edge Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "HKICL briefly suspended website over cybersecurity concerns; resumed, other services unaffected.",
+  "outlets": 2
+ }
+}
