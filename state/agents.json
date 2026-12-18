@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-18T11:23:46+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50216370709",
+ "generated_myt": "2026-12-18T11:26:03+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50217006995",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-18T11:22:40+08:00",
-   "secs": 21.4,
-   "action": "Picked: Anthropic unveils hundreds of potential biological AI discoveries (1 outlet(s), AI: research 4/5)",
-   "story_id": "20261218-1122-anthropic-unveils-hundreds-of-potential"
+   "status": "skipped",
+   "last_myt": "2026-12-18T11:26:03+08:00",
+   "secs": 16.9,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T04:57:48+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261218-0455-musk-spacex-sued-over-claims-grok-s-advi"
-  },
   {
    "at": "2026-12-18T05:01:46+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhEx4VnjbXe/",
    "secs": null,
    "story_id": "20261218-1122-anthropic-unveils-hundreds-of-potential"
+  },
+  {
+   "at": "2026-12-18T11:26:03+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 16.9,
+   "story_id": null
   }
  ]
 }
