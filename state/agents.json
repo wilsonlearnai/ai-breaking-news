@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-18T08:26:42+08:00",
+ "generated_myt": "2026-12-18T08:26:49+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50190612514",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261218-0635-musk-s-grok-accused-of-fueling-man-s-bet"
   },
   "publisher": {
-   "status": "skipped",
-   "last_myt": "2026-12-18T06:46:28+08:00",
+   "status": "held",
+   "last_myt": "2026-12-18T08:26:49+08:00",
    "secs": null,
-   "action": "Telegram FAILED; not posted (skipped)",
-   "story_id": "20261218-0645-elevated-errors-with-chatgpt-conversatio"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261218-0816-anthropic-announces-new-voice-features-d"
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T04:13:13+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhEAmz8j6ah/",
-   "secs": null,
-   "story_id": "20261218-0410-lutnick-blames-bessent-and-everyone-but"
-  },
   {
    "at": "2026-12-18T04:16:16+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 1.5,
+   "story_id": "20261218-0816-anthropic-announces-new-voice-features-d"
+  },
+  {
+   "at": "2026-12-18T08:26:49+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261218-0816-anthropic-announces-new-voice-features-d"
   }
  ]
