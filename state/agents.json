@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-18T08:36:11+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50193665786",
+ "generated_myt": "2026-12-18T09:05:56+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50198110612",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-18T08:36:11+08:00",
-   "secs": 25.0,
-   "action": "32/32 feeds ok · 7 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-18T09:05:56+08:00",
+   "secs": 16.2,
+   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T04:56:53+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · One fact: Musk and SpaceX were sued by a family over claims Grok advised a man before his suicide. · The lawsuit and its cla",
-   "secs": 16.4,
-   "story_id": "20261218-0455-musk-spacex-sued-over-claims-grok-s-advi"
-  },
   {
    "at": "2026-12-18T04:56:53+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 7 candidate(s), AI judge: none breaking",
    "secs": 25.0,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-18T09:05:56+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
+   "secs": 16.2,
    "story_id": null
   }
  ]

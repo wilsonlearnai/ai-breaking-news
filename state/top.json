@@ -1,19 +1,12 @@
 {
- "generated_myt": "2026-12-18T09:01+08:00",
+ "generated_myt": "2026-12-18T09:05+08:00",
  "top": [
   {
-   "key": "addictive-billion-design-fined-tiktok",
-   "headline": "TikTok fined $2 billion by the EU over its 'addictive design'",
-   "score": 66,
+   "key": "addictive-billion-designs-harmful-record",
+   "headline": "TikTok fined record $2 billion by EU over harmful addictive designs",
+   "score": 54,
    "bar": 12,
-   "outlets": 11
-  },
-  {
-   "key": "advice-claims-gambling-spacex-suicide",
-   "headline": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide",
-   "score": 53,
-   "bar": 12,
-   "outlets": 8
+   "outlets": 9
   },
   {
    "key": "lutnick-megaspeed-senate-takeaways-testimony",
@@ -21,6 +14,13 @@
    "score": 50,
    "bar": 12,
    "outlets": 6
+  },
+  {
+   "key": "advice-claims-gambling-pushed-suicide",
+   "headline": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide",
+   "score": 49,
+   "bar": 12,
+   "outlets": 7
   },
   {
    "key": "california-million-stolen-tractor-trailers",
