@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-19T05:21:59+08:00",
+ "generated_myt": "2026-12-19T05:22:03+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50390757166",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-19T05:02:12+08:00",
+   "last_myt": "2026-12-19T05:22:03+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261219-0451-microsoft-accelerates-post-quantum-crypt"
+   "story_id": "20261219-0521-openai-says-its-researchers-often-can-t"
   }
  },
  "history": [
-  {
-   "at": "2026-12-19T00:11:42+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single concrete action is Nvidia asking cloud providers to report known or suspected export cont · One standalone fact: ",
-   "secs": 12.8,
-   "story_id": "20261219-0010-nvidia-is-making-ai-cloud-providers-poli"
-  },
   {
    "at": "2026-12-19T00:11:42+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 1.7,
+   "story_id": "20261219-0521-openai-says-its-researchers-often-can-t"
+  },
+  {
+   "at": "2026-12-19T05:22:03+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261219-0521-openai-says-its-researchers-often-can-t"
   }
  ]
