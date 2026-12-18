@@ -1,0 +1,82 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The 10% of global turnover fine cap upheld is the one concrete number in the ruling.",
+ "slide_plan_reason": "One poster: High Court dismissed Meta's challenge to Ofcom's fine powers.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Meta 败诉\nOfcom 可罚\n全球营收10%",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "BBC / Reuters / The Star",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Ofcom headquarters London",
+   "bg_query": "Meta Platforms headquarters",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月19日 —— 英国高等法院驳回 Meta 对 Ofcom 在 Online Safety Act 下罚款权力的法律挑战。",
+  "法院裁定，Ofcom 有权开出此类罚款，并可根据公司的全球营收收取监管费用。违反英国安全规则的公司，可被罚款最高达全球营业额的 10% 或 £18m，以较高者为准。",
+  "Meta 曾称该规定「disproportionate」。Meta 发言人表示公司对结果感到失望。",
+  "Fortnite 开发商 Epic Games 早前支持 Meta 的诉讼，主张费用应以英国营收为基础。",
+  "Ofcom 表示，Roblox、Quora 以及 Meta 旗下的 WhatsApp 和 Instagram 也就 category 1 服务的认定提出司法复核。",
+  "来源：BBC / Reuters / The Star"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Meta"
+ ],
+ "facts": [
+  {
+   "claim": "High Court dismissed Meta's challenge",
+   "verbatim": "The High Court has dismissed a legal challenge from Meta over how much Ofcom can fine tech firms for non-compliance with the Online Safety Act (OSA).",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Fine cap 10% global turnover or £18m",
+   "verbatim": "Companies found to have breached the UK's safety rules can face fines of up to 10% of their global turnover or £18m, whichever is greater",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Ruling within powers, fees on worldwide revenue",
+   "verbatim": "concluding it was within the regulator's powers to issue such a fine and recover costs of running its regime through fees based on a firm's worldwide revenue",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Meta disappointed",
+   "verbatim": "A Meta spokesperson said the company was \"disappointed by the outcome\".",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Epic Games supported",
+   "verbatim": "Fortnite-maker Epic Games had also supported Meta's suit, contending Ofcom's approach to fees should be based on UK revenue.",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Additional judicial review claims",
+   "verbatim": "Ofcom said on Friday it was facing additional claims for judicial review from Roblox, Quora and Meta platforms WhatsApp and Instagram",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Meta argued disproportionate",
+   "verbatim": "Meta argued to be \"disproportionate\"",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss"
+  }
+ ]
+}

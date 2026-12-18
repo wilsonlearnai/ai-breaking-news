@@ -740,5 +740,12 @@
   "status": "ready",
   "headline": "Some cyberattacks on Malaysia launched from Ukraine, says Malaysia’s PM Anwar",
   "why": ""
+ },
+ {
+  "id": "20261219-0001-facebook-owner-meta-s-legal-challenge-ag",
+  "at": "2026-12-19T00:01+08:00",
+  "status": "held",
+  "headline": "Facebook-owner Meta's legal challenge against UK media regulator fails",
+  "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
  }
 ]

@@ -1531,5 +1531,54 @@
   "audience_fit": 5,
   "reason": "Malaysian PM says some cyberattacks on Malaysia came from Ukraine; major local security story.",
   "outlets": 4
+ },
+ "against-challenge-facebook-legal-regulator": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 4,
+  "reason": "Meta loses court challenge against UK regulator Ofcom; affects platform regulation.",
+  "outlets": 6
+ },
+ "cyberattacks-hit-series-spain": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Spain hit by cyberattacks, tax authority user identity data possibly accessed.",
+  "outlets": 3
+ },
+ "claude-elevated-errors-fable-mythos": {
+  "breaking": false,
+  "type": "security",
+  "audience_fit": 2,
+  "reason": "Brief 19-minute elevated errors, already resolved; minor outage.",
+  "outlets": 1
+ },
+ "customers-documents-making-nvidia-providers": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Nvidia now requires cloud providers to report suspected export control violations.",
+  "outlets": 1
+ },
+ "doctors-fear-patients-still-training": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Feature on doctors training medical AI chatbots; not a new event.",
+  "outlets": 1
+ },
+ "buildout.-offers-reassurance-remains-skepticism": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 4,
+  "reason": "Micron guides revenue to nearly triple, signalling continued AI chip demand.",
+  "outlets": 1
+ },
+ "billion-chocolate-corner-fueled-micron": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Feature on Rust Belt town and Micron's investment; not new event.",
+  "outlets": 1
  }
 }
