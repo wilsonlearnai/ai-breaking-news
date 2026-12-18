@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-19T05:56:10+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50396448850",
+ "generated_myt": "2026-12-19T07:01:44+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50406523813",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-19T05:56:10+08:00",
-   "secs": 24.2,
-   "action": "32/32 feeds ok · 7 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-19T07:01:44+08:00",
+   "secs": 37.5,
+   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-19T00:11:58+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261219-0010-nvidia-is-making-ai-cloud-providers-poli"
-  },
   {
    "at": "2026-12-19T00:16:24+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 7 candidate(s), AI judge: none breaking",
    "secs": 24.2,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-19T07:01:44+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
+   "secs": 37.5,
    "story_id": null
   }
  ]
