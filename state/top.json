@@ -1,13 +1,6 @@
 {
- "generated_myt": "2026-12-19T02:35+08:00",
+ "generated_myt": "2026-12-19T02:40+08:00",
  "top": [
-  {
-   "key": "howard-lutnick-nvidia-senators-skewer",
-   "headline": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
-   "score": 48,
-   "bar": 12,
-   "outlets": 6
-  },
   {
    "key": "1.9bn-impact-machine-record-tiktok",
    "headline": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
@@ -16,18 +9,18 @@
    "outlets": 6
   },
   {
-   "key": "against-challenge-facebook-legal-regulator",
+   "key": "against-challenge-facebook-media-regulator",
    "headline": "Facebook-owner Meta's legal challenge against UK media regulator fails",
    "score": 41,
    "bar": 12,
    "outlets": 6
   },
   {
-   "key": "anthropic-biology.-needs-scientists-wants",
-   "headline": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+   "key": "bipartisan-commerce-furious-grilling-secretary",
+   "headline": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
    "score": 36,
    "bar": 12,
-   "outlets": 6
+   "outlets": 4
   },
   {
    "key": "commerce-hearing-lutnick-senate-takeaways",
@@ -35,6 +28,13 @@
    "score": 31,
    "bar": 12,
    "outlets": 4
+  },
+  {
+   "key": "deputy-exports-foreign-interest-korea",
+   "headline": "South Korea eyes AI exports as foreign interest grows, deputy PM says",
+   "score": 31,
+   "bar": 12,
+   "outlets": 5
   }
  ]
 }
