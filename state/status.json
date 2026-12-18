@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-19T01:06+08:00",
+ "generated_myt": "2026-12-19T02:01+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-19T01:05+08:00",
+ "last_run_myt": "2026-12-19T02:00+08:00",
  "runs_24h": 293,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
@@ -13,12 +13,6 @@
   "skipped": 1
  },
  "stories": [
-  {
-   "at": "2026-12-18T01:35+08:00",
-   "status": "ready",
-   "headline": "Spotify will let you stream your own uploaded music and podcast files anywhere",
-   "why": ""
-  },
   {
    "at": "2026-12-18T02:21+08:00",
    "status": "ready",
@@ -162,6 +156,12 @@
    "status": "held",
    "headline": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
    "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-19T01:10+08:00",
+   "status": "ready",
+   "headline": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
+   "why": ""
   }
  ],
  "failing_feeds": {},
