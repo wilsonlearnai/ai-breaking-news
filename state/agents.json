@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-19T00:16:24+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50335780621",
+ "generated_myt": "2026-12-19T00:22:19+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50336754010",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-19T00:16:24+08:00",
-   "secs": 31.6,
-   "action": "32/32 feeds ok · 8 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-19T00:21:40+08:00",
+   "secs": 31.4,
+   "action": "Picked: Google launches Gemini Helium AI model that can cut coding costs (1 outlet(s), AI: launch 4/5)",
+   "story_id": "20261219-0021-google-launches-gemini-helium-ai-model-t"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-19T00:11:42+08:00",
-   "secs": 12.8,
-   "action": "Wrote 1 poster + caption (numbers · The single concrete action is Nvidia asking cloud providers to report known or suspected export cont · One standalone fact: ",
-   "story_id": "20261219-0010-nvidia-is-making-ai-cloud-providers-poli"
+   "last_myt": "2026-12-19T00:22:00+08:00",
+   "secs": 14.6,
+   "action": "Wrote 1 poster + caption (numbers · Google 称新模型可把部分编码任务成本降低 20% 至 30%，是最具体的一个数字。 · 单一事实：Google 发布 Gemini Helium 及其称可降低的成本幅度。)",
+   "story_id": "20261219-0021-google-launches-gemini-helium-ai-model-t"
   },
   "checker": {
-   "status": "held",
-   "last_myt": "2026-12-19T00:11:42+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-19T00:22:01+08:00",
    "secs": 0.0,
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'The leakages did not happen from Nvidia shipping o' (translate it into Chinese)",
-   "story_id": "20261219-0010-nvidia-is-making-ai-cloud-providers-poli"
+   "action": "All facts found in sources",
+   "story_id": "20261219-0021-google-launches-gemini-helium-ai-model-t"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-19T00:11:54+08:00",
-   "secs": 1.3,
+   "last_myt": "2026-12-19T00:22:19+08:00",
+   "secs": 0.7,
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261219-0010-nvidia-is-making-ai-cloud-providers-poli"
+   "story_id": "20261219-0021-google-launches-gemini-helium-ai-model-t"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T08:31:25+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
-   "secs": 16.0,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-18T08:36:11+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 7 candidate(s), AI judge: none breaking",
-   "secs": 25.0,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-18T09:05:56+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
-   "secs": 16.2,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-18T09:15:58+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
-   "secs": 15.8,
-   "story_id": null
-  },
   {
    "at": "2026-12-18T11:22:40+08:00",
    "agent": "scout",
@@ -525,6 +493,38 @@
    "action": "32/32 feeds ok · 8 candidate(s), AI judge: none breaking",
    "secs": 31.6,
    "story_id": null
+  },
+  {
+   "at": "2026-12-19T00:21:40+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Google launches Gemini Helium AI model that can cut coding costs (1 outlet(s), AI: launch 4/5)",
+   "secs": 31.4,
+   "story_id": "20261219-0021-google-launches-gemini-helium-ai-model-t"
+  },
+  {
+   "at": "2026-12-19T00:22:00+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · Google 称新模型可把部分编码任务成本降低 20% 至 30%，是最具体的一个数字。 · 单一事实：Google 发布 Gemini Helium 及其称可降低的成本幅度。)",
+   "secs": 14.6,
+   "story_id": "20261219-0021-google-launches-gemini-helium-ai-model-t"
+  },
+  {
+   "at": "2026-12-19T00:22:01+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261219-0021-google-launches-gemini-helium-ai-model-t"
+  },
+  {
+   "at": "2026-12-19T00:22:19+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 0.7,
+   "story_id": "20261219-0021-google-launches-gemini-helium-ai-model-t"
   }
  ]
 }

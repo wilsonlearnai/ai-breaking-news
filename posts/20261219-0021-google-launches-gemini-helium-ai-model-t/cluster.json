@@ -1,0 +1,33 @@
+{
+ "key": "coding-gemini-google-helium-launches",
+ "score": 14.7,
+ "outlets": 1,
+ "tech": 9,
+ "my": false,
+ "age_h": 0.3,
+ "headline": "Google launches Gemini Helium AI model that can cut coding costs",
+ "first_seen": "2026-12-18T16:02:11+00:00",
+ "sources": [
+  {
+   "outlet": "CNBC",
+   "title": "Google launches Gemini Helium AI model that can cut coding costs",
+   "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+   "date": "2026-12-18T16:02:11+00:00",
+   "summary": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
+   "image_url": "",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "Google launched new Gemini model claiming up to 30% lower coding costs, just now.",
+  "outlets": 1
+ }
+}

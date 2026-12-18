@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Google 称新模型可把部分编码任务成本降低 20% 至 30%，是最具体的一个数字。",
+ "slide_plan_reason": "单一事实：Google 发布 Gemini Helium 及其称可降低的成本幅度。",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Google 推出\nHelium 模型\n称编码省20%至30%",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Google Gemini app",
+   "bg_query": "Google Antigravity coding platform",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月18日 —— Google 宣布推出 AI 模型 Gemini Helium，称可将部分编码任务的成本降低 20% 至 30%。",
+  "Google 表示，Helium 专为修复 bug 和处理多步骤办公任务等高量工作而设计，完成编码回合的速度最高比现有的 Gemini Hydrogen 快一倍。",
+  "Google 称，这些节省为内部测试的自家估算。Google 也表示，Helium 的收费比 OpenAI 和 Anthropic 的同类模型低 25%。",
+  "Helium 正向开发者，以及 Gemini app、Google Search 和 Workspace 的付费用户推出，部分 Gemini app 免费用户也将获得。",
+  "此前，Google 于两天前推出仅限受审核合作伙伴使用的网络安全模型 Gemini Titanium。",
+  "来源：CNBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Google"
+ ],
+ "facts": [
+  {
+   "claim": "Google released Gemini Helium, says it cuts some coding costs 20% to 30%",
+   "verbatim": "Google on Friday released Gemini Helium, an artificial intelligence model it says can cut the cost of some coding tasks by 20% to 30%",
+   "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+  },
+  {
+   "claim": "Built for bug fixing and multi-step office tasks; twice as fast as Hydrogen",
+   "verbatim": "The model is built for high-volume work such as fixing bugs and handling multi-step office tasks. Google said Helium completes coding turns up to twice as fast as Gemini Hydrogen",
+   "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+  },
+  {
+   "claim": "Savings are Google's own estimates",
+   "verbatim": "The savings are Google's own estimates, based on internal tests comparing the two.",
+   "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+  },
+  {
+   "claim": "25% cheaper than OpenAI and Anthropic",
+   "verbatim": "Google is charging 25% less for Helium than OpenAI and Anthropic charge for their comparable models.",
+   "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+  },
+  {
+   "claim": "Rollout",
+   "verbatim": "Helium is rolling out to developers and to paying subscribers in the Gemini app, Google Search and Workspace.",
+   "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+  },
+  {
+   "claim": "Titanium two days earlier, limited to vetted partners",
+   "verbatim": "The release comes two days after Google introduced its most advanced cybersecurity model, which is limited to vetted partners.",
+   "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+  }
+ ]
+}
