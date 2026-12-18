@@ -1,0 +1,33 @@
+{
+ "key": "against-challenge-fines-online-safety",
+ "score": 12.6,
+ "outlets": 1,
+ "tech": 3,
+ "my": false,
+ "age_h": 1.4,
+ "headline": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+ "first_seen": "2026-12-18T15:20:54+00:00",
+ "sources": [
+  {
+   "outlet": "BBC",
+   "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T15:20:54+00:00",
+   "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/831a/live/8371e4d0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 4,
+  "reason": "Meta lost court challenge to Ofcom's global-revenue-based Online Safety Act fines, 1.4 hours ago.",
+  "outlets": 1
+ }
+}

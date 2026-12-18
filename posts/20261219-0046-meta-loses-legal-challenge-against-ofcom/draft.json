@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single fact is the High Court dismissing Meta's challenge to Ofcom's fines of up to 10% of global turnover.",
+ "slide_plan_reason": "One ruling with one striking number (10% of global turnover) stands alone as the poster.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "High Court\n驳回 Meta\n罚款上限挑战",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "BBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Ofcom headquarters London",
+   "bg_query": "Meta headquarters Menlo Park",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "伦敦，12月19日 —— 英国 High Court 驳回 Meta 对 Ofcom 依据 Online Safety Act 可征收罚款的法律挑战。",
+  "违反英国安全规定的公司，可面临最高全球营业额 10% 或 £18m 的罚款，以较高者为准。Meta 称此举“disproportionate”。",
+  "法官裁定，Ofcom 有权开出此类罚款，并根据公司的全球收入收取费用以支付监管机制的运作成本。",
+  "Meta 发言人表示公司对结果“disappointed”。Ofcom 发言人则表示欢迎 High Court 的决定。",
+  "Epic Games 此前支持 Meta 的诉讼，主张 Ofcom 的收费应以英国收入为基础。",
+  "来源：BBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Meta"
+ ],
+ "facts": [
+  {
+   "claim": "High Court dismissed Meta's challenge over Ofcom fines",
+   "verbatim": "The High Court has dismissed a legal challenge from Meta over how much Ofcom can fine tech firms for non-compliance with the Online Safety Act (OSA).",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Fines up to 10% of global turnover or £18m; Meta called it disproportionate",
+   "verbatim": "Companies found to have breached the UK's safety rules can face fines of up to 10% of their global turnover or £18m, whichever is greater - something Meta argued to be \"disproportionate\".",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Judges ruled within Ofcom's powers to fine and recover costs via worldwide revenue fees",
+   "verbatim": "concluding it was within the regulator's powers to issue such a fine and recover costs of running its regime through fees based on a firm's worldwide revenue.",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Meta disappointed",
+   "verbatim": "A Meta spokesperson said the company was \"disappointed by the outcome\".",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Ofcom welcomed decision",
+   "verbatim": "\"We welcome the High Court's decision to dismiss Meta's challenge, supported by Epic Games, against the fees and maximum fines we can impose on tech firms under the Online Safety Act,\"",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Epic Games supported Meta, argued UK revenue basis",
+   "verbatim": "Fortnite-maker Epic Games had also supported Meta's suit, contending Ofcom's approach to fees should be based on UK revenue.",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss"
+  }
+ ]
+}

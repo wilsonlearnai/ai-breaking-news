@@ -1608,5 +1608,12 @@
   "audience_fit": 4,
   "reason": "Micron earnings move US stocks; AI memory demand and price hikes, covered by Malaysian outlet.",
   "outlets": 2
+ },
+ "against-challenge-fines-online-safety": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 4,
+  "reason": "Meta lost court challenge to Ofcom's global-revenue-based Online Safety Act fines, 1.4 hours ago.",
+  "outlets": 1
  }
 }
