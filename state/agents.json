@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-18T13:06:04+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50229479866",
+ "generated_myt": "2026-12-18T13:21:27+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50231452050",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-18T13:06:04+08:00",
-   "secs": 16.1,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-18T13:21:27+08:00",
+   "secs": 37.2,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T05:02:47+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.0,
-   "story_id": "20261218-0500-nvidia-shares-jump-as-lutnick-defends-ch"
-  },
   {
    "at": "2026-12-18T05:02:51+08:00",
    "agent": "publisher",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "secs": 16.1,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-18T13:21:27+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "secs": 37.2,
    "story_id": null
   }
  ]

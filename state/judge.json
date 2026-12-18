@@ -1489,5 +1489,12 @@
   "audience_fit": 3,
   "reason": "South Korea plans to double prison terms for hacking amid surging data breaches.",
   "outlets": 2
+ },
+ "changes-coach-job-managers-teams": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Advice-style explainer on managing teams with AI; no concrete new event.",
+  "outlets": 1
  }
 }
