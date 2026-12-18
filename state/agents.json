@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-19T00:11:58+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50334811512",
+ "generated_myt": "2026-12-19T00:16:24+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50335780621",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-19T00:11:24+08:00",
-   "secs": 30.8,
-   "action": "Picked: Nvidia is making AI cloud providers police their customers’ customers, documents show (1 outlet(s), AI: policy 4/5)",
-   "story_id": "20261219-0010-nvidia-is-making-ai-cloud-providers-poli"
+   "last_myt": "2026-12-19T00:16:24+08:00",
+   "secs": 31.6,
+   "action": "32/32 feeds ok · 8 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T08:26:49+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261218-0816-anthropic-announces-new-voice-features-d"
-  },
   {
    "at": "2026-12-18T08:31:25+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261219-0010-nvidia-is-making-ai-cloud-providers-poli"
+  },
+  {
+   "at": "2026-12-19T00:16:24+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 8 candidate(s), AI judge: none breaking",
+   "secs": 31.6,
+   "story_id": null
   }
  ]
 }

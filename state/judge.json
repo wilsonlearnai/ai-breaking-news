@@ -1587,5 +1587,12 @@
   "audience_fit": 3,
   "reason": "Guardian report: UK Home Office used child refugees' images without consent to test biased AI age checks.",
   "outlets": 1
+ },
+ "centres-former-mongolian-pacific-powering": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Commentary by a former PM on data centre water stress; no concrete new event.",
+  "outlets": 2
  }
 }
