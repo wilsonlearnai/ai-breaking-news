@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-19T03:11:56+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50368377280",
+ "generated_myt": "2026-12-19T03:16:12+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50369322293",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-19T03:11:17+08:00",
-   "secs": 22.2,
-   "action": "Picked: Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing (1 outlet(s), AI: policy 4/5)",
-   "story_id": "20261219-0310-commerce-blacklists-megaspeed-indonesia"
+   "last_myt": "2026-12-19T03:16:12+08:00",
+   "secs": 14.9,
+   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T17:51:22+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Instarem to shut down consumer business, including Amaze travel card services (2 outlet(s), AI: deal 4/5)",
-   "secs": 24.4,
-   "story_id": "20261218-1750-instarem-to-shut-down-consumer-business"
-  },
   {
    "at": "2026-12-18T17:51:38+08:00",
    "agent": "writer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261219-0310-commerce-blacklists-megaspeed-indonesia"
+  },
+  {
+   "at": "2026-12-19T03:16:12+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
+   "secs": 14.9,
+   "story_id": null
   }
  ]
 }
