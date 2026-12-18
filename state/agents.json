@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-18T11:26:03+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50217006995",
+ "generated_myt": "2026-12-18T12:11:09+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50222632447",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-18T11:26:03+08:00",
-   "secs": 16.9,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "status": "ok",
+   "last_myt": "2026-12-18T12:11:09+08:00",
+   "secs": 20.7,
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T05:01:46+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Nvidia shares jump as Lutnick defends China chip controls (2 outlet(s), AI: market 4/5)",
-   "secs": 46.6,
-   "story_id": "20261218-0500-nvidia-shares-jump-as-lutnick-defends-ch"
-  },
   {
    "at": "2026-12-18T05:02:09+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "skipped",
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 16.9,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-18T12:11:09+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "secs": 20.7,
    "story_id": null
   }
  ]
