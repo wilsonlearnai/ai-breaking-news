@@ -1,24 +1,18 @@
 {
- "generated_myt": "2026-12-19T02:01+08:00",
+ "generated_myt": "2026-12-19T02:56+08:00",
  "workflow_state": "active",
- "runs_1h": 12,
- "last_run_myt": "2026-12-19T02:00+08:00",
- "runs_24h": 293,
+ "runs_1h": 13,
+ "last_run_myt": "2026-12-19T02:55+08:00",
+ "runs_24h": 294,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "ready": 8,
   "held": 16,
+  "ready": 7,
   "skipped": 1
  },
  "stories": [
-  {
-   "at": "2026-12-18T02:21+08:00",
-   "status": "ready",
-   "headline": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
-   "why": ""
-  },
   {
    "at": "2026-12-18T03:21+08:00",
    "status": "held",
