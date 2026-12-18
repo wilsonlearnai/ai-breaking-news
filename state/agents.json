@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-19T01:12:38+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50346274437",
+ "generated_myt": "2026-12-19T01:16:12+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50347240839",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-19T01:11:18+08:00",
-   "secs": 22.3,
-   "action": "Picked: Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats (2 outlet(s), AI: security 4/5)",
-   "story_id": "20261219-0110-microsoft-speeds-up-post-quantum-encrypt"
+   "status": "skipped",
+   "last_myt": "2026-12-19T01:16:12+08:00",
+   "secs": 17.3,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T14:51:53+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 1.8,
-   "story_id": "20261218-1450-hong-kong-interbank-clearing-operator-br"
-  },
   {
    "at": "2026-12-18T14:51:59+08:00",
    "agent": "publisher",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhGQuesmunN/",
    "secs": null,
    "story_id": "20261219-0110-microsoft-speeds-up-post-quantum-encrypt"
+  },
+  {
+   "at": "2026-12-19T01:16:12+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 17.3,
+   "story_id": null
   }
  ]
 }
