@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-18T16:41:22+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50258892763",
+ "generated_myt": "2026-12-18T17:51:50+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50270029734",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-18T16:41:22+08:00",
-   "secs": 20.2,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-18T17:51:22+08:00",
+   "secs": 24.4,
+   "action": "Picked: Instarem to shut down consumer business, including Amaze travel card services (2 outlet(s), AI: deal 4/5)",
+   "story_id": "20261218-1750-instarem-to-shut-down-consumer-business"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-18T14:51:40+08:00",
-   "secs": 8.8,
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is HKICL briefly suspending its website over cybersecurity concerns. · One concrete action by a n",
-   "story_id": "20261218-1450-hong-kong-interbank-clearing-operator-br"
+   "last_myt": "2026-12-18T17:51:38+08:00",
+   "secs": 10.8,
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Instarem closing its consumer business on Jan 31, 2027. · One poster states the closure and it",
+   "story_id": "20261218-1750-instarem-to-shut-down-consumer-business"
   },
   "checker": {
-   "status": "ok",
-   "last_myt": "2026-12-18T14:51:40+08:00",
+   "status": "held",
+   "last_myt": "2026-12-18T17:51:38+08:00",
    "secs": 0.0,
-   "action": "All facts found in sources",
-   "story_id": "20261218-1450-hong-kong-interbank-clearing-operator-br"
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 's leading money movement infrastructure for global' (translate it into Chinese)",
+   "story_id": "20261218-1750-instarem-to-shut-down-consumer-business"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-18T14:51:53+08:00",
-   "secs": 1.8,
+   "last_myt": "2026-12-18T17:51:50+08:00",
+   "secs": 1.7,
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261218-1450-hong-kong-interbank-clearing-operator-br"
+   "story_id": "20261218-1750-instarem-to-shut-down-consumer-business"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T05:51:52+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good (1 small notes)",
-   "secs": 3.9,
-   "story_id": "20261218-0550-that-s-not-nice-six-takeaways-from-howa"
-  },
-  {
-   "at": "2026-12-18T05:52:17+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhEL8FapF3-/",
-   "secs": null,
-   "story_id": "20261218-0550-that-s-not-nice-six-takeaways-from-howa"
-  },
-  {
-   "at": "2026-12-18T05:56:03+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 18.8,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-18T06:36:21+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Musk’s Grok Accused of Fueling Man’s Betting Habit, Suicide (5 outlet(s), AI: legal 4/5)",
-   "secs": 36.4,
-   "story_id": "20261218-0635-musk-s-grok-accused-of-fueling-man-s-bet"
-  },
   {
    "at": "2026-12-18T06:36:42+08:00",
    "agent": "writer",
@@ -525,6 +493,38 @@
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "secs": 20.2,
    "story_id": null
+  },
+  {
+   "at": "2026-12-18T17:51:22+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Instarem to shut down consumer business, including Amaze travel card services (2 outlet(s), AI: deal 4/5)",
+   "secs": 24.4,
+   "story_id": "20261218-1750-instarem-to-shut-down-consumer-business"
+  },
+  {
+   "at": "2026-12-18T17:51:38+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Instarem closing its consumer business on Jan 31, 2027. · One poster states the closure and it",
+   "secs": 10.8,
+   "story_id": "20261218-1750-instarem-to-shut-down-consumer-business"
+  },
+  {
+   "at": "2026-12-18T17:51:38+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 's leading money movement infrastructure for global' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261218-1750-instarem-to-shut-down-consumer-business"
+  },
+  {
+   "at": "2026-12-18T17:51:50+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 1.7,
+   "story_id": "20261218-1750-instarem-to-shut-down-consumer-business"
   }
  ]
 }

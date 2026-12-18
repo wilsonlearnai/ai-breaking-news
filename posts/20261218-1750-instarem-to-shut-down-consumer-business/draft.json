@@ -1,0 +1,86 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is Instarem closing its consumer business on Jan 31, 2027.",
+ "slide_plan_reason": "One poster states the closure and its date, leaving out refunds and the cyber incident details.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Instarem 将关闭\n消费者业务\n2027年1月31日",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / BusinessToday",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Amaze travel card Instarem",
+   "bg_query": "Instarem Singapore office",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "新加坡，12月18日 —— 跨境支付平台 Instarem 宣布，将在 2027年1月31日关闭消费者业务，包括 Amaze travel card 和汇款服务。",
+  "母公司 Nium 表示，所有未结余额将全额退还，客户无需付费，未使用的 InstaPoints 将转换为现金，并在1月底前退款。",
+  "Nium 也表示，这次 cybersecurity incident 没有客户资金或个人资料外泄。Nium 将专注于服务跨国公司和金融机构的 global payments infrastructure 业务。",
+  "「As we enter 2027, our mission is clear: to build the world’s leading money movement infrastructure for global businesses.」Nium founder 兼 CEO Prajit Nanu 在致客户、同事和合作伙伴的信中说。",
+  "此前，Instarem 在12月5日宣布暂停服务，称系统出现“irregular activity”。Instarem 的 SME 客户将迁移到 Nium 的 enterprise platform。",
+  "来源：CNA / BusinessToday"
+ ],
+ "hashtags": [
+  "#AI快讯"
+ ],
+ "facts": [
+  {
+   "claim": "Instarem will shut consumer business including Amaze and remittance on Jan 31, 2027",
+   "verbatim": "Instarem will shut down its consumer business, including its Amaze travel card programme and remittance services, on Jan 31, 2027.",
+   "url": "https://www.channelnewsasia.com/singapore/instarem-amaze-consumer-business-shut-down-6725231"
+  },
+  {
+   "claim": "Nium assured refunds in full and InstaPoints converted to cash",
+   "verbatim": "all outstanding balances will be refunded in full at no cost to them, and that unused InstaPoints will be converted to cash and refunded by the end of January.",
+   "url": "https://www.channelnewsasia.com/singapore/instarem-amaze-consumer-business-shut-down-6725231"
+  },
+  {
+   "claim": "No customer funds or personal information compromised",
+   "verbatim": "no customer funds or personal information were compromised in the cybersecurity incident.",
+   "url": "https://www.channelnewsasia.com/singapore/instarem-amaze-consumer-business-shut-down-6725231"
+  },
+  {
+   "claim": "Nium will focus on global payments infrastructure",
+   "verbatim": "Nium will instead focus on its global payments infrastructure business, which serves multinational companies and financial institutions.",
+   "url": "https://www.channelnewsasia.com/singapore/instarem-amaze-consumer-business-shut-down-6725231"
+  },
+  {
+   "claim": "Nanu quote",
+   "verbatim": "As we enter 2027, our mission is clear: to build the world’s leading money movement infrastructure for global businesses,” said Mr Nanu.",
+   "url": "https://www.channelnewsasia.com/singapore/instarem-amaze-consumer-business-shut-down-6725231"
+  },
+  {
+   "claim": "Instarem announced suspension on Dec 5 citing irregular activity",
+   "verbatim": "Instarem had previously announced the temporary suspension of its services on Dec 5, citing “irregular activity” within its systems.",
+   "url": "https://www.channelnewsasia.com/singapore/instarem-amaze-consumer-business-shut-down-6725231"
+  },
+  {
+   "claim": "SME customers migrated to Nium enterprise platform",
+   "verbatim": "Instarem's small and medium-sized enterprise (SME) customers will be migrated to Nium's enterprise platform.",
+   "url": "https://www.channelnewsasia.com/singapore/instarem-amaze-consumer-business-shut-down-6725231"
+  },
+  {
+   "claim": "Nanu is founder and CEO of Nium",
+   "verbatim": "Mr Prajit Nanu, founder and CEO of Instarem's parent company Nium",
+   "url": "https://www.channelnewsasia.com/singapore/instarem-amaze-consumer-business-shut-down-6725231"
+  }
+ ]
+}

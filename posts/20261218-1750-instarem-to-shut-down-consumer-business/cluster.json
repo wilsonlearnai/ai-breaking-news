@@ -1,0 +1,43 @@
+{
+ "key": "business-consumer-including-instarem-services",
+ "score": 14.5,
+ "outlets": 2,
+ "tech": 5,
+ "my": true,
+ "age_h": 0.5,
+ "headline": "Instarem to shut down consumer business, including Amaze travel card services",
+ "first_seen": "2026-12-18T09:19:11+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Instarem to shut down consumer business, including Amaze travel card services",
+   "url": "https://www.channelnewsasia.com/singapore/instarem-amaze-consumer-business-shut-down-6725231",
+   "date": "2026-12-18T09:19:11+00:00",
+   "summary": "The announcement comes weeks after Instarem suspended its services following a cybersecurity incident.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--gaBGR2wy--/c_crop,h_670,w_1192,x_0,y_135/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/15/instarem-amaze-card.png?itok=zS7k5umR",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "BusinessToday",
+   "title": "Instarem To Shut Consumer Business, Including Amaze Travel Card",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ3pfMW9keFpfei0tdlFuSVhVVXN0MWZQaEZQOHlGMGhLTVRoMnhETVhkbEJieWs0M1NjQ0Zqb05VWV8zUWtrMTBEdlVLenVwaHlzQU5iWXZZeFJYOUhxSW9GTEdNay1tR1RCZm95eEQzREp3M2pFaHRWTnRWZjZJQjlEVzdZX0Jfam1pOXp1UTY4dHBRVllVT2J2dWdybTRGUVVET2NPVXJ6dVE?oc=5",
+   "date": "2026-12-18T09:39:08+00:00",
+   "summary": "Instarem To Shut Consumer Business, Including Amaze Travel Card BusinessToday Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 8,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "Fintech Instarem shuts consumer business and Amaze card after cyber incident; Malaysia users affected.",
+  "outlets": 2
+ }
+}
