@@ -1,0 +1,33 @@
+{
+ "key": "anthropic-biological-discoveries-hundreds-potential",
+ "score": 15.9,
+ "outlets": 1,
+ "tech": 7,
+ "my": false,
+ "age_h": 0.1,
+ "headline": "Anthropic unveils hundreds of potential biological AI discoveries",
+ "first_seen": "2026-12-18T03:17:44+00:00",
+ "sources": [
+  {
+   "outlet": "BBC",
+   "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+   "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T03:17:44+00:00",
+   "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0804/live/2cf3fdc0-fa88-11f1-8d8a-73ac6882da44.jpg",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "research",
+  "audience_fit": 4,
+  "reason": "Anthropic reveals hundreds of potential AI biological discoveries, offering up to $100m in grants.",
+  "outlets": 1
+ }
+}

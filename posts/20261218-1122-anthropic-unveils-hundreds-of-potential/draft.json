@@ -1,0 +1,92 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Anthropic 公布数百项由 Claude 生成的潜在生物学发现，并提供最高 US$100M 研究资助。",
+ "slide_plan_reason": "单一事实：Anthropic 公布数百项 Claude 生成的潜在生物学发现。",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Claude 提出\n数百项生物\n潜在发现",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Dario_Amodei",
+   "source": "BBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Dario Amodei Anthropic CEO",
+   "bg_query": "Anthropic Claude app interface",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "12月18日 —— Anthropic 公布数百项借助 AI model Claude 生成的潜在生物学发现，并邀请科学家以最高 US$100M 的研究资助展开调查。",
+  "Anthropic 称，数千个 Claude agents 在过去两个月分析公开的基因组数据，找出数以万计的潜在发现。这些发现已收录在名为 Claude Conjectures 的公开目录中。",
+  "Anthropic 表示，部分研究理论「will undoubtedly prove false」，或已为科学界所知。这些发现尚未经验证。",
+  "Anthropic 称，其科学家已在旧金山的实验室开始测试部分理论，初步证据支持其中四项。",
+  "Anthropic 也向外部研究人员提供每个项目最高 US$120,000 的资助，包括 US$20,000 现金和 US$100,000 的 Claude credits。Anthropic 将在 1月第一周开始审查申请。",
+  "来源：BBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Anthropic"
+ ],
+ "facts": [
+  {
+   "claim": "Anthropic published hundreds of potential biological discoveries generated with Claude, with up to $100m in research grants",
+   "verbatim": "Anthropic has published hundreds of potential biological discoveries generated with the help of its artificial intelligence model Claude, inviting scientists to investigate the findings with up to $100m in research grants.",
+   "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Thousands of Claude agents analysed genomic data over two months, tens of thousands of potential discoveries",
+   "verbatim": "thousands of Claude agents had analysed publicly available genomic data over the past two months and had identified tens of thousands of potential discoveries.",
+   "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Findings are unverified",
+   "verbatim": "The unverified findings suggest some organisms may interpret their genetic code in ways never previously documented.",
+   "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Catalogue called Claude Conjectures",
+   "verbatim": "Anthropic has published its findings in an open catalogue called Claude Conjectures.",
+   "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Some theories will prove false",
+   "verbatim": "The company acknowledged that some of the theories \"will undoubtedly prove false\" or may already be known to the scientific community.",
+   "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Testing in San Francisco labs, four supported",
+   "verbatim": "Anthropic said its scientists had begun testing some of the theories in the company's own laboratories in San Francisco, with preliminary evidence supporting four of them.",
+   "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Grants up to $120,000 per project",
+   "verbatim": "offering grants of up to $120,000 per project. This includes $20,000 in cash to cover indirect costs and $100,000 in Claude credits to support the research.",
+   "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Applications reviewed from first week of January",
+   "verbatim": "Anthropic set to begin reviewing applications in the first week of January.",
+   "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Dario Amodei is Anthropic CEO",
+   "verbatim": "Anthropic CEO Dario Amodei said on X that AI",
+   "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss"
+  }
+ ]
+}

@@ -705,5 +705,12 @@
   "status": "held",
   "headline": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+ },
+ {
+  "id": "20261218-1122-anthropic-unveils-hundreds-of-potential",
+  "at": "2026-12-18T11:22+08:00",
+  "status": "ready",
+  "headline": "Anthropic unveils hundreds of potential biological AI discoveries",
+  "why": ""
  }
 ]

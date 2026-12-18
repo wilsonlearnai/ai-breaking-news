@@ -1475,5 +1475,12 @@
   "audience_fit": 3,
   "reason": "Feature on AI-fuelled hacking trend; no concrete new event identified.",
   "outlets": 1
+ },
+ "anthropic-biological-discoveries-hundreds-potential": {
+  "breaking": true,
+  "type": "research",
+  "audience_fit": 4,
+  "reason": "Anthropic reveals hundreds of potential AI biological discoveries, offering up to $100m in grants.",
+  "outlets": 1
  }
 }
