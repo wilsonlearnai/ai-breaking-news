@@ -1,36 +1,18 @@
 {
- "generated_myt": "2026-12-19T02:56+08:00",
+ "generated_myt": "2026-12-19T03:51+08:00",
  "workflow_state": "active",
- "runs_1h": 13,
- "last_run_myt": "2026-12-19T02:55+08:00",
- "runs_24h": 294,
+ "runs_1h": 12,
+ "last_run_myt": "2026-12-19T03:50+08:00",
+ "runs_24h": 293,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
+  "ready": 6,
   "held": 16,
-  "ready": 7,
   "skipped": 1
  },
  "stories": [
-  {
-   "at": "2026-12-18T03:21+08:00",
-   "status": "held",
-   "headline": "Anthropic offers scientists up to $100 million in grants to test biology 'conjectures'",
-   "why": "no real photo found for the poster"
-  },
-  {
-   "at": "2026-12-18T03:25+08:00",
-   "status": "ready",
-   "headline": "Microsoft 365 Copilot quarterly subscriber growth slows sharply, The Information reports",
-   "why": ""
-  },
-  {
-   "at": "2026-12-18T03:31+08:00",
-   "status": "held",
-   "headline": "Senators Ask Nvidia’s Board and Others to Testify",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
   {
    "at": "2026-12-18T04:10+08:00",
    "status": "ready",
@@ -156,6 +138,18 @@
    "status": "ready",
    "headline": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
    "why": ""
+  },
+  {
+   "at": "2026-12-19T03:10+08:00",
+   "status": "held",
+   "headline": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-19T03:45+08:00",
+   "status": "held",
+   "headline": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
   }
  ],
  "failing_feeds": {},
