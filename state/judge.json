@@ -1454,5 +1454,12 @@
   "audience_fit": 2,
   "reason": "Lawmaker's SpaceX stake sale is political scrutiny; minor, limited tech angle.",
   "outlets": 1
+ },
+ "creating-issue-requests-support": {
+  "breaking": false,
+  "type": "pr",
+  "audience_fit": 1,
+  "reason": "Minor OpenAI status notice about support case creation, not a major outage.",
+  "outlets": 1
  }
 }
