@@ -1601,5 +1601,12 @@
   "audience_fit": 4,
   "reason": "Google launched new Gemini model claiming up to 30% lower coding costs, just now.",
   "outlets": 1
+ },
+ "earnings-micron-mixed-stocks": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 4,
+  "reason": "Micron earnings move US stocks; AI memory demand and price hikes, covered by Malaysian outlet.",
+  "outlets": 2
  }
 }

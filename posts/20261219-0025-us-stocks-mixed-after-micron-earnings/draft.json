@@ -1,0 +1,76 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Net income jumping to US$47.2B from US$5.24B is the single striking number.",
+ "slide_plan_reason": "One poster: Micron's fiscal Q1 net income of US$47.2B.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Micron 净利\n飙升至\nUS$47.2B",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Micron high-bandwidth memory chip",
+   "bg_query": "Micron Boise headquarters",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月19日 —— Micron 公布 fiscal first-quarter 业绩，净利升至 US$47.2B，去年同期为 US$5.24B。",
+  "每股盈利为 US$41.19，去年同期为 US$4.60。Revenue 较去年同期的 US$13.64B 增长逾四倍，gross margin 从 56% 升至 86.7%。",
+  "Micron 预测 fiscal second quarter revenue 约 US$68B，每股盈利 US$43.15。Micron 董事会也批准将 repurchase program 增加 US$36B。",
+  "「Despite certain factors impacting our demand outlook, industry fundamentals remain strong.」CEO Sanjay Mehrotra 在财报电话会议前的书面发言中说。",
+  "来源：CNBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Micron"
+ ],
+ "facts": [
+  {
+   "claim": "Net income US$47.2B vs US$5.24B; EPS US$41.19 vs US$4.60",
+   "verbatim": "Net income soared to $47.2 billion, or $41.19 per share, from $5.24 billion, or $4.60 per share, a year ago.",
+   "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+  },
+  {
+   "claim": "Revenue more than quadrupled from US$13.64B; gross margin 86.7% from 56%",
+   "verbatim": "Revenue more than quadrupled in the fiscal first quarter from $13.64 billion a year earlier",
+   "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+  },
+  {
+   "claim": "Gross margin 86.7% from 56%",
+   "verbatim": "Gross margin, or the percent of revenue remaining after accounting for the cost of goods sold, jumped to 86.7% from 56% in the same quarter last year.",
+   "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+  },
+  {
+   "claim": "Q2 forecast revenue about US$68B, EPS US$43.15",
+   "verbatim": "For the fiscal second quarter, Micron forecast revenue of about $68 billion and earnings per share of $43.15.",
+   "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+  },
+  {
+   "claim": "US$36B repurchase increase",
+   "verbatim": "Micron said its board authorized a $36 billion increase to the company's repurchase program.",
+   "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+  },
+  {
+   "claim": "Mehrotra quote",
+   "verbatim": "Despite certain factors impacting our demand outlook, industry fundamentals remain strong,\" Mehrotra wrote in prepared remarks ahead of the earnings call.",
+   "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+  }
+ ]
+}

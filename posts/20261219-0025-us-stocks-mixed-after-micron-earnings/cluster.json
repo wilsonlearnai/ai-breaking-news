@@ -1,0 +1,43 @@
+{
+ "key": "earnings-micron-mixed-stocks",
+ "score": 15,
+ "outlets": 2,
+ "tech": 3,
+ "my": true,
+ "age_h": 6.0,
+ "headline": "US Stocks Mixed After Micron Earnings",
+ "first_seen": "2026-12-18T10:25:10+00:00",
+ "sources": [
+  {
+   "outlet": "BusinessToday",
+   "title": "US Stocks Mixed After Micron Earnings",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcEYzbXlZY0I4dkkyWndCLWVXN1hIVVJLbWxmYkp1WDE3eFhTd0VMeGJHc0I5MlZnbWF5RDd0MlYtNlFpWEs0Z19UU3JNeHpyNTExTkN0R0RDWGlNUFJadVRMUjNxRkN3MEhzTTlkdU5YZkdlb0VzZ194N0lLc1Nfa3hPc1p2QjZYT2kxVkxmQ19PNG1pZ3V6ZmVhU2VuVGNoc2tZaUxRdjVJQUdxU2cxRTZObWVhOVhnZmY5Q1FKNzFiUFhveEFiX0RXZEU0NFNVWWUwQUlmc3JScVl1S1NZSTZiZjkzSmg1UnNURHJkWU90b0V2Y0E?oc=5",
+   "date": "2026-12-18T14:44:45+00:00",
+   "summary": "US Stocks Mixed After Micron Earnings BusinessToday Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.51
+  },
+  {
+   "outlet": "CNBC",
+   "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+   "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+   "date": "2026-12-18T10:25:10+00:00",
+   "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.44
+  }
+ ],
+ "lane": "multi",
+ "bar": 8,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 4,
+  "reason": "Micron earnings move US stocks; AI memory demand and price hikes, covered by Malaysian outlet.",
+  "outlets": 2
+ }
+}
