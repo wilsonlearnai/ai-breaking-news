@@ -1,36 +1,18 @@
 {
- "generated_myt": "2026-12-18T23:51+08:00",
+ "generated_myt": "2026-12-19T01:06+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-18T23:50+08:00",
+ "last_run_myt": "2026-12-19T01:05+08:00",
  "runs_24h": 293,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "ready": 10,
-  "held": 11,
+  "ready": 8,
+  "held": 16,
   "skipped": 1
  },
  "stories": [
-  {
-   "at": "2026-12-18T00:01+08:00",
-   "status": "ready",
-   "headline": "Alice Huang to Be Indicted ‘Very Soon,’ Lutnick Tells Senate",
-   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'I think these are coming very, very soon' (translate it into Chinese))"
-  },
-  {
-   "at": "2026-12-18T00:35+08:00",
-   "status": "held",
-   "headline": "Lutnick says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted",
-   "why": "no real photo found for the poster"
-  },
-  {
-   "at": "2026-12-18T00:46+08:00",
-   "status": "ready",
-   "headline": "Cyberattack hits Orlen gas trading, plus Czech and Lithuanian operations",
-   "why": ""
-  },
   {
    "at": "2026-12-18T01:35+08:00",
    "status": "ready",
@@ -144,6 +126,42 @@
    "status": "ready",
    "headline": "Some cyberattacks on Malaysia launched from Ukraine, says Malaysia’s PM Anwar",
    "why": ""
+  },
+  {
+   "at": "2026-12-19T00:01+08:00",
+   "status": "held",
+   "headline": "Facebook-owner Meta's legal challenge against UK media regulator fails",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-19T00:06+08:00",
+   "status": "held",
+   "headline": "Spain hit by series of cyberattacks",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-19T00:10+08:00",
+   "status": "held",
+   "headline": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-19T00:21+08:00",
+   "status": "held",
+   "headline": "Google launches Gemini Helium AI model that can cut coding costs",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-19T00:25+08:00",
+   "status": "held",
+   "headline": "US Stocks Mixed After Micron Earnings",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-19T00:46+08:00",
+   "status": "held",
+   "headline": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
   }
  ],
  "failing_feeds": {},
