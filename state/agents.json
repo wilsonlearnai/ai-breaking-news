@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-18T15:16:26+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50246593901",
+ "generated_myt": "2026-12-18T15:26:08+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50247955262",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-18T15:16:26+08:00",
-   "secs": 27.6,
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-18T15:26:08+08:00",
+   "secs": 16.6,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T05:51:08+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: 'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel (1 outlet(s), AI: policy 4/5)",
-   "secs": 24.8,
-   "story_id": "20261218-0550-that-s-not-nice-six-takeaways-from-howa"
-  },
   {
    "at": "2026-12-18T05:51:28+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
    "secs": 27.6,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-18T15:26:08+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "secs": 16.6,
    "story_id": null
   }
  ]
