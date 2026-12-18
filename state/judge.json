@@ -1524,5 +1524,12 @@
   "audience_fit": 4,
   "reason": "Fintech Instarem shuts consumer business and Amaze card after cyber incident; Malaysia users affected.",
   "outlets": 2
+ },
+ "anwar-cyberattacks-launched-malaysia-ukraine": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "Malaysian PM says some cyberattacks on Malaysia came from Ukraine; major local security story.",
+  "outlets": 4
  }
 }

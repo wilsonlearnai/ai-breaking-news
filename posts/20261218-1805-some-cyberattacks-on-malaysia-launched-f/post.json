@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "18 DEC 2026",
+  "kicker": "AI 快讯 · 马来西亚",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Anwar 指大马\n每月遭数万次\n网络攻击尝试",
+   "layout": "poster",
+   "source": "Lowyat.NET",
+   "cutout_kind": "person",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261218-1805-some-cyberattacks-on-malaysia-launched-f/face_AnwarIbrahim.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Anwar_Ibrahim_in_June_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "crop": [
+    100,
+    50,
+    15
+   ]
+  }
+ ]
+}
