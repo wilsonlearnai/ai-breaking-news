@@ -1503,5 +1503,19 @@
   "audience_fit": 3,
   "reason": "HKICL briefly suspended website over cybersecurity concerns; resumed, other services unaffected.",
   "outlets": 2
+ },
+ "exclusive-million-shortage-targets-threatens": {
+  "breaking": true,
+  "type": "analysis",
+  "audience_fit": 4,
+  "reason": "Reuters exclusive: Huawei targets 2M+ AI chips in 2027, memory shortage risk",
+  "outlets": 5
+ },
+ "attacks-britain-cyber-watchdog-week": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "UK watchdog: 100+ weekly cyber-attacks, AI-fuelled, worst hacking year on record",
+  "outlets": 1
  }
 }
