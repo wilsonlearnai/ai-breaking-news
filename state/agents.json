@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-19T04:11:33+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50378825884",
+ "generated_myt": "2026-12-19T04:47:24+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50384823672",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-19T04:11:33+08:00",
-   "secs": 36.4,
-   "action": "32/32 feeds ok · 8 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-19T04:47:24+08:00",
+   "secs": 15.3,
+   "action": "32/32 feeds ok · 7 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T18:06:50+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 15.9,
-   "story_id": "20261218-1805-some-cyberattacks-on-malaysia-launched-f"
-  },
   {
    "at": "2026-12-18T18:06:53+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 8 candidate(s), AI judge: none breaking",
    "secs": 36.4,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-19T04:47:24+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 7 candidate(s), AI judge: none breaking",
+   "secs": 15.3,
    "story_id": null
   }
  ]
