@@ -1,0 +1,43 @@
+{
+ "key": "advancedmd-healthcare-providers-security-software",
+ "score": 12.3,
+ "outlets": 2,
+ "tech": 4,
+ "my": false,
+ "age_h": 2.7,
+ "headline": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+ "first_seen": "2026-12-18T17:04:15+00:00",
+ "sources": [
+  {
+   "outlet": "TechCrunch",
+   "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+   "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+   "date": "2026-12-18T17:04:15+00:00",
+   "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
+   "image_url": "",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Outage news",
+   "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a 'security concern'",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObDVVOXQ5VEUtOHJKOGhTcFROeGk1VGR4Q3lhUGJOQlU3WWdORGVPNko4aUtEd180b25HYWE4eEpDZjNuSnZkV3BHSHZWVW1ydTNWLUQ3eTFpdjltcG9VRFB6V0xycEFYY3NlVnZMV2RQQXctTHgwXzhTdUY3aF9RQXVucVlROU8zSVF2OTlLamhGRFllRER3SHVyRlI4QkpuOE10bTUwaWZVLTRmTEhUQlZzaGVyQ2tPZjFxbFlqd3NCRVRGc1E?oc=5",
+   "date": "2026-12-18T17:04:15+00:00",
+   "summary": "AdvancedMD takes healthcare software used by 65,000 providers offline over a 'security concern' TechCrunch",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "AdvancedMD took software for 65,000 providers offline over a security concern; the outage disrupts patient records and billing.",
+  "outlets": 2
+ }
+}

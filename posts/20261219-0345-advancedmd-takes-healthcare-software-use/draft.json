@@ -1,0 +1,81 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The 65,000 providers affected by the AdvancedMD outage is the one striking number.",
+ "slide_plan_reason": "One poster: AdvancedMD took its software offline, used by about 65,000 practitioners.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "AdvancedMD\n系统全面下线\n6.5万医生受影响",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "TechCrunch",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "AdvancedMD electronic health records software",
+   "bg_query": "AdvancedMD healthcare software dashboard",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月18日 —— 云端医疗软件公司 AdvancedMD 因“security concern”将旗下系统下线，停机已进入第二天。",
+  "其 EHR 软件在美国被约 65,000 名 practitioners、逾 14,000 家医疗机构使用。e-prescribing、telehealth、patient portals 和 scheduling 服务同样中断。",
+  "AdvancedMD 表示，公司正在调查一项“technical security concern”，并已临时下线平台作为预防措施。",
+  "公司称正与外部 cybersecurity specialists 合作调查，目前尚未公布恢复时间。",
+  "healthcare data integration platform Redox 也已作为预防措施停用与 AdvancedMD 的连接。",
+  "来源：TechCrunch"
+ ],
+ "hashtags": [
+  "#AI快讯"
+ ],
+ "facts": [
+  {
+   "claim": "EHR software used by about 65,000 practitioners across 14,000 practices",
+   "verbatim": "which is used by about 65,000 practitioners across more than 14,000 medical practices in the U.S., according to figures published on its website",
+   "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
+  },
+  {
+   "claim": "second day of outage affecting all systems",
+   "verbatim": "which is currently in its second day of a technical outage affecting all its systems",
+   "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
+  },
+  {
+   "claim": "other services down",
+   "verbatim": "The company also offers services for e-prescribing, telehealth, patient portals, and scheduling — all of those are down, too.",
+   "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
+  },
+  {
+   "claim": "company statement on technical security concern",
+   "verbatim": "The company said it is investigating a “technical security concern” and temporarily took its platform offline as a precaution.",
+   "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
+  },
+  {
+   "claim": "working with external specialists",
+   "verbatim": "its teams are working diligently with external cybersecurity specialists to thoroughly investigate the concern",
+   "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
+  },
+  {
+   "claim": "no restoration time",
+   "verbatim": "We don’t have a restoration time yet, but we are actively working on it",
+   "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
+  },
+  {
+   "claim": "Redox disabled connections",
+   "verbatim": "Redox, a healthcare data integration platform, has also disabled its connections to AdvancedMD as a precaution.",
+   "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
+  }
+ ]
+}

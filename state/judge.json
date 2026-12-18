@@ -1636,5 +1636,12 @@
   "audience_fit": 4,
   "reason": "US Commerce blacklists Megaspeed Indonesia and dozens more over Nvidia chip diversion to China.",
   "outlets": 1
+ },
+ "advancedmd-healthcare-providers-security-software": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "AdvancedMD took software for 65,000 providers offline over a security concern; the outage disrupts patient records and billing.",
+  "outlets": 2
  }
 }

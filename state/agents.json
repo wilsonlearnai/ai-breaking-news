@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-19T03:16:12+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50369322293",
+ "generated_myt": "2026-12-19T03:46:48+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50374689009",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-19T03:16:12+08:00",
-   "secs": 14.9,
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-19T03:46:19+08:00",
+   "secs": 31.8,
+   "action": "Picked: AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security con (2 outlet(s), AI: security 4/5)",
+   "story_id": "20261219-0345-advancedmd-takes-healthcare-software-use"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-19T03:11:37+08:00",
-   "secs": 15.1,
-   "action": "Wrote 1 poster + caption (numbers · The single striking number is 47 companies added to the US trade blacklist, with entities operating · One poster states the ",
-   "story_id": "20261219-0310-commerce-blacklists-megaspeed-indonesia"
+   "last_myt": "2026-12-19T03:46:34+08:00",
+   "secs": 9.1,
+   "action": "Wrote 1 poster + caption (numbers · The 65,000 providers affected by the AdvancedMD outage is the one striking number. · One poster: AdvancedMD took its softwar",
+   "story_id": "20261219-0345-advancedmd-takes-healthcare-software-use"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-19T03:11:37+08:00",
+   "last_myt": "2026-12-19T03:46:34+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261219-0310-commerce-blacklists-megaspeed-indonesia"
+   "story_id": "20261219-0345-advancedmd-takes-healthcare-software-use"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-19T03:11:52+08:00",
-   "secs": 5.3,
+   "last_myt": "2026-12-19T03:46:48+08:00",
+   "secs": 1.2,
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261219-0310-commerce-blacklists-megaspeed-indonesia"
+   "story_id": "20261219-0345-advancedmd-takes-healthcare-software-use"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T17:51:38+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Instarem closing its consumer business on Jan 31, 2027. · One poster states the closure and it",
-   "secs": 10.8,
-   "story_id": "20261218-1750-instarem-to-shut-down-consumer-business"
-  },
-  {
-   "at": "2026-12-18T17:51:38+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 's leading money movement infrastructure for global' (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261218-1750-instarem-to-shut-down-consumer-business"
-  },
-  {
-   "at": "2026-12-18T17:51:50+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 1.7,
-   "story_id": "20261218-1750-instarem-to-shut-down-consumer-business"
-  },
-  {
-   "at": "2026-12-18T17:51:56+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261218-1750-instarem-to-shut-down-consumer-business"
-  },
   {
    "at": "2026-12-18T17:56:02+08:00",
    "agent": "scout",
@@ -525,6 +493,38 @@
    "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
    "secs": 14.9,
    "story_id": null
+  },
+  {
+   "at": "2026-12-19T03:46:19+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security con (2 outlet(s), AI: security 4/5)",
+   "secs": 31.8,
+   "story_id": "20261219-0345-advancedmd-takes-healthcare-software-use"
+  },
+  {
+   "at": "2026-12-19T03:46:34+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The 65,000 providers affected by the AdvancedMD outage is the one striking number. · One poster: AdvancedMD took its softwar",
+   "secs": 9.1,
+   "story_id": "20261219-0345-advancedmd-takes-healthcare-software-use"
+  },
+  {
+   "at": "2026-12-19T03:46:34+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261219-0345-advancedmd-takes-healthcare-software-use"
+  },
+  {
+   "at": "2026-12-19T03:46:48+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 1.2,
+   "story_id": "20261219-0345-advancedmd-takes-healthcare-software-use"
   }
  ]
 }
