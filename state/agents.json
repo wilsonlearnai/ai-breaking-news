@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-19T00:07:27+08:00",
+ "generated_myt": "2026-12-19T00:07:35+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50333854408",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-19T00:02:30+08:00",
+   "last_myt": "2026-12-19T00:07:35+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261219-0001-facebook-owner-meta-s-legal-challenge-ag"
+   "story_id": "20261219-0006-spain-hit-by-series-of-cyberattacks"
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T07:06:06+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
-   "secs": 18.4,
-   "story_id": null
-  },
   {
    "at": "2026-12-18T08:06:10+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 1.7,
+   "story_id": "20261219-0006-spain-hit-by-series-of-cyberattacks"
+  },
+  {
+   "at": "2026-12-19T00:07:35+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261219-0006-spain-hit-by-series-of-cyberattacks"
   }
  ]
