@@ -754,5 +754,12 @@
   "status": "held",
   "headline": "Spain hit by series of cyberattacks",
   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+ },
+ {
+  "id": "20261219-0010-nvidia-is-making-ai-cloud-providers-poli",
+  "at": "2026-12-19T00:10+08:00",
+  "status": "held",
+  "headline": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+  "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
  }
 ]

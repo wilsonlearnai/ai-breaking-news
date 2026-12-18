@@ -1,0 +1,33 @@
+{
+ "key": "customers-documents-making-police-providers",
+ "score": 13.6,
+ "outlets": 1,
+ "tech": 8,
+ "my": false,
+ "age_h": 2.4,
+ "headline": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+ "first_seen": "2026-12-18T13:49:13+00:00",
+ "sources": [
+  {
+   "outlet": "CNBC",
+   "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+   "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+   "date": "2026-12-18T13:49:13+00:00",
+   "summary": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
+   "image_url": "",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Nvidia now requires cloud providers to report suspected export control violations.",
+  "outlets": 1
+ }
+}

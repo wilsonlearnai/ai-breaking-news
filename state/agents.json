@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-19T00:07:35+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50333854408",
+ "generated_myt": "2026-12-19T00:11:54+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50334811512",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-19T00:06:47+08:00",
-   "secs": 23.9,
-   "action": "Picked: Spain hit by series of cyberattacks (3 outlet(s), AI: security 4/5)",
-   "story_id": "20261219-0006-spain-hit-by-series-of-cyberattacks"
+   "last_myt": "2026-12-19T00:11:24+08:00",
+   "secs": 30.8,
+   "action": "Picked: Nvidia is making AI cloud providers police their customers’ customers, documents show (1 outlet(s), AI: policy 4/5)",
+   "story_id": "20261219-0010-nvidia-is-making-ai-cloud-providers-poli"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-19T00:07:16+08:00",
-   "secs": 23.6,
-   "action": "Wrote 1 poster + caption (numbers · One concrete number: about 500,000 bank cards potentially compromised in the Redsys attack. · The Redsys attack with the 500",
-   "story_id": "20261219-0006-spain-hit-by-series-of-cyberattacks"
+   "last_myt": "2026-12-19T00:11:42+08:00",
+   "secs": 12.8,
+   "action": "Wrote 1 poster + caption (numbers · The single concrete action is Nvidia asking cloud providers to report known or suspected export cont · One standalone fact: ",
+   "story_id": "20261219-0010-nvidia-is-making-ai-cloud-providers-poli"
   },
   "checker": {
-   "status": "ok",
-   "last_myt": "2026-12-19T00:07:16+08:00",
+   "status": "held",
+   "last_myt": "2026-12-19T00:11:42+08:00",
    "secs": 0.0,
-   "action": "All facts found in sources",
-   "story_id": "20261219-0006-spain-hit-by-series-of-cyberattacks"
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'The leakages did not happen from Nvidia shipping o' (translate it into Chinese)",
+   "story_id": "20261219-0010-nvidia-is-making-ai-cloud-providers-poli"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-19T00:07:27+08:00",
-   "secs": 1.7,
+   "last_myt": "2026-12-19T00:11:54+08:00",
+   "secs": 1.3,
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261219-0006-spain-hit-by-series-of-cyberattacks"
+   "story_id": "20261219-0010-nvidia-is-making-ai-cloud-providers-poli"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T08:06:10+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
-   "secs": 24.3,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-18T08:25:59+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch (1 outlet(s), AI: launch 4/5)",
-   "secs": 582.8,
-   "story_id": "20261218-0816-anthropic-announces-new-voice-features-d"
-  },
-  {
-   "at": "2026-12-18T08:26:13+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The striking fact is Claude voice mode expanding from 15 to 50 languages. · One standalone fact: Anthropic voice mode now su",
-   "secs": 9.2,
-   "story_id": "20261218-0816-anthropic-announces-new-voice-features-d"
-  },
-  {
-   "at": "2026-12-18T08:26:13+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261218-0816-anthropic-announces-new-voice-features-d"
-  },
   {
    "at": "2026-12-18T08:26:42+08:00",
    "agent": "designer",
@@ -525,6 +493,38 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261219-0006-spain-hit-by-series-of-cyberattacks"
+  },
+  {
+   "at": "2026-12-19T00:11:24+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Nvidia is making AI cloud providers police their customers’ customers, documents show (1 outlet(s), AI: policy 4/5)",
+   "secs": 30.8,
+   "story_id": "20261219-0010-nvidia-is-making-ai-cloud-providers-poli"
+  },
+  {
+   "at": "2026-12-19T00:11:42+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single concrete action is Nvidia asking cloud providers to report known or suspected export cont · One standalone fact: ",
+   "secs": 12.8,
+   "story_id": "20261219-0010-nvidia-is-making-ai-cloud-providers-poli"
+  },
+  {
+   "at": "2026-12-19T00:11:42+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'The leakages did not happen from Nvidia shipping o' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261219-0010-nvidia-is-making-ai-cloud-providers-poli"
+  },
+  {
+   "at": "2026-12-19T00:11:54+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 1.3,
+   "story_id": "20261219-0010-nvidia-is-making-ai-cloud-providers-poli"
   }
  ]
 }

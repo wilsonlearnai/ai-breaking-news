@@ -1,0 +1,88 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single concrete action is Nvidia asking cloud providers to report known or suspected export control violations.",
+ "slide_plan_reason": "One standalone fact: Nvidia's new reporting requirement for neoclouds, per documents seen by CNBC.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Nvidia 要求\n云服务商\n举报违规",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Nvidia Grace Blackwell system",
+   "bg_query": "Nvidia headquarters",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月19日 —— 据 CNBC 看到的文件，Nvidia 现要求 AI 云服务商（neoclouds）直接向公司举报已知或疑似违反美国出口管制的情况。",
+  "文件还要求服务商审查其直接客户下游使用算力的公司，并应 Nvidia 要求提供审查记录。",
+  "文件是在美国于 11月19日推出新限制后，由 Nvidia 发给 neoclouds 的。新规限制中国对 AI chip 的远程访问。",
+  "两名知情人士告诉 CNBC，他们预计额外的合规审查会延误部分 Nvidia chip 的出货。",
+  "「The leakages did not happen from Nvidia shipping our chips that were diverted to China.」Jensen Huang 在 12月3日的参议院银行委员会听证会上说。",
+  "此前，Nvidia 在 11月30日宣布扩大出口管制计划。Nvidia 拒绝置评。",
+  "来源：CNBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "Nvidia asks cloud providers to report known or suspected export control violations, per documents seen by CNBC",
+   "verbatim": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
+   "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+  },
+  {
+   "claim": "Providers must vet downstream companies and give Nvidia records on request",
+   "verbatim": "The documents also call for providers to vet companies that access computing power downstream of their direct customers and give Nvidia records of those checks on request.",
+   "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+  },
+  {
+   "claim": "Documents shared after Nov. 19 US restrictions on China's remote access",
+   "verbatim": "They were shared with neoclouds by Nvidia after new U.S. restrictions introduced on Nov. 19 cracked down on China's remote access to artificial intelligence chips.",
+   "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+  },
+  {
+   "claim": "Two people expect shipment delays",
+   "verbatim": "Two people familiar with the matter told CNBC they expect the additional compliance checks to delay some Nvidia chip shipments.",
+   "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+  },
+  {
+   "claim": "Huang quote at Dec. 3 hearing",
+   "verbatim": "\"The leakages did not happen from Nvidia shipping our chips that were diverted to China,\" Huang said.",
+   "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+  },
+  {
+   "claim": "Hearing on Dec. 3 Senate Banking Committee",
+   "verbatim": "In a Senate Banking Committee hearing on Dec. 3, Nvidia CEO Jensen Huang said",
+   "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+  },
+  {
+   "claim": "Nvidia announced Nov. 30 broadening export control programs",
+   "verbatim": "The company announced on Nov. 30 that it was broadening its export control programs.",
+   "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+  },
+  {
+   "claim": "Nvidia declined to comment",
+   "verbatim": "Nvidia declined to comment.",
+   "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+  }
+ ]
+}
