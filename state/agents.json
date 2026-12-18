@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-18T13:02:43+08:00",
+ "generated_myt": "2026-12-18T13:02:47+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50228880251",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261218-1122-anthropic-unveils-hundreds-of-potential"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-18T11:23:46+08:00",
+   "status": "held",
+   "last_myt": "2026-12-18T13:02:47+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhEx4VnjbXe/",
-   "story_id": "20261218-1122-anthropic-unveils-hundreds-of-potential"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261218-1301-south-korea-plans-to-double-hacking-pris"
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T05:02:46+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261218-0500-nvidia-shares-jump-as-lutnick-defends-ch"
-  },
   {
    "at": "2026-12-18T05:02:47+08:00",
    "agent": "designer",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 3.9,
+   "story_id": "20261218-1301-south-korea-plans-to-double-hacking-pris"
+  },
+  {
+   "at": "2026-12-18T13:02:47+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261218-1301-south-korea-plans-to-double-hacking-pris"
   }
  ]
