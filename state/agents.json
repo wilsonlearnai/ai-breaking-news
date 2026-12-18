@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-19T05:02:12+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50385671221",
+ "generated_myt": "2026-12-19T05:06:13+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50388206109",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-19T05:00:49+08:00",
-   "secs": 578.7,
-   "action": "Picked: Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning (2 outlet(s), AI: policy 3/5)",
-   "story_id": "20261219-0451-microsoft-accelerates-post-quantum-crypt"
+   "last_myt": "2026-12-19T05:06:13+08:00",
+   "secs": 19.7,
+   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-19T00:07:16+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · One concrete number: about 500,000 bank cards potentially compromised in the Redsys attack. · The Redsys attack with the 500",
-   "secs": 23.6,
-   "story_id": "20261219-0006-spain-hit-by-series-of-cyberattacks"
-  },
   {
    "at": "2026-12-19T00:07:16+08:00",
    "agent": "checker",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261219-0451-microsoft-accelerates-post-quantum-crypt"
+  },
+  {
+   "at": "2026-12-19T05:06:13+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
+   "secs": 19.7,
+   "story_id": null
   }
  ]
 }
