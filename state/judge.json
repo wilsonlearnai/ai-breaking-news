@@ -1650,5 +1650,12 @@
   "audience_fit": 3,
   "reason": "New filing shows Anthropic UK staff averaged £1.2m pay; interesting but mostly a financial detail.",
   "outlets": 1
+ },
+ "automations-chatgpt-issues-reviews-webhooks": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "OpenAI status: Codex reviews, ChatGPT Automations and API webhooks disrupted; partial outage under investigation.",
+  "outlets": 1
  }
 }
