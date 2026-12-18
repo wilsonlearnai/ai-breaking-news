@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-19T00:02:26+08:00",
+ "generated_myt": "2026-12-19T00:02:30+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50332954378",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261218-1805-some-cyberattacks-on-malaysia-launched-f"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-18T18:07:14+08:00",
+   "status": "held",
+   "last_myt": "2026-12-19T00:02:30+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhFgDWujfWR/",
-   "story_id": "20261218-1805-some-cyberattacks-on-malaysia-launched-f"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261219-0001-facebook-owner-meta-s-legal-challenge-ag"
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T06:41:39+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261218-0640-ai-startup-mercor-confirms-second-cybera"
-  },
   {
    "at": "2026-12-18T06:46:12+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 1.5,
+   "story_id": "20261219-0001-facebook-owner-meta-s-legal-challenge-ag"
+  },
+  {
+   "at": "2026-12-19T00:02:30+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261219-0001-facebook-owner-meta-s-legal-challenge-ag"
   }
  ]
