@@ -1,0 +1,33 @@
+{
+ "key": "announces-anthropic-features-launch-skydive",
+ "score": 15,
+ "outlets": 1,
+ "tech": 3,
+ "my": false,
+ "age_h": 6.2,
+ "headline": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+ "first_seen": "2026-12-17T18:01:52+00:00",
+ "sources": [
+  {
+   "outlet": "CNBC",
+   "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+   "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+   "date": "2026-12-17T18:01:52+00:00",
+   "summary": "The company unveiled \"quick write,\" which allows users to talk instead of type into \"almost any app or website\" on a computer, and updates to its voice mode.",
+   "image_url": "",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "Anthropic launched new voice dictation 'quick write' and voice mode updates today.",
+  "outlets": 1
+ }
+}

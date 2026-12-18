@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The striking fact is Claude voice mode expanding from 15 to 50 languages.",
+ "slide_plan_reason": "One standalone fact: Anthropic voice mode now supports 50 languages, up from 15.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Claude 语音模式\n支持语言\n增至 50 种",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Claude app voice mode",
+   "bg_query": "Anthropic headquarters San Francisco",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月17日 —— Anthropic 宣布为 Claude 推出更多语音功能，voice mode 支持的语言从 15 种增至 50 种。",
+  "Anthropic 同时推出 beta 功能「quick write」，用户可在电脑上对「almost any app or website」说话输入，不必打字。用户需点击想输入的位置，再按住键盘快捷键开始转录。",
+  "更新后的 voice mode 可让用户指示 Claude 完成任务，用户也可以在 Claude 制作 presentation、更新 spreadsheet 或在文档中写作时继续说话。",
+  "Anthropic 表示，quick write 开放给免费用户，以及 Pro、Max 和 Ultra 订阅用户。Team 和 Enterprise 用户暂时还不能使用。",
+  "此前，OpenAI 宣布了 Skydive，一个让用户通过说话控制电脑的新界面。",
+  "来源：CNBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Anthropic"
+ ],
+ "facts": [
+  {
+   "claim": "Voice mode supports 50 languages, up from 15",
+   "verbatim": "Users can talk in 50 languages in voice mode, Anthropic said, up from 15.",
+   "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html"
+  },
+  {
+   "claim": "Quick write beta feature",
+   "verbatim": "The company unveiled \"quick write,\" a beta feature that allows users to talk instead of type into \"almost any app or website\" on a computer",
+   "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html"
+  },
+  {
+   "claim": "Hold keyboard shortcut to transcribe",
+   "verbatim": "Users have to click where they want to write, and then hold down a keyboard shortcut to start transcribing.",
+   "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html"
+  },
+  {
+   "claim": "Voice mode can complete tasks",
+   "verbatim": "Now, users can direct Claude to complete a task with voice mode, and they can keep talking as it builds a presentation, updates a spreadsheet or writes in a document.",
+   "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html"
+  },
+  {
+   "claim": "Availability",
+   "verbatim": "Anthropic said Thursday that its quick write feature is available to free users and its Pro, Max and Ultra subscribers. The company's Team and Enterprise users do not have access yet.",
+   "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html"
+  },
+  {
+   "claim": "OpenAI Skydive",
+   "verbatim": "OpenAI , announced Skydive , a buzzy new interface that allows users to control a computer by speaking to it.",
+   "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html"
+  }
+ ]
+}

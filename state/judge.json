@@ -1461,5 +1461,12 @@
   "audience_fit": 1,
   "reason": "Minor OpenAI status notice about support case creation, not a major outage.",
   "outlets": 1
+ },
+ "announces-anthropic-features-launch-skydive": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "Anthropic launched new voice dictation 'quick write' and voice mode updates today.",
+  "outlets": 1
  }
 }

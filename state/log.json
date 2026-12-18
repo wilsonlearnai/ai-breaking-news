@@ -698,5 +698,12 @@
   "status": "skipped",
   "headline": "Elevated errors with ChatGPT conversations",
   "why": "Source is only a routine status-page incident note with no numbers, dates, or concrete facts; the outage is already resolved and not a standalone news story."
+ },
+ {
+  "id": "20261218-0816-anthropic-announces-new-voice-features-d",
+  "at": "2026-12-18T08:16+08:00",
+  "status": "held",
+  "headline": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+  "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
  }
 ]
