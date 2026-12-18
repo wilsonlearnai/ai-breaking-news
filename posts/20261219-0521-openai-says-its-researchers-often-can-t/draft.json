@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The 51% accuracy figure on key Codex decisions is the single striking number.",
+ "slide_plan_reason": "One poster states the 51% vs 33% random-guess result from OpenAI's internal survey.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "OpenAI 研究员\n重要决定仅\n答对51%",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "OpenAI Codex interface",
+   "bg_query": "OpenAI headquarters San Francisco",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月18日 —— OpenAI 周五表示，其研究员常常无法得知自己的 AI 工具在代为进行实验时做了什么决定，包括研究员评为最重要的决定。",
+  "在一项内部调查中，94 名研究员回答了 540 道选择题，内容关于 Codex 在他们近期一次工作中做了什么。Codex 是 OpenAI 用于编写软件的 AI 工具。",
+  "在研究员评为最重要的决定上，尝试作答时答对率为 51%，随机猜测为 33%。OpenAI 指出，重要结果会经过额外检查。",
+  "不计大型自动化任务，Codex 做出的研究设计决定在 4月至11月之间增加 16 倍，同期 Codex 流量增加 8 倍。Codex 只告知研究员其中不到一半的决定。",
+  "OpenAI 表示，这些结果无法确定使用 AI 是否影响了研究员的理解。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#OpenAI"
+ ],
+ "facts": [
+  {
+   "claim": "OpenAI said researchers often could not tell what AI tools decided",
+   "verbatim": "OpenAI on Friday said its researchers often could not tell what their own AI tools had decided while running experiments on their behalf",
+   "url": "https://www.channelnewsasia.com/business/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-key-choices-6726351"
+  },
+  {
+   "claim": "94 researchers, 540 questions, Codex is coding tool",
+   "verbatim": "94 researchers answered 540 multiple-choice questions about what Codex had done in one of their recent work sessions. Codex is OpenAI's AI tool for writing software.",
+   "url": "https://www.channelnewsasia.com/business/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-key-choices-6726351"
+  },
+  {
+   "claim": "51% vs 33% random guess, extra checks",
+   "verbatim": "researchers answered correctly 51 per cent of the time when they attempted an answer, compared with 33 per cent for a random guess. OpenAI noted that important results undergo additional checks.",
+   "url": "https://www.channelnewsasia.com/business/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-key-choices-6726351"
+  },
+  {
+   "claim": "16-fold and eightfold",
+   "verbatim": "the number of research design decisions Codex made rose 16-fold between April and November, while Codex traffic increased eightfold.",
+   "url": "https://www.channelnewsasia.com/business/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-key-choices-6726351"
+  },
+  {
+   "claim": "Codex told researchers about under half",
+   "verbatim": "Codex told researchers about just under half of those decisions.",
+   "url": "https://www.channelnewsasia.com/business/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-key-choices-6726351"
+  },
+  {
+   "claim": "Results did not establish effect on understanding",
+   "verbatim": "The ChatGPT maker said the results did not establish whether AI use affected researchers' understanding.",
+   "url": "https://www.channelnewsasia.com/business/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-key-choices-6726351"
+  }
+ ]
+}

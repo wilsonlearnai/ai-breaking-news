@@ -1671,5 +1671,12 @@
   "audience_fit": 3,
   "reason": "Microsoft moves quantum-safe encryption deadline to 2027 after NSA warning; new, security-relevant.",
   "outlets": 2
+ },
+ "choices-decided-openai-researchers-tools": {
+  "breaking": true,
+  "type": "research",
+  "audience_fit": 4,
+  "reason": "OpenAI discloses researchers often can't tell what its AI decided; new, Reuters-reported, AI safety relevance.",
+  "outlets": 2
  }
 }

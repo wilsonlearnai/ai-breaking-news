@@ -810,5 +810,12 @@
   "status": "held",
   "headline": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
   "why": "Reviewer: slide 1 bad_photo: The picture is a generic park lawn with a pole and a few people in the distance. Nothing in it shows Microsoft, encryption or tech. It does not fit the story, and no Microsoft sign or building is visible."
+ },
+ {
+  "id": "20261219-0521-openai-says-its-researchers-often-can-t",
+  "at": "2026-12-19T05:21+08:00",
+  "status": "held",
+  "headline": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+  "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
  }
 ]
