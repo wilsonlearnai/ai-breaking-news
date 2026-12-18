@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-18T08:11+08:00",
+ "generated_myt": "2026-12-18T09:11+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-18T08:10+08:00",
+ "last_run_myt": "2026-12-18T09:10+08:00",
  "runs_24h": 293,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
   "ready": 8,
-  "held": 7,
+  "held": 8,
   "skipped": 1
  },
  "stories": [
@@ -108,6 +108,12 @@
    "status": "skipped",
    "headline": "Elevated errors with ChatGPT conversations",
    "why": "Source is only a routine status-page incident note with no numbers, dates, or concrete facts; the outage is already resolved and not a standalone news story."
+  },
+  {
+   "at": "2026-12-18T08:16+08:00",
+   "status": "held",
+   "headline": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
   }
  ],
  "failing_feeds": {},
