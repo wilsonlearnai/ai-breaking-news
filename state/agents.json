@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-19T00:57:00+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50341551197",
+ "generated_myt": "2026-12-19T01:06:39+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50345314920",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-19T00:56:15+08:00",
-   "secs": 586.1,
-   "action": "Picked: Meta loses legal challenge against Ofcom's Online Safety Act fines (1 outlet(s), AI: legal 4/5)",
-   "story_id": "20261219-0046-meta-loses-legal-challenge-against-ofcom"
+   "last_myt": "2026-12-19T01:06:39+08:00",
+   "secs": 15.6,
+   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T13:02:47+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261218-1301-south-korea-plans-to-double-hacking-pris"
-  },
   {
    "at": "2026-12-18T13:06:04+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261219-0046-meta-loses-legal-challenge-against-ofcom"
+  },
+  {
+   "at": "2026-12-19T01:06:39+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
+   "secs": 15.6,
+   "story_id": null
   }
  ]
 }
