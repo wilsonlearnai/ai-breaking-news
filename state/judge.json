@@ -1643,5 +1643,12 @@
   "audience_fit": 4,
   "reason": "AdvancedMD took software for 65,000 providers offline over a security concern; the outage disrupts patient records and billing.",
   "outlets": 2
+ },
+ "anthropic-average-last-staff-year": {
+  "breaking": true,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "New filing shows Anthropic UK staff averaged £1.2m pay; interesting but mostly a financial detail.",
+  "outlets": 1
  }
 }
