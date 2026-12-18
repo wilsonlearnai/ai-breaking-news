@@ -1,24 +1,18 @@
 {
- "generated_myt": "2026-12-18T07:16+08:00",
+ "generated_myt": "2026-12-18T08:11+08:00",
  "workflow_state": "active",
- "runs_1h": 13,
- "last_run_myt": "2026-12-18T07:15+08:00",
+ "runs_1h": 12,
+ "last_run_myt": "2026-12-18T08:10+08:00",
  "runs_24h": 293,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
- "max_gap_min": 5.5,
+ "max_gap_min": 5.4,
  "stories_24h": {
-  "ready": 9,
+  "ready": 8,
   "held": 7,
   "skipped": 1
  },
  "stories": [
-  {
-   "at": "2026-12-17T07:35+08:00",
-   "status": "ready",
-   "headline": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say",
-   "why": ""
-  },
   {
    "at": "2026-12-18T00:01+08:00",
    "status": "ready",
