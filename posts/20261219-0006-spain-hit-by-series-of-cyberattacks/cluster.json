@@ -1,0 +1,53 @@
+{
+ "key": "cyberattacks-hit-series-spain",
+ "score": 19.3,
+ "outlets": 3,
+ "tech": 3,
+ "my": false,
+ "age_h": 3.7,
+ "headline": "Spain hit by series of cyberattacks",
+ "first_seen": "2026-12-18T12:25:00+00:00",
+ "sources": [
+  {
+   "outlet": "Straits Times Tech",
+   "title": "Spain hit by series of cyberattacks",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNalZzbVprb2xNMmVpY3YxRmdqNVlzOEFwX3JOclFJT1R6U3NpVTJrZHFWTWxLSng2RGZRMUktT3U5VldHdkVtcUtxbDJpTTBPeW11MVJBZVROV0JnN1lSQVNHMGJuRnNVV1R6R0RGZmtqYTJXaTNJdXJfeXhnVy16Zzd4SnV6V1U4TU15NkR2alFNSmFBLVBMRm94Q2pfMFk?oc=5",
+   "date": "2026-12-18T12:25:00+00:00",
+   "summary": "Spain hit by series of cyberattacks The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.88
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "Spain hit by series of cyberattacks",
+   "url": "https://www.channelnewsasia.com/world/spain-cyberattacks-security-redsys-6725656",
+   "date": "2026-12-18T12:42:00+00:00",
+   "summary": "Spanish tax authorities said the incident involving a “massive number of unauthorised queries” from Dec 4 to 9 had potentially given hackers access to limited user identity information, but no financial data.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--sOJR4Wrz--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-10-28T234310Z_3_LYNXNPEM9R2KB_RTROPTP_3_CYBERSECURITY-PHP.JPG?itok=nDGCsluL",
+   "readable": true,
+   "rel": 0.88
+  },
+  {
+   "outlet": "NST",
+   "title": "Spain hit by wave of cyberattacks targeting firms, government agencies",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONXlCbTJBSWphSVNVUnBiWTlvcWJDTkhzMmdKbUV6NGFNNGUwbENhS3BtcXRLejVDaHppdF9kaEZPa1R5RjhoZmR1bFJCMGhWaGE5RHJHYnhIUmhmQ3NJcGVBbTlueGZ2NUEtUVB3ZVlYQ2MyamFtOHpMaTdGY2xQZ1R1ZGU3alFMS3NObGR3MDQyQk5BdmsyUkp0UkVJZTJETTAxcmM5QVBfeU9RVDFTRzU2N3JfVmdKZlVMbWpKaDV6RUp6bDRJ0gG6AUFVX3lxTE01aEtDSXF5WXBHUU5NajlJa19SNlNtWkFnQjhnVF8yS3VvWXVpTXMzVWE5ZndMRk5XeTRRcU1kZExQNUd0blp5a1F3TWZQMkJzQ2x6NFZqZW8tOFQzSXNXYTc2UVh5QXV2c1J0Y09XSVVLVWF3QnN5YzkxOVpoRnV3b0pvU2xSdDN2MG5BME9sTzRNb0pCSjNXTUFYVWt4QkVuUXVIUDBSc25md3pDWkZIdjFnUVNPTDk3QQ?oc=5",
+   "date": "2026-12-18T12:51:12+00:00",
+   "summary": "Spain hit by wave of cyberattacks targeting firms, government agencies NST Online",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.75
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Spain hit by cyberattacks, tax authority user identity data possibly accessed.",
+  "outlets": 3
+ }
+}

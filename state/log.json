@@ -747,5 +747,12 @@
   "status": "held",
   "headline": "Facebook-owner Meta's legal challenge against UK media regulator fails",
   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+ },
+ {
+  "id": "20261219-0006-spain-hit-by-series-of-cyberattacks",
+  "at": "2026-12-19T00:06+08:00",
+  "status": "held",
+  "headline": "Spain hit by series of cyberattacks",
+  "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
  }
 ]

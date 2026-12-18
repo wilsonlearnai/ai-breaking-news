@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One concrete number: about 500,000 bank cards potentially compromised in the Redsys attack.",
+ "slide_plan_reason": "The Redsys attack with the 500,000 card figure is the clearest standalone fact in the story.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Redsys 称遭攻击\n约50万张银行卡\n可能外泄",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Redsys payment platform",
+   "bg_query": "Redsys Spain payment terminal",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "巴塞罗那，12月19日 —— 西班牙支付平台 Redsys 表示，11月30日遭到攻击，约 500,000 人的银行卡可能被泄露。",
+  "Redsys 称，攻击发生在被称为「Cyber Monday」的购物日。Redsys 高管 Sonia Ciordia 在社交媒体上表示，攻击当天已被「neutralised」，此后没有发现相关欺诈案例。",
+  "西班牙税务机关称，12月4日至9日出现「massive number of unauthorised queries」，黑客可能取得有限的用户身份信息，但没有财务数据。",
+  "机场运营商 Aena 表示，12月14日发现遭「外部人员未经授权访问并造成数据泄露」，机场运营未受影响。",
+  "报道称，这些攻击之间没有已知关联。",
+  "来源：CNA"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Redsys said Nov 30 attack potentially compromised about 500,000 bank cards",
+   "verbatim": "Redsys meanwhile said it was hit by an attack on Nov 30, the busy shopping day known as “Cyber Monday”, that “potentially” compromised about 500,000 people’s bank cards.",
+   "url": "https://www.channelnewsasia.com/world/spain-cyberattacks-security-redsys-6725656"
+  },
+  {
+   "claim": "Ciordia said attack neutralised same day, no fraud detected",
+   "verbatim": "said on social media that the attack had been “neutralised” the same day and that no related fraud cases had been detected since.",
+   "url": "https://www.channelnewsasia.com/world/spain-cyberattacks-security-redsys-6725656"
+  },
+  {
+   "claim": "Tax authority incident Dec 4 to 9",
+   "verbatim": "The tax authority said the incident involving a “massive number of unauthorised queries” from Dec 4 to 9 had potentially given hackers access to limited user identity information, but no financial data.",
+   "url": "https://www.channelnewsasia.com/world/spain-cyberattacks-security-redsys-6725656"
+  },
+  {
+   "claim": "Aena discovered unauthorised access on Dec 14",
+   "verbatim": "Airports operator Aena, meanwhile, said it discovered on Dec 14 that it had been the victim of “unauthorised access by an external agent and a data leak”.",
+   "url": "https://www.channelnewsasia.com/world/spain-cyberattacks-security-redsys-6725656"
+  },
+  {
+   "claim": "No impact on airport operations",
+   "verbatim": "It said there had been no impact on airport operations.",
+   "url": "https://www.channelnewsasia.com/world/spain-cyberattacks-security-redsys-6725656"
+  },
+  {
+   "claim": "No known link between attacks",
+   "verbatim": "There is no known link between the attacks, which the newspaper El Mundo reported on Friday (Dec 18) had also hit an interior ministry office",
+   "url": "https://www.channelnewsasia.com/world/spain-cyberattacks-security-redsys-6725656"
+  }
+ ]
+}

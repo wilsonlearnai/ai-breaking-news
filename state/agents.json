@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-19T00:02:30+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50332954378",
+ "generated_myt": "2026-12-19T00:07:27+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50333854408",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-19T00:01:53+08:00",
-   "secs": 46.3,
-   "action": "Picked: Facebook-owner Meta's legal challenge against UK media regulator fails (6 outlet(s), AI: legal 4/5)",
-   "story_id": "20261219-0001-facebook-owner-meta-s-legal-challenge-ag"
+   "last_myt": "2026-12-19T00:06:47+08:00",
+   "secs": 23.9,
+   "action": "Picked: Spain hit by series of cyberattacks (3 outlet(s), AI: security 4/5)",
+   "story_id": "20261219-0006-spain-hit-by-series-of-cyberattacks"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-19T00:02:14+08:00",
-   "secs": 15.2,
-   "action": "Wrote 1 poster + caption (numbers · The 10% of global turnover fine cap upheld is the one concrete number in the ruling. · One poster: High Court dismissed Meta",
-   "story_id": "20261219-0001-facebook-owner-meta-s-legal-challenge-ag"
+   "last_myt": "2026-12-19T00:07:16+08:00",
+   "secs": 23.6,
+   "action": "Wrote 1 poster + caption (numbers · One concrete number: about 500,000 bank cards potentially compromised in the Redsys attack. · The Redsys attack with the 500",
+   "story_id": "20261219-0006-spain-hit-by-series-of-cyberattacks"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-19T00:02:14+08:00",
+   "last_myt": "2026-12-19T00:07:16+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261219-0001-facebook-owner-meta-s-legal-challenge-ag"
+   "story_id": "20261219-0006-spain-hit-by-series-of-cyberattacks"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-19T00:02:26+08:00",
-   "secs": 1.5,
+   "last_myt": "2026-12-19T00:07:27+08:00",
+   "secs": 1.7,
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261219-0001-facebook-owner-meta-s-legal-challenge-ag"
+   "story_id": "20261219-0006-spain-hit-by-series-of-cyberattacks"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T06:46:12+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Elevated errors with ChatGPT conversations (1 outlet(s), AI: security 4/5)",
-   "secs": 25.8,
-   "story_id": "20261218-0645-elevated-errors-with-chatgpt-conversatio"
-  },
-  {
-   "at": "2026-12-18T06:46:25+08:00",
-   "agent": "writer",
-   "status": "skipped",
-   "action": "Skipped: Source is only a routine status-page incident note with no numbers, dates, or concrete facts; the outage is already resolved and not a standalone news ",
-   "secs": 7.9,
-   "story_id": "20261218-0645-elevated-errors-with-chatgpt-conversatio"
-  },
-  {
-   "at": "2026-12-18T06:46:28+08:00",
-   "agent": "publisher",
-   "status": "skipped",
-   "action": "Telegram FAILED; not posted (skipped)",
-   "secs": null,
-   "story_id": "20261218-0645-elevated-errors-with-chatgpt-conversatio"
-  },
-  {
-   "at": "2026-12-18T06:51:06+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
-   "secs": 17.4,
-   "story_id": null
-  },
   {
    "at": "2026-12-18T07:06:06+08:00",
    "agent": "scout",
@@ -525,6 +493,38 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261219-0001-facebook-owner-meta-s-legal-challenge-ag"
+  },
+  {
+   "at": "2026-12-19T00:06:47+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Spain hit by series of cyberattacks (3 outlet(s), AI: security 4/5)",
+   "secs": 23.9,
+   "story_id": "20261219-0006-spain-hit-by-series-of-cyberattacks"
+  },
+  {
+   "at": "2026-12-19T00:07:16+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · One concrete number: about 500,000 bank cards potentially compromised in the Redsys attack. · The Redsys attack with the 500",
+   "secs": 23.6,
+   "story_id": "20261219-0006-spain-hit-by-series-of-cyberattacks"
+  },
+  {
+   "at": "2026-12-19T00:07:16+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261219-0006-spain-hit-by-series-of-cyberattacks"
+  },
+  {
+   "at": "2026-12-19T00:07:27+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 1.7,
+   "story_id": "20261219-0006-spain-hit-by-series-of-cyberattacks"
   }
  ]
 }
