@@ -1,0 +1,92 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One concrete fact: Microsoft moved its post-quantum deadline from 2029 to the end of 2027.",
+ "slide_plan_reason": "The deadline shift to end of 2027 stands on its own as the single news fact.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Microsoft\n抗量子加密\n2027年底达标",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC / CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Microsoft Redmond campus",
+   "bg_query": "Microsoft Azure data center",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月18日 —— Microsoft 宣布将提前采用 post-quantum 加密，目标是在 2027 年底前让产品和服务能抵御量子计算机对加密算法的攻击，此前目标为 2029 年。",
+  "美国国家安全局（NSA）本月早些时候建议供应商加快采用 post-quantum cryptography 的时间表，原因是 AI 实验室披露了可能威胁现有系统的发现。Microsoft 是支持 NSA 指引的公司之一。",
+  "「随着我们推进 AI 前沿，就必须以同等的紧迫感推进安全与保障。」Microsoft CEO Satya Nadella 在周五的 X 帖文中说。",
+  "Azure cloud 技术主管 Mark Russinovich 在博客中写道，Microsoft 将在 2027 年 1 月下旬提供更多计划和路线图细节。",
+  "此前，Microsoft 在 2025 年表示目标是在 2033 年前让 Windows、Office 等产品具备量子安全能力，今年 6 月则把期限提前到 2029 年。",
+  "来源：CNBC / CNA"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Microsoft"
+ ],
+ "facts": [
+  {
+   "claim": "Microsoft target end of 2027 instead of 2029",
+   "verbatim": "Microsoft now wants its products and services to be protected against attacks on encryption algorithms from quantum computers by the end of 2027, rather than by 2029.",
+   "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
+  },
+  {
+   "claim": "NSA advised vendors to accelerate",
+   "verbatim": "The National Security Agency said earlier this month that it was advising vendors to accelerate their timelines to adopt post-quantum cryptography",
+   "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
+  },
+  {
+   "claim": "Microsoft backed NSA guidance",
+   "verbatim": "Microsoft is developing quantum computers, and it's among the companies that backed the NSA's guidance.",
+   "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
+  },
+  {
+   "claim": "Nadella quote",
+   "verbatim": "\"As we advance the AI frontier, we must advance safety and security with equal urgency,\" Microsoft CEO Satya Nadella said in a Friday X post",
+   "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
+  },
+  {
+   "claim": "Russinovich details in late January 2027",
+   "verbatim": "we will provide additional details on our plan and roadmap in late January 2027.",
+   "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
+  },
+  {
+   "claim": "Earlier timelines 2033 and 2029",
+   "verbatim": "In 2025, Microsoft said it aimed to ensure Windows, Office and other products were quantum-safe enabled by 2033 . In June of this year, the company said it was accelerating the deadline to 2029.",
+   "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
+  },
+  {
+   "claim": "Russinovich is Azure technology chief",
+   "verbatim": "Mark Russinovich, technology chief for Microsoft's Azure cloud",
+   "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
+  },
+  {
+   "claim": "Date and Microsoft acceleration",
+   "verbatim": "Dec 18 : Microsoft on Friday said it was accelerating plans to adopt stronger, post-quantum encryption across its critical products and services",
+   "url": "https://www.channelnewsasia.com/business/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-ai-threats-6726101"
+  },
+  {
+   "claim": "AI labs disclosed discoveries",
+   "verbatim": "after artificial intelligence labs disclosed discoveries that could threaten existing systems.",
+   "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
+  }
+ ]
+}

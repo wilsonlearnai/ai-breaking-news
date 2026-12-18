@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-19T04:47:24+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50384823672",
+ "generated_myt": "2026-12-19T05:02:03+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50385671221",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-19T04:47:24+08:00",
-   "secs": 15.3,
-   "action": "32/32 feeds ok · 7 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-19T05:00:49+08:00",
+   "secs": 578.7,
+   "action": "Picked: Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning (2 outlet(s), AI: policy 3/5)",
+   "story_id": "20261219-0451-microsoft-accelerates-post-quantum-crypt"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-19T03:46:34+08:00",
-   "secs": 9.1,
-   "action": "Wrote 1 poster + caption (numbers · The 65,000 providers affected by the AdvancedMD outage is the one striking number. · One poster: AdvancedMD took its softwar",
-   "story_id": "20261219-0345-advancedmd-takes-healthcare-software-use"
+   "last_myt": "2026-12-19T05:01:56+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261219-0451-microsoft-accelerates-post-quantum-crypt"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-19T03:46:34+08:00",
+   "last_myt": "2026-12-19T05:01:56+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261219-0345-advancedmd-takes-healthcare-software-use"
+   "story_id": "20261219-0451-microsoft-accelerates-post-quantum-crypt"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-19T03:46:48+08:00",
-   "secs": 1.2,
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261219-0345-advancedmd-takes-healthcare-software-use"
+   "status": "ok",
+   "last_myt": "2026-12-19T05:01:41+08:00",
+   "secs": 22.0,
+   "action": "Rendered 1 slides",
+   "story_id": "20261219-0451-microsoft-accelerates-post-quantum-crypt"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-19T01:12:09+08:00",
-   "secs": 3.3,
-   "action": "Looks good",
-   "story_id": "20261219-0110-microsoft-speeds-up-post-quantum-encrypt"
+   "status": "held",
+   "last_myt": "2026-12-19T05:02:03+08:00",
+   "secs": 4.0,
+   "action": "Held: slide 1 bad_photo: The picture is a generic park lawn with a pole and a few people in the distance. Nothing in it shows Microsoft, encryptio",
+   "story_id": "20261219-0451-microsoft-accelerates-post-quantum-crypt"
   },
   "publisher": {
    "status": "held",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T18:06:53+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 3.2,
-   "story_id": "20261218-1805-some-cyberattacks-on-malaysia-launched-f"
-  },
-  {
-   "at": "2026-12-18T18:07:14+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhFgDWujfWR/",
-   "secs": null,
-   "story_id": "20261218-1805-some-cyberattacks-on-malaysia-launched-f"
-  },
-  {
-   "at": "2026-12-18T18:11:25+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Daily cap reached (10 posters today)",
-   "secs": 0.0,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-19T00:01:53+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Facebook-owner Meta's legal challenge against UK media regulator fails (6 outlet(s), AI: legal 4/5)",
-   "secs": 46.3,
-   "story_id": "20261219-0001-facebook-owner-meta-s-legal-challenge-ag"
-  },
-  {
-   "at": "2026-12-19T00:02:14+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The 10% of global turnover fine cap upheld is the one concrete number in the ruling. · One poster: High Court dismissed Meta",
-   "secs": 15.2,
-   "story_id": "20261219-0001-facebook-owner-meta-s-legal-challenge-ag"
-  },
-  {
-   "at": "2026-12-19T00:02:14+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261219-0001-facebook-owner-meta-s-legal-challenge-ag"
-  },
-  {
-   "at": "2026-12-19T00:02:26+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 1.5,
-   "story_id": "20261219-0001-facebook-owner-meta-s-legal-challenge-ag"
-  },
-  {
-   "at": "2026-12-19T00:02:30+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261219-0001-facebook-owner-meta-s-legal-challenge-ag"
-  },
   {
    "at": "2026-12-19T00:06:47+08:00",
    "agent": "scout",
@@ -525,6 +461,70 @@
    "action": "32/32 feeds ok · 7 candidate(s), AI judge: none breaking",
    "secs": 15.3,
    "story_id": null
+  },
+  {
+   "at": "2026-12-19T05:00:49+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning (2 outlet(s), AI: policy 3/5)",
+   "secs": 578.7,
+   "story_id": "20261219-0451-microsoft-accelerates-post-quantum-crypt"
+  },
+  {
+   "at": "2026-12-19T05:01:11+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · One concrete fact: Microsoft moved its post-quantum deadline from 2029 to the end of 2027. · The deadline shift to end of 20",
+   "secs": 16.3,
+   "story_id": "20261219-0451-microsoft-accelerates-post-quantum-crypt"
+  },
+  {
+   "at": "2026-12-19T05:01:11+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'As we advance the AI frontier, we must advance saf' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261219-0451-microsoft-accelerates-post-quantum-crypt"
+  },
+  {
+   "at": "2026-12-19T05:01:41+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 22.0,
+   "story_id": "20261219-0451-microsoft-accelerates-post-quantum-crypt"
+  },
+  {
+   "at": "2026-12-19T05:01:46+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'As we advance the AI frontier, we must advance",
+   "secs": 4.4,
+   "story_id": "20261219-0451-microsoft-accelerates-post-quantum-crypt"
+  },
+  {
+   "at": "2026-12-19T05:01:56+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261219-0451-microsoft-accelerates-post-quantum-crypt"
+  },
+  {
+   "at": "2026-12-19T05:01:56+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261219-0451-microsoft-accelerates-post-quantum-crypt"
+  },
+  {
+   "at": "2026-12-19T05:02:03+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Held: slide 1 bad_photo: The picture is a generic park lawn with a pole and a few people in the distance. Nothing in it shows Microsoft, encryptio",
+   "secs": 4.0,
+   "story_id": "20261219-0451-microsoft-accelerates-post-quantum-crypt"
   }
  ]
 }

@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "19 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Microsoft\n抗量子加密\n2027年底达标",
+   "layout": "poster",
+   "source": "CNBC",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261219-0451-microsoft-accelerates-post-quantum-crypt/web_c5be18b7.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/6/63/Microsoft_campus_%285536187533%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

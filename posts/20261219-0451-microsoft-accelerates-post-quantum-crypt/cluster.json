@@ -1,0 +1,43 @@
+{
+ "key": "accelerates-cryptography-microsoft-quantum-readiness",
+ "score": 14.2,
+ "outlets": 2,
+ "tech": 7,
+ "my": false,
+ "age_h": 3.8,
+ "headline": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+ "first_seen": "2026-12-18T17:01:07+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
+   "url": "https://www.channelnewsasia.com/business/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-ai-threats-6726101",
+   "date": "2026-12-18T17:01:07+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--zoXVtq-V--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-18T171001Z_3_LYNXNPEMBH1OJ_RTROPTP_3_USA-CYBERSECURITY-AI.JPG?itok=FwWOjfY5",
+   "readable": true,
+   "rel": 0.64
+  },
+  {
+   "outlet": "CNBC",
+   "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+   "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+   "date": "2026-12-18T19:58:58+00:00",
+   "summary": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.64
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "Microsoft moves quantum-safe encryption deadline to 2027 after NSA warning; new, security-relevant.",
+  "outlets": 2
+ }
+}

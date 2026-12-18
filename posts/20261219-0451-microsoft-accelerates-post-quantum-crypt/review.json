@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and the layout is fine. The one problem is the background photo, which is a generic park lawn unrelated to Microsoft or quantum-safe encryption.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is a generic park lawn with a pole and a few people in the distance. Nothing in it shows Microsoft, encryption or tech. It does not fit the story, and no Microsoft sign or building is visible.",
+   "fix": "Replace it with a recognisable Microsoft image, such as a Microsoft-branded building or an Azure data centre, or a clear security/encryption visual."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

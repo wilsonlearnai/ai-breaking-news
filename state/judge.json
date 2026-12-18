@@ -1664,5 +1664,12 @@
   "audience_fit": 2,
   "reason": "Company year-in-review recap from Meta; marketing, not a concrete new event.",
   "outlets": 1
+ },
+ "accelerates-cryptography-microsoft-quantum-readiness": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "Microsoft moves quantum-safe encryption deadline to 2027 after NSA warning; new, security-relevant.",
+  "outlets": 2
  }
 }
