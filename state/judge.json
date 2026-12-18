@@ -1468,5 +1468,12 @@
   "audience_fit": 4,
   "reason": "Anthropic launched new voice dictation 'quick write' and voice mode updates today.",
   "outlets": 1
+ },
+ "chaos-cyber-hacking-security-supercharging": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Feature on AI-fuelled hacking trend; no concrete new event identified.",
+  "outlets": 1
  }
 }
