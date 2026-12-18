@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-19T00:26:50+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50337712762",
+ "generated_myt": "2026-12-19T00:31:25+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50338726041",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-19T00:26:12+08:00",
-   "secs": 22.1,
-   "action": "Picked: US Stocks Mixed After Micron Earnings (2 outlet(s), AI: market 4/5)",
-   "story_id": "20261219-0025-us-stocks-mixed-after-micron-earnings"
+   "last_myt": "2026-12-19T00:31:25+08:00",
+   "secs": 24.0,
+   "action": "32/32 feeds ok · 7 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T11:26:03+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 16.9,
-   "story_id": null
-  },
   {
    "at": "2026-12-18T12:11:09+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261219-0025-us-stocks-mixed-after-micron-earnings"
+  },
+  {
+   "at": "2026-12-19T00:31:25+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 7 candidate(s), AI judge: none breaking",
+   "secs": 24.0,
+   "story_id": null
   }
  ]
 }
