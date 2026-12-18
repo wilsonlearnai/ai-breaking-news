@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-18T17:21+08:00",
+ "generated_myt": "2026-12-18T18:16+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-18T17:20+08:00",
+ "last_run_myt": "2026-12-18T18:15+08:00",
  "runs_24h": 293,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "ready": 9,
-  "held": 10,
+  "ready": 10,
+  "held": 11,
   "skipped": 1
  },
  "stories": [
@@ -132,6 +132,18 @@
    "status": "held",
    "headline": "Hong Kong interbank clearing operator briefly suspends website over cybersecurity concerns",
    "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-18T17:50+08:00",
+   "status": "held",
+   "headline": "Instarem to shut down consumer business, including Amaze travel card services",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-18T18:05+08:00",
+   "status": "ready",
+   "headline": "Some cyberattacks on Malaysia launched from Ukraine, says Malaysia’s PM Anwar",
+   "why": ""
   }
  ],
  "failing_feeds": {},
