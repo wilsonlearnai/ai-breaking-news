@@ -1678,5 +1678,12 @@
   "audience_fit": 4,
   "reason": "OpenAI discloses researchers often can't tell what its AI decided; new, Reuters-reported, AI safety relevance.",
   "outlets": 2
+ },
+ "above-anthropic-first-market-trillion": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 5,
+  "reason": "Anthropic shares surge 12%, closing above $2 trillion market cap for first time.",
+  "outlets": 1
  }
 }
