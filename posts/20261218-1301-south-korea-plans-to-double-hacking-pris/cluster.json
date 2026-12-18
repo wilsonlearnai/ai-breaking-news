@@ -1,0 +1,43 @@
+{
+ "key": "breaches-double-hacking-korea-prison",
+ "score": 17.9,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 1.1,
+ "headline": "South Korea plans to double hacking prison terms as data breaches surge",
+ "first_seen": "2026-12-18T03:53:47+00:00",
+ "sources": [
+  {
+   "outlet": "Reuters",
+   "title": "South Korea plans to double hacking prison terms as data breaches surge",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaC04alMycGhhcmZLd25TSl9LZTFrdGh5VEdqSF9JUFJ1aUJPc3MyNGxxOGZMQXJRbmlsX1Y3ODM0Um82d3k0aW5OTkVIMTFyMnAxbElpelFlX3RFanFUVU9oLTlBRWRHbWVPMTlBUWdOUlV6TXZXZDF6bHBCdEZrc09qbjFFclNvNWJjdGRyeElIN0RfMy1SRklJUG9uRjMwWEJHeG1xU09wWkRoZGZsV2twRnVwcUMtZUE?oc=5",
+   "date": "2026-12-18T03:53:47+00:00",
+   "summary": "South Korea plans to double hacking prison terms as data breaches surge Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "South Korea plans to double hacking prison terms as data breaches surge",
+   "url": "https://www.channelnewsasia.com/asia/south-korea-double-hacking-prison-terms-data-breaches-6724796",
+   "date": "2026-12-18T04:51:00+00:00",
+   "summary": "The government plans to raise the maximum prison sentence for hacking offences to 10 years from five, while doubling the maximum penalty for attacks on critical information infrastructure to 20 years.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--xNIAOZNs--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-15T165006Z_4_LYNXNPEMBE09C_RTROPTP_3_CYBERSECURITY-JAVA.JPG?itok=dIwuc-Yp",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "South Korea plans to double prison terms for hacking amid surging data breaches.",
+  "outlets": 2
+ }
+}

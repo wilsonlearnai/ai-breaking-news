@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-18T12:11:09+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50222632447",
+ "generated_myt": "2026-12-18T13:02:43+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50228880251",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-18T12:11:09+08:00",
-   "secs": 20.7,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-18T13:02:14+08:00",
+   "secs": 72.6,
+   "action": "Picked: South Korea plans to double hacking prison terms as data breaches surge (2 outlet(s), AI: policy 3/5)",
+   "story_id": "20261218-1301-south-korea-plans-to-double-hacking-pris"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-18T11:23:00+08:00",
-   "secs": 15.4,
-   "action": "Wrote 1 poster + caption (numbers · Anthropic 公布数百项由 Claude 生成的潜在生物学发现，并提供最高 US$100M 研究资助。 · 单一事实：Anthropic 公布数百项 Claude 生成的潜在生物学发现。)",
-   "story_id": "20261218-1122-anthropic-unveils-hundreds-of-potential"
+   "last_myt": "2026-12-18T13:02:29+08:00",
+   "secs": 10.7,
+   "action": "Wrote 1 poster + caption (numbers · The single striking fact is the hacking prison term doubling from 5 to 10 years. · One poster states the planned jump in the",
+   "story_id": "20261218-1301-south-korea-plans-to-double-hacking-pris"
   },
   "checker": {
-   "status": "ok",
-   "last_myt": "2026-12-18T11:23:00+08:00",
+   "status": "held",
+   "last_myt": "2026-12-18T13:02:30+08:00",
    "secs": 0.0,
-   "action": "All facts found in sources",
-   "story_id": "20261218-1122-anthropic-unveils-hundreds-of-potential"
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'We will defend against AI hacking with AI' (translate it into Chinese)",
+   "story_id": "20261218-1301-south-korea-plans-to-double-hacking-pris"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-18T11:23:23+08:00",
-   "secs": 6.8,
-   "action": "Rendered 1 slides",
-   "story_id": "20261218-1122-anthropic-unveils-hundreds-of-potential"
+   "status": "held",
+   "last_myt": "2026-12-18T13:02:43+08:00",
+   "secs": 3.9,
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "story_id": "20261218-1301-south-korea-plans-to-double-hacking-pris"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-18T05:02:09+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · One concrete number: about 127,000 H200 chips sold to Chinese entities with approval, per Lutnick. · The 127,000 H200 figure",
-   "secs": 18.2,
-   "story_id": "20261218-0500-nvidia-shares-jump-as-lutnick-defends-ch"
-  },
-  {
-   "at": "2026-12-18T05:02:09+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261218-0500-nvidia-shares-jump-as-lutnick-defends-ch"
-  },
-  {
-   "at": "2026-12-18T05:02:31+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 6.4,
-   "story_id": "20261218-0500-nvidia-shares-jump-as-lutnick-defends-ch"
-  },
-  {
-   "at": "2026-12-18T05:02:36+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The background is a huge, blurred close-up of a face (a hand, an eye and a bearded mouth) behind the",
-   "secs": 4.4,
-   "story_id": "20261218-0500-nvidia-shares-jump-as-lutnick-defends-ch"
-  },
   {
    "at": "2026-12-18T05:02:46+08:00",
    "agent": "writer",
@@ -525,6 +493,38 @@
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "secs": 20.7,
    "story_id": null
+  },
+  {
+   "at": "2026-12-18T13:02:14+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: South Korea plans to double hacking prison terms as data breaches surge (2 outlet(s), AI: policy 3/5)",
+   "secs": 72.6,
+   "story_id": "20261218-1301-south-korea-plans-to-double-hacking-pris"
+  },
+  {
+   "at": "2026-12-18T13:02:29+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single striking fact is the hacking prison term doubling from 5 to 10 years. · One poster states the planned jump in the",
+   "secs": 10.7,
+   "story_id": "20261218-1301-south-korea-plans-to-double-hacking-pris"
+  },
+  {
+   "at": "2026-12-18T13:02:30+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'We will defend against AI hacking with AI' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261218-1301-south-korea-plans-to-double-hacking-pris"
+  },
+  {
+   "at": "2026-12-18T13:02:43+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 3.9,
+   "story_id": "20261218-1301-south-korea-plans-to-double-hacking-pris"
   }
  ]
 }

@@ -1,0 +1,88 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single striking fact is the hacking prison term doubling from 5 to 10 years.",
+ "slide_plan_reason": "One poster states the planned jump in the maximum hacking sentence from five to 10 years.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "韩国拟将黑客\n最高刑期\n增至10年",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "South Korea Ministry of Science and ICT building",
+   "bg_query": "Personal Information Protection Commission South Korea",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "首尔，12月18日 —— 韩国政府计划把黑客罪的最高刑期从 5 年提高到 10 年。",
+  "针对电信和金融系统等关键信息基础设施的攻击，最高刑期将加倍至 20 年。官员在简报会上说，今年1月至11月，韩国通报的个人数据泄露共 1,508 起，是 2025 年 447 起的三倍以上。",
+  "政府计划从 2027年1月起使用本土开发的网络安全 AI model，起初用于保护关键基础设施，最终版本预计在7月推出。",
+  "「We will defend against AI hacking with AI」科学部高级官员 Choi Woo-hyuk 在简报会上说。",
+  "官员也说，将对隐瞒、销毁或伪造网络攻击调查证据的公司，处以最高达营收 3% 的罚款。",
+  "此前，LG Energy Solution 在本月遭网络攻击后，暂时停止了全球工厂的生产。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Max hacking sentence raised to 10 years from five",
+   "verbatim": "The government plans to raise the maximum prison sentence for hacking offences to 10 years from five",
+   "url": "https://www.channelnewsasia.com/asia/south-korea-double-hacking-prison-terms-data-breaches-6724796"
+  },
+  {
+   "claim": "Critical infrastructure penalty doubled to 20 years",
+   "verbatim": "while doubling the maximum penalty for attacks on critical information infrastructure, including telecommunications and financial systems, to 20 years",
+   "url": "https://www.channelnewsasia.com/asia/south-korea-double-hacking-prison-terms-data-breaches-6724796"
+  },
+  {
+   "claim": "1,508 breaches vs 447",
+   "verbatim": "South Korea recorded 1,508 reported personal data breaches between January and November, more than three times the 447 reported in 2025",
+   "url": "https://www.channelnewsasia.com/asia/south-korea-double-hacking-prison-terms-data-breaches-6724796"
+  },
+  {
+   "claim": "Domestic AI model from January 2027, final version July",
+   "verbatim": "the government would begin using a domestically developed cybersecurity AI model in January 2027, initially to protect critical infrastructure, with the final version expected in July",
+   "url": "https://www.channelnewsasia.com/asia/south-korea-double-hacking-prison-terms-data-breaches-6724796"
+  },
+  {
+   "claim": "Choi quote",
+   "verbatim": "\"We will defend against AI hacking with AI,\" said Choi Woo-hyuk, a senior ministry official.",
+   "url": "https://www.channelnewsasia.com/asia/south-korea-double-hacking-prison-terms-data-breaches-6724796"
+  },
+  {
+   "claim": "Fines up to 3 per cent of revenue",
+   "verbatim": "fines of up to 3 per cent of revenue for companies that conceal, destroy or falsify evidence during cyberattack investigations",
+   "url": "https://www.channelnewsasia.com/asia/south-korea-double-hacking-prison-terms-data-breaches-6724796"
+  },
+  {
+   "claim": "LG Energy Solution suspended production",
+   "verbatim": "Battery maker LG Energy Solution temporarily suspended production at factories worldwide following a cyberattack this month.",
+   "url": "https://www.channelnewsasia.com/asia/south-korea-double-hacking-prison-terms-data-breaches-6724796"
+  },
+  {
+   "claim": "Date of announcement",
+   "verbatim": "officials said on Friday (Dec 18)",
+   "url": "https://www.channelnewsasia.com/asia/south-korea-double-hacking-prison-terms-data-breaches-6724796"
+  }
+ ]
+}

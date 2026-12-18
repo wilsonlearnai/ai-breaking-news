@@ -1482,5 +1482,12 @@
   "audience_fit": 4,
   "reason": "Anthropic reveals hundreds of potential AI biological discoveries, offering up to $100m in grants.",
   "outlets": 1
+ },
+ "breaches-double-hacking-korea-prison": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "South Korea plans to double prison terms for hacking amid surging data breaches.",
+  "outlets": 2
  }
 }
