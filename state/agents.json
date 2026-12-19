@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-19T18:47:24+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50477850776",
+ "generated_myt": "2026-12-19T18:51:10+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50478304163",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-19T18:46:19+08:00",
-   "secs": 23.8,
-   "action": "Picked: Aldi Says Australian Systems Impacted by ‘Security Incident’ (2 outlet(s), AI: security 3/5)",
-   "story_id": "20261219-1845-aldi-says-australian-systems-impacted-by"
+   "last_myt": "2026-12-19T18:51:10+08:00",
+   "secs": 19.3,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-19T05:02:03+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Held: slide 1 bad_photo: The picture is a generic park lawn with a pole and a few people in the distance. Nothing in it shows Microsoft, encryptio",
-   "secs": 4.0,
-   "story_id": "20261219-0451-microsoft-accelerates-post-quantum-crypt"
-  },
   {
    "at": "2026-12-19T05:02:12+08:00",
    "agent": "publisher",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261219-1845-aldi-says-australian-systems-impacted-by"
+  },
+  {
+   "at": "2026-12-19T18:51:10+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "secs": 19.3,
+   "story_id": null
   }
  ]
 }
