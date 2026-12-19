@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-19T18:51:10+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50478304163",
+ "generated_myt": "2026-12-19T20:16:24+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50486135741",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-19T18:51:10+08:00",
-   "secs": 19.3,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-19T20:16:24+08:00",
+   "secs": 26.4,
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-19T05:02:12+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261219-0451-microsoft-accelerates-post-quantum-crypt"
-  },
   {
    "at": "2026-12-19T05:06:13+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "secs": 19.3,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-19T20:16:24+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "secs": 26.4,
    "story_id": null
   }
  ]

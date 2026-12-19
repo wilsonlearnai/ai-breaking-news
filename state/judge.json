@@ -1741,5 +1741,12 @@
   "audience_fit": 3,
   "reason": "Aldi Australia hit by security incident affecting apps and systems amid cyberattack wave.",
   "outlets": 2
+ },
+ "advice-beauty-but-give-good": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Feature-style personal experiment with AI chatbots for beauty advice; not a new event.",
+  "outlets": 1
  }
 }
