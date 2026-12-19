@@ -817,5 +817,12 @@
   "status": "held",
   "headline": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+ },
+ {
+  "id": "20261219-1020-anthropic-expands-claude-safeguards-to-b",
+  "at": "2026-12-19T10:20+08:00",
+  "status": "held",
+  "headline": "Anthropic expands Claude safeguards, to block pretraining research",
+  "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
  }
 ]

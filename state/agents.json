@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-19T10:15:44+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50429361209",
+ "generated_myt": "2026-12-19T10:21:41+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50430967043",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-19T10:15:44+08:00",
-   "secs": 575.5,
-   "action": "24/32 feeds ok · 6 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-19T10:21:17+08:00",
+   "secs": 26.0,
+   "action": "Picked: Anthropic expands Claude safeguards, to block pretraining research (2 outlet(s), AI: policy 3/5)",
+   "story_id": "20261219-1020-anthropic-expands-claude-safeguards-to-b"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-19T05:21:41+08:00",
-   "secs": 14.6,
-   "action": "Wrote 1 poster + caption (numbers · The 51% accuracy figure on key Codex decisions is the single striking number. · One poster states the 51% vs 33% random-gues",
-   "story_id": "20261219-0521-openai-says-its-researchers-often-can-t"
+   "last_myt": "2026-12-19T10:21:29+08:00",
+   "secs": 6.2,
+   "action": "Wrote 1 poster + caption (numbers · The single concrete action is Anthropic blocking pretraining research in its next Opus model. · One fact: Anthropic will blo",
+   "story_id": "20261219-1020-anthropic-expands-claude-safeguards-to-b"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-19T05:21:41+08:00",
+   "last_myt": "2026-12-19T10:21:29+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261219-0521-openai-says-its-researchers-often-can-t"
+   "story_id": "20261219-1020-anthropic-expands-claude-safeguards-to-b"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-19T05:21:59+08:00",
-   "secs": 1.7,
+   "last_myt": "2026-12-19T10:21:41+08:00",
+   "secs": 2.0,
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261219-0521-openai-says-its-researchers-often-can-t"
+   "story_id": "20261219-1020-anthropic-expands-claude-safeguards-to-b"
   },
   "reviewer": {
    "status": "held",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-19T00:26:12+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: US Stocks Mixed After Micron Earnings (2 outlet(s), AI: market 4/5)",
-   "secs": 22.1,
-   "story_id": "20261219-0025-us-stocks-mixed-after-micron-earnings"
-  },
-  {
-   "at": "2026-12-19T00:26:31+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · Net income jumping to US$47.2B from US$5.24B is the single striking number. · One poster: Micron's fiscal Q1 net income of U",
-   "secs": 13.6,
-   "story_id": "20261219-0025-us-stocks-mixed-after-micron-earnings"
-  },
-  {
-   "at": "2026-12-19T00:26:31+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Despite certain factors impacting our demand outlo' (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261219-0025-us-stocks-mixed-after-micron-earnings"
-  },
-  {
-   "at": "2026-12-19T00:26:46+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 1.9,
-   "story_id": "20261219-0025-us-stocks-mixed-after-micron-earnings"
-  },
   {
    "at": "2026-12-19T00:26:50+08:00",
    "agent": "publisher",
@@ -525,6 +493,38 @@
    "action": "24/32 feeds ok · 6 candidate(s), AI judge: none breaking",
    "secs": 575.5,
    "story_id": null
+  },
+  {
+   "at": "2026-12-19T10:21:17+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Anthropic expands Claude safeguards, to block pretraining research (2 outlet(s), AI: policy 3/5)",
+   "secs": 26.0,
+   "story_id": "20261219-1020-anthropic-expands-claude-safeguards-to-b"
+  },
+  {
+   "at": "2026-12-19T10:21:29+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single concrete action is Anthropic blocking pretraining research in its next Opus model. · One fact: Anthropic will blo",
+   "secs": 6.2,
+   "story_id": "20261219-1020-anthropic-expands-claude-safeguards-to-b"
+  },
+  {
+   "at": "2026-12-19T10:21:29+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261219-1020-anthropic-expands-claude-safeguards-to-b"
+  },
+  {
+   "at": "2026-12-19T10:21:41+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 2.0,
+   "story_id": "20261219-1020-anthropic-expands-claude-safeguards-to-b"
   }
  ]
 }

@@ -1692,5 +1692,12 @@
   "audience_fit": 2,
   "reason": "Vague company blog post on safeguards; no concrete event or details given.}",
   "outlets": 1
+ },
+ "anthropic-expands-pretraining-research-safeguards": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "Anthropic newly expands Claude safeguards, blocking pretraining research use; reported by Reuters just now.",
+  "outlets": 2
  }
 }

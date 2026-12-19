@@ -1,0 +1,43 @@
+{
+ "key": "anthropic-expands-pretraining-research-safeguards",
+ "score": 18.7,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.3,
+ "headline": "Anthropic expands Claude safeguards, to block pretraining research",
+ "first_seen": "2026-12-19T02:01:04+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Anthropic expands Claude safeguards, to block pretraining research",
+   "url": "https://www.channelnewsasia.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-6726601",
+   "date": "2026-12-19T02:01:04+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--N7beUvTZ--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-19T020104Z_1_LYNXNPEMBI024_RTROPTP_3_ANTHROPIC-IPO.JPG?itok=Pvw3EW96",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Anthropic expands Claude safeguards, to block pretraining research",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
+   "date": "2026-12-19T02:01:43+00:00",
+   "summary": "Anthropic expands Claude safeguards, to block pretraining research Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "Anthropic newly expands Claude safeguards, blocking pretraining research use; reported by Reuters just now.",
+  "outlets": 2
+ }
+}

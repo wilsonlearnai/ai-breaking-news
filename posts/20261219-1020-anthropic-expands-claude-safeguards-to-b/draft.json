@@ -1,0 +1,55 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single concrete action is Anthropic blocking pretraining research in its next Opus model.",
+ "slide_plan_reason": "One fact: Anthropic will block pretraining research use of Claude in its next Opus model.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Anthropic 扩大\nClaude 防护\n将禁预训练研究",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Anthropic Claude app",
+   "bg_query": "Anthropic headquarters San Francisco",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月18日 —— Anthropic 宣布扩大 Claude 在 AI 研究方面的使用防护措施。",
+  "Anthropic 表示,将在下一个 Opus model 中阻止针对大型语言模型的 pretraining 研究。",
+  "Anthropic 是在周五发表上述声明。",
+  "来源:Reuters / CNA"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Anthropic"
+ ],
+ "facts": [
+  {
+   "claim": "Anthropic is expanding safeguards on Claude use for AI research and will block pretraining research in its next Opus model",
+   "verbatim": "Anthropic said on Friday it is expanding safeguards on the use of Claude for AI research and will block pretraining research in its next Opus model for large language models.",
+   "url": "https://www.channelnewsasia.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-6726601"
+  },
+  {
+   "claim": "Date Dec 18",
+   "verbatim": "Dec 18 : Anthropic said on Friday it is expanding safeguards",
+   "url": "https://www.channelnewsasia.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-6726601"
+  }
+ ]
+}
