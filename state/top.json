@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-20T06:40+08:00",
+ "generated_myt": "2026-12-20T06:45+08:00",
  "top": [
   {
    "key": "before-consulted-national-officials-security",
@@ -16,13 +16,6 @@
    "outlets": 2
   },
   {
-   "key": "capable-google-launches-second-tokens",
-   "headline": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second",
-   "score": 19,
-   "bar": 12,
-   "outlets": 3
-  },
-  {
    "key": "china-rejects-remarks-taiwan-trump",
    "headline": "Taiwan rejects Trump’s remarks on ‘made in China’ AI chips",
    "score": 19,
@@ -32,6 +25,13 @@
   {
    "key": "encryption-microsoft-overhaul-threats-warning",
    "headline": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
+   "score": 18,
+   "bar": 12,
+   "outlets": 3
+  },
+  {
+   "key": "choices-decided-often-openai-researchers",
+   "headline": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
    "score": 18,
    "bar": 12,
    "outlets": 3
