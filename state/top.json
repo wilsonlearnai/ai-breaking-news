@@ -1,38 +1,38 @@
 {
- "generated_myt": "2026-12-19T21:46+08:00",
+ "generated_myt": "2026-12-19T22:01+08:00",
  "top": [
+  {
+   "key": "before-consulted-national-officials-security",
+   "headline": "Nvidia board consulted US national security officials before Huang's return",
+   "score": 29,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "encryption-microsoft-overhaul-threats-warning",
+   "headline": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
+   "score": 26,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "choices-decided-openai-researchers-tools",
+   "headline": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+   "score": 26,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "congress-democrats-guardrails-putting-schumer",
+   "headline": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+   "score": 24,
+   "bar": 12,
+   "outlets": 4
+  },
   {
    "key": "congress-grilling-lutnick-next-nvidia",
    "headline": "What’s next for Nvidia after Lutnick’s grilling in Congress",
    "score": 21,
-   "bar": 12,
-   "outlets": 2
-  },
-  {
-   "key": "advice-beauty-but-give-good",
-   "headline": "‘It’s me but not me’: can AI give good beauty advice?",
-   "score": 18.2,
-   "bar": 12,
-   "outlets": 1
-  },
-  {
-   "key": "a.i.-boom.-collapses-coreweave-propping",
-   "headline": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
-   "score": 16,
-   "bar": 12,
-   "outlets": 1
-  },
-  {
-   "key": "duplex-full-introducing-live-video",
-   "headline": "Introducing GPT-Live-1.2 with full-duplex video",
-   "score": 15,
-   "bar": 12,
-   "outlets": 2
-  },
-  {
-   "key": "coding-gemini-google-helium-launches",
-   "headline": "Google launches Gemini Helium AI model that can cut coding costs",
-   "score": 15,
    "bar": 12,
    "outlets": 2
   }
