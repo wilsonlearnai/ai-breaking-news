@@ -1769,5 +1769,12 @@
   "audience_fit": 2,
   "reason": "Feature on activist's hunger strike ending; protest story, not major new AI event.",
   "outlets": 1
+ },
+ "apple-claude-sign-unable-users": {
+  "breaking": false,
+  "type": "security",
+  "audience_fit": 2,
+  "reason": "Minor partial sign-in issue on Claude iOS app; web unaffected, status page notice only.",
+  "outlets": 1
  }
 }
