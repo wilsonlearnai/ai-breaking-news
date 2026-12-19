@@ -1,6 +1,27 @@
 {
- "generated_myt": "2026-12-19T16:05+08:00",
+ "generated_myt": "2026-12-19T16:20+08:00",
  "top": [
+  {
+   "key": "against-challenge-facebook-legal-regulator",
+   "headline": "Facebook-owner Meta's legal challenge against UK media regulator fails",
+   "score": 37,
+   "bar": 12,
+   "outlets": 5
+  },
+  {
+   "key": "apologises-australian-customers-cyberattack-retailer",
+   "headline": "Australian retailer Kmart apologises after customers hit in cyberattack",
+   "score": 30,
+   "bar": 12,
+   "outlets": 5
+  },
+  {
+   "key": "consulted-national-officials-return-security",
+   "headline": "Nvidia board consulted US national security officials before Huang's return",
+   "score": 29,
+   "bar": 12,
+   "outlets": 4
+  },
   {
    "key": "congress-grilling-lutnick-next-nvidia",
    "headline": "What’s next for Nvidia after Lutnick’s grilling in Congress",
@@ -9,32 +30,11 @@
    "outlets": 3
   },
   {
-   "key": "lutnick-megaspeed-senate-takeaways-testimony",
-   "headline": "Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed",
-   "score": 21,
+   "key": "encryption-microsoft-overhaul-quantum-warning",
+   "headline": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
+   "score": 26,
    "bar": 12,
-   "outlets": 2
-  },
-  {
-   "key": "a.i.-boom.-collapses-coreweave-propping",
-   "headline": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
-   "score": 16,
-   "bar": 12,
-   "outlets": 1
-  },
-  {
-   "key": "duplex-full-introducing-live-video",
-   "headline": "Introducing GPT-Live-1.2 with full-duplex video",
-   "score": 15,
-   "bar": 12,
-   "outlets": 2
-  },
-  {
-   "key": "coding-gemini-google-helium-launches",
-   "headline": "Google launches Gemini Helium AI model that can cut coding costs",
-   "score": 15,
-   "bar": 12,
-   "outlets": 2
+   "outlets": 4
   }
  ]
 }

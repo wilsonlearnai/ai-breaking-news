@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-19T16:15:27+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50463222128",
+ "generated_myt": "2026-12-19T16:21:18+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50464628284",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-19T16:15:27+08:00",
-   "secs": 570.4,
-   "action": "24/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-19T16:21:18+08:00",
+   "secs": 19.1,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-19T03:46:19+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security con (2 outlet(s), AI: security 4/5)",
-   "secs": 31.8,
-   "story_id": "20261219-0345-advancedmd-takes-healthcare-software-use"
-  },
   {
    "at": "2026-12-19T03:46:34+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "24/32 feeds ok · 1 candidate(s), AI judge: none breaking",
    "secs": 570.4,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-19T16:21:18+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "secs": 19.1,
    "story_id": null
   }
  ]
