@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-19T10:31+08:00",
+ "generated_myt": "2026-12-19T11:26+08:00",
  "workflow_state": "active",
- "runs_1h": 13,
- "last_run_myt": "2026-12-19T10:30+08:00",
+ "runs_1h": 12,
+ "last_run_myt": "2026-12-19T11:25+08:00",
  "runs_24h": 293,
  "failed_runs_24h": 2,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "ready": 3,
-  "held": 14
+  "held": 14,
+  "ready": 3
  },
  "stories": [
-  {
-   "at": "2026-12-18T11:22+08:00",
-   "status": "ready",
-   "headline": "Anthropic unveils hundreds of potential biological AI discoveries",
-   "why": ""
-  },
   {
    "at": "2026-12-18T13:01+08:00",
    "status": "held",
@@ -113,6 +107,12 @@
    "status": "held",
    "headline": "Anthropic expands Claude safeguards, to block pretraining research",
    "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-19T11:15+08:00",
+   "status": "ready",
+   "headline": "Australian retailer Kmart apologises after customers hit in cyberattack",
+   "why": ""
   }
  ],
  "failing_feeds": {},
