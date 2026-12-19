@@ -1755,5 +1755,12 @@
   "audience_fit": 2,
   "reason": "Feature on agencies urging disclosure of AI models; no concrete major new event.",
   "outlets": 1
+ },
+ "cyberattack-operator-rail-renfe-spain": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Renfe cyberattack exposed customer emails, phone numbers and loyalty passwords; new data breach.",
+  "outlets": 2
  }
 }

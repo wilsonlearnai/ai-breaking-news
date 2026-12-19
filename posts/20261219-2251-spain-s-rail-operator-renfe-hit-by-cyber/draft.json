@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Renfe confirmed a cyberattack that exposed customer emails, phone numbers and loyalty passwords.",
+ "slide_plan_reason": "One standalone fact: Renfe says customers' personal data was exposed in a cyberattack.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "西班牙铁路 Renfe\n遭网络攻击\n客户资料外泄",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / The Straits Times",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Renfe train Spain",
+   "bg_query": "Renfe Madrid Atocha station",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "马德里，12月19日 —— 西班牙国营铁路营运商 Renfe 宣布遭到网络攻击，客户个人数据外泄。",
+  "Renfe 表示，入侵者取得了电邮地址、电话号码，以及其 loyalty programme 的密码。",
+  "Renfe 称，信用卡资料和政府签发的身份证件号码没有外泄。Renfe 没有说明有多少客户受影响。",
+  "Renfe 呼吁客户更改密码，并留意账户是否有异常活动。",
+  "早前，西班牙支付平台 Redsys 表示，多达 500,000 张银行卡的资料“potentially compromised”。",
+  "来源：CNA / The Straits Times"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Renfe said it was hit by a cyberattack exposing customers' personal data",
+   "verbatim": "Spain's state rail operator Renfe said on Saturday (Dec 19) it has been hit by a cyberattack which exposed customers' personal data",
+   "url": "https://www.channelnewsasia.com/world/spain-renfe-cyberattack-state-rail-operator-6727191"
+  },
+  {
+   "claim": "Data accessed: emails, phone numbers, loyalty passwords",
+   "verbatim": "online intruders gained access to personal data such as email addresses and telephone numbers, as well as passwords for its loyalty programme",
+   "url": "https://www.channelnewsasia.com/world/spain-renfe-cyberattack-state-rail-operator-6727191"
+  },
+  {
+   "claim": "Credit card and ID numbers not compromised",
+   "verbatim": "credit card information and numbers of government-issued identity documents were not compromised",
+   "url": "https://www.channelnewsasia.com/world/spain-renfe-cyberattack-state-rail-operator-6727191"
+  },
+  {
+   "claim": "Number of affected customers not stated",
+   "verbatim": "Renfe did not say how many customers were affected by the \"cybersecurity incident\".",
+   "url": "https://www.channelnewsasia.com/world/spain-renfe-cyberattack-state-rail-operator-6727191"
+  },
+  {
+   "claim": "Renfe advised password change and vigilance",
+   "verbatim": "Renfe advised customers to change their passwords and to be vigilant towards any unusual activity on their accounts.",
+   "url": "https://www.channelnewsasia.com/world/spain-renfe-cyberattack-state-rail-operator-6727191"
+  },
+  {
+   "claim": "Redsys up to 500,000 cards",
+   "verbatim": "a Spanish payment platform, Redsys, was hit with details from as many as 500,000 bank cards",
+   "url": "https://www.channelnewsasia.com/world/spain-renfe-cyberattack-state-rail-operator-6727191"
+  }
+ ]
+}

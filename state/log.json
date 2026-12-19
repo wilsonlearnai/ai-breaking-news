@@ -845,5 +845,12 @@
   "status": "held",
   "headline": "Aldi Says Australian Systems Impacted by ‘Security Incident’",
   "why": "no real photo found for the poster"
+ },
+ {
+  "id": "20261219-2251-spain-s-rail-operator-renfe-hit-by-cyber",
+  "at": "2026-12-19T22:51+08:00",
+  "status": "held",
+  "headline": "Spain’s rail operator Renfe hit by cyberattack",
+  "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
  }
 ]

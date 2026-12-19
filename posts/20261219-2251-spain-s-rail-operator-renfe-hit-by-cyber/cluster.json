@@ -1,0 +1,43 @@
+{
+ "key": "cyberattack-operator-rail-renfe-spain",
+ "score": 17.5,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.5,
+ "headline": "Spain’s rail operator Renfe hit by cyberattack",
+ "first_seen": "2026-12-19T14:21:00+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Spain's rail operator hit by cyberattack",
+   "url": "https://www.channelnewsasia.com/world/spain-renfe-cyberattack-state-rail-operator-6727191",
+   "date": "2026-12-19T14:21:00+00:00",
+   "summary": "Renfe said that online intruders gained access to personal data such as email addresses and telephone numbers, as well as passwords for its loyalty programme.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--htxTssh9--/c_crop,h_1125,w_1999,x_1,y_35/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/19/afp-20261217-e2t99vc-v1-highres-spaintransporttrainaccident.jpg?itok=cogXFBiX",
+   "readable": true,
+   "rel": 1.24
+  },
+  {
+   "outlet": "Straits Times Tech",
+   "title": "Spain’s rail operator Renfe hit by cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSDJRemctaEhWaUFkOFNfRFRhWGRmRG5pSllULWp5V19ZUXlVMlh4X0tHUW9WdEtJeEZoTnVWMHVPTzZSQ3ZOeEdLTXZTUW90dGxPZDBuRkgxQ0NaZm1LeFFzRU9yeWd4ZGtpYjVZdUwyY3NZdy03VER5dXZvZTFjVDRyYVJQVVM0Rk5UMEY0enp2cDl6UXlVZXp2a09wZlk?oc=5",
+   "date": "2026-12-19T14:34:00+00:00",
+   "summary": "Spain’s rail operator Renfe hit by cyberattack The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.24
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Renfe cyberattack exposed customer emails, phone numbers and loyalty passwords; new data breach.",
+  "outlets": 2
+ }
+}

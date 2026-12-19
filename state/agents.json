@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-19T22:45:20+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50499660684",
+ "generated_myt": "2026-12-19T22:52:20+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50501134696",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-19T22:45:20+08:00",
-   "secs": 559.9,
-   "action": "24/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-19T22:51:47+08:00",
+   "secs": 22.4,
+   "action": "Picked: Spain’s rail operator Renfe hit by cyberattack (2 outlet(s), AI: security 4/5)",
+   "story_id": "20261219-2251-spain-s-rail-operator-renfe-hit-by-cyber"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-19T18:47:18+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261219-1845-aldi-says-australian-systems-impacted-by"
+   "last_myt": "2026-12-19T22:52:02+08:00",
+   "secs": 8.9,
+   "action": "Wrote 1 poster + caption (numbers · Renfe confirmed a cyberattack that exposed customer emails, phone numbers and loyalty passwords. · One standalone fact: Renf",
+   "story_id": "20261219-2251-spain-s-rail-operator-renfe-hit-by-cyber"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-19T18:47:18+08:00",
+   "last_myt": "2026-12-19T22:52:02+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261219-1845-aldi-says-australian-systems-impacted-by"
+   "story_id": "20261219-2251-spain-s-rail-operator-renfe-hit-by-cyber"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-19T18:47:19+08:00",
-   "secs": 1.6,
-   "action": "no real photo found for the poster",
-   "story_id": "20261219-1845-aldi-says-australian-systems-impacted-by"
+   "last_myt": "2026-12-19T22:52:20+08:00",
+   "secs": 1.4,
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "story_id": "20261219-2251-spain-s-rail-operator-renfe-hit-by-cyber"
   },
   "reviewer": {
    "status": "error",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-19T05:21:59+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 1.7,
-   "story_id": "20261219-0521-openai-says-its-researchers-often-can-t"
-  },
-  {
-   "at": "2026-12-19T05:22:03+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261219-0521-openai-says-its-researchers-often-can-t"
-  },
-  {
-   "at": "2026-12-19T05:26:03+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
-   "secs": 15.0,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-19T05:56:10+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 7 candidate(s), AI judge: none breaking",
-   "secs": 24.2,
-   "story_id": null
-  },
   {
    "at": "2026-12-19T07:01:44+08:00",
    "agent": "scout",
@@ -525,6 +493,38 @@
    "action": "24/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "secs": 559.9,
    "story_id": null
+  },
+  {
+   "at": "2026-12-19T22:51:47+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Spain’s rail operator Renfe hit by cyberattack (2 outlet(s), AI: security 4/5)",
+   "secs": 22.4,
+   "story_id": "20261219-2251-spain-s-rail-operator-renfe-hit-by-cyber"
+  },
+  {
+   "at": "2026-12-19T22:52:02+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · Renfe confirmed a cyberattack that exposed customer emails, phone numbers and loyalty passwords. · One standalone fact: Renf",
+   "secs": 8.9,
+   "story_id": "20261219-2251-spain-s-rail-operator-renfe-hit-by-cyber"
+  },
+  {
+   "at": "2026-12-19T22:52:02+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261219-2251-spain-s-rail-operator-renfe-hit-by-cyber"
+  },
+  {
+   "at": "2026-12-19T22:52:20+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 1.4,
+   "story_id": "20261219-2251-spain-s-rail-operator-renfe-hit-by-cyber"
   }
  ]
 }
