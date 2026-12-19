@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-19T15:17:11+08:00",
+ "generated_myt": "2026-12-19T15:17:18+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50458749598",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261219-1115-australian-retailer-kmart-apologises-aft"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-19T11:17:37+08:00",
+   "status": "held",
+   "last_myt": "2026-12-19T15:17:18+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhHV-M6DWr9/",
-   "story_id": "20261219-1115-australian-retailer-kmart-apologises-aft"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261219-1515-seedly-hit-by-data-breach-some-users-fin"
   }
  },
  "history": [
-  {
-   "at": "2026-12-19T03:11:52+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 5.3,
-   "story_id": "20261219-0310-commerce-blacklists-megaspeed-indonesia"
-  },
   {
    "at": "2026-12-19T03:11:56+08:00",
    "agent": "publisher",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 1.3,
+   "story_id": "20261219-1515-seedly-hit-by-data-breach-some-users-fin"
+  },
+  {
+   "at": "2026-12-19T15:17:18+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261219-1515-seedly-hit-by-data-breach-some-users-fin"
   }
  ]
