@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-19T09:46:14+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50427271453",
+ "generated_myt": "2026-12-19T09:51:16+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50427798265",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-19T09:46:14+08:00",
-   "secs": 24.8,
-   "action": "31/32 feeds ok · 5 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-19T09:51:16+08:00",
+   "secs": 16.2,
+   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-19T00:22:19+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 0.7,
-   "story_id": "20261219-0021-google-launches-gemini-helium-ai-model-t"
-  },
   {
    "at": "2026-12-19T00:22:25+08:00",
    "agent": "publisher",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "31/32 feeds ok · 5 candidate(s), AI judge: none breaking",
    "secs": 24.8,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-19T09:51:16+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
+   "secs": 16.2,
    "story_id": null
   }
  ]
