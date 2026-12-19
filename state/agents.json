@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-20T06:06:03+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50545594713",
+ "generated_myt": "2026-12-20T07:30:52+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50553046070",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-20T06:06:03+08:00",
-   "secs": 14.5,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-20T07:30:52+08:00",
+   "secs": 586.7,
+   "action": "24/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-19T10:21:29+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single concrete action is Anthropic blocking pretraining research in its next Opus model. · One fact: Anthropic will blo",
-   "secs": 6.2,
-   "story_id": "20261219-1020-anthropic-expands-claude-safeguards-to-b"
-  },
   {
    "at": "2026-12-19T10:21:29+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "secs": 14.5,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-20T07:30:52+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "24/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "secs": 586.7,
    "story_id": null
   }
  ]

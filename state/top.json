@@ -1,13 +1,6 @@
 {
- "generated_myt": "2026-12-20T07:16+08:00",
+ "generated_myt": "2026-12-20T07:21+08:00",
  "top": [
-  {
-   "key": "consulted-national-nvidia-officials-security",
-   "headline": "Nvidia board consulted US national security officials before Huang’s return",
-   "score": 29,
-   "bar": 12,
-   "outlets": 4
-  },
   {
    "key": "congress-grilling-lutnick-next-nvidia",
    "headline": "What’s next for Nvidia after Lutnick’s grilling in Congress",
@@ -16,25 +9,32 @@
    "outlets": 2
   },
   {
-   "key": "china-rejects-remarks-taiwan-trump",
-   "headline": "Taiwan rejects Trump’s remarks on ‘made in China’ AI chips",
-   "score": 19,
+   "key": "a.i.-boom.-collapses-coreweave-propping",
+   "headline": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
+   "score": 16,
    "bar": 12,
-   "outlets": 3
+   "outlets": 1
   },
   {
-   "key": "choices-decided-often-openai-researchers",
-   "headline": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
-   "score": 18,
+   "key": "advice-beauty-but-give-good",
+   "headline": "‘It’s me but not me’: can AI give good beauty advice?",
+   "score": 16,
    "bar": 12,
-   "outlets": 3
+   "outlets": 1
   },
   {
-   "key": "apologises-australian-customers-cyberattack-retailer",
-   "headline": "Australian retailer Kmart apologises after customers hit in cyberattack",
-   "score": 18,
+   "key": "coding-gemini-google-helium-launches",
+   "headline": "Google launches Gemini Helium AI model that can cut coding costs",
+   "score": 15,
    "bar": 12,
-   "outlets": 3
+   "outlets": 2
+  },
+  {
+   "key": "apple-claude-sign-unable-users",
+   "headline": "Some users unable to sign in with Apple on the Claude iOS app",
+   "score": 13.6,
+   "bar": 12,
+   "outlets": 1
   }
  ]
 }
