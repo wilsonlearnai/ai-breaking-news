@@ -1,35 +1,17 @@
 {
- "generated_myt": "2026-12-19T23:16+08:00",
+ "generated_myt": "2026-12-20T00:11+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-19T23:15+08:00",
+ "last_run_myt": "2026-12-20T00:10+08:00",
  "runs_24h": 293,
  "failed_runs_24h": 3,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 14,
+  "held": 11,
   "ready": 2
  },
  "stories": [
-  {
-   "at": "2026-12-19T00:01+08:00",
-   "status": "held",
-   "headline": "Facebook-owner Meta's legal challenge against UK media regulator fails",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
-  {
-   "at": "2026-12-19T00:06+08:00",
-   "status": "held",
-   "headline": "Spain hit by series of cyberattacks",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
-  {
-   "at": "2026-12-19T00:10+08:00",
-   "status": "held",
-   "headline": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
   {
    "at": "2026-12-19T00:21+08:00",
    "status": "held",
