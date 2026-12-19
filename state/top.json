@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-20T06:01+08:00",
+ "generated_myt": "2026-12-20T06:05+08:00",
  "top": [
   {
-   "key": "consulted-national-nvidia-officials-security",
+   "key": "consulted-national-officials-return-security",
    "headline": "Nvidia board consulted US national security officials before Huang’s return",
    "score": 29,
    "bar": 12,
@@ -16,21 +16,21 @@
    "outlets": 2
   },
   {
-   "key": "capable-gemini-google-helium-launches",
+   "key": "capable-google-launches-second-tokens",
    "headline": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second",
    "score": 19,
    "bar": 12,
    "outlets": 3
   },
   {
-   "key": "china-rejects-remarks-taiwan-trump",
+   "key": "chips-rejects-remarks-taiwan-trump",
    "headline": "Taiwan rejects Trump’s remarks on ‘made in China’ AI chips",
    "score": 19,
    "bar": 12,
    "outlets": 3
   },
   {
-   "key": "encryption-microsoft-overhaul-quantum-warning",
+   "key": "encryption-microsoft-overhaul-quantum-threats",
    "headline": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
    "score": 18,
    "bar": 12,
