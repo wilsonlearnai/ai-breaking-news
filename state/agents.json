@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-19T16:21:18+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50464628284",
+ "generated_myt": "2026-12-19T17:11:40+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50469149486",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-19T16:21:18+08:00",
-   "secs": 19.1,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-19T17:11:40+08:00",
+   "secs": 22.5,
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-19T03:46:34+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The 65,000 providers affected by the AdvancedMD outage is the one striking number. · One poster: AdvancedMD took its softwar",
-   "secs": 9.1,
-   "story_id": "20261219-0345-advancedmd-takes-healthcare-software-use"
-  },
   {
    "at": "2026-12-19T03:46:34+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "secs": 19.1,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-19T17:11:40+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "secs": 22.5,
    "story_id": null
   }
  ]

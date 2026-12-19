@@ -1720,5 +1720,12 @@
   "audience_fit": 3,
   "reason": "New data breach at Seedly exposing financial account details and personal info; regulator notified.",
   "outlets": 2
+ },
+ "ahead-disease-forecasting-helping-singapore": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Feature on Singapore disease forecasting; no concrete new event, health focus, little tech angle.",
+  "outlets": 2
  }
 }
