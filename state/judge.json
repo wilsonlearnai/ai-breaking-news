@@ -1685,5 +1685,12 @@
   "audience_fit": 5,
   "reason": "Anthropic shares surge 12%, closing above $2 trillion market cap for first time.",
   "outlets": 1
+ },
+ "expanding-our-research-safeguards": {
+  "breaking": false,
+  "type": "pr",
+  "audience_fit": 2,
+  "reason": "Vague company blog post on safeguards; no concrete event or details given.}",
+  "outlets": 1
  }
 }

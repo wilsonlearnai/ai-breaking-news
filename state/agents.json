@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-19T08:36:04+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50419130854",
+ "generated_myt": "2026-12-19T09:41:20+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50426745673",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-19T08:36:04+08:00",
-   "secs": 17.2,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-19T09:41:20+08:00",
+   "secs": 30.1,
+   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-19T00:22:00+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · Google 称新模型可把部分编码任务成本降低 20% 至 30%，是最具体的一个数字。 · 单一事实：Google 发布 Gemini Helium 及其称可降低的成本幅度。)",
-   "secs": 14.6,
-   "story_id": "20261219-0021-google-launches-gemini-helium-ai-model-t"
-  },
   {
    "at": "2026-12-19T00:22:01+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "secs": 17.2,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-19T09:41:20+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
+   "secs": 30.1,
    "story_id": null
   }
  ]
