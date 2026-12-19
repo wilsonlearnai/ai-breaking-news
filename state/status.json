@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-19T07:26+08:00",
+ "generated_myt": "2026-12-19T08:21+08:00",
  "workflow_state": "active",
- "runs_1h": 13,
- "last_run_myt": "2026-12-19T07:25+08:00",
+ "runs_1h": 12,
+ "last_run_myt": "2026-12-19T08:20+08:00",
  "runs_24h": 293,
  "failed_runs_24h": 2,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 14,
-  "ready": 3
+  "ready": 3,
+  "held": 13
  },
  "stories": [
-  {
-   "at": "2026-12-18T08:16+08:00",
-   "status": "held",
-   "headline": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
   {
    "at": "2026-12-18T11:22+08:00",
    "status": "ready",
