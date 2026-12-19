@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-19T11:17:18+08:00",
+ "generated_myt": "2026-12-19T11:17:37+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50436473223",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261219-1115-australian-retailer-kmart-apologises-aft"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-19T10:21:46+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-19T11:17:37+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261219-1020-anthropic-expands-claude-safeguards-to-b"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhHV-M6DWr9/",
+   "story_id": "20261219-1115-australian-retailer-kmart-apologises-aft"
   }
  },
  "history": [
-  {
-   "at": "2026-12-19T01:06:39+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
-   "secs": 15.6,
-   "story_id": null
-  },
   {
    "at": "2026-12-19T01:11:18+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good (1 small notes)",
    "secs": 6.5,
+   "story_id": "20261219-1115-australian-retailer-kmart-apologises-aft"
+  },
+  {
+   "at": "2026-12-19T11:17:37+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhHV-M6DWr9/",
+   "secs": null,
    "story_id": "20261219-1115-australian-retailer-kmart-apologises-aft"
   }
  ]
