@@ -1,9 +1,9 @@
 {
- "generated_myt": "2026-12-19T14:26+08:00",
+ "generated_myt": "2026-12-19T15:21+08:00",
  "workflow_state": "active",
- "runs_1h": 12,
- "last_run_myt": "2026-12-19T14:25+08:00",
- "runs_24h": 293,
+ "runs_1h": 13,
+ "last_run_myt": "2026-12-19T15:20+08:00",
+ "runs_24h": 294,
  "failed_runs_24h": 2,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
@@ -12,12 +12,6 @@
   "ready": 3
  },
  "stories": [
-  {
-   "at": "2026-12-18T14:50+08:00",
-   "status": "held",
-   "headline": "Hong Kong interbank clearing operator briefly suspends website over cybersecurity concerns",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
   {
    "at": "2026-12-18T17:50+08:00",
    "status": "held",
@@ -107,6 +101,12 @@
    "status": "ready",
    "headline": "Australian retailer Kmart apologises after customers hit in cyberattack",
    "why": ""
+  },
+  {
+   "at": "2026-12-19T15:15+08:00",
+   "status": "held",
+   "headline": "Seedly hit by data breach; some users’ financial account details, personal information exposed",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
   }
  ],
  "failing_feeds": {},
