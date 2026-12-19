@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-20T02:33+08:00",
+ "generated_myt": "2026-12-20T03:31+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-20T02:30+08:00",
- "runs_24h": 294,
+ "last_run_myt": "2026-12-20T03:30+08:00",
+ "runs_24h": 293,
  "failed_runs_24h": 3,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 8,
+  "held": 7,
   "ready": 1
  },
  "stories": [
-  {
-   "at": "2026-12-19T03:10+08:00",
-   "status": "held",
-   "headline": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
   {
    "at": "2026-12-19T03:45+08:00",
    "status": "held",
