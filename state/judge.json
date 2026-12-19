@@ -1776,5 +1776,12 @@
   "audience_fit": 2,
   "reason": "Minor partial sign-in issue on Claude iOS app; web unaffected, status page notice only.",
   "outlets": 1
+ },
+ "cheating-results-sparked-stunning-suspicions": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Human-interest feature on Korean exam pressure and a death; AI cheating only tangential.",
+  "outlets": 1
  }
 }
