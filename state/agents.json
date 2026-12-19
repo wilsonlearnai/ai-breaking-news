@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-19T11:17:37+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50436473223",
+ "generated_myt": "2026-12-19T11:21:02+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50436972192",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-19T11:16:24+08:00",
-   "secs": 30.0,
-   "action": "Picked: Australian retailer Kmart apologises after customers hit in cyberattack (3 outlet(s), AI: security 3/5)",
-   "story_id": "20261219-1115-australian-retailer-kmart-apologises-aft"
+   "status": "skipped",
+   "last_myt": "2026-12-19T11:21:02+08:00",
+   "secs": 15.9,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-19T01:11:18+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats (2 outlet(s), AI: security 4/5)",
-   "secs": 22.3,
-   "story_id": "20261219-0110-microsoft-speeds-up-post-quantum-encrypt"
-  },
   {
    "at": "2026-12-19T01:11:34+08:00",
    "agent": "writer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhHV-M6DWr9/",
    "secs": null,
    "story_id": "20261219-1115-australian-retailer-kmart-apologises-aft"
+  },
+  {
+   "at": "2026-12-19T11:21:02+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 15.9,
+   "story_id": null
   }
  ]
 }
