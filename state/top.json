@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-19T15:01+08:00",
+ "generated_myt": "2026-12-19T15:06+08:00",
  "top": [
   {
-   "key": "against-challenge-facebook-owner-regulator",
+   "key": "against-challenge-facebook-media-regulator",
    "headline": "Facebook-owner Meta's legal challenge against UK media regulator fails",
    "score": 37,
    "bar": 12,
@@ -16,18 +16,18 @@
    "outlets": 5
   },
   {
-   "key": "apologises-australian-customers-cyberattack-retailer",
-   "headline": "Australian retailer Kmart apologises after customers hit in cyberattack",
-   "score": 30.1,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
    "key": "congress-grilling-lutnick-next-nvidia",
    "headline": "What’s next for Nvidia after Lutnick’s grilling in Congress",
    "score": 30,
    "bar": 12,
    "outlets": 4
+  },
+  {
+   "key": "apologises-australian-customers-cyberattack-retailer",
+   "headline": "Australian retailer Kmart apologises after customers hit in cyberattack",
+   "score": 30,
+   "bar": 12,
+   "outlets": 5
   },
   {
    "key": "before-consulted-national-officials-security",
