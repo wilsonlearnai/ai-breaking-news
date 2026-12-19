@@ -1,40 +1,40 @@
 {
- "generated_myt": "2026-12-19T12:46+08:00",
+ "generated_myt": "2026-12-19T12:51+08:00",
  "top": [
-  {
-   "key": "against-challenge-facebook-fails-regulator",
-   "headline": "Facebook-owner Meta's legal challenge against UK media regulator fails",
-   "score": 37,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
-   "key": "apologises-australian-customers-cyberattack-retailer",
-   "headline": "Australian retailer Kmart apologises after customers hit in cyberattack",
-   "score": 32.3,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
-   "key": "deputy-exports-foreign-interest-south",
-   "headline": "South Korea eyes AI exports as foreign interest grows, deputy PM says",
-   "score": 31,
-   "bar": 12,
-   "outlets": 5
-  },
   {
    "key": "congress-grilling-lutnick-next-nvidia",
    "headline": "What’s next for Nvidia after Lutnick’s grilling in Congress",
-   "score": 30,
+   "score": 26,
    "bar": 12,
-   "outlets": 4
+   "outlets": 3
   },
   {
-   "key": "exclusive-shortage-sources-targets-threatens",
-   "headline": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
-   "score": 29,
+   "key": "chatgpt-conversations-elevated-errors",
+   "headline": "Elevated errors with ChatGPT conversations",
+   "score": 22,
    "bar": 12,
-   "outlets": 4
+   "outlets": 2
+  },
+  {
+   "key": "howard-lutnick-nvidia-senators-skewer",
+   "headline": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
+   "score": 19,
+   "bar": 12,
+   "outlets": 2
+  },
+  {
+   "key": "anthropic-biology.-needs-scientists-wants",
+   "headline": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+   "score": 16,
+   "bar": 12,
+   "outlets": 3
+  },
+  {
+   "key": "a.i.-boom.-collapses-coreweave-propping",
+   "headline": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
+   "score": 16,
+   "bar": 12,
+   "outlets": 1
   }
  ]
 }
