@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-19T22:16:26+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50497658926",
+ "generated_myt": "2026-12-19T22:45:20+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50499660684",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-19T22:16:26+08:00",
-   "secs": 33.9,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-19T22:45:20+08:00",
+   "secs": 559.9,
+   "action": "24/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-19T05:21:41+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261219-0521-openai-says-its-researchers-often-can-t"
-  },
   {
    "at": "2026-12-19T05:21:59+08:00",
    "agent": "designer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "secs": 33.9,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-19T22:45:20+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "24/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "secs": 559.9,
    "story_id": null
   }
  ]
