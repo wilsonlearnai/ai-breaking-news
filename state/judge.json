@@ -1727,5 +1727,12 @@
   "audience_fit": 2,
   "reason": "Feature on Singapore disease forecasting; no concrete new event, health focus, little tech angle.",
   "outlets": 2
+ },
+ "bootleg-console-running-thanks-version": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Explainer-style feature on fan-made PC port; no concrete major event, analysts expect little impact.",
+  "outlets": 1
  }
 }
