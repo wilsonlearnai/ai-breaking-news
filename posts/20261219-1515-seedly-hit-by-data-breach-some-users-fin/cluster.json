@@ -1,0 +1,43 @@
+{
+ "key": "account-exposed-financial-information-personal",
+ "score": 17.7,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 1.3,
+ "headline": "Seedly hit by data breach; some users’ financial account details, personal information exposed",
+ "first_seen": "2026-12-19T06:00:00+00:00",
+ "sources": [
+  {
+   "outlet": "Straits Times Tech",
+   "title": "Seedly hit by data breach; some users’ financial account details, personal information exposed",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcS1WM2V1NWNOZ0ZFeTlITzVhMUpSbUk3T3NVb1JsdWQwQ3o0LUlTZ1UzRzJxVUMtZHZOS2t2SzFiaTNKWnJXYnhDazhaUTU0TlFkS2hZN0VRR18yd3l4eWxMcHpZck0tV1pIWEJXR1kxRmF2WjdWMkU0UEt5NG8wemtlMXFvRXBBbUxSRmJQQndQYkhONGRYM3NhdE5EUHI5YjNTTWc2dUJNSW9WbmpJUzYxVjBqdndfZ0VKNVI2TnF1TlRCUzEtVVJR?oc=5",
+   "date": "2026-12-19T06:00:00+00:00",
+   "summary": "Seedly hit by data breach; some users’ financial account details, personal information exposed The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.73
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "Seedly hit by data breach, affecting some users’ bank account details and transaction records",
+   "url": "https://www.channelnewsasia.com/singapore/seedly-data-breach-cyberattack-banking-finance-6726886",
+   "date": "2026-12-19T07:01:23+00:00",
+   "summary": "The personal finance platform has notified the Personal Data Protection Commission and is working with relevant banks and insurers to protect affected users.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--lm-5SPro--/c_crop,h_1111,w_1975,x_13,y_1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/16/istock-2235335137.jpg?itok=EMBz8gTM",
+   "readable": true,
+   "rel": 0.73
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "New data breach at Seedly exposing financial account details and personal info; regulator notified.",
+  "outlets": 2
+ }
+}

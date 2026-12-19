@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-19T14:21:28+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50453720285",
+ "generated_myt": "2026-12-19T15:17:11+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50458749598",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-19T14:21:28+08:00",
-   "secs": 19.0,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-19T15:16:38+08:00",
+   "secs": 43.5,
+   "action": "Picked: Seedly hit by data breach; some users’ financial account details, personal information exp (2 outlet(s), AI: security 3/5)",
+   "story_id": "20261219-1515-seedly-hit-by-data-breach-some-users-fin"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-19T11:16:43+08:00",
-   "secs": 13.5,
-   "action": "Wrote 1 poster + caption (numbers · Kmart 确认客户姓名和电邮被入侵是最具体、可独立成立的事实。 · 一张海报只讲 Kmart 因 Yotpo 数据遭入侵向客户道歉这一件事。)",
-   "story_id": "20261219-1115-australian-retailer-kmart-apologises-aft"
+   "last_myt": "2026-12-19T15:16:59+08:00",
+   "secs": 15.8,
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is that Seedly confirmed a data breach exposing some users' bank account · One poster states Seed",
+   "story_id": "20261219-1515-seedly-hit-by-data-breach-some-users-fin"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-19T11:16:43+08:00",
+   "last_myt": "2026-12-19T15:16:59+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261219-1115-australian-retailer-kmart-apologises-aft"
+   "story_id": "20261219-1515-seedly-hit-by-data-breach-some-users-fin"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-19T11:17:11+08:00",
-   "secs": 11.8,
-   "action": "Rendered 1 slides",
-   "story_id": "20261219-1115-australian-retailer-kmart-apologises-aft"
+   "status": "held",
+   "last_myt": "2026-12-19T15:17:11+08:00",
+   "secs": 1.3,
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "story_id": "20261219-1515-seedly-hit-by-data-breach-some-users-fin"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-19T02:21:44+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
-   "secs": 15.5,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-19T03:11:17+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing (1 outlet(s), AI: policy 4/5)",
-   "secs": 22.2,
-   "story_id": "20261219-0310-commerce-blacklists-megaspeed-indonesia"
-  },
-  {
-   "at": "2026-12-19T03:11:37+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single striking number is 47 companies added to the US trade blacklist, with entities operating · One poster states the ",
-   "secs": 15.1,
-   "story_id": "20261219-0310-commerce-blacklists-megaspeed-indonesia"
-  },
-  {
-   "at": "2026-12-19T03:11:37+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261219-0310-commerce-blacklists-megaspeed-indonesia"
-  },
   {
    "at": "2026-12-19T03:11:52+08:00",
    "agent": "designer",
@@ -525,6 +493,38 @@
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "secs": 19.0,
    "story_id": null
+  },
+  {
+   "at": "2026-12-19T15:16:38+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Seedly hit by data breach; some users’ financial account details, personal information exp (2 outlet(s), AI: security 3/5)",
+   "secs": 43.5,
+   "story_id": "20261219-1515-seedly-hit-by-data-breach-some-users-fin"
+  },
+  {
+   "at": "2026-12-19T15:16:59+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is that Seedly confirmed a data breach exposing some users' bank account · One poster states Seed",
+   "secs": 15.8,
+   "story_id": "20261219-1515-seedly-hit-by-data-breach-some-users-fin"
+  },
+  {
+   "at": "2026-12-19T15:16:59+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261219-1515-seedly-hit-by-data-breach-some-users-fin"
+  },
+  {
+   "at": "2026-12-19T15:17:11+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 1.3,
+   "story_id": "20261219-1515-seedly-hit-by-data-breach-some-users-fin"
   }
  ]
 }

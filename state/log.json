@@ -831,5 +831,12 @@
   "status": "ready",
   "headline": "Australian retailer Kmart apologises after customers hit in cyberattack",
   "why": ""
+ },
+ {
+  "id": "20261219-1515-seedly-hit-by-data-breach-some-users-fin",
+  "at": "2026-12-19T15:15+08:00",
+  "status": "held",
+  "headline": "Seedly hit by data breach; some users’ financial account details, personal information exposed",
+  "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
  }
 ]

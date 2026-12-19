@@ -1,0 +1,93 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is that Seedly confirmed a data breach exposing some users' bank account details.",
+ "slide_plan_reason": "One poster states Seedly's confirmed breach and the bank account details involved.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Seedly 数据泄露\n部分用户银行\n账户资料外泄",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / The Straits Times",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Seedly app",
+   "bg_query": "Personal Data Protection Commission Singapore",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "新加坡，12月18日 —— 个人理财平台 Seedly 确认发生数据泄露，部分用户的银行账户资料和交易记录也受影响。",
+  "Seedly 负责人 William Seow 在网站声明中说，公司于 12月15日发现用户数据遭未经授权访问，并在同一天采取措施遏制事件。被访问的个人资料包括用户的姓名、电邮地址和电话号码。",
+  "部分曾使用已停用的开销追踪功能的用户，额外的财务资料也被访问。该功能可让用户连接银行和保险公司账户，已于 2025年12月31日停用。",
+  "调查目前没有发现 Seedly 密码被访问或泄露的证据。",
+  "「我们会直接通知受影响的用户与他们相关的数据。」William Seow 在声明中说。",
+  "Seedly 已通知 Personal Data Protection Commission (PDPC)，并与相关银行和保险公司合作保护受影响用户。CNA 已就受影响用户人数和事件如何发生向 Seedly 查询。",
+  "来源：CNA / The Straits Times"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#数据泄露"
+ ],
+ "facts": [
+  {
+   "claim": "Seedly suffered a data breach, bank account details and transaction records compromised in some cases",
+   "verbatim": "Personal finance platform Seedly has suffered a data breach involving users’ personal information, with bank account details and transaction records also compromised in some cases.",
+   "url": "https://www.channelnewsasia.com/singapore/seedly-data-breach-cyberattack-banking-finance-6726886"
+  },
+  {
+   "claim": "Statement by Seedly head William Seow; discovered Dec 15, contained same day",
+   "verbatim": "said unauthorised access to user data was discovered on Dec 15, and that steps were taken that same day to contain the incident",
+   "url": "https://www.channelnewsasia.com/singapore/seedly-data-breach-cyberattack-banking-finance-6726886"
+  },
+  {
+   "claim": "Personal information accessed",
+   "verbatim": "The personal information accessed included users’ names, email addresses and phone numbers.",
+   "url": "https://www.channelnewsasia.com/singapore/seedly-data-breach-cyberattack-banking-finance-6726886"
+  },
+  {
+   "claim": "Additional financial information for former expense-tracking feature users",
+   "verbatim": "Additional financial information was accessed for some users of Seedly's former expense-tracking feature that allowed them to link their accounts with banks and insurers.",
+   "url": "https://www.channelnewsasia.com/singapore/seedly-data-breach-cyberattack-banking-finance-6726886"
+  },
+  {
+   "claim": "Feature discontinued Dec 31, 2025",
+   "verbatim": "The feature was discontinued on Dec 31, 2025.",
+   "url": "https://www.channelnewsasia.com/singapore/seedly-data-breach-cyberattack-banking-finance-6726886"
+  },
+  {
+   "claim": "No evidence passwords compromised",
+   "verbatim": "Its investigations have found no evidence that Seedly passwords were accessed or compromised, Mr Seow added.",
+   "url": "https://www.channelnewsasia.com/singapore/seedly-data-breach-cyberattack-banking-finance-6726886"
+  },
+  {
+   "claim": "Quote on notifying users",
+   "verbatim": "We are notifying affected users directly about the data relating to them,",
+   "url": "https://www.channelnewsasia.com/singapore/seedly-data-breach-cyberattack-banking-finance-6726886"
+  },
+  {
+   "claim": "PDPC notified and working with banks and insurers",
+   "verbatim": "The company has notified the Personal Data Protection Commission (PDPC) and is working with the relevant banks and insurers to protect affected users.",
+   "url": "https://www.channelnewsasia.com/singapore/seedly-data-breach-cyberattack-banking-finance-6726886"
+  },
+  {
+   "claim": "CNA queries on number of users affected",
+   "verbatim": "CNA has sent queries to Seedly about how many users were affected and how the unauthorised access occurred.",
+   "url": "https://www.channelnewsasia.com/singapore/seedly-data-breach-cyberattack-banking-finance-6726886"
+  }
+ ]
+}

@@ -1,26 +1,12 @@
 {
- "generated_myt": "2026-12-19T15:10+08:00",
+ "generated_myt": "2026-12-19T15:15+08:00",
  "top": [
   {
-   "key": "against-challenge-facebook-owner-regulator",
+   "key": "against-challenge-facebook-media-regulator",
    "headline": "Facebook-owner Meta's legal challenge against UK media regulator fails",
    "score": 37,
    "bar": 12,
    "outlets": 5
-  },
-  {
-   "key": "deputy-exports-foreign-interest-south",
-   "headline": "South Korea eyes AI exports as foreign interest grows, deputy PM says",
-   "score": 31,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
-   "key": "congress-grilling-lutnick-next-nvidia",
-   "headline": "What’s next for Nvidia after Lutnick’s grilling in Congress",
-   "score": 30,
-   "bar": 12,
-   "outlets": 4
   },
   {
    "key": "apologises-australian-customers-cyberattack-retailer",
@@ -35,6 +21,20 @@
    "score": 29,
    "bar": 12,
    "outlets": 4
+  },
+  {
+   "key": "confirms-cuts-qualcomm-slump-smartphone",
+   "headline": "Qualcomm confirms job cuts amid smartphone chip slump",
+   "score": 27,
+   "bar": 12,
+   "outlets": 3
+  },
+  {
+   "key": "congress-grilling-lutnick-next-nvidia",
+   "headline": "What’s next for Nvidia after Lutnick’s grilling in Congress",
+   "score": 26,
+   "bar": 12,
+   "outlets": 3
   }
  ]
 }
