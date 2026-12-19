@@ -1,14 +1,14 @@
 {
- "generated_myt": "2026-12-19T18:11+08:00",
+ "generated_myt": "2026-12-19T19:06+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-19T18:10+08:00",
+ "last_run_myt": "2026-12-19T19:05+08:00",
  "runs_24h": 293,
  "failed_runs_24h": 2,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 12,
+  "held": 13,
   "ready": 2
  },
  "stories": [
@@ -95,6 +95,12 @@
    "status": "held",
    "headline": "Seedly hit by data breach; some users’ financial account details, personal information exposed",
    "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-19T18:45+08:00",
+   "status": "held",
+   "headline": "Aldi Says Australian Systems Impacted by ‘Security Incident’",
+   "why": "no real photo found for the poster"
   }
  ],
  "failing_feeds": {},
