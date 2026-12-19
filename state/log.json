@@ -824,5 +824,12 @@
   "status": "held",
   "headline": "Anthropic expands Claude safeguards, to block pretraining research",
   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+ },
+ {
+  "id": "20261219-1115-australian-retailer-kmart-apologises-aft",
+  "at": "2026-12-19T11:15+08:00",
+  "status": "ready",
+  "headline": "Australian retailer Kmart apologises after customers hit in cyberattack",
+  "why": ""
  }
 ]

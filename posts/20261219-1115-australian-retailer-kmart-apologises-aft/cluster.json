@@ -1,0 +1,53 @@
+{
+ "key": "apologises-australian-customers-cyberattack-retailer",
+ "score": 17.9,
+ "outlets": 3,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.1,
+ "headline": "Australian retailer Kmart apologises after customers hit in cyberattack",
+ "first_seen": "2026-12-19T03:06:58+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Australian retailer Kmart apologises after customers hit in cyberattack",
+   "url": "https://www.channelnewsasia.com/business/australian-retailer-kmart-apologises-after-customers-hit-in-cyberattack-6726686",
+   "date": "2026-12-19T03:06:58+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--Y5vyjZ-h--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-19T030658Z_1_LYNXNPEMBI02M_RTROPTP_3_CYBERSECURITY-PHP.JPG?itok=SjnKVLkg",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star",
+   "title": "Australian retailer Kmart apologises after customers hit in cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMFlUcXpnLUlpWGtNM1prUC1sMDdaUWVCTXVHWkJ0VWhfTVNoUmgtelNOR29FOEZlY1JqSUxiMjJSU0xHYXJ2enZndnRCSHFrRnZ3SG1USFpFaDlRNlBScnk5YWs4emU4OXJWc21Jbk41a3VtN0ZKSTAtT016b0RTd0pwaDM2c2Z0c0dsOVUyTGZEdVVRVUJJVkwtM2VvTEE3cHMyUkwwR1pNUWFkV095bDlPai1QWjN3YTlHQkxuLU5SQQ?oc=5",
+   "date": "2026-12-19T03:12:00+00:00",
+   "summary": "Australian retailer Kmart apologises after customers hit in cyberattack The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "Australian retailer Kmart apologises after customers hit in cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMFlUcXpnLUlpWGtNM1prUC1sMDdaUWVCTXVHWkJ0VWhfTVNoUmgtelNOR29FOEZlY1JqSUxiMjJSU0xHYXJ2enZndnRCSHFrRnZ3SG1USFpFaDlRNlBScnk5YWs4emU4OXJWc21Jbk41a3VtN0ZKSTAtT016b0RTd0pwaDM2c2Z0c0dsOVUyTGZEdVVRVUJJVkwtM2VvTEE3cHMyUkwwR1pNUWFkV095bDlPai1QWjN3YTlHQkxuLU5SQQ?oc=5",
+   "date": "2026-12-19T03:12:00+00:00",
+   "summary": "Australian retailer Kmart apologises after customers hit in cyberattack The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Kmart Australia customers hit by new cyberattack; company apologises, data breach implications.",
+  "outlets": 3
+ }
+}

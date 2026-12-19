@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The poster is mostly fine. The headline is fully readable, there is no blank area, and there is no raw English. The mall photo fits the Kmart story. The only issue is that the Kmart sign in the photo is partly hidden, so the logo reads 'Kmar'. I rated that minor because the sign is incidental to the scene, not the picture's subject.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "minor",
+   "detail": "The Kmart sign in the photo is partly hidden, so the logo reads 'Kmar' with the last letter cut off. The photo is also dark and dated.",
+   "fix": "If a cleaner Kmart storefront photo is available where the logo is fully visible, use that instead."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

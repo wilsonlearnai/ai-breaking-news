@@ -1699,5 +1699,12 @@
   "audience_fit": 3,
   "reason": "Anthropic newly expands Claude safeguards, blocking pretraining research use; reported by Reuters just now.",
   "outlets": 2
+ },
+ "apologises-australian-customers-cyberattack-retailer": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Kmart Australia customers hit by new cyberattack; company apologises, data breach implications.",
+  "outlets": 3
  }
 }

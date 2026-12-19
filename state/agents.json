@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-19T10:25:59+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50431478987",
+ "generated_myt": "2026-12-19T11:17:18+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50436473223",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-19T10:25:59+08:00",
-   "secs": 15.4,
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-19T11:16:24+08:00",
+   "secs": 30.0,
+   "action": "Picked: Australian retailer Kmart apologises after customers hit in cyberattack (3 outlet(s), AI: security 3/5)",
+   "story_id": "20261219-1115-australian-retailer-kmart-apologises-aft"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-19T10:21:29+08:00",
-   "secs": 6.2,
-   "action": "Wrote 1 poster + caption (numbers · The single concrete action is Anthropic blocking pretraining research in its next Opus model. · One fact: Anthropic will blo",
-   "story_id": "20261219-1020-anthropic-expands-claude-safeguards-to-b"
+   "last_myt": "2026-12-19T11:16:43+08:00",
+   "secs": 13.5,
+   "action": "Wrote 1 poster + caption (numbers · Kmart 确认客户姓名和电邮被入侵是最具体、可独立成立的事实。 · 一张海报只讲 Kmart 因 Yotpo 数据遭入侵向客户道歉这一件事。)",
+   "story_id": "20261219-1115-australian-retailer-kmart-apologises-aft"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-19T10:21:29+08:00",
+   "last_myt": "2026-12-19T11:16:43+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261219-1020-anthropic-expands-claude-safeguards-to-b"
+   "story_id": "20261219-1115-australian-retailer-kmart-apologises-aft"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-19T10:21:41+08:00",
-   "secs": 2.0,
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261219-1020-anthropic-expands-claude-safeguards-to-b"
+   "status": "ok",
+   "last_myt": "2026-12-19T11:17:11+08:00",
+   "secs": 11.8,
+   "action": "Rendered 1 slides",
+   "story_id": "20261219-1115-australian-retailer-kmart-apologises-aft"
   },
   "reviewer": {
-   "status": "held",
-   "last_myt": "2026-12-19T05:02:03+08:00",
-   "secs": 4.0,
-   "action": "Held: slide 1 bad_photo: The picture is a generic park lawn with a pole and a few people in the distance. Nothing in it shows Microsoft, encryptio",
-   "story_id": "20261219-0451-microsoft-accelerates-post-quantum-crypt"
+   "status": "ok",
+   "last_myt": "2026-12-19T11:17:18+08:00",
+   "secs": 6.5,
+   "action": "Looks good (1 small notes)",
+   "story_id": "20261219-1115-australian-retailer-kmart-apologises-aft"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-19T00:56:15+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Meta loses legal challenge against Ofcom's Online Safety Act fines (1 outlet(s), AI: legal 4/5)",
-   "secs": 586.1,
-   "story_id": "20261219-0046-meta-loses-legal-challenge-against-ofcom"
-  },
-  {
-   "at": "2026-12-19T00:56:33+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single fact is the High Court dismissing Meta's challenge to Ofcom's fines of up to 10% of globa · One ruling with one s",
-   "secs": 13.4,
-   "story_id": "20261219-0046-meta-loses-legal-challenge-against-ofcom"
-  },
-  {
-   "at": "2026-12-19T00:56:33+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261219-0046-meta-loses-legal-challenge-against-ofcom"
-  },
-  {
-   "at": "2026-12-19T00:56:54+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 2.0,
-   "story_id": "20261219-0046-meta-loses-legal-challenge-against-ofcom"
-  },
-  {
-   "at": "2026-12-19T00:57:00+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261219-0046-meta-loses-legal-challenge-against-ofcom"
-  },
   {
    "at": "2026-12-19T01:06:39+08:00",
    "agent": "scout",
@@ -525,6 +485,46 @@
    "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
    "secs": 15.4,
    "story_id": null
+  },
+  {
+   "at": "2026-12-19T11:16:24+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Australian retailer Kmart apologises after customers hit in cyberattack (3 outlet(s), AI: security 3/5)",
+   "secs": 30.0,
+   "story_id": "20261219-1115-australian-retailer-kmart-apologises-aft"
+  },
+  {
+   "at": "2026-12-19T11:16:43+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · Kmart 确认客户姓名和电邮被入侵是最具体、可独立成立的事实。 · 一张海报只讲 Kmart 因 Yotpo 数据遭入侵向客户道歉这一件事。)",
+   "secs": 13.5,
+   "story_id": "20261219-1115-australian-retailer-kmart-apologises-aft"
+  },
+  {
+   "at": "2026-12-19T11:16:43+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261219-1115-australian-retailer-kmart-apologises-aft"
+  },
+  {
+   "at": "2026-12-19T11:17:11+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 11.8,
+   "story_id": "20261219-1115-australian-retailer-kmart-apologises-aft"
+  },
+  {
+   "at": "2026-12-19T11:17:18+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good (1 small notes)",
+   "secs": 6.5,
+   "story_id": "20261219-1115-australian-retailer-kmart-apologises-aft"
   }
  ]
 }
