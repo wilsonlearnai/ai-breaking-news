@@ -1706,5 +1706,12 @@
   "audience_fit": 3,
   "reason": "Kmart Australia customers hit by new cyberattack; company apologises, data breach implications.",
   "outlets": 3
+ },
+ "control-duties-officials-privately-traffic": {
+  "breaking": false,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "Report of private FAA push for AI in air traffic control; not a concrete decision.",
+  "outlets": 2
  }
 }

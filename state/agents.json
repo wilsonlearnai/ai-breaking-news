@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-19T11:21:02+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50436972192",
+ "generated_myt": "2026-12-19T12:02:00+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50440772049",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-19T11:21:02+08:00",
-   "secs": 15.9,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "status": "ok",
+   "last_myt": "2026-12-19T12:02:00+08:00",
+   "secs": 51.9,
+   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-19T01:11:34+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · Microsoft's concrete action of speeding up post-quantum encryption after an NSA warning is the singl · One poster states Mic",
-   "secs": 10.6,
-   "story_id": "20261219-0110-microsoft-speeds-up-post-quantum-encrypt"
-  },
   {
    "at": "2026-12-19T01:11:34+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "skipped",
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 15.9,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-19T12:02:00+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
+   "secs": 51.9,
    "story_id": null
   }
  ]
