@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-19T18:41+08:00",
+ "generated_myt": "2026-12-19T18:45+08:00",
  "top": [
   {
-   "key": "against-challenge-facebook-fails-regulator",
+   "key": "against-challenge-facebook-media-regulator",
    "headline": "Facebook-owner Meta's legal challenge against UK media regulator fails",
-   "score": 37,
+   "score": 33,
    "bar": 12,
-   "outlets": 5
+   "outlets": 4
   },
   {
    "key": "apologises-australian-customers-cyberattack-retailer",
@@ -23,14 +23,14 @@
    "outlets": 4
   },
   {
-   "key": "encryption-microsoft-overhaul-quantum-threats",
+   "key": "encryption-microsoft-overhaul-quantum-warning",
    "headline": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
    "score": 26,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "choices-decided-often-openai-researchers",
+   "key": "choices-decided-openai-researchers-tools",
    "headline": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
    "score": 26,
    "bar": 12,

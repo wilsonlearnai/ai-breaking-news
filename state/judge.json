@@ -1734,5 +1734,12 @@
   "audience_fit": 3,
   "reason": "Explainer-style feature on fan-made PC port; no concrete major event, analysts expect little impact.",
   "outlets": 1
+ },
+ "australian-impacted-incident-security-systems": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Aldi Australia hit by security incident affecting apps and systems amid cyberattack wave.",
+  "outlets": 2
  }
 }

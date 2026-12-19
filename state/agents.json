@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-19T18:02:10+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50473722721",
+ "generated_myt": "2026-12-19T18:47:19+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50477850776",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-19T18:02:10+08:00",
-   "secs": 59.4,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-19T18:46:19+08:00",
+   "secs": 23.8,
+   "action": "Picked: Aldi Says Australian Systems Impacted by ‘Security Incident’ (2 outlet(s), AI: security 3/5)",
+   "story_id": "20261219-1845-aldi-says-australian-systems-impacted-by"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-19T15:16:59+08:00",
-   "secs": 15.8,
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is that Seedly confirmed a data breach exposing some users' bank account · One poster states Seed",
-   "story_id": "20261219-1515-seedly-hit-by-data-breach-some-users-fin"
+   "last_myt": "2026-12-19T18:47:18+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261219-1845-aldi-says-australian-systems-impacted-by"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-19T15:16:59+08:00",
+   "last_myt": "2026-12-19T18:47:18+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261219-1515-seedly-hit-by-data-breach-some-users-fin"
+   "story_id": "20261219-1845-aldi-says-australian-systems-impacted-by"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-19T15:17:11+08:00",
-   "secs": 1.3,
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261219-1515-seedly-hit-by-data-breach-some-users-fin"
+   "last_myt": "2026-12-19T18:47:19+08:00",
+   "secs": 1.6,
+   "action": "no real photo found for the poster",
+   "story_id": "20261219-1845-aldi-says-australian-systems-impacted-by"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-19T11:17:18+08:00",
-   "secs": 6.5,
-   "action": "Looks good (1 small notes)",
-   "story_id": "20261219-1115-australian-retailer-kmart-apologises-aft"
+   "status": "error",
+   "last_myt": "2026-12-19T18:47:19+08:00",
+   "secs": 0.1,
+   "action": "Review failed: no slides to review",
+   "story_id": "20261219-1845-aldi-says-australian-systems-impacted-by"
   },
   "publisher": {
    "status": "held",
@@ -46,78 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-19T04:01:40+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 7 candidate(s), AI judge: none breaking",
-   "secs": 25.6,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-19T04:11:33+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 8 candidate(s), AI judge: none breaking",
-   "secs": 36.4,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-19T04:47:24+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 7 candidate(s), AI judge: none breaking",
-   "secs": 15.3,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-19T05:00:49+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning (2 outlet(s), AI: policy 3/5)",
-   "secs": 578.7,
-   "story_id": "20261219-0451-microsoft-accelerates-post-quantum-crypt"
-  },
-  {
-   "at": "2026-12-19T05:01:11+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · One concrete fact: Microsoft moved its post-quantum deadline from 2029 to the end of 2027. · The deadline shift to end of 20",
-   "secs": 16.3,
-   "story_id": "20261219-0451-microsoft-accelerates-post-quantum-crypt"
-  },
-  {
-   "at": "2026-12-19T05:01:11+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'As we advance the AI frontier, we must advance saf' (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261219-0451-microsoft-accelerates-post-quantum-crypt"
-  },
-  {
-   "at": "2026-12-19T05:01:41+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 22.0,
-   "story_id": "20261219-0451-microsoft-accelerates-post-quantum-crypt"
-  },
-  {
-   "at": "2026-12-19T05:01:46+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'As we advance the AI frontier, we must advance",
-   "secs": 4.4,
-   "story_id": "20261219-0451-microsoft-accelerates-post-quantum-crypt"
-  },
-  {
-   "at": "2026-12-19T05:01:56+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261219-0451-microsoft-accelerates-post-quantum-crypt"
-  },
   {
    "at": "2026-12-19T05:01:56+08:00",
    "agent": "checker",
@@ -525,6 +453,78 @@
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "secs": 59.4,
    "story_id": null
+  },
+  {
+   "at": "2026-12-19T18:46:19+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Aldi Says Australian Systems Impacted by ‘Security Incident’ (2 outlet(s), AI: security 3/5)",
+   "secs": 23.8,
+   "story_id": "20261219-1845-aldi-says-australian-systems-impacted-by"
+  },
+  {
+   "at": "2026-12-19T18:46:38+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · Aldi 确认澳洲业务遭网络安全事件，是单一、可独立成立的事实。 · 一张海报只讲 Aldi 澳洲内部系统受网络安全事件影响这一事实。)",
+   "secs": 13.8,
+   "story_id": "20261219-1845-aldi-says-australian-systems-impacted-by"
+  },
+  {
+   "at": "2026-12-19T18:46:38+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'We are working with our teams internally to restor' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261219-1845-aldi-says-australian-systems-impacted-by"
+  },
+  {
+   "at": "2026-12-19T18:47:06+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 10.9,
+   "story_id": "20261219-1845-aldi-says-australian-systems-impacted-by"
+  },
+  {
+   "at": "2026-12-19T18:47:10+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'We are working with our teams internally to re",
+   "secs": 4.3,
+   "story_id": "20261219-1845-aldi-says-australian-systems-impacted-by"
+  },
+  {
+   "at": "2026-12-19T18:47:18+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261219-1845-aldi-says-australian-systems-impacted-by"
+  },
+  {
+   "at": "2026-12-19T18:47:18+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261219-1845-aldi-says-australian-systems-impacted-by"
+  },
+  {
+   "at": "2026-12-19T18:47:19+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 1.6,
+   "story_id": "20261219-1845-aldi-says-australian-systems-impacted-by"
+  },
+  {
+   "at": "2026-12-19T18:47:19+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.1,
+   "story_id": "20261219-1845-aldi-says-australian-systems-impacted-by"
   }
  ]
 }

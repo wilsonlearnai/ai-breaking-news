@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and the hook is acceptable. The picture is a problem: a rough, jagged cut-out of a store sits on top of a large, cropped Aldi logo sign. It looks like a ghosted double image.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: caption has an untranslated English phrase: 'We are working with our teams internally to restor' (translate it into Chinese)",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 0,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "A small, roughly cut-out store photo with jagged edges is pasted over a large, tilted Aldi logo sign, which is itself cropped at the edges. The two images clash and read as a ghosted double image. The result looks unfinished.",
+   "fix": "Use one clean, full-frame photo, for example an Aldi Australia store exterior or a warehouse. Remove the rough cut-out and the cropped logo sign."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "19 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Aldi 澳洲业务\n遭网络安全事件\n内部系统受扰",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261219-1845-aldi-says-australian-systems-impacted-by/web_690124f2.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/d/de/Aldi_Arndell_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261219-1845-aldi-says-australian-systems-impacted-by/photo1.jpg",
+   "bg_credit": "背景：CNA Tech",
+   "_bg_src": "https://dam.mediacorp.sg/image/upload/s--YjTdAfHt--/c_crop,h_1125,w_1999,x_1,y_90/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/19/afp-20250502-2213107793-v2-highres-discountgrocerychainalditoopen225storesinusi.jpg?itok=sK6EdMCG",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261219-1845-aldi-says-australian-systems-impacted-by/cut_main.png"
+  }
+ ]
+}

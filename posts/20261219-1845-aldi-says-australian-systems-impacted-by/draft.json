@@ -1,0 +1,76 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Aldi 确认澳洲业务遭网络安全事件，是单一、可独立成立的事实。",
+ "slide_plan_reason": "一张海报只讲 Aldi 澳洲内部系统受网络安全事件影响这一事实。",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Aldi 澳洲业务\n遭网络安全事件\n内部系统受扰",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Aldi supermarket store exterior Australia",
+   "bg_query": "Aldi Australia warehouse",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "悉尼，12月19日 —— 连锁折扣超市 Aldi 表示，其澳洲业务遭遇网络安全事件，详情未公布。",
+  "Aldi 说，这起事件影响了部分内部系统。公司称供应链没有受到干扰，并确认没有客户数据受影响。",
+  "「我们正与内部团队合作，尽快恢复系统访问。」Aldi 据当地媒体报道说。",
+  "此前，澳洲企业近几周接连遭黑客攻击。根据澳洲网络安全公司 IronSights 整理的名单，自 11月30日以来已有超过 50 家澳洲机构受影响。",
+  "来源：CNA / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Aldi suffered an unspecified cybersecurity incident in Australia on Dec 19",
+   "verbatim": "said it suffered an unspecified cybersecurity incident in Australia on Saturday (Dec 19)",
+   "url": "https://www.channelnewsasia.com/world/aldi-cybersecurity-incident-australia-grocery-chain-6726991"
+  },
+  {
+   "claim": "The incident disrupted some internal systems",
+   "verbatim": "said a security incident had disrupted some internal systems",
+   "url": "https://www.channelnewsasia.com/world/aldi-cybersecurity-incident-australia-grocery-chain-6726991"
+  },
+  {
+   "claim": "Supply chains not disrupted, no customer data affected",
+   "verbatim": "Our supply chains are not disrupted. We can confirm no customer data is affected.",
+   "url": "https://www.channelnewsasia.com/world/aldi-cybersecurity-incident-australia-grocery-chain-6726991"
+  },
+  {
+   "claim": "Aldi quote on restoring access",
+   "verbatim": "We are working with our teams internally to restore access as soon as possible,",
+   "url": "https://www.channelnewsasia.com/world/aldi-cybersecurity-incident-australia-grocery-chain-6726991"
+  },
+  {
+   "claim": "More than 50 Australian organisations hit since Nov 30, per IronSights",
+   "verbatim": "More than 50 Australian organisations have been hit since Nov 30, according to a list compiled by Australian cybersecurity company IronSights.",
+   "url": "https://www.channelnewsasia.com/world/aldi-cybersecurity-incident-australia-grocery-chain-6726991"
+  },
+  {
+   "claim": "Hackers have launched waves of attacks against Australian firms in recent weeks",
+   "verbatim": "Hackers have launched waves of attacks against Australian firms in recent weeks",
+   "url": "https://www.channelnewsasia.com/world/aldi-cybersecurity-incident-australia-grocery-chain-6726991"
+  }
+ ]
+}
