@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-20T03:31+08:00",
+ "generated_myt": "2026-12-20T04:31+08:00",
  "workflow_state": "active",
- "runs_1h": 12,
- "last_run_myt": "2026-12-20T03:30+08:00",
- "runs_24h": 293,
- "failed_runs_24h": 3,
+ "runs_1h": 13,
+ "last_run_myt": "2026-12-20T04:30+08:00",
+ "runs_24h": 294,
+ "failed_runs_24h": 2,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 7,
+  "held": 6,
   "ready": 1
  },
  "stories": [
-  {
-   "at": "2026-12-19T03:45+08:00",
-   "status": "held",
-   "headline": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
   {
    "at": "2026-12-19T04:51+08:00",
    "status": "held",
