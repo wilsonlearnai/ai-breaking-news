@@ -1762,5 +1762,12 @@
   "audience_fit": 4,
   "reason": "Renfe cyberattack exposed customer emails, phone numbers and loyalty passwords; new data breach.",
   "outlets": 2
+ },
+ "francisco-hunger-safety-standards-strike": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Feature on activist's hunger strike ending; protest story, not major new AI event.",
+  "outlets": 1
  }
 }
