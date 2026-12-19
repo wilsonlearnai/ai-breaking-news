@@ -1,35 +1,17 @@
 {
- "generated_myt": "2026-12-20T00:11+08:00",
+ "generated_myt": "2026-12-20T01:06+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-20T00:10+08:00",
+ "last_run_myt": "2026-12-20T01:05+08:00",
  "runs_24h": 293,
  "failed_runs_24h": 3,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 11,
-  "ready": 2
+  "ready": 2,
+  "held": 8
  },
  "stories": [
-  {
-   "at": "2026-12-19T00:21+08:00",
-   "status": "held",
-   "headline": "Google launches Gemini Helium AI model that can cut coding costs",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
-  {
-   "at": "2026-12-19T00:25+08:00",
-   "status": "held",
-   "headline": "US Stocks Mixed After Micron Earnings",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
-  {
-   "at": "2026-12-19T00:46+08:00",
-   "status": "held",
-   "headline": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
   {
    "at": "2026-12-19T01:10+08:00",
    "status": "ready",
