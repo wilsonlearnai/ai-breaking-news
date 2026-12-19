@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-19T19:21+08:00",
+ "generated_myt": "2026-12-19T19:25+08:00",
  "top": [
   {
-   "key": "against-challenge-facebook-owner-regulator",
+   "key": "against-challenge-facebook-legal-regulator",
    "headline": "Facebook-owner Meta's legal challenge against UK media regulator fails",
    "score": 33,
    "bar": 12,
@@ -16,14 +16,14 @@
    "outlets": 5
   },
   {
-   "key": "consulted-national-nvidia-officials-security",
+   "key": "consulted-national-officials-return-security",
    "headline": "Nvidia board consulted US national security officials before Huang's return",
    "score": 29,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "encryption-microsoft-overhaul-threats-warning",
+   "key": "encryption-microsoft-overhaul-quantum-warning",
    "headline": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
    "score": 26,
    "bar": 12,
