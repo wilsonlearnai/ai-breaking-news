@@ -1,29 +1,17 @@
 {
- "generated_myt": "2026-12-19T17:16+08:00",
+ "generated_myt": "2026-12-19T18:11+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-19T17:15+08:00",
+ "last_run_myt": "2026-12-19T18:10+08:00",
  "runs_24h": 293,
  "failed_runs_24h": 2,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 13,
-  "ready": 3
+  "held": 12,
+  "ready": 2
  },
  "stories": [
-  {
-   "at": "2026-12-18T17:50+08:00",
-   "status": "held",
-   "headline": "Instarem to shut down consumer business, including Amaze travel card services",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
-  {
-   "at": "2026-12-18T18:05+08:00",
-   "status": "ready",
-   "headline": "Some cyberattacks on Malaysia launched from Ukraine, says Malaysia’s PM Anwar",
-   "why": ""
-  },
   {
    "at": "2026-12-19T00:01+08:00",
    "status": "held",
