@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-20T03:01+08:00",
+ "generated_myt": "2026-12-20T03:05+08:00",
  "top": [
   {
-   "key": "consulted-national-officials-return-security",
+   "key": "consulted-national-nvidia-officials-security",
    "headline": "Nvidia board consulted US national security officials before Huang’s return",
    "score": 29,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "choices-decided-often-openai-researchers",
+   "key": "choices-decided-openai-researchers-tools",
    "headline": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
    "score": 26,
    "bar": 12,
@@ -30,7 +30,7 @@
    "outlets": 2
   },
   {
-   "key": "capable-faster-helium-launches-tokens",
+   "key": "capable-faster-google-launches-second",
    "headline": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second",
    "score": 19,
    "bar": 12,
