@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-19T22:52:27+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50501134696",
+ "generated_myt": "2026-12-19T22:56:02+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50501609879",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-19T22:51:47+08:00",
-   "secs": 22.4,
-   "action": "Picked: Spain’s rail operator Renfe hit by cyberattack (2 outlet(s), AI: security 4/5)",
-   "story_id": "20261219-2251-spain-s-rail-operator-renfe-hit-by-cyber"
+   "last_myt": "2026-12-19T22:56:02+08:00",
+   "secs": 15.0,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-19T07:06:05+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
-   "secs": 15.9,
-   "story_id": null
-  },
   {
    "at": "2026-12-19T08:36:04+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261219-2251-spain-s-rail-operator-renfe-hit-by-cyber"
+  },
+  {
+   "at": "2026-12-19T22:56:02+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "secs": 15.0,
+   "story_id": null
   }
  ]
 }
