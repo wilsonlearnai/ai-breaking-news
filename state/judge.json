@@ -1748,5 +1748,12 @@
   "audience_fit": 2,
   "reason": "Feature-style personal experiment with AI chatbots for beauty advice; not a new event.",
   "outlets": 1
+ },
+ "agencies-disclose-fashion-generated-modelling": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Feature on agencies urging disclosure of AI models; no concrete major new event.",
+  "outlets": 1
  }
 }
