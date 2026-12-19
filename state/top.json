@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-19T08:35+08:00",
+ "generated_myt": "2026-12-19T08:41+08:00",
  "top": [
   {
    "key": "against-challenge-facebook-media-regulator",
@@ -16,25 +16,25 @@
    "outlets": 4
   },
   {
-   "key": "deputy-exports-foreign-grows-interest",
+   "key": "deputy-exports-foreign-interest-korea",
    "headline": "South Korea eyes AI exports as foreign interest grows, deputy PM says",
    "score": 31,
    "bar": 12,
    "outlets": 5
   },
   {
-   "key": "congress-grilling-lutnick-next-nvidia",
-   "headline": "What’s next for Nvidia after Lutnick’s grilling in Congress",
-   "score": 30,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "exclusive-shortage-sources-targets-threatens",
+   "key": "exclusive-million-shortage-sources-threatens",
    "headline": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
    "score": 29,
    "bar": 12,
    "outlets": 4
+  },
+  {
+   "key": "confirms-cuts-qualcomm-slump-smartphone",
+   "headline": "Qualcomm confirms job cuts amid smartphone chip slump",
+   "score": 27,
+   "bar": 12,
+   "outlets": 3
   }
  ]
 }
