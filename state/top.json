@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-19T20:50+08:00",
+ "generated_myt": "2026-12-19T20:54+08:00",
  "top": [
   {
-   "key": "before-consulted-national-officials-security",
+   "key": "consulted-national-nvidia-officials-security",
    "headline": "Nvidia board consulted US national security officials before Huang's return",
    "score": 29,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "encryption-microsoft-overhaul-quantum-threats",
+   "key": "encryption-microsoft-overhaul-quantum-warning",
    "headline": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
    "score": 26,
    "bar": 12,
@@ -23,18 +23,18 @@
    "outlets": 4
   },
   {
-   "key": "apologises-australian-customers-cyberattack-retailer",
-   "headline": "Australian retailer Kmart apologises after customers hit in cyberattack",
-   "score": 26,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
    "key": "congress-democrats-guardrails-putting-schumer",
    "headline": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
    "score": 24,
    "bar": 12,
    "outlets": 4
+  },
+  {
+   "key": "congress-grilling-lutnick-next-nvidia",
+   "headline": "What’s next for Nvidia after Lutnick’s grilling in Congress",
+   "score": 21,
+   "bar": 12,
+   "outlets": 2
   }
  ]
 }
