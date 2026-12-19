@@ -1,29 +1,17 @@
 {
- "generated_myt": "2026-12-20T04:31+08:00",
+ "generated_myt": "2026-12-20T05:26+08:00",
  "workflow_state": "active",
- "runs_1h": 13,
- "last_run_myt": "2026-12-20T04:30+08:00",
+ "runs_1h": 12,
+ "last_run_myt": "2026-12-20T05:25+08:00",
  "runs_24h": 294,
- "failed_runs_24h": 2,
+ "failed_runs_24h": 1,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 6,
+  "held": 4,
   "ready": 1
  },
  "stories": [
-  {
-   "at": "2026-12-19T04:51+08:00",
-   "status": "held",
-   "headline": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-   "why": "Reviewer: slide 1 bad_photo: The picture is a generic park lawn with a pole and a few people in the distance. Nothing in it shows Microsoft, encryption or tech. It does not fit the story, and no Microsoft sign or building is visible."
-  },
-  {
-   "at": "2026-12-19T05:21+08:00",
-   "status": "held",
-   "headline": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
   {
    "at": "2026-12-19T10:20+08:00",
    "status": "held",
