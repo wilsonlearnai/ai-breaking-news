@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-19T08:15+08:00",
+ "generated_myt": "2026-12-19T08:20+08:00",
  "top": [
   {
-   "key": "against-challenge-facebook-fails-regulator",
+   "key": "against-challenge-facebook-legal-regulator",
    "headline": "Facebook-owner Meta's legal challenge against UK media regulator fails",
    "score": 37,
    "bar": 12,
@@ -16,14 +16,7 @@
    "outlets": 4
   },
   {
-   "key": "1.9bn-impact-machine-record-tiktok",
-   "headline": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-   "score": 31,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "deputy-exports-foreign-interest-south",
+   "key": "deputy-exports-foreign-interest-korea",
    "headline": "South Korea eyes AI exports as foreign interest grows, deputy PM says",
    "score": 31,
    "bar": 12,
@@ -33,6 +26,13 @@
    "key": "congress-grilling-lutnick-next-nvidia",
    "headline": "What’s next for Nvidia after Lutnick’s grilling in Congress",
    "score": 30,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "exclusive-shortage-sources-targets-threatens",
+   "headline": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
+   "score": 29,
    "bar": 12,
    "outlets": 4
   }
