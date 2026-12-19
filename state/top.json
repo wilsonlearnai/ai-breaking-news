@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-19T20:05+08:00",
+ "generated_myt": "2026-12-19T20:11+08:00",
  "top": [
   {
    "key": "apologises-australian-customers-cyberattack-retailer",
@@ -16,7 +16,7 @@
    "outlets": 4
   },
   {
-   "key": "encryption-microsoft-overhaul-threats-warning",
+   "key": "encryption-microsoft-overhaul-quantum-warning",
    "headline": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
    "score": 26,
    "bar": 12,
@@ -30,11 +30,11 @@
    "outlets": 4
   },
   {
-   "key": "against-challenge-facebook-owner-regulator",
-   "headline": "Facebook-owner Meta's legal challenge against UK media regulator fails",
-   "score": 25,
+   "key": "congress-democrats-guardrails-putting-schumer",
+   "headline": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+   "score": 24,
    "bar": 12,
-   "outlets": 3
+   "outlets": 4
   }
  ]
 }
