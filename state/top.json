@@ -1,17 +1,10 @@
 {
- "generated_myt": "2026-12-20T17:50+08:00",
+ "generated_myt": "2026-12-20T17:55+08:00",
  "top": [
   {
    "key": "amplified-companies-cyberattacks-nearly-philippine",
    "headline": "Nearly half of cyberattacks on Philippine companies are AI-amplified, study finds",
-   "score": 17.0,
-   "bar": 12,
-   "outlets": 2
-  },
-  {
-   "key": "affect-alberta-cyberattack-people-province",
-   "headline": "Canada’s Alberta province says cyberattack may affect 350,000 people",
-   "score": 16.1,
+   "score": 16.9,
    "bar": 12,
    "outlets": 2
   },
@@ -23,9 +16,16 @@
    "outlets": 1
   },
   {
-   "key": "breach-customer-exposed-vendor-yotpo",
+   "key": "affect-alberta-canada-cyberattack-province",
+   "headline": "Canada’s Alberta province says cyberattack may affect 350,000 people",
+   "score": 16.0,
+   "bar": 12,
+   "outlets": 2
+  },
+  {
+   "key": "breach-customer-exposed-third-vendor",
    "headline": "IKEA customer info exposed after data breach at third-party vendor Yotpo",
-   "score": 15.4,
+   "score": 15.3,
    "bar": 12,
    "outlets": 2
   },
