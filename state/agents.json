@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-21T02:44:10+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50664539830",
+ "generated_myt": "2026-12-21T02:46:12+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50665066605",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-21T02:41:17+08:00",
-   "secs": 21.2,
-   "action": "Picked: Anthropic to block Claude from being used to pretrain new AI models (1 outlet(s), AI: policy 4/5)",
-   "story_id": "20261221-0240-anthropic-to-block-claude-from-being-use"
+   "last_myt": "2026-12-21T02:46:12+08:00",
+   "secs": 14.4,
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-20T17:31:42+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single fact is IKEA Singapore confirming customer data was downloaded in a breach at vendor Yotp · One standalone fact: ",
-   "secs": 9.6,
-   "story_id": "20261220-1731-ikea-customer-info-exposed-after-data-br"
-  },
   {
    "at": "2026-12-20T17:31:42+08:00",
    "agent": "checker",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261221-0240-anthropic-to-block-claude-from-being-use"
+  },
+  {
+   "at": "2026-12-21T02:46:12+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "secs": 14.4,
+   "story_id": null
   }
  ]
 }
