@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-20T22:06:19+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50635053225",
+ "generated_myt": "2026-12-20T23:06:17+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50641403837",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-20T22:06:19+08:00",
-   "secs": 27.8,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-20T23:06:17+08:00",
+   "secs": 30.9,
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-20T12:05:48+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Australia’s Home Affairs Unit Hacked in Non-Stop Wave of Attacks (2 outlet(s), AI: security 4/5)",
-   "secs": 585.0,
-   "story_id": "20261220-1156-australia-s-home-affairs-unit-hacked-in"
-  },
   {
    "at": "2026-12-20T12:06:01+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "secs": 27.8,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-20T23:06:17+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "secs": 30.9,
    "story_id": null
   }
  ]
