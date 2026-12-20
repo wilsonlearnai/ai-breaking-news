@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-20T11:20+08:00",
+ "generated_myt": "2026-12-20T11:25+08:00",
  "top": [
   {
    "key": "affairs-attack-australia-online-services",
@@ -7,13 +7,6 @@
    "score": 30.4,
    "bar": 12,
    "outlets": 4
-  },
-  {
-   "key": "deport-groundwork-refugees-rubio-somali",
-   "headline": "Rubio lays groundwork to deport Somali refugees from US",
-   "score": 20,
-   "bar": 12,
-   "outlets": 3
   },
   {
    "key": "anthropic-claude-expands-research-safeguards",
@@ -35,6 +28,13 @@
    "score": 16,
    "bar": 12,
    "outlets": 1
+  },
+  {
+   "key": "coding-gemini-google-helium-launches",
+   "headline": "Google launches Gemini Helium AI model that can cut coding costs",
+   "score": 15,
+   "bar": 12,
+   "outlets": 2
   }
  ]
 }
