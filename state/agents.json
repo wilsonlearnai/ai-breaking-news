@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-20T20:11:47+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50623283559",
+ "generated_myt": "2026-12-20T20:16:11+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50623803669",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-20T20:11:10+08:00",
-   "secs": 22.4,
-   "action": "Picked: OpenAI faces harsher demands from lenders, FT reports (3 outlet(s), AI: funding 4/5)",
-   "story_id": "20261220-2010-openai-faces-harsher-demands-from-lender"
+   "last_myt": "2026-12-20T20:16:11+08:00",
+   "secs": 14.4,
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-20T09:59:37+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "31/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 21.4,
-   "story_id": null
-  },
   {
    "at": "2026-12-20T10:01:13+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261220-2010-openai-faces-harsher-demands-from-lender"
+  },
+  {
+   "at": "2026-12-20T20:16:11+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "secs": 14.4,
+   "story_id": null
   }
  ]
 }
