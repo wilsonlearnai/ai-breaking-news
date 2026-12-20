@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-20T11:11:42+08:00",
+ "generated_myt": "2026-12-20T11:11:46+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50574140698",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-19T22:52:27+08:00",
+   "last_myt": "2026-12-20T11:11:46+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261219-2251-spain-s-rail-operator-renfe-hit-by-cyber"
+   "story_id": "20261220-1110-australia-s-home-affairs-hit-by-cyberatt"
   }
  },
  "history": [
-  {
-   "at": "2026-12-19T11:17:18+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good (1 small notes)",
-   "secs": 6.5,
-   "story_id": "20261219-1115-australian-retailer-kmart-apologises-aft"
-  },
   {
    "at": "2026-12-19T11:17:37+08:00",
    "agent": "publisher",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 1.6,
+   "story_id": "20261220-1110-australia-s-home-affairs-hit-by-cyberatt"
+  },
+  {
+   "at": "2026-12-20T11:11:46+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261220-1110-australia-s-home-affairs-hit-by-cyberatt"
   }
  ]
