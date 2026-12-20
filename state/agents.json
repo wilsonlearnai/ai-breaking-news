@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-20T15:11:08+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50594932504",
+ "generated_myt": "2026-12-20T15:56:50+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50598887150",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-20T15:11:08+08:00",
-   "secs": 18.8,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-20T15:56:07+08:00",
+   "secs": 20.1,
+   "action": "Picked: Malaysia says banking system secure, no reported theft of savings through cyberattacks (4 outlet(s), AI: security 4/5)",
+   "story_id": "20261220-1555-malaysia-says-banking-system-secure-no-r"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-20T12:06:01+08:00",
-   "secs": 8.2,
-   "action": "Wrote 1 poster + caption (numbers · The single fact is that Australia's Home Affairs Department confirmed a cyberattack on its online se · One poster states tha",
-   "story_id": "20261220-1156-australia-s-home-affairs-unit-hacked-in"
+   "last_myt": "2026-12-20T15:56:27+08:00",
+   "secs": 14.8,
+   "action": "Wrote 1 poster + caption (numbers · One clear official statement: no reported theft of savings via cyberattacks. · The single standalone fact is Fahmi's stateme",
+   "story_id": "20261220-1555-malaysia-says-banking-system-secure-no-r"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-20T12:06:01+08:00",
+   "last_myt": "2026-12-20T15:56:27+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261220-1156-australia-s-home-affairs-unit-hacked-in"
+   "story_id": "20261220-1555-malaysia-says-banking-system-secure-no-r"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-20T12:06:21+08:00",
-   "secs": 1.6,
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261220-1156-australia-s-home-affairs-unit-hacked-in"
+   "status": "ok",
+   "last_myt": "2026-12-20T15:56:45+08:00",
+   "secs": 6.4,
+   "action": "Rendered 1 slides",
+   "story_id": "20261220-1555-malaysia-says-banking-system-secure-no-r"
   },
   "reviewer": {
-   "status": "error",
-   "last_myt": "2026-12-19T18:47:19+08:00",
-   "secs": 0.1,
-   "action": "Review failed: no slides to review",
-   "story_id": "20261219-1845-aldi-says-australian-systems-impacted-by"
+   "status": "ok",
+   "last_myt": "2026-12-20T15:56:50+08:00",
+   "secs": 5.1,
+   "action": "Looks good (1 small notes)",
+   "story_id": "20261220-1555-malaysia-says-banking-system-secure-no-r"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-19T15:16:59+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is that Seedly confirmed a data breach exposing some users' bank account · One poster states Seed",
-   "secs": 15.8,
-   "story_id": "20261219-1515-seedly-hit-by-data-breach-some-users-fin"
-  },
-  {
-   "at": "2026-12-19T15:16:59+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261219-1515-seedly-hit-by-data-breach-some-users-fin"
-  },
-  {
-   "at": "2026-12-19T15:17:11+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 1.3,
-   "story_id": "20261219-1515-seedly-hit-by-data-breach-some-users-fin"
-  },
-  {
-   "at": "2026-12-19T15:17:18+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261219-1515-seedly-hit-by-data-breach-some-users-fin"
-  },
-  {
-   "at": "2026-12-19T15:21:18+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 31.6,
-   "story_id": null
-  },
   {
    "at": "2026-12-19T16:15:27+08:00",
    "agent": "scout",
@@ -525,6 +485,46 @@
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "secs": 18.8,
    "story_id": null
+  },
+  {
+   "at": "2026-12-20T15:56:07+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Malaysia says banking system secure, no reported theft of savings through cyberattacks (4 outlet(s), AI: security 4/5)",
+   "secs": 20.1,
+   "story_id": "20261220-1555-malaysia-says-banking-system-secure-no-r"
+  },
+  {
+   "at": "2026-12-20T15:56:27+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · One clear official statement: no reported theft of savings via cyberattacks. · The single standalone fact is Fahmi's stateme",
+   "secs": 14.8,
+   "story_id": "20261220-1555-malaysia-says-banking-system-secure-no-r"
+  },
+  {
+   "at": "2026-12-20T15:56:27+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261220-1555-malaysia-says-banking-system-secure-no-r"
+  },
+  {
+   "at": "2026-12-20T15:56:45+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 6.4,
+   "story_id": "20261220-1555-malaysia-says-banking-system-secure-no-r"
+  },
+  {
+   "at": "2026-12-20T15:56:50+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good (1 small notes)",
+   "secs": 5.1,
+   "story_id": "20261220-1555-malaysia-says-banking-system-secure-no-r"
   }
  ]
 }

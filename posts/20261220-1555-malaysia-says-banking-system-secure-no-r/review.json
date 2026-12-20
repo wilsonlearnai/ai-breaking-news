@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The poster is mostly good. The headline is fully readable, the face matches Fahmi Fadzil, and there is no blank area or raw English. The only problem is cut-off background signage in the photo, which is minor.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "minor",
+   "detail": "The photo background has cropped signage: a cut-off 'MEDIA-' wordmark at top left and a partial 'A SULIT KANAN' plaque at left. It looks messy next to the face.",
+   "fix": "Crop tighter on the face or use a cleaner Fahmi photo without cut-off background signs."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

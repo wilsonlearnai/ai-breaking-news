@@ -1818,5 +1818,12 @@
   "audience_fit": 2,
   "reason": "Opinion/explainer column on Australian cyber-attacks; no single concrete new event, Australia-focused.",
   "outlets": 1
+ },
+ "banking-cyberattacks-malaysia-reported-through": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Minister denies social media claims of bank thefts via cyberattacks; Malaysia banking security reassurance, concerns many people.",
+  "outlets": 4
  }
 }

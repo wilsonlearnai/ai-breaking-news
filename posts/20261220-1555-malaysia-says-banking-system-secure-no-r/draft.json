@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "MY",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One clear official statement: no reported theft of savings via cyberattacks.",
+ "slide_plan_reason": "The single standalone fact is Fahmi's statement that no savings were stolen through cyberattacks.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Fahmi 称银行\n无储蓄遭网攻\n盗取事件",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Fahmi_Fadzil",
+   "source": "CNA / Bernama / The Star",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Fahmi Fadzil Communications Minister",
+   "bg_query": "Bank Negara Malaysia headquarters",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "吉隆坡，12月20日 —— 通讯部长 Fahmi Fadzil 表示，马来西亚银行系统依然安全，没有马来西亚人储蓄因网络攻击被盗的通报。",
+  "Fahmi 驳斥社交媒体上流传的说法，即有人通过网络入侵从银行户口被盗取款项。他引述 National Cyber Security Agency（NACSA）近乎每日的简报。",
+  "「目前没有任何导致马来西亚人储蓄从银行被盗的事件。」Fahmi 对记者说，据 Bernama 报道。",
+  "Fahmi 说，交易限额是预防措施，避免诈骗集团在取得受害者银行户口后，一次转移大笔款项。",
+  "此前，马来西亚的银行和金融机构在周六对部分数码支付服务实施临时 RM10,000 交易限额。",
+  "来源：CNA / Bernama / The Star"
+ ],
+ "hashtags": [
+  "#AI快讯"
+ ],
+ "facts": [
+  {
+   "claim": "Banking system safe, no reported theft of savings via cyberattacks, per Fahmi on Dec 20",
+   "verbatim": "Malaysia’s banking system remains safe and secure, with no reported incidents of Malaysians’ savings being stolen through cyberattacks, Communications Minister Fahmi Fadzil said on Sunday (Dec 20).",
+   "url": "https://www.channelnewsasia.com/asia/malaysia-says-banking-system-secure-no-reported-theft-savings-through-cyberattacks-6727811"
+  },
+  {
+   "claim": "Fahmi dismissed social media claims",
+   "verbatim": "Fahmi dismissed claims circulating on social media that money had been stolen from bank accounts through cyber intrusions, citing near-daily briefings from the National Cyber Security Agency (NACSA).",
+   "url": "https://www.channelnewsasia.com/asia/malaysia-says-banking-system-secure-no-reported-theft-savings-through-cyberattacks-6727811"
+  },
+  {
+   "claim": "Fahmi quote",
+   "verbatim": "“At present, there have been no incidents resulting in Malaysians’ savings being stolen from banks,” he told reporters, according to state news agency Bernama.",
+   "url": "https://www.channelnewsasia.com/asia/malaysia-says-banking-system-secure-no-reported-theft-savings-through-cyberattacks-6727811"
+  },
+  {
+   "claim": "RM10,000 limit imposed a day earlier",
+   "verbatim": "banks and financial institutions in Malaysia imposed a temporary RM10,000 (US$2,400) transaction limit on selected digital payment services.",
+   "url": "https://www.channelnewsasia.com/asia/malaysia-says-banking-system-secure-no-reported-theft-savings-through-cyberattacks-6727811"
+  },
+  {
+   "claim": "Limit is precaution against scam syndicates",
+   "verbatim": "Fahmi said the restriction was a precautionary measure to prevent scam syndicates from transferring large sums of money in a single transaction should they gain access to victims’ bank accounts.",
+   "url": "https://www.channelnewsasia.com/asia/malaysia-says-banking-system-secure-no-reported-theft-savings-through-cyberattacks-6727811"
+  }
+ ]
+}

@@ -866,5 +866,12 @@
   "status": "held",
   "headline": "Australia’s Home Affairs Unit Hacked in Non-Stop Wave of Attacks",
   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+ },
+ {
+  "id": "20261220-1555-malaysia-says-banking-system-secure-no-r",
+  "at": "2026-12-20T15:55+08:00",
+  "status": "ready",
+  "headline": "Malaysia says banking system secure, no reported theft of savings through cyberattacks",
+  "why": ""
  }
 ]
