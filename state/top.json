@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-20T13:50+08:00",
+ "generated_myt": "2026-12-20T13:55+08:00",
  "top": [
   {
    "key": "advice-beauty-but-give-good",
@@ -9,7 +9,7 @@
    "outlets": 1
   },
   {
-   "key": "apple-claude-some-unable-users",
+   "key": "apple-claude-sign-unable-users",
    "headline": "Some users unable to sign in with Apple on the Claude iOS app",
    "score": 15.3,
    "bar": 12,
@@ -23,18 +23,18 @@
    "outlets": 2
   },
   {
-   "key": "clicking-gemini-google-take-typing",
-   "headline": "Google's Gemini can now take over the clicking and typing on your Mac",
-   "score": 12.2,
+   "key": "calling-chernobyl-researcher-slowdown-warning",
+   "headline": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+   "score": 15,
    "bar": 12,
    "outlets": 2
   },
   {
-   "key": "automations-chatgpt-issues-reviews-webhooks",
-   "headline": "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
-   "score": 12,
+   "key": "clicking-gemini-google-take-typing",
+   "headline": "Google's Gemini can now take over the clicking and typing on your Mac",
+   "score": 12.1,
    "bar": 12,
-   "outlets": 1
+   "outlets": 2
   }
  ]
 }
