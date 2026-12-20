@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-21T02:51+08:00",
+ "generated_myt": "2026-12-21T02:55+08:00",
  "top": [
   {
    "key": "nvidia-passes-restrictions-scandal-senate",
@@ -23,16 +23,16 @@
    "outlets": 1
   },
   {
-   "key": "center-develop-israel-medical-research",
+   "key": "develop-israel-medical-nvidia-research",
    "headline": "Nvidia to help develop research centre with Israel's Sheba medical center",
-   "score": 14.7,
+   "score": 14.6,
    "bar": 12,
    "outlets": 1
   },
   {
-   "key": "anthropic-being-claude-models-pretrain",
+   "key": "anthropic-block-claude-models-pretrain",
    "headline": "Anthropic to block Claude from being used to pretrain new AI models",
-   "score": 14.5,
+   "score": 14.4,
    "bar": 12,
    "outlets": 1
   }
