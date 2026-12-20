@@ -1804,5 +1804,12 @@
   "audience_fit": 4,
   "reason": "Australia's Home Affairs department hit by cyberattack amid unprecedented nationwide hack wave; portals offline.",
   "outlets": 2
+ },
+ "diplomacy-malaysia-national-resilience-strategy": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Opinion piece on national cyber strategy; refers to an earlier 3 November event, no new development.",
+  "outlets": 2
  }
 }
