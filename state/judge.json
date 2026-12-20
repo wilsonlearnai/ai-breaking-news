@@ -1783,5 +1783,12 @@
   "audience_fit": 2,
   "reason": "Human-interest feature on Korean exam pressure and a death; AI cheating only tangential.",
   "outlets": 1
+ },
+ "asked-calls.-happened-make-phone": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "First-person feature about AI phone-calling bots; no concrete new event.",
+  "outlets": 1
  }
 }
