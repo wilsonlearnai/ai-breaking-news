@@ -1,15 +1,8 @@
 {
- "generated_myt": "2026-12-20T09:21+08:00",
+ "generated_myt": "2026-12-20T09:25+08:00",
  "top": [
   {
-   "key": "congress-grilling-lutnick-next-nvidia",
-   "headline": "What’s next for Nvidia after Lutnick’s grilling in Congress",
-   "score": 21,
-   "bar": 12,
-   "outlets": 2
-  },
-  {
-   "key": "chips-rejects-remarks-taiwan-trump",
+   "key": "china-chips-rejects-remarks-taiwan",
    "headline": "Taiwan rejects Trump’s remarks on ‘made in China’ AI chips",
    "score": 19,
    "bar": 12,
@@ -33,6 +26,13 @@
    "key": "advice-beauty-but-give-good",
    "headline": "‘It’s me but not me’: can AI give good beauty advice?",
    "score": 16,
+   "bar": 12,
+   "outlets": 1
+  },
+  {
+   "key": "apple-claude-some-unable-users",
+   "headline": "Some users unable to sign in with Apple on the Claude iOS app",
+   "score": 15.7,
    "bar": 12,
    "outlets": 1
   }
