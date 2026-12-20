@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-20T15:15+08:00",
+ "generated_myt": "2026-12-20T15:20+08:00",
  "top": [
   {
    "key": "advice-beauty-but-give-good",
@@ -9,13 +9,6 @@
    "outlets": 1
   },
   {
-   "key": "coding-gemini-google-helium-launches",
-   "headline": "Google launches Gemini Helium AI model that can cut coding costs",
-   "score": 15,
-   "bar": 12,
-   "outlets": 2
-  },
-  {
    "key": "calling-chernobyl-researcher-resigns-slowdown",
    "headline": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
    "score": 15,
@@ -23,16 +16,23 @@
    "outlets": 2
   },
   {
-   "key": "breach-customer-exposed-party-vendor",
+   "key": "breach-customer-exposed-vendor-yotpo",
    "headline": "IKEA customer info exposed after data breach at third-party vendor Yotpo",
-   "score": 14.0,
+   "score": 13.9,
    "bar": 12,
    "outlets": 1
   },
   {
    "key": "apple-claude-sign-unable-users",
    "headline": "Some users unable to sign in with Apple on the Claude iOS app",
-   "score": 13.9,
+   "score": 13.8,
+   "bar": 12,
+   "outlets": 1
+  },
+  {
+   "key": "automations-chatgpt-issues-reviews-webhooks",
+   "headline": "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
+   "score": 12,
    "bar": 12,
    "outlets": 1
   }
