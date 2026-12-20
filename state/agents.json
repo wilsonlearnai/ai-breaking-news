@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-21T06:11:36+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50686705259",
+ "generated_myt": "2026-12-21T06:16:57+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50687250896",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-21T06:11:36+08:00",
-   "secs": 24.2,
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-21T06:16:57+08:00",
+   "secs": 14.2,
+   "action": "32/32 feeds ok · no story above the bar",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-20T17:32:15+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261220-1731-ikea-customer-info-exposed-after-data-br"
-  },
   {
    "at": "2026-12-20T17:32:17+08:00",
    "agent": "designer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
    "secs": 24.2,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-21T06:16:57+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · no story above the bar",
+   "secs": 14.2,
    "story_id": null
   }
  ]
