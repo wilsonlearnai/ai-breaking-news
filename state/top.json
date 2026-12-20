@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-21T04:01+08:00",
+ "generated_myt": "2026-12-21T04:05+08:00",
  "top": [
   {
-   "key": "export-passes-restrictions-scandal-senate",
+   "key": "export-nvidia-restrictions-scandal-senate",
    "headline": "US Senate passes chip export restrictions in wake of Nvidia scandal",
-   "score": 24.2,
+   "score": 32.1,
    "bar": 12,
-   "outlets": 3
+   "outlets": 4
   },
   {
    "key": "demands-faces-harsher-lenders-openai",
@@ -23,16 +23,16 @@
    "outlets": 1
   },
   {
-   "key": "access-cheap-defenders-microsoft-nadella",
+   "key": "access-defenders-microsoft-nadella-urges",
    "headline": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
-   "score": 14.8,
+   "score": 14.7,
    "bar": 12,
    "outlets": 1
   },
   {
-   "key": "anthropic-block-claude-models-pretrain",
+   "key": "anthropic-being-claude-models-pretrain",
    "headline": "Anthropic to block Claude from being used to pretrain new AI models",
-   "score": 14.5,
+   "score": 14.4,
    "bar": 12,
    "outlets": 1
   }
