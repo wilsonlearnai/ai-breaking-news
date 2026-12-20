@@ -1888,5 +1888,12 @@
   "audience_fit": 4,
   "reason": "Anthropic new policy barring Claude use to pretrain rival AI models, reported 0.4 hours ago.",
   "outlets": 1
+ },
+ "controlled-everything-maliciously-vulnpocalypse-welcome": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Opinion column on AI-driven vulnerabilities; no concrete new event reported.",
+  "outlets": 1
  }
 }
