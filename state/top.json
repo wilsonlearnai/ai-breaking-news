@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-20T14:30+08:00",
+ "generated_myt": "2026-12-20T14:36+08:00",
  "top": [
   {
    "key": "advice-beauty-but-give-good",
@@ -9,6 +9,13 @@
    "outlets": 1
   },
   {
+   "key": "fahmi-intrusions-network-savings-theft",
+   "headline": "Bank savings safe, no theft from network intrusions so far, says Fahmi",
+   "score": 15.7,
+   "bar": 12,
+   "outlets": 2
+  },
+  {
    "key": "coding-gemini-google-helium-launches",
    "headline": "Google launches Gemini Helium AI model that can cut coding costs",
    "score": 15,
@@ -16,23 +23,16 @@
    "outlets": 2
   },
   {
-   "key": "chernobyl-leading-researcher-resigns-slowdown",
+   "key": "chernobyl-researcher-resigns-slowdown-warning",
    "headline": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
    "score": 15,
    "bar": 12,
    "outlets": 2
   },
   {
-   "key": "apple-claude-sign-unable-users",
+   "key": "apple-claude-some-unable-users",
    "headline": "Some users unable to sign in with Apple on the Claude iOS app",
-   "score": 14.7,
-   "bar": 12,
-   "outlets": 1
-  },
-  {
-   "key": "breach-customer-exposed-party-vendor",
-   "headline": "IKEA customer info exposed after data breach at third-party vendor Yotpo",
-   "score": 14.7,
+   "score": 14.6,
    "bar": 12,
    "outlets": 1
   }
