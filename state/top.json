@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-21T07:01+08:00",
+ "generated_myt": "2026-12-21T07:06+08:00",
  "top": [
   {
-   "key": "nvidia-passes-restrictions-scandal-senate",
+   "key": "export-nvidia-passes-restrictions-scandal",
    "headline": "US Senate passes chip export restrictions in wake of Nvidia scandal",
    "score": 36,
    "bar": 12,
@@ -11,12 +11,12 @@
   {
    "key": "demands-faces-harsher-lenders-openai",
    "headline": "OpenAI faces harsher demands from lenders, FT reports",
-   "score": 18,
+   "score": 22,
    "bar": 12,
-   "outlets": 2
+   "outlets": 3
   },
   {
-   "key": "access-cyber-defenders-microsoft-nadella",
+   "key": "access-defenders-microsoft-nadella-urges",
    "headline": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
    "score": 17,
    "bar": 12,
@@ -30,7 +30,7 @@
    "outlets": 1
   },
   {
-   "key": "alberta-canada-cyberattack-people-province",
+   "key": "affect-alberta-cyberattack-people-province",
    "headline": "Canada’s Alberta province says cyberattack may affect 350,000 people",
    "score": 14,
    "bar": 12,
