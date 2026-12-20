@@ -1,14 +1,14 @@
 {
- "generated_myt": "2026-12-20T20:21+08:00",
+ "generated_myt": "2026-12-20T21:16+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-20T20:20+08:00",
- "runs_24h": 294,
+ "last_run_myt": "2026-12-20T21:15+08:00",
+ "runs_24h": 293,
  "failed_runs_24h": 1,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.3,
  "stories_24h": {
-  "held": 5,
+  "held": 6,
   "ready": 3
  },
  "stories": [
@@ -58,6 +58,12 @@
    "at": "2026-12-20T20:10+08:00",
    "status": "held",
    "headline": "OpenAI faces harsher demands from lenders, FT reports",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-20T20:35+08:00",
+   "status": "held",
+   "headline": "Cyberattack disrupts Libyan state websites",
    "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
   }
  ],
