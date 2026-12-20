@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-20T18:31+08:00",
+ "generated_myt": "2026-12-20T19:26+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-20T18:30+08:00",
+ "last_run_myt": "2026-12-20T19:25+08:00",
  "runs_24h": 294,
  "failed_runs_24h": 1,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.3,
  "stories_24h": {
-  "held": 5,
+  "held": 4,
   "ready": 3
  },
  "stories": [
-  {
-   "at": "2026-12-19T18:45+08:00",
-   "status": "held",
-   "headline": "Aldi Says Australian Systems Impacted by ‘Security Incident’",
-   "why": "no real photo found for the poster"
-  },
   {
    "at": "2026-12-19T22:51+08:00",
    "status": "held",
