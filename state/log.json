@@ -852,5 +852,12 @@
   "status": "held",
   "headline": "Spain’s rail operator Renfe hit by cyberattack",
   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+ },
+ {
+  "id": "20261220-1110-australia-s-home-affairs-hit-by-cyberatt",
+  "at": "2026-12-20T11:10+08:00",
+  "status": "held",
+  "headline": "Australia’s Home Affairs hit by cyberattack on online services",
+  "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
  }
 ]

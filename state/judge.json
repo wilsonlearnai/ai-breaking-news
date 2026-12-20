@@ -1790,5 +1790,12 @@
   "audience_fit": 2,
   "reason": "First-person feature about AI phone-calling bots; no concrete new event.",
   "outlets": 1
+ },
+ "affairs-australia-cyberattack-online-services": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Cyberattack on Australian Home Affairs online services, reported by multiple outlets 3 hours ago.",
+  "outlets": 5
  }
 }

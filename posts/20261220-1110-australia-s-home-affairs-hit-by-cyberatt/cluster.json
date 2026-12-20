@@ -1,0 +1,73 @@
+{
+ "key": "affairs-australia-cyberattack-online-services",
+ "score": 38.6,
+ "outlets": 5,
+ "tech": 3,
+ "my": false,
+ "age_h": 3.4,
+ "headline": "Australia’s Home Affairs hit by cyberattack on online services",
+ "first_seen": "2026-12-19T23:47:27+00:00",
+ "sources": [
+  {
+   "outlet": "Straits Times Tech",
+   "title": "Australia’s Home Affairs hit by cyberattack on online services",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd05zSWc2WjVkRjBmcjlYRXpvcnczSGpnWlpvWTVsQl9BNGFRM2lZaFdSVHdYem8ydjlyOFBNcWZSNDFEb0s2NXNmdElrU0JKQXJhcEM1cERzUjFfc3B2Q3Y3OXB6X3ZkaW12dkxMMFFPckt2czJMNjJpTVJONl9TR08zeEJEbkJRMEJqYUlobjJxcXVXbDZMTmtCUGxjQmNlbEJBWVBiclRWdFU?oc=5",
+   "date": "2026-12-20T02:01:00+00:00",
+   "summary": "Australia’s Home Affairs hit by cyberattack on online services The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.83
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Australia’s Home Affairs hit by cyber attack on online services",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjZaSExtZXlnZ3RMaGZGX3ZpMTF3b1V4TGNveE90MG5VcjRGc2FCLUVOSVVwcDg4UWpySkhIemZmNXFhSW1SNm5KUFBSZFMzbXpObmpES281MTluMUtwNlpFcThhSnYwUmVqdm1Wa3FHQjJTeWlwT01FNEZJRTUwdExHMFBaVEpyODcyQ1ZkVnkzd0pJdk55WWZjeVBaWEY2M3Bv?oc=5",
+   "date": "2026-12-20T01:39:44+00:00",
+   "summary": "Australia’s Home Affairs hit by cyber attack on online services Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.74
+  },
+  {
+   "outlet": "The Edge Malaysia",
+   "title": "Australia’s Home Affairs hit by cyber attack on online services",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tWXNRemRRdFg3ZzBuanI3ZGZsZVpUSWZxWlJ3bkZXbnUyV0daZ2hMbzVrdWNUZ2FnVVMwaHFOSnQ1MFdNTk1UckpsdGN5RHlJ?oc=5",
+   "date": "2026-12-20T01:42:57+00:00",
+   "summary": "Australia’s Home Affairs hit by cyber attack on online services The Edge Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.74
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "Cyberattack hits online services at Australia’s Home Affairs Department",
+   "url": "https://www.channelnewsasia.com/world/cyberattack-online-services-australia-home-affairs-department-6727676",
+   "date": "2026-12-20T03:06:20+00:00",
+   "summary": "The national security department took some online forms and portals offline as a precaution while investigations continue.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--ETHDKMBV--/c_crop,h_1125,w_2000,x_0,y_18/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/09/21/australia.jpg?itok=1hoMMYL4",
+   "readable": true,
+   "rel": 0.69
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "Australia’s Home Affairs Unit Hacked in Non-Stop Wave of Attacks",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/australia-s-home-affairs-unit-hacked-in-non-stop-wave-of-attacks",
+   "date": "2026-12-19T23:47:27+00:00",
+   "summary": "Australia’s home affairs department said it was struck by a cyberattack, the highest-profile government site to be hit in the unprecedented nationwide wave of hacks.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.63
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Cyberattack on Australian Home Affairs online services, reported by multiple outlets 3 hours ago.",
+  "outlets": 5
+ }
+}

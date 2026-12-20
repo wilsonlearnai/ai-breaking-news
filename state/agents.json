@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-20T10:01:13+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50567924145",
+ "generated_myt": "2026-12-20T11:11:42+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50574140698",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-20T10:01:13+08:00",
-   "secs": 14.3,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-20T11:11:14+08:00",
+   "secs": 26.2,
+   "action": "Picked: Australia’s Home Affairs hit by cyberattack on online services (5 outlet(s), AI: security 4/5)",
+   "story_id": "20261220-1110-australia-s-home-affairs-hit-by-cyberatt"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-19T22:52:02+08:00",
-   "secs": 8.9,
-   "action": "Wrote 1 poster + caption (numbers · Renfe confirmed a cyberattack that exposed customer emails, phone numbers and loyalty passwords. · One standalone fact: Renf",
-   "story_id": "20261219-2251-spain-s-rail-operator-renfe-hit-by-cyber"
+   "last_myt": "2026-12-20T11:11:31+08:00",
+   "secs": 11.5,
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is that Australia's Home Affairs Department confirmed a cyberattack and t · One poster states the",
+   "story_id": "20261220-1110-australia-s-home-affairs-hit-by-cyberatt"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-19T22:52:02+08:00",
+   "last_myt": "2026-12-20T11:11:31+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261219-2251-spain-s-rail-operator-renfe-hit-by-cyber"
+   "story_id": "20261220-1110-australia-s-home-affairs-hit-by-cyberatt"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-19T22:52:20+08:00",
-   "secs": 1.4,
+   "last_myt": "2026-12-20T11:11:42+08:00",
+   "secs": 1.6,
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261219-2251-spain-s-rail-operator-renfe-hit-by-cyber"
+   "story_id": "20261220-1110-australia-s-home-affairs-hit-by-cyberatt"
   },
   "reviewer": {
    "status": "error",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-19T11:16:24+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Australian retailer Kmart apologises after customers hit in cyberattack (3 outlet(s), AI: security 3/5)",
-   "secs": 30.0,
-   "story_id": "20261219-1115-australian-retailer-kmart-apologises-aft"
-  },
-  {
-   "at": "2026-12-19T11:16:43+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · Kmart 确认客户姓名和电邮被入侵是最具体、可独立成立的事实。 · 一张海报只讲 Kmart 因 Yotpo 数据遭入侵向客户道歉这一件事。)",
-   "secs": 13.5,
-   "story_id": "20261219-1115-australian-retailer-kmart-apologises-aft"
-  },
-  {
-   "at": "2026-12-19T11:16:43+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261219-1115-australian-retailer-kmart-apologises-aft"
-  },
-  {
-   "at": "2026-12-19T11:17:11+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 11.8,
-   "story_id": "20261219-1115-australian-retailer-kmart-apologises-aft"
-  },
   {
    "at": "2026-12-19T11:17:18+08:00",
    "agent": "reviewer",
@@ -525,6 +493,38 @@
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "secs": 14.3,
    "story_id": null
+  },
+  {
+   "at": "2026-12-20T11:11:14+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Australia’s Home Affairs hit by cyberattack on online services (5 outlet(s), AI: security 4/5)",
+   "secs": 26.2,
+   "story_id": "20261220-1110-australia-s-home-affairs-hit-by-cyberatt"
+  },
+  {
+   "at": "2026-12-20T11:11:31+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is that Australia's Home Affairs Department confirmed a cyberattack and t · One poster states the",
+   "secs": 11.5,
+   "story_id": "20261220-1110-australia-s-home-affairs-hit-by-cyberatt"
+  },
+  {
+   "at": "2026-12-20T11:11:31+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261220-1110-australia-s-home-affairs-hit-by-cyberatt"
+  },
+  {
+   "at": "2026-12-20T11:11:42+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 1.6,
+   "story_id": "20261220-1110-australia-s-home-affairs-hit-by-cyberatt"
   }
  ]
 }
