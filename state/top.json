@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-20T09:05+08:00",
+ "generated_myt": "2026-12-20T09:10+08:00",
  "top": [
   {
    "key": "congress-grilling-lutnick-next-nvidia",
@@ -23,18 +23,18 @@
    "outlets": 3
   },
   {
-   "key": "apple-claude-some-unable-users",
-   "headline": "Some users unable to sign in with Apple on the Claude iOS app",
-   "score": 16.1,
-   "bar": 12,
-   "outlets": 1
-  },
-  {
    "key": "chatgpt-control-skydive-voice-windows",
    "headline": "ChatGPT’s Skydive voice control is now on Windows",
    "score": 16,
    "bar": 12,
    "outlets": 2
+  },
+  {
+   "key": "advice-beauty-but-give-good",
+   "headline": "‘It’s me but not me’: can AI give good beauty advice?",
+   "score": 16,
+   "bar": 12,
+   "outlets": 1
   }
  ]
 }
