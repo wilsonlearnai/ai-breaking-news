@@ -1860,5 +1860,12 @@
   "audience_fit": 4,
   "reason": "FT reports OpenAI facing tougher lender terms; new, affects AI financing, widely covered.",
   "outlets": 3
+ },
+ "cyberattack-disrupts-libyan-state-websites": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "New cyberattack disrupting multiple Libyan government websites, reported by Reuters within the last hour.",
+  "outlets": 2
  }
 }

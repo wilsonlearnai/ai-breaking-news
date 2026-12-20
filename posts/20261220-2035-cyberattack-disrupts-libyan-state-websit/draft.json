@@ -1,0 +1,65 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single concrete fact is the cyberattack on LTT servers that partly disrupted Libyan government websites.",
+ "slide_plan_reason": "One fact stands on its own: the attack on Libya's state telecoms company disrupted government websites.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "利比亚电信公司\n遭网络攻击\n政府网站受阻",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Libya Telecommunications and Technology Company",
+   "bg_query": "Tripoli Libya skyline",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "的黎波里，12月20日 —— 利比亚国家信息安全与安全局（NISSA）表示，针对国营电信公司 LTT 服务器的网络攻击，导致多个政府网站部分无法访问。",
+  "这起攻击发生在周六，触发了紧急应变计划，以控制影响并保护受影响的系统。",
+  "目前不清楚是谁发动攻击，也不清楚干扰的范围有多大。NISSA 称，各方正努力恢复所有服务。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Cyberattack on LTT servers partially disrupted access to several government websites",
+   "verbatim": "A cyberattack targeting servers operated by Libya's state-owned telecommunications company partially disrupted access to several government websites, authorities said on Sunday.",
+   "url": "https://www.channelnewsasia.com/business/cyberattack-disrupts-libyan-state-websites-6727971"
+  },
+  {
+   "claim": "Attack triggered emergency response plan, NISSA statement",
+   "verbatim": "Saturday's attack on the Libya Telecommunications and Technology Company (LTT) triggered an emergency response plan to contain the impact and protect affected systems",
+   "url": "https://www.channelnewsasia.com/business/cyberattack-disrupts-libyan-state-websites-6727971"
+  },
+  {
+   "claim": "Perpetrator and extent unknown; efforts to restore services",
+   "verbatim": "It was not known who perpetrated the cyberattack or how extensive the disruption was.",
+   "url": "https://www.channelnewsasia.com/business/cyberattack-disrupts-libyan-state-websites-6727971"
+  },
+  {
+   "claim": "Efforts underway to restore all services",
+   "verbatim": "Efforts were underway to restore all services, the NISSA statement said.",
+   "url": "https://www.channelnewsasia.com/business/cyberattack-disrupts-libyan-state-websites-6727971"
+  }
+ ]
+}
