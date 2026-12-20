@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-21T02:07:10+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50660733758",
+ "generated_myt": "2026-12-21T02:11:05+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50661285083",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-21T02:06:00+08:00",
-   "secs": 14.7,
-   "action": "Picked: US Senate passes chip export restrictions in wake of Nvidia scandal (3 outlet(s), AI: policy 5/5)",
-   "story_id": "20261221-0205-us-senate-passes-chip-export-restriction"
+   "last_myt": "2026-12-21T02:11:05+08:00",
+   "secs": 14.3,
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-20T16:46:34+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The picture is a close-up of a stone carved wreath ornament. It doesn't show the Alberta Legislature",
-   "secs": 4.1,
-   "story_id": "20261220-1645-canada-s-alberta-province-says-cyberatta"
-  },
   {
    "at": "2026-12-20T16:46:42+08:00",
    "agent": "writer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261221-0205-us-senate-passes-chip-export-restriction"
+  },
+  {
+   "at": "2026-12-21T02:11:05+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "secs": 14.3,
+   "story_id": null
   }
  ]
 }
