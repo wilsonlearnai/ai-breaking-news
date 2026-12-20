@@ -1,6 +1,13 @@
 {
- "generated_myt": "2026-12-20T19:05+08:00",
+ "generated_myt": "2026-12-20T19:11+08:00",
  "top": [
+  {
+   "key": "alberta-canada-cyberattack-people-province",
+   "headline": "Canada’s Alberta province says cyberattack may affect 350,000 people",
+   "score": 18.7,
+   "bar": 12,
+   "outlets": 3
+  },
   {
    "key": "advice-beauty-but-give-good",
    "headline": "‘It’s me but not me’: can AI give good beauty advice?",
@@ -11,21 +18,14 @@
   {
    "key": "amplified-companies-cyberattacks-nearly-philippine",
    "headline": "Nearly half of cyberattacks on Philippine companies are AI-amplified, study finds",
-   "score": 15.7,
-   "bar": 12,
-   "outlets": 2
-  },
-  {
-   "key": "affect-alberta-canada-cyberattack-province",
-   "headline": "Canada’s Alberta province says cyberattack may affect 350,000 people",
-   "score": 14.8,
+   "score": 15.6,
    "bar": 12,
    "outlets": 2
   },
   {
    "key": "barely-iphone-loose-openai-skydive",
    "headline": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-   "score": 13.4,
+   "score": 13.3,
    "bar": 12,
    "outlets": 1
   },
