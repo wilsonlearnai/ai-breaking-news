@@ -1867,5 +1867,12 @@
   "audience_fit": 3,
   "reason": "New cyberattack disrupting multiple Libyan government websites, reported by Reuters within the last hour.",
   "outlets": 2
+ },
+ "changing-cybersecurity-hunters-industry-navigate": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Feature on AI slop bug reports and bug bounty industry; no new concrete event.",
+  "outlets": 1
  }
 }
