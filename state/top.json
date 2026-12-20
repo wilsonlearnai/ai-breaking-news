@@ -1,13 +1,6 @@
 {
- "generated_myt": "2026-12-20T18:55+08:00",
+ "generated_myt": "2026-12-20T19:01+08:00",
  "top": [
-  {
-   "key": "affect-alberta-canada-cyberattack-province",
-   "headline": "Canada’s Alberta province says cyberattack may affect 350,000 people",
-   "score": 19.0,
-   "bar": 12,
-   "outlets": 3
-  },
   {
    "key": "advice-beauty-but-give-good",
    "headline": "‘It’s me but not me’: can AI give good beauty advice?",
@@ -18,19 +11,26 @@
   {
    "key": "amplified-companies-cyberattacks-nearly-philippine",
    "headline": "Nearly half of cyberattacks on Philippine companies are AI-amplified, study finds",
-   "score": 15.9,
+   "score": 15.8,
+   "bar": 12,
+   "outlets": 2
+  },
+  {
+   "key": "affect-alberta-cyberattack-people-province",
+   "headline": "Canada’s Alberta province says cyberattack may affect 350,000 people",
+   "score": 14.9,
    "bar": 12,
    "outlets": 2
   },
   {
    "key": "barely-iphone-loose-openai-skydive",
    "headline": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-   "score": 13.6,
+   "score": 13.5,
    "bar": 12,
    "outlets": 1
   },
   {
-   "key": "apple-claude-some-unable-users",
+   "key": "apple-claude-sign-unable-users",
    "headline": "Some users unable to sign in with Apple on the Claude iOS app",
    "score": 13,
    "bar": 12,
