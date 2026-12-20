@@ -1,26 +1,19 @@
 {
- "generated_myt": "2026-12-20T22:10+08:00",
+ "generated_myt": "2026-12-20T22:20+08:00",
  "top": [
   {
    "key": "demands-faces-harsher-lenders-openai",
    "headline": "OpenAI faces harsher demands from lenders, FT reports",
-   "score": 23.0,
+   "score": 22.9,
    "bar": 12,
    "outlets": 3
   },
   {
-   "key": "alberta-canada-cyberattack-people-province",
+   "key": "affect-alberta-canada-cyberattack-province",
    "headline": "Canada’s Alberta province says cyberattack may affect 350,000 people",
    "score": 18,
    "bar": 12,
    "outlets": 3
-  },
-  {
-   "key": "cyberattack-disrupts-libyan-state-websites",
-   "headline": "Cyberattack disrupts Libyan state websites",
-   "score": 16.1,
-   "bar": 12,
-   "outlets": 2
   },
   {
    "key": "advice-beauty-but-give-good",
@@ -28,6 +21,13 @@
    "score": 16,
    "bar": 12,
    "outlets": 1
+  },
+  {
+   "key": "cyberattack-disrupts-libyan-state-websites",
+   "headline": "Cyberattack disrupts Libyan state websites",
+   "score": 16.0,
+   "bar": 12,
+   "outlets": 2
   },
   {
    "key": "amplified-companies-cyberattacks-nearly-philippine",
