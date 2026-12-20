@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-20T16:47:09+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50603066679",
+ "generated_myt": "2026-12-20T16:51:09+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50603991872",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-20T16:45:42+08:00",
-   "secs": 20.9,
-   "action": "Picked: Canada’s Alberta province says cyberattack may affect 350,000 people (2 outlet(s), AI: security 4/5)",
-   "story_id": "20261220-1645-canada-s-alberta-province-says-cyberatta"
+   "status": "skipped",
+   "last_myt": "2026-12-20T16:51:09+08:00",
+   "secs": 14.9,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-19T18:47:06+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 10.9,
-   "story_id": "20261219-1845-aldi-says-australian-systems-impacted-by"
-  },
   {
    "at": "2026-12-19T18:47:10+08:00",
    "agent": "reviewer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhKgexQlHvO/",
    "secs": null,
    "story_id": "20261220-1645-canada-s-alberta-province-says-cyberatta"
+  },
+  {
+   "at": "2026-12-20T16:51:09+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 14.9,
+   "story_id": null
   }
  ]
 }
