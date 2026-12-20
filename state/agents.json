@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-20T15:06:16+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50594491784",
+ "generated_myt": "2026-12-20T15:11:08+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50594932504",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-20T15:06:16+08:00",
-   "secs": 22.4,
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-20T15:11:08+08:00",
+   "secs": 18.8,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-19T15:16:38+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Seedly hit by data breach; some users’ financial account details, personal information exp (2 outlet(s), AI: security 3/5)",
-   "secs": 43.5,
-   "story_id": "20261219-1515-seedly-hit-by-data-breach-some-users-fin"
-  },
   {
    "at": "2026-12-19T15:16:59+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
    "secs": 22.4,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-20T15:11:08+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "secs": 18.8,
    "story_id": null
   }
  ]
