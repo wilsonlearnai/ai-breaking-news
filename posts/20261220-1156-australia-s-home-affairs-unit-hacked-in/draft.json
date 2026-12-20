@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single fact is that Australia's Home Affairs Department confirmed a cyberattack on its online services.",
+ "slide_plan_reason": "One poster states that Home Affairs took online forms and portals offline after a cyberattack.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "澳洲内政部\n遭网络攻击\n部分门户下线",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Australia Department of Home Affairs building Canberra",
+   "bg_query": "Parliament House Canberra",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "悉尼，12月20日 —— 澳洲内政部（Department of Home Affairs）表示，正在应对一起影响部分“non-core”在线服务的网络攻击。",
+  "该部门在官网通告中说，作为预防措施，已将部分在线表格和门户下线，调查仍在进行。",
+  "该部门称，在可能的情况下已安排替代方案，让民众继续使用受影响的服务。",
+  "此前，总理 Anthony Albanese 上周表示，澳洲一系列网络事件正被调查是否与犯罪集团有关。星期六，零售商 Kmart 和 Aldi 也分别通报遭到网络攻击。",
+  "来源：CNA / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Home Affairs responding to cyber incident on non-core online services",
+   "verbatim": "responding to a cyber incident affecting a limited number of non-core online services",
+   "url": "https://www.channelnewsasia.com/world/cyberattack-online-services-australia-home-affairs-department-6727676"
+  },
+  {
+   "claim": "Forms and portals taken offline as precaution",
+   "verbatim": "as a precaution it had taken \"some online forms and portals offline while investigations continue\"",
+   "url": "https://www.channelnewsasia.com/world/cyberattack-online-services-australia-home-affairs-department-6727676"
+  },
+  {
+   "claim": "Alternative arrangements put in place",
+   "verbatim": "Where possible, alternative arrangements have been put in place to allow people to continue accessing affected services.",
+   "url": "https://www.channelnewsasia.com/world/cyberattack-online-services-australia-home-affairs-department-6727676"
+  },
+  {
+   "claim": "Albanese said incidents being investigated for criminal group links",
+   "verbatim": "Prime Minister Anthony Albanese said last week was being investigated for links to criminal groups.",
+   "url": "https://www.channelnewsasia.com/world/cyberattack-online-services-australia-home-affairs-department-6727676"
+  },
+  {
+   "claim": "Kmart and Aldi reported attacks on Saturday",
+   "verbatim": "On Saturday, Australian retailers Kmart and Aldi reported separate cybersecurity attacks",
+   "url": "https://www.channelnewsasia.com/world/cyberattack-online-services-australia-home-affairs-department-6727676"
+  }
+ ]
+}

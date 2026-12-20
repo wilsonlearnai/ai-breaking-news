@@ -859,5 +859,12 @@
   "status": "held",
   "headline": "Australia’s Home Affairs hit by cyberattack on online services",
   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+ },
+ {
+  "id": "20261220-1156-australia-s-home-affairs-unit-hacked-in",
+  "at": "2026-12-20T11:56+08:00",
+  "status": "held",
+  "headline": "Australia’s Home Affairs Unit Hacked in Non-Stop Wave of Attacks",
+  "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
  }
 ]

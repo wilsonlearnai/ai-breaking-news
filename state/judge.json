@@ -1797,5 +1797,12 @@
   "audience_fit": 4,
   "reason": "Cyberattack on Australian Home Affairs online services, reported by multiple outlets 3 hours ago.",
   "outlets": 5
+ },
+ "affairs-attacks-australia-hacked-unit": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Australia's Home Affairs department hit by cyberattack amid unprecedented nationwide hack wave; portals offline.",
+  "outlets": 2
  }
 }
