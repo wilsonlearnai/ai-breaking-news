@@ -1,6 +1,27 @@
 {
- "generated_myt": "2026-12-20T11:56+08:00",
+ "generated_myt": "2026-12-20T12:16+08:00",
  "top": [
+  {
+   "key": "affairs-attack-australia-online-services",
+   "headline": "Australia’s Home Affairs hit by cyber attack on online services",
+   "score": 30,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "apple-claude-some-unable-users",
+   "headline": "Some users unable to sign in with Apple on the Claude iOS app",
+   "score": 16.9,
+   "bar": 12,
+   "outlets": 1
+  },
+  {
+   "key": "chatgpt-control-skydive-voice-windows",
+   "headline": "ChatGPT’s Skydive voice control is now on Windows",
+   "score": 16,
+   "bar": 12,
+   "outlets": 2
+  },
   {
    "key": "advice-beauty-but-give-good",
    "headline": "‘It’s me but not me’: can AI give good beauty advice?",
@@ -14,27 +35,6 @@
    "score": 15,
    "bar": 12,
    "outlets": 2
-  },
-  {
-   "key": "affairs-attacks-australia-hacked-unit",
-   "headline": "Australia’s Home Affairs Unit Hacked in Non-Stop Wave of Attacks",
-   "score": 15,
-   "bar": 12,
-   "outlets": 2
-  },
-  {
-   "key": "apple-claude-sign-unable-users",
-   "headline": "Some users unable to sign in with Apple on the Claude iOS app",
-   "score": 13.2,
-   "bar": 12,
-   "outlets": 1
-  },
-  {
-   "key": "bring-congress-huang-jensen-nvidia",
-   "headline": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
-   "score": 13,
-   "bar": 12,
-   "outlets": 1
   }
  ]
 }
