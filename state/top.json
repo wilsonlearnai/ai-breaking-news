@@ -1,15 +1,22 @@
 {
- "generated_myt": "2026-12-20T10:31+08:00",
+ "generated_myt": "2026-12-20T10:35+08:00",
  "top": [
   {
-   "key": "affairs-australia-cyberattack-online-services",
-   "headline": "Australia’s Home Affairs hit by cyberattack on online services",
-   "score": 35.3,
+   "key": "affairs-attack-australia-online-services",
+   "headline": "Australia’s Home Affairs hit by cyber attack on online services",
+   "score": 27.2,
    "bar": 12,
-   "outlets": 4
+   "outlets": 3
   },
   {
-   "key": "chips-rejects-remarks-taiwan-trump",
+   "key": "deport-groundwork-refugees-rubio-somali",
+   "headline": "Rubio lays groundwork to deport Somali refugees from US",
+   "score": 20,
+   "bar": 12,
+   "outlets": 3
+  },
+  {
+   "key": "china-chips-rejects-remarks-taiwan",
    "headline": "Taiwan rejects Trump’s remarks on ‘made in China’ AI chips",
    "score": 19,
    "bar": 12,
@@ -28,13 +35,6 @@
    "score": 16,
    "bar": 12,
    "outlets": 2
-  },
-  {
-   "key": "advice-beauty-but-give-good",
-   "headline": "‘It’s me but not me’: can AI give good beauty advice?",
-   "score": 16,
-   "bar": 12,
-   "outlets": 1
   }
  ]
 }
