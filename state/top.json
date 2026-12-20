@@ -1,17 +1,10 @@
 {
- "generated_myt": "2026-12-20T14:05+08:00",
+ "generated_myt": "2026-12-20T14:10+08:00",
  "top": [
   {
    "key": "advice-beauty-but-give-good",
    "headline": "‘It’s me but not me’: can AI give good beauty advice?",
    "score": 16,
-   "bar": 12,
-   "outlets": 1
-  },
-  {
-   "key": "apple-claude-sign-unable-users",
-   "headline": "Some users unable to sign in with Apple on the Claude iOS app",
-   "score": 15.1,
    "bar": 12,
    "outlets": 1
   },
@@ -28,6 +21,13 @@
    "score": 15,
    "bar": 12,
    "outlets": 2
+  },
+  {
+   "key": "apple-claude-some-unable-users",
+   "headline": "Some users unable to sign in with Apple on the Claude iOS app",
+   "score": 15.0,
+   "bar": 12,
+   "outlets": 1
   },
   {
    "key": "automations-chatgpt-issues-reviews-webhooks",
