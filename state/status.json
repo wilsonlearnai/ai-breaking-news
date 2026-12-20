@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-20T21:31+08:00",
+ "generated_myt": "2026-12-20T22:26+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-20T21:30+08:00",
+ "last_run_myt": "2026-12-20T22:25+08:00",
  "runs_24h": 293,
  "failed_runs_24h": 1,
  "avg_gap_min": 4.9,
- "max_gap_min": 5.3,
+ "max_gap_min": 10.0,
  "stories_24h": {
   "held": 6,
   "ready": 3
