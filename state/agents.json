@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-20T20:36:34+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50625865199",
+ "generated_myt": "2026-12-20T20:41:10+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50626386748",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-20T20:36:06+08:00",
-   "secs": 21.4,
-   "action": "Picked: Cyberattack disrupts Libyan state websites (2 outlet(s), AI: security 3/5)",
-   "story_id": "20261220-2035-cyberattack-disrupts-libyan-state-websit"
+   "last_myt": "2026-12-20T20:41:10+08:00",
+   "secs": 19.4,
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-20T11:11:46+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261220-1110-australia-s-home-affairs-hit-by-cyberatt"
-  },
   {
    "at": "2026-12-20T11:16:32+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261220-2035-cyberattack-disrupts-libyan-state-websit"
+  },
+  {
+   "at": "2026-12-20T20:41:10+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "secs": 19.4,
+   "story_id": null
   }
  ]
 }
