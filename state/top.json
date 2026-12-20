@@ -1,19 +1,19 @@
 {
- "generated_myt": "2026-12-21T03:10+08:00",
+ "generated_myt": "2026-12-21T03:15+08:00",
  "top": [
   {
-   "key": "export-passes-restrictions-scandal-senate",
+   "key": "nvidia-passes-restrictions-scandal-senate",
    "headline": "US Senate passes chip export restrictions in wake of Nvidia scandal",
-   "score": 25.0,
+   "score": 24.9,
    "bar": 12,
    "outlets": 3
   },
   {
    "key": "demands-faces-harsher-lenders-openai",
    "headline": "OpenAI faces harsher demands from lenders, FT reports",
-   "score": 22,
+   "score": 18,
    "bar": 12,
-   "outlets": 3
+   "outlets": 2
   },
   {
    "key": "advice-beauty-but-give-good",
@@ -23,9 +23,9 @@
    "outlets": 1
   },
   {
-   "key": "center-centre-develop-medical-research",
+   "key": "centre-develop-israel-medical-research",
    "headline": "Nvidia to help develop research centre with Israel's Sheba medical center",
-   "score": 14.4,
+   "score": 14.3,
    "bar": 12,
    "outlets": 1
   },
