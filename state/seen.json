@@ -653,5 +653,10 @@
   "key": "export-nvidia-restrictions-scandal-senate",
   "headline": "US Senate passes chip export restrictions in wake of Nvidia scandal",
   "at": "2026-12-21T02:05+08:00"
+ },
+ {
+  "key": "anthropic-block-claude-models-pretrain",
+  "headline": "Anthropic to block Claude from being used to pretrain new AI models",
+  "at": "2026-12-21T02:40+08:00"
  }
 ]

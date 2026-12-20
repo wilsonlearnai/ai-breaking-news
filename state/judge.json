@@ -1881,5 +1881,12 @@
   "audience_fit": 5,
   "reason": "US Senate passed chip export restrictions 1.8 hours ago, following Nvidia scandal; affects chips globally.",
   "outlets": 3
+ },
+ "anthropic-block-claude-models-pretrain": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Anthropic new policy barring Claude use to pretrain rival AI models, reported 0.4 hours ago.",
+  "outlets": 1
  }
 }

@@ -1,0 +1,83 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is Anthropic's decision to block Claude from helping pretrain new AI models.",
+ "slide_plan_reason": "One poster states Anthropic's block on Claude helping with AI model pretraining work.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Anthropic 宣布\nClaude 不再协助\n预训练新模型",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Anthropic Claude logo app",
+   "bg_query": "Anthropic office building",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月21日 —— Anthropic 宣布，旗下 Claude 将不再协助 AI 研究人员预训练（pretrain）新的 AI model。",
+  "据 Anthropic 联合创办人 Sam McCandlish 在博客文章中说，公司下一个 Opus model 将阻止「LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes」相关工作。",
+  "「I don't want Claude to help build dangerous models without safeguards, or to feed an intelligence explosion that humans can't control.」McCandlish 在博客文章中写道。",
+  "Anthropic 表示，金融模型、推荐系统或防欺诈工具方面的工作仍然允许。",
+  "SpaceX CEO Elon Musk 在 X 上回应称，过去这类 safeguards 的影响范围过大。Hugging Face CEO Clement Delangue 则表示此举会伤害合法的 AI 研究。",
+  "Anthropic 在博客文章中说，预期这个做法不受欢迎，并知道已令部分客户感到不满。",
+  "来源：CNBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Anthropic"
+ ],
+ "facts": [
+  {
+   "claim": "Claude will not help AI researchers pre-train new AI models",
+   "verbatim": "Anthropic's Claude will not help AI researchers pre-train new AI models, a move the company said would help prevent unsafe or uncontrollable advances in AI.",
+   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+  },
+  {
+   "claim": "Next Opus model blocks work on pretraining areas; McCandlish wrote blog post",
+   "verbatim": "The company's next Opus model will block work on \"LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes,\" Anthropic co-founder Sam McCandlish wrote in a blog post",
+   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+  },
+  {
+   "claim": "McCandlish quote",
+   "verbatim": "I don't want Claude to help build dangerous models without safeguards, or to feed an intelligence explosion that humans can't control,",
+   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+  },
+  {
+   "claim": "Allowed work remains",
+   "verbatim": "Work on financial models, recommendation systems, or fraud prevention tools will still be allowed.",
+   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+  },
+  {
+   "claim": "Musk reaction",
+   "verbatim": "the blast radius of these 'safeguards' has been way too large, creating issues even for AI or other work that is not directly competitive with Anthropic,\" SpaceX CEO Elon Musk wrote on X",
+   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+  },
+  {
+   "claim": "Delangue reaction",
+   "verbatim": "Hugging Face CEO Clement Delangue replied to McCandlish, saying that the move would hurt legitimate AI research.",
+   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+  },
+  {
+   "claim": "Anthropic expected pushback",
+   "verbatim": "We expect this approach to be unpopular, and we know it's already frustrated some of our customers,",
+   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+  }
+ ]
+}
