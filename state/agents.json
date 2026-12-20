@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-20T17:32:21+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50607828072",
+ "generated_myt": "2026-12-20T17:37:29+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50608308045",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-20T17:31:28+08:00",
-   "secs": 25.1,
-   "action": "Picked: IKEA customer info exposed after data breach at third-party vendor Yotpo (2 outlet(s), AI: security 3/5)",
-   "story_id": "20261220-1731-ikea-customer-info-exposed-after-data-br"
+   "last_myt": "2026-12-20T17:36:21+08:00",
+   "secs": 24.6,
+   "action": "Picked: Fahmi: No Savings Theft Due To Cyberattacks (5 outlet(s), AI: security 5/5)",
+   "story_id": "20261220-1735-fahmi-no-savings-theft-due-to-cyberattac"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-20T17:32:15+08:00",
+   "last_myt": "2026-12-20T17:37:19+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261220-1731-ikea-customer-info-exposed-after-data-br"
+   "story_id": "20261220-1735-fahmi-no-savings-theft-due-to-cyberattac"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-20T17:32:15+08:00",
+   "last_myt": "2026-12-20T17:37:19+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261220-1731-ikea-customer-info-exposed-after-data-br"
+   "story_id": "20261220-1735-fahmi-no-savings-theft-due-to-cyberattac"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-20T17:32:17+08:00",
-   "secs": 1.2,
-   "action": "no real photo found for the poster",
-   "story_id": "20261220-1731-ikea-customer-info-exposed-after-data-br"
+   "status": "ok",
+   "last_myt": "2026-12-20T17:37:05+08:00",
+   "secs": 12.4,
+   "action": "Rendered 1 slides",
+   "story_id": "20261220-1735-fahmi-no-savings-theft-due-to-cyberattac"
   },
   "reviewer": {
-   "status": "error",
-   "last_myt": "2026-12-20T17:32:17+08:00",
-   "secs": 0.0,
-   "action": "Review failed: no slides to review",
-   "story_id": "20261220-1731-ikea-customer-info-exposed-after-data-br"
+   "status": "ok",
+   "last_myt": "2026-12-20T17:37:29+08:00",
+   "secs": 3.4,
+   "action": "Fixed after 1 rewrite",
+   "story_id": "20261220-1735-fahmi-no-savings-theft-due-to-cyberattac"
   },
   "publisher": {
    "status": "held",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-19T22:16:26+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 33.9,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-19T22:45:20+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "24/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 559.9,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-19T22:51:47+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Spain’s rail operator Renfe hit by cyberattack (2 outlet(s), AI: security 4/5)",
-   "secs": 22.4,
-   "story_id": "20261219-2251-spain-s-rail-operator-renfe-hit-by-cyber"
-  },
-  {
-   "at": "2026-12-19T22:52:02+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · Renfe confirmed a cyberattack that exposed customer emails, phone numbers and loyalty passwords. · One standalone fact: Renf",
-   "secs": 8.9,
-   "story_id": "20261219-2251-spain-s-rail-operator-renfe-hit-by-cyber"
-  },
-  {
-   "at": "2026-12-19T22:52:02+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261219-2251-spain-s-rail-operator-renfe-hit-by-cyber"
-  },
-  {
-   "at": "2026-12-19T22:52:20+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 1.4,
-   "story_id": "20261219-2251-spain-s-rail-operator-renfe-hit-by-cyber"
-  },
-  {
-   "at": "2026-12-19T22:52:27+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261219-2251-spain-s-rail-operator-renfe-hit-by-cyber"
-  },
-  {
-   "at": "2026-12-19T22:56:02+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 15.0,
-   "story_id": null
-  },
   {
    "at": "2026-12-19T23:06:09+08:00",
    "agent": "scout",
@@ -525,6 +461,70 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261220-1731-ikea-customer-info-exposed-after-data-br"
+  },
+  {
+   "at": "2026-12-20T17:36:21+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Fahmi: No Savings Theft Due To Cyberattacks (5 outlet(s), AI: security 5/5)",
+   "secs": 24.6,
+   "story_id": "20261220-1735-fahmi-no-savings-theft-due-to-cyberattac"
+  },
+  {
+   "at": "2026-12-20T17:36:42+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is minister Fahmi Fadzil saying no savings have been stolen through cyber · One poster states the",
+   "secs": 16.2,
+   "story_id": "20261220-1735-fahmi-no-savings-theft-due-to-cyberattac"
+  },
+  {
+   "at": "2026-12-20T17:36:42+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'At present, there have been no incidents resulting' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261220-1735-fahmi-no-savings-theft-due-to-cyberattac"
+  },
+  {
+   "at": "2026-12-20T17:37:05+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 12.4,
+   "story_id": "20261220-1735-fahmi-no-savings-theft-due-to-cyberattac"
+  },
+  {
+   "at": "2026-12-20T17:37:10+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'At present, there have been no incidents resul",
+   "secs": 5.0,
+   "story_id": "20261220-1735-fahmi-no-savings-theft-due-to-cyberattac"
+  },
+  {
+   "at": "2026-12-20T17:37:19+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261220-1735-fahmi-no-savings-theft-due-to-cyberattac"
+  },
+  {
+   "at": "2026-12-20T17:37:19+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261220-1735-fahmi-no-savings-theft-due-to-cyberattac"
+  },
+  {
+   "at": "2026-12-20T17:37:29+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Fixed after 1 rewrite",
+   "secs": 3.4,
+   "story_id": "20261220-1735-fahmi-no-savings-theft-due-to-cyberattac"
   }
  ]
 }

@@ -1846,5 +1846,12 @@
   "audience_fit": 3,
   "reason": "New data breach at vendor Yotpo exposing IKEA Singapore customer data; multiple retailers affected.",
   "outlets": 2
+ },
+ "bazooka-family-matter-protect-scams": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Advice explainer on family safe words against AI scams; no new event.",
+  "outlets": 1
  }
 }

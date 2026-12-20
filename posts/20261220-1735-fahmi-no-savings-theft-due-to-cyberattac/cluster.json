@@ -1,0 +1,73 @@
+{
+ "key": "cyberattacks-due-fahmi-savings-theft",
+ "score": 26,
+ "outlets": 5,
+ "tech": 3,
+ "my": true,
+ "age_h": 5.3,
+ "headline": "Fahmi: No Savings Theft Due To Cyberattacks",
+ "first_seen": "2026-12-20T04:20:00+00:00",
+ "sources": [
+  {
+   "outlet": "Lowyat.NET",
+   "title": "Fahmi: No Savings Theft Due To Cyberattacks",
+   "url": "https://www.lowyat.net/2026/411977/fahmi-no-savings-theft-cyberattacks/",
+   "date": "2026-12-20T08:12:46+00:00",
+   "summary": "A couple of days ago, the National Security Council (MKN) announced the raising of Malaysia’s National Cybersecurity Threat Level from Moderate to Alert in the next few days. Bank Negara Malaysia (BNM) has also directed financial institutions to strengthen their own cybersecurity measures. Many banks are going through disruptions of their own, but amid these […] The post Fahmi: No Savings Theft Due To Cyberattacks appeared first on Lowyat.NET .",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.79
+  },
+  {
+   "outlet": "The Edge Malaysia",
+   "title": "Fahmi: Banking system safe, no theft of savings due to cyberattacks",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nbXdnbnkzaWw2VmlZNDdfVTlNcWxHS0lzMUZWNnNhZThzc2owUGFiWjdGdnhYOG5aMlNRcUszSWUxTzlNcmluSi1fTEdDRi1C?oc=5",
+   "date": "2026-12-20T06:29:48+00:00",
+   "summary": "Fahmi: Banking system safe, no theft of savings due to cyberattacks The Edge Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.76
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "Malaysia says banking system secure, no reported theft of savings through cyberattacks",
+   "url": "https://www.channelnewsasia.com/asia/malaysia-says-banking-system-secure-no-reported-theft-savings-through-cyberattacks-6727811",
+   "date": "2026-12-20T07:48:51+00:00",
+   "summary": "Communications Minister Fahmi Fadzil dismissed claims circulating on social media that money had been stolen from bank accounts through cyber intrusions.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--2WnYNma5--/c_crop,h_449,w_799,x_1,y_38/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-05-04T080105Z_2_LYNXMPEM430E0_RTROPTP_3_MARKETS-MALAYSIA-FIXING.JPG?itok=AA1pH4kI",
+   "readable": true,
+   "rel": 0.75
+  },
+  {
+   "outlet": "NST",
+   "title": "Malaysia's banking system safe, no cyber theft reported, says Fahmi",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeUNZVi1TSU03dXh5WUFZeGRRb1JsY0ZOUk5CYmYxdThJOVNDdXUwZUZmUDUyY0dENllFNDlXcEJqQjdwUnFlT1dlbmxWVG5yRUNVN2JSYXJzcnpvQTVtb2diZFBUMEdLV2tOckVlSG94N0c3UFJMTGlfWHdKXzFENm1wZmdFeUFfQ0NwSTY0Y2xIMWFWdkV2TU8wOV9iTlVpQXZQLTNOTl9vMkhuazQ5LU5aTC1KZ9IBuwFBVV95cUxQd0lxVTFYNjh2Mmx2SGxHNWM3aHF3Tm5WcFNJaFBEMWswWFJkcmV4SWl2MmlaNlQwUmg4WWpiY2dTTDBtcS1ycmN6ajlORVdLU3FiajVRNnVaTExNQkljOHdvUDVsWldHVGtVTVpqVXptTzg3V3F2TWhqeEdvWk50WTZBclF2U0dDRGpKSHY5bnZjdmh0Z0o0aTFMUlVOZWdUVFg2eEdrY2JueEltTkdZLVR2MHFKSm5hN1ow?oc=5",
+   "date": "2026-12-20T07:55:35+00:00",
+   "summary": "Malaysia's banking system safe, no cyber theft reported, says Fahmi NST Online",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.62
+  },
+  {
+   "outlet": "The Star",
+   "title": "Bank savings safe, no theft from network intrusions so far, says Fahmi",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNzNsZzJkQmZKMFpXU2xfTmsySVNXNy16RDFrUFNQMkltRThqRFZ2WXVPZHJXaFFTM2hJN0w4b3ZxXzcwdHloeklURFVRTXZUMmk5MkJGZDBXTy1UMWFrV09rXy1Fa1U0Mm12dXhxOVRmZFFuNXB2QXR4LS1LWmx1NHRJb3FRYmRjMm14cGd1dF9lRUg1RnNkb2pERUdQZlA2WWxUakotUTFQNlMtdlRrejZOaUN4TUs2SEE?oc=5",
+   "date": "2026-12-20T04:20:00+00:00",
+   "summary": "Bank savings safe, no theft from network intrusions so far, says Fahmi The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.56
+  }
+ ],
+ "lane": "multi",
+ "bar": 8,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "Malaysian minister says banking safe amid raised national cyber threat level; Malaysia story.",
+  "outlets": 5
+ }
+}

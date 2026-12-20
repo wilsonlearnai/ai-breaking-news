@@ -887,5 +887,12 @@
   "status": "held",
   "headline": "IKEA customer info exposed after data breach at third-party vendor Yotpo",
   "why": "no real photo found for the poster"
+ },
+ {
+  "id": "20261220-1735-fahmi-no-savings-theft-due-to-cyberattac",
+  "at": "2026-12-20T17:35+08:00",
+  "status": "ready",
+  "headline": "Fahmi: No Savings Theft Due To Cyberattacks",
+  "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'At present, there have been no incidents resulting' (translate it into Chinese))"
  }
 ]

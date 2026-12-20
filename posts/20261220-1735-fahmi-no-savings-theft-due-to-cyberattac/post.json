@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "20 DEC 2026",
+  "kicker": "AI 快讯 · 马来西亚",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Fahmi 称银行系统\n安全，无储蓄\n因网络攻击被盗",
+   "layout": "poster",
+   "source": "Lowyat.NET",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261220-1735-fahmi-no-savings-theft-due-to-cyberattac/web_b48e3c0f.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/4/42/Central_Bank_of_Malaysia_headquarters%2C_Kuala_Lumpur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261220-1735-fahmi-no-savings-theft-due-to-cyberattac/photo2.jpg",
+   "bg_credit": "背景：CNA Tech",
+   "_bg_src": "https://dam.mediacorp.sg/image/upload/s--tp3nNuMB--/c_crop,h_449,w_799,x_1,y_38/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-05-04T080105Z_2_LYNXMPEM430E0_RTROPTP_3_MARKETS-MALAYSIA-FIXING.JPG?itok=2pm0uXra",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261220-1735-fahmi-no-savings-theft-due-to-cyberattac/cut_main.png"
+  }
+ ]
+}
