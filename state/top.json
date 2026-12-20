@@ -1,10 +1,10 @@
 {
- "generated_myt": "2026-12-21T03:05+08:00",
+ "generated_myt": "2026-12-21T03:10+08:00",
  "top": [
   {
-   "key": "nvidia-passes-restrictions-scandal-senate",
+   "key": "export-passes-restrictions-scandal-senate",
    "headline": "US Senate passes chip export restrictions in wake of Nvidia scandal",
-   "score": 25.1,
+   "score": 25.0,
    "bar": 12,
    "outlets": 3
   },
@@ -23,16 +23,16 @@
    "outlets": 1
   },
   {
-   "key": "develop-israel-medical-nvidia-research",
+   "key": "center-centre-develop-medical-research",
    "headline": "Nvidia to help develop research centre with Israel's Sheba medical center",
-   "score": 14.5,
+   "score": 14.4,
    "bar": 12,
    "outlets": 1
   },
   {
    "key": "anthropic-block-claude-models-pretrain",
    "headline": "Anthropic to block Claude from being used to pretrain new AI models",
-   "score": 14.2,
+   "score": 14.1,
    "bar": 12,
    "outlets": 1
   }
