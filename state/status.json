@@ -1,14 +1,15 @@
 {
- "generated_myt": "2026-12-20T15:31+08:00",
+ "generated_myt": "2026-12-20T16:35+08:00",
  "workflow_state": "active",
- "runs_1h": 12,
- "last_run_myt": "2026-12-20T15:30+08:00",
- "runs_24h": 293,
+ "runs_1h": 13,
+ "last_run_myt": "2026-12-20T16:35+08:00",
+ "runs_24h": 294,
  "failed_runs_24h": 1,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.3,
  "stories_24h": {
-  "held": 4
+  "held": 4,
+  "ready": 1
  },
  "stories": [
   {
@@ -34,8 +35,23 @@
    "status": "held",
    "headline": "Australia’s Home Affairs Unit Hacked in Non-Stop Wave of Attacks",
    "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-20T15:55+08:00",
+   "status": "ready",
+   "headline": "Malaysia says banking system secure, no reported theft of savings through cyberattacks",
+   "why": ""
   }
  ],
- "failing_feeds": {},
+ "failing_feeds": {
+  "NST": "HTTP Error 503: Service Unavailable",
+  "The Star": "HTTP Error 503: Service Unavailable",
+  "BusinessToday": "HTTP Error 503: Service Unavailable",
+  "The Star Tech": "HTTP Error 503: Service Unavailable",
+  "Outage news": "HTTP Error 503: Service Unavailable",
+  "Straits Times Tech": "HTTP Error 503: Service Unavailable",
+  "The Edge Malaysia": "HTTP Error 503: Service Unavailable",
+  "Reuters": "HTTP Error 429: Too Many Requests"
+ },
  "open_problems": {}
 }
