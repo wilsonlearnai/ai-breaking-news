@@ -1,16 +1,9 @@
 {
- "generated_myt": "2026-12-20T08:46+08:00",
+ "generated_myt": "2026-12-20T08:50+08:00",
  "top": [
   {
    "key": "congress-grilling-lutnick-next-nvidia",
    "headline": "What’s next for Nvidia after Lutnick’s grilling in Congress",
-   "score": 21,
-   "bar": 12,
-   "outlets": 2
-  },
-  {
-   "key": "consulted-national-nvidia-officials-security",
-   "headline": "Nvidia board consulted US national security officials before Huang’s return",
    "score": 21,
    "bar": 12,
    "outlets": 2
@@ -32,9 +25,16 @@
   {
    "key": "apple-claude-sign-unable-users",
    "headline": "Some users unable to sign in with Apple on the Claude iOS app",
-   "score": 16.4,
+   "score": 16.3,
    "bar": 12,
    "outlets": 1
+  },
+  {
+   "key": "chatgpt-control-skydive-voice-windows",
+   "headline": "ChatGPT’s Skydive voice control is now on Windows",
+   "score": 16,
+   "bar": 12,
+   "outlets": 2
   }
  ]
 }
