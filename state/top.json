@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-20T08:50+08:00",
+ "generated_myt": "2026-12-20T08:55+08:00",
  "top": [
   {
    "key": "congress-grilling-lutnick-next-nvidia",
@@ -9,7 +9,14 @@
    "outlets": 2
   },
   {
-   "key": "china-chips-rejects-remarks-taiwan",
+   "key": "consulted-national-nvidia-officials-security",
+   "headline": "Nvidia board consulted US national security officials before Huang’s return",
+   "score": 21,
+   "bar": 12,
+   "outlets": 2
+  },
+  {
+   "key": "chips-rejects-remarks-taiwan-trump",
    "headline": "Taiwan rejects Trump’s remarks on ‘made in China’ AI chips",
    "score": 19,
    "bar": 12,
@@ -23,18 +30,11 @@
    "outlets": 3
   },
   {
-   "key": "apple-claude-sign-unable-users",
+   "key": "apple-claude-some-unable-users",
    "headline": "Some users unable to sign in with Apple on the Claude iOS app",
-   "score": 16.3,
+   "score": 16.2,
    "bar": 12,
    "outlets": 1
-  },
-  {
-   "key": "chatgpt-control-skydive-voice-windows",
-   "headline": "ChatGPT’s Skydive voice control is now on Windows",
-   "score": 16,
-   "bar": 12,
-   "outlets": 2
   }
  ]
 }
