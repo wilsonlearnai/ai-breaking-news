@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-21T02:44:06+08:00",
+ "generated_myt": "2026-12-21T02:44:10+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50664539830",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-21T02:07:10+08:00",
+   "last_myt": "2026-12-21T02:44:10+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261221-0205-us-senate-passes-chip-export-restriction"
+   "story_id": "20261221-0240-anthropic-to-block-claude-from-being-use"
   }
  },
  "history": [
-  {
-   "at": "2026-12-20T17:31:28+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: IKEA customer info exposed after data breach at third-party vendor Yotpo (2 outlet(s), AI: security 3/5)",
-   "secs": 25.1,
-   "story_id": "20261220-1731-ikea-customer-info-exposed-after-data-br"
-  },
   {
    "at": "2026-12-20T17:31:42+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 121.8,
+   "story_id": "20261221-0240-anthropic-to-block-claude-from-being-use"
+  },
+  {
+   "at": "2026-12-21T02:44:10+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261221-0240-anthropic-to-block-claude-from-being-use"
   }
  ]
