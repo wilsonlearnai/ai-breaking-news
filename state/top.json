@@ -1,19 +1,12 @@
 {
- "generated_myt": "2026-12-20T12:20+08:00",
+ "generated_myt": "2026-12-20T12:25+08:00",
  "top": [
   {
-   "key": "apple-claude-some-unable-users",
+   "key": "apple-claude-sign-unable-users",
    "headline": "Some users unable to sign in with Apple on the Claude iOS app",
    "score": 16.8,
    "bar": 12,
    "outlets": 1
-  },
-  {
-   "key": "chatgpt-control-skydive-voice-windows",
-   "headline": "ChatGPT’s Skydive voice control is now on Windows",
-   "score": 16,
-   "bar": 12,
-   "outlets": 2
   },
   {
    "key": "advice-beauty-but-give-good",
@@ -32,7 +25,14 @@
   {
    "key": "clicking-gemini-google-take-typing",
    "headline": "Google's Gemini can now take over the clicking and typing on your Mac",
-   "score": 13.7,
+   "score": 13.6,
+   "bar": 12,
+   "outlets": 2
+  },
+  {
+   "key": "conversations-public-record-release-walks",
+   "headline": "Apple walks back release of AI tools that record public conversations",
+   "score": 12.6,
    "bar": 12,
    "outlets": 2
   }
