@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and not cut off, and its wording is fine. The photo is the problem: it shows a crowd at the Capitol that looks like a riot or rally, which doesn't fit a chip export bill. It must be replaced before posting.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: caption has an untranslated English phrase: 'Passing these bills is a critical step forward to ' (translate it into Chinese)",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 0,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture shows the Capitol with a large crowd in red caps and flags. It looks like the 6 January riot or a rally, which has nothing to do with a chip export bill. It would mislead readers and carries political baggage.",
+   "fix": "Replace it with a neutral photo of the Capitol building with no crowd, or a photo of chips or Nvidia, that fits the chip export control story."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

@@ -1,0 +1,53 @@
+{
+ "key": "export-nvidia-restrictions-scandal-senate",
+ "score": 26.1,
+ "outlets": 3,
+ "tech": 8,
+ "my": false,
+ "age_h": 1.9,
+ "headline": "US Senate passes chip export restrictions in wake of Nvidia scandal",
+ "first_seen": "2026-12-20T16:11:00+00:00",
+ "sources": [
+  {
+   "outlet": "Straits Times Tech",
+   "title": "US Senate passes chip export restrictions in wake of Nvidia scandal",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNejdaV1U1OVZYZ1pCblBiTkNvdFlwWDJrSXM4MTFURzBZWkV5b3VEVFI5TGhOaWZoQnZsSWNSelF6Y0pLV3hna3U0a2ZLbHFhNXRtU2k2bS1lMG5NY0xpWGpfa3BwVk1tOFlZZktpNDFlTWJSXzh6VkFnWDZQVE02bGlneTN4N0hDOGRxX05CWUp4UlpReGF5Z1lkRmUwUjBhc0RpamppVjFSNHM5NFI1OTRCMXhMSi1UMXBsajZGTTlWc2pKWjhjSldZeEJRXzVHVGdJ?oc=5",
+   "date": "2026-12-20T16:11:00+00:00",
+   "summary": "US Senate passes chip export restrictions in wake of Nvidia scandal The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.87
+  },
+  {
+   "outlet": "NST",
+   "title": "US Senate passes chip export restrictions in wake of Nvidia scandal",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNM0VMdFZabXF2Z05zTzVvT08zSUI3Tkw4RmFQSEtTbGpTcVR0RGVLR0NVLW1GQ3dwRmxKTWE0WV92cW5xb3RfZ3d1bEdmcnBWOUJHZnhJQmpndXJMYWNkTUpBSWlMMUtscGZENE9rZHU0dGYycGtPdkdVako1RFNESzBod05wYjhXTzVHNlpuaURWNlFIcE10aWt5cmNNOGdZblpwS1BiY0s5VUEwLXRtdUxn0gG3AUFVX3lxTE9RWl9VcnE5anN1S19MV1VuTzV3cVFYdnc4MEV3ZEQ5cXREUVMwRVUyOXBFN2VvY04yMmx1M19uaXZpekt0Rm1RN1FQQzYwNnZzOHFSREV5NnpaLTRKUTM1VFRISGx5eVUtcHJCZllaRXdmYnQ1VnNkbjFGX0dKRHpiYWZOajBKZTNOY3EzREdsVVBTMTBNM0E0S2ZObjg1VlFZeWRyak9hTjdzUGhyVld0RmNqQXVrTQ?oc=5",
+   "date": "2026-12-20T16:17:18+00:00",
+   "summary": "US Senate passes chip export restrictions in wake of Nvidia scandal NST Online",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.87
+  },
+  {
+   "outlet": "CNBC",
+   "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+   "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "date": "2026-12-20T17:39:54+00:00",
+   "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.61
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 5,
+  "reason": "US Senate passed chip export restrictions 1.8 hours ago, following Nvidia scandal; affects chips globally.",
+  "outlets": 3
+ }
+}

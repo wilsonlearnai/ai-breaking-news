@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-21T02:00:44+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50660011129",
+ "generated_myt": "2026-12-21T02:07:05+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50660733758",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-21T01:59:34+08:00",
-   "secs": 20.7,
+   "last_myt": "2026-12-21T02:06:00+08:00",
+   "secs": 14.7,
    "action": "Picked: US Senate passes chip export restrictions in wake of Nvidia scandal (3 outlet(s), AI: policy 5/5)",
-   "story_id": "20261221-0159-us-senate-passes-chip-export-restriction"
+   "story_id": "20261221-0205-us-senate-passes-chip-export-restriction"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-21T02:00:36+08:00",
+   "last_myt": "2026-12-21T02:07:04+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261221-0159-us-senate-passes-chip-export-restriction"
+   "story_id": "20261221-0205-us-senate-passes-chip-export-restriction"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-21T02:00:36+08:00",
+   "last_myt": "2026-12-21T02:07:04+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261221-0159-us-senate-passes-chip-export-restriction"
+   "story_id": "20261221-0205-us-senate-passes-chip-export-restriction"
   },
   "designer": {
-   "status": "error",
-   "last_myt": "2026-12-21T02:00:40+08:00",
-   "secs": 3.9,
-   "action": "render failed (exit -11): no error text (will retry at the next check)",
-   "story_id": "20261221-0159-us-senate-passes-chip-export-restriction"
+   "status": "held",
+   "last_myt": "2026-12-21T02:07:05+08:00",
+   "secs": 1.2,
+   "action": "no real photo found for the poster",
+   "story_id": "20261221-0205-us-senate-passes-chip-export-restriction"
   },
   "reviewer": {
-   "status": "held",
-   "last_myt": "2026-12-21T02:00:28+08:00",
-   "secs": 3.2,
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'Passing these bills is a critical step forward",
-   "story_id": "20261221-0159-us-senate-passes-chip-export-restriction"
+   "status": "error",
+   "last_myt": "2026-12-21T02:07:05+08:00",
+   "secs": 0.0,
+   "action": "Review failed: no slides to review",
+   "story_id": "20261221-0205-us-senate-passes-chip-export-restriction"
   },
   "publisher": {
    "status": "skipped",
@@ -46,78 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-20T15:56:27+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · One clear official statement: no reported theft of savings via cyberattacks. · The single standalone fact is Fahmi's stateme",
-   "secs": 14.8,
-   "story_id": "20261220-1555-malaysia-says-banking-system-secure-no-r"
-  },
-  {
-   "at": "2026-12-20T15:56:27+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261220-1555-malaysia-says-banking-system-secure-no-r"
-  },
-  {
-   "at": "2026-12-20T15:56:45+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 6.4,
-   "story_id": "20261220-1555-malaysia-says-banking-system-secure-no-r"
-  },
-  {
-   "at": "2026-12-20T15:56:50+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good (1 small notes)",
-   "secs": 5.1,
-   "story_id": "20261220-1555-malaysia-says-banking-system-secure-no-r"
-  },
-  {
-   "at": "2026-12-20T15:57:08+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhKawZvJNbD/",
-   "secs": null,
-   "story_id": "20261220-1555-malaysia-says-banking-system-secure-no-r"
-  },
-  {
-   "at": "2026-12-20T16:01:44+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 40.4,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-20T16:45:42+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Canada’s Alberta province says cyberattack may affect 350,000 people (2 outlet(s), AI: security 4/5)",
-   "secs": 20.9,
-   "story_id": "20261220-1645-canada-s-alberta-province-says-cyberatta"
-  },
-  {
-   "at": "2026-12-20T16:46:01+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single striking fact is that about 350,000 people may be affected by the Alberta government cybe · One poster states who",
-   "secs": 13.6,
-   "story_id": "20261220-1645-canada-s-alberta-province-says-cyberatta"
-  },
-  {
-   "at": "2026-12-20T16:46:01+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261220-1645-canada-s-alberta-province-says-cyberatta"
-  },
   {
    "at": "2026-12-20T16:46:30+08:00",
    "agent": "designer",
@@ -525,6 +453,78 @@
    "action": "Telegram sent; not posted (error)",
    "secs": null,
    "story_id": "20261221-0159-us-senate-passes-chip-export-restriction"
+  },
+  {
+   "at": "2026-12-21T02:06:00+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: US Senate passes chip export restrictions in wake of Nvidia scandal (3 outlet(s), AI: policy 5/5)",
+   "secs": 14.7,
+   "story_id": "20261221-0205-us-senate-passes-chip-export-restriction"
+  },
+  {
+   "at": "2026-12-21T02:06:23+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is the Senate's unanimous passage of the chip export control bills. · One poster: Senate unanimou",
+   "secs": 17.8,
+   "story_id": "20261221-0205-us-senate-passes-chip-export-restriction"
+  },
+  {
+   "at": "2026-12-21T02:06:23+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Passing these bills is a critical step forward to ' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261221-0205-us-senate-passes-chip-export-restriction"
+  },
+  {
+   "at": "2026-12-21T02:06:51+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 17.2,
+   "story_id": "20261221-0205-us-senate-passes-chip-export-restriction"
+  },
+  {
+   "at": "2026-12-21T02:06:56+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'Passing these bills is a critical step forward",
+   "secs": 4.3,
+   "story_id": "20261221-0205-us-senate-passes-chip-export-restriction"
+  },
+  {
+   "at": "2026-12-21T02:07:04+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261221-0205-us-senate-passes-chip-export-restriction"
+  },
+  {
+   "at": "2026-12-21T02:07:04+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261221-0205-us-senate-passes-chip-export-restriction"
+  },
+  {
+   "at": "2026-12-21T02:07:05+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 1.2,
+   "story_id": "20261221-0205-us-senate-passes-chip-export-restriction"
+  },
+  {
+   "at": "2026-12-21T02:07:05+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.0,
+   "story_id": "20261221-0205-us-senate-passes-chip-export-restriction"
   }
  ]
 }
