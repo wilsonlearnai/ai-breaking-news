@@ -1,10 +1,10 @@
 {
- "generated_myt": "2026-12-20T12:35+08:00",
+ "generated_myt": "2026-12-20T12:40+08:00",
  "top": [
   {
    "key": "apple-claude-some-unable-users",
    "headline": "Some users unable to sign in with Apple on the Claude iOS app",
-   "score": 16.6,
+   "score": 16.5,
    "bar": 12,
    "outlets": 1
   },
@@ -25,14 +25,14 @@
   {
    "key": "clicking-gemini-google-take-typing",
    "headline": "Google's Gemini can now take over the clicking and typing on your Mac",
-   "score": 13.4,
+   "score": 13.3,
    "bar": 12,
    "outlets": 2
   },
   {
-   "key": "conversations-public-record-release-tools",
+   "key": "apple-conversations-public-record-release",
    "headline": "Apple walks back release of AI tools that record public conversations",
-   "score": 12.4,
+   "score": 12.3,
    "bar": 12,
    "outlets": 2
   }
