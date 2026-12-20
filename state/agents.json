@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-20T17:37:29+08:00",
+ "generated_myt": "2026-12-20T17:37:54+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50608308045",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261220-1735-fahmi-no-savings-theft-due-to-cyberattac"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-20T17:32:21+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-20T17:37:54+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261220-1731-ikea-customer-info-exposed-after-data-br"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhKmR23EQ9Z/",
+   "story_id": "20261220-1735-fahmi-no-savings-theft-due-to-cyberattac"
   }
  },
  "history": [
-  {
-   "at": "2026-12-19T23:06:09+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 15.4,
-   "story_id": null
-  },
   {
    "at": "2026-12-20T01:16:32+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Fixed after 1 rewrite",
    "secs": 3.4,
+   "story_id": "20261220-1735-fahmi-no-savings-theft-due-to-cyberattac"
+  },
+  {
+   "at": "2026-12-20T17:37:54+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhKmR23EQ9Z/",
+   "secs": null,
    "story_id": "20261220-1735-fahmi-no-savings-theft-due-to-cyberattac"
   }
  ]
