@@ -1811,5 +1811,12 @@
   "audience_fit": 3,
   "reason": "Opinion piece on national cyber strategy; refers to an earlier 3 November event, no new development.",
   "outlets": 2
+ },
+ "attacks-australia-hackpocalypse-summer-taylor": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Opinion/explainer column on Australian cyber-attacks; no single concrete new event, Australia-focused.",
+  "outlets": 1
  }
 }
