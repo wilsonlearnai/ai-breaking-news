@@ -1,0 +1,78 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single fact is IKEA Singapore confirming customer data was downloaded in a breach at vendor Yotpo.",
+ "slide_plan_reason": "One standalone fact: IKEA Singapore says Yotpo breach exposed customer data.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "IKEA Singapore\n客户数据\n因 Yotpo 外泄",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "IKEA Singapore store",
+   "bg_query": "IKEA Singapore website",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "新加坡,12月20日 —— IKEA Singapore 宣布,其第三方服务供应商 Yotpo 发生数据泄露,部分客户数据被下载。",
+  "IKEA Singapore 表示,Yotpo 负责管理其网站上的产品评论和评分。公司在 12月14日 获知此事,有未经授权方进入系统。",
+  "被下载的数据包括名字和姓氏首字母、email 地址、国家、评论、评分、IKEA 订单号码和日期。",
+  "IKEA Singapore 表示,事件已受控,目前没有迹象显示付款资料、密码或其他数据受影响。",
+  "「Further investigations are ongoing, and we're putting additional safety measures in place」IKEA Singapore 发言人说。",
+  "此前,Beyond The Vines 和 Robinsons 也通报了涉及同一家第三方服务供应商的数据泄露。",
+  "来源:CNA"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#数据泄露"
+ ],
+ "facts": [
+  {
+   "claim": "IKEA Singapore said Yotpo breach on Dec 20",
+   "verbatim": "IKEA Singapore said on Sunday (Dec 20) that it has been informed of a data breach at Yotpo, a third-party service provider that manages product reviews and ratings on its website.",
+   "url": "https://www.channelnewsasia.com/singapore/ikea-singapore-customer-data-exposed-data-breach-yotpo-6727826"
+  },
+  {
+   "claim": "Notified Dec 14, unauthorised party downloaded data",
+   "verbatim": "it was notified of the breach on Dec 14, that an unauthorised party had accessed its systems and downloaded some customer data.",
+   "url": "https://www.channelnewsasia.com/singapore/ikea-singapore-customer-data-exposed-data-breach-yotpo-6727826"
+  },
+  {
+   "claim": "Data types",
+   "verbatim": "first names and the first letter of last names, email addresses, country, reviews, ratings, IKEA order numbers and dates",
+   "url": "https://www.channelnewsasia.com/singapore/ikea-singapore-customer-data-exposed-data-breach-yotpo-6727826"
+  },
+  {
+   "claim": "Contained, no payment details affected",
+   "verbatim": "The breach has been contained and there is no indication that payment details, passwords or any other data were affected, it added.",
+   "url": "https://www.channelnewsasia.com/singapore/ikea-singapore-customer-data-exposed-data-breach-yotpo-6727826"
+  },
+  {
+   "claim": "Spokesperson quote",
+   "verbatim": "Further investigations are ongoing, and we're putting additional safety measures in place,\" an IKEA Singapore spokesperson said.",
+   "url": "https://www.channelnewsasia.com/singapore/ikea-singapore-customer-data-exposed-data-breach-yotpo-6727826"
+  },
+  {
+   "claim": "Other retailers hit by same provider",
+   "verbatim": "including fashion brand Beyond The Vines and department store Robinsons , reported data breaches involving the same third-party service provider.",
+   "url": "https://www.channelnewsasia.com/singapore/ikea-singapore-customer-data-exposed-data-breach-yotpo-6727826"
+  }
+ ]
+}

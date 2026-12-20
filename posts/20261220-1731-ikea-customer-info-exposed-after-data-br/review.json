@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and the layout has no blank areas. The photo is a problem: the IKEA sign is cropped and partly covered by the badge. The automatic caption check (untranslated English phrase) is a separate issue that I didn't re-check here.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: caption has an untranslated English phrase: \"Further investigations are ongoing, and we're putt\" (translate it into Chinese)",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 0,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The IKEA wordmark on the storefront is cropped at the top edge of the photo, and the BREAKING NEWS badge covers part of the 'A'. The logo reads as cut off.",
+   "fix": "Use a photo where the whole IKEA sign is visible, or crop or shift it so the wordmark isn't cut. Move the badge off the sign."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

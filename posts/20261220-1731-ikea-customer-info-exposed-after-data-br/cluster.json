@@ -1,0 +1,43 @@
+{
+ "key": "breach-customer-exposed-vendor-yotpo",
+ "score": 15.7,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 3.3,
+ "headline": "IKEA customer info exposed after data breach at third-party vendor Yotpo",
+ "first_seen": "2026-12-20T06:14:00+00:00",
+ "sources": [
+  {
+   "outlet": "Straits Times Tech",
+   "title": "IKEA customer info exposed after data breach at third-party vendor Yotpo",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQjhTczYxNjdpME8xZnRuOTNJWTljMUYtSTJvWTlJVHNzYkg2eW1ucWJzcGdGWUpfdzZ4UDg3ZjRUQTVvVjNpWlZDTDZhMWZqT3NJSlpiT0ZNTjRGREtvVXhvOUw4amVTTTJSbGhXZmdRQm5UVVZ4Q0hYMC1BN3BYTFlmN3ZuSi02RFVtNHliREY3ZmFDSEVCanp1ZnFxRzJQN3U1V3h1N3R0UmdyT1Ntcw?oc=5",
+   "date": "2026-12-20T06:14:00+00:00",
+   "summary": "IKEA customer info exposed after data breach at third-party vendor Yotpo The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.94
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "IKEA Singapore customer data exposed in breach involving third-party vendor Yotpo",
+   "url": "https://www.channelnewsasia.com/singapore/ikea-singapore-customer-data-exposed-data-breach-yotpo-6727826",
+   "date": "2026-12-20T08:55:22+00:00",
+   "summary": "The breach involving IKEA Singapore comes after other Singapore retailers, including fashion brand Beyond The Vines and department store Robinsons, reported data breaches involving the same third-party service provider.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--T8IoH-Pp--/c_crop,h_540,w_960,x_0,y_0/f_auto,q_auto/c_fill,g_auto,h_468,w_830/ikea-singapore_1.jpg?itok=tTCS_HH9",
+   "readable": true,
+   "rel": 0.89
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "New data breach at vendor Yotpo exposing IKEA Singapore customer data; multiple retailers affected.",
+  "outlets": 2
+ }
+}
