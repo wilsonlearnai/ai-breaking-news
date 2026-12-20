@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-20T15:56:50+08:00",
+ "generated_myt": "2026-12-20T15:57:08+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50598887150",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261220-1555-malaysia-says-banking-system-secure-no-r"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-20T12:06:26+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-20T15:57:08+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261220-1156-australia-s-home-affairs-unit-hacked-in"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhKawZvJNbD/",
+   "story_id": "20261220-1555-malaysia-says-banking-system-secure-no-r"
   }
  },
  "history": [
-  {
-   "at": "2026-12-19T16:15:27+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "24/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 570.4,
-   "story_id": null
-  },
   {
    "at": "2026-12-19T16:21:18+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good (1 small notes)",
    "secs": 5.1,
+   "story_id": "20261220-1555-malaysia-says-banking-system-secure-no-r"
+  },
+  {
+   "at": "2026-12-20T15:57:08+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhKawZvJNbD/",
+   "secs": null,
    "story_id": "20261220-1555-malaysia-says-banking-system-secure-no-r"
   }
  ]
