@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-20T16:35+08:00",
+ "generated_myt": "2026-12-20T17:32+08:00",
  "workflow_state": "active",
- "runs_1h": 13,
- "last_run_myt": "2026-12-20T16:35+08:00",
+ "runs_1h": 12,
+ "last_run_myt": "2026-12-20T17:30+08:00",
  "runs_24h": 294,
  "failed_runs_24h": 1,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.3,
  "stories_24h": {
-  "held": 4,
-  "ready": 1
+  "held": 5,
+  "ready": 2
  },
  "stories": [
   {
@@ -41,17 +41,20 @@
    "status": "ready",
    "headline": "Malaysia says banking system secure, no reported theft of savings through cyberattacks",
    "why": ""
+  },
+  {
+   "at": "2026-12-20T16:45+08:00",
+   "status": "ready",
+   "headline": "Canada’s Alberta province says cyberattack may affect 350,000 people",
+   "why": ""
+  },
+  {
+   "at": "2026-12-20T17:31+08:00",
+   "status": "held",
+   "headline": "IKEA customer info exposed after data breach at third-party vendor Yotpo",
+   "why": "no real photo found for the poster"
   }
  ],
- "failing_feeds": {
-  "NST": "HTTP Error 503: Service Unavailable",
-  "The Star": "HTTP Error 503: Service Unavailable",
-  "BusinessToday": "HTTP Error 503: Service Unavailable",
-  "The Star Tech": "HTTP Error 503: Service Unavailable",
-  "Outage news": "HTTP Error 503: Service Unavailable",
-  "Straits Times Tech": "HTTP Error 503: Service Unavailable",
-  "The Edge Malaysia": "HTTP Error 503: Service Unavailable",
-  "Reuters": "HTTP Error 429: Too Many Requests"
- },
+ "failing_feeds": {},
  "open_problems": {}
 }
