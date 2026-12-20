@@ -1,0 +1,82 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single striking fact is that about 350,000 people may be affected by the Alberta government cyberattack.",
+ "slide_plan_reason": "One poster states who was hit and the 350,000 figure, and leaves out the rest.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Alberta 省政府\n遭网络攻击\n35万人或受影响",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / The Straits Times",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Alberta Legislature Building exterior",
+   "bg_query": "Government of Alberta Edmonton",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "渥太华，12月20日 —— 加拿大 Alberta 省表示，政府系统遭网络攻击，约 35万人可能受影响。",
+  "Alberta 省政府称，有人未经许可进入政府系统并在网上公开信息。被泄露的信息包括姓名、出生日期、地址、Alberta 医疗保健号码和 social insurance number。",
+  "Alberta 省政府表示，35万这个数字仍在审查中。",
+  "Alberta 科技与创新部长 Nate Glubish 周三表示，政府正在调查并处理这起涉及省信息科技系统的事件。",
+  "此前，总理 Mark Carney 本月稍早呼吁成立新的全球机构，协调应对网络攻击。此举是在加拿大外交部出口管制登记系统遭到重大攻击之后。",
+  "来源：CNA / The Straits Times"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "About 350,000 people may be affected by the cyberattack on Alberta government systems",
+   "verbatim": "about 350,000 people may be affected by a cyberattack on government systems that compromised personal information, including social insurance numbers",
+   "url": "https://www.channelnewsasia.com/world/canada-alberta-cyberattack-may-affect-350000-people-6727821"
+  },
+  {
+   "claim": "Someone gained access without permission and released information online",
+   "verbatim": "There was a cybersecurity breach where someone gained access to government systems without permission and released information online",
+   "url": "https://www.channelnewsasia.com/world/canada-alberta-cyberattack-may-affect-350000-people-6727821"
+  },
+  {
+   "claim": "Figure being reviewed",
+   "verbatim": "About 350,000 individuals could be impacted by the breach, it said, adding that the figure was being reviewed.",
+   "url": "https://www.channelnewsasia.com/world/canada-alberta-cyberattack-may-affect-350000-people-6727821"
+  },
+  {
+   "claim": "Compromised data types",
+   "verbatim": "The compromised information included names, dates of birth, addresses, Alberta health care numbers and social insurance numbers.",
+   "url": "https://www.channelnewsasia.com/world/canada-alberta-cyberattack-may-affect-350000-people-6727821"
+  },
+  {
+   "claim": "Glubish said government was investigating",
+   "verbatim": "Alberta's Minister of Technology and Innovation Nate Glubish said Wednesday the government was investigating and responding to the incident",
+   "url": "https://www.channelnewsasia.com/world/canada-alberta-cyberattack-may-affect-350000-people-6727821"
+  },
+  {
+   "claim": "Carney called for a global institution",
+   "verbatim": "Prime Minister Mark Carney called earlier this month for the creation of a new global institution to coordinate responses to cyberattacks",
+   "url": "https://www.channelnewsasia.com/world/canada-alberta-cyberattack-may-affect-350000-people-6727821"
+  },
+  {
+   "claim": "Earlier attack on export control registry",
+   "verbatim": "following a significant attack targeting the export control registry at the country's foreign ministry",
+   "url": "https://www.channelnewsasia.com/world/canada-alberta-cyberattack-may-affect-350000-people-6727821"
+  }
+ ]
+}

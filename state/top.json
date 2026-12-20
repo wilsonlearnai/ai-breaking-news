@@ -1,19 +1,19 @@
 {
- "generated_myt": "2026-12-20T16:25+08:00",
+ "generated_myt": "2026-12-20T16:45+08:00",
  "top": [
+  {
+   "key": "alberta-canada-cyberattack-people-province",
+   "headline": "Canada’s Alberta province says cyberattack may affect 350,000 people",
+   "score": 17.2,
+   "bar": 12,
+   "outlets": 2
+  },
   {
    "key": "advice-beauty-but-give-good",
    "headline": "‘It’s me but not me’: can AI give good beauty advice?",
    "score": 16,
    "bar": 12,
    "outlets": 1
-  },
-  {
-   "key": "affairs-attacks-australia-hacked-stop",
-   "headline": "Australia’s Home Affairs Unit Hacked in Non-Stop Wave of Attacks",
-   "score": 15,
-   "bar": 12,
-   "outlets": 2
   },
   {
    "key": "apple-claude-some-unable-users",
@@ -23,15 +23,15 @@
    "outlets": 1
   },
   {
-   "key": "automations-chatgpt-issues-reviews-webhooks",
-   "headline": "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
-   "score": 12,
+   "key": "breach-customer-exposed-party-vendor",
+   "headline": "IKEA customer info exposed after data breach at third-party vendor Yotpo",
+   "score": 12.5,
    "bar": 12,
    "outlets": 1
   },
   {
-   "key": "above-anthropic-first-market-trillion",
-   "headline": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+   "key": "automations-chatgpt-issues-reviews-webhooks",
+   "headline": "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
    "score": 12,
    "bar": 12,
    "outlets": 1

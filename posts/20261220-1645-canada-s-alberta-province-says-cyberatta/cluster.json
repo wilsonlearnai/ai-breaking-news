@@ -1,0 +1,43 @@
+{
+ "key": "alberta-canada-cyberattack-people-province",
+ "score": 17.2,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.8,
+ "headline": "Canada’s Alberta province says cyberattack may affect 350,000 people",
+ "first_seen": "2026-12-20T07:55:00+00:00",
+ "sources": [
+  {
+   "outlet": "Straits Times Tech",
+   "title": "Canada’s Alberta province says cyberattack may affect 350,000 people",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTG5aYzZBd1p6WHRETkJnVXQ4ZVRZWVdCbGdoZGx6VTYyVi00MVJIdk9CdUpqSDBvNEtYT2xVenpRXzc0a3hNM0RrUmo3V3A2YlVablVReHZoM1Z5RlBENHZWOGpSWVR0V1J6TkhIc0I0emxxMXZydGlIeE04SUlzQmw5YXlUTFVnR1BhNGFlMDlXNzZsQ2taZzIyREpUb2kxMEIw?oc=5",
+   "date": "2026-12-20T07:55:00+00:00",
+   "summary": "Canada’s Alberta province says cyberattack may affect 350,000 people The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "Canada's Alberta province says cyberattack on government systems may affect 350,000 people",
+   "url": "https://www.channelnewsasia.com/world/canada-alberta-cyberattack-may-affect-350000-people-6727821",
+   "date": "2026-12-20T08:39:27+00:00",
+   "summary": "Compromised information includes names, dates of birth, addresses and social insurance numbers.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--v88Ouc6H--/c_crop,h_562,w_1000,x_0,y_21/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/US-Canada-Tariffs_51756.jpg?itok=UcL2ZfkJ",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "New cyberattack may expose 350,000 Alberta residents' personal data including social insurance numbers.",
+  "outlets": 2
+ }
+}

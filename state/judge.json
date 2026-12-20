@@ -1825,5 +1825,19 @@
   "audience_fit": 4,
   "reason": "Minister denies social media claims of bank thefts via cyberattacks; Malaysia banking security reassurance, concerns many people.",
   "outlets": 4
+ },
+ "alberta-canada-cyberattack-people-province": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "New cyberattack may expose 350,000 Alberta residents' personal data including social insurance numbers.",
+  "outlets": 2
+ },
+ "cyberattacks-due-fahmi-savings-theft": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "Malaysian minister says banking safe amid raised national cyber threat level; Malaysia story.",
+  "outlets": 5
  }
 }

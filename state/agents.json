@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-20T16:01:44+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50599342260",
+ "generated_myt": "2026-12-20T16:46:51+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50603066679",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-20T16:01:44+08:00",
-   "secs": 40.4,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-20T16:45:42+08:00",
+   "secs": 20.9,
+   "action": "Picked: Canada’s Alberta province says cyberattack may affect 350,000 people (2 outlet(s), AI: security 4/5)",
+   "story_id": "20261220-1645-canada-s-alberta-province-says-cyberatta"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-20T15:56:27+08:00",
-   "secs": 14.8,
-   "action": "Wrote 1 poster + caption (numbers · One clear official statement: no reported theft of savings via cyberattacks. · The single standalone fact is Fahmi's stateme",
-   "story_id": "20261220-1555-malaysia-says-banking-system-secure-no-r"
+   "last_myt": "2026-12-20T16:46:42+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261220-1645-canada-s-alberta-province-says-cyberatta"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-20T15:56:27+08:00",
+   "last_myt": "2026-12-20T16:46:01+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261220-1555-malaysia-says-banking-system-secure-no-r"
+   "story_id": "20261220-1645-canada-s-alberta-province-says-cyberatta"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-20T15:56:45+08:00",
-   "secs": 6.4,
+   "last_myt": "2026-12-20T16:46:30+08:00",
+   "secs": 18.0,
    "action": "Rendered 1 slides",
-   "story_id": "20261220-1555-malaysia-says-banking-system-secure-no-r"
+   "story_id": "20261220-1645-canada-s-alberta-province-says-cyberatta"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-20T15:56:50+08:00",
-   "secs": 5.1,
-   "action": "Looks good (1 small notes)",
-   "story_id": "20261220-1555-malaysia-says-banking-system-secure-no-r"
+   "last_myt": "2026-12-20T16:46:51+08:00",
+   "secs": 2.9,
+   "action": "Fixed after 1 rewrite",
+   "story_id": "20261220-1645-canada-s-alberta-province-says-cyberatta"
   },
   "publisher": {
    "status": "ok",
@@ -46,62 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-19T17:11:40+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 22.5,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-19T17:35:20+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "24/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 562.5,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-19T17:41:00+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 15.1,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-19T17:46:03+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 15.0,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-19T18:02:10+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 59.4,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-19T18:46:19+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Aldi Says Australian Systems Impacted by ‘Security Incident’ (2 outlet(s), AI: security 3/5)",
-   "secs": 23.8,
-   "story_id": "20261219-1845-aldi-says-australian-systems-impacted-by"
-  },
-  {
-   "at": "2026-12-19T18:46:38+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · Aldi 确认澳洲业务遭网络安全事件，是单一、可独立成立的事实。 · 一张海报只讲 Aldi 澳洲内部系统受网络安全事件影响这一事实。)",
-   "secs": 13.8,
-   "story_id": "20261219-1845-aldi-says-australian-systems-impacted-by"
-  },
   {
    "at": "2026-12-19T18:46:38+08:00",
    "agent": "checker",
@@ -525,6 +469,62 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 40.4,
    "story_id": null
+  },
+  {
+   "at": "2026-12-20T16:45:42+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Canada’s Alberta province says cyberattack may affect 350,000 people (2 outlet(s), AI: security 4/5)",
+   "secs": 20.9,
+   "story_id": "20261220-1645-canada-s-alberta-province-says-cyberatta"
+  },
+  {
+   "at": "2026-12-20T16:46:01+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single striking fact is that about 350,000 people may be affected by the Alberta government cybe · One poster states who",
+   "secs": 13.6,
+   "story_id": "20261220-1645-canada-s-alberta-province-says-cyberatta"
+  },
+  {
+   "at": "2026-12-20T16:46:01+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261220-1645-canada-s-alberta-province-says-cyberatta"
+  },
+  {
+   "at": "2026-12-20T16:46:30+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 18.0,
+   "story_id": "20261220-1645-canada-s-alberta-province-says-cyberatta"
+  },
+  {
+   "at": "2026-12-20T16:46:34+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The picture is a close-up of a stone carved wreath ornament. It doesn't show the Alberta Legislature",
+   "secs": 4.1,
+   "story_id": "20261220-1645-canada-s-alberta-province-says-cyberatta"
+  },
+  {
+   "at": "2026-12-20T16:46:42+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261220-1645-canada-s-alberta-province-says-cyberatta"
+  },
+  {
+   "at": "2026-12-20T16:46:51+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Fixed after 1 rewrite",
+   "secs": 2.9,
+   "story_id": "20261220-1645-canada-s-alberta-province-says-cyberatta"
   }
  ]
 }
