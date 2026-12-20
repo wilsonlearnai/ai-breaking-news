@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-21T02:46:12+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50665066605",
+ "generated_myt": "2026-12-21T05:05:55+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50679816159",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-21T02:46:12+08:00",
-   "secs": 14.4,
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-21T05:05:55+08:00",
+   "secs": 14.2,
+   "action": "31/32 feeds ok · 1 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-20T17:31:42+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: \"Further investigations are ongoing, and we're putt\" (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261220-1731-ikea-customer-info-exposed-after-data-br"
-  },
   {
    "at": "2026-12-20T17:32:01+08:00",
    "agent": "designer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
    "secs": 14.4,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-21T05:05:55+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "31/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "secs": 14.2,
    "story_id": null
   }
  ]
