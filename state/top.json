@@ -1,10 +1,17 @@
 {
- "generated_myt": "2026-12-20T18:20+08:00",
+ "generated_myt": "2026-12-20T18:25+08:00",
  "top": [
+  {
+   "key": "alberta-canada-cyberattack-people-province",
+   "headline": "Canada’s Alberta province says cyberattack may affect 350,000 people",
+   "score": 19.5,
+   "bar": 12,
+   "outlets": 3
+  },
   {
    "key": "amplified-companies-cyberattacks-nearly-philippine",
    "headline": "Nearly half of cyberattacks on Philippine companies are AI-amplified, study finds",
-   "score": 16.5,
+   "score": 16.4,
    "bar": 12,
    "outlets": 2
   },
@@ -16,21 +23,14 @@
    "outlets": 1
   },
   {
-   "key": "affect-alberta-canada-cyberattack-province",
-   "headline": "Canada’s Alberta province says cyberattack may affect 350,000 people",
-   "score": 15.6,
-   "bar": 12,
-   "outlets": 2
-  },
-  {
-   "key": "breach-customer-exposed-vendor-yotpo",
+   "key": "breach-customer-exposed-party-vendor",
    "headline": "IKEA customer info exposed after data breach at third-party vendor Yotpo",
    "score": 15,
    "bar": 12,
    "outlets": 2
   },
   {
-   "key": "apple-claude-some-unable-users",
+   "key": "apple-claude-sign-unable-users",
    "headline": "Some users unable to sign in with Apple on the Claude iOS app",
    "score": 13,
    "bar": 12,
