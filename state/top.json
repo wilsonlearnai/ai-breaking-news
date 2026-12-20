@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-20T18:46+08:00",
+ "generated_myt": "2026-12-20T18:50+08:00",
  "top": [
   {
    "key": "affect-alberta-canada-cyberattack-province",
@@ -23,16 +23,16 @@
    "outlets": 2
   },
   {
-   "key": "breach-customer-exposed-third-vendor",
-   "headline": "IKEA customer info exposed after data breach at third-party vendor Yotpo",
-   "score": 15,
-   "bar": 12,
-   "outlets": 2
-  },
-  {
    "key": "barely-iphone-loose-openai-skydive",
    "headline": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
    "score": 13.7,
+   "bar": 12,
+   "outlets": 1
+  },
+  {
+   "key": "apple-claude-sign-unable-users",
+   "headline": "Some users unable to sign in with Apple on the Claude iOS app",
+   "score": 13,
    "bar": 12,
    "outlets": 1
   }
