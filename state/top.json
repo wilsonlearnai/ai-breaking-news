@@ -1,26 +1,19 @@
 {
- "generated_myt": "2026-12-20T11:10+08:00",
+ "generated_myt": "2026-12-20T11:16+08:00",
  "top": [
   {
    "key": "affairs-australia-cyberattack-online-services",
    "headline": "Australia’s Home Affairs hit by cyberattack on online services",
-   "score": 38.6,
+   "score": 38.5,
    "bar": 12,
    "outlets": 5
   },
   {
-   "key": "deport-groundwork-refugees-rubio-somali",
-   "headline": "Rubio lays groundwork to deport Somali refugees from US",
-   "score": 20,
+   "key": "anthropic-claude-expands-research-safeguards",
+   "headline": "Anthropic expands Claude safeguards on AI research",
+   "score": 19,
    "bar": 12,
-   "outlets": 3
-  },
-  {
-   "key": "apologises-australian-customers-cyberattack-retailer",
-   "headline": "Australian retailer Kmart apologises after customers hit in cyberattack",
-   "score": 18,
-   "bar": 12,
-   "outlets": 3
+   "outlets": 2
   },
   {
    "key": "chatgpt-control-skydive-voice-windows",
@@ -35,6 +28,13 @@
    "score": 16,
    "bar": 12,
    "outlets": 1
+  },
+  {
+   "key": "coding-gemini-google-helium-launches",
+   "headline": "Google launches Gemini Helium AI model that can cut coding costs",
+   "score": 15,
+   "bar": 12,
+   "outlets": 2
   }
  ]
 }

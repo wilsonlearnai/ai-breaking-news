@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-20T11:11:46+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50574140698",
+ "generated_myt": "2026-12-20T11:16:32+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50574595299",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-20T11:11:14+08:00",
-   "secs": 26.2,
-   "action": "Picked: Australia’s Home Affairs hit by cyberattack on online services (5 outlet(s), AI: security 4/5)",
-   "story_id": "20261220-1110-australia-s-home-affairs-hit-by-cyberatt"
+   "last_myt": "2026-12-20T11:16:32+08:00",
+   "secs": 18.4,
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-19T11:17:37+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhHV-M6DWr9/",
-   "secs": null,
-   "story_id": "20261219-1115-australian-retailer-kmart-apologises-aft"
-  },
   {
    "at": "2026-12-19T11:21:02+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261220-1110-australia-s-home-affairs-hit-by-cyberatt"
+  },
+  {
+   "at": "2026-12-20T11:16:32+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "secs": 18.4,
+   "story_id": null
   }
  ]
 }
