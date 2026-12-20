@@ -1874,5 +1874,12 @@
   "audience_fit": 2,
   "reason": "Feature on AI slop bug reports and bug bounty industry; no new concrete event.",
   "outlets": 1
+ },
+ "export-nvidia-restrictions-scandal-senate": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 5,
+  "reason": "US Senate passed chip export restrictions 1.8 hours ago, following Nvidia scandal; affects chips globally.",
+  "outlets": 3
  }
 }

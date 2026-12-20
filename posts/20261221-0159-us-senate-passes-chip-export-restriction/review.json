@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The poster looks good. The headline is fully readable. The Senate chamber photo fits the story, with no face, logo or watermark. The photo fills the poster with no blank area. There is no raw English sentence on the poster. The English phrase flagged by the automatic check is in the caption, not on the poster image, so I did not repeat it.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: caption has an untranslated English phrase: 'Passing these bills is a critical step forward to ' (translate it into Chinese)",
+   "fix": "change the slide so this rule passes, using only the sources"
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-20T23:06:17+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50641403837",
+ "generated_myt": "2026-12-21T02:00:40+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50660011129",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-20T23:06:17+08:00",
-   "secs": 30.9,
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-21T01:59:34+08:00",
+   "secs": 20.7,
+   "action": "Picked: US Senate passes chip export restrictions in wake of Nvidia scandal (3 outlet(s), AI: policy 5/5)",
+   "story_id": "20261221-0159-us-senate-passes-chip-export-restriction"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-20T20:36:19+08:00",
-   "secs": 7.6,
-   "action": "Wrote 1 poster + caption (numbers · The single concrete fact is the cyberattack on LTT servers that partly disrupted Libyan government w · One fact stands on it",
-   "story_id": "20261220-2035-cyberattack-disrupts-libyan-state-websit"
+   "last_myt": "2026-12-21T02:00:36+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261221-0159-us-senate-passes-chip-export-restriction"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-20T20:36:19+08:00",
+   "last_myt": "2026-12-21T02:00:36+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261220-2035-cyberattack-disrupts-libyan-state-websit"
+   "story_id": "20261221-0159-us-senate-passes-chip-export-restriction"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-20T20:36:31+08:00",
-   "secs": 1.4,
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261220-2035-cyberattack-disrupts-libyan-state-websit"
+   "status": "error",
+   "last_myt": "2026-12-21T02:00:40+08:00",
+   "secs": 3.9,
+   "action": "render failed (exit -11): no error text (will retry at the next check)",
+   "story_id": "20261221-0159-us-senate-passes-chip-export-restriction"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-20T17:37:29+08:00",
-   "secs": 3.4,
-   "action": "Fixed after 1 rewrite",
-   "story_id": "20261220-1735-fahmi-no-savings-theft-due-to-cyberattac"
+   "status": "held",
+   "last_myt": "2026-12-21T02:00:28+08:00",
+   "secs": 3.2,
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'Passing these bills is a critical step forward",
+   "story_id": "20261221-0159-us-senate-passes-chip-export-restriction"
   },
   "publisher": {
    "status": "held",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-20T12:06:01+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single fact is that Australia's Home Affairs Department confirmed a cyberattack on its online se · One poster states tha",
-   "secs": 8.2,
-   "story_id": "20261220-1156-australia-s-home-affairs-unit-hacked-in"
-  },
-  {
-   "at": "2026-12-20T12:06:01+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261220-1156-australia-s-home-affairs-unit-hacked-in"
-  },
-  {
-   "at": "2026-12-20T12:06:21+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 1.6,
-   "story_id": "20261220-1156-australia-s-home-affairs-unit-hacked-in"
-  },
-  {
-   "at": "2026-12-20T12:06:26+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261220-1156-australia-s-home-affairs-unit-hacked-in"
-  },
-  {
-   "at": "2026-12-20T12:16:27+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 14.5,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-20T13:01:57+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 26.9,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-20T15:06:16+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
-   "secs": 22.4,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-20T15:11:08+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 18.8,
-   "story_id": null
-  },
   {
    "at": "2026-12-20T15:56:07+08:00",
    "agent": "scout",
@@ -525,6 +461,70 @@
    "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
    "secs": 30.9,
    "story_id": null
+  },
+  {
+   "at": "2026-12-21T01:59:34+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: US Senate passes chip export restrictions in wake of Nvidia scandal (3 outlet(s), AI: policy 5/5)",
+   "secs": 20.7,
+   "story_id": "20261221-0159-us-senate-passes-chip-export-restriction"
+  },
+  {
+   "at": "2026-12-21T01:59:53+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is the Senate unanimously passing chip export control bills. · One poster states the unanimous Se",
+   "secs": 13.0,
+   "story_id": "20261221-0159-us-senate-passes-chip-export-restriction"
+  },
+  {
+   "at": "2026-12-21T01:59:53+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Passing these bills is a critical step forward to ' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261221-0159-us-senate-passes-chip-export-restriction"
+  },
+  {
+   "at": "2026-12-21T02:00:24+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 21.5,
+   "story_id": "20261221-0159-us-senate-passes-chip-export-restriction"
+  },
+  {
+   "at": "2026-12-21T02:00:28+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'Passing these bills is a critical step forward",
+   "secs": 3.2,
+   "story_id": "20261221-0159-us-senate-passes-chip-export-restriction"
+  },
+  {
+   "at": "2026-12-21T02:00:36+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261221-0159-us-senate-passes-chip-export-restriction"
+  },
+  {
+   "at": "2026-12-21T02:00:36+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261221-0159-us-senate-passes-chip-export-restriction"
+  },
+  {
+   "at": "2026-12-21T02:00:40+08:00",
+   "agent": "designer",
+   "status": "error",
+   "action": "render failed (exit -11): no error text (will retry at the next check)",
+   "secs": 3.9,
+   "story_id": "20261221-0159-us-senate-passes-chip-export-restriction"
   }
  ]
 }
