@@ -1,17 +1,10 @@
 {
- "generated_myt": "2026-12-20T12:16+08:00",
+ "generated_myt": "2026-12-20T12:20+08:00",
  "top": [
-  {
-   "key": "affairs-attack-australia-online-services",
-   "headline": "Australia’s Home Affairs hit by cyber attack on online services",
-   "score": 30,
-   "bar": 12,
-   "outlets": 4
-  },
   {
    "key": "apple-claude-some-unable-users",
    "headline": "Some users unable to sign in with Apple on the Claude iOS app",
-   "score": 16.9,
+   "score": 16.8,
    "bar": 12,
    "outlets": 1
   },
@@ -33,6 +26,13 @@
    "key": "coding-gemini-google-helium-launches",
    "headline": "Google launches Gemini Helium AI model that can cut coding costs",
    "score": 15,
+   "bar": 12,
+   "outlets": 2
+  },
+  {
+   "key": "clicking-gemini-google-take-typing",
+   "headline": "Google's Gemini can now take over the clicking and typing on your Mac",
+   "score": 13.7,
    "bar": 12,
    "outlets": 2
   }
