@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-20T07:55+08:00",
+ "generated_myt": "2026-12-20T08:01+08:00",
  "top": [
   {
    "key": "consulted-national-officials-return-security",
@@ -16,16 +16,9 @@
    "outlets": 2
   },
   {
-   "key": "china-chips-rejects-remarks-taiwan",
+   "key": "chips-rejects-remarks-taiwan-trump",
    "headline": "Taiwan rejects Trump’s remarks on ‘made in China’ AI chips",
    "score": 19,
-   "bar": 12,
-   "outlets": 3
-  },
-  {
-   "key": "choices-decided-often-openai-researchers",
-   "headline": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
-   "score": 18,
    "bar": 12,
    "outlets": 3
   },
@@ -35,6 +28,13 @@
    "score": 18,
    "bar": 12,
    "outlets": 3
+  },
+  {
+   "key": "chatgpt-control-skydive-voice-windows",
+   "headline": "ChatGPT’s Skydive voice control is now on Windows",
+   "score": 16,
+   "bar": 12,
+   "outlets": 2
   }
  ]
 }
