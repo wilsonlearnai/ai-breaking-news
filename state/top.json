@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-20T08:15+08:00",
+ "generated_myt": "2026-12-20T08:20+08:00",
  "top": [
   {
    "key": "consulted-national-officials-return-security",
@@ -16,7 +16,7 @@
    "outlets": 2
   },
   {
-   "key": "china-rejects-remarks-taiwan-trump",
+   "key": "chips-rejects-remarks-taiwan-trump",
    "headline": "Taiwan rejects Trump’s remarks on ‘made in China’ AI chips",
    "score": 19,
    "bar": 12,
@@ -30,9 +30,9 @@
    "outlets": 3
   },
   {
-   "key": "apple-claude-some-unable-users",
+   "key": "apple-claude-sign-unable-users",
    "headline": "Some users unable to sign in with Apple on the Claude iOS app",
-   "score": 16.9,
+   "score": 16.8,
    "bar": 12,
    "outlets": 1
   }
