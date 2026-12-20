@@ -1,15 +1,16 @@
 {
- "generated_myt": "2026-12-21T01:11+08:00",
+ "generated_myt": "2026-12-21T02:07+08:00",
  "workflow_state": "active",
- "runs_1h": 12,
- "last_run_myt": "2026-12-21T01:10+08:00",
+ "runs_1h": 13,
+ "last_run_myt": "2026-12-21T02:05+08:00",
  "runs_24h": 293,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 10.0,
  "stories_24h": {
-  "held": 5,
-  "ready": 3
+  "held": 6,
+  "ready": 3,
+  "error": 1
  },
  "stories": [
   {
@@ -59,6 +60,18 @@
    "status": "held",
    "headline": "Cyberattack disrupts Libyan state websites",
    "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-21T01:59+08:00",
+   "status": "error",
+   "headline": "US Senate passes chip export restrictions in wake of Nvidia scandal",
+   "why": "render failed (exit -11): no error text (will retry at the next check)"
+  },
+  {
+   "at": "2026-12-21T02:05+08:00",
+   "status": "held",
+   "headline": "US Senate passes chip export restrictions in wake of Nvidia scandal",
+   "why": "no real photo found for the poster"
   }
  ],
  "failing_feeds": {},
