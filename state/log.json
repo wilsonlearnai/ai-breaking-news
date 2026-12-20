@@ -894,5 +894,12 @@
   "status": "ready",
   "headline": "Fahmi: No Savings Theft Due To Cyberattacks",
   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'At present, there have been no incidents resulting' (translate it into Chinese))"
+ },
+ {
+  "id": "20261220-2010-openai-faces-harsher-demands-from-lender",
+  "at": "2026-12-20T20:10+08:00",
+  "status": "held",
+  "headline": "OpenAI faces harsher demands from lenders, FT reports",
+  "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
  }
 ]

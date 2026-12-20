@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-20T18:31:31+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50613625083",
+ "generated_myt": "2026-12-20T20:11:44+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50623283559",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-20T18:31:31+08:00",
-   "secs": 30.8,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-20T20:11:10+08:00",
+   "secs": 22.4,
+   "action": "Picked: OpenAI faces harsher demands from lenders, FT reports (3 outlet(s), AI: funding 4/5)",
+   "story_id": "20261220-2010-openai-faces-harsher-demands-from-lender"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-20T17:37:19+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261220-1735-fahmi-no-savings-theft-due-to-cyberattac"
+   "last_myt": "2026-12-20T20:11:21+08:00",
+   "secs": 6.5,
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is that OpenAI's lenders are imposing stricter criteria, per FT. · One poster states the FT repor",
+   "story_id": "20261220-2010-openai-faces-harsher-demands-from-lender"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-20T17:37:19+08:00",
+   "last_myt": "2026-12-20T20:11:21+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261220-1735-fahmi-no-savings-theft-due-to-cyberattac"
+   "story_id": "20261220-2010-openai-faces-harsher-demands-from-lender"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-20T17:37:05+08:00",
-   "secs": 12.4,
-   "action": "Rendered 1 slides",
-   "story_id": "20261220-1735-fahmi-no-savings-theft-due-to-cyberattac"
+   "status": "held",
+   "last_myt": "2026-12-20T20:11:44+08:00",
+   "secs": 0.8,
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "story_id": "20261220-2010-openai-faces-harsher-demands-from-lender"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-20T04:06:13+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 15.2,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-20T06:06:03+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 14.5,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-20T07:30:52+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "24/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 586.7,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-20T07:35:56+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 14.6,
-   "story_id": null
-  },
   {
    "at": "2026-12-20T08:41:28+08:00",
    "agent": "scout",
@@ -525,6 +493,38 @@
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "secs": 30.8,
    "story_id": null
+  },
+  {
+   "at": "2026-12-20T20:11:10+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: OpenAI faces harsher demands from lenders, FT reports (3 outlet(s), AI: funding 4/5)",
+   "secs": 22.4,
+   "story_id": "20261220-2010-openai-faces-harsher-demands-from-lender"
+  },
+  {
+   "at": "2026-12-20T20:11:21+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is that OpenAI's lenders are imposing stricter criteria, per FT. · One poster states the FT repor",
+   "secs": 6.5,
+   "story_id": "20261220-2010-openai-faces-harsher-demands-from-lender"
+  },
+  {
+   "at": "2026-12-20T20:11:21+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261220-2010-openai-faces-harsher-demands-from-lender"
+  },
+  {
+   "at": "2026-12-20T20:11:44+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 0.8,
+   "story_id": "20261220-2010-openai-faces-harsher-demands-from-lender"
   }
  ]
 }

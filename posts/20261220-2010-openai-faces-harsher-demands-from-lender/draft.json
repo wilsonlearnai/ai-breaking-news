@@ -1,0 +1,60 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is that OpenAI's lenders are imposing stricter criteria, per FT.",
+ "slide_plan_reason": "One poster states the FT report on lenders tightening terms for OpenAI, with shorter loan contracts.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "OpenAI 贷款方\n收紧贷款条件\n合约期限缩短",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "OpenAI headquarters San Francisco",
+   "bg_query": "OpenAI ChatGPT app interface",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月20日 —— 据 Financial Times 周日报道，OpenAI 的贷款方正对这家公司施加更严格的条件。",
+  "报道引述知情人士称，贷款方对 ChatGPT 开发商的信用状况担忧加剧。条款包括缩短贷款融资合约的期限。",
+  "Reuters 表示无法立即核实这项报道。OpenAI 未立即回应置评请求。",
+  "来源：Reuters / CNA / The Edge Malaysia"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#OpenAI"
+ ],
+ "facts": [
+  {
+   "claim": "OpenAI's lenders are imposing stricter criteria, per FT on Sunday",
+   "verbatim": "OpenAI's lenders are imposing stricter criteria on the company amid rising concerns about the ChatGPT maker's creditworthiness, the Financial Times reported on Sunday",
+   "url": "https://www.channelnewsasia.com/business/openai-faces-harsher-demands-lenders-ft-reports-6727936"
+  },
+  {
+   "claim": "Terms include shorter loan financing contracts",
+   "verbatim": "The terms include shorter loan financing contracts, it said.",
+   "url": "https://www.channelnewsasia.com/business/openai-faces-harsher-demands-lenders-ft-reports-6727936"
+  },
+  {
+   "claim": "Reuters could not verify; OpenAI did not respond",
+   "verbatim": "Reuters could not immediately verify the report. OpenAI did not immediately respond to requests for comment outside regular business hours.",
+   "url": "https://www.channelnewsasia.com/business/openai-faces-harsher-demands-lenders-ft-reports-6727936"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "key": "demands-faces-harsher-lenders-openai",
+ "score": 25.0,
+ "outlets": 3,
+ "tech": 3,
+ "my": false,
+ "age_h": 1.0,
+ "headline": "OpenAI faces harsher demands from lenders, FT reports",
+ "first_seen": "2026-12-20T11:12:36+00:00",
+ "sources": [
+  {
+   "outlet": "The Edge Malaysia",
+   "title": "OpenAI faces harsher demands from lenders, FT reports",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5FaGRxUW9zREZ3TmpGNllCckFoRmdHUzR1OEpWREd1Y2VyUDdEUVlTdnliSXhabjJwWWhhb0piYy01OVctTmtFQk5DdjVWT2da?oc=5",
+   "date": "2026-12-20T11:12:36+00:00",
+   "summary": "OpenAI faces harsher demands from lenders, FT reports The Edge Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "OpenAI faces harsher demands from lenders, FT reports",
+   "url": "https://www.channelnewsasia.com/business/openai-faces-harsher-demands-lenders-ft-reports-6727936",
+   "date": "2026-12-20T12:03:22+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--sZtyN-Zt--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-20T120322Z_1_LYNXMPEMBJ05U_RTROPTP_3_OPENAI-AI-OVERSIGHT.JPG?itok=J7FgJz7i",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "OpenAI faces harsher demands from lenders, FT reports",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDVfWlUtdzFEYWVJbFd2Mm5Sd0xhVFUtMkJ5ZXRLVkhET1Y4czRTTTBZcmRhZGtveHFiOUJqaVcxYlJ6RDFTZVBaNURCVy1teDFsdmhIY2JDa1pXNXprSmwtdk43aUl0OWF3amxfYzFybHFFQy1NRjhadzRib29LU2FpZ3FWYmtyZVdkV2FXZW5yVkM5ajdHTk9GMFJWVzdmS0E?oc=5",
+   "date": "2026-12-20T12:04:20+00:00",
+   "summary": "OpenAI faces harsher demands from lenders, FT reports Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "funding",
+  "audience_fit": 4,
+  "reason": "FT reports OpenAI facing tougher lender terms; new, affects AI financing, widely covered.",
+  "outlets": 3
+ }
+}

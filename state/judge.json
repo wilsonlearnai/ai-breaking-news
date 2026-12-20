@@ -1853,5 +1853,12 @@
   "audience_fit": 2,
   "reason": "Advice explainer on family safe words against AI scams; no new event.",
   "outlets": 1
+ },
+ "demands-faces-harsher-lenders-openai": {
+  "breaking": true,
+  "type": "funding",
+  "audience_fit": 4,
+  "reason": "FT reports OpenAI facing tougher lender terms; new, affects AI financing, widely covered.",
+  "outlets": 3
  }
 }
