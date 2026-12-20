@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-20T17:37:54+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50608308045",
+ "generated_myt": "2026-12-20T17:41:16+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50608788945",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-20T17:36:21+08:00",
-   "secs": 24.6,
-   "action": "Picked: Fahmi: No Savings Theft Due To Cyberattacks (5 outlet(s), AI: security 5/5)",
-   "story_id": "20261220-1735-fahmi-no-savings-theft-due-to-cyberattac"
+   "status": "skipped",
+   "last_myt": "2026-12-20T17:41:16+08:00",
+   "secs": 13.9,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-20T01:16:32+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 32.5,
-   "story_id": null
-  },
   {
    "at": "2026-12-20T02:02:08+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhKmR23EQ9Z/",
    "secs": null,
    "story_id": "20261220-1735-fahmi-no-savings-theft-due-to-cyberattac"
+  },
+  {
+   "at": "2026-12-20T17:41:16+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 13.9,
+   "story_id": null
   }
  ]
 }
