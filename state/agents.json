@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-22T05:11:55+08:00",
+ "generated_myt": "2026-12-22T05:11:59+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50899852292",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261222-0425-nvidia-ceo-jensen-huang-vows-to-work-tir"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-22T04:27:29+08:00",
+   "status": "held",
+   "last_myt": "2026-12-22T05:11:59+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhOVawNDFqd/",
-   "story_id": "20261222-0425-nvidia-ceo-jensen-huang-vows-to-work-tir"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261222-0510-anthropic-launches-claude-opus-5-6-and-s"
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T01:41:37+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261222-0140-spain-s-traffic-authority-says-services"
-  },
   {
    "at": "2026-12-22T01:41:48+08:00",
    "agent": "designer",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 2.0,
+   "story_id": "20261222-0510-anthropic-launches-claude-opus-5-6-and-s"
+  },
+  {
+   "at": "2026-12-22T05:11:59+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261222-0510-anthropic-launches-claude-opus-5-6-and-s"
   }
  ]
