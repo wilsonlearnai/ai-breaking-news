@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-22T00:31+08:00",
+ "generated_myt": "2026-12-22T00:35+08:00",
  "top": [
   {
-   "key": "access-internal-models-powerful-script",
+   "key": "internal-models-offers-powerful-script",
    "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
    "score": 48.2,
    "bar": 12,
@@ -23,16 +23,16 @@
    "outlets": 6
   },
   {
-   "key": "harder-insurers-poses-predict-risks",
-   "headline": "AI poses harder-to-predict risks for insurers in 2027",
-   "score": 28,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
    "key": "anthropic-driven-nasdaq-poised-support",
    "headline": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test",
    "score": 27,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "assistant-instinct-opening-outside-partners",
+   "headline": "Amazon partners with AI assistant Instinct in rare opening to outside agents",
+   "score": 24.2,
    "bar": 12,
    "outlets": 4
   }

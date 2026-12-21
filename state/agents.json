@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-22T00:32:11+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50846689987",
+ "generated_myt": "2026-12-22T00:36:14+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50847659149",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-22T00:31:35+08:00",
-   "secs": 32.4,
-   "action": "Picked: Amazon strikes AI shopping deal with Instinct, ending ban on outside agents (1 outlet(s), AI: deal 4/5)",
-   "story_id": "20261222-0031-amazon-strikes-ai-shopping-deal-with-ins"
+   "last_myt": "2026-12-22T00:36:14+08:00",
+   "secs": 19.4,
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T22:03:01+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261221-2201-openai-offers-select-firms-access-to-pow"
-  },
   {
    "at": "2026-12-21T22:03:14+08:00",
    "agent": "reviewer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261222-0031-amazon-strikes-ai-shopping-deal-with-ins"
+  },
+  {
+   "at": "2026-12-22T00:36:14+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "secs": 19.4,
+   "story_id": null
   }
  ]
 }
