@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-21T22:33:16+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50822781530",
+ "generated_myt": "2026-12-21T22:36:02+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50823710720",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-21T22:32:03+08:00",
-   "secs": 62.5,
-   "action": "Picked: OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedd (4 outlet(s), AI: research 5/5)",
-   "story_id": "20261221-2231-openai-shuts-down-experimental-model-aft"
+   "status": "skipped",
+   "last_myt": "2026-12-21T22:36:02+08:00",
+   "secs": 14.7,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T20:16:42+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Nvidia’s troubles spur shareholder push for boardroom changes (3 outlet(s), AI: market 4/5)",
-   "secs": 31.2,
-   "story_id": "20261221-2016-nvidia-s-troubles-spur-shareholder-push"
-  },
   {
    "at": "2026-12-21T20:17:03+08:00",
    "agent": "writer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261221-2231-openai-shuts-down-experimental-model-aft"
+  },
+  {
+   "at": "2026-12-21T22:36:02+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 14.7,
+   "story_id": null
   }
  ]
 }
