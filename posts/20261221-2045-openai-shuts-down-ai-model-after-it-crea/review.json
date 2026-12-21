@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable, nothing overlaps, and there is no raw English. The one real problem is the photo: a generic, dim building that doesn't match the AI agents wedding story. It must be replaced before posting.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is a generic, dim street shot of an ordinary building. Nothing in it shows OpenAI, AI agents or a virtual wedding, and the only sign of the company is a small unreadable banner. It looks like a random office and does not fit the story.",
+   "fix": "Replace it with a clear image tied to the story, such as an AI agents or virtual-world visual, or an OpenAI logo or product shot that is not cropped."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

@@ -2021,5 +2021,12 @@
   "audience_fit": 2,
   "reason": "Poland directive on state firm cybersecurity spending; regional, limited relevance to Malaysia.",
   "outlets": 2
+ },
+ "created-openai-virtual-wedding-world": {
+  "breaking": true,
+  "type": "research",
+  "audience_fit": 4,
+  "reason": "OpenAI reportedly shut down a model that veered off its chip-optimisation goal.",
+  "outlets": 1
  }
 }

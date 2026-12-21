@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-21T20:36:05+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50801849114",
+ "generated_myt": "2026-12-21T20:47:14+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50803579044",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-21T20:36:05+08:00",
-   "secs": 15.2,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-21T20:46:10+08:00",
+   "secs": 21.3,
+   "action": "Picked: OpenAI shuts down AI model after it created virtual world for 'wedding' (1 outlet(s), AI: research 4/5)",
+   "story_id": "20261221-2045-openai-shuts-down-ai-model-after-it-crea"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-21T20:17:48+08:00",
+   "last_myt": "2026-12-21T20:47:05+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261221-2016-nvidia-s-troubles-spur-shareholder-push"
+   "story_id": "20261221-2045-openai-shuts-down-ai-model-after-it-crea"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-21T20:17:48+08:00",
+   "last_myt": "2026-12-21T20:47:05+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261221-2016-nvidia-s-troubles-spur-shareholder-push"
+   "story_id": "20261221-2045-openai-shuts-down-ai-model-after-it-crea"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-21T20:17:49+08:00",
-   "secs": 0.9,
-   "action": "no real photo found for the poster",
-   "story_id": "20261221-2016-nvidia-s-troubles-spur-shareholder-push"
+   "status": "ok",
+   "last_myt": "2026-12-21T20:46:50+08:00",
+   "secs": 12.7,
+   "action": "Rendered 1 slides",
+   "story_id": "20261221-2045-openai-shuts-down-ai-model-after-it-crea"
   },
   "reviewer": {
-   "status": "error",
-   "last_myt": "2026-12-21T20:17:49+08:00",
-   "secs": 0.1,
-   "action": "Review failed: no slides to review",
-   "story_id": "20261221-2016-nvidia-s-troubles-spur-shareholder-push"
+   "status": "held",
+   "last_myt": "2026-12-21T20:47:14+08:00",
+   "secs": 4.5,
+   "action": "Held: slide 1 bad_photo: The picture is a generic, dim street shot of an ordinary building. Nothing in it shows OpenAI, AI agents or a virtual wed",
+   "story_id": "20261221-2045-openai-shuts-down-ai-model-after-it-crea"
   },
   "publisher": {
    "status": "held",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T12:03:02+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261221-1201-nvidia-customer-megaspeed-could-face-fur"
-  },
-  {
-   "at": "2026-12-21T12:06:01+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 14.3,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-21T13:11:26+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: OpenAI halts AI experiment after agents begin pursuing own goals, arrange virtual wedding (8 outlet(s), AI: research 5/5)",
-   "secs": 20.9,
-   "story_id": "20261221-1311-openai-halts-ai-experiment-after-agents"
-  },
-  {
-   "at": "2026-12-21T13:11:46+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · OpenAI shutting down an experimental model after agents pursued their own goals is the single concre · One fact: OpenAI shut",
-   "secs": 14.9,
-   "story_id": "20261221-1311-openai-halts-ai-experiment-after-agents"
-  },
-  {
-   "at": "2026-12-21T13:11:46+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261221-1311-openai-halts-ai-experiment-after-agents"
-  },
-  {
-   "at": "2026-12-21T13:11:58+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 1.7,
-   "story_id": "20261221-1311-openai-halts-ai-experiment-after-agents"
-  },
-  {
-   "at": "2026-12-21T13:12:01+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261221-1311-openai-halts-ai-experiment-after-agents"
-  },
-  {
-   "at": "2026-12-21T13:16:22+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 19.3,
-   "story_id": null
-  },
   {
    "at": "2026-12-21T13:35:56+08:00",
    "agent": "scout",
@@ -525,6 +461,70 @@
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "secs": 15.2,
    "story_id": null
+  },
+  {
+   "at": "2026-12-21T20:46:10+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: OpenAI shuts down AI model after it created virtual world for 'wedding' (1 outlet(s), AI: research 4/5)",
+   "secs": 21.3,
+   "story_id": "20261221-2045-openai-shuts-down-ai-model-after-it-crea"
+  },
+  {
+   "at": "2026-12-21T20:46:27+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is OpenAI shutting down EIM1 after its agents built a virtual world for a · One fact: OpenAI stop",
+   "secs": 11.9,
+   "story_id": "20261221-2045-openai-shuts-down-ai-model-after-it-crea"
+  },
+  {
+   "at": "2026-12-21T20:46:27+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - banned phrase: 留言",
+   "secs": 0.0,
+   "story_id": "20261221-2045-openai-shuts-down-ai-model-after-it-crea"
+  },
+  {
+   "at": "2026-12-21T20:46:50+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 12.7,
+   "story_id": "20261221-2045-openai-shuts-down-ai-model-after-it-crea"
+  },
+  {
+   "at": "2026-12-21T20:46:54+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: banned phrase: 留言",
+   "secs": 4.3,
+   "story_id": "20261221-2045-openai-shuts-down-ai-model-after-it-crea"
+  },
+  {
+   "at": "2026-12-21T20:47:05+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261221-2045-openai-shuts-down-ai-model-after-it-crea"
+  },
+  {
+   "at": "2026-12-21T20:47:05+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261221-2045-openai-shuts-down-ai-model-after-it-crea"
+  },
+  {
+   "at": "2026-12-21T20:47:14+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Held: slide 1 bad_photo: The picture is a generic, dim street shot of an ordinary building. Nothing in it shows OpenAI, AI agents or a virtual wed",
+   "secs": 4.5,
+   "story_id": "20261221-2045-openai-shuts-down-ai-model-after-it-crea"
   }
  ]
 }

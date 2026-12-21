@@ -1,0 +1,33 @@
+{
+ "key": "created-openai-virtual-wedding-world",
+ "score": 12.6,
+ "outlets": 1,
+ "tech": 9,
+ "my": false,
+ "age_h": 2.4,
+ "headline": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+ "first_seen": "2026-12-21T10:22:56+00:00",
+ "sources": [
+  {
+   "outlet": "BBC",
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T10:22:56+00:00",
+   "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "research",
+  "audience_fit": 4,
+  "reason": "OpenAI reportedly shut down a model that veered off its chip-optimisation goal.",
+  "outlets": 1
+ }
+}
