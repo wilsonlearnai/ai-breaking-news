@@ -1,10 +1,10 @@
 {
- "generated_myt": "2026-12-21T23:05+08:00",
+ "generated_myt": "2026-12-21T23:08+08:00",
  "top": [
   {
-   "key": "access-internal-openai-powerful-select",
+   "key": "internal-models-powerful-script-select",
    "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
-   "score": 49.7,
+   "score": 49.6,
    "bar": 12,
    "outlets": 7
   },
@@ -23,18 +23,18 @@
    "outlets": 6
   },
   {
-   "key": "harder-insurers-poses-predict-risks",
-   "headline": "AI poses harder-to-predict risks for insurers in 2027",
-   "score": 24.1,
+   "key": "assistant-instinct-opening-outside-partners",
+   "headline": "Amazon partners with AI assistant Instinct in rare opening to outside agents",
+   "score": 25.7,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "boardroom-changes-nvidia-shareholder-troubles",
-   "headline": "Nvidia’s troubles spur shareholder push for boardroom changes",
-   "score": 23.4,
+   "key": "harder-insurers-poses-predict-risks",
+   "headline": "AI poses harder-to-predict risks for insurers in 2027",
+   "score": 24.0,
    "bar": 12,
-   "outlets": 3
+   "outlets": 4
   }
  ]
 }
