@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-22T07:56:50+08:00",
+ "generated_myt": "2026-12-22T07:56:54+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50929868787",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-22T06:46:46+08:00",
+   "last_myt": "2026-12-22T07:56:54+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261222-0645-anthropic-launches-claude-5-6-models-wit"
+   "story_id": "20261222-0755-anthropic-debuts-new-models-with-controv"
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T02:51:19+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Dutch prosecutors say ShinyHunters hacking probe suspect ordered murder of Google research (2 outlet(s), AI: security 4/5)",
-   "secs": 24.3,
-   "story_id": "20261222-0250-dutch-prosecutors-say-shinyhunters-hacki"
-  },
   {
    "at": "2026-12-22T02:51:46+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 1.0,
+   "story_id": "20261222-0755-anthropic-debuts-new-models-with-controv"
+  },
+  {
+   "at": "2026-12-22T07:56:54+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261222-0755-anthropic-debuts-new-models-with-controv"
   }
  ]
