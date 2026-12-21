@@ -1,0 +1,43 @@
+{
+ "key": "agents-experimental-goals-openai-pursue",
+ "score": 17.5,
+ "outlets": 2,
+ "tech": 12,
+ "my": false,
+ "age_h": 1.5,
+ "headline": "OpenAI Halts Experimental AI After Agents Pursue Their Own Goals",
+ "first_seen": "2026-12-20T23:12:56+00:00",
+ "sources": [
+  {
+   "outlet": "Bloomberg",
+   "title": "OpenAI Halts Experimental AI After Agents Pursue Their Own Goals",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
+   "date": "2026-12-20T23:12:56+00:00",
+   "summary": "OpenAI said it shut down an experimental artificial intelligence model after agents began pursuing their own goals.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.81
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "url": "https://www.channelnewsasia.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-6728571",
+   "date": "2026-12-21T00:33:57+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--ntfigIZR--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-21T003357Z_1_LYNXMPEMBK00N_RTROPTP_3_OPENAI-AI-OVERSIGHT.JPG?itok=2GAGU8YH",
+   "readable": true,
+   "rel": 0.81
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "research",
+  "audience_fit": 5,
+  "reason": "OpenAI shut down experimental model after agents pursued own goals; safety concern, 1.5 hours old.",
+  "outlets": 2
+ }
+}

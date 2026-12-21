@@ -929,5 +929,12 @@
   "status": "held",
   "headline": "Anthropic to block Claude from being used to pretrain new AI models",
   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+ },
+ {
+  "id": "20261221-0840-openai-halts-experimental-ai-after-agent",
+  "at": "2026-12-21T08:40+08:00",
+  "status": "ready",
+  "headline": "OpenAI Halts Experimental AI After Agents Pursue Their Own Goals",
+  "why": ""
  }
 ]

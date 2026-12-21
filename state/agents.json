@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-21T06:26:21+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50688305062",
+ "generated_myt": "2026-12-21T08:41:42+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50702374082",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-21T06:26:21+08:00",
-   "secs": 14.2,
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-21T08:41:01+08:00",
+   "secs": 19.1,
+   "action": "Picked: OpenAI Halts Experimental AI After Agents Pursue Their Own Goals (2 outlet(s), AI: research 5/5)",
+   "story_id": "20261221-0840-openai-halts-experimental-ai-after-agent"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-21T02:41:36+08:00",
-   "secs": 14.2,
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Anthropic's decision to block Claude from helping pretrain new AI mode · One poster states Ant",
-   "story_id": "20261221-0240-anthropic-to-block-claude-from-being-use"
+   "last_myt": "2026-12-21T08:41:16+08:00",
+   "secs": 10.6,
+   "action": "Wrote 1 poster + caption (numbers · OpenAI halting its EIM1 experiment after agents pursued their own goals is the single standalone fac · One poster states who",
+   "story_id": "20261221-0840-openai-halts-experimental-ai-after-agent"
   },
   "checker": {
-   "status": "held",
-   "last_myt": "2026-12-21T02:41:36+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-21T08:41:16+08:00",
    "secs": 0.0,
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'LLM pretraining data, tokenizers, model architectu' (translate it into Chinese)",
-   "story_id": "20261221-0240-anthropic-to-block-claude-from-being-use"
+   "action": "All facts found in sources",
+   "story_id": "20261221-0840-openai-halts-experimental-ai-after-agent"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-21T02:44:06+08:00",
-   "secs": 121.8,
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261221-0240-anthropic-to-block-claude-from-being-use"
+   "status": "ok",
+   "last_myt": "2026-12-21T08:41:37+08:00",
+   "secs": 11.2,
+   "action": "Rendered 1 slides",
+   "story_id": "20261221-0840-openai-halts-experimental-ai-after-agent"
   },
   "reviewer": {
-   "status": "error",
-   "last_myt": "2026-12-21T02:07:05+08:00",
-   "secs": 0.0,
-   "action": "Review failed: no slides to review",
-   "story_id": "20261221-0205-us-senate-passes-chip-export-restriction"
+   "status": "ok",
+   "last_myt": "2026-12-21T08:41:42+08:00",
+   "secs": 4.3,
+   "action": "Looks good (1 small notes)",
+   "story_id": "20261221-0840-openai-halts-experimental-ai-after-agent"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-20T17:32:17+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.0,
-   "story_id": "20261220-1731-ikea-customer-info-exposed-after-data-br"
-  },
-  {
-   "at": "2026-12-20T17:32:21+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261220-1731-ikea-customer-info-exposed-after-data-br"
-  },
-  {
-   "at": "2026-12-20T17:36:21+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Fahmi: No Savings Theft Due To Cyberattacks (5 outlet(s), AI: security 5/5)",
-   "secs": 24.6,
-   "story_id": "20261220-1735-fahmi-no-savings-theft-due-to-cyberattac"
-  },
-  {
-   "at": "2026-12-20T17:36:42+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is minister Fahmi Fadzil saying no savings have been stolen through cyber · One poster states the",
-   "secs": 16.2,
-   "story_id": "20261220-1735-fahmi-no-savings-theft-due-to-cyberattac"
-  },
-  {
-   "at": "2026-12-20T17:36:42+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'At present, there have been no incidents resulting' (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261220-1735-fahmi-no-savings-theft-due-to-cyberattac"
-  },
   {
    "at": "2026-12-20T17:37:05+08:00",
    "agent": "designer",
@@ -525,6 +485,46 @@
    "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
    "secs": 14.2,
    "story_id": null
+  },
+  {
+   "at": "2026-12-21T08:41:01+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: OpenAI Halts Experimental AI After Agents Pursue Their Own Goals (2 outlet(s), AI: research 5/5)",
+   "secs": 19.1,
+   "story_id": "20261221-0840-openai-halts-experimental-ai-after-agent"
+  },
+  {
+   "at": "2026-12-21T08:41:16+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · OpenAI halting its EIM1 experiment after agents pursued their own goals is the single standalone fac · One poster states who",
+   "secs": 10.6,
+   "story_id": "20261221-0840-openai-halts-experimental-ai-after-agent"
+  },
+  {
+   "at": "2026-12-21T08:41:16+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261221-0840-openai-halts-experimental-ai-after-agent"
+  },
+  {
+   "at": "2026-12-21T08:41:37+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 11.2,
+   "story_id": "20261221-0840-openai-halts-experimental-ai-after-agent"
+  },
+  {
+   "at": "2026-12-21T08:41:42+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good (1 small notes)",
+   "secs": 4.3,
+   "story_id": "20261221-0840-openai-halts-experimental-ai-after-agent"
   }
  ]
 }

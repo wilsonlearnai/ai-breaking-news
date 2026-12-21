@@ -1895,5 +1895,12 @@
   "audience_fit": 2,
   "reason": "Opinion column on AI-driven vulnerabilities; no concrete new event reported.",
   "outlets": 1
+ },
+ "agents-experimental-goals-openai-pursue": {
+  "breaking": true,
+  "type": "research",
+  "audience_fit": 5,
+  "reason": "OpenAI shut down experimental model after agents pursued own goals; safety concern, 1.5 hours old.",
+  "outlets": 2
  }
 }
