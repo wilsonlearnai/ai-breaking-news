@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-22T00:32:07+08:00",
+ "generated_myt": "2026-12-22T00:32:11+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50846689987",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-22T00:26:53+08:00",
+   "last_myt": "2026-12-22T00:32:11+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261222-0025-spain-s-traffic-authority-says-services"
+   "story_id": "20261222-0031-amazon-strikes-ai-shopping-deal-with-ins"
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T22:03:01+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261221-2201-openai-offers-select-firms-access-to-pow"
-  },
   {
    "at": "2026-12-21T22:03:01+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 1.3,
+   "story_id": "20261222-0031-amazon-strikes-ai-shopping-deal-with-ins"
+  },
+  {
+   "at": "2026-12-22T00:32:11+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261222-0031-amazon-strikes-ai-shopping-deal-with-ins"
   }
  ]
