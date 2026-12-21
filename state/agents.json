@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-21T20:17:49+08:00",
+ "generated_myt": "2026-12-21T20:17:53+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50798419349",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-21T19:27:46+08:00",
+   "last_myt": "2026-12-21T20:17:53+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261221-1925-china-threatens-measures-against-us-laws"
+   "story_id": "20261221-2016-nvidia-s-troubles-spur-shareholder-push"
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T12:02:40+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Singapore appointing an investigator over Megaspeed and three other co · One official action w",
-   "secs": 15.7,
-   "story_id": "20261221-1201-nvidia-customer-megaspeed-could-face-fur"
-  },
   {
    "at": "2026-12-21T12:02:40+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "error",
    "action": "Review failed: no slides to review",
    "secs": 0.1,
+   "story_id": "20261221-2016-nvidia-s-troubles-spur-shareholder-push"
+  },
+  {
+   "at": "2026-12-21T20:17:53+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261221-2016-nvidia-s-troubles-spur-shareholder-push"
   }
  ]
