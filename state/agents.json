@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-21T22:22:37+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50820821966",
+ "generated_myt": "2026-12-21T22:26:09+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50821778155",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-21T22:21:44+08:00",
-   "secs": 24.5,
-   "action": "Picked: OpenAI offers select firms access to powerful internal AI models days after agents go off- (5 outlet(s), AI: launch 4/5)",
-   "story_id": "20261221-2221-openai-offers-select-firms-access-to-pow"
+   "last_myt": "2026-12-21T22:26:09+08:00",
+   "secs": 19.6,
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T19:26:35+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is China's threat of resolute measures ahead of the US House vote on AI c · One poster states Chi",
-   "secs": 15.1,
-   "story_id": "20261221-1925-china-threatens-measures-against-us-laws"
-  },
   {
    "at": "2026-12-21T19:26:35+08:00",
    "agent": "checker",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261221-2221-openai-offers-select-firms-access-to-pow"
+  },
+  {
+   "at": "2026-12-21T22:26:09+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "secs": 19.6,
+   "story_id": null
   }
  ]
 }
