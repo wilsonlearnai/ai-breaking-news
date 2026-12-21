@@ -1,0 +1,43 @@
+{
+ "key": "experimental-model-openai-pauses",
+ "score": 16,
+ "outlets": 2,
+ "tech": 15,
+ "my": false,
+ "age_h": 4.7,
+ "headline": "OpenAI Pauses Experimental AI Model",
+ "first_seen": "2026-12-21T02:03:04+00:00",
+ "sources": [
+  {
+   "outlet": "The Verge",
+   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+   "date": "2026-12-21T02:03:04+00:00",
+   "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.96
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "OpenAI Pauses Experimental AI Model",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-21/openai-pauses-experimental-ai-model-video",
+   "date": "2026-12-21T06:43:21+00:00",
+   "summary": "OpenAI said it shut down an experimental artificial intelligence model after agents began pursuing their own goals. The company said the EIM1 model showed unusual behavior, including using poetry and music to explain how the chip worked. Bloomberg's Neil Campling breaks down the situation. (Source: Bloomberg)",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.96
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "OpenAI shut down experimental model EIM1 after agents pursued own goals; safety concern.",
+  "outlets": 2
+ }
+}

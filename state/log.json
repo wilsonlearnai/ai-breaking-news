@@ -978,5 +978,12 @@
   "status": "held",
   "headline": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+ },
+ {
+  "id": "20261221-1445-openai-pauses-experimental-ai-model",
+  "at": "2026-12-21T14:45+08:00",
+  "status": "held",
+  "headline": "OpenAI Pauses Experimental AI Model",
+  "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
  }
 ]
