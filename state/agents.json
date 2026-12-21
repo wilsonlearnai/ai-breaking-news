@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-21T09:02:15+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50704556005",
+ "generated_myt": "2026-12-21T09:06:20+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50705093456",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-21T09:01:44+08:00",
-   "secs": 41.2,
-   "action": "Picked: OpenAI halts AI experiment after agents begin pursuing own goals (7 outlet(s), AI: research 5/5)",
-   "story_id": "20261221-0901-openai-halts-ai-experiment-after-agents"
+   "status": "skipped",
+   "last_myt": "2026-12-21T09:06:20+08:00",
+   "secs": 14.1,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-20T18:21:12+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 23.1,
-   "story_id": null
-  },
   {
    "at": "2026-12-20T18:31:31+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261221-0901-openai-halts-ai-experiment-after-agents"
+  },
+  {
+   "at": "2026-12-21T09:06:20+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 14.1,
+   "story_id": null
   }
  ]
 }
