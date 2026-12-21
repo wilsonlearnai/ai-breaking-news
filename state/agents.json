@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-21T14:46:50+08:00",
+ "generated_myt": "2026-12-21T14:46:54+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50745481406",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-21T14:06:32+08:00",
+   "last_myt": "2026-12-21T14:46:54+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261221-1405-nscale-s-data-centre-for-anthropic-suffe"
+   "story_id": "20261221-1445-openai-pauses-experimental-ai-model"
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T06:11:36+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 24.2,
-   "story_id": null
-  },
   {
    "at": "2026-12-21T06:16:57+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 0.8,
+   "story_id": "20261221-1445-openai-pauses-experimental-ai-model"
+  },
+  {
+   "at": "2026-12-21T14:46:54+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261221-1445-openai-pauses-experimental-ai-model"
   }
  ]
