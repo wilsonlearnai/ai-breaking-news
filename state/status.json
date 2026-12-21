@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-22T04:19+08:00",
+ "generated_myt": "2026-12-22T05:17+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-22T04:15+08:00",
+ "last_run_myt": "2026-12-22T05:15+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 2,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "ready": 7,
-  "held": 21
+  "ready": 8,
+  "held": 24
  },
  "stories": [
   {
@@ -179,6 +179,30 @@
    "status": "ready",
    "headline": "US House to vote on sweeping chips export-control legislation",
    "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'We look forward to voting on the package on Monday' (translate it into Chinese))"
+  },
+  {
+   "at": "2026-12-22T04:20+08:00",
+   "status": "held",
+   "headline": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-22T04:25+08:00",
+   "status": "ready",
+   "headline": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+   "why": ""
+  },
+  {
+   "at": "2026-12-22T05:10+08:00",
+   "status": "held",
+   "headline": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-22T05:16+08:00",
+   "status": "held",
+   "headline": "Anthropic and OpenAI announce new models as safety debate intensifies",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
   }
  ],
  "failing_feeds": {},
