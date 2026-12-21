@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-22T06:51:03+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50918578184",
+ "generated_myt": "2026-12-22T07:21:20+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50923924709",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-22T06:51:03+08:00",
-   "secs": 15.0,
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-22T07:21:20+08:00",
+   "secs": 27.5,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T02:47:16+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The picture is an old 18th-century satirical engraving with a caption ('The Putting Phenomenon with h",
-   "secs": 5.8,
-   "story_id": "20261222-0246-italy-regulator-probes-google-and-micros"
-  },
   {
    "at": "2026-12-22T02:47:24+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
    "secs": 15.0,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-22T07:21:20+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "secs": 27.5,
    "story_id": null
   }
  ]
