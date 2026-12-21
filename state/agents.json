@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-21T21:02:43+08:00",
+ "generated_myt": "2026-12-21T21:02:48+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50806151467",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-21T20:47:21+08:00",
+   "last_myt": "2026-12-21T21:02:48+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261221-2045-openai-shuts-down-ai-model-after-it-crea"
+   "story_id": "20261221-2101-portugal-s-caixa-geral-de-depositos-targ"
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T14:46:13+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: OpenAI Pauses Experimental AI Model (2 outlet(s), AI: security 5/5)",
-   "secs": 21.3,
-   "story_id": "20261221-1445-openai-pauses-experimental-ai-model"
-  },
   {
    "at": "2026-12-21T14:46:36+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "error",
    "action": "Review failed: no slides to review",
    "secs": 0.1,
+   "story_id": "20261221-2101-portugal-s-caixa-geral-de-depositos-targ"
+  },
+  {
+   "at": "2026-12-21T21:02:48+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261221-2101-portugal-s-caixa-geral-de-depositos-targ"
   }
  ]
