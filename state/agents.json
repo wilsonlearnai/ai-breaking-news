@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-21T10:22:28+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50713559579",
+ "generated_myt": "2026-12-21T10:26:02+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50714136037",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-21T10:21:16+08:00",
-   "secs": 23.1,
-   "action": "Picked: Singapore authorities to take further action against Megaspeed, company inspector to be ap (4 outlet(s), AI: policy 4/5)",
-   "story_id": "20261221-1020-singapore-authorities-to-take-further-ac"
+   "status": "skipped",
+   "last_myt": "2026-12-21T10:26:02+08:00",
+   "secs": 14.3,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-20T20:36:06+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Cyberattack disrupts Libyan state websites (2 outlet(s), AI: security 3/5)",
-   "secs": 21.4,
-   "story_id": "20261220-2035-cyberattack-disrupts-libyan-state-websit"
-  },
   {
    "at": "2026-12-20T20:36:19+08:00",
    "agent": "writer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhMZQBYoE7F/",
    "secs": null,
    "story_id": "20261221-1020-singapore-authorities-to-take-further-ac"
+  },
+  {
+   "at": "2026-12-21T10:26:02+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 14.3,
+   "story_id": null
   }
  ]
 }
