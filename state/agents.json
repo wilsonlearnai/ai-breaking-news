@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-22T02:52:03+08:00",
+ "generated_myt": "2026-12-22T02:52:08+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50873587824",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-22T02:47:31+08:00",
+   "last_myt": "2026-12-22T02:52:08+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261222-0246-italy-regulator-probes-google-and-micros"
+   "story_id": "20261222-0250-dutch-prosecutors-say-shinyhunters-hacki"
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T23:36:08+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Amazon partners with AI assistant Instinct in rare opening to outside agents (4 outlet(s), AI: deal 3/5)",
-   "secs": 21.2,
-   "story_id": "20261221-2335-amazon-partners-with-ai-assistant-instin"
-  },
   {
    "at": "2026-12-21T23:36:23+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 1.5,
+   "story_id": "20261222-0250-dutch-prosecutors-say-shinyhunters-hacki"
+  },
+  {
+   "at": "2026-12-22T02:52:08+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261222-0250-dutch-prosecutors-say-shinyhunters-hacki"
   }
  ]
