@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-21T22:47:05+08:00",
+ "generated_myt": "2026-12-21T22:47:10+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50825652102",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-21T22:33:16+08:00",
+   "last_myt": "2026-12-21T22:47:10+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261221-2231-openai-shuts-down-experimental-model-aft"
+   "story_id": "20261221-2246-introducing-openai-voyager"
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T20:17:48+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261221-2016-nvidia-s-troubles-spur-shareholder-push"
-  },
   {
    "at": "2026-12-21T20:17:48+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 2.1,
+   "story_id": "20261221-2246-introducing-openai-voyager"
+  },
+  {
+   "at": "2026-12-21T22:47:10+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261221-2246-introducing-openai-voyager"
   }
  ]
