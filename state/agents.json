@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-21T22:22:31+08:00",
+ "generated_myt": "2026-12-21T22:22:37+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50820821966",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261221-2201-openai-offers-select-firms-access-to-pow"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-21T22:03:33+08:00",
+   "status": "held",
+   "last_myt": "2026-12-21T22:22:37+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhNpe2SFzn7/",
-   "story_id": "20261221-2201-openai-offers-select-firms-access-to-pow"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261221-2221-openai-offers-select-firms-access-to-pow"
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T19:26:15+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: China threatens 'measures' against US laws to restrict AI chip exports (2 outlet(s), AI: policy 4/5)",
-   "secs": 26.2,
-   "story_id": "20261221-1925-china-threatens-measures-against-us-laws"
-  },
   {
    "at": "2026-12-21T19:26:35+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 1.5,
+   "story_id": "20261221-2221-openai-offers-select-firms-access-to-pow"
+  },
+  {
+   "at": "2026-12-21T22:22:37+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261221-2221-openai-offers-select-firms-access-to-pow"
   }
  ]
