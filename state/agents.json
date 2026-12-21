@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-21T22:47:10+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50825652102",
+ "generated_myt": "2026-12-21T22:52:51+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50826618533",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-21T22:46:32+08:00",
-   "secs": 21.9,
-   "action": "Picked: Introducing OpenAI Voyager (2 outlet(s), AI: launch 5/5)",
-   "story_id": "20261221-2246-introducing-openai-voyager"
+   "last_myt": "2026-12-21T22:51:59+08:00",
+   "secs": 61.2,
+   "action": "Picked: OpenAI, Anthropic float selling access to unreleased models in multi-million dollar deals, (2 outlet(s), AI: deal 4/5)",
+   "story_id": "20261221-2250-openai-anthropic-float-selling-access-to"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-21T22:46:51+08:00",
-   "secs": 14.1,
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is OpenAI launching the Voyager program with limited access to GPT-Ada. · One poster states OpenA",
-   "story_id": "20261221-2246-introducing-openai-voyager"
+   "last_myt": "2026-12-21T22:52:44+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261221-2250-openai-anthropic-float-selling-access-to"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-21T22:46:52+08:00",
+   "last_myt": "2026-12-21T22:52:17+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261221-2246-introducing-openai-voyager"
+   "story_id": "20261221-2250-openai-anthropic-float-selling-access-to"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-21T22:47:05+08:00",
-   "secs": 2.1,
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261221-2246-introducing-openai-voyager"
+   "status": "ok",
+   "last_myt": "2026-12-21T22:52:33+08:00",
+   "secs": 6.5,
+   "action": "Rendered 1 slides",
+   "story_id": "20261221-2250-openai-anthropic-float-selling-access-to"
   },
   "reviewer": {
-   "status": "error",
-   "last_myt": "2026-12-21T22:33:12+08:00",
-   "secs": 0.0,
-   "action": "Review failed: no slides to review",
-   "story_id": "20261221-2231-openai-shuts-down-experimental-model-aft"
+   "status": "ok",
+   "last_myt": "2026-12-21T22:52:51+08:00",
+   "secs": 4.3,
+   "action": "Fixed after 1 rewrite (1 small notes)",
+   "story_id": "20261221-2250-openai-anthropic-float-selling-access-to"
   },
   "publisher": {
    "status": "held",
@@ -46,62 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T20:17:48+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261221-2016-nvidia-s-troubles-spur-shareholder-push"
-  },
-  {
-   "at": "2026-12-21T20:17:49+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 0.9,
-   "story_id": "20261221-2016-nvidia-s-troubles-spur-shareholder-push"
-  },
-  {
-   "at": "2026-12-21T20:17:49+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.1,
-   "story_id": "20261221-2016-nvidia-s-troubles-spur-shareholder-push"
-  },
-  {
-   "at": "2026-12-21T20:17:53+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261221-2016-nvidia-s-troubles-spur-shareholder-push"
-  },
-  {
-   "at": "2026-12-21T20:21:38+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 14.5,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-21T20:36:05+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 15.2,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-21T20:46:10+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: OpenAI shuts down AI model after it created virtual world for 'wedding' (1 outlet(s), AI: research 4/5)",
-   "secs": 21.3,
-   "story_id": "20261221-2045-openai-shuts-down-ai-model-after-it-crea"
-  },
   {
    "at": "2026-12-21T20:46:27+08:00",
    "agent": "writer",
@@ -525,6 +469,62 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261221-2246-introducing-openai-voyager"
+  },
+  {
+   "at": "2026-12-21T22:51:59+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: OpenAI, Anthropic float selling access to unreleased models in multi-million dollar deals, (2 outlet(s), AI: deal 4/5)",
+   "secs": 61.2,
+   "story_id": "20261221-2250-openai-anthropic-float-selling-access-to"
+  },
+  {
+   "at": "2026-12-21T22:52:17+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single fact is that OpenAI and Anthropic floated selling access to unreleased models in multi-mi · One standalone fact: ",
+   "secs": 13.4,
+   "story_id": "20261221-2250-openai-anthropic-float-selling-access-to"
+  },
+  {
+   "at": "2026-12-21T22:52:17+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261221-2250-openai-anthropic-float-selling-access-to"
+  },
+  {
+   "at": "2026-12-21T22:52:33+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 6.5,
+   "story_id": "20261221-2250-openai-anthropic-float-selling-access-to"
+  },
+  {
+   "at": "2026-12-21T22:52:39+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 wrong_face: The picture shows two unidentified men shaking hands in a lobby. The headline names companies, not t",
+   "secs": 5.7,
+   "story_id": "20261221-2250-openai-anthropic-float-selling-access-to"
+  },
+  {
+   "at": "2026-12-21T22:52:44+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261221-2250-openai-anthropic-float-selling-access-to"
+  },
+  {
+   "at": "2026-12-21T22:52:51+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Fixed after 1 rewrite (1 small notes)",
+   "secs": 4.3,
+   "story_id": "20261221-2250-openai-anthropic-float-selling-access-to"
   }
  ]
 }

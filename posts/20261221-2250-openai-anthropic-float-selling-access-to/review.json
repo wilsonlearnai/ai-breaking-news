@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The poster is mostly fine. The headline is fully readable, the layout has no blank area, and there is no raw English. The building photo is a plausible place image for the story and has no visible logo, watermark or face. The one minor problem is that the hook is weak because the headline lacks a striking fact.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "The headline names both companies but has no striking fact. \"拟售未发布模型\" doesn't say what is being sold, to whom, or why it matters.",
+   "fix": "Add a concrete hook, such as who the buyer is or what is being sold, so the headline gives a reason to stop."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

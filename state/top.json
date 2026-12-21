@@ -1,10 +1,10 @@
 {
- "generated_myt": "2026-12-21T22:46+08:00",
+ "generated_myt": "2026-12-21T22:50+08:00",
  "top": [
   {
-   "key": "agents-internal-models-powerful-script",
+   "key": "internal-offers-powerful-script-select",
    "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
-   "score": 50.0,
+   "score": 49.9,
    "bar": 12,
    "outlets": 7
   },
@@ -23,7 +23,7 @@
    "outlets": 6
   },
   {
-   "key": "agents-daughter-experimental-organize-wedding",
+   "key": "create-daughter-experimental-organize-wedding",
    "headline": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
    "score": 35,
    "bar": 12,
@@ -32,7 +32,7 @@
   {
    "key": "harder-insurers-poses-predict-risks",
    "headline": "AI poses harder-to-predict risks for insurers in 2027",
-   "score": 28.4,
+   "score": 28.3,
    "bar": 12,
    "outlets": 5
   }

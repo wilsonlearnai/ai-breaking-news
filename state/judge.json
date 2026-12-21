@@ -2084,5 +2084,12 @@
   "audience_fit": 4,
   "reason": "Amazon lets Instinct's AI assistant shop its store, reversing bot blocking.",
   "outlets": 2
+ },
+ "ending-instinct-outside-shopping-strikes": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "Amazon reverses ban on external AI agents via new shopping deal with Instinct.",
+  "outlets": 1
  }
 }

@@ -1048,5 +1048,12 @@
   "status": "held",
   "headline": "Introducing OpenAI Voyager",
   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+ },
+ {
+  "id": "20261221-2250-openai-anthropic-float-selling-access-to",
+  "at": "2026-12-21T22:50+08:00",
+  "status": "ready",
+  "headline": "OpenAI, Anthropic float selling access to unreleased models in multi-million dollar deals, Axios reports",
+  "why": ""
  }
 ]

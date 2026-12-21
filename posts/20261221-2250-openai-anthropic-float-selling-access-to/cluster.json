@@ -1,0 +1,43 @@
+{
+ "key": "anthropic-dollar-million-selling-unreleased",
+ "score": 22.0,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 1.0,
+ "headline": "OpenAI, Anthropic float selling access to unreleased models in multi-million dollar deals, Axios reports",
+ "first_seen": "2026-12-21T13:51:07+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "OpenAI, Anthropic float selling access to unreleased models in multi-million dollar deals, Axios reports",
+   "url": "https://www.channelnewsasia.com/business/openai-anthropic-float-selling-access-unreleased-models-in-multi-million-dollar-deals-axios-reports-6730036",
+   "date": "2026-12-21T13:51:07+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--L-5es28N--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-21T135107Z_1_LYNXMPEMBK13Y_RTROPTP_3_OPENAI-AI-OVERSIGHT.JPG?itok=1Q5UJi2x",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "OpenAI, Anthropic float selling access to unreleased models in multi-million dollar deals, Axios reports",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZGRuWjhYc1ZJdDJTMHF0czV4YU5yQ0RYNTI5bUpWR2swVzhWakZrTFduZWtPMnJDdE4yLW11MVJmRUpKZEJhdTdDM2t2b25TcVlNWEZjZi0xV3NSQWpnTW1CRWlUaThtSDM2eDQ3OVo0VUpINy1rTUJLZGRtckpkOTJERHR6blVRZmw1NjlFZUhZNUgweWdCWjI4c1dKS095Um1FUVZuVmg3ZE9YTVNYSWplXzJtUUJSaG5SYml3?oc=5",
+   "date": "2026-12-21T13:51:23+00:00",
+   "summary": "OpenAI, Anthropic float selling access to unreleased models in multi-million dollar deals, Axios reports Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "OpenAI and Anthropic reportedly float multi-million dollar sales of unreleased model access.",
+  "outlets": 2
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single fact is that OpenAI and Anthropic floated selling access to unreleased models in multi-million dollar deals, per Axios.",
+ "slide_plan_reason": "One standalone fact: both companies floated selling access to unreleased models.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "OpenAI 与\nAnthropic\n拟售未发布模型",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Axios / CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Anthropic headquarters San Francisco",
+   "bg_query": "OpenAI ChatGPT app interface",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月21日 —— 据 Axios 周一报道，OpenAI 和 Anthropic 已提出出售未发布 model 的使用权限。",
+  "报道称，这些交易涉及数百万美元（multi-million dollar deals），消息来自匿名知情人士。",
+  "来源：Axios / CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#OpenAI"
+ ],
+ "facts": [
+  {
+   "claim": "OpenAI and Anthropic floated selling access to unreleased models in multi-million dollar deals, per Axios citing sources, reported Monday",
+   "verbatim": "OpenAI and Anthropic have floated selling access to unreleased models in multi-million dollar deals, Axios reported on Monday, citing sources.",
+   "url": "https://www.channelnewsasia.com/business/openai-anthropic-float-selling-access-unreleased-models-in-multi-million-dollar-deals-axios-reports-6730036"
+  }
+ ]
+}
