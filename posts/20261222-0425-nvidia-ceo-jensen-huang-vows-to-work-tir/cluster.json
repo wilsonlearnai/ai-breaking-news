@@ -1,0 +1,53 @@
+{
+ "key": "employees-holiday-jensen-nvidia-tirelessly",
+ "score": 32.3,
+ "outlets": 3,
+ "tech": 3,
+ "my": false,
+ "age_h": 1.7,
+ "headline": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+ "first_seen": "2026-12-21T18:41:14+00:00",
+ "sources": [
+  {
+   "outlet": "CNBC",
+   "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+   "date": "2026-12-21T20:09:14+00:00",
+   "summary": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.62
+  },
+  {
+   "outlet": "NYT",
+   "title": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
+   "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
+   "date": "2026-12-21T18:47:31+00:00",
+   "summary": "In an end-of-year note, Jensen Huang promised stricter oversight after a scandal involving Chinese intelligence and urged employees to maintain a lead in A.I.",
+   "image_url": "https://static01.nyt.com/images/2026/12/21/multimedia/21biz-Nvidia-vkcb/21biz-Nvidia-vkcb-mediumSquareAt3X.jpg",
+   "readable": false,
+   "rel": 0.61
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "Jensen Huang Tries to Boost Morale at Nvidia, Says He’s ‘All In’",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/jensen-huang-tries-to-boost-morale-at-nvidia-says-he-s-all-in",
+   "date": "2026-12-21T18:41:14+00:00",
+   "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang apologized to Nvidia staff for the weeks of drama that engulfed the company and tried to rally employees’ morale for the year ahead.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.48
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "people",
+  "audience_fit": 4,
+  "reason": "Nvidia CEO's new letter promises oversight after scandal involving Chinese intelligence; major chip company.",
+  "outlets": 3
+ }
+}

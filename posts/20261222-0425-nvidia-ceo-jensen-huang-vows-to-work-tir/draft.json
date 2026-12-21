@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is Huang's holiday email to Nvidia staff saying he let them down and will work to regain trust.",
+ "slide_plan_reason": "One poster states Huang's apology and pledge in his Monday email to employees.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Jensen Huang\n致信员工道歉\n称会赢回信任",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Jensen_Huang",
+   "source": "CNBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Jensen Huang Nvidia CEO",
+   "bg_query": "Nvidia headquarters",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "12月21日 —— Nvidia CEO Jensen Huang 在寄给员工的假期电邮中表示，他会“work tirelessly”赢回员工的信任。",
+  "电邮于周一发出，并被 CNBC 看到。Huang 在信中写道，过去几周对员工来说极其艰难，对他自己则是“humbling”。",
+  "「我让你们失望了。」Huang 在给员工的电邮中写道。",
+  "他在信中还说，Nvidia 正在加强技术保护，包括新的董事会监督，以及新的合规、安全和情报领导层。",
+  "此前，Huang 在本月向国会作证时也表达过类似的歉意，并在复职后的首次员工大会上对员工说他让大家失望了。Nvidia 没有立即回应置评请求。",
+  "来源：CNBC / NYT / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "Huang told employees he would work tirelessly to earn back trust in a holiday email on Monday seen by CNBC",
+   "verbatim": "Jensen Huang told Nvidia employees that he would \"work tirelessly\" to earn back their trust in a holiday email sent to staff on Monday and seen by CNBC.",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html"
+  },
+  {
+   "claim": "Huang wrote weeks were difficult for staff and humbling for him; I let you down",
+   "verbatim": "\"The last several weeks have been incredibly difficult for you and humbling for me. I let you down,\" Huang wrote in the email",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html"
+  },
+  {
+   "claim": "New board oversight and compliance, security and intelligence leadership",
+   "verbatim": "We are strengthening how we protect our technology, with new board oversight and new compliance, security and intelligence leadership.",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html"
+  },
+  {
+   "claim": "Similar regret expressed to Congress this month and to employees after reinstatement",
+   "verbatim": "Huang expressed similar sentiments of regret in his remarks to Congress both publicly and in closed-door hearings this month.",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html"
+  },
+  {
+   "claim": "Huang told employees he had let them down in first meeting after reinstatement",
+   "verbatim": "In his first meeting after being reinstated as CEO, Huang also told employees he had let them down.",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html"
+  },
+  {
+   "claim": "Nvidia did not respond to request for comment",
+   "verbatim": "Nvidia did not immediately respond to request for comment.",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html"
+  }
+ ]
+}

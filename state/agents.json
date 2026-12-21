@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-22T04:22:05+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50890371869",
+ "generated_myt": "2026-12-22T04:27:08+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50891291621",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-22T04:21:24+08:00",
-   "secs": 26.5,
-   "action": "Picked: Introducing Claude Opus 5.6 and Claude Sonnet 5.6 More intelligent models for coding, anal (1 outlet(s), AI: launch 5/5)",
-   "story_id": "20261222-0420-introducing-claude-opus-5-6-and-claude-s"
+   "last_myt": "2026-12-22T04:26:19+08:00",
+   "secs": 25.3,
+   "action": "Picked: Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday lett (3 outlet(s), AI: people 4/5)",
+   "story_id": "20261222-0425-nvidia-ceo-jensen-huang-vows-to-work-tir"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-22T04:21:43+08:00",
-   "secs": 13.9,
-   "action": "Wrote 1 poster + caption (numbers · The single fact is Anthropic's launch of Opus 5.6 and Sonnet 5.6. · One poster states the launch of the two named models.)",
-   "story_id": "20261222-0420-introducing-claude-opus-5-6-and-claude-s"
+   "last_myt": "2026-12-22T04:26:40+08:00",
+   "secs": 15.9,
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Huang's holiday email to Nvidia staff saying he let them down and will · One poster states Hua",
+   "story_id": "20261222-0425-nvidia-ceo-jensen-huang-vows-to-work-tir"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-22T04:21:43+08:00",
+   "last_myt": "2026-12-22T04:26:40+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261222-0420-introducing-claude-opus-5-6-and-claude-s"
+   "story_id": "20261222-0425-nvidia-ceo-jensen-huang-vows-to-work-tir"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-22T04:22:00+08:00",
-   "secs": 1.7,
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261222-0420-introducing-claude-opus-5-6-and-claude-s"
+   "status": "ok",
+   "last_myt": "2026-12-22T04:27:04+08:00",
+   "secs": 6.2,
+   "action": "Rendered 1 slides",
+   "story_id": "20261222-0425-nvidia-ceo-jensen-huang-vows-to-work-tir"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-22T03:32:56+08:00",
-   "secs": 3.3,
-   "action": "Fixed after 1 rewrite",
-   "story_id": "20261222-0331-us-house-to-vote-on-sweeping-chips-expor"
+   "last_myt": "2026-12-22T04:27:08+08:00",
+   "secs": 3.8,
+   "action": "Looks good",
+   "story_id": "20261222-0425-nvidia-ceo-jensen-huang-vows-to-work-tir"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T00:26:28+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261222-0025-spain-s-traffic-authority-says-services"
-  },
-  {
-   "at": "2026-12-22T00:26:49+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 1.6,
-   "story_id": "20261222-0025-spain-s-traffic-authority-says-services"
-  },
-  {
-   "at": "2026-12-22T00:26:53+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261222-0025-spain-s-traffic-authority-says-services"
-  },
-  {
-   "at": "2026-12-22T00:31:35+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Amazon strikes AI shopping deal with Instinct, ending ban on outside agents (1 outlet(s), AI: deal 4/5)",
-   "secs": 32.4,
-   "story_id": "20261222-0031-amazon-strikes-ai-shopping-deal-with-ins"
-  },
-  {
-   "at": "2026-12-22T00:31:55+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The first shopping partnership Amazon has formed with an external AI platform is the single standalo · One fact: Amazon part",
-   "secs": 14.7,
-   "story_id": "20261222-0031-amazon-strikes-ai-shopping-deal-with-ins"
-  },
   {
    "at": "2026-12-22T00:31:55+08:00",
    "agent": "checker",
@@ -525,6 +485,46 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261222-0420-introducing-claude-opus-5-6-and-claude-s"
+  },
+  {
+   "at": "2026-12-22T04:26:19+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday lett (3 outlet(s), AI: people 4/5)",
+   "secs": 25.3,
+   "story_id": "20261222-0425-nvidia-ceo-jensen-huang-vows-to-work-tir"
+  },
+  {
+   "at": "2026-12-22T04:26:40+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Huang's holiday email to Nvidia staff saying he let them down and will · One poster states Hua",
+   "secs": 15.9,
+   "story_id": "20261222-0425-nvidia-ceo-jensen-huang-vows-to-work-tir"
+  },
+  {
+   "at": "2026-12-22T04:26:40+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261222-0425-nvidia-ceo-jensen-huang-vows-to-work-tir"
+  },
+  {
+   "at": "2026-12-22T04:27:04+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 6.2,
+   "story_id": "20261222-0425-nvidia-ceo-jensen-huang-vows-to-work-tir"
+  },
+  {
+   "at": "2026-12-22T04:27:08+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.8,
+   "story_id": "20261222-0425-nvidia-ceo-jensen-huang-vows-to-work-tir"
   }
  ]
 }

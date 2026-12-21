@@ -1,11 +1,4 @@
 {
- "country-focused-gottheimer-jensen-nvidia": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 3,
-  "reason": "Lawmaker's critical comment on Nvidia export compliance; opinion, no concrete new event reported.",
-  "outlets": 1
- },
  "datacenter-pollution-produce-tennessee-visible": {
   "breaking": false,
   "type": "analysis",
@@ -2098,5 +2091,12 @@
   "audience_fit": 3,
   "reason": "Claude constitution update is a notable but non-urgent policy document change, not major news.",
   "outlets": 1
+ },
+ "employees-holiday-jensen-nvidia-tirelessly": {
+  "breaking": true,
+  "type": "people",
+  "audience_fit": 4,
+  "reason": "Nvidia CEO's new letter promises oversight after scandal involving Chinese intelligence; major chip company.",
+  "outlets": 3
  }
 }

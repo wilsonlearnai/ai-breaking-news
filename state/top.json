@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-22T04:20+08:00",
+ "generated_myt": "2026-12-22T04:25+08:00",
  "top": [
   {
-   "key": "internal-models-offers-powerful-select",
+   "key": "agents-internal-openai-powerful-select",
    "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
    "score": 47,
    "bar": 12,
@@ -18,9 +18,16 @@
   {
    "key": "anthropic-claude-launches-models-sonnet",
    "headline": "Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6",
-   "score": 34.7,
+   "score": 34.6,
    "bar": 12,
    "outlets": 5
+  },
+  {
+   "key": "employees-holiday-jensen-nvidia-tirelessly",
+   "headline": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+   "score": 32.3,
+   "bar": 12,
+   "outlets": 3
   },
   {
    "key": "cheaper-cyberattacks-defences-microsoft-nadella",
@@ -28,13 +35,6 @@
    "score": 32,
    "bar": 12,
    "outlets": 5
-  },
-  {
-   "key": "anthropic-driven-nasdaq-poised-support",
-   "headline": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test",
-   "score": 27,
-   "bar": 12,
-   "outlets": 4
   }
  ]
 }
