@@ -1987,13 +1987,6 @@
   "reason": "Anthropic expected to drop on first Nasdaq 100 trading day; share-price move of major AI firm.",
   "outlets": 3
  },
- "harder-insurers-poses-predict-risks": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Forward-looking risk outlook for insurers, not a concrete new event.",
-  "outlets": 2
- },
  "businesses-cyberattacks-defending-microsoft-permanent": {
   "breaking": false,
   "type": "analysis",
@@ -2007,5 +2000,12 @@
   "audience_fit": 4,
   "reason": "China threatens countermeasures over US AI chip export bills; Malaysia coverage.",
   "outlets": 2
+ },
+ "harder-insurers-poses-predict-risks": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Forward-looking risk assessment on AI and insurers, not a concrete new event.",
+  "outlets": 4
  }
 }
