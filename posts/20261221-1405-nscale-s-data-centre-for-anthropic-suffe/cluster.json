@@ -1,0 +1,43 @@
+{
+ "key": "anthropic-before-collapse-partial-suffered",
+ "score": 18.8,
+ "outlets": 2,
+ "tech": 5,
+ "my": false,
+ "age_h": 0.2,
+ "headline": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
+ "first_seen": "2026-12-21T05:52:28+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
+   "url": "https://www.channelnewsasia.com/business/nscales-data-centre-anthropic-suffered-partial-collapse-days-work-halt-ft-reports-6729076",
+   "date": "2026-12-21T05:52:28+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--JF593C0l--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-21T055228Z_1_LYNXMPEMBK0A8_RTROPTP_3_NSCALE-M-A.JPG?itok=M-dDr-49",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQczhSY3hya1A5c1o5V2ZNR3RKWDhIbmF1UTZHWkMwVEVpMG9SQVcydXQ1aWxEeWs1bkVGUFlkd1VBdWVPcHh5MWVsSWZaSEpqVkFKNGVrS01GVkVsVHE0VVlTTXE4RUphVTVNVEFXbEE5SXdZb0g2bk9DdE01aGZYWnFDcmo3aUhobHg4VlJUV1FnT09GYzhLY3FKa09OUWJvUnkxbW9CNklIMHFRNnF0RlR0dHdORW9Ya0FBS3p2OFJLdVg2RVE?oc=5",
+   "date": "2026-12-21T05:57:48+00:00",
+   "summary": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 4,
+  "reason": "FT reports partial collapse at Nscale's Anthropic data centre before work halted; fresh AI infrastructure news.",
+  "outlets": 2
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": true,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The one standalone fact is FT's report of a partial structural collapse at Nscale's Anthropic data centre.",
+ "slide_plan_reason": "One poster states the FT-reported partial collapse and leaves out everything else.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "FT 称 Nscale\n数据中心\n部分结构坍塌",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters / Financial Times",
+   "hero": "",
+   "sub": "指控，未证实",
+   "bg_wiki": "",
+   "front_query": "Nscale data centre West Virginia",
+   "bg_query": "Anthropic headquarters San Francisco",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月21日 —— 据 Financial Times 周一报道，Nvidia 支持的 AI 基础设施公司 Nscale 位于 West Virginia、为 Anthropic 兴建的 data centre，在 12月初发生部分结构坍塌。",
+  "FT 引述知情人士说法；该报道未获证实。",
+  "报道标题指，坍塌发生在工程停工的数日前。",
+  "来源：CNA / Reuters / Financial Times"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Anthropic"
+ ],
+ "facts": [
+  {
+   "claim": "Nscale partial structural collapse in early December at West Virginia data centre for Anthropic, per FT citing people familiar",
+   "verbatim": "Nscale suffered a partial structural collapse in early December at the West Virginia data centre it is building for Anthropic, the Financial Times reported on Monday, citing people familiar with the matter.",
+   "url": "https://www.channelnewsasia.com/business/nscales-data-centre-anthropic-suffered-partial-collapse-days-work-halt-ft-reports-6729076"
+  },
+  {
+   "claim": "Nscale is Nvidia-backed AI infrastructure company",
+   "verbatim": "Nvidia-backed AI infrastructure company Nscale suffered a partial structural collapse in early December",
+   "url": "https://www.channelnewsasia.com/business/nscales-data-centre-anthropic-suffered-partial-collapse-days-work-halt-ft-reports-6729076"
+  },
+  {
+   "claim": "Collapse came days before work halt",
+   "verbatim": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
+   "url": "https://www.channelnewsasia.com/business/nscales-data-centre-anthropic-suffered-partial-collapse-days-work-halt-ft-reports-6729076"
+  }
+ ]
+}

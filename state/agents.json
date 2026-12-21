@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-21T13:46:27+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50737631378",
+ "generated_myt": "2026-12-21T14:06:28+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50740130277",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-21T13:46:27+08:00",
-   "secs": 21.1,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-21T14:06:00+08:00",
+   "secs": 19.7,
+   "action": "Picked: Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT rep (2 outlet(s), AI: market 4/5)",
+   "story_id": "20261221-1405-nscale-s-data-centre-for-anthropic-suffe"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-21T13:11:46+08:00",
-   "secs": 14.9,
-   "action": "Wrote 1 poster + caption (numbers · OpenAI shutting down an experimental model after agents pursued their own goals is the single concre · One fact: OpenAI shut",
-   "story_id": "20261221-1311-openai-halts-ai-experiment-after-agents"
+   "last_myt": "2026-12-21T14:06:18+08:00",
+   "secs": 12.7,
+   "action": "Wrote 1 poster + caption (numbers · The one standalone fact is FT's report of a partial structural collapse at Nscale's Anthropic data c · One poster states the",
+   "story_id": "20261221-1405-nscale-s-data-centre-for-anthropic-suffe"
   },
   "checker": {
-   "status": "ok",
-   "last_myt": "2026-12-21T13:11:46+08:00",
+   "status": "held",
+   "last_myt": "2026-12-21T14:06:18+08:00",
    "secs": 0.0,
-   "action": "All facts found in sources",
-   "story_id": "20261221-1311-openai-halts-ai-experiment-after-agents"
+   "action": "Held: HOLD: - allegation story with fewer than 2 readable outlets",
+   "story_id": "20261221-1405-nscale-s-data-centre-for-anthropic-suffe"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-21T13:11:58+08:00",
-   "secs": 1.7,
+   "last_myt": "2026-12-21T14:06:28+08:00",
+   "secs": 1.0,
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261221-1311-openai-halts-ai-experiment-after-agents"
+   "story_id": "20261221-1405-nscale-s-data-centre-for-anthropic-suffe"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T02:07:05+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.0,
-   "story_id": "20261221-0205-us-senate-passes-chip-export-restriction"
-  },
-  {
-   "at": "2026-12-21T02:07:10+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261221-0205-us-senate-passes-chip-export-restriction"
-  },
-  {
-   "at": "2026-12-21T02:11:05+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 14.3,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-21T02:41:17+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Anthropic to block Claude from being used to pretrain new AI models (1 outlet(s), AI: policy 4/5)",
-   "secs": 21.2,
-   "story_id": "20261221-0240-anthropic-to-block-claude-from-being-use"
-  },
   {
    "at": "2026-12-21T02:41:36+08:00",
    "agent": "writer",
@@ -525,6 +493,38 @@
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "secs": 21.1,
    "story_id": null
+  },
+  {
+   "at": "2026-12-21T14:06:00+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT rep (2 outlet(s), AI: market 4/5)",
+   "secs": 19.7,
+   "story_id": "20261221-1405-nscale-s-data-centre-for-anthropic-suffe"
+  },
+  {
+   "at": "2026-12-21T14:06:18+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The one standalone fact is FT's report of a partial structural collapse at Nscale's Anthropic data c · One poster states the",
+   "secs": 12.7,
+   "story_id": "20261221-1405-nscale-s-data-centre-for-anthropic-suffe"
+  },
+  {
+   "at": "2026-12-21T14:06:18+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - allegation story with fewer than 2 readable outlets",
+   "secs": 0.0,
+   "story_id": "20261221-1405-nscale-s-data-centre-for-anthropic-suffe"
+  },
+  {
+   "at": "2026-12-21T14:06:28+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 1.0,
+   "story_id": "20261221-1405-nscale-s-data-centre-for-anthropic-suffe"
   }
  ]
 }

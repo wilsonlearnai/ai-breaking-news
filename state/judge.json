@@ -1958,5 +1958,12 @@
   "audience_fit": 3,
   "reason": "Nadella's warning is a comment, not a concrete new event or action.",
   "outlets": 4
+ },
+ "anthropic-before-collapse-partial-suffered": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 4,
+  "reason": "FT reports partial collapse at Nscale's Anthropic data centre before work halted; fresh AI infrastructure news.",
+  "outlets": 2
  }
 }
