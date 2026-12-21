@@ -1,0 +1,43 @@
+{
+ "key": "amazon-assistant-instinct-personal-startup",
+ "score": 16.3,
+ "outlets": 2,
+ "tech": 5,
+ "my": false,
+ "age_h": 1.7,
+ "headline": "Amazon Teams Up With AI Personal Assistant Startup Instinct",
+ "first_seen": "2026-12-21T14:00:00+00:00",
+ "sources": [
+  {
+   "outlet": "Bloomberg",
+   "title": "Amazon Teams Up With AI Personal Assistant Startup Instinct",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/amazon-teams-up-with-ai-personal-assistant-startup-instinct",
+   "date": "2026-12-21T14:00:00+00:00",
+   "summary": "Amazon.com Inc. will allow AI startup Instinct’s assistant to help users shop its online store, a big shift after months of blocking and rejecting bots from other providers.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.58
+  },
+  {
+   "outlet": "The Verge",
+   "title": "Instinct is the first AI agent given access to Amazon listings",
+   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+   "date": "2026-12-21T14:00:00+00:00",
+   "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which […]",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.58
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "Amazon lets Instinct's AI assistant shop its store, reversing bot blocking.",
+  "outlets": 2
+ }
+}

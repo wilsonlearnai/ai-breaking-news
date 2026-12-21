@@ -1,0 +1,66 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single fact is that Instinct is the first third-party AI assistant with an approved Amazon shopping integration.",
+ "slide_plan_reason": "One standalone fact: Amazon approved Instinct's AI agent to include its listings after blocking other bots.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Amazon 首次\n批准第三方\nAI agent",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Verge / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Amazon headquarters Seattle",
+   "bg_query": "Instinct AI agent app",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月21日 —— Amazon 批准 AI 初创公司 Instinct 的 AI agent 在推荐商品时加入 Amazon 商品列表。",
+  "据 The Verge，Instinct 是首个获得 Amazon 批准购物集成的第三方个人 AI assistant。用户仍需自行在 Amazon 的 app 或网站完成结账。",
+  "「Our job isn't to sell people more things — it's to help them find the right things,」Instinct 创办人 Noah Shinn 在新闻声明中说。",
+  "此前，Amazon 曾阻止其他 agent 在其平台购物，包括 Meta 的 Muse。",
+  "来源：The Verge / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Amazon"
+ ],
+ "facts": [
+  {
+   "claim": "Instinct is first third-party personal AI assistant with approved Amazon shopping integration",
+   "verbatim": "That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta’s Muse",
+   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+  },
+  {
+   "claim": "Users complete checkout on Amazon app or website",
+   "verbatim": "with the agent then directing you to Amazon’s app or website to check out securely",
+   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+  },
+  {
+   "claim": "Noah Shinn quote",
+   "verbatim": "Our job isn’t to sell people more things — it’s to help them find the right things,” Instinct founder Noah Shinn said in a press statement.",
+   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+  },
+  {
+   "claim": "Amazon will allow Instinct assistant to help users shop, after blocking other bots",
+   "verbatim": "Amazon.com Inc. will allow AI startup Instinct’s assistant to help users shop its online store, a big shift after months of blocking and rejecting bots from other providers.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/amazon-teams-up-with-ai-personal-assistant-startup-instinct"
+  }
+ ]
+}
