@@ -1034,5 +1034,12 @@
   "status": "held",
   "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+ },
+ {
+  "id": "20261221-2231-openai-shuts-down-experimental-model-aft",
+  "at": "2026-12-21T22:31+08:00",
+  "status": "held",
+  "headline": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+  "why": "no real photo found for the poster"
  }
 ]

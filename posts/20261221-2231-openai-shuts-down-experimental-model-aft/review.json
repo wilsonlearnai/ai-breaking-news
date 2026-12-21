@@ -1,0 +1,28 @@
+{
+ "pass": false,
+ "summary": "The text is fully readable, there are no blank areas and no raw English, and there are no faces. The two minor problems are an unclear headline hook and a weak, generic building photo. I can't confirm the automatic caption warning from the poster image, which shows no English caption.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: caption has an untranslated English phrase: 'We are asking her to become us by our identities i' (translate it into Chinese)",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 0,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "The headline is confusing. 'EIM1 模型' is unexplained and 'AI 办虚拟婚礼' doesn't say who is marrying whom or why it matters. A reader can't see the striking fact.",
+   "fix": "Rewrite the headline to name who, what and the striking fact, e.g. say what EIM1 is and who the virtual wedding was for."
+  },
+  {
+   "slide": 0,
+   "kind": "bad_photo",
+   "severity": "minor",
+   "detail": "The picture is a generic, dated photo of a building (a Wikimedia street view). It is not recognisable as OpenAI and doesn't show the shutdown or wedding story. The tiny signs and logos on it are unreadable.",
+   "fix": "Use a clearer, relevant image, such as an OpenAI/ChatGPT visual or a picture tied to the virtual wedding."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

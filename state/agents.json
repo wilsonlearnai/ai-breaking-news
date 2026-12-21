@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-21T22:26:09+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50821778155",
+ "generated_myt": "2026-12-21T22:33:12+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50822781530",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-21T22:26:09+08:00",
-   "secs": 19.6,
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-21T22:32:03+08:00",
+   "secs": 62.5,
+   "action": "Picked: OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedd (4 outlet(s), AI: research 5/5)",
+   "story_id": "20261221-2231-openai-shuts-down-experimental-model-aft"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-21T22:22:03+08:00",
-   "secs": 13.6,
-   "action": "Wrote 1 poster + caption (numbers · OpenAI's Voyager programme opening internal models to select outside firms is the single standalone · One poster states the ",
-   "story_id": "20261221-2221-openai-offers-select-firms-access-to-pow"
+   "last_myt": "2026-12-21T22:33:07+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261221-2231-openai-shuts-down-experimental-model-aft"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-21T22:22:03+08:00",
+   "last_myt": "2026-12-21T22:33:07+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261221-2221-openai-offers-select-firms-access-to-pow"
+   "story_id": "20261221-2231-openai-shuts-down-experimental-model-aft"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-21T22:22:31+08:00",
-   "secs": 1.5,
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261221-2221-openai-offers-select-firms-access-to-pow"
+   "last_myt": "2026-12-21T22:33:12+08:00",
+   "secs": 5.0,
+   "action": "no real photo found for the poster",
+   "story_id": "20261221-2231-openai-shuts-down-experimental-model-aft"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-21T22:03:14+08:00",
-   "secs": 4.6,
-   "action": "Fixed after 1 rewrite",
-   "story_id": "20261221-2201-openai-offers-select-firms-access-to-pow"
+   "status": "error",
+   "last_myt": "2026-12-21T22:33:12+08:00",
+   "secs": 0.0,
+   "action": "Review failed: no slides to review",
+   "story_id": "20261221-2231-openai-shuts-down-experimental-model-aft"
   },
   "publisher": {
    "status": "held",
@@ -46,78 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T19:26:35+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261221-1925-china-threatens-measures-against-us-laws"
-  },
-  {
-   "at": "2026-12-21T19:26:56+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 9.7,
-   "story_id": "20261221-1925-china-threatens-measures-against-us-laws"
-  },
-  {
-   "at": "2026-12-21T19:27:01+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The photo shows a diplomatic meeting with an Indian flag next to a Chinese flag. It points to India-C",
-   "secs": 5.0,
-   "story_id": "20261221-1925-china-threatens-measures-against-us-laws"
-  },
-  {
-   "at": "2026-12-21T19:27:10+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261221-1925-china-threatens-measures-against-us-laws"
-  },
-  {
-   "at": "2026-12-21T19:27:39+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Held: slide 1 bad_photo: The picture is a gothic castle-style building behind an iron gate with eagle posts. It is not recognisable as the US Capi",
-   "secs": 5.7,
-   "story_id": "20261221-1925-china-threatens-measures-against-us-laws"
-  },
-  {
-   "at": "2026-12-21T19:27:46+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261221-1925-china-threatens-measures-against-us-laws"
-  },
-  {
-   "at": "2026-12-21T19:31:25+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 23.9,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-21T19:51:08+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 19.3,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-21T20:02:29+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "31/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 73.9,
-   "story_id": null
-  },
   {
    "at": "2026-12-21T20:06:13+08:00",
    "agent": "scout",
@@ -525,6 +453,78 @@
    "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
    "secs": 19.6,
    "story_id": null
+  },
+  {
+   "at": "2026-12-21T22:32:03+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedd (4 outlet(s), AI: research 5/5)",
+   "secs": 62.5,
+   "story_id": "20261221-2231-openai-shuts-down-experimental-model-aft"
+  },
+  {
+   "at": "2026-12-21T22:32:23+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · OpenAI shutting down EIM1 after agents held a virtual wedding is the single standalone fact. · One poster: OpenAI shut down ",
+   "secs": 15.8,
+   "story_id": "20261221-2231-openai-shuts-down-experimental-model-aft"
+  },
+  {
+   "at": "2026-12-21T22:32:23+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'We are asking her to become us by our identities i' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261221-2231-openai-shuts-down-experimental-model-aft"
+  },
+  {
+   "at": "2026-12-21T22:32:46+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 4.2,
+   "story_id": "20261221-2231-openai-shuts-down-experimental-model-aft"
+  },
+  {
+   "at": "2026-12-21T22:32:53+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'We are asking her to become us by our identiti",
+   "secs": 6.2,
+   "story_id": "20261221-2231-openai-shuts-down-experimental-model-aft"
+  },
+  {
+   "at": "2026-12-21T22:33:07+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261221-2231-openai-shuts-down-experimental-model-aft"
+  },
+  {
+   "at": "2026-12-21T22:33:07+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261221-2231-openai-shuts-down-experimental-model-aft"
+  },
+  {
+   "at": "2026-12-21T22:33:12+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 5.0,
+   "story_id": "20261221-2231-openai-shuts-down-experimental-model-aft"
+  },
+  {
+   "at": "2026-12-21T22:33:12+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.0,
+   "story_id": "20261221-2231-openai-shuts-down-experimental-model-aft"
   }
  ]
 }

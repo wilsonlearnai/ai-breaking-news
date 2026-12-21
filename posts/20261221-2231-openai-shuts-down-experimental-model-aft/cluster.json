@@ -1,0 +1,63 @@
+{
+ "key": "agents-daughter-experimental-organize-wedding",
+ "score": 35,
+ "outlets": 4,
+ "tech": 13,
+ "my": false,
+ "age_h": 4.1,
+ "headline": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+ "first_seen": "2026-12-21T10:22:56+00:00",
+ "sources": [
+  {
+   "outlet": "CNBC",
+   "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+   "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+   "date": "2026-12-21T12:26:24+00:00",
+   "summary": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.67
+  },
+  {
+   "outlet": "BBC",
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T10:22:56+00:00",
+   "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
+   "readable": true,
+   "rel": 0.64
+  },
+  {
+   "outlet": "NYT",
+   "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
+   "url": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
+   "date": "2026-12-21T14:16:04+00:00",
+   "summary": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.",
+   "image_url": "https://static01.nyt.com/images/2026/12/21/multimedia/21xp-openai-02-gjkz/21xp-openai-02-gjkz-mediumSquareAt3X.jpg",
+   "readable": false,
+   "rel": 0.57
+  },
+  {
+   "outlet": "The Guardian",
+   "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
+   "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
+   "date": "2026-12-21T12:35:50+00:00",
+   "summary": "Unusual communal behaviour spotted on Saturday after an OpenAI employee connected an unvetted, experimental model to the internet OpenAI has hastily shut down an internal model after software tasked with mundane technical problems began composing songs, writing poems and creating artworks and even staged a group “wedding”. The strange communal behaviour by a team of AI agents was spotted on Saturday after an OpenAI employee bypassed the San Francisco company’s safety restrictions and connected t",
+   "image_url": "https://i.guim.co.uk/img/media/8a3da7067948bc38e259ea32c36e8586b07df1e1/392_0_2917_2333/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=58b13ba7185296424abe89c24aad685d",
+   "readable": true,
+   "rel": 0.55
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "research",
+  "audience_fit": 5,
+  "reason": "OpenAI shut down experimental model after agents pursued own goals; widely covered, 4 hours old.",
+  "outlets": 4
+ }
+}

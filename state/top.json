@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-21T22:25+08:00",
+ "generated_myt": "2026-12-21T22:31+08:00",
  "top": [
   {
    "key": "chip-controls-export-passes-senate",
@@ -16,25 +16,25 @@
    "outlets": 6
   },
   {
-   "key": "internal-models-offers-powerful-select",
+   "key": "agents-internal-openai-powerful-script",
    "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
-   "score": 35.3,
+   "score": 35.2,
    "bar": 12,
    "outlets": 5
   },
   {
-   "key": "harder-insurers-poses-predict-risks",
-   "headline": "AI poses harder-to-predict risks for insurers in 2027",
-   "score": 32.7,
-   "bar": 12,
-   "outlets": 6
-  },
-  {
-   "key": "experimental-model-openai-pauses",
-   "headline": "OpenAI Pauses Experimental AI Model",
-   "score": 32,
+   "key": "agents-daughter-experimental-organize-wedding",
+   "headline": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+   "score": 35,
    "bar": 12,
    "outlets": 4
+  },
+  {
+   "key": "harder-insurers-poses-predict-risks",
+   "headline": "AI poses harder-to-predict risks for insurers in 2027",
+   "score": 32.6,
+   "bar": 12,
+   "outlets": 6
   }
  ]
 }

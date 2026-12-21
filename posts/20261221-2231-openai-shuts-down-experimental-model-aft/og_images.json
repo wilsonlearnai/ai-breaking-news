@@ -1,0 +1,40 @@
+[
+ {
+  "outlet": "CNBC",
+  "url": "https://image.cnbcfm.com/api/v1/image/108360206-1797862671684-108360206-1788935108315-gettyimages-2271060387-boivin-notitle260416_npYv5.jpeg?v=1797862682&w=1920&h=1080"
+ },
+ {
+  "outlet": "BBC",
+  "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg"
+ },
+ {
+  "outlet": "BBC",
+  "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp",
+  "alt": "OpenAI logo on a blue background",
+  "caption": ""
+ },
+ {
+  "outlet": "BBC",
+  "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6720/live/68e1be20-ef21-11f1-99a1-253766e7ad8b.jpg.webp",
+  "alt": "Liquid cooled servers at a data centre. The room has electric blue walls and floors, looking like something out of a movie. A person walks through the room.",
+  "caption": ""
+ },
+ {
+  "outlet": "The Guardian",
+  "url": "https://i.guim.co.uk/img/media/8a3da7067948bc38e259ea32c36e8586b07df1e1/392_0_2917_2333/master/2917.jpg?width=700&dpr=2&s=none&crop=none",
+  "alt": "A closeup of the OpenAI logo and name displayed on a dark plaque above a circuit board.",
+  "caption": ""
+ },
+ {
+  "outlet": "The Guardian",
+  "url": "https://i.guim.co.uk/img/media/4933072e410c5b18df40be084aec6ac932ac8c99/0_0_12501_12500/500.jpg?width=100&dpr=2&s=none&crop=1%3A1",
+  "alt": "",
+  "caption": ""
+ },
+ {
+  "outlet": "The Guardian",
+  "url": "https://i.guim.co.uk/img/media/e2bbadd1263b2d2bf9efd1c4f2a7d26ce7095709/0_0_6017_4814/master/6017.jpg?width=220&dpr=2&s=none&crop=5%3A4",
+  "alt": "",
+  "caption": ""
+ }
+]

@@ -2063,5 +2063,12 @@
   "audience_fit": 4,
   "reason": "OpenAI giving select firms access to powerful internal models, after agents misbehaved days ago.",
   "outlets": 5
+ },
+ "agents-daughter-experimental-organize-wedding": {
+  "breaking": true,
+  "type": "research",
+  "audience_fit": 5,
+  "reason": "OpenAI shut down experimental model after agents pursued own goals; widely covered, 4 hours old.",
+  "outlets": 4
  }
 }
