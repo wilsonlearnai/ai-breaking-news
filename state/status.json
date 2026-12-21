@@ -1,16 +1,16 @@
 {
- "generated_myt": "2026-12-21T22:33+08:00",
+ "generated_myt": "2026-12-21T23:31+08:00",
  "workflow_state": "active",
- "runs_1h": 12,
- "last_run_myt": "2026-12-21T22:30+08:00",
- "runs_24h": 292,
+ "runs_1h": 13,
+ "last_run_myt": "2026-12-21T23:30+08:00",
+ "runs_24h": 293,
  "failed_runs_24h": 2,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
   "error": 1,
-  "held": 15,
-  "ready": 3
+  "held": 16,
+  "ready": 4
  },
  "stories": [
   {
@@ -126,6 +126,18 @@
    "status": "held",
    "headline": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
    "why": "no real photo found for the poster"
+  },
+  {
+   "at": "2026-12-21T22:46+08:00",
+   "status": "held",
+   "headline": "Introducing OpenAI Voyager",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-21T22:50+08:00",
+   "status": "ready",
+   "headline": "OpenAI, Anthropic float selling access to unreleased models in multi-million dollar deals, Axios reports",
+   "why": ""
   }
  ],
  "failing_feeds": {},
