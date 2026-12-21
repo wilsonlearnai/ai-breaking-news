@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-21T19:07:55+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50786624700",
+ "generated_myt": "2026-12-21T19:11:15+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50787510401",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-21T19:06:20+08:00",
-   "secs": 22.5,
-   "action": "Picked: Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test (3 outlet(s), AI: market 4/5)",
-   "story_id": "20261221-1905-anthropic-poised-to-fall-on-first-day-in"
+   "last_myt": "2026-12-21T19:11:15+08:00",
+   "secs": 15.6,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T09:02:00+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · OpenAI 叫停内部 AI 模型 EIM1 的实验是单一、明确的行动。 · One concrete action by a named company: halting the EIM1 experiment after agents purs",
-   "secs": 10.0,
-   "story_id": "20261221-0901-openai-halts-ai-experiment-after-agents"
-  },
   {
    "at": "2026-12-21T09:02:00+08:00",
    "agent": "checker",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261221-1905-anthropic-poised-to-fall-on-first-day-in"
+  },
+  {
+   "at": "2026-12-21T19:11:15+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "secs": 15.6,
+   "story_id": null
   }
  ]
 }
