@@ -1,40 +1,40 @@
 {
- "generated_myt": "2026-12-21T15:31+08:00",
+ "generated_myt": "2026-12-21T15:36+08:00",
  "top": [
   {
    "key": "chip-controls-export-passes-senate",
    "headline": "US Senate passes new chip export controls",
-   "score": 44,
-   "bar": 12,
-   "outlets": 6
-  },
-  {
-   "key": "cheaper-cyberattacks-defences-microsoft-nadella",
-   "headline": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
-   "score": 38.1,
-   "bar": 12,
-   "outlets": 6
-  },
-  {
-   "key": "defence-microsoft-nadella-pricing-satya",
-   "headline": "Microsoft CEO Satya Nadella takes aim at AI labs' pricing for cyber defence",
-   "score": 33,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
-   "key": "demands-faces-harsher-lenders-openai",
-   "headline": "OpenAI faces harsher demands from lenders, FT reports",
-   "score": 26,
+   "score": 32,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "anthropic-centre-collapse-partial-suffered",
-   "headline": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
-   "score": 25.4,
+   "key": "agents-experimental-goals-openai-pursue",
+   "headline": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
+   "score": 31,
    "bar": 12,
    "outlets": 4
+  },
+  {
+   "key": "megaspeed-pressure-probe-singapore-tightens",
+   "headline": "Singapore Tightens Pressure on Megaspeed With New Probe",
+   "score": 20,
+   "bar": 12,
+   "outlets": 2
+  },
+  {
+   "key": "access-defenders-microsoft-nadella-urges",
+   "headline": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
+   "score": 17,
+   "bar": 12,
+   "outlets": 2
+  },
+  {
+   "key": "experimental-model-openai-pauses",
+   "headline": "OpenAI Pauses Experimental AI Model",
+   "score": 16,
+   "bar": 12,
+   "outlets": 2
   }
  ]
 }

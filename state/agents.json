@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-21T15:11:07+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50748916917",
+ "generated_myt": "2026-12-21T15:43:56+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50752494030",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-21T15:11:07+08:00",
-   "secs": 20.0,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-21T15:43:56+08:00",
+   "secs": 460.4,
+   "action": "26/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T08:41:01+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: OpenAI Halts Experimental AI After Agents Pursue Their Own Goals (2 outlet(s), AI: research 5/5)",
-   "secs": 19.1,
-   "story_id": "20261221-0840-openai-halts-experimental-ai-after-agent"
-  },
   {
    "at": "2026-12-21T08:41:16+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "secs": 20.0,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-21T15:43:56+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "26/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "secs": 460.4,
    "story_id": null
   }
  ]
