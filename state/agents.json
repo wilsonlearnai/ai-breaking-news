@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-21T22:52:51+08:00",
+ "generated_myt": "2026-12-21T22:53:11+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50826618533",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261221-2250-openai-anthropic-float-selling-access-to"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-21T22:47:10+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-21T22:53:11+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261221-2246-introducing-openai-voyager"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhNvKWLDRfG/",
+   "story_id": "20261221-2250-openai-anthropic-float-selling-access-to"
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T20:46:27+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is OpenAI shutting down EIM1 after its agents built a virtual world for a · One fact: OpenAI stop",
-   "secs": 11.9,
-   "story_id": "20261221-2045-openai-shuts-down-ai-model-after-it-crea"
-  },
   {
    "at": "2026-12-21T20:46:27+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Fixed after 1 rewrite (1 small notes)",
    "secs": 4.3,
+   "story_id": "20261221-2250-openai-anthropic-float-selling-access-to"
+  },
+  {
+   "at": "2026-12-21T22:53:11+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhNvKWLDRfG/",
+   "secs": null,
    "story_id": "20261221-2250-openai-anthropic-float-selling-access-to"
   }
  ]
