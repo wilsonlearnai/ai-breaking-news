@@ -1,16 +1,16 @@
 {
- "generated_myt": "2026-12-21T23:31+08:00",
+ "generated_myt": "2026-12-22T00:26+08:00",
  "workflow_state": "active",
- "runs_1h": 13,
- "last_run_myt": "2026-12-21T23:30+08:00",
+ "runs_1h": 12,
+ "last_run_myt": "2026-12-22T00:25+08:00",
  "runs_24h": 293,
  "failed_runs_24h": 2,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
   "error": 1,
-  "held": 16,
-  "ready": 4
+  "held": 18,
+  "ready": 5
  },
  "stories": [
   {
@@ -138,6 +138,24 @@
    "status": "ready",
    "headline": "OpenAI, Anthropic float selling access to unreleased models in multi-million dollar deals, Axios reports",
    "why": ""
+  },
+  {
+   "at": "2026-12-21T23:35+08:00",
+   "status": "held",
+   "headline": "Amazon partners with AI assistant Instinct in rare opening to outside agents",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-21T23:40+08:00",
+   "status": "ready",
+   "headline": "Amazon Teams Up With AI Personal Assistant Startup Instinct",
+   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: \"Our job isn't to sell people more things\" (translate it into Chinese))"
+  },
+  {
+   "at": "2026-12-22T00:25+08:00",
+   "status": "held",
+   "headline": "Spain's traffic authority says services affected in cybersecurity incident",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
   }
  ],
  "failing_feeds": {},
