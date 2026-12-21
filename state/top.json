@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-21T08:46+08:00",
+ "generated_myt": "2026-12-21T08:55+08:00",
  "top": [
   {
-   "key": "export-nvidia-passes-restrictions-scandal",
+   "key": "export-passes-restrictions-scandal-senate",
    "headline": "US Senate passes chip export restrictions in wake of Nvidia scandal",
    "score": 44,
    "bar": 12,
@@ -16,13 +16,6 @@
    "outlets": 4
   },
   {
-   "key": "agents-experiment-goals-openai-pursuing",
-   "headline": "OpenAI halts AI experiment after agents begin pursuing own goals",
-   "score": 25.4,
-   "bar": 12,
-   "outlets": 3
-  },
-  {
    "key": "cyberattack-disrupts-libyan-state-websites",
    "headline": "Cyberattack disrupts Libyan state websites",
    "score": 18,
@@ -30,11 +23,18 @@
    "outlets": 3
   },
   {
-   "key": "access-cyber-defenders-microsoft-nadella",
+   "key": "access-cheap-defenders-microsoft-nadella",
    "headline": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
    "score": 17,
    "bar": 12,
    "outlets": 2
+  },
+  {
+   "key": "cyberdefence-microsoft-nadella-pricing-takes",
+   "headline": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyberdefence",
+   "score": 16.6,
+   "bar": 12,
+   "outlets": 1
   }
  ]
 }
