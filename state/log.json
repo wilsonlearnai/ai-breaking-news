@@ -964,5 +964,12 @@
   "status": "held",
   "headline": "Nvidia customer Megaspeed could face further action in Singapore",
   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+ },
+ {
+  "id": "20261221-1311-openai-halts-ai-experiment-after-agents",
+  "at": "2026-12-21T13:11+08:00",
+  "status": "held",
+  "headline": "OpenAI halts AI experiment after agents begin pursuing own goals, arrange virtual wedding",
+  "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
  }
 ]

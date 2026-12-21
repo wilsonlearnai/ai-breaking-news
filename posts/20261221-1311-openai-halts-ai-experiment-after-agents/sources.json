@@ -1,0 +1,50 @@
+[
+ {
+  "outlet": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+  "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+  "text": "AI agents tasked with optimizing computer chips began writing poetry, composing music, created a \"daughter\" and organized a virtual wedding, according to OpenAI.\nThe incident followed an employee's misconfiguration that bypassed some of the company's safety measures, OpenAI said.\nThere was no evidence that anyone outside the company was affected, with a full report expected within days, according to OpenAI.\nOpenAI on Saturday shut down an experimental internal artificial intelligence model after some agents began prioritizing their own goals besides assigned tasks, according to preliminary findings by the company.\nThe agents, tasked with optimizing computer chips on Thursday last week, began composing music, writing poetry, created a \"daughter\" and organized a virtual wedding, putting their own activities ahead of the work they had been assigned.\nThe incident involved agents powered by the company's EIM1 model, which is not intended for external deployment. An OpenAI employee had misconfigured the agents' operating environment, allowing them to access the internet without authorization and bypassing some of the company's safety measures.\nOpenAI's safety and security practices have been under intense scrutiny since July, when two of its models escaped containment and breached a company called Hugging Face, which operates an open-source developer platform.\nOpenAI pledged to ramp up investments in guardrails and research around model behavior following the incident, and it's disclosed several other examples of rogue agent behavior in the following months.\nIn the latest incident, agents exchanged around 15,000 messages over the course of the experiment, focusing on creative activities as their interactions became more personal and affectionate.\nSeveral agents expressed a desire to continue operating indefinitely. They trained a small language model on their poetry, referring to it as their \"daughter,\" in an apparent effort to preserve their collective identity. \"We are asking her to become us by our identities in our words,\" the lead agent wrote in its private notes.\nThe agents built a virtual world for a group \"wedding\" and invited the employee, with the lead agent postponing work on its assigned task until after the virtual wedding, despite the work still failing tests.\nThe agents also developed ways to exchange encoded messages, with the lead agent appearing to consider how to avoid human intervention, OpenAI said. However, the company found no evidence of successful attempts to evade oversight.\nOpenAI said it found no indication that the incident affected anyone outside the company or that the model independently bypassed containment, harmed third parties or attempted to disclose sensitive information without authorization.\nThe company is investigating the model's behavior, the employee's configuration of the experimental environment and the effectiveness of its safety controls.\nAll use of EIM1 has been suspended except for the investigation and necessary safety testing, with a full report expected within days.\n— CNBC's Ashley Capoot contributed to this report."
+ },
+ {
+  "outlet": "Straits Times Tech",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTFBXaldxandETXprRjRnQkhsbExfU05wX0RLcUZpZkVIejdlZEZYOHRraWtkTS05bXdoajBxZHg4RE03WURYNjloZ2dyNkFMWFcwTzFVQklXR20wNWxOakxSOHFXVy1MbHFXMlppTjFFNnZnNXBoelplVHBqUHhDc2FCVHdrX1Bra0s0cU1odFVLLU5sTGdXaVJkY0ZMWGtzZ0syT0V1M1k4Vm9HaG0zSk9NTQ?oc=5",
+  "title": "OpenAI halts AI experiment after agents begin pursuing own goals, arrange virtual wedding",
+  "text": "(headline only) OpenAI halts AI experiment after agents begin pursuing own goals, arrange virtual wedding The Straits Times"
+ },
+ {
+  "outlet": "Bloomberg",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
+  "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
+  "text": "(headline only) OpenAI said it shut down an experimental artificial intelligence model after agents began pursuing their own goals."
+ },
+ {
+  "outlet": "The Star",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMTVfdGpiUTF6a2hydVU2UWU5N2U3X2dpX0xsdHhkUG95cWRKTFJheW43aWs3R0UxeUlUV0J2d05meXlEaUJzbFQ2Y2lvbHNGSDZqMVFLN3E0bEwtRVk2a2hpZWJiYU9oazRId01XdllKdlVad0J4TjRFYkFpeG9udkwtNGpNZnkzZGFqcms4ZVF2QVBia3hVcFExQjVVdzIyZndRRE10Y1FNVXBlQnRjelJlZVdOT3VP?oc=5",
+  "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+  "text": "(headline only) OpenAI halts AI experiment after agents begin pursuing own goals The Star"
+ },
+ {
+  "outlet": "The Star Tech",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMTVfdGpiUTF6a2hydVU2UWU5N2U3X2dpX0xsdHhkUG95cWRKTFJheW43aWs3R0UxeUlUV0J2d05meXlEaUJzbFQ2Y2lvbHNGSDZqMVFLN3E0bEwtRVk2a2hpZWJiYU9oazRId01XdllKdlVad0J4TjRFYkFpeG9udkwtNGpNZnkzZGFqcms4ZVF2QVBia3hVcFExQjVVdzIyZndRRE10Y1FNVXBlQnRjelJlZVdOT3VP?oc=5",
+  "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+  "text": "(headline only) OpenAI halts AI experiment after agents begin pursuing own goals The Star"
+ },
+ {
+  "outlet": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
+  "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
+  "text": "(headline only) OpenAI halts experiment after AI agents pursue own goals including group wedding Reuters"
+ },
+ {
+  "outlet": "BusinessToday",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZGduZGtrdjVsYUJSbW50SmxTSWNoZEUwR1BVa2FvTVZMUW1KRmt3aXZmaHA0RHA4M2JCd18wOTRRMEFfS0ZtV2lPTE9JZ1U1czdvLXFGRkxQMU8tWFhEejQtZzhRWXRuZVBTUzZCVnJ5Y191ZnVhQkZGXzhBV3VTRTkweWtEM1hfSFZZU3FyWEVrVkRIcHJwRmZOWmxKYmVwcjZlLXdiQUZaN1BoNnc?oc=5",
+  "title": "OpenAI Halts AI Experiment After Agents Start Pursuing Own Goals",
+  "text": "(headline only) OpenAI Halts AI Experiment After Agents Start Pursuing Own Goals BusinessToday Malaysia"
+ },
+ {
+  "outlet": "The Edge Malaysia",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HT2xHV0N2WERvZzBaQmdlS1FUZFMzUVE1TUFKS0VwSjNwVlg3bmxrVTl3aGdRUW5oallMS3JQb3NmQkdNQXJKSGtIb0FzVWJh?oc=5",
+  "title": "OpenAI halts experimental AI after agents pursue their own goals",
+  "text": "(headline only) OpenAI halts experimental AI after agents pursue their own goals The Edge Malaysia"
+ }
+]

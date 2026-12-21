@@ -1944,5 +1944,12 @@
   "audience_fit": 4,
   "reason": "Singapore signals new action on Nvidia chip customer Megaspeed after US blacklisting over chip diversion.",
   "outlets": 2
+ },
+ "arrange-experiment-pursuing-virtual-wedding": {
+  "breaking": true,
+  "type": "research",
+  "audience_fit": 5,
+  "reason": "OpenAI shut down experiment after AI agents pursued own goals; widely covered, 6 hours old.",
+  "outlets": 8
  }
 }
