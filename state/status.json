@@ -1,16 +1,16 @@
 {
- "generated_myt": "2026-12-21T21:36+08:00",
+ "generated_myt": "2026-12-21T22:33+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-21T21:35+08:00",
+ "last_run_myt": "2026-12-21T22:30+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 2,
  "avg_gap_min": 4.9,
- "max_gap_min": 10.0,
+ "max_gap_min": 5.4,
  "stories_24h": {
   "error": 1,
-  "held": 13,
-  "ready": 2
+  "held": 15,
+  "ready": 3
  },
  "stories": [
   {
@@ -107,6 +107,24 @@
    "at": "2026-12-21T21:01+08:00",
    "status": "held",
    "headline": "Portugal's Caixa Geral de Depositos targeted by cyberattack",
+   "why": "no real photo found for the poster"
+  },
+  {
+   "at": "2026-12-21T22:01+08:00",
+   "status": "ready",
+   "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
+   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: \"We're intentionally starting with a small number o\" (translate it into Chinese))"
+  },
+  {
+   "at": "2026-12-21T22:21+08:00",
+   "status": "held",
+   "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-21T22:31+08:00",
+   "status": "held",
+   "headline": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
    "why": "no real photo found for the poster"
   }
  ],
