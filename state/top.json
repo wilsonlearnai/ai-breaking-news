@@ -1,9 +1,9 @@
 {
- "generated_myt": "2026-12-21T09:40+08:00",
+ "generated_myt": "2026-12-21T09:46+08:00",
  "top": [
   {
-   "key": "export-nvidia-restrictions-scandal-senate",
-   "headline": "US Senate passes chip export restrictions in wake of Nvidia scandal",
+   "key": "chip-controls-export-passes-senate",
+   "headline": "US Senate passes new chip export controls",
    "score": 44,
    "bar": 12,
    "outlets": 6
@@ -18,7 +18,7 @@
   {
    "key": "inflation-nvidia-remain-rise-shares",
    "headline": "Shares rise in Asia, inflation and Nvidia remain a risk",
-   "score": 18.2,
+   "score": 18.1,
    "bar": 12,
    "outlets": 2
   },
@@ -30,7 +30,7 @@
    "outlets": 3
   },
   {
-   "key": "access-defenders-microsoft-nadella-urges",
+   "key": "access-cyber-defenders-microsoft-nadella",
    "headline": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
    "score": 17,
    "bar": 12,
