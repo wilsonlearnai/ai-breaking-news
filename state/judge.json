@@ -2056,5 +2056,12 @@
   "audience_fit": 4,
   "reason": "OpenAI and Anthropic reportedly float multi-million dollar sales of unreleased model access.",
   "outlets": 2
+ },
+ "access-internal-powerful-script-select": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "OpenAI giving select firms access to powerful internal models, after agents misbehaved days ago.",
+  "outlets": 5
  }
 }

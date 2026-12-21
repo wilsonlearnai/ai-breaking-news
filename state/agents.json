@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-21T22:06:03+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50817878720",
+ "generated_myt": "2026-12-21T22:22:31+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50820821966",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-21T22:06:03+08:00",
-   "secs": 15.0,
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-21T22:21:44+08:00",
+   "secs": 24.5,
+   "action": "Picked: OpenAI offers select firms access to powerful internal AI models days after agents go off- (5 outlet(s), AI: launch 4/5)",
+   "story_id": "20261221-2221-openai-offers-select-firms-access-to-pow"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-21T22:03:01+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261221-2201-openai-offers-select-firms-access-to-pow"
+   "last_myt": "2026-12-21T22:22:03+08:00",
+   "secs": 13.6,
+   "action": "Wrote 1 poster + caption (numbers · OpenAI's Voyager programme opening internal models to select outside firms is the single standalone · One poster states the ",
+   "story_id": "20261221-2221-openai-offers-select-firms-access-to-pow"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-21T22:03:01+08:00",
+   "last_myt": "2026-12-21T22:22:03+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261221-2201-openai-offers-select-firms-access-to-pow"
+   "story_id": "20261221-2221-openai-offers-select-firms-access-to-pow"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-21T22:02:44+08:00",
-   "secs": 17.2,
-   "action": "Rendered 1 slides",
-   "story_id": "20261221-2201-openai-offers-select-firms-access-to-pow"
+   "status": "held",
+   "last_myt": "2026-12-21T22:22:31+08:00",
+   "secs": 1.5,
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "story_id": "20261221-2221-openai-offers-select-firms-access-to-pow"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T19:07:50+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 2.1,
-   "story_id": "20261221-1905-anthropic-poised-to-fall-on-first-day-in"
-  },
-  {
-   "at": "2026-12-21T19:07:55+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261221-1905-anthropic-poised-to-fall-on-first-day-in"
-  },
-  {
-   "at": "2026-12-21T19:11:15+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 15.6,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-21T19:21:39+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 32.6,
-   "story_id": null
-  },
   {
    "at": "2026-12-21T19:26:15+08:00",
    "agent": "scout",
@@ -525,6 +493,38 @@
    "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
    "secs": 15.0,
    "story_id": null
+  },
+  {
+   "at": "2026-12-21T22:21:44+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: OpenAI offers select firms access to powerful internal AI models days after agents go off- (5 outlet(s), AI: launch 4/5)",
+   "secs": 24.5,
+   "story_id": "20261221-2221-openai-offers-select-firms-access-to-pow"
+  },
+  {
+   "at": "2026-12-21T22:22:03+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · OpenAI's Voyager programme opening internal models to select outside firms is the single standalone · One poster states the ",
+   "secs": 13.6,
+   "story_id": "20261221-2221-openai-offers-select-firms-access-to-pow"
+  },
+  {
+   "at": "2026-12-21T22:22:03+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261221-2221-openai-offers-select-firms-access-to-pow"
+  },
+  {
+   "at": "2026-12-21T22:22:31+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 1.5,
+   "story_id": "20261221-2221-openai-offers-select-firms-access-to-pow"
   }
  ]
 }

@@ -1027,5 +1027,12 @@
   "status": "ready",
   "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: \"We're intentionally starting with a small number o\" (translate it into Chinese))"
+ },
+ {
+  "id": "20261221-2221-openai-offers-select-firms-access-to-pow",
+  "at": "2026-12-21T22:21+08:00",
+  "status": "held",
+  "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
+  "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
  }
 ]
