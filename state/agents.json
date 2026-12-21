@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-22T02:52:08+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50873587824",
+ "generated_myt": "2026-12-22T02:56:25+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50874508897",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-22T02:51:19+08:00",
-   "secs": 24.3,
-   "action": "Picked: Dutch prosecutors say ShinyHunters hacking probe suspect ordered murder of Google research (2 outlet(s), AI: security 4/5)",
-   "story_id": "20261222-0250-dutch-prosecutors-say-shinyhunters-hacki"
+   "last_myt": "2026-12-22T02:56:25+08:00",
+   "secs": 14.8,
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T23:36:23+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · Amazon opens Alexa for Shopping to a third-party AI agent, Instinct, in one concrete action. · The single standalone fact is",
-   "secs": 10.3,
-   "story_id": "20261221-2335-amazon-partners-with-ai-assistant-instin"
-  },
   {
    "at": "2026-12-21T23:36:23+08:00",
    "agent": "checker",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261222-0250-dutch-prosecutors-say-shinyhunters-hacki"
+  },
+  {
+   "at": "2026-12-22T02:56:25+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "secs": 14.8,
+   "story_id": null
   }
  ]
 }
