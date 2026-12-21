@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-21T12:03:02+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50724989079",
+ "generated_myt": "2026-12-21T12:06:01+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50725533608",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-21T12:02:19+08:00",
-   "secs": 66.4,
-   "action": "Picked: Nvidia customer Megaspeed could face further action in Singapore (2 outlet(s), AI: policy 4/5)",
-   "story_id": "20261221-1201-nvidia-customer-megaspeed-could-face-fur"
+   "last_myt": "2026-12-21T12:06:01+08:00",
+   "secs": 14.3,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T02:00:40+08:00",
-   "agent": "designer",
-   "status": "error",
-   "action": "render failed (exit -11): no error text (will retry at the next check)",
-   "secs": 3.9,
-   "story_id": "20261221-0159-us-senate-passes-chip-export-restriction"
-  },
   {
    "at": "2026-12-21T02:00:44+08:00",
    "agent": "publisher",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261221-1201-nvidia-customer-megaspeed-could-face-fur"
+  },
+  {
+   "at": "2026-12-21T12:06:01+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "secs": 14.3,
+   "story_id": null
   }
  ]
 }
