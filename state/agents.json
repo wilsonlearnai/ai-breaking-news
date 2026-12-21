@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-22T02:56:25+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50874508897",
+ "generated_myt": "2026-12-22T03:32:56+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50881093211",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-22T02:56:25+08:00",
-   "secs": 14.8,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-22T03:31:42+08:00",
+   "secs": 38.3,
+   "action": "Picked: US House to vote on sweeping chips export-control legislation (2 outlet(s), AI: policy 4/5)",
+   "story_id": "20261222-0331-us-house-to-vote-on-sweeping-chips-expor"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-22T02:51:46+08:00",
-   "secs": 21.7,
-   "action": "Wrote 1 poster + caption (numbers · One fact: Dutch prosecutors accuse a ShinyHunters suspect of hiring a killer targeting a Google rese · The poster states onl",
-   "story_id": "20261222-0250-dutch-prosecutors-say-shinyhunters-hacki"
+   "last_myt": "2026-12-22T03:32:42+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261222-0331-us-house-to-vote-on-sweeping-chips-expor"
   },
   "checker": {
-   "status": "held",
-   "last_myt": "2026-12-22T02:51:46+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-22T03:32:42+08:00",
    "secs": 0.0,
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Even after facing repeated threats and harassment ' (translate it into Chinese) - alleg",
-   "story_id": "20261222-0250-dutch-prosecutors-say-shinyhunters-hacki"
+   "action": "All facts found in sources",
+   "story_id": "20261222-0331-us-house-to-vote-on-sweeping-chips-expor"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-22T02:52:03+08:00",
-   "secs": 1.5,
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261222-0250-dutch-prosecutors-say-shinyhunters-hacki"
+   "status": "ok",
+   "last_myt": "2026-12-22T03:32:27+08:00",
+   "secs": 15.8,
+   "action": "Rendered 1 slides",
+   "story_id": "20261222-0331-us-house-to-vote-on-sweeping-chips-expor"
   },
   "reviewer": {
-   "status": "error",
-   "last_myt": "2026-12-22T02:47:26+08:00",
-   "secs": 0.1,
-   "action": "Review failed: no slides to review",
-   "story_id": "20261222-0246-italy-regulator-probes-google-and-micros"
+   "status": "ok",
+   "last_myt": "2026-12-22T03:32:56+08:00",
+   "secs": 3.3,
+   "action": "Fixed after 1 rewrite",
+   "story_id": "20261222-0331-us-house-to-vote-on-sweeping-chips-expor"
   },
   "publisher": {
    "status": "held",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T23:36:23+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261221-2335-amazon-partners-with-ai-assistant-instin"
-  },
-  {
-   "at": "2026-12-21T23:36:36+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 2.0,
-   "story_id": "20261221-2335-amazon-partners-with-ai-assistant-instin"
-  },
-  {
-   "at": "2026-12-21T23:36:40+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261221-2335-amazon-partners-with-ai-assistant-instin"
-  },
-  {
-   "at": "2026-12-21T23:41:29+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Amazon Teams Up With AI Personal Assistant Startup Instinct (2 outlet(s), AI: deal 4/5)",
-   "secs": 31.5,
-   "story_id": "20261221-2340-amazon-teams-up-with-ai-personal-assista"
-  },
-  {
-   "at": "2026-12-21T23:41:51+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single fact is that Instinct is the first third-party AI assistant with an approved Amazon shopp · One standalone fact: ",
-   "secs": 16.3,
-   "story_id": "20261221-2340-amazon-teams-up-with-ai-personal-assista"
-  },
-  {
-   "at": "2026-12-21T23:41:51+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: \"Our job isn't to sell people more things\" (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261221-2340-amazon-teams-up-with-ai-personal-assista"
-  },
-  {
-   "at": "2026-12-21T23:42:17+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 8.6,
-   "story_id": "20261221-2340-amazon-teams-up-with-ai-personal-assista"
-  },
-  {
-   "at": "2026-12-21T23:42:21+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: \"Our job isn't to sell people more things\" (tra",
-   "secs": 3.7,
-   "story_id": "20261221-2340-amazon-teams-up-with-ai-personal-assista"
-  },
   {
    "at": "2026-12-21T23:42:28+08:00",
    "agent": "writer",
@@ -525,6 +461,70 @@
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "secs": 14.8,
    "story_id": null
+  },
+  {
+   "at": "2026-12-22T03:31:42+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: US House to vote on sweeping chips export-control legislation (2 outlet(s), AI: policy 4/5)",
+   "secs": 38.3,
+   "story_id": "20261222-0331-us-house-to-vote-on-sweeping-chips-expor"
+  },
+  {
+   "at": "2026-12-22T03:32:01+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The Senate's unanimous advance of the AI chip export package is the single standalone fact. · One poster: Senate unanimously",
+   "secs": 13.8,
+   "story_id": "20261222-0331-us-house-to-vote-on-sweeping-chips-expor"
+  },
+  {
+   "at": "2026-12-22T03:32:01+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'We look forward to voting on the package on Monday' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261222-0331-us-house-to-vote-on-sweeping-chips-expor"
+  },
+  {
+   "at": "2026-12-22T03:32:27+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 15.8,
+   "story_id": "20261222-0331-us-house-to-vote-on-sweeping-chips-expor"
+  },
+  {
+   "at": "2026-12-22T03:32:34+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'We look forward to voting on the package on Mo",
+   "secs": 6.6,
+   "story_id": "20261222-0331-us-house-to-vote-on-sweeping-chips-expor"
+  },
+  {
+   "at": "2026-12-22T03:32:42+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261222-0331-us-house-to-vote-on-sweeping-chips-expor"
+  },
+  {
+   "at": "2026-12-22T03:32:42+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261222-0331-us-house-to-vote-on-sweeping-chips-expor"
+  },
+  {
+   "at": "2026-12-22T03:32:56+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Fixed after 1 rewrite",
+   "secs": 3.3,
+   "story_id": "20261222-0331-us-house-to-vote-on-sweeping-chips-expor"
   }
  ]
 }

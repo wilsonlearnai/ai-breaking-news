@@ -1118,5 +1118,12 @@
   "status": "held",
   "headline": "Dutch prosecutors say ShinyHunters hacking probe suspect ordered murder of Google researcher",
   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+ },
+ {
+  "id": "20261222-0331-us-house-to-vote-on-sweeping-chips-expor",
+  "at": "2026-12-22T03:31+08:00",
+  "status": "ready",
+  "headline": "US House to vote on sweeping chips export-control legislation",
+  "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'We look forward to voting on the package on Monday' (translate it into Chinese))"
  }
 ]

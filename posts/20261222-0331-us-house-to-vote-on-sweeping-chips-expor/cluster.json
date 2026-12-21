@@ -1,0 +1,43 @@
+{
+ "key": "chips-control-export-legislation-sweeping",
+ "score": 23.7,
+ "outlets": 2,
+ "tech": 8,
+ "my": false,
+ "age_h": 2.3,
+ "headline": "US House to vote on sweeping chips export-control legislation",
+ "first_seen": "2026-12-21T17:15:46+00:00",
+ "sources": [
+  {
+   "outlet": "Reuters",
+   "title": "US House to vote on sweeping chips export-control legislation",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzhFcjJmc2tHUzBQMFlTbWhvUHlWbC1KVzJNYURTRGNBNUd6dEtKd1hSTHlzLVA4b1lsZU41d1ZMcWplX0Y0M1VNOHVROV82NG51MVo2aWlsNmgxUEFobzhUeno3M2tZUjRRZUxRQlg1OEUxZFBkZzh3YzM1NlMwcGJEby16Tk9PSmNvbnBXbnU0c29JbVB4OWI5bmlqQQ?oc=5",
+   "date": "2026-12-21T17:15:46+00:00",
+   "summary": "US House to vote on sweeping chips export-control legislation Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.56
+  },
+  {
+   "outlet": "CNBC",
+   "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
+   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+   "date": "2026-12-21T19:15:23+00:00",
+   "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers have renewed a push to crack down on China's access to advanced AI chips.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.56
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "US House votes on sweeping AI chip export controls targeting China access.",
+  "outlets": 2
+ }
+}

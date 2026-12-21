@@ -1,0 +1,82 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The Senate's unanimous advance of the AI chip export package is the single standalone fact.",
+ "slide_plan_reason": "One poster: Senate unanimously advanced the AI chip export control package ahead of the House vote.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "参议院一致推进\nAI chip出口\n管制法案",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "United States Capitol building",
+   "bg_query": "United States Senate chamber",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿，12月21日 —— 美国参议院周日一致推进一套限制中国取得先进 AI chip 的出口管制法案。",
+  "众议院预计周一表决，时间为美东时间下午 4 点。该法案包含 AI Overwatch Act、MATCH Act 和 Chip Security Act 的内容。",
+  "MATCH Act 将禁止向“adversary countries”的公司出售芯片制造设备，Chip Security Act 则要求具备能侦测非法转运的安全机制。",
+  "「我们期待周一对该法案包进行表决，并将其送交 President Trump 签署成为法律。」众议院外交委员会主席 Brian Mast 在声明中说。",
+  "此前，这些法案原本包含在 National Defense Authorization Act 中；NDAA 未能通过国会后，相关措施被抽出并作为独立法案推进。",
+  "来源：CNBC / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#芯片出口"
+ ],
+ "facts": [
+  {
+   "claim": "Senate advanced the package unanimously on Sunday",
+   "verbatim": "The Senate advanced the package unanimously on Sunday in one of the chamber's last acts of the 119th Congress.",
+   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+  },
+  {
+   "claim": "House expected to vote Monday on AI chip export bills limiting China's access",
+   "verbatim": "The House on Monday is expected to vote on a series of advanced AI chip export control bills in an attempt to limit China's access to the technology.",
+   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+  },
+  {
+   "claim": "House vote time",
+   "verbatim": "The House vote is scheduled for 4 p.m. ET.",
+   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+  },
+  {
+   "claim": "Three bills included",
+   "verbatim": "The legislation includes language from a trio of bills — the AI Overwatch Act , the MATCH Act , and the Chip Security Act",
+   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+  },
+  {
+   "claim": "MATCH Act and Chip Security Act content",
+   "verbatim": "The MATCH Act would block sales of chipmaking equipment to companies located in \"adversary countries.\" And the Chip Security Act would require security mechanisms capable of detecting illegal diversion.",
+   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+  },
+  {
+   "claim": "Mast quote",
+   "verbatim": "We look forward to voting on the package on Monday and sending it to President Trump to sign into law",
+   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+  },
+  {
+   "claim": "NDAA background",
+   "verbatim": "When the NDAA failed to clear Congress, the AI measures were stripped out and passed as a standalone package of legislation, which the Senate advanced on Sunday.",
+   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+  }
+ ]
+}

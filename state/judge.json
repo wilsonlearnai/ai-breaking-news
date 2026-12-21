@@ -1,18 +1,4 @@
 {
- "billionaire-ceos-rules-set-tech": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Opinion piece arguing for tech CEO accountability; no concrete new event reported.",
-  "outlets": 1
- },
- "backed-billion-financing-scrambling-signed": {
-  "breaking": true,
-  "type": "funding",
-  "audience_fit": 4,
-  "reason": "Nscale paused West Virginia AI campus construction while seeking financing despite $100B deals.",
-  "outlets": 1
- },
  "global-month-multi-plunges-stocks": {
   "breaking": false,
   "type": "market",
@@ -2097,6 +2083,20 @@
   "type": "security",
   "audience_fit": 4,
   "reason": "Dutch prosecutors allege ShinyHunters suspect ordered murder of Google security researcher.",
+  "outlets": 2
+ },
+ "chips-control-export-legislation-sweeping": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "US House votes on sweeping AI chip export controls targeting China access.",
+  "outlets": 2
+ },
+ "anthropic-controversial-models-research-restrictions": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 5,
+  "reason": "Anthropic launched Claude Opus 5.6 and Sonnet 5.6 with controversial research restrictions.",
   "outlets": 2
  }
 }
