@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-21T20:17:53+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50798419349",
+ "generated_myt": "2026-12-21T20:21:38+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50799289527",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-21T20:16:42+08:00",
-   "secs": 31.2,
-   "action": "Picked: Nvidia’s troubles spur shareholder push for boardroom changes (3 outlet(s), AI: market 4/5)",
-   "story_id": "20261221-2016-nvidia-s-troubles-spur-shareholder-push"
+   "last_myt": "2026-12-21T20:21:38+08:00",
+   "secs": 14.5,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T12:02:40+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261221-1201-nvidia-customer-megaspeed-could-face-fur"
-  },
   {
    "at": "2026-12-21T12:02:58+08:00",
    "agent": "designer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261221-2016-nvidia-s-troubles-spur-shareholder-push"
+  },
+  {
+   "at": "2026-12-21T20:21:38+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "secs": 14.5,
+   "story_id": null
   }
  ]
 }
