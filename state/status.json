@@ -1,30 +1,18 @@
 {
- "generated_myt": "2026-12-21T16:46+08:00",
+ "generated_myt": "2026-12-21T17:41+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-21T16:45+08:00",
+ "last_run_myt": "2026-12-21T17:40+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 2,
  "avg_gap_min": 4.9,
  "max_gap_min": 10.0,
  "stories_24h": {
-  "held": 11,
-  "ready": 3,
-  "error": 1
+  "held": 10,
+  "error": 1,
+  "ready": 2
  },
  "stories": [
-  {
-   "at": "2026-12-20T17:31+08:00",
-   "status": "held",
-   "headline": "IKEA customer info exposed after data breach at third-party vendor Yotpo",
-   "why": "no real photo found for the poster"
-  },
-  {
-   "at": "2026-12-20T17:35+08:00",
-   "status": "ready",
-   "headline": "Fahmi: No Savings Theft Due To Cyberattacks",
-   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'At present, there have been no incidents resulting' (translate it into Chinese))"
-  },
   {
    "at": "2026-12-20T20:10+08:00",
    "status": "held",
