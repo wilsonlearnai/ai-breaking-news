@@ -1139,5 +1139,12 @@
   "status": "ready",
   "headline": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
   "why": ""
+ },
+ {
+  "id": "20261222-0510-anthropic-launches-claude-opus-5-6-and-s",
+  "at": "2026-12-22T05:10+08:00",
+  "status": "held",
+  "headline": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
+  "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
  }
 ]

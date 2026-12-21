@@ -1,0 +1,60 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is Anthropic launching Claude Opus 5.6 and Sonnet 5.6 at unchanged prices.",
+ "slide_plan_reason": "One poster states the launch and the unchanged prices.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Anthropic 发布\nClaude 5.6\n价格维持不变",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters / The Verge",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Anthropic office building",
+   "bg_query": "Anthropic Claude app interface",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月21日 —— Anthropic 推出 Claude Opus 5.6 和 Claude Sonnet 5.6 两款新 AI model。",
+  "Anthropic 表示，新 model 在 coding 和专业工作方面能力更强，价格维持不变。",
+  "Anthropic 同时加强了 safeguards。据 The Verge 报道，公司称新措施包括防止 cryptanalysis，以及针对先进 AI R&D（仅限 Opus 5.6）和视觉输出滥用的保护。",
+  "来源：CNA / Reuters / The Verge"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Anthropic"
+ ],
+ "facts": [
+  {
+   "claim": "Anthropic launched Opus 5.6 and Sonnet 5.6 at unchanged prices with stronger coding and professional-work capabilities",
+   "verbatim": "Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6 on Monday, saying the new AI models offer stronger coding and professional-work capabilities at unchanged prices.",
+   "url": "https://www.channelnewsasia.com/business/anthropic-launches-claude-56-models-tighter-safeguards-6730536"
+  },
+  {
+   "claim": "Date Dec 21",
+   "verbatim": "Dec 21 : Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6 on Monday",
+   "url": "https://www.channelnewsasia.com/business/anthropic-launches-claude-56-models-tighter-safeguards-6730536"
+  },
+  {
+   "claim": "New safeguards include cryptanalysis prevention and AI R&D protections for Opus 5.6 only",
+   "verbatim": "new measures to prevent cryptanalysis, and protections against advanced AI R&D (Opus 5.6 only) and misuse in visual outputs.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+  }
+ ]
+}

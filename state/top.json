@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-22T05:05+08:00",
+ "generated_myt": "2026-12-22T05:10+08:00",
  "top": [
   {
-   "key": "internal-models-openai-powerful-script",
+   "key": "internal-models-offers-openai-powerful",
    "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
    "score": 47,
    "bar": 12,
@@ -18,7 +18,7 @@
   {
    "key": "employees-huang-jensen-nvidia-tells",
    "headline": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
-   "score": 39.6,
+   "score": 39.5,
    "bar": 12,
    "outlets": 4
   },
@@ -30,9 +30,9 @@
    "outlets": 5
   },
   {
-   "key": "anthropic-constitution-debuts-launches-prices",
+   "key": "anthropic-constitution-launches-prices-sonnet",
    "headline": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
-   "score": 29.9,
+   "score": 29.8,
    "bar": 12,
    "outlets": 5
   }

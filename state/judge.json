@@ -1,32 +1,4 @@
 {
- "datacenter-pollution-produce-tennessee-visible": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 3,
-  "reason": "Investigative feature on pollution from Musk's datacenter turbines; no concrete new event stated.",
-  "outlets": 1
- },
- "hacker-kleinman-lucky-might-passport": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Opinion column by BBC tech editor about a hacker and AI; no new event.",
-  "outlets": 1
- },
- "ethical-exposed-highlight-increasingly-looking": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Profile/feature on an ethical hacker; no concrete new event reported.",
-  "outlets": 1
- },
- "before-checking-deployed-letters-risks": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Letters to the editor; opinion responding to articles, no new concrete event.",
-  "outlets": 1
- },
  "astra-natively-openai-understands-video": {
   "breaking": true,
   "type": "launch",
@@ -2098,5 +2070,33 @@
   "audience_fit": 4,
   "reason": "Nvidia CEO's new letter promises oversight after scandal involving Chinese intelligence; major chip company.",
   "outlets": 3
+ },
+ "anthropic-constitution-launches-prices-sonnet": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 5,
+  "reason": "Anthropic launched Claude Opus 5.6 and Sonnet 5.6 today, widely covered.",
+  "outlets": 5
+ },
+ "announce-anthropic-debate-intensifies-openai": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "Anthropic and OpenAI announce new models amid backlash over Anthropic safeguards.",
+  "outlets": 1
+ },
+ "calls-created-increasing-microsoft-models": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Nadella's criticism is opinion/commentary, not a concrete new event.",
+  "outlets": 1
+ },
+ "2026-helpful-most-prompts-tips": {
+  "breaking": false,
+  "type": "pr",
+  "audience_fit": 2,
+  "reason": "Google tips-and-prompts roundup is marketing content, not news.",
+  "outlets": 1
  }
 }

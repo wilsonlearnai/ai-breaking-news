@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-22T04:31:18+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50892276355",
+ "generated_myt": "2026-12-22T05:11:55+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50899852292",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-22T04:31:18+08:00",
-   "secs": 15.2,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-22T05:11:21+08:00",
+   "secs": 23.4,
+   "action": "Picked: Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Bui (5 outlet(s), AI: launch 5/5)",
+   "story_id": "20261222-0510-anthropic-launches-claude-opus-5-6-and-s"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-22T04:26:40+08:00",
-   "secs": 15.9,
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Huang's holiday email to Nvidia staff saying he let them down and will · One poster states Hua",
-   "story_id": "20261222-0425-nvidia-ceo-jensen-huang-vows-to-work-tir"
+   "last_myt": "2026-12-22T05:11:40+08:00",
+   "secs": 14.1,
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Anthropic launching Claude Opus 5.6 and Sonnet 5.6 at unchanged prices · One poster states the",
+   "story_id": "20261222-0510-anthropic-launches-claude-opus-5-6-and-s"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-22T04:26:40+08:00",
+   "last_myt": "2026-12-22T05:11:41+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261222-0425-nvidia-ceo-jensen-huang-vows-to-work-tir"
+   "story_id": "20261222-0510-anthropic-launches-claude-opus-5-6-and-s"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-22T04:27:04+08:00",
-   "secs": 6.2,
-   "action": "Rendered 1 slides",
-   "story_id": "20261222-0425-nvidia-ceo-jensen-huang-vows-to-work-tir"
+   "status": "held",
+   "last_myt": "2026-12-22T05:11:55+08:00",
+   "secs": 2.0,
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "story_id": "20261222-0510-anthropic-launches-claude-opus-5-6-and-s"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T00:32:11+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261222-0031-amazon-strikes-ai-shopping-deal-with-ins"
-  },
-  {
-   "at": "2026-12-22T00:36:14+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 19.4,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-22T01:41:21+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Spain's traffic authority says services hit by cyberattack (2 outlet(s), AI: security 3/5)",
-   "secs": 26.7,
-   "story_id": "20261222-0140-spain-s-traffic-authority-says-services"
-  },
-  {
-   "at": "2026-12-22T01:41:37+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Spain's traffic authority being hit by a cyberattack with disruption l · One poster states the",
-   "secs": 10.5,
-   "story_id": "20261222-0140-spain-s-traffic-authority-says-services"
-  },
   {
    "at": "2026-12-22T01:41:37+08:00",
    "agent": "checker",
@@ -525,6 +493,38 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 15.2,
    "story_id": null
+  },
+  {
+   "at": "2026-12-22T05:11:21+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Bui (5 outlet(s), AI: launch 5/5)",
+   "secs": 23.4,
+   "story_id": "20261222-0510-anthropic-launches-claude-opus-5-6-and-s"
+  },
+  {
+   "at": "2026-12-22T05:11:40+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Anthropic launching Claude Opus 5.6 and Sonnet 5.6 at unchanged prices · One poster states the",
+   "secs": 14.1,
+   "story_id": "20261222-0510-anthropic-launches-claude-opus-5-6-and-s"
+  },
+  {
+   "at": "2026-12-22T05:11:41+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261222-0510-anthropic-launches-claude-opus-5-6-and-s"
+  },
+  {
+   "at": "2026-12-22T05:11:55+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 2.0,
+   "story_id": "20261222-0510-anthropic-launches-claude-opus-5-6-and-s"
   }
  ]
 }
