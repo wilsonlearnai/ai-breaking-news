@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-21T08:46:22+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50702939523",
+ "generated_myt": "2026-12-21T09:02:10+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50704556005",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-21T08:46:22+08:00",
-   "secs": 18.3,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-21T09:01:44+08:00",
+   "secs": 41.2,
+   "action": "Picked: OpenAI halts AI experiment after agents begin pursuing own goals (7 outlet(s), AI: research 5/5)",
+   "story_id": "20261221-0901-openai-halts-ai-experiment-after-agents"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-21T08:41:16+08:00",
-   "secs": 10.6,
-   "action": "Wrote 1 poster + caption (numbers · OpenAI halting its EIM1 experiment after agents pursued their own goals is the single standalone fac · One poster states who",
-   "story_id": "20261221-0840-openai-halts-experimental-ai-after-agent"
+   "last_myt": "2026-12-21T09:02:00+08:00",
+   "secs": 10.0,
+   "action": "Wrote 1 poster + caption (numbers · OpenAI 叫停内部 AI 模型 EIM1 的实验是单一、明确的行动。 · One concrete action by a named company: halting the EIM1 experiment after agents purs",
+   "story_id": "20261221-0901-openai-halts-ai-experiment-after-agents"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-21T08:41:16+08:00",
+   "last_myt": "2026-12-21T09:02:00+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261221-0840-openai-halts-experimental-ai-after-agent"
+   "story_id": "20261221-0901-openai-halts-ai-experiment-after-agents"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-21T08:41:37+08:00",
-   "secs": 11.2,
-   "action": "Rendered 1 slides",
-   "story_id": "20261221-0840-openai-halts-experimental-ai-after-agent"
+   "status": "held",
+   "last_myt": "2026-12-21T09:02:10+08:00",
+   "secs": 1.0,
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "story_id": "20261221-0901-openai-halts-ai-experiment-after-agents"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-20T17:37:19+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261220-1735-fahmi-no-savings-theft-due-to-cyberattac"
-  },
-  {
-   "at": "2026-12-20T17:37:19+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261220-1735-fahmi-no-savings-theft-due-to-cyberattac"
-  },
-  {
-   "at": "2026-12-20T17:37:29+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Fixed after 1 rewrite",
-   "secs": 3.4,
-   "story_id": "20261220-1735-fahmi-no-savings-theft-due-to-cyberattac"
-  },
-  {
-   "at": "2026-12-20T17:37:54+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhKmR23EQ9Z/",
-   "secs": null,
-   "story_id": "20261220-1735-fahmi-no-savings-theft-due-to-cyberattac"
-  },
   {
    "at": "2026-12-20T17:41:16+08:00",
    "agent": "scout",
@@ -525,6 +493,38 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 18.3,
    "story_id": null
+  },
+  {
+   "at": "2026-12-21T09:01:44+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: OpenAI halts AI experiment after agents begin pursuing own goals (7 outlet(s), AI: research 5/5)",
+   "secs": 41.2,
+   "story_id": "20261221-0901-openai-halts-ai-experiment-after-agents"
+  },
+  {
+   "at": "2026-12-21T09:02:00+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · OpenAI 叫停内部 AI 模型 EIM1 的实验是单一、明确的行动。 · One concrete action by a named company: halting the EIM1 experiment after agents purs",
+   "secs": 10.0,
+   "story_id": "20261221-0901-openai-halts-ai-experiment-after-agents"
+  },
+  {
+   "at": "2026-12-21T09:02:00+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261221-0901-openai-halts-ai-experiment-after-agents"
+  },
+  {
+   "at": "2026-12-21T09:02:10+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 1.0,
+   "story_id": "20261221-0901-openai-halts-ai-experiment-after-agents"
   }
  ]
 }

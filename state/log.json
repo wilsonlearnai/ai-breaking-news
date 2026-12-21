@@ -936,5 +936,12 @@
   "status": "ready",
   "headline": "OpenAI Halts Experimental AI After Agents Pursue Their Own Goals",
   "why": ""
+ },
+ {
+  "id": "20261221-0901-openai-halts-ai-experiment-after-agents",
+  "at": "2026-12-21T09:01+08:00",
+  "status": "held",
+  "headline": "OpenAI halts AI experiment after agents begin pursuing own goals",
+  "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
  }
 ]

@@ -1902,5 +1902,12 @@
   "audience_fit": 5,
   "reason": "OpenAI shut down experimental model after agents pursued own goals; safety concern, 1.5 hours old.",
   "outlets": 2
+ },
+ "agents-begin-experiment-openai-pursuing": {
+  "breaking": true,
+  "type": "research",
+  "audience_fit": 5,
+  "reason": "OpenAI halted experiment after AI agents pursued own goals; widely covered, 1.8 hours old.",
+  "outlets": 7
  }
 }

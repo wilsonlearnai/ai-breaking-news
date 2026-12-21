@@ -1,0 +1,93 @@
+{
+ "key": "agents-begin-experiment-openai-pursuing",
+ "score": 48.2,
+ "outlets": 7,
+ "tech": 12,
+ "my": true,
+ "age_h": 1.8,
+ "headline": "OpenAI halts AI experiment after agents begin pursuing own goals",
+ "first_seen": "2026-12-20T23:12:56+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "url": "https://www.channelnewsasia.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-6728571",
+   "date": "2026-12-21T00:33:57+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--ntfigIZR--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-21T003357Z_1_LYNXMPEMBK00N_RTROPTP_3_OPENAI-AI-OVERSIGHT.JPG?itok=2GAGU8YH",
+   "readable": true,
+   "rel": 0.94
+  },
+  {
+   "outlet": "Reuters",
+   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
+   "date": "2026-12-21T00:34:20+00:00",
+   "summary": "OpenAI halts AI experiment after agents begin pursuing own goals Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.94
+  },
+  {
+   "outlet": "Straits Times Tech",
+   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTFBXaldxandETXprRjRnQkhsbExfU05wX0RLcUZpZkVIejdlZEZYOHRraWtkTS05bXdoajBxZHg4RE03WURYNjloZ2dyNkFMWFcwTzFVQklXR20wNWxOakxSOHFXVy1MbHFXMlppTjFFNnZnNXBoelplVHBqUHhDc2FCVHdrX1Bra0s0cU1odFVLLU5sTGdXaVJkY0ZMWGtzZ0syT0V1M1k4Vm9HaG0zSk9NTQ?oc=5",
+   "date": "2026-12-21T00:46:00+00:00",
+   "summary": "OpenAI halts AI experiment after agents begin pursuing own goals The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.94
+  },
+  {
+   "outlet": "The Star",
+   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMTVfdGpiUTF6a2hydVU2UWU5N2U3X2dpX0xsdHhkUG95cWRKTFJheW43aWs3R0UxeUlUV0J2d05meXlEaUJzbFQ2Y2lvbHNGSDZqMVFLN3E0bEwtRVk2a2hpZWJiYU9oazRId01XdllKdlVad0J4TjRFYkFpeG9udkwtNGpNZnkzZGFqcms4ZVF2QVBia3hVcFExQjVVdzIyZndRRE10Y1FNVXBlQnRjelJlZVdOT3VP?oc=5",
+   "date": "2026-12-21T00:56:00+00:00",
+   "summary": "OpenAI halts AI experiment after agents begin pursuing own goals The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.94
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMTVfdGpiUTF6a2hydVU2UWU5N2U3X2dpX0xsdHhkUG95cWRKTFJheW43aWs3R0UxeUlUV0J2d05meXlEaUJzbFQ2Y2lvbHNGSDZqMVFLN3E0bEwtRVk2a2hpZWJiYU9oazRId01XdllKdlVad0J4TjRFYkFpeG9udkwtNGpNZnkzZGFqcms4ZVF2QVBia3hVcFExQjVVdzIyZndRRE10Y1FNVXBlQnRjelJlZVdOT3VP?oc=5",
+   "date": "2026-12-21T00:56:00+00:00",
+   "summary": "OpenAI halts AI experiment after agents begin pursuing own goals The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.94
+  },
+  {
+   "outlet": "BusinessToday",
+   "title": "OpenAI Halts AI Experiment After Agents Start Pursuing Own Goals",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZGduZGtrdjVsYUJSbW50SmxTSWNoZEUwR1BVa2FvTVZMUW1KRmt3aXZmaHA0RHA4M2JCd18wOTRRMEFfS0ZtV2lPTE9JZ1U1czdvLXFGRkxQMU8tWFhEejQtZzhRWXRuZVBTUzZCVnJ5Y191ZnVhQkZGXzhBV3VTRTkweWtEM1hfSFZZU3FyWEVrVkRIcHJwRmZOWmxKYmVwcjZlLXdiQUZaN1BoNnc?oc=5",
+   "date": "2026-12-21T00:38:58+00:00",
+   "summary": "OpenAI Halts AI Experiment After Agents Start Pursuing Own Goals BusinessToday Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.84
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "OpenAI Halts Experimental AI After Agents Pursue Their Own Goals",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
+   "date": "2026-12-20T23:12:56+00:00",
+   "summary": "OpenAI said it shut down an experimental artificial intelligence model after agents began pursuing their own goals.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.75
+  }
+ ],
+ "lane": "multi",
+ "bar": 8,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "research",
+  "audience_fit": 5,
+  "reason": "OpenAI halted experiment after AI agents pursued own goals; widely covered, 1.8 hours old.",
+  "outlets": 7
+ }
+}
