@@ -1,0 +1,53 @@
+{
+ "key": "anthropic-driven-nasdaq-poised-support",
+ "score": 18.9,
+ "outlets": 3,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.1,
+ "headline": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test",
+ "first_seen": "2026-12-21T10:57:55+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test",
+   "url": "https://www.channelnewsasia.com/business/anthropic-poised-fall-first-day-in-nasdaq-100-index-driven-support-put-test-6729646",
+   "date": "2026-12-21T10:57:55+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--Km7x_4dG--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-21T105622Z_1_LYNXMPEMBK0SA_RTROPTP_3_ANTHROPIC-STOCKS-INDEX.JPG?itok=0vRFHbyh",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcElraGhoMXlmdTZ6RXhHNXVmUkRYcUdkNUFUaWxXakxFRnZLZzhWM3pOX29yeU5hc0EwVVIzb3NPckJhUlVhTUdqZ1lUbWM0ZU9iNnFmUkFkdnFzWDNSNDY3alIteE12N0VqbGowSGozYzM1S19wMGY0ZXNtMkp2V0lkYWRmTVo0RHl6NTJsYnFubTh1YkFjQ3VBUDJDcGxROXV6Z0VhRjBobGo5a2VaWDhQUENvSWdWM0kzd3M4MmlKM1pQUy1EYS02Y05fS2FIM3pQellYRQ?oc=5",
+   "date": "2026-12-21T11:03:00+00:00",
+   "summary": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star",
+   "title": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcElraGhoMXlmdTZ6RXhHNXVmUkRYcUdkNUFUaWxXakxFRnZLZzhWM3pOX29yeU5hc0EwVVIzb3NPckJhUlVhTUdqZ1lUbWM0ZU9iNnFmUkFkdnFzWDNSNDY3alIteE12N0VqbGowSGozYzM1S19wMGY0ZXNtMkp2V0lkYWRmTVo0RHl6NTJsYnFubTh1YkFjQ3VBUDJDcGxROXV6Z0VhRjBobGo5a2VaWDhQUENvSWdWM0kzd3M4MmlKM1pQUy1EYS02Y05fS2FIM3pQellYRQ?oc=5",
+   "date": "2026-12-21T11:03:00+00:00",
+   "summary": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 4,
+  "reason": "Anthropic expected to drop on first Nasdaq 100 trading day; share-price move of major AI firm.",
+  "outlets": 3
+ }
+}

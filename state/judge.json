@@ -1979,5 +1979,12 @@
   "audience_fit": 3,
   "reason": "Nadella's warning is a comment/opinion, not a concrete new event; widely covered though.",
   "outlets": 6
+ },
+ "anthropic-driven-nasdaq-poised-support": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 4,
+  "reason": "Anthropic expected to drop on first Nasdaq 100 trading day; share-price move of major AI firm.",
+  "outlets": 3
  }
 }

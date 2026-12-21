@@ -1,0 +1,82 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One striking number: shares down close to 2% premarket before joining Nasdaq 100.",
+ "slide_plan_reason": "The premarket drop on the day of Nasdaq 100 inclusion is the single standalone fact.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Anthropic 将入\nNasdaq 100\n盘前股价跌近2%",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / The Star",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Anthropic Claude app",
+   "bg_query": "Nasdaq MarketSite Times Square",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月21日 —— Anthropic 股价在周一盘前交易下跌近 2%，当天将正式加入 Nasdaq 100 指数。",
+  "Anthropic 股价最新报 $152.30，下跌 1.79%。周五收盘时，公司市值约 $2.07 trillion。",
+  "据 J.P. Morgan，Anthropic 在指数中的预计权重为 2.78%，可能带来约 $12.8 billion 的被动资金需求。",
+  "此前，Anthropic 在 11 月的 IPO 创下纪录。截至上个收盘，股价较 IPO 价高出约 87%。",
+  "公司尚未公布首份上市后财报的发布日期。",
+  "来源：CNA / The Star"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Anthropic"
+ ],
+ "facts": [
+  {
+   "claim": "Shares fell close to 2% premarket ahead of Nasdaq 100 inclusion",
+   "verbatim": "Anthropic's shares fell close to 2 per cent in premarket trading on Monday ahead of the AI giant's inclusion in the tech-heavy Nasdaq 100 index",
+   "url": "https://www.channelnewsasia.com/business/anthropic-poised-fall-first-day-in-nasdaq-100-index-driven-support-put-test-6729646"
+  },
+  {
+   "claim": "Last price down 1.79% at $152.30",
+   "verbatim": "Shares of Claude chatbot maker Anthropic were last down 1.79 per cent at $152.30",
+   "url": "https://www.channelnewsasia.com/business/anthropic-poised-fall-first-day-in-nasdaq-100-index-driven-support-put-test-6729646"
+  },
+  {
+   "claim": "Market cap about $2.07 trillion",
+   "verbatim": "Anthropic had a market capitalization of roughly $2.07 trillion as of Friday's close.",
+   "url": "https://www.channelnewsasia.com/business/anthropic-poised-fall-first-day-in-nasdaq-100-index-driven-support-put-test-6729646"
+  },
+  {
+   "claim": "2.78% weight and $12.8B passive demand per J.P. Morgan",
+   "verbatim": "The company is projected to have a 2.78 per cent weight in the index, with its inclusion potentially paving the way for around $12.8 billion in passive demand, according to J.P. Morgan.",
+   "url": "https://www.channelnewsasia.com/business/anthropic-poised-fall-first-day-in-nasdaq-100-index-driven-support-put-test-6729646"
+  },
+  {
+   "claim": "Record IPO in November, up about 87% from IPO price",
+   "verbatim": "As of its last close, the stock was up about 87 per cent from its IPO price",
+   "url": "https://www.channelnewsasia.com/business/anthropic-poised-fall-first-day-in-nasdaq-100-index-driven-support-put-test-6729646"
+  },
+  {
+   "claim": "Record-breaking IPO in November",
+   "verbatim": "Anthropic has received a warmer welcome from investors since its record-breaking IPO in November than SpaceX",
+   "url": "https://www.channelnewsasia.com/business/anthropic-poised-fall-first-day-in-nasdaq-100-index-driven-support-put-test-6729646"
+  },
+  {
+   "claim": "Earnings date not announced",
+   "verbatim": "The company has not yet announced its earnings release date.",
+   "url": "https://www.channelnewsasia.com/business/anthropic-poised-fall-first-day-in-nasdaq-100-index-driven-support-put-test-6729646"
+  }
+ ]
+}
