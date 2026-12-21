@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-21T20:21:38+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50799289527",
+ "generated_myt": "2026-12-21T20:36:05+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50801849114",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-21T20:21:38+08:00",
-   "secs": 14.5,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-21T20:36:05+08:00",
+   "secs": 15.2,
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T12:02:58+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 2.0,
-   "story_id": "20261221-1201-nvidia-customer-megaspeed-could-face-fur"
-  },
   {
    "at": "2026-12-21T12:03:02+08:00",
    "agent": "publisher",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "secs": 14.5,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-21T20:36:05+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "secs": 15.2,
    "story_id": null
   }
  ]
