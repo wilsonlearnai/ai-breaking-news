@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-21T20:47:21+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50803579044",
+ "generated_myt": "2026-12-21T20:51:07+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50804422988",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-21T20:46:10+08:00",
-   "secs": 21.3,
-   "action": "Picked: OpenAI shuts down AI model after it created virtual world for 'wedding' (1 outlet(s), AI: research 4/5)",
-   "story_id": "20261221-2045-openai-shuts-down-ai-model-after-it-crea"
+   "last_myt": "2026-12-21T20:51:07+08:00",
+   "secs": 15.2,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T13:41:10+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 19.3,
-   "story_id": null
-  },
   {
    "at": "2026-12-21T13:46:27+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261221-2045-openai-shuts-down-ai-model-after-it-crea"
+  },
+  {
+   "at": "2026-12-21T20:51:07+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "secs": 15.2,
+   "story_id": null
   }
  ]
 }
