@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-21T10:36:48+08:00",
+ "generated_myt": "2026-12-21T10:36:52+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50715292529",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261221-1020-singapore-authorities-to-take-further-ac"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-21T10:22:28+08:00",
+   "status": "held",
+   "last_myt": "2026-12-21T10:36:52+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhMZQBYoE7F/",
-   "story_id": "20261221-1020-singapore-authorities-to-take-further-ac"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261221-1036-singapore-tightens-pressure-on-megaspeed"
   }
  },
  "history": [
-  {
-   "at": "2026-12-20T20:41:10+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 19.4,
-   "story_id": null
-  },
   {
    "at": "2026-12-20T22:06:19+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 1.1,
+   "story_id": "20261221-1036-singapore-tightens-pressure-on-megaspeed"
+  },
+  {
+   "at": "2026-12-21T10:36:52+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261221-1036-singapore-tightens-pressure-on-megaspeed"
   }
  ]
