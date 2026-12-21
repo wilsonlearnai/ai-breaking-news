@@ -1,40 +1,40 @@
 {
- "generated_myt": "2026-12-21T13:26+08:00",
+ "generated_myt": "2026-12-21T13:40+08:00",
  "top": [
   {
-   "key": "concerns-control-export-nvidia-passes",
-   "headline": "US Senate passes export-control bill amid Nvidia concerns",
-   "score": 24,
+   "key": "nvidia-passes-restrictions-scandal-senate",
+   "headline": "US Senate passes chip export restrictions in wake of Nvidia scandal",
+   "score": 44,
    "bar": 12,
-   "outlets": 3
+   "outlets": 6
   },
   {
-   "key": "agents-experimental-goals-openai-pursue",
-   "headline": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
-   "score": 19,
+   "key": "defence-microsoft-nadella-pricing-takes",
+   "headline": "Microsoft CEO Satya Nadella takes aim at AI labs' pricing for cyber defence",
+   "score": 33,
    "bar": 12,
-   "outlets": 2
+   "outlets": 5
   },
   {
-   "key": "customer-further-megaspeed-nvidia-singapore",
-   "headline": "Nvidia customer Megaspeed could face further action in Singapore",
-   "score": 13.2,
+   "key": "demands-faces-harsher-lenders-openai",
+   "headline": "OpenAI faces harsher demands from lenders, FT reports",
+   "score": 26,
    "bar": 12,
-   "outlets": 1
-  },
-  {
-   "key": "apple-claude-some-unable-users",
-   "headline": "Some users unable to sign in with Apple on the Claude iOS app",
-   "score": 13,
-   "bar": 12,
-   "outlets": 1
+   "outlets": 4
   },
   {
    "key": "megaspeed-pressure-probe-singapore-tightens",
    "headline": "Singapore Tightens Pressure on Megaspeed With New Probe",
-   "score": 12.6,
+   "score": 19.3,
    "bar": 12,
-   "outlets": 1
+   "outlets": 2
+  },
+  {
+   "key": "cyberattack-disrupts-libyan-state-websites",
+   "headline": "Cyberattack disrupts Libyan state websites",
+   "score": 18,
+   "bar": 12,
+   "outlets": 3
   }
  ]
 }
