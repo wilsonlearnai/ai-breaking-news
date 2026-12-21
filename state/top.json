@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-21T08:01+08:00",
+ "generated_myt": "2026-12-21T08:05+08:00",
  "top": [
   {
-   "key": "nvidia-passes-restrictions-scandal-senate",
+   "key": "export-nvidia-restrictions-scandal-senate",
    "headline": "US Senate passes chip export restrictions in wake of Nvidia scandal",
    "score": 36,
    "bar": 12,
@@ -30,9 +30,9 @@
    "outlets": 2
   },
   {
-   "key": "agents-experimental-goals-openai-pursue",
+   "key": "agents-experimental-halts-openai-pursue",
    "headline": "OpenAI Halts Experimental AI After Agents Pursue Their Own Goals",
-   "score": 14.2,
+   "score": 14.1,
    "bar": 12,
    "outlets": 1
   }
