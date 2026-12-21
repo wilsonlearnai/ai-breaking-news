@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-21T10:26:02+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50714136037",
+ "generated_myt": "2026-12-21T10:36:48+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50715292529",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-21T10:26:02+08:00",
-   "secs": 14.3,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-21T10:36:24+08:00",
+   "secs": 22.0,
+   "action": "Picked: Singapore Tightens Pressure on Megaspeed With New Investigation (5 outlet(s), AI: policy 4/5)",
+   "story_id": "20261221-1036-singapore-tightens-pressure-on-megaspeed"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-21T10:21:37+08:00",
-   "secs": 15.8,
-   "action": "Wrote 1 poster + caption (numbers · The single concrete action is Singapore appointing an inspector under the Companies Act to examine M · One standalone fact: ",
-   "story_id": "20261221-1020-singapore-authorities-to-take-further-ac"
+   "last_myt": "2026-12-21T10:36:39+08:00",
+   "secs": 9.5,
+   "action": "Wrote 1 poster + caption (numbers · The single fact is Singapore appointing an inspector to examine Megaspeed and several related compan · One standalone fact: ",
+   "story_id": "20261221-1036-singapore-tightens-pressure-on-megaspeed"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-21T10:21:37+08:00",
+   "last_myt": "2026-12-21T10:36:39+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261221-1020-singapore-authorities-to-take-further-ac"
+   "story_id": "20261221-1036-singapore-tightens-pressure-on-megaspeed"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-21T10:22:03+08:00",
-   "secs": 13.5,
-   "action": "Rendered 1 slides",
-   "story_id": "20261221-1020-singapore-authorities-to-take-further-ac"
+   "status": "held",
+   "last_myt": "2026-12-21T10:36:48+08:00",
+   "secs": 1.1,
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "story_id": "20261221-1036-singapore-tightens-pressure-on-megaspeed"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-20T20:36:19+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single concrete fact is the cyberattack on LTT servers that partly disrupted Libyan government w · One fact stands on it",
-   "secs": 7.6,
-   "story_id": "20261220-2035-cyberattack-disrupts-libyan-state-websit"
-  },
-  {
-   "at": "2026-12-20T20:36:19+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261220-2035-cyberattack-disrupts-libyan-state-websit"
-  },
-  {
-   "at": "2026-12-20T20:36:31+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 1.4,
-   "story_id": "20261220-2035-cyberattack-disrupts-libyan-state-websit"
-  },
-  {
-   "at": "2026-12-20T20:36:34+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261220-2035-cyberattack-disrupts-libyan-state-websit"
-  },
   {
    "at": "2026-12-20T20:41:10+08:00",
    "agent": "scout",
@@ -525,6 +493,38 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 14.3,
    "story_id": null
+  },
+  {
+   "at": "2026-12-21T10:36:24+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Singapore Tightens Pressure on Megaspeed With New Investigation (5 outlet(s), AI: policy 4/5)",
+   "secs": 22.0,
+   "story_id": "20261221-1036-singapore-tightens-pressure-on-megaspeed"
+  },
+  {
+   "at": "2026-12-21T10:36:39+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single fact is Singapore appointing an inspector to examine Megaspeed and several related compan · One standalone fact: ",
+   "secs": 9.5,
+   "story_id": "20261221-1036-singapore-tightens-pressure-on-megaspeed"
+  },
+  {
+   "at": "2026-12-21T10:36:39+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261221-1036-singapore-tightens-pressure-on-megaspeed"
+  },
+  {
+   "at": "2026-12-21T10:36:48+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 1.1,
+   "story_id": "20261221-1036-singapore-tightens-pressure-on-megaspeed"
   }
  ]
 }

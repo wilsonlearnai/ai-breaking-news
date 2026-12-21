@@ -1,0 +1,81 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single fact is Singapore appointing an inspector to examine Megaspeed and several related companies.",
+ "slide_plan_reason": "One standalone fact: Singapore will appoint an inspector under the Companies Act to examine Megaspeed.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "新加坡将委任\n督察调查\nMegaspeed",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / CNBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Megaspeed Singapore cloud computing",
+   "bg_query": "Attorney-General's Chambers Singapore",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "新加坡，12月21日 —— 新加坡高级部长 K Shanmugam 表示，政府将根据 Companies Act 委任一名督察，调查 Megaspeed 及数家相关公司。",
+  "Shanmugam 在 CNA 周一（12月21日）发布的访问中说，Attorney-General's Chambers（AGC）已找到对 Megaspeed 采取进一步行动的法律依据，可能在几天内宣布。",
+  "「我无法点名这些公司，但有好几家。」Shanmugam 在 CNA 访问中说。",
+  "此前，新加坡自2025年2月起调查 Megaspeed，涉及服务器采购的涉嫌虚假申报。美国商务部日前把 Megaspeed 的印尼子公司列入贸易黑名单。Megaspeed 已否认芯片转运指控。",
+  "来源：CNA / CNBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Megaspeed"
+ ],
+ "facts": [
+  {
+   "claim": "Singapore will appoint an inspector under Companies Act to examine Megaspeed and related companies",
+   "verbatim": "the government will appoint an inspector under the Companies Act to examine Megaspeed and several related companies, Mr Shanmugam said.",
+   "url": "https://www.channelnewsasia.com/singapore/megaspeed-agc-shanmugam-inspector-chips-6725761"
+  },
+  {
+   "claim": "AGC found legal basis; announcement could come within days",
+   "verbatim": "has found a legal basis to pursue that action, Senior Minister K. Shanmugam told CNA, adding that the announcement could come within days.",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
+  },
+  {
+   "claim": "Quote on unnamed companies",
+   "verbatim": "\"I'm not in a position to name those companies, but there are several of them,\" he told CNA",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
+  },
+  {
+   "claim": "Investigation since February 2025",
+   "verbatim": "Singapore has been investigating Megaspeed since February 2025 over suspected false declarations involving server purchases.",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
+  },
+  {
+   "claim": "US blacklisted Indonesian unit",
+   "verbatim": "the U.S. Commerce Department added the Singapore-based cloud-computing provider's Indonesian unit to its trade blacklist",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
+  },
+  {
+   "claim": "Megaspeed denied",
+   "verbatim": "Megaspeed has denied the chip diversion allegations.",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
+  },
+  {
+   "claim": "Interview released Monday Dec 21",
+   "verbatim": "In an interview with CNA released on Monday (Dec 21), Mr Shanmugam said",
+   "url": "https://www.channelnewsasia.com/singapore/megaspeed-agc-shanmugam-inspector-chips-6725761"
+  }
+ ]
+}

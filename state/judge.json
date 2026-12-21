@@ -1923,5 +1923,12 @@
   "audience_fit": 4,
   "reason": "Singapore to act against Nvidia customer Megaspeed over chip diversion; inspector and tighter chip laws considered.",
   "outlets": 4
+ },
+ "investigation-megaspeed-pressure-singapore-tightens": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Singapore opens new probe into Megaspeed over alleged Nvidia chip diversion to China; may tighten laws.",
+  "outlets": 5
  }
 }
