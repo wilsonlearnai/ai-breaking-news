@@ -1,0 +1,76 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The first shopping partnership Amazon has formed with an external AI platform is the single standalone fact.",
+ "slide_plan_reason": "One fact: Amazon partners with Instinct, its first shopping deal with an external AI platform.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Amazon 首次\n牵手外部 AI\n推出购物合作",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Amazon Alexa shopping app",
+   "bg_query": "Amazon headquarters Seattle",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月21日 —— Amazon 宣布与 AI startup Instinct 展开 AI 购物合作。",
+  "Instinct 将在其 app 和文字 agent 工具中，显示来自 Amazon Alexa AI 的购物推荐。据 CNBC 报道，这是 Amazon 与外部 AI 平台建立的第一个购物合作。",
+  "用户最终需通过 Amazon 的网站或 app 完成购买，Instinct 的 agent 不能代用户购买商品。",
+  "此前，Amazon 已阻止数十个外部 agent 抓取其网站，包括 Meta 的 Muse 和 OpenAI 的 ChatGPT。Amazon 去年11月也起诉了 AI startup Perplexity。",
+  "来源：CNBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Amazon"
+ ],
+ "facts": [
+  {
+   "claim": "Amazon announced AI shopping partnership with Instinct",
+   "verbatim": "Amazon on Monday announced an artificial intelligence shopping partnership with startup Instinct",
+   "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
+  },
+  {
+   "claim": "First shopping partnership with an external AI platform",
+   "verbatim": "It's the first shopping partnership Amazon has formed with an external AI platform.",
+   "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
+  },
+  {
+   "claim": "Instinct shows Alexa recommendations in app and text agent",
+   "verbatim": "Instinct will immediately begin surfacing shopping recommendations from Amazon's Alexa AI in its app and text-based agent tool",
+   "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
+  },
+  {
+   "claim": "Purchases completed on Amazon site or app",
+   "verbatim": "instead connecting them to Amazon's website or app, where they complete the purchase.",
+   "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
+  },
+  {
+   "claim": "Amazon blocked dozens of external agents including Muse and ChatGPT, and sued Perplexity",
+   "verbatim": "Since last year, Amazon has blocked dozens of external agents from crawling its site and showing products in chat surfaces, including Meta 's Muse and OpenAI 's ChatGPT.",
+   "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
+  },
+  {
+   "claim": "Amazon sued Perplexity last November",
+   "verbatim": "It also sued AI startup Perplexity last November.",
+   "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
+  }
+ ]
+}
