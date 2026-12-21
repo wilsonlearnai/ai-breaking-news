@@ -1,0 +1,53 @@
+{
+ "key": "anthropic-claude-constitution-misuse-revises",
+ "score": 26.5,
+ "outlets": 3,
+ "tech": 6,
+ "my": false,
+ "age_h": 0.5,
+ "headline": "Anthropic revises Claude Constitution to curb AI agent misuse",
+ "first_seen": "2026-12-21T18:11:08.154498+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Anthropic revises Claude Constitution to curb AI agent misuse",
+   "url": "https://www.channelnewsasia.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-6730481",
+   "date": "2026-12-21T18:21:38+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--ZnOjuT4X--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-21T182138Z_1_LYNXMPEMBK1J0_RTROPTP_3_ANTHROPIC-IPO.JPG?itok=5YU1nVvo",
+   "readable": true,
+   "rel": 0.8
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Anthropic revises Claude Constitution to curb AI agent misuse",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5",
+   "date": "2026-12-21T18:21:52+00:00",
+   "summary": "Anthropic revises Claude Constitution to curb AI agent misuse Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.8
+  },
+  {
+   "outlet": "Anthropic",
+   "title": "Updating Claude’s constitution",
+   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "date": "2026-12-21T18:11:08.154498+00:00",
+   "summary": "",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.6
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Anthropic updates Claude's Constitution to limit AI agent misuse; new, major AI developer move.",
+  "outlets": 3
+ }
+}

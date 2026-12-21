@@ -1097,5 +1097,12 @@
   "status": "ready",
   "headline": "OpenAI to Offer Select Customers Access to Powerful Unreleased AI Models",
   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: \"We're intentionally starting with a small number o\" (translate it into Chinese))"
+ },
+ {
+  "id": "20261222-0241-anthropic-revises-claude-constitution-to",
+  "at": "2026-12-22T02:41+08:00",
+  "status": "held",
+  "headline": "Anthropic revises Claude Constitution to curb AI agent misuse",
+  "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
  }
 ]

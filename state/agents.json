@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-22T02:11:38+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50866064865",
+ "generated_myt": "2026-12-22T02:42:01+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50871743209",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-22T02:11:38+08:00",
-   "secs": 31.4,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-22T02:41:28+08:00",
+   "secs": 22.7,
+   "action": "Picked: Anthropic revises Claude Constitution to curb AI agent misuse (3 outlet(s), AI: policy 4/5)",
+   "story_id": "20261222-0241-anthropic-revises-claude-constitution-to"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-22T02:06:46+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261222-0156-openai-to-offer-select-customers-access"
+   "last_myt": "2026-12-22T02:41:46+08:00",
+   "secs": 13.3,
+   "action": "Wrote 1 poster + caption (numbers · The single concrete action is Anthropic's revised Claude Constitution requiring Claude to report una · One standalone fact: ",
+   "story_id": "20261222-0241-anthropic-revises-claude-constitution-to"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-22T02:06:46+08:00",
+   "last_myt": "2026-12-22T02:41:46+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261222-0156-openai-to-offer-select-customers-access"
+   "story_id": "20261222-0241-anthropic-revises-claude-constitution-to"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-22T02:06:29+08:00",
-   "secs": 19.0,
-   "action": "Rendered 1 slides",
-   "story_id": "20261222-0156-openai-to-offer-select-customers-access"
+   "status": "held",
+   "last_myt": "2026-12-22T02:42:01+08:00",
+   "secs": 1.8,
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "story_id": "20261222-0241-anthropic-revises-claude-constitution-to"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T22:33:12+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 5.0,
-   "story_id": "20261221-2231-openai-shuts-down-experimental-model-aft"
-  },
-  {
-   "at": "2026-12-21T22:33:12+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.0,
-   "story_id": "20261221-2231-openai-shuts-down-experimental-model-aft"
-  },
-  {
-   "at": "2026-12-21T22:33:16+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261221-2231-openai-shuts-down-experimental-model-aft"
-  },
-  {
-   "at": "2026-12-21T22:36:02+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 14.7,
-   "story_id": null
-  },
   {
    "at": "2026-12-21T22:46:32+08:00",
    "agent": "scout",
@@ -525,6 +493,38 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 31.4,
    "story_id": null
+  },
+  {
+   "at": "2026-12-22T02:41:28+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Anthropic revises Claude Constitution to curb AI agent misuse (3 outlet(s), AI: policy 4/5)",
+   "secs": 22.7,
+   "story_id": "20261222-0241-anthropic-revises-claude-constitution-to"
+  },
+  {
+   "at": "2026-12-22T02:41:46+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single concrete action is Anthropic's revised Claude Constitution requiring Claude to report una · One standalone fact: ",
+   "secs": 13.3,
+   "story_id": "20261222-0241-anthropic-revises-claude-constitution-to"
+  },
+  {
+   "at": "2026-12-22T02:41:46+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261222-0241-anthropic-revises-claude-constitution-to"
+  },
+  {
+   "at": "2026-12-22T02:42:01+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 1.8,
+   "story_id": "20261222-0241-anthropic-revises-claude-constitution-to"
   }
  ]
 }

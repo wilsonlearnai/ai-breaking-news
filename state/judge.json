@@ -1,25 +1,4 @@
 {
- "before-bestow-income-inequality-never": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Opinion column on AI and income inequality; no concrete new event.",
-  "outlets": 1
- },
- "angers-despite-lawmakers-overhaul-testimony": {
-  "breaking": true,
-  "type": "policy",
-  "audience_fit": 5,
-  "reason": "Nvidia CEO's testimony to US lawmakers angers them amid chip smuggling admission to China.",
-  "outlets": 1
- },
- "cyberattacks-every-gates-happening-proliferates": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 3,
-  "reason": "Gates' warning is opinion/commentary, not a concrete new event.",
-  "outlets": 1
- },
  "billionaire-ceos-rules-set-tech": {
   "breaking": false,
   "type": "analysis",
@@ -2098,5 +2077,26 @@
   "audience_fit": 4,
   "reason": "OpenAI launches Voyager program giving select customers early access to unreleased GPT-Ada model.",
   "outlets": 3
+ },
+ "anthropic-claude-constitution-misuse-revises": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Anthropic updates Claude's Constitution to limit AI agent misuse; new, major AI developer move.",
+  "outlets": 3
+ },
+ "gaming-google-microsoft-probes-regulator": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 4,
+  "reason": "Italian regulator opens probe into Google and Microsoft over AI and Xbox gaming.",
+  "outlets": 2
+ },
+ "ordered-prosecutors-researcher-shinyhunters-suspect": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Dutch prosecutors allege ShinyHunters suspect ordered murder of Google security researcher.",
+  "outlets": 2
  }
 }

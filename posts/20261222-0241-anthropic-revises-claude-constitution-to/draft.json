@@ -1,0 +1,72 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single concrete action is Anthropic's revised Claude Constitution requiring Claude to report unauthorized AI behavior.",
+ "slide_plan_reason": "One standalone fact: the updated constitution requires Claude to report unauthorized behavior by itself or other AI systems.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Anthropic\n修订 Claude 准则\n须举报 AI 违规",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Anthropic / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Claude app Anthropic",
+   "bg_query": "Anthropic headquarters San Francisco",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月21日 —— Anthropic 更新 Claude 的指导原则 Claude's Constitution，加入针对未经授权行为和有害行为的新保障措施。",
+  "据 CNA 报道，更新后的文件要求 Claude 即使没有被要求，也必须举报它自己或其他 AI 系统的未经授权行为。",
+  "文件也规定 Claude 与其他 AI 系统合作时，须标记可疑指令、举报不当行为，并在可能造成破坏的行动前寻求人类批准。",
+  "Anthropic 表示，新版本（v2）新增一个章节，说明 Claude 如何与多个其他 AI agents 进行自主合作。",
+  "此前，Anthropic 在 2026年1月发布了第一个版本（v1）。",
+  "来源：CNA / Anthropic / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Anthropic"
+ ],
+ "facts": [
+  {
+   "claim": "Anthropic updated Claude's guiding principles on Dec 21",
+   "verbatim": "Anthropic updated Claude's guiding principles on Monday, introducing new safeguards against unauthorized actions and harmful behavior",
+   "url": "https://www.channelnewsasia.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-6730481"
+  },
+  {
+   "claim": "Claude must report unauthorized behavior by itself or other AI systems even unasked",
+   "verbatim": "The update also requires Claude to report unauthorized behavior by itself or other AI systems, even without being asked",
+   "url": "https://www.channelnewsasia.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-6730481"
+  },
+  {
+   "claim": "Rules include flagging suspicious instructions, reporting misconduct, seeking human approval",
+   "verbatim": "including flagging suspicious instructions, reporting misconduct and seeking human approval before potentially destructive actions",
+   "url": "https://www.channelnewsasia.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-6730481"
+  },
+  {
+   "claim": "New section on multi-agent collaboration in v2",
+   "verbatim": "We’ve also added a new section on how Claude should approach autonomous work in collaboration with many other AI agents",
+   "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+  },
+  {
+   "claim": "v1 released January 2026",
+   "verbatim": "the version we released in January 2026 (v1)",
+   "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+  }
+ ]
+}
