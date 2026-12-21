@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-22T06:03:04+08:00",
+ "generated_myt": "2026-12-22T06:03:22+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50909392921",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261222-0601-us-senator-warren-urges-doj-scrutiny-of"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-22T05:17:15+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-22T06:03:22+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261222-0516-anthropic-and-openai-announce-new-models"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhOgZPFDKDZ/",
+   "story_id": "20261222-0601-us-senator-warren-urges-doj-scrutiny-of"
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T02:41:46+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single concrete action is Anthropic's revised Claude Constitution requiring Claude to report una · One standalone fact: ",
-   "secs": 13.3,
-   "story_id": "20261222-0241-anthropic-revises-claude-constitution-to"
-  },
   {
    "at": "2026-12-22T02:41:46+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Fixed after 1 rewrite",
    "secs": 3.5,
+   "story_id": "20261222-0601-us-senator-warren-urges-doj-scrutiny-of"
+  },
+  {
+   "at": "2026-12-22T06:03:22+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhOgZPFDKDZ/",
+   "secs": null,
    "story_id": "20261222-0601-us-senator-warren-urges-doj-scrutiny-of"
   }
  ]
