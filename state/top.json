@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-21T15:26+08:00",
+ "generated_myt": "2026-12-21T15:31+08:00",
  "top": [
   {
    "key": "chip-controls-export-passes-senate",
@@ -11,12 +11,12 @@
   {
    "key": "cheaper-cyberattacks-defences-microsoft-nadella",
    "headline": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
-   "score": 38.2,
+   "score": 38.1,
    "bar": 12,
    "outlets": 6
   },
   {
-   "key": "defence-microsoft-nadella-pricing-takes",
+   "key": "defence-microsoft-nadella-pricing-satya",
    "headline": "Microsoft CEO Satya Nadella takes aim at AI labs' pricing for cyber defence",
    "score": 33,
    "bar": 12,
@@ -30,7 +30,7 @@
    "outlets": 4
   },
   {
-   "key": "anthropic-collapse-nscale-partial-suffered",
+   "key": "anthropic-centre-collapse-partial-suffered",
    "headline": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
    "score": 25.4,
    "bar": 12,
