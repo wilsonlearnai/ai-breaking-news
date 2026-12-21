@@ -1,11 +1,4 @@
 {
- "computers-digital-quantumania-security-threaten": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Explainer on quantum computers and encryption threats; not a new event.",
-  "outlets": 1
- },
  "approval-blacklisted-centres-msfusion-operate": {
   "breaking": true,
   "type": "policy",
@@ -2097,6 +2090,13 @@
   "type": "security",
   "audience_fit": 3,
   "reason": "New cyber incident disrupting Spain's traffic authority services, reported by Reuters just now.",
+  "outlets": 2
+ },
+ "authority-cyberattack-services-spain-traffic": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "New cyberattack disrupting Spain's traffic authority services, reported 1.5 hours ago by Reuters.",
   "outlets": 2
  }
 }

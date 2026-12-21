@@ -1,0 +1,66 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is Spain's traffic authority being hit by a cyberattack with disruption lasting several days.",
+ "slide_plan_reason": "One poster states the traffic authority attack and its several-day disruption.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "西班牙交通局\n遭网络攻击\n中断或持续数日",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Spain traffic authority building Madrid",
+   "bg_query": "Spain highway Christmas traffic",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "马德里，12月21日 —— 西班牙交通与道路安全部门表示，其部分服务遭到网络攻击，中断可能持续数日。",
+  "该部门没有说明哪些服务受到影响，只表示服务将逐步恢复。",
+  "事发之际，民众正准备在圣诞节期间前往西班牙各地。",
+  "西班牙数据保护监管机构表示，今年已收到超过 8,853 宗个人数据泄露通报，2025 年为 2,735 宗。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Traffic authority hit by cyberattack, disruptions could last several days",
+   "verbatim": "Spain's traffic and road safety authority said on Monday that some of its services had been hit by a cyberattack and that disruptions could last several days",
+   "url": "https://www.channelnewsasia.com/business/spains-traffic-authority-says-services-hit-cyberattack-6730286"
+  },
+  {
+   "claim": "Services not specified, restored gradually",
+   "verbatim": "It did not specify which services were affected, saying only that they would be reestablished gradually.",
+   "url": "https://www.channelnewsasia.com/business/spains-traffic-authority-says-services-hit-cyberattack-6730286"
+  },
+  {
+   "claim": "Christmas travel period",
+   "verbatim": "as people prepared to travel across the country over the Christmas period",
+   "url": "https://www.channelnewsasia.com/business/spains-traffic-authority-says-services-hit-cyberattack-6730286"
+  },
+  {
+   "claim": "Data breach notifications 8,853 vs 2,735",
+   "verbatim": "Spain's data protection watchdog said it had received more than 8,853 notifications of personal data breaches this year compared with 2,735 in 2025.",
+   "url": "https://www.channelnewsasia.com/business/spains-traffic-authority-says-services-hit-cyberattack-6730286"
+  }
+ ]
+}

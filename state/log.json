@@ -1083,5 +1083,12 @@
   "status": "held",
   "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+ },
+ {
+  "id": "20261222-0140-spain-s-traffic-authority-says-services",
+  "at": "2026-12-22T01:40+08:00",
+  "status": "held",
+  "headline": "Spain's traffic authority says services hit by cyberattack",
+  "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
  }
 ]
