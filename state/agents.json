@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-21T08:42:02+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50702374082",
+ "generated_myt": "2026-12-21T08:46:22+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50702939523",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-21T08:41:01+08:00",
-   "secs": 19.1,
-   "action": "Picked: OpenAI Halts Experimental AI After Agents Pursue Their Own Goals (2 outlet(s), AI: research 5/5)",
-   "story_id": "20261221-0840-openai-halts-experimental-ai-after-agent"
+   "status": "skipped",
+   "last_myt": "2026-12-21T08:46:22+08:00",
+   "secs": 18.3,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-20T17:37:10+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'At present, there have been no incidents resul",
-   "secs": 5.0,
-   "story_id": "20261220-1735-fahmi-no-savings-theft-due-to-cyberattac"
-  },
   {
    "at": "2026-12-20T17:37:19+08:00",
    "agent": "writer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhMNwSQlpf-/",
    "secs": null,
    "story_id": "20261221-0840-openai-halts-experimental-ai-after-agent"
+  },
+  {
+   "at": "2026-12-21T08:46:22+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 18.3,
+   "story_id": null
   }
  ]
 }
