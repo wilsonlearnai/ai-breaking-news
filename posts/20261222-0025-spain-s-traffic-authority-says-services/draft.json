@@ -1,0 +1,65 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is that Spain's DGT said its services were hit by a cyberattack.",
+ "slide_plan_reason": "One poster states the DGT cyberattack and service disruption.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "西班牙交通局\n遭网络攻击\n服务受影响",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Dirección General de Tráfico Madrid building",
+   "bg_query": "DGT Spain traffic control",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "马德里，12月21日 —— 西班牙交通与道路安全部门 DGT 表示，部分服务受到网络攻击影响。",
+  "DGT 周一在 X 上发布的声明中说，服务中断可能持续数天。",
+  "早前，AI 驱动的网络攻击近几个月冲击欧洲企业和公共服务，影响医疗、交通和能源等领域。在西班牙，税务机构、机场运营商 Aena、药厂 Grifols、国家移植组织 ONT 和支付处理商 Redsys 等也曾成为目标。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "DGT said some services were affected by a cyberattack",
+   "verbatim": "Spain's traffic and road safety authority DGT said on Monday that some its services were affected by a cyberattack.",
+   "url": "https://www.channelnewsasia.com/business/spains-traffic-authority-says-services-affected-in-cybersecurity-incident-6730286"
+  },
+  {
+   "claim": "Disruptions could last several days, per statement on X",
+   "verbatim": "Disruptions to services could last several days, DGT said in a statement posted on X.",
+   "url": "https://www.channelnewsasia.com/business/spains-traffic-authority-says-services-affected-in-cybersecurity-incident-6730286"
+  },
+  {
+   "claim": "Wave of AI-powered attacks and other Spanish targets",
+   "verbatim": "A wave of AI-powered cyberattacks has hit European businesses and public services in recent months, disrupting operations and exposing sensitive data across sectors ranging from healthcare to transport and energy.",
+   "url": "https://www.channelnewsasia.com/business/spains-traffic-authority-says-services-affected-in-cybersecurity-incident-6730286"
+  },
+  {
+   "claim": "Other Spanish targets",
+   "verbatim": "In Spain, the tax agency, airport operator Aena, pharmaceutical company Grifols, the National Transplant Organisation (ONT) and payment processor Redsys have been among those targeted.",
+   "url": "https://www.channelnewsasia.com/business/spains-traffic-authority-says-services-affected-in-cybersecurity-incident-6730286"
+  }
+ ]
+}

@@ -1069,5 +1069,12 @@
   "status": "ready",
   "headline": "Amazon Teams Up With AI Personal Assistant Startup Instinct",
   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: \"Our job isn't to sell people more things\" (translate it into Chinese))"
+ },
+ {
+  "id": "20261222-0025-spain-s-traffic-authority-says-services",
+  "at": "2026-12-22T00:25+08:00",
+  "status": "held",
+  "headline": "Spain's traffic authority says services affected in cybersecurity incident",
+  "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
  }
 ]

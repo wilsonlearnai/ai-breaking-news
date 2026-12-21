@@ -1,11 +1,4 @@
 {
- "companies-deployed-engineers-figure-forward": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Feature on AI job demand and pay; no concrete new event reported.",
-  "outlets": 1
- },
  "computers-digital-quantumania-security-threaten": {
   "breaking": false,
   "type": "analysis",
@@ -2098,5 +2091,12 @@
   "audience_fit": 3,
   "reason": "Amazon opens platform to outside AI agent Instinct, a rare partnership, reported by Reuters.",
   "outlets": 4
+ },
+ "affected-authority-cybersecurity-incident-services": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "New cyber incident disrupting Spain's traffic authority services, reported by Reuters just now.",
+  "outlets": 2
  }
 }

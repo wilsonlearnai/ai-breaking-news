@@ -1,0 +1,43 @@
+{
+ "key": "affected-authority-cybersecurity-incident-services",
+ "score": 15.8,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.2,
+ "headline": "Spain's traffic authority says services affected in cybersecurity incident",
+ "first_seen": "2026-12-21T16:13:32+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Spain's traffic authority says services affected in cybersecurity incident",
+   "url": "https://www.channelnewsasia.com/business/spains-traffic-authority-says-services-affected-in-cybersecurity-incident-6730286",
+   "date": "2026-12-21T16:13:32+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--52I18u7n--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-21T161451Z_2_LYNXMPEMBK1DH_RTROPTP_3_CYBER-SECURITY.JPG?itok=OwOa69Pp",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Spain's traffic authority says services affected in cybersecurity incident",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ19rTXNjVDZJcVVhbHRzS0lZazE1bjZQazh4cDJtZlpzTlBTTGRqSkZ2NzR2M3R6TkNpYWpEVXJDb2hCVXVCZ2pocVNOMTFGUmxKX1pKTENKbU5taWhfOFNQRVFHWlRUTXRHYjk1Q0lwUlFoNmgtUy02OGJhTGc5UGxnNFg1TzR2OEItZjQzVXRYWTJlbEtJRnhsQzdLSFdjeDFJXzNpckRPSS1GSWpnNnVxbnJZYnFQ?oc=5",
+   "date": "2026-12-21T16:15:59+00:00",
+   "summary": "Spain's traffic authority says services affected in cybersecurity incident Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "New cyber incident disrupting Spain's traffic authority services, reported by Reuters just now.",
+  "outlets": 2
+ }
+}
