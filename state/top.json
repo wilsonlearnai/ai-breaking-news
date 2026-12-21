@@ -1,10 +1,17 @@
 {
- "generated_myt": "2026-12-21T20:01+08:00",
+ "generated_myt": "2026-12-21T20:05+08:00",
  "top": [
   {
-   "key": "chip-controls-export-passes-senate",
-   "headline": "US Senate passes new chip export controls",
-   "score": 40,
+   "key": "concerns-control-export-nvidia-passes",
+   "headline": "US Senate passes export-control bill amid Nvidia concerns",
+   "score": 48,
+   "bar": 12,
+   "outlets": 7
+  },
+  {
+   "key": "cheaper-cyberattacks-defences-microsoft-nadella",
+   "headline": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
+   "score": 36,
    "bar": 12,
    "outlets": 6
   },
@@ -16,25 +23,18 @@
    "outlets": 4
   },
   {
-   "key": "cheaper-cyberattacks-defences-microsoft-nadella",
-   "headline": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
-   "score": 28,
+   "key": "appointed-based-inspector-megaspeed-singapore",
+   "headline": "What is known about Megaspeed, three other Singapore-based tech firms under probe by Govt-appointed inspector",
+   "score": 31,
    "bar": 12,
-   "outlets": 5
+   "outlets": 4
   },
   {
-   "key": "megaspeed-pressure-probe-singapore-tightens",
-   "headline": "Singapore Tightens Pressure on Megaspeed With New Probe",
-   "score": 27,
+   "key": "harder-insurers-poses-predict-risks",
+   "headline": "AI poses harder-to-predict risks for insurers in 2027",
+   "score": 27.1,
    "bar": 12,
-   "outlets": 3
-  },
-  {
-   "key": "cyber-defence-microsoft-nadella-pricing",
-   "headline": "Microsoft CEO Satya Nadella takes aim at AI labs' pricing for cyber defence",
-   "score": 21,
-   "bar": 12,
-   "outlets": 3
+   "outlets": 4
   }
  ]
 }

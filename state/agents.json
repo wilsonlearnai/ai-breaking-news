@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-21T20:02:29+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50795883028",
+ "generated_myt": "2026-12-21T20:06:13+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50796670981",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-21T20:02:29+08:00",
-   "secs": 73.9,
-   "action": "31/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-21T20:06:13+08:00",
+   "secs": 17.5,
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T10:36:24+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Singapore Tightens Pressure on Megaspeed With New Investigation (5 outlet(s), AI: policy 4/5)",
-   "secs": 22.0,
-   "story_id": "20261221-1036-singapore-tightens-pressure-on-megaspeed"
-  },
   {
    "at": "2026-12-21T10:36:39+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "31/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "secs": 73.9,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-21T20:06:13+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "secs": 17.5,
    "story_id": null
   }
  ]
