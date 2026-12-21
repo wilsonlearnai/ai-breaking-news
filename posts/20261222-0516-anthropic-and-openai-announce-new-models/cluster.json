@@ -1,0 +1,33 @@
+{
+ "key": "announce-anthropic-intensifies-openai-safety",
+ "score": 17.7,
+ "outlets": 1,
+ "tech": 6,
+ "my": false,
+ "age_h": 0.3,
+ "headline": "Anthropic and OpenAI announce new models as safety debate intensifies",
+ "first_seen": "2026-12-21T20:57:21+00:00",
+ "sources": [
+  {
+   "outlet": "CNBC",
+   "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
+   "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+   "date": "2026-12-21T20:57:21+00:00",
+   "summary": "The new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.",
+   "image_url": "",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "Anthropic and OpenAI announce new models amid backlash over Anthropic safeguards.",
+  "outlets": 1
+ }
+}

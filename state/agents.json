@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-22T05:11:59+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50899852292",
+ "generated_myt": "2026-12-22T05:17:10+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50900835097",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-22T05:11:21+08:00",
-   "secs": 23.4,
-   "action": "Picked: Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Bui (5 outlet(s), AI: launch 5/5)",
-   "story_id": "20261222-0510-anthropic-launches-claude-opus-5-6-and-s"
+   "last_myt": "2026-12-22T05:16:19+08:00",
+   "secs": 16.1,
+   "action": "Picked: Anthropic and OpenAI announce new models as safety debate intensifies (1 outlet(s), AI: launch 4/5)",
+   "story_id": "20261222-0516-anthropic-and-openai-announce-new-models"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-22T05:11:40+08:00",
-   "secs": 14.1,
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Anthropic launching Claude Opus 5.6 and Sonnet 5.6 at unchanged prices · One poster states the",
-   "story_id": "20261222-0510-anthropic-launches-claude-opus-5-6-and-s"
+   "last_myt": "2026-12-22T05:16:45+08:00",
+   "secs": 21.0,
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Anthropic launching Claude Opus 5.6 and Claude Sonnet 5.6. · One poster states the Anthropic l",
+   "story_id": "20261222-0516-anthropic-and-openai-announce-new-models"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-22T05:11:41+08:00",
+   "last_myt": "2026-12-22T05:16:46+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261222-0510-anthropic-launches-claude-opus-5-6-and-s"
+   "story_id": "20261222-0516-anthropic-and-openai-announce-new-models"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-22T05:11:55+08:00",
-   "secs": 2.0,
+   "last_myt": "2026-12-22T05:17:10+08:00",
+   "secs": 1.3,
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261222-0510-anthropic-launches-claude-opus-5-6-and-s"
+   "story_id": "20261222-0516-anthropic-and-openai-announce-new-models"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T01:41:48+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 1.2,
-   "story_id": "20261222-0140-spain-s-traffic-authority-says-services"
-  },
-  {
-   "at": "2026-12-22T01:41:54+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261222-0140-spain-s-traffic-authority-says-services"
-  },
-  {
-   "at": "2026-12-22T01:46:28+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 32.0,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-22T02:05:31+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: OpenAI to Offer Select Customers Access to Powerful Unreleased AI Models (3 outlet(s), AI: launch 4/5)",
-   "secs": 564.8,
-   "story_id": "20261222-0156-openai-to-offer-select-customers-access"
-  },
   {
    "at": "2026-12-22T02:05:51+08:00",
    "agent": "writer",
@@ -525,6 +493,38 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261222-0510-anthropic-launches-claude-opus-5-6-and-s"
+  },
+  {
+   "at": "2026-12-22T05:16:19+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Anthropic and OpenAI announce new models as safety debate intensifies (1 outlet(s), AI: launch 4/5)",
+   "secs": 16.1,
+   "story_id": "20261222-0516-anthropic-and-openai-announce-new-models"
+  },
+  {
+   "at": "2026-12-22T05:16:45+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Anthropic launching Claude Opus 5.6 and Claude Sonnet 5.6. · One poster states the Anthropic l",
+   "secs": 21.0,
+   "story_id": "20261222-0516-anthropic-and-openai-announce-new-models"
+  },
+  {
+   "at": "2026-12-22T05:16:46+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261222-0516-anthropic-and-openai-announce-new-models"
+  },
+  {
+   "at": "2026-12-22T05:17:10+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 1.3,
+   "story_id": "20261222-0516-anthropic-and-openai-announce-new-models"
   }
  ]
 }

@@ -1,0 +1,66 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is Anthropic launching Claude Opus 5.6 and Claude Sonnet 5.6.",
+ "slide_plan_reason": "One poster states the Anthropic launch of two named models.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Anthropic\n发布 Opus 5.6\n和 Sonnet 5.6",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Anthropic Claude app",
+   "bg_query": "Anthropic office San Francisco",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月21日 —— Anthropic 宣布推出两款新 AI model：Claude Opus 5.6 和 Claude Sonnet 5.6。",
+  "Anthropic 称，两款 model 在 coding 和专业工作方面表现更好。Claude Sonnet 5.6 成为 Anthropic 免费用户的新默认 model。",
+  "据 Anthropic 说，Claude Opus 5.6 在 coding、healthcare 和 legal 工作方面表现突出。",
+  "Anthropic 表示，Opus 5.6 和 Sonnet 5.6 都配备更强的 safeguards，但针对先进 AI 研发的保护只适用于 Opus 5.6。",
+  "来源：CNBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Anthropic"
+ ],
+ "facts": [
+  {
+   "claim": "Anthropic introduced Claude Opus 5.6 and Claude Sonnet 5.6, better at coding and professional work",
+   "verbatim": "Anthropic introduced two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6, that are better at coding and professional work.",
+   "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html"
+  },
+  {
+   "claim": "Sonnet 5.6 is the new default model for free users",
+   "verbatim": "Claude Sonnet 5.6 is the new default model for Anthropic's free users",
+   "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html"
+  },
+  {
+   "claim": "Opus 5.6 excels at coding, healthcare and legal work",
+   "verbatim": "excels at coding, healthcare and legal work, Anthropic said",
+   "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html"
+  },
+  {
+   "claim": "Stronger safeguards on both; advanced AI R&D protections only on Opus 5.6",
+   "verbatim": "both Opus 5.6 and Sonnet 5.6 are equipped with stronger safeguards, but the protections against advanced AI research and development apply only to Opus 5.6",
+   "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html"
+  }
+ ]
+}
