@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-21T22:53:11+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50826618533",
+ "generated_myt": "2026-12-21T22:56:11+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50827562659",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-21T22:51:59+08:00",
-   "secs": 61.2,
-   "action": "Picked: OpenAI, Anthropic float selling access to unreleased models in multi-million dollar deals, (2 outlet(s), AI: deal 4/5)",
-   "story_id": "20261221-2250-openai-anthropic-float-selling-access-to"
+   "status": "skipped",
+   "last_myt": "2026-12-21T22:56:11+08:00",
+   "secs": 15.6,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T20:46:27+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - banned phrase: 留言",
-   "secs": 0.0,
-   "story_id": "20261221-2045-openai-shuts-down-ai-model-after-it-crea"
-  },
   {
    "at": "2026-12-21T20:46:50+08:00",
    "agent": "designer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhNvKWLDRfG/",
    "secs": null,
    "story_id": "20261221-2250-openai-anthropic-float-selling-access-to"
+  },
+  {
+   "at": "2026-12-21T22:56:11+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 15.6,
+   "story_id": null
   }
  ]
 }
