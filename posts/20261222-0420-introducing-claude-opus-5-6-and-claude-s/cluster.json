@@ -1,0 +1,33 @@
+{
+ "key": "artifacts-intelligent-interactive-introducing-knowledge",
+ "score": 14.3,
+ "outlets": 1,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.7,
+ "headline": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.",
+ "first_seen": "2026-12-21T19:40:54.365912+00:00",
+ "sources": [
+  {
+   "outlet": "Anthropic",
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21T19:40:54.365912+00:00",
+   "summary": "",
+   "image_url": "",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": true,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 5,
+  "reason": "Anthropic launches new Claude Opus 5.6 and Sonnet 5.6 models just now.",
+  "outlets": 1
+ }
+}

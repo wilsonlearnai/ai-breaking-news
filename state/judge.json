@@ -1,18 +1,4 @@
 {
- "global-month-multi-plunges-stocks": {
-  "breaking": false,
-  "type": "market",
-  "audience_fit": 3,
-  "reason": "Stock and oil price moves amid AI trade jitters; market recap, not concrete event.",
-  "outlets": 1
- },
- "australia-departments-government-relentless-supermarkets": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 4,
-  "reason": "Week of AI-enabled cyber attacks hit Australian supermarkets, banks, government; official blames criminal gangs' AI.",
-  "outlets": 1
- },
  "country-focused-gottheimer-jensen-nvidia": {
   "breaking": false,
   "type": "analysis",
@@ -2098,5 +2084,19 @@
   "audience_fit": 5,
   "reason": "Anthropic launched Claude Opus 5.6 and Sonnet 5.6 with controversial research restrictions.",
   "outlets": 2
+ },
+ "artifacts-intelligent-interactive-introducing-knowledge": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 5,
+  "reason": "Anthropic launches new Claude Opus 5.6 and Sonnet 5.6 models just now.",
+  "outlets": 1
+ },
+ "character-constitution-describes-training-updating": {
+  "breaking": false,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "Claude constitution update is a notable but non-urgent policy document change, not major news.",
+  "outlets": 1
  }
 }
