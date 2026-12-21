@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is Italy's competition authority opening probes into Google and Microsoft.",
+ "slide_plan_reason": "One poster states the regulator's investigation of the two companies.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "意大利监管机构\n调查 Google\n与 Microsoft",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Italy competition authority Rome building",
+   "bg_query": "Xbox Game Pass",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "罗马，12月21日 —— 意大利竞争监管机构周一表示，正在调查 Google 和 Microsoft 对订阅式数字服务作出的单方面更改。",
+  "监管机构称，Google 可能向意大利消费者提供不完整且不够清晰的 AI 服务信息，包括不同订阅计划之间的差异。调查也涉及 Google 引入的新系统，该系统根据处理用户请求所需的计算资源来计算使用限额。",
+  "至于 Microsoft，监管机构正评估其 Xbox Game Pass 订阅计划的单方面更改是否符合消费者保护法规。",
+  "监管机构指，这些更改包括对 Xbox Cloud Gaming 服务设定每小时使用限制，可能大幅限制订阅用户玩在线游戏的能力。",
+  "Google 和 Microsoft 的意大利分公司暂未回应电邮置评请求。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Google"
+ ],
+ "facts": [
+  {
+   "claim": "Italy's competition authority investigating Google and Microsoft over unilateral changes",
+   "verbatim": "Italy's competition authority said on Monday it was investigating Google and Microsoft over unilateral changes to their subscription-based digital services",
+   "url": "https://www.channelnewsasia.com/business/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming-6730406"
+  },
+  {
+   "claim": "Google may be giving incomplete information about AI services",
+   "verbatim": "Google may be giving incomplete and insufficiently clear information to Italian consumers about its artificial intelligence services and the differences between the various subscription plans available.",
+   "url": "https://www.channelnewsasia.com/business/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming-6730406"
+  },
+  {
+   "claim": "Usage limits system based on computing resources",
+   "verbatim": "a new system for calculating usage limits based on the computing resources required to process users' requests",
+   "url": "https://www.channelnewsasia.com/business/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming-6730406"
+  },
+  {
+   "claim": "Microsoft Xbox Game Pass assessed for compliance",
+   "verbatim": "the regulator said it was assessing whether unilateral changes to its Xbox Game Pass subscription plans complied with consumer protection legislation.",
+   "url": "https://www.channelnewsasia.com/business/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming-6730406"
+  },
+  {
+   "claim": "Hourly limits on Xbox Cloud Gaming",
+   "verbatim": "introducing hourly limits on the use of the Xbox Cloud Gaming service, could significantly restrict subscribers' ability to play online games",
+   "url": "https://www.channelnewsasia.com/business/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming-6730406"
+  },
+  {
+   "claim": "Companies did not respond",
+   "verbatim": "Google and Microsoft's Italian units did not immediately respond to emailed requests for comment.",
+   "url": "https://www.channelnewsasia.com/business/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming-6730406"
+  }
+ ]
+}

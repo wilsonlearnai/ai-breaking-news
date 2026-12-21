@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and has no raw English. The photo is the problem: an unrelated 18th-century engraving with its own English caption and a colour-chart strip. It must be replaced before posting.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is an old 18th-century satirical engraving with a caption ('The Putting Phenomenon with his Fiery Tail...') and a colour-chart strip at the top. It has nothing to do with Italy's regulator or Google/Microsoft. The caption text is readable and looks like a scan of a museum item.",
+   "fix": "Replace it with a relevant photo, such as the Italian competition authority (AGCM) building in Rome, or Google/Microsoft offices or logos. Avoid scanned prints and captioned images."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

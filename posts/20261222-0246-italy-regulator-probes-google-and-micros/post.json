@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "22 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "意大利监管机构\n调查 Google\n与 Microsoft",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261222-0246-italy-regulator-probes-google-and-micros/web_9c890918.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Just_arriv%27d_from_Italy_-_The_puffing_phaenomenon_with_his_fiery_tail_turn%27d_bridge_builder%2C_shewing_the_artful_section_of_his_stones._%28BM_1868%2C0808.4128_1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

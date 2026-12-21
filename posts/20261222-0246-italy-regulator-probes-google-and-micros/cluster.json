@@ -1,0 +1,43 @@
+{
+ "key": "gaming-google-microsoft-probes-regulator",
+ "score": 18.6,
+ "outlets": 2,
+ "tech": 6,
+ "my": false,
+ "age_h": 1.4,
+ "headline": "Italy regulator probes Google and Microsoft over AI and Xbox gaming",
+ "first_seen": "2026-12-21T17:23:39+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Italy regulator probes Google and Microsoft over AI and Xbox gaming",
+   "url": "https://www.channelnewsasia.com/business/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming-6730406",
+   "date": "2026-12-21T17:23:39+00:00",
+   "summary": "",
+   "image_url": "",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Italy regulator probes Google and Microsoft over AI and Xbox gaming",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUnlFTlhEeV9kd3V5aWFqT1Nub2lRMEd4Yjh2SzBUTllMazVDM2RZY1UxZ29IYkw2YzNjUUxaS0hoMzRFV1NVVmhmSXJ0dGc1a19feXcwVC1VZFlUZVNHTEZXLTc4LWpPMU9nSS1DWFI4ZEo0bGloSUxQdHRXYlFxa3dRT0J4YkwtaEFYVjJCZV9qM1A2dnhONzVHQWltV0Fucnd1RTJDSQ?oc=5",
+   "date": "2026-12-21T17:47:40+00:00",
+   "summary": "Italy regulator probes Google and Microsoft over AI and Xbox gaming Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 4,
+  "reason": "Italian regulator opens probe into Google and Microsoft over AI and Xbox gaming.",
+  "outlets": 2
+ }
+}

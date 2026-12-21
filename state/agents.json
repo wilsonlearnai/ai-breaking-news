@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-22T02:42:05+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50871743209",
+ "generated_myt": "2026-12-22T02:47:26+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50872671553",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-22T02:41:28+08:00",
-   "secs": 22.7,
-   "action": "Picked: Anthropic revises Claude Constitution to curb AI agent misuse (3 outlet(s), AI: policy 4/5)",
-   "story_id": "20261222-0241-anthropic-revises-claude-constitution-to"
+   "last_myt": "2026-12-22T02:46:27+08:00",
+   "secs": 19.0,
+   "action": "Picked: Italy regulator probes Google and Microsoft over AI and Xbox gaming (2 outlet(s), AI: legal 4/5)",
+   "story_id": "20261222-0246-italy-regulator-probes-google-and-micros"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-22T02:41:46+08:00",
-   "secs": 13.3,
-   "action": "Wrote 1 poster + caption (numbers · The single concrete action is Anthropic's revised Claude Constitution requiring Claude to report una · One standalone fact: ",
-   "story_id": "20261222-0241-anthropic-revises-claude-constitution-to"
+   "last_myt": "2026-12-22T02:47:24+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261222-0246-italy-regulator-probes-google-and-micros"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-22T02:41:46+08:00",
+   "last_myt": "2026-12-22T02:46:50+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261222-0241-anthropic-revises-claude-constitution-to"
+   "story_id": "20261222-0246-italy-regulator-probes-google-and-micros"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-22T02:42:01+08:00",
-   "secs": 1.8,
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261222-0241-anthropic-revises-claude-constitution-to"
+   "last_myt": "2026-12-22T02:47:26+08:00",
+   "secs": 1.2,
+   "action": "no real photo found for the poster",
+   "story_id": "20261222-0246-italy-regulator-probes-google-and-micros"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-22T02:06:55+08:00",
-   "secs": 4.1,
-   "action": "Fixed after 1 rewrite (1 small notes)",
-   "story_id": "20261222-0156-openai-to-offer-select-customers-access"
+   "status": "error",
+   "last_myt": "2026-12-22T02:47:26+08:00",
+   "secs": 0.1,
+   "action": "Review failed: no slides to review",
+   "story_id": "20261222-0246-italy-regulator-probes-google-and-micros"
   },
   "publisher": {
    "status": "held",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T22:46:51+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is OpenAI launching the Voyager program with limited access to GPT-Ada. · One poster states OpenA",
-   "secs": 14.1,
-   "story_id": "20261221-2246-introducing-openai-voyager"
-  },
-  {
-   "at": "2026-12-21T22:46:52+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261221-2246-introducing-openai-voyager"
-  },
-  {
-   "at": "2026-12-21T22:47:05+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 2.1,
-   "story_id": "20261221-2246-introducing-openai-voyager"
-  },
-  {
-   "at": "2026-12-21T22:47:10+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261221-2246-introducing-openai-voyager"
-  },
-  {
-   "at": "2026-12-21T22:51:59+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: OpenAI, Anthropic float selling access to unreleased models in multi-million dollar deals, (2 outlet(s), AI: deal 4/5)",
-   "secs": 61.2,
-   "story_id": "20261221-2250-openai-anthropic-float-selling-access-to"
-  },
-  {
-   "at": "2026-12-21T22:52:17+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single fact is that OpenAI and Anthropic floated selling access to unreleased models in multi-mi · One standalone fact: ",
-   "secs": 13.4,
-   "story_id": "20261221-2250-openai-anthropic-float-selling-access-to"
-  },
-  {
-   "at": "2026-12-21T22:52:17+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261221-2250-openai-anthropic-float-selling-access-to"
-  },
-  {
-   "at": "2026-12-21T22:52:33+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 6.5,
-   "story_id": "20261221-2250-openai-anthropic-float-selling-access-to"
-  },
   {
    "at": "2026-12-21T22:52:39+08:00",
    "agent": "reviewer",
@@ -525,6 +461,70 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261222-0241-anthropic-revises-claude-constitution-to"
+  },
+  {
+   "at": "2026-12-22T02:46:27+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Italy regulator probes Google and Microsoft over AI and Xbox gaming (2 outlet(s), AI: legal 4/5)",
+   "secs": 19.0,
+   "story_id": "20261222-0246-italy-regulator-probes-google-and-micros"
+  },
+  {
+   "at": "2026-12-22T02:46:50+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Italy's competition authority opening probes into Google and Microsoft · One poster states the",
+   "secs": 17.7,
+   "story_id": "20261222-0246-italy-regulator-probes-google-and-micros"
+  },
+  {
+   "at": "2026-12-22T02:46:50+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261222-0246-italy-regulator-probes-google-and-micros"
+  },
+  {
+   "at": "2026-12-22T02:47:10+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 5.7,
+   "story_id": "20261222-0246-italy-regulator-probes-google-and-micros"
+  },
+  {
+   "at": "2026-12-22T02:47:16+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The picture is an old 18th-century satirical engraving with a caption ('The Putting Phenomenon with h",
+   "secs": 5.8,
+   "story_id": "20261222-0246-italy-regulator-probes-google-and-micros"
+  },
+  {
+   "at": "2026-12-22T02:47:24+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261222-0246-italy-regulator-probes-google-and-micros"
+  },
+  {
+   "at": "2026-12-22T02:47:26+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 1.2,
+   "story_id": "20261222-0246-italy-regulator-probes-google-and-micros"
+  },
+  {
+   "at": "2026-12-22T02:47:26+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.1,
+   "story_id": "20261222-0246-italy-regulator-probes-google-and-micros"
   }
  ]
 }
