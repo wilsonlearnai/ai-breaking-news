@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-21T09:02:10+08:00",
+ "generated_myt": "2026-12-21T09:02:15+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50704556005",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261221-0840-openai-halts-experimental-ai-after-agent"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-21T08:42:02+08:00",
+   "status": "held",
+   "last_myt": "2026-12-21T09:02:15+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhMNwSQlpf-/",
-   "story_id": "20261221-0840-openai-halts-experimental-ai-after-agent"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261221-0901-openai-halts-ai-experiment-after-agents"
   }
  },
  "history": [
-  {
-   "at": "2026-12-20T17:41:16+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 13.9,
-   "story_id": null
-  },
   {
    "at": "2026-12-20T18:21:12+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 1.0,
+   "story_id": "20261221-0901-openai-halts-ai-experiment-after-agents"
+  },
+  {
+   "at": "2026-12-21T09:02:15+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261221-0901-openai-halts-ai-experiment-after-agents"
   }
  ]
