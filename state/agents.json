@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-22T04:27:08+08:00",
+ "generated_myt": "2026-12-22T04:27:29+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50891291621",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261222-0425-nvidia-ceo-jensen-huang-vows-to-work-tir"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-22T04:22:05+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-22T04:27:29+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261222-0420-introducing-claude-opus-5-6-and-claude-s"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhOVawNDFqd/",
+   "story_id": "20261222-0425-nvidia-ceo-jensen-huang-vows-to-work-tir"
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T00:31:55+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261222-0031-amazon-strikes-ai-shopping-deal-with-ins"
-  },
   {
    "at": "2026-12-22T00:32:07+08:00",
    "agent": "designer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 3.8,
+   "story_id": "20261222-0425-nvidia-ceo-jensen-huang-vows-to-work-tir"
+  },
+  {
+   "at": "2026-12-22T04:27:29+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhOVawNDFqd/",
+   "secs": null,
    "story_id": "20261222-0425-nvidia-ceo-jensen-huang-vows-to-work-tir"
   }
  ]
