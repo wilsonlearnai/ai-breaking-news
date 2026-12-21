@@ -1090,5 +1090,12 @@
   "status": "held",
   "headline": "Spain's traffic authority says services hit by cyberattack",
   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+ },
+ {
+  "id": "20261222-0156-openai-to-offer-select-customers-access",
+  "at": "2026-12-22T01:56+08:00",
+  "status": "ready",
+  "headline": "OpenAI to Offer Select Customers Access to Powerful Unreleased AI Models",
+  "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: \"We're intentionally starting with a small number o\" (translate it into Chinese))"
  }
 ]

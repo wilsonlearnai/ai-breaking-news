@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The poster is clean. The headline is fully readable, there are no blank areas, and no raw English. The building photo is a plausible place image for OpenAI HQ. The only problem is a minor weak hook: the headline has no striking fact.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "Headline only says OpenAI opens GPT-Ada to a few companies. There is no striking fact, such as what GPT-Ada does or how many companies get access, so it is a weak stop-scroll hook.",
+   "fix": "Add a concrete striking detail to the headline, e.g. what GPT-Ada can do or how many companies get access."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

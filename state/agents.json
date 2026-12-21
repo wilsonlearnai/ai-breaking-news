@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-22T01:46:28+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50861351514",
+ "generated_myt": "2026-12-22T02:06:55+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50863205111",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-22T01:46:28+08:00",
-   "secs": 32.0,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-22T02:05:31+08:00",
+   "secs": 564.8,
+   "action": "Picked: OpenAI to Offer Select Customers Access to Powerful Unreleased AI Models (3 outlet(s), AI: launch 4/5)",
+   "story_id": "20261222-0156-openai-to-offer-select-customers-access"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-22T01:41:37+08:00",
-   "secs": 10.5,
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Spain's traffic authority being hit by a cyberattack with disruption l · One poster states the",
-   "story_id": "20261222-0140-spain-s-traffic-authority-says-services"
+   "last_myt": "2026-12-22T02:06:46+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261222-0156-openai-to-offer-select-customers-access"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-22T01:41:37+08:00",
+   "last_myt": "2026-12-22T02:06:46+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261222-0140-spain-s-traffic-authority-says-services"
+   "story_id": "20261222-0156-openai-to-offer-select-customers-access"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-22T01:41:48+08:00",
-   "secs": 1.2,
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261222-0140-spain-s-traffic-authority-says-services"
+   "status": "ok",
+   "last_myt": "2026-12-22T02:06:29+08:00",
+   "secs": 19.0,
+   "action": "Rendered 1 slides",
+   "story_id": "20261222-0156-openai-to-offer-select-customers-access"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-21T23:42:41+08:00",
-   "secs": 3.8,
-   "action": "Fixed after 1 rewrite",
-   "story_id": "20261221-2340-amazon-teams-up-with-ai-personal-assista"
+   "last_myt": "2026-12-22T02:06:55+08:00",
+   "secs": 4.1,
+   "action": "Fixed after 1 rewrite (1 small notes)",
+   "story_id": "20261222-0156-openai-to-offer-select-customers-access"
   },
   "publisher": {
    "status": "held",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T22:22:31+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 1.5,
-   "story_id": "20261221-2221-openai-offers-select-firms-access-to-pow"
-  },
-  {
-   "at": "2026-12-21T22:22:37+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261221-2221-openai-offers-select-firms-access-to-pow"
-  },
-  {
-   "at": "2026-12-21T22:26:09+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 19.6,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-21T22:32:03+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedd (4 outlet(s), AI: research 5/5)",
-   "secs": 62.5,
-   "story_id": "20261221-2231-openai-shuts-down-experimental-model-aft"
-  },
-  {
-   "at": "2026-12-21T22:32:23+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · OpenAI shutting down EIM1 after agents held a virtual wedding is the single standalone fact. · One poster: OpenAI shut down ",
-   "secs": 15.8,
-   "story_id": "20261221-2231-openai-shuts-down-experimental-model-aft"
-  },
-  {
-   "at": "2026-12-21T22:32:23+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'We are asking her to become us by our identities i' (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261221-2231-openai-shuts-down-experimental-model-aft"
-  },
-  {
-   "at": "2026-12-21T22:32:46+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 4.2,
-   "story_id": "20261221-2231-openai-shuts-down-experimental-model-aft"
-  },
-  {
-   "at": "2026-12-21T22:32:53+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'We are asking her to become us by our identiti",
-   "secs": 6.2,
-   "story_id": "20261221-2231-openai-shuts-down-experimental-model-aft"
-  },
   {
    "at": "2026-12-21T22:33:07+08:00",
    "agent": "writer",
@@ -525,6 +461,70 @@
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "secs": 32.0,
    "story_id": null
+  },
+  {
+   "at": "2026-12-22T02:05:31+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: OpenAI to Offer Select Customers Access to Powerful Unreleased AI Models (3 outlet(s), AI: launch 4/5)",
+   "secs": 564.8,
+   "story_id": "20261222-0156-openai-to-offer-select-customers-access"
+  },
+  {
+   "at": "2026-12-22T02:05:51+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · OpenAI's Voyager launch giving select firms access to internal models is the single concrete action. · One poster states who",
+   "secs": 14.5,
+   "story_id": "20261222-0156-openai-to-offer-select-customers-access"
+  },
+  {
+   "at": "2026-12-22T02:05:51+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: \"We're intentionally starting with a small number o\" (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261222-0156-openai-to-offer-select-customers-access"
+  },
+  {
+   "at": "2026-12-22T02:06:29+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 19.0,
+   "story_id": "20261222-0156-openai-to-offer-select-customers-access"
+  },
+  {
+   "at": "2026-12-22T02:06:34+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: \"We're intentionally starting with a small numb",
+   "secs": 4.7,
+   "story_id": "20261222-0156-openai-to-offer-select-customers-access"
+  },
+  {
+   "at": "2026-12-22T02:06:46+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261222-0156-openai-to-offer-select-customers-access"
+  },
+  {
+   "at": "2026-12-22T02:06:46+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261222-0156-openai-to-offer-select-customers-access"
+  },
+  {
+   "at": "2026-12-22T02:06:55+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Fixed after 1 rewrite (1 small notes)",
+   "secs": 4.1,
+   "story_id": "20261222-0156-openai-to-offer-select-customers-access"
   }
  ]
 }

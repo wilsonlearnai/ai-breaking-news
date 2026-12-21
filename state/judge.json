@@ -1,11 +1,4 @@
 {
- "approval-blacklisted-centres-msfusion-operate": {
-  "breaking": true,
-  "type": "policy",
-  "audience_fit": 5,
-  "reason": "Malaysian minister says US-blacklisted MSFusion lacks approval for data centres; multiple outlets, 4.7 hours old.",
-  "outlets": 5
- },
  "before-bestow-income-inequality-never": {
   "breaking": false,
   "type": "analysis",
@@ -2098,5 +2091,12 @@
   "audience_fit": 3,
   "reason": "New cyberattack disrupting Spain's traffic authority services, reported 1.5 hours ago by Reuters.",
   "outlets": 2
+ },
+ "access-customers-models-powerful-unreleased": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "OpenAI launches Voyager program giving select customers early access to unreleased GPT-Ada model.",
+  "outlets": 3
  }
 }
