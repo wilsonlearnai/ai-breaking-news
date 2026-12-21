@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-21T09:46+08:00",
+ "generated_myt": "2026-12-21T09:51+08:00",
  "top": [
   {
    "key": "chip-controls-export-passes-senate",
@@ -16,18 +16,18 @@
    "outlets": 4
   },
   {
-   "key": "inflation-nvidia-remain-rise-shares",
-   "headline": "Shares rise in Asia, inflation and Nvidia remain a risk",
-   "score": 18.1,
-   "bar": 12,
-   "outlets": 2
-  },
-  {
    "key": "cyberattack-disrupts-libyan-state-websites",
    "headline": "Cyberattack disrupts Libyan state websites",
    "score": 18,
    "bar": 12,
    "outlets": 3
+  },
+  {
+   "key": "inflation-nvidia-remain-risk-shares",
+   "headline": "Shares rise in Asia, inflation and Nvidia remain a risk",
+   "score": 18.0,
+   "bar": 12,
+   "outlets": 2
   },
   {
    "key": "access-cyber-defenders-microsoft-nadella",
