@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-21T14:10:43+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50740737160",
+ "generated_myt": "2026-12-21T14:31:22+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50743465936",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-21T14:10:43+08:00",
-   "secs": 14.2,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-21T14:31:22+08:00",
+   "secs": 21.3,
+   "action": "31/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T02:44:06+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 121.8,
-   "story_id": "20261221-0240-anthropic-to-block-claude-from-being-use"
-  },
   {
    "at": "2026-12-21T02:44:10+08:00",
    "agent": "publisher",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "secs": 14.2,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-21T14:31:22+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "31/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "secs": 21.3,
    "story_id": null
   }
  ]
