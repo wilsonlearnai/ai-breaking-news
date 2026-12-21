@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-21T14:46:54+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50745481406",
+ "generated_myt": "2026-12-21T14:51:11+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50746161460",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-21T14:46:13+08:00",
-   "secs": 21.3,
-   "action": "Picked: OpenAI Pauses Experimental AI Model (2 outlet(s), AI: security 5/5)",
-   "story_id": "20261221-1445-openai-pauses-experimental-ai-model"
+   "last_myt": "2026-12-21T14:51:11+08:00",
+   "secs": 18.9,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T06:16:57+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · no story above the bar",
-   "secs": 14.2,
-   "story_id": null
-  },
   {
    "at": "2026-12-21T06:26:21+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261221-1445-openai-pauses-experimental-ai-model"
+  },
+  {
+   "at": "2026-12-21T14:51:11+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "secs": 18.9,
+   "story_id": null
   }
  ]
 }

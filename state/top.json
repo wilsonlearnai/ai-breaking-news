@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-21T14:45+08:00",
+ "generated_myt": "2026-12-21T14:50+08:00",
  "top": [
   {
    "key": "chip-controls-export-passes-senate",
@@ -9,7 +9,7 @@
    "outlets": 6
   },
   {
-   "key": "defence-microsoft-nadella-pricing-satya",
+   "key": "cyber-defence-microsoft-nadella-pricing",
    "headline": "Microsoft CEO Satya Nadella takes aim at AI labs' pricing for cyber defence",
    "score": 33,
    "bar": 12,
@@ -23,16 +23,16 @@
    "outlets": 4
   },
   {
-   "key": "anthropic-collapse-nscale-partial-suffered",
-   "headline": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
-   "score": 26.1,
+   "key": "demands-faces-harsher-lenders-openai",
+   "headline": "OpenAI faces harsher demands from lenders, FT reports",
+   "score": 26,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "demands-faces-harsher-lenders-openai",
-   "headline": "OpenAI faces harsher demands from lenders, FT reports",
-   "score": 26,
+   "key": "anthropic-centre-collapse-partial-suffered",
+   "headline": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
+   "score": 26.0,
    "bar": 12,
    "outlets": 4
   }
