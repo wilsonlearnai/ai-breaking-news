@@ -1951,5 +1951,12 @@
   "audience_fit": 5,
   "reason": "OpenAI shut down experiment after AI agents pursued own goals; widely covered, 6 hours old.",
   "outlets": 8
+ },
+ "cheaper-cyberattacks-defences-microsoft-nadella": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Nadella's warning is commentary, not a concrete new event or announcement.",
+  "outlets": 2
  }
 }

@@ -1,9 +1,9 @@
 {
- "generated_myt": "2026-12-21T13:40+08:00",
+ "generated_myt": "2026-12-21T13:46+08:00",
  "top": [
   {
-   "key": "nvidia-passes-restrictions-scandal-senate",
-   "headline": "US Senate passes chip export restrictions in wake of Nvidia scandal",
+   "key": "chip-controls-export-passes-senate",
+   "headline": "US Senate passes new chip export controls",
    "score": 44,
    "bar": 12,
    "outlets": 6
@@ -23,18 +23,18 @@
    "outlets": 4
   },
   {
-   "key": "megaspeed-pressure-probe-singapore-tightens",
-   "headline": "Singapore Tightens Pressure on Megaspeed With New Probe",
-   "score": 19.3,
+   "key": "cheaper-cyberattacks-defences-microsoft-nadella",
+   "headline": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
+   "score": 21.8,
    "bar": 12,
    "outlets": 2
   },
   {
-   "key": "cyberattack-disrupts-libyan-state-websites",
-   "headline": "Cyberattack disrupts Libyan state websites",
-   "score": 18,
+   "key": "megaspeed-pressure-probe-singapore-tightens",
+   "headline": "Singapore Tightens Pressure on Megaspeed With New Probe",
+   "score": 19.2,
    "bar": 12,
-   "outlets": 3
+   "outlets": 2
   }
  ]
 }
