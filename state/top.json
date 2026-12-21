@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-21T18:01+08:00",
+ "generated_myt": "2026-12-21T18:05+08:00",
  "top": [
   {
-   "key": "concerns-control-nvidia-passes-senate",
+   "key": "concerns-control-export-nvidia-passes",
    "headline": "US Senate passes export-control bill amid Nvidia concerns",
    "score": 48,
    "bar": 12,
@@ -16,6 +16,13 @@
    "outlets": 6
   },
   {
+   "key": "megaspeed-pressure-probe-singapore-tightens",
+   "headline": "Singapore Tightens Pressure on Megaspeed With New Probe",
+   "score": 27,
+   "bar": 12,
+   "outlets": 3
+  },
+  {
    "key": "demands-faces-harsher-lenders-openai",
    "headline": "OpenAI faces harsher demands from lenders, FT reports",
    "score": 26,
@@ -26,13 +33,6 @@
    "key": "experimental-model-openai-pauses",
    "headline": "OpenAI Pauses Experimental AI Model",
    "score": 24,
-   "bar": 12,
-   "outlets": 3
-  },
-  {
-   "key": "defence-microsoft-nadella-pricing-satya",
-   "headline": "Microsoft CEO Satya Nadella takes aim at AI labs' pricing for cyber defence",
-   "score": 21,
    "bar": 12,
    "outlets": 3
   }
