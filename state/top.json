@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-21T21:01+08:00",
+ "generated_myt": "2026-12-21T21:05+08:00",
  "top": [
   {
    "key": "chip-controls-export-passes-senate",
@@ -16,11 +16,18 @@
    "outlets": 5
   },
   {
-   "key": "appointed-inspector-megaspeed-probe-singapore",
+   "key": "appointed-inspector-known-megaspeed-singapore",
    "headline": "What is known about Megaspeed, three other Singapore-based tech firms under probe by Govt-appointed inspector",
    "score": 39,
    "bar": 12,
    "outlets": 5
+  },
+  {
+   "key": "cheaper-cyberattacks-defences-microsoft-nadella",
+   "headline": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
+   "score": 36,
+   "bar": 12,
+   "outlets": 6
   },
   {
    "key": "harder-insurers-poses-predict-risks",
@@ -28,13 +35,6 @@
    "score": 34.1,
    "bar": 12,
    "outlets": 6
-  },
-  {
-   "key": "cheaper-cyberattacks-defences-microsoft-nadella",
-   "headline": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
-   "score": 32,
-   "bar": 12,
-   "outlets": 5
   }
  ]
 }
