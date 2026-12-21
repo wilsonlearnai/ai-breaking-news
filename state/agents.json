@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-22T07:21:20+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50923924709",
+ "generated_myt": "2026-12-22T07:56:50+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50929868787",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-22T07:21:20+08:00",
-   "secs": 27.5,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-22T07:56:18+08:00",
+   "secs": 27.9,
+   "action": "Picked: Anthropic debuts new models with controversial restrictions on AI research (5 outlet(s), AI: launch 5/5)",
+   "story_id": "20261222-0755-anthropic-debuts-new-models-with-controv"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-22T06:46:31+08:00",
-   "secs": 10.9,
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Anthropic launching Claude Opus 5.6 and Sonnet 5.6 at unchanged prices · One poster states the",
-   "story_id": "20261222-0645-anthropic-launches-claude-5-6-models-wit"
+   "last_myt": "2026-12-22T07:56:39+08:00",
+   "secs": 16.2,
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Anthropic blocking Claude from helping with AI pretraining research. · One poster states Anthr",
+   "story_id": "20261222-0755-anthropic-debuts-new-models-with-controv"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-22T06:46:31+08:00",
+   "last_myt": "2026-12-22T07:56:39+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261222-0645-anthropic-launches-claude-5-6-models-wit"
+   "story_id": "20261222-0755-anthropic-debuts-new-models-with-controv"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-22T06:46:43+08:00",
-   "secs": 1.4,
+   "last_myt": "2026-12-22T07:56:50+08:00",
+   "secs": 1.0,
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261222-0645-anthropic-launches-claude-5-6-models-wit"
+   "story_id": "20261222-0755-anthropic-debuts-new-models-with-controv"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T02:47:24+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261222-0246-italy-regulator-probes-google-and-micros"
-  },
-  {
-   "at": "2026-12-22T02:47:26+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 1.2,
-   "story_id": "20261222-0246-italy-regulator-probes-google-and-micros"
-  },
-  {
-   "at": "2026-12-22T02:47:26+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.1,
-   "story_id": "20261222-0246-italy-regulator-probes-google-and-micros"
-  },
-  {
-   "at": "2026-12-22T02:47:31+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261222-0246-italy-regulator-probes-google-and-micros"
-  },
   {
    "at": "2026-12-22T02:51:19+08:00",
    "agent": "scout",
@@ -525,6 +493,38 @@
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "secs": 27.5,
    "story_id": null
+  },
+  {
+   "at": "2026-12-22T07:56:18+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Anthropic debuts new models with controversial restrictions on AI research (5 outlet(s), AI: launch 5/5)",
+   "secs": 27.9,
+   "story_id": "20261222-0755-anthropic-debuts-new-models-with-controv"
+  },
+  {
+   "at": "2026-12-22T07:56:39+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Anthropic blocking Claude from helping with AI pretraining research. · One poster states Anthr",
+   "secs": 16.2,
+   "story_id": "20261222-0755-anthropic-debuts-new-models-with-controv"
+  },
+  {
+   "at": "2026-12-22T07:56:39+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261222-0755-anthropic-debuts-new-models-with-controv"
+  },
+  {
+   "at": "2026-12-22T07:56:50+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 1.0,
+   "story_id": "20261222-0755-anthropic-debuts-new-models-with-controv"
   }
  ]
 }

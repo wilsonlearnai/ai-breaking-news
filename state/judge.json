@@ -2029,13 +2029,6 @@
   "reason": "US House votes on sweeping AI chip export controls targeting China access.",
   "outlets": 2
  },
- "anthropic-controversial-models-research-restrictions": {
-  "breaking": true,
-  "type": "launch",
-  "audience_fit": 5,
-  "reason": "Anthropic launched Claude Opus 5.6 and Sonnet 5.6 with controversial research restrictions.",
-  "outlets": 2
- },
  "artifacts-intelligent-interactive-introducing-knowledge": {
   "breaking": true,
   "type": "launch",
@@ -2098,5 +2091,12 @@
   "audience_fit": 5,
   "reason": "Anthropic launched new Claude 5.6 models, covered by many major outlets within hours.",
   "outlets": 6
+ },
+ "anthropic-controversial-debuts-research-restrictions": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 5,
+  "reason": "Anthropic launched Claude Opus 5.6 and Sonnet 5.6 today, with controversial AI research restrictions.",
+  "outlets": 5
  }
 }

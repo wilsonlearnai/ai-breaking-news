@@ -1,0 +1,86 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is Anthropic blocking Claude from helping with AI pretraining research.",
+ "slide_plan_reason": "One poster states Anthropic's new restriction on AI research alongside the Claude 5.6 launch.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Anthropic 限制\nClaude 协助\nAI 预训练研究",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Verge",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Claude Opus 5.6 Anthropic",
+   "bg_query": "Anthropic office San Francisco",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月22日 —— Anthropic 推出 Claude Opus 5.6 和 Claude Sonnet 5.6 两款新模型，并限制其模型协助更多形式的 AI 研究。",
+  "据 The Verge，Anthropic 从下一个模型发布开始，禁止模型协助 pretraining 研究。Anthropic 表示，Opus 5.6 附带针对先进 AI R&D 的保护措施。",
+  "「我们预计这个做法不会受欢迎，我们也知道它已经让部分客户感到不满。」Anthropic 联合创办人 Sam McCandlish 在博客文章中写道。",
+  "此前，外界批评这些限制等于刻意削弱竞争对手，而 Anthropic 的官方博客文章说明，这些外部限制不适用于公司自己的内部模型。",
+  "来源：The Verge"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Anthropic"
+ ],
+ "facts": [
+  {
+   "claim": "Anthropic introduced Claude Opus 5.6 and Claude Sonnet 5.6",
+   "verbatim": "On Monday, Anthropic introduced two new models — Claude Opus 5.6 and Claude Sonnet 5.6",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+  },
+  {
+   "claim": "Anthropic blocking models from more forms of AI research, starting with next model release",
+   "verbatim": "Anthropic is blocking its models from helping with more forms of AI research than ever before, beginning with its next model release.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+  },
+  {
+   "claim": "McCandlish: starting with blocking pretraining research",
+   "verbatim": "starting with blocking research on pretraining (which is the earliest stage of developing large language models)",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+  },
+  {
+   "claim": "Sam McCandlish is Anthropic cofounder",
+   "verbatim": "Anthropic cofounder Sam McCandlish framed the decision in Friday’s blog post",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+  },
+  {
+   "claim": "Opus 5.6 only advanced AI R&D protections",
+   "verbatim": "protections against advanced AI R&D (Opus 5.6 only)",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+  },
+  {
+   "claim": "McCandlish quote",
+   "verbatim": "We expect this approach to be unpopular, and we know it’s already frustrated some of our customers.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+  },
+  {
+   "claim": "Criticism and internal models exempt",
+   "verbatim": "the external limits do not apply to the company’s own internal models",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+  },
+  {
+   "claim": "Criticism that limits kneecap competitors",
+   "verbatim": "there’s been widespread criticism that Anthropic’s limits boil down to intentionally kneecapping competitors",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+  }
+ ]
+}

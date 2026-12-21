@@ -1,0 +1,73 @@
+{
+ "key": "anthropic-controversial-debuts-research-restrictions",
+ "score": 32,
+ "outlets": 5,
+ "tech": 7,
+ "my": false,
+ "age_h": 4.9,
+ "headline": "Anthropic debuts new models with controversial restrictions on AI research",
+ "first_seen": "2026-12-21T19:00:00+00:00",
+ "sources": [
+  {
+   "outlet": "The Verge",
+   "title": "Anthropic debuts new models with controversial restrictions on AI research",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "date": "2026-12-21T19:00:00+00:00",
+   "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.67
+  },
+  {
+   "outlet": "VentureBeat",
+   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
+   "url": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution",
+   "date": "2026-12-21T19:55:50+00:00",
+   "summary": "Anthropic just launched updated versions of its flagship AI language model and mid-tier counterpart: Claude Opus 5.6 and Claude Sonnet 5.6. Read more",
+   "image_url": "https://images.ctfassets.net/jdtwqhzvc2n1/1x566OW6sgtcg4LtwqOSNG/1a1bb0853345dd25b604329d48371da8/Conductor_and_robot_bassist__rising_toward_5.6.png?w=1200&q=80",
+   "readable": true,
+   "rel": 0.61
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Anthropic launches Claude 5.6 models with tighter safeguards",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa1JwZjcybVR4enMxUXpNS0xrbExRbTdkUmpfOUotVWc2aXVFUFQ1U1RYUTMyREVBOTZORTFZSUZjbFRxOEVaYjM5aEwyZTF1NENQdHZ6MEo5LVhfYWw4TERId2dZc2JFM1VobGVHc0R3SVRpY05UdEhMeWRWYm5XYmF4ZDFyR3NoMzhfR3J5RUsyRS16QnBoOUF0bF9RTEFkd29LUWhYZmhWZw?oc=5",
+   "date": "2026-12-21T19:39:43+00:00",
+   "summary": "Anthropic launches Claude 5.6 models with tighter safeguards Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.57
+  },
+  {
+   "outlet": "Straits Times Tech",
+   "title": "Anthropic launches Claude 5.6 models with tighter safeguards",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3FQZmV1cFJBc0pmVjF6dFVxRm11TUlUaVV6WVdlV0xEYkdoajdCY19IaTFWb01hQV9jSGdua0tEWkV2anBBVFlBZGtTQ0YyTmZvTGlsQnVQMW1sZVp4X01RWF8xdzFodU03Q2dKSEFBT2hsM3RFNE1CS1oya1NjRFdsQ1pneEhhVThzWEpfUTVkM2Q2aUx5SnpUS2x1LUJmUXFkN1hpZVFBeENfOFE?oc=5",
+   "date": "2026-12-21T22:25:00+00:00",
+   "summary": "Anthropic launches Claude 5.6 models with tighter safeguards The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.57
+  },
+  {
+   "outlet": "TechCrunch",
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "date": "2026-12-21T19:30:00+00:00",
+   "summary": "Pricing will remain the same for both models.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.35
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 5,
+  "reason": "Anthropic launched Claude Opus 5.6 and Sonnet 5.6 today, with controversial AI research restrictions.",
+  "outlets": 5
+ }
+}
