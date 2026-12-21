@@ -1055,5 +1055,12 @@
   "status": "ready",
   "headline": "OpenAI, Anthropic float selling access to unreleased models in multi-million dollar deals, Axios reports",
   "why": ""
+ },
+ {
+  "id": "20261221-2335-amazon-partners-with-ai-assistant-instin",
+  "at": "2026-12-21T23:35+08:00",
+  "status": "held",
+  "headline": "Amazon partners with AI assistant Instinct in rare opening to outside agents",
+  "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
  }
 ]

@@ -1,0 +1,55 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Amazon opens Alexa for Shopping to a third-party AI agent, Instinct, in one concrete action.",
+ "slide_plan_reason": "The single standalone fact is the Amazon and Instinct partnership.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Amazon 联手\nInstinct\n开放购物推荐",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Amazon Alexa Shopping",
+   "bg_query": "Amazon headquarters Seattle",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月21日 —— Amazon 宣布与个人 AI assistant Instinct 合作，在美国的 Alexa for Shopping 提供产品推荐。",
+  "据报道，此举是 Amazon 对第三方 AI agent 的一次罕见开放。",
+  "早前，Amazon 在 9月禁止了 Meta 的 Muse，并已起诉 Perplexity，要求阻止其 Comet AI agent 代用户在 Amazon 购物。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Amazon"
+ ],
+ "facts": [
+  {
+   "claim": "Amazon partnered with Instinct for product recommendations from Alexa for Shopping in the US, a rare opening to a third-party AI agent",
+   "verbatim": "Amazon said on Monday it has partnered with personal AI assistant Instinct to offer product recommendations from Alexa for Shopping in the US, marking a rare opening to a third-party AI agent.",
+   "url": "https://www.channelnewsasia.com/business/amazon-partners-ai-assistant-instinct-in-rare-opening-outside-agents-6730161"
+  },
+  {
+   "claim": "Amazon banned Meta's Muse in September and sued Perplexity over Comet",
+   "verbatim": "The e-commerce company had banned Meta's Muse in September and has sued Perplexity to stop its Comet AI agent from shopping on Amazon on a user's behalf.",
+   "url": "https://www.channelnewsasia.com/business/amazon-partners-ai-assistant-instinct-in-rare-opening-outside-agents-6730161"
+  }
+ ]
+}

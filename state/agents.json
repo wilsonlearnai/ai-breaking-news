@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-21T22:56:11+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50827562659",
+ "generated_myt": "2026-12-21T23:36:36+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50835602173",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-21T22:56:11+08:00",
-   "secs": 15.6,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-21T23:36:08+08:00",
+   "secs": 21.2,
+   "action": "Picked: Amazon partners with AI assistant Instinct in rare opening to outside agents (4 outlet(s), AI: deal 3/5)",
+   "story_id": "20261221-2335-amazon-partners-with-ai-assistant-instin"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-21T22:52:44+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261221-2250-openai-anthropic-float-selling-access-to"
+   "last_myt": "2026-12-21T23:36:23+08:00",
+   "secs": 10.3,
+   "action": "Wrote 1 poster + caption (numbers · Amazon opens Alexa for Shopping to a third-party AI agent, Instinct, in one concrete action. · The single standalone fact is",
+   "story_id": "20261221-2335-amazon-partners-with-ai-assistant-instin"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-21T22:52:17+08:00",
+   "last_myt": "2026-12-21T23:36:23+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261221-2250-openai-anthropic-float-selling-access-to"
+   "story_id": "20261221-2335-amazon-partners-with-ai-assistant-instin"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-21T22:52:33+08:00",
-   "secs": 6.5,
-   "action": "Rendered 1 slides",
-   "story_id": "20261221-2250-openai-anthropic-float-selling-access-to"
+   "status": "held",
+   "last_myt": "2026-12-21T23:36:36+08:00",
+   "secs": 2.0,
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "story_id": "20261221-2335-amazon-partners-with-ai-assistant-instin"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T20:46:50+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 12.7,
-   "story_id": "20261221-2045-openai-shuts-down-ai-model-after-it-crea"
-  },
-  {
-   "at": "2026-12-21T20:46:54+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: banned phrase: 留言",
-   "secs": 4.3,
-   "story_id": "20261221-2045-openai-shuts-down-ai-model-after-it-crea"
-  },
-  {
-   "at": "2026-12-21T20:47:05+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261221-2045-openai-shuts-down-ai-model-after-it-crea"
-  },
-  {
-   "at": "2026-12-21T20:47:05+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261221-2045-openai-shuts-down-ai-model-after-it-crea"
-  },
   {
    "at": "2026-12-21T20:47:14+08:00",
    "agent": "reviewer",
@@ -525,6 +493,38 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 15.6,
    "story_id": null
+  },
+  {
+   "at": "2026-12-21T23:36:08+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Amazon partners with AI assistant Instinct in rare opening to outside agents (4 outlet(s), AI: deal 3/5)",
+   "secs": 21.2,
+   "story_id": "20261221-2335-amazon-partners-with-ai-assistant-instin"
+  },
+  {
+   "at": "2026-12-21T23:36:23+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · Amazon opens Alexa for Shopping to a third-party AI agent, Instinct, in one concrete action. · The single standalone fact is",
+   "secs": 10.3,
+   "story_id": "20261221-2335-amazon-partners-with-ai-assistant-instin"
+  },
+  {
+   "at": "2026-12-21T23:36:23+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261221-2335-amazon-partners-with-ai-assistant-instin"
+  },
+  {
+   "at": "2026-12-21T23:36:36+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 2.0,
+   "story_id": "20261221-2335-amazon-partners-with-ai-assistant-instin"
   }
  ]
 }

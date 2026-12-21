@@ -2091,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "Amazon reverses ban on external AI agents via new shopping deal with Instinct.",
   "outlets": 1
+ },
+ "assistant-instinct-opening-outside-partners": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 3,
+  "reason": "Amazon opens platform to outside AI agent Instinct, a rare partnership, reported by Reuters.",
+  "outlets": 4
  }
 }

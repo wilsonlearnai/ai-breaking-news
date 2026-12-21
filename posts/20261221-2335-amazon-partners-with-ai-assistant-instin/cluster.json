@@ -1,0 +1,63 @@
+{
+ "key": "assistant-instinct-opening-outside-partners",
+ "score": 25.2,
+ "outlets": 4,
+ "tech": 5,
+ "my": false,
+ "age_h": 0.8,
+ "headline": "Amazon partners with AI assistant Instinct in rare opening to outside agents",
+ "first_seen": "2026-12-21T14:48:21+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Amazon partners with AI assistant Instinct in rare opening to outside agents",
+   "url": "https://www.channelnewsasia.com/business/amazon-partners-ai-assistant-instinct-in-rare-opening-outside-agents-6730161",
+   "date": "2026-12-21T14:48:21+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--B0etq-zN--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-21T145755Z_1_LYNXMPEMBK196_RTROPTP_3_AMAZON-COM-LAYOFFS.JPG?itok=Fj2uaWmJ",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Amazon partners with AI assistant Instinct in rare opening to outside agents",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRG91aUhRSUJ1VWN0dHhwR0lzU05YUkhOc0VyaFpiTWliRGFtS056d0FnVENLVW5zQi1wMFlGY1BRMzNEUkp2UnZtVzF1eGI5SU5sck5yaElaSFdhRF9SYzNrZDNSclZfZE9kdlhKTFU1V1NNcVlSajFMWlNQelNDVV90S2hqUFRDaHpNT0RQa0ZpYWNQLTVuR2Jmd1ljOXRIOFZOSUFpNHhKclFnM2Zsem8tbG8xOVE3Z0FPTWgyMDU?oc=5",
+   "date": "2026-12-21T14:51:10+00:00",
+   "summary": "Amazon partners with AI assistant Instinct in rare opening to outside agents Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star",
+   "title": "Amazon partners with AI assistant Instinct in rare opening to outside agents",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSnBYOHNtVHB3VTJubVpvby0ybGpCblMzUGlIR1d3Z1FwYWdLS2RsMjFCcEd5STUyeE1OaHBOVnItS1lsTmV2NkdNWG5OUkhfTHE0ZmpGdV95SnoydTNMMllQOTFWTzl4QWRxRUpIZ0tqU1BvdVI0d2NQeEhGMU13Tk9zTDZIeU5tSElKYndwYVJqenQ3bzJnUUF0ODJod2pNRFc4SEN6RG1FMmtKNUZNdVVhZEtNUUh1WlVUM3lvTDh3OHFzckhlQw?oc=5",
+   "date": "2026-12-21T15:02:00+00:00",
+   "summary": "Amazon partners with AI assistant Instinct in rare opening to outside agents The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "Amazon partners with AI assistant Instinct in rare opening to outside agents",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSnBYOHNtVHB3VTJubVpvby0ybGpCblMzUGlIR1d3Z1FwYWdLS2RsMjFCcEd5STUyeE1OaHBOVnItS1lsTmV2NkdNWG5OUkhfTHE0ZmpGdV95SnoydTNMMllQOTFWTzl4QWRxRUpIZ0tqU1BvdVI0d2NQeEhGMU13Tk9zTDZIeU5tSElKYndwYVJqenQ3bzJnUUF0ODJod2pNRFc4SEN6RG1FMmtKNUZNdVVhZEtNUUh1WlVUM3lvTDh3OHFzckhlQw?oc=5",
+   "date": "2026-12-21T15:02:00+00:00",
+   "summary": "Amazon partners with AI assistant Instinct in rare opening to outside agents The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 3,
+  "reason": "Amazon opens platform to outside AI agent Instinct, a rare partnership, reported by Reuters.",
+  "outlets": 4
+ }
+}
