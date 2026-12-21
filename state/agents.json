@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-22T02:07:19+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50863205111",
+ "generated_myt": "2026-12-22T02:11:38+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50866064865",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-22T02:05:31+08:00",
-   "secs": 564.8,
-   "action": "Picked: OpenAI to Offer Select Customers Access to Powerful Unreleased AI Models (3 outlet(s), AI: launch 4/5)",
-   "story_id": "20261222-0156-openai-to-offer-select-customers-access"
+   "status": "skipped",
+   "last_myt": "2026-12-22T02:11:38+08:00",
+   "secs": 31.4,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T22:33:07+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261221-2231-openai-shuts-down-experimental-model-aft"
-  },
   {
    "at": "2026-12-21T22:33:12+08:00",
    "agent": "designer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhOFX3Yj323/",
    "secs": null,
    "story_id": "20261222-0156-openai-to-offer-select-customers-access"
+  },
+  {
+   "at": "2026-12-22T02:11:38+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 31.4,
+   "story_id": null
   }
  ]
 }

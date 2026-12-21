@@ -1,40 +1,40 @@
 {
- "generated_myt": "2026-12-22T01:56+08:00",
+ "generated_myt": "2026-12-22T02:11+08:00",
  "top": [
   {
-   "key": "agents-daughter-experimental-organize-wedding",
-   "headline": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-   "score": 31,
+   "key": "access-internal-offers-powerful-script",
+   "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
+   "score": 47,
    "bar": 12,
-   "outlets": 4
+   "outlets": 7
   },
   {
    "key": "chip-controls-export-passes-senate",
    "headline": "US Senate passes new chip export controls",
+   "score": 43,
+   "bar": 12,
+   "outlets": 6
+  },
+  {
+   "key": "cheaper-cyberattacks-defences-microsoft-nadella",
+   "headline": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
+   "score": 32,
+   "bar": 12,
+   "outlets": 5
+  },
+  {
+   "key": "harder-insurers-poses-predict-risks",
+   "headline": "AI poses harder-to-predict risks for insurers in 2027",
    "score": 28,
    "bar": 12,
+   "outlets": 5
+  },
+  {
+   "key": "anthropic-driven-nasdaq-poised-support",
+   "headline": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test",
+   "score": 27,
+   "bar": 12,
    "outlets": 4
-  },
-  {
-   "key": "agents-experiment-openai-virtual-wedding",
-   "headline": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
-   "score": 23,
-   "bar": 12,
-   "outlets": 3
-  },
-  {
-   "key": "introducing-openai-voyager",
-   "headline": "Introducing OpenAI Voyager",
-   "score": 20.1,
-   "bar": 12,
-   "outlets": 2
-  },
-  {
-   "key": "access-customers-models-powerful-unreleased",
-   "headline": "OpenAI to Offer Select Customers Access to Powerful Unreleased AI Models",
-   "score": 20,
-   "bar": 12,
-   "outlets": 3
   }
  ]
 }
