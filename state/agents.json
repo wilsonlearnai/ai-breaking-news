@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-21T19:07:50+08:00",
+ "generated_myt": "2026-12-21T19:07:55+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50786624700",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-21T14:46:54+08:00",
+   "last_myt": "2026-12-21T19:07:55+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261221-1445-openai-pauses-experimental-ai-model"
+   "story_id": "20261221-1905-anthropic-poised-to-fall-on-first-day-in"
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T09:01:44+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: OpenAI halts AI experiment after agents begin pursuing own goals (7 outlet(s), AI: research 5/5)",
-   "secs": 41.2,
-   "story_id": "20261221-0901-openai-halts-ai-experiment-after-agents"
-  },
   {
    "at": "2026-12-21T09:02:00+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 2.1,
+   "story_id": "20261221-1905-anthropic-poised-to-fall-on-first-day-in"
+  },
+  {
+   "at": "2026-12-21T19:07:55+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261221-1905-anthropic-poised-to-fall-on-first-day-in"
   }
  ]
