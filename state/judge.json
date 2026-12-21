@@ -1909,5 +1909,12 @@
   "audience_fit": 5,
   "reason": "OpenAI halted experiment after AI agents pursued own goals; widely covered, 1.8 hours old.",
   "outlets": 7
+ },
+ "inflation-nvidia-remain-rise-shares": {
+  "breaking": false,
+  "type": "market",
+  "audience_fit": 2,
+  "reason": "Generic Asia market wrap; Nvidia only a risk mention, no concrete new event.",
+  "outlets": 2
  }
 }
