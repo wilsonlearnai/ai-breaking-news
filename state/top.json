@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-22T04:51+08:00",
+ "generated_myt": "2026-12-22T04:55+08:00",
  "top": [
   {
-   "key": "agents-internal-models-powerful-script",
+   "key": "agents-internal-offers-openai-powerful",
    "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
    "score": 47,
    "bar": 12,
@@ -30,11 +30,11 @@
    "outlets": 5
   },
   {
-   "key": "anthropic-driven-nasdaq-poised-support",
-   "headline": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test",
-   "score": 27,
+   "key": "anthropic-claude-constitution-launches-sonnet",
+   "headline": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
+   "score": 30.1,
    "bar": 12,
-   "outlets": 4
+   "outlets": 5
   }
  ]
 }
