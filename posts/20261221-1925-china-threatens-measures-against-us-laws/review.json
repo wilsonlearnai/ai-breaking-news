@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and the layout is filled. The photo is the main problem: it shows a castle-like building behind a gate, which doesn't match the US chip bill story. Replace it. The badge overlapping the eagle is a minor polish point.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is a gothic castle-style building behind an iron gate with eagle posts. It is not recognisable as the US Capitol, and it has no link to chips, China or the US chip bill. The dark orange sky makes it look unrelated and gloomy.",
+   "fix": "Replace it with a photo that fits the story, such as the real US Capitol dome, a chip or semiconductor wafer, or Nvidia or chip-industry imagery."
+  },
+  {
+   "slide": 1,
+   "kind": "text_cut",
+   "severity": "minor",
+   "detail": "The BREAKING NEWS badge sits on top of the right-hand eagle post and partly covers it. It looks cluttered.",
+   "fix": "Move the badge so it does not cover the photo's focal details, or crop the photo so the eagle is not under the badge."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

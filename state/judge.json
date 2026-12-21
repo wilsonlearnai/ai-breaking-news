@@ -1993,5 +1993,19 @@
   "audience_fit": 2,
   "reason": "Forward-looking risk outlook for insurers, not a concrete new event.",
   "outlets": 2
+ },
+ "businesses-cyberattacks-defending-microsoft-permanent": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Nadella warning/opinion on AI and cyber costs; no concrete new event.",
+  "outlets": 1
+ },
+ "against-exports-measures-restrict-threatens": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "China threatens countermeasures over US AI chip export bills; Malaysia coverage.",
+  "outlets": 2
  }
 }

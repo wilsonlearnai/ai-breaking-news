@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "21 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "中国扬言采取\n坚决措施应对\n美国芯片法案",
+   "layout": "poster",
+   "source": "BBC",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261221-1925-china-threatens-measures-against-us-laws/web_880819d5.jpg",
+   "credit": "图片：rawpixel",
+   "_src": "https://www.rawpixel.com/image/8066418/photo-image-public-domain-fence-united-states",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

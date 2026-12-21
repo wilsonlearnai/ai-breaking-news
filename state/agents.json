@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-21T19:21:39+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50789256979",
+ "generated_myt": "2026-12-21T19:27:39+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50790101184",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-21T19:21:39+08:00",
-   "secs": 32.6,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-21T19:26:15+08:00",
+   "secs": 26.2,
+   "action": "Picked: China threatens 'measures' against US laws to restrict AI chip exports (2 outlet(s), AI: policy 4/5)",
+   "story_id": "20261221-1925-china-threatens-measures-against-us-laws"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-21T19:06:40+08:00",
-   "secs": 15.1,
-   "action": "Wrote 1 poster + caption (numbers · One striking number: shares down close to 2% premarket before joining Nasdaq 100. · The premarket drop on the day of Nasdaq ",
-   "story_id": "20261221-1905-anthropic-poised-to-fall-on-first-day-in"
+   "last_myt": "2026-12-21T19:27:10+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261221-1925-china-threatens-measures-against-us-laws"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-21T19:06:40+08:00",
+   "last_myt": "2026-12-21T19:26:35+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261221-1905-anthropic-poised-to-fall-on-first-day-in"
+   "story_id": "20261221-1925-china-threatens-measures-against-us-laws"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-21T19:07:50+08:00",
-   "secs": 2.1,
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261221-1905-anthropic-poised-to-fall-on-first-day-in"
+   "status": "ok",
+   "last_myt": "2026-12-21T19:26:56+08:00",
+   "secs": 9.7,
+   "action": "Rendered 1 slides",
+   "story_id": "20261221-1925-china-threatens-measures-against-us-laws"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-21T10:22:07+08:00",
-   "secs": 4.3,
-   "action": "Looks good (1 small notes)",
-   "story_id": "20261221-1020-singapore-authorities-to-take-further-ac"
+   "status": "held",
+   "last_myt": "2026-12-21T19:27:39+08:00",
+   "secs": 5.7,
+   "action": "Held: slide 1 bad_photo: The picture is a gothic castle-style building behind an iron gate with eagle posts. It is not recognisable as the US Capi",
+   "story_id": "20261221-1925-china-threatens-measures-against-us-laws"
   },
   "publisher": {
    "status": "held",
@@ -46,62 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T09:02:10+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 1.0,
-   "story_id": "20261221-0901-openai-halts-ai-experiment-after-agents"
-  },
-  {
-   "at": "2026-12-21T09:02:15+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261221-0901-openai-halts-ai-experiment-after-agents"
-  },
-  {
-   "at": "2026-12-21T09:06:20+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 14.1,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-21T09:26:09+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 24.3,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-21T10:21:16+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Singapore authorities to take further action against Megaspeed, company inspector to be ap (4 outlet(s), AI: policy 4/5)",
-   "secs": 23.1,
-   "story_id": "20261221-1020-singapore-authorities-to-take-further-ac"
-  },
-  {
-   "at": "2026-12-21T10:21:37+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single concrete action is Singapore appointing an inspector under the Companies Act to examine M · One standalone fact: ",
-   "secs": 15.8,
-   "story_id": "20261221-1020-singapore-authorities-to-take-further-ac"
-  },
-  {
-   "at": "2026-12-21T10:21:37+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261221-1020-singapore-authorities-to-take-further-ac"
-  },
   {
    "at": "2026-12-21T10:22:03+08:00",
    "agent": "designer",
@@ -525,6 +469,62 @@
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "secs": 32.6,
    "story_id": null
+  },
+  {
+   "at": "2026-12-21T19:26:15+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: China threatens 'measures' against US laws to restrict AI chip exports (2 outlet(s), AI: policy 4/5)",
+   "secs": 26.2,
+   "story_id": "20261221-1925-china-threatens-measures-against-us-laws"
+  },
+  {
+   "at": "2026-12-21T19:26:35+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is China's threat of resolute measures ahead of the US House vote on AI c · One poster states Chi",
+   "secs": 15.1,
+   "story_id": "20261221-1925-china-threatens-measures-against-us-laws"
+  },
+  {
+   "at": "2026-12-21T19:26:35+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261221-1925-china-threatens-measures-against-us-laws"
+  },
+  {
+   "at": "2026-12-21T19:26:56+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 9.7,
+   "story_id": "20261221-1925-china-threatens-measures-against-us-laws"
+  },
+  {
+   "at": "2026-12-21T19:27:01+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The photo shows a diplomatic meeting with an Indian flag next to a Chinese flag. It points to India-C",
+   "secs": 5.0,
+   "story_id": "20261221-1925-china-threatens-measures-against-us-laws"
+  },
+  {
+   "at": "2026-12-21T19:27:10+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261221-1925-china-threatens-measures-against-us-laws"
+  },
+  {
+   "at": "2026-12-21T19:27:39+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Held: slide 1 bad_photo: The picture is a gothic castle-style building behind an iron gate with eagle posts. It is not recognisable as the US Capi",
+   "secs": 5.7,
+   "story_id": "20261221-1925-china-threatens-measures-against-us-laws"
   }
  ]
 }

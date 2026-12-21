@@ -992,5 +992,12 @@
   "status": "held",
   "headline": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test",
   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+ },
+ {
+  "id": "20261221-1925-china-threatens-measures-against-us-laws",
+  "at": "2026-12-21T19:25+08:00",
+  "status": "held",
+  "headline": "China threatens 'measures' against US laws to restrict AI chip exports",
+  "why": "Reviewer: slide 1 bad_photo: The picture is a gothic castle-style building behind an iron gate with eagle posts. It is not recognisable as the US Capitol, and it has no link to chips, China or the US chip bill. The dark orange sky makes it look unrelated and gloomy."
  }
 ]
