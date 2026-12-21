@@ -2035,5 +2035,12 @@
   "audience_fit": 3,
   "reason": "New cyberattack on Portugal's largest state bank reported an hour ago by Reuters.",
   "outlets": 2
+ },
+ "anthropic-investors-joining-means-nasdaq": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 4,
+  "reason": "Anthropic joins Nasdaq-100 after Friday close; index fund investors will hold shares by default.",
+  "outlets": 1
  }
 }
