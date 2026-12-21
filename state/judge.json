@@ -1916,5 +1916,12 @@
   "audience_fit": 2,
   "reason": "Generic Asia market wrap; Nvidia only a risk mention, no concrete new event.",
   "outlets": 2
+ },
+ "appointed-authorities-inspector-shanmugam-singapore": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Singapore to act against Nvidia customer Megaspeed over chip diversion; inspector and tighter chip laws considered.",
+  "outlets": 4
  }
 }

@@ -1,0 +1,63 @@
+{
+ "key": "appointed-authorities-inspector-shanmugam-singapore",
+ "score": 33.7,
+ "outlets": 4,
+ "tech": 5,
+ "my": true,
+ "age_h": 1.3,
+ "headline": "Singapore authorities to take further action against Megaspeed, company inspector to be appointed: Shanmugam",
+ "first_seen": "2026-12-21T01:00:00+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Singapore authorities to take further action against Megaspeed, company inspector to be appointed: Shanmugam",
+   "url": "https://www.channelnewsasia.com/singapore/megaspeed-agc-shanmugam-inspector-chips-6725761",
+   "date": "2026-12-21T01:00:00+00:00",
+   "summary": "The senior minister says Singapore is also considering legislative changes to tighten conditions over chips, though any new laws against illicit trade would be in its own interests and not in response to recent American rules.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--4bTtfRhX--/c_crop,h_900,w_1600,x_0,y_72/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/18/shanmugam_chips_009.JPG?itok=T9bufOkj",
+   "readable": true,
+   "rel": 0.6
+  },
+  {
+   "outlet": "CNBC",
+   "title": "Nvidia customer Megaspeed could face further action in Singapore",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+   "date": "2026-12-21T02:02:34+00:00",
+   "summary": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.54
+  },
+  {
+   "outlet": "BusinessToday",
+   "title": "Singapore To Take Further Action Against Megaspeed And Related Companies",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTnUyd0JHcHliSXRPUDlESDRDRm1Ed3l4ellzSkkybVFvVHVjZHp3d1ZXbFdFd293V1ZRQ2w0cXZxcU5LalNJVFBqTnU1RGdjTWNreGQxRnRpSHZjZk05cVJfV013X2c4eXZIQkFxb0NSODN0aFJVWFZjcHBYUHhDemRrMnBsQ0xVNFNETUxiN0FmbFVPa1E5dVgwRi1DWW1ZYzRndHpxM3lKZEhNVG1EZGx4UFdVVEdI?oc=5",
+   "date": "2026-12-21T02:09:37+00:00",
+   "summary": "Singapore To Take Further Action Against Megaspeed And Related Companies BusinessToday Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.54
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "Singapore Tightens Pressure on Megaspeed With New Investigation",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/singapore-tightens-pressure-on-megaspeed-with-new-investigation",
+   "date": "2026-12-21T02:00:20+00:00",
+   "summary": "Singapore is launching a new investigation into Megaspeed International Pte., ramping up pressure on a company alleged to be at the heart of a network that diverted restricted Nvidia Corp. chips to China.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.43
+  }
+ ],
+ "lane": "multi",
+ "bar": 8,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Singapore to act against Nvidia customer Megaspeed over chip diversion; inspector and tighter chip laws considered.",
+  "outlets": 4
+ }
+}

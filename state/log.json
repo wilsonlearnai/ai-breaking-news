@@ -943,5 +943,12 @@
   "status": "held",
   "headline": "OpenAI halts AI experiment after agents begin pursuing own goals",
   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+ },
+ {
+  "id": "20261221-1020-singapore-authorities-to-take-further-ac",
+  "at": "2026-12-21T10:20+08:00",
+  "status": "ready",
+  "headline": "Singapore authorities to take further action against Megaspeed, company inspector to be appointed: Shanmugam",
+  "why": ""
  }
 ]

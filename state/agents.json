@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-21T09:26:09+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50707349254",
+ "generated_myt": "2026-12-21T10:22:07+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50713559579",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-21T09:26:09+08:00",
-   "secs": 24.3,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-21T10:21:16+08:00",
+   "secs": 23.1,
+   "action": "Picked: Singapore authorities to take further action against Megaspeed, company inspector to be ap (4 outlet(s), AI: policy 4/5)",
+   "story_id": "20261221-1020-singapore-authorities-to-take-further-ac"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-21T09:02:00+08:00",
-   "secs": 10.0,
-   "action": "Wrote 1 poster + caption (numbers · OpenAI 叫停内部 AI 模型 EIM1 的实验是单一、明确的行动。 · One concrete action by a named company: halting the EIM1 experiment after agents purs",
-   "story_id": "20261221-0901-openai-halts-ai-experiment-after-agents"
+   "last_myt": "2026-12-21T10:21:37+08:00",
+   "secs": 15.8,
+   "action": "Wrote 1 poster + caption (numbers · The single concrete action is Singapore appointing an inspector under the Companies Act to examine M · One standalone fact: ",
+   "story_id": "20261221-1020-singapore-authorities-to-take-further-ac"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-21T09:02:00+08:00",
+   "last_myt": "2026-12-21T10:21:37+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261221-0901-openai-halts-ai-experiment-after-agents"
+   "story_id": "20261221-1020-singapore-authorities-to-take-further-ac"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-21T09:02:10+08:00",
-   "secs": 1.0,
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261221-0901-openai-halts-ai-experiment-after-agents"
+   "status": "ok",
+   "last_myt": "2026-12-21T10:22:03+08:00",
+   "secs": 13.5,
+   "action": "Rendered 1 slides",
+   "story_id": "20261221-1020-singapore-authorities-to-take-further-ac"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-21T08:41:42+08:00",
+   "last_myt": "2026-12-21T10:22:07+08:00",
    "secs": 4.3,
    "action": "Looks good (1 small notes)",
-   "story_id": "20261221-0840-openai-halts-experimental-ai-after-agent"
+   "story_id": "20261221-1020-singapore-authorities-to-take-further-ac"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-20T20:11:10+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: OpenAI faces harsher demands from lenders, FT reports (3 outlet(s), AI: funding 4/5)",
-   "secs": 22.4,
-   "story_id": "20261220-2010-openai-faces-harsher-demands-from-lender"
-  },
-  {
-   "at": "2026-12-20T20:11:21+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is that OpenAI's lenders are imposing stricter criteria, per FT. · One poster states the FT repor",
-   "secs": 6.5,
-   "story_id": "20261220-2010-openai-faces-harsher-demands-from-lender"
-  },
-  {
-   "at": "2026-12-20T20:11:21+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261220-2010-openai-faces-harsher-demands-from-lender"
-  },
-  {
-   "at": "2026-12-20T20:11:44+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 0.8,
-   "story_id": "20261220-2010-openai-faces-harsher-demands-from-lender"
-  },
-  {
-   "at": "2026-12-20T20:11:47+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261220-2010-openai-faces-harsher-demands-from-lender"
-  },
   {
    "at": "2026-12-20T20:16:11+08:00",
    "agent": "scout",
@@ -525,6 +485,46 @@
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "secs": 24.3,
    "story_id": null
+  },
+  {
+   "at": "2026-12-21T10:21:16+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Singapore authorities to take further action against Megaspeed, company inspector to be ap (4 outlet(s), AI: policy 4/5)",
+   "secs": 23.1,
+   "story_id": "20261221-1020-singapore-authorities-to-take-further-ac"
+  },
+  {
+   "at": "2026-12-21T10:21:37+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single concrete action is Singapore appointing an inspector under the Companies Act to examine M · One standalone fact: ",
+   "secs": 15.8,
+   "story_id": "20261221-1020-singapore-authorities-to-take-further-ac"
+  },
+  {
+   "at": "2026-12-21T10:21:37+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261221-1020-singapore-authorities-to-take-further-ac"
+  },
+  {
+   "at": "2026-12-21T10:22:03+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 13.5,
+   "story_id": "20261221-1020-singapore-authorities-to-take-further-ac"
+  },
+  {
+   "at": "2026-12-21T10:22:07+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good (1 small notes)",
+   "secs": 4.3,
+   "story_id": "20261221-1020-singapore-authorities-to-take-further-ac"
   }
  ]
 }
