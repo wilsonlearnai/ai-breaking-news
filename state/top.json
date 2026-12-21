@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-21T20:11+08:00",
+ "generated_myt": "2026-12-21T20:16+08:00",
  "top": [
   {
    "key": "concerns-control-export-nvidia-senate",
@@ -16,6 +16,13 @@
    "outlets": 6
   },
   {
+   "key": "harder-insurers-poses-predict-risks",
+   "headline": "AI poses harder-to-predict risks for insurers in 2027",
+   "score": 34.9,
+   "bar": 12,
+   "outlets": 6
+  },
+  {
    "key": "experimental-model-openai-pauses",
    "headline": "OpenAI Pauses Experimental AI Model",
    "score": 32,
@@ -23,16 +30,9 @@
    "outlets": 4
   },
   {
-   "key": "appointed-firms-inspector-megaspeed-singapore",
+   "key": "appointed-based-inspector-megaspeed-singapore",
    "headline": "What is known about Megaspeed, three other Singapore-based tech firms under probe by Govt-appointed inspector",
    "score": 31,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "harder-insurers-poses-predict-risks",
-   "headline": "AI poses harder-to-predict risks for insurers in 2027",
-   "score": 27.0,
    "bar": 12,
    "outlets": 4
   }

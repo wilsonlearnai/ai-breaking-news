@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The poster looks fine. The headline is fully readable and nothing is cut off. The Nvidia headquarters photo fits the story, and the NVIDIA sign in it is complete. There is no blank area, no raw English sentence and no face. I'm ignoring the automatic caption flag, since the caption isn't on the poster image.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: caption has an untranslated English phrase: \"The voices of shareholders and investors haven't b\" (translate it into Chinese)",
+   "fix": "change the slide so this rule passes, using only the sources"
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

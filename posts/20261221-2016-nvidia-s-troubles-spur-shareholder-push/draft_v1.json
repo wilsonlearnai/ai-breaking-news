@@ -1,0 +1,92 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is that activist shareholders filed 2 proposals at Nvidia.",
+ "slide_plan_reason": "One poster: 2 shareholder proposals filed at Nvidia on board accountability and lobbying disclosure.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Nvidia 股东\n提交2项议案\n促加强董事问责",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Nvidia headquarters",
+   "bg_query": "Nvidia data centre GPU",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "纽约，12月21日 —— activist 股东向 Nvidia 提交两项议案，要求加强董事会问责，并提高游说开支的透明度。",
+  "其中一项议案要求修改公司章程和 by-laws，让罢免董事更容易；另一项要求更详细披露游说开支。",
+  "个人投资者 John Chevedden 在 12月8日提交其议案，要求把无理由罢免董事或修改 by-laws 所需的股东批准门槛，从三分之二投票权降至简单多数。Boston 投资公司 Zevin Asset Management 提交了第二项议案。",
+  "活跃股东预计在 2027年1月12日提交截止日期前会有更多议案，包括一项关于 data centre 融资的议案。符合资格的议案可能在 Nvidia 的年度股东大会上表决，大会可能在 2027年6月举行。",
+  "「The voices of shareholders and investors haven't been heard so far in the Nvidia scandal and these resolutions are a key way they can be.」Public Citizen 的 Jon Golinger 说。",
+  "来源：Reuters / CNA"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "Activist shareholders filed two proposals on board accountability and lobbying transparency at Nvidia",
+   "verbatim": "Activist shareholders have filed two proposals seeking stronger board accountability and greater transparency over Nvidia’s lobbying",
+   "url": "https://www.channelnewsasia.com/asia/nvidias-troubles-spur-shareholder-push-boardroom-changes-6729851"
+  },
+  {
+   "claim": "One proposal seeks charter and by-law changes to make removing directors easier; the second seeks lobbying disclosure",
+   "verbatim": "seeks changes to the company’s charter and by-laws to make it easier to remove directors. The second calls for more detailed disclosure of lobbying spending.",
+   "url": "https://www.channelnewsasia.com/asia/nvidias-troubles-spur-shareholder-push-boardroom-changes-6729851"
+  },
+  {
+   "claim": "Deadline and expected data centre financing proposal",
+   "verbatim": "Activists expect more proposals before the Jan 12, 2027, submission deadline, including one on data centre financing.",
+   "url": "https://www.channelnewsasia.com/asia/nvidias-troubles-spur-shareholder-push-boardroom-changes-6729851"
+  },
+  {
+   "claim": "Annual meeting likely June 2027",
+   "verbatim": "Qualifying proposals could go to a vote at Nvidia’s annual meeting, likely in June 2027.",
+   "url": "https://www.channelnewsasia.com/asia/nvidias-troubles-spur-shareholder-push-boardroom-changes-6729851"
+  },
+  {
+   "claim": "Chevedden filed Dec 8 and threshold change",
+   "verbatim": "Individual investor and shareholder activist John Chevedden filed his proposal on Dec 8.",
+   "url": "https://www.channelnewsasia.com/asia/nvidias-troubles-spur-shareholder-push-boardroom-changes-6729851"
+  },
+  {
+   "claim": "Threshold from two-thirds to simple majority",
+   "verbatim": "from two-thirds of outstanding voting power to a simple majority.",
+   "url": "https://www.channelnewsasia.com/asia/nvidias-troubles-spur-shareholder-push-boardroom-changes-6729851"
+  },
+  {
+   "claim": "Zevin filed second resolution",
+   "verbatim": "Boston-based investment firm Zevin Asset Management, which focuses on sustainability, filed the second resolution.",
+   "url": "https://www.channelnewsasia.com/asia/nvidias-troubles-spur-shareholder-push-boardroom-changes-6729851"
+  },
+  {
+   "claim": "Golinger quote",
+   "verbatim": "“The voices of shareholders and investors haven’t been heard so far in the Nvidia scandal and these resolutions are a key way they can be,” Golinger said.",
+   "url": "https://www.channelnewsasia.com/asia/nvidias-troubles-spur-shareholder-push-boardroom-changes-6729851"
+  },
+  {
+   "claim": "Golinger works at Public Citizen",
+   "verbatim": "Jon Golinger, an investigator at Washington-based consumer advocacy group Public Citizen",
+   "url": "https://www.channelnewsasia.com/asia/nvidias-troubles-spur-shareholder-push-boardroom-changes-6729851"
+  }
+ ]
+}

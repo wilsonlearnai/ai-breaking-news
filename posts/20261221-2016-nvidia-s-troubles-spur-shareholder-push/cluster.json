@@ -1,0 +1,53 @@
+{
+ "key": "boardroom-changes-nvidia-shareholder-troubles",
+ "score": 26.2,
+ "outlets": 3,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.8,
+ "headline": "Nvidia’s troubles spur shareholder push for boardroom changes",
+ "first_seen": "2026-12-21T11:27:00+00:00",
+ "sources": [
+  {
+   "outlet": "Straits Times Tech",
+   "title": "Nvidia’s troubles spur shareholder push for boardroom changes",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjU0bi0xUktyTnYydC1Kb2pfMmN5STVaZ1JpOFcyUm9KbTQ0SGN3NGVYTDVxNVdCaG5ZRmdBTjhyVHhCLWQ0dTdjNU5GNWZmMnlzRGZhUVExTThUcjlITGpIU1hvbDRURkVDc3daSjkzWjZqVko0NDZkdFJkNnpIQnB4eG9QMHRpN3Z4Q3ZTVmN0QXFiSGtDVWZqSGhtUm9kSkh0RGVodUozSXZDRFE?oc=5",
+   "date": "2026-12-21T11:27:00+00:00",
+   "summary": "Nvidia’s troubles spur shareholder push for boardroom changes The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Nvidia's troubles spur shareholder push for boardroom changes",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR1h0ZnhZZE9jOEFOZ0duR3FmNWY1UW1wVlB0WGJ1cGw1TVRMSk1JcERrcXNqdjAzTVVLMC1idFhBVWllNml6VmZlZXRyZFRDWlg1T2NCeFVfaXlLdDFwTUV1MHRoSURDRE9wTlVIdTR3V2JTNFIyRW1HU2pPbFVtOXU3VjNvV0xVRUdXeUJFODVZaGROSy1kcWY2a1JoVFFmSjZ0WHZrRUdETDM2clE?oc=5",
+   "date": "2026-12-21T11:37:42+00:00",
+   "summary": "Nvidia's troubles spur shareholder push for boardroom changes Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "Nvidia’s troubles spur shareholder push for boardroom changes",
+   "url": "https://www.channelnewsasia.com/asia/nvidias-troubles-spur-shareholder-push-boardroom-changes-6729851",
+   "date": "2026-12-21T12:10:36+00:00",
+   "summary": "A proposal, seen by Reuters, seeks changes to the company’s charter and by-laws to make it easier to remove directors.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--PRbUn7bY--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-21T111818Z_2_LYNXMPEMBK0TW_RTROPTP_3_NVIDIA-CEO-INVESTORS.JPG?itok=3mrs69vN",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 4,
+  "reason": "Nvidia shareholders push for boardroom changes amid company troubles; chip giant news.",
+  "outlets": 3
+ }
+}

@@ -2005,7 +2005,21 @@
   "breaking": false,
   "type": "analysis",
   "audience_fit": 2,
-  "reason": "Forward-looking risk assessment on AI and insurers, not a concrete new event.",
-  "outlets": 4
+  "reason": "Forward-looking risk assessment on AI and insurers; not a concrete new event.",
+  "outlets": 6
+ },
+ "boardroom-changes-nvidia-shareholder-troubles": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 4,
+  "reason": "Nvidia shareholders push for boardroom changes amid company troubles; chip giant news.",
+  "outlets": 3
+ },
+ "cybersecurity-growing-poland-spending-threats": {
+  "breaking": false,
+  "type": "policy",
+  "audience_fit": 2,
+  "reason": "Poland directive on state firm cybersecurity spending; regional, limited relevance to Malaysia.",
+  "outlets": 2
  }
 }
