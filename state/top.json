@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-21T11:15+08:00",
+ "generated_myt": "2026-12-21T11:20+08:00",
  "top": [
   {
-   "key": "chip-controls-export-passes-senate",
-   "headline": "US Senate passes new chip export controls",
+   "key": "export-passes-restrictions-scandal-senate",
+   "headline": "US Senate passes chip export restrictions in wake of Nvidia scandal",
    "score": 44,
    "bar": 12,
    "outlets": 6
   },
   {
-   "key": "cyber-defence-microsoft-nadella-pricing",
+   "key": "defence-microsoft-nadella-pricing-satya",
    "headline": "Microsoft CEO Satya Nadella takes aim at AI labs' pricing for cyber defence",
    "score": 33,
    "bar": 12,
@@ -30,9 +30,9 @@
    "outlets": 3
   },
   {
-   "key": "asia-inflation-nvidia-remain-shares",
+   "key": "inflation-nvidia-remain-risk-shares",
    "headline": "Shares rise in Asia, inflation and Nvidia remain a risk",
-   "score": 16.6,
+   "score": 16.5,
    "bar": 12,
    "outlets": 2
   }
