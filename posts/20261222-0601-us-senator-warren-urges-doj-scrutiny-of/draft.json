@@ -1,0 +1,61 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single fact is Warren's call for DOJ scrutiny of Nvidia's US$12.93B Hugging Face deal.",
+ "slide_plan_reason": "One standalone fact: who acted, what she asked for and which deal.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Warren 促审查\nNvidia 收购\nHugging Face",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Elizabeth_Warren",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Elizabeth Warren Senate",
+   "bg_query": "Nvidia headquarters Santa Clara",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "12月21日 —— 美国民主党参议员 Elizabeth Warren 呼吁 Department of Justice「closely scrutinize」Nvidia 对 Hugging Face 的收购案。",
+  "这项收购案价值 US$12.93B。",
+  "Warren 警告，这项交易可能进一步巩固这家 AI chipmaker 的主导地位。",
+  "「NVIDIA 已经主导 AI chip 市场，」Warren 在 X 上写道。「这项交易可能让 NVIDIA 拥有更大的权力，把市场操纵得对自己有利。」",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "Warren called on DOJ to closely scrutinize Nvidia's US$12.93B acquisition of Hugging Face",
+   "verbatim": "Democratic US Senator Elizabeth Warren on Monday called on the Department of Justice to \"closely scrutinize\" Nvidia's $12.93 billion acquisition of Hugging Face",
+   "url": "https://www.channelnewsasia.com/business/us-senator-warren-urges-doj-scrutiny-nvidias-13-billion-hugging-face-acquisition-6730741"
+  },
+  {
+   "claim": "Warning the deal could entrench dominance",
+   "verbatim": "warning the deal could further entrench the AI chipmaker's dominance",
+   "url": "https://www.channelnewsasia.com/business/us-senator-warren-urges-doj-scrutiny-nvidias-13-billion-hugging-face-acquisition-6730741"
+  },
+  {
+   "claim": "Warren's quote on X",
+   "verbatim": "\"NVIDIA already dominates the AI chip market,\" Warren wrote on X. \"This deal could give NVIDIA even more power to rig the marketplace in its favor\"",
+   "url": "https://www.channelnewsasia.com/business/us-senator-warren-urges-doj-scrutiny-nvidias-13-billion-hugging-face-acquisition-6730741"
+  }
+ ]
+}

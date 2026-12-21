@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-22T05:21:09+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50901792828",
+ "generated_myt": "2026-12-22T06:03:04+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50909392921",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-22T05:21:09+08:00",
-   "secs": 15.0,
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-22T06:01:56+08:00",
+   "secs": 47.5,
+   "action": "Picked: US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition (2 outlet(s), AI: policy 4/5)",
+   "story_id": "20261222-0601-us-senator-warren-urges-doj-scrutiny-of"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-22T05:16:45+08:00",
-   "secs": 21.0,
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Anthropic launching Claude Opus 5.6 and Claude Sonnet 5.6. · One poster states the Anthropic l",
-   "story_id": "20261222-0516-anthropic-and-openai-announce-new-models"
+   "last_myt": "2026-12-22T06:02:55+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261222-0601-us-senator-warren-urges-doj-scrutiny-of"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-22T05:16:46+08:00",
+   "last_myt": "2026-12-22T06:02:55+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261222-0516-anthropic-and-openai-announce-new-models"
+   "story_id": "20261222-0601-us-senator-warren-urges-doj-scrutiny-of"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-22T05:17:10+08:00",
-   "secs": 1.3,
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261222-0516-anthropic-and-openai-announce-new-models"
+   "status": "ok",
+   "last_myt": "2026-12-22T06:02:45+08:00",
+   "secs": 13.3,
+   "action": "Rendered 1 slides",
+   "story_id": "20261222-0601-us-senator-warren-urges-doj-scrutiny-of"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-22T04:27:08+08:00",
-   "secs": 3.8,
-   "action": "Looks good",
-   "story_id": "20261222-0425-nvidia-ceo-jensen-huang-vows-to-work-tir"
+   "last_myt": "2026-12-22T06:03:04+08:00",
+   "secs": 3.5,
+   "action": "Fixed after 1 rewrite",
+   "story_id": "20261222-0601-us-senator-warren-urges-doj-scrutiny-of"
   },
   "publisher": {
    "status": "held",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T02:06:29+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 19.0,
-   "story_id": "20261222-0156-openai-to-offer-select-customers-access"
-  },
-  {
-   "at": "2026-12-22T02:06:34+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: \"We're intentionally starting with a small numb",
-   "secs": 4.7,
-   "story_id": "20261222-0156-openai-to-offer-select-customers-access"
-  },
-  {
-   "at": "2026-12-22T02:06:46+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261222-0156-openai-to-offer-select-customers-access"
-  },
-  {
-   "at": "2026-12-22T02:06:46+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261222-0156-openai-to-offer-select-customers-access"
-  },
-  {
-   "at": "2026-12-22T02:06:55+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Fixed after 1 rewrite (1 small notes)",
-   "secs": 4.1,
-   "story_id": "20261222-0156-openai-to-offer-select-customers-access"
-  },
-  {
-   "at": "2026-12-22T02:07:19+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhOFX3Yj323/",
-   "secs": null,
-   "story_id": "20261222-0156-openai-to-offer-select-customers-access"
-  },
-  {
-   "at": "2026-12-22T02:11:38+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 31.4,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-22T02:41:28+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Anthropic revises Claude Constitution to curb AI agent misuse (3 outlet(s), AI: policy 4/5)",
-   "secs": 22.7,
-   "story_id": "20261222-0241-anthropic-revises-claude-constitution-to"
-  },
   {
    "at": "2026-12-22T02:41:46+08:00",
    "agent": "writer",
@@ -525,6 +461,70 @@
    "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
    "secs": 15.0,
    "story_id": null
+  },
+  {
+   "at": "2026-12-22T06:01:56+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition (2 outlet(s), AI: policy 4/5)",
+   "secs": 47.5,
+   "story_id": "20261222-0601-us-senator-warren-urges-doj-scrutiny-of"
+  },
+  {
+   "at": "2026-12-22T06:02:14+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single fact is Warren's call for DOJ scrutiny of Nvidia's US$12.93B Hugging Face deal. · One standalone fact: who acted,",
+   "secs": 12.3,
+   "story_id": "20261222-0601-us-senator-warren-urges-doj-scrutiny-of"
+  },
+  {
+   "at": "2026-12-22T06:02:14+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'NVIDIA already dominates the AI chip market' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261222-0601-us-senator-warren-urges-doj-scrutiny-of"
+  },
+  {
+   "at": "2026-12-22T06:02:45+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 13.3,
+   "story_id": "20261222-0601-us-senator-warren-urges-doj-scrutiny-of"
+  },
+  {
+   "at": "2026-12-22T06:02:49+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'NVIDIA already dominates the AI chip market' (",
+   "secs": 3.3,
+   "story_id": "20261222-0601-us-senator-warren-urges-doj-scrutiny-of"
+  },
+  {
+   "at": "2026-12-22T06:02:55+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261222-0601-us-senator-warren-urges-doj-scrutiny-of"
+  },
+  {
+   "at": "2026-12-22T06:02:55+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261222-0601-us-senator-warren-urges-doj-scrutiny-of"
+  },
+  {
+   "at": "2026-12-22T06:03:04+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Fixed after 1 rewrite",
+   "secs": 3.5,
+   "story_id": "20261222-0601-us-senator-warren-urges-doj-scrutiny-of"
   }
  ]
 }

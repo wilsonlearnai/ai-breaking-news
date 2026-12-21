@@ -1,11 +1,4 @@
 {
- "astra-natively-openai-understands-video": {
-  "breaking": true,
-  "type": "launch",
-  "audience_fit": 5,
-  "reason": "OpenAI launched new flagship GPT-6.3 Astra with native video/audio understanding, covered by major outlets.",
-  "outlets": 3
- },
  "announces-lukewarm-openai-previous-reception": {
   "breaking": true,
   "type": "launch",
@@ -2098,5 +2091,12 @@
   "audience_fit": 2,
   "reason": "Google tips-and-prompts roundup is marketing content, not news.",
   "outlets": 1
+ },
+ "acquisition-billion-hugging-scrutiny-senator": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Senator Warren asks DOJ to scrutinize Nvidia's $13B Hugging Face acquisition, new today.",
+  "outlets": 2
  }
 }

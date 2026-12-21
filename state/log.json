@@ -1153,5 +1153,12 @@
   "status": "held",
   "headline": "Anthropic and OpenAI announce new models as safety debate intensifies",
   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+ },
+ {
+  "id": "20261222-0601-us-senator-warren-urges-doj-scrutiny-of",
+  "at": "2026-12-22T06:01+08:00",
+  "status": "ready",
+  "headline": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition",
+  "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'NVIDIA already dominates the AI chip market' (translate it into Chinese))"
  }
 ]
