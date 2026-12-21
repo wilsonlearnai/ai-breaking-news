@@ -1,15 +1,8 @@
 {
- "generated_myt": "2026-12-22T02:31+08:00",
+ "generated_myt": "2026-12-22T02:35+08:00",
  "top": [
   {
-   "key": "arrange-experiment-pursuing-virtual-wedding",
-   "headline": "OpenAI halts AI experiment after agents begin pursuing own goals, arrange virtual wedding",
-   "score": 70,
-   "bar": 12,
-   "outlets": 10
-  },
-  {
-   "key": "access-internal-models-powerful-select",
+   "key": "agents-internal-models-offers-powerful",
    "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
    "score": 47,
    "bar": 12,
@@ -35,6 +28,13 @@
    "score": 27,
    "bar": 12,
    "outlets": 4
+  },
+  {
+   "key": "anthropic-claude-constitution-misuse-revises",
+   "headline": "Anthropic revises Claude Constitution to curb AI agent misuse",
+   "score": 26.6,
+   "bar": 12,
+   "outlets": 3
   }
  ]
 }
