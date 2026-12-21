@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-21T11:41:14+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50722765180",
+ "generated_myt": "2026-12-21T11:56:29+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50724422122",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-21T11:41:14+08:00",
-   "secs": 18.6,
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-21T11:56:29+08:00",
+   "secs": 28.3,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T01:59:53+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is the Senate unanimously passing chip export control bills. · One poster states the unanimous Se",
-   "secs": 13.0,
-   "story_id": "20261221-0159-us-senate-passes-chip-export-restriction"
-  },
   {
    "at": "2026-12-21T01:59:53+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
    "secs": 18.6,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-21T11:56:29+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "secs": 28.3,
    "story_id": null
   }
  ]

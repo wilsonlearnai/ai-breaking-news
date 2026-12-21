@@ -1930,5 +1930,12 @@
   "audience_fit": 4,
   "reason": "Singapore opens new probe into Megaspeed over alleged Nvidia chip diversion to China; may tighten laws.",
   "outlets": 5
+ },
+ "launches-malaysia-starts-tower-v700": {
+  "breaking": false,
+  "type": "launch",
+  "audience_fit": 2,
+  "reason": "Minor regional PC product launch in Malaysia; niche, not major news.",
+  "outlets": 2
  }
 }
