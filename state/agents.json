@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-22T06:03:22+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50909392921",
+ "generated_myt": "2026-12-22T06:06:39+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50910273634",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-22T06:01:56+08:00",
-   "secs": 47.5,
-   "action": "Picked: US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition (2 outlet(s), AI: policy 4/5)",
-   "story_id": "20261222-0601-us-senator-warren-urges-doj-scrutiny-of"
+   "status": "skipped",
+   "last_myt": "2026-12-22T06:06:39+08:00",
+   "secs": 17.0,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T02:41:46+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261222-0241-anthropic-revises-claude-constitution-to"
-  },
   {
    "at": "2026-12-22T02:42:01+08:00",
    "agent": "designer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhOgZPFDKDZ/",
    "secs": null,
    "story_id": "20261222-0601-us-senator-warren-urges-doj-scrutiny-of"
+  },
+  {
+   "at": "2026-12-22T06:06:39+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 17.0,
+   "story_id": null
   }
  ]
 }
