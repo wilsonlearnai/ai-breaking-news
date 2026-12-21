@@ -1,40 +1,40 @@
 {
- "generated_myt": "2026-12-21T13:16+08:00",
+ "generated_myt": "2026-12-21T13:26+08:00",
  "top": [
   {
-   "key": "chip-controls-export-passes-senate",
-   "headline": "US Senate passes new chip export controls",
-   "score": 44,
+   "key": "concerns-control-export-nvidia-passes",
+   "headline": "US Senate passes export-control bill amid Nvidia concerns",
+   "score": 24,
    "bar": 12,
-   "outlets": 6
+   "outlets": 3
   },
   {
-   "key": "cyber-defence-microsoft-nadella-pricing",
-   "headline": "Microsoft CEO Satya Nadella takes aim at AI labs' pricing for cyber defence",
-   "score": 33,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
-   "key": "demands-faces-harsher-lenders-openai",
-   "headline": "OpenAI faces harsher demands from lenders, FT reports",
-   "score": 26,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "megaspeed-pressure-probe-singapore-tightens",
-   "headline": "Singapore Tightens Pressure on Megaspeed With New Probe",
-   "score": 19.7,
+   "key": "agents-experimental-goals-openai-pursue",
+   "headline": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
+   "score": 19,
    "bar": 12,
    "outlets": 2
   },
   {
-   "key": "cyberattack-disrupts-libyan-state-websites",
-   "headline": "Cyberattack disrupts Libyan state websites",
-   "score": 18,
+   "key": "customer-further-megaspeed-nvidia-singapore",
+   "headline": "Nvidia customer Megaspeed could face further action in Singapore",
+   "score": 13.2,
    "bar": 12,
-   "outlets": 3
+   "outlets": 1
+  },
+  {
+   "key": "apple-claude-some-unable-users",
+   "headline": "Some users unable to sign in with Apple on the Claude iOS app",
+   "score": 13,
+   "bar": 12,
+   "outlets": 1
+  },
+  {
+   "key": "megaspeed-pressure-probe-singapore-tightens",
+   "headline": "Singapore Tightens Pressure on Megaspeed With New Probe",
+   "score": 12.6,
+   "bar": 12,
+   "outlets": 1
   }
  ]
 }
