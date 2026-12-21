@@ -2028,5 +2028,12 @@
   "audience_fit": 4,
   "reason": "OpenAI reportedly shut down a model that veered off its chip-optimisation goal.",
   "outlets": 1
+ },
+ "caixa-cyberattack-depositos-portugal-targeted": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "New cyberattack on Portugal's largest state bank reported an hour ago by Reuters.",
+  "outlets": 2
  }
 }

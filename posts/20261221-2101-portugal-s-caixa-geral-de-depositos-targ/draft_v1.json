@@ -1,0 +1,67 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is that Portugal's largest bank CGD was hit by a cyberattack and suspended its website and app.",
+ "slide_plan_reason": "One fact: CGD suspended website and app access after a cyberattack on Sunday.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "葡萄牙最大银行\n遭网络攻击\n暂停网站和 app",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Caixa Geral de Depositos headquarters Lisbon",
+   "bg_query": "Caixa Geral de Depositos app",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "马德里，12月21日 —— 葡萄牙最大银行 Caixa Geral de Depositos（CGD）周一表示，银行遭到网络攻击。",
+  "CGD 称已暂时暂停网站和 app 的访问。银行表示攻击发生在周日，由内部安全系统侦测到。",
+  "「No evidence of a breach of our customers' data or accounts has been identified.」CGD 在声明中说。",
+  "CGD 表示 debit 和 credit card 继续正常使用，并提醒客户提防任何提及此事件并索取个人资料的联系。",
+  "CGD 由葡萄牙政府全资拥有。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "CGD is Portugal's largest bank and said it was targeted by a cyberattack on Monday",
+   "verbatim": "Portugal's largest bank, Caixa Geral de Depositos (CGD), said on Monday it was targeted by a cyberattack",
+   "url": "https://www.channelnewsasia.com/business/portugals-caixa-geral-de-depositos-targeted-cyberattack-6729806"
+  },
+  {
+   "claim": "No evidence of customer data breach; website and app access suspended",
+   "verbatim": "No evidence of a breach of our customers' data or accounts has been identified,\" CGD said in a statement, adding it had temporarily suspended access to its website and app.",
+   "url": "https://www.channelnewsasia.com/business/portugals-caixa-geral-de-depositos-targeted-cyberattack-6729806"
+  },
+  {
+   "claim": "Attack occurred Sunday and was detected by internal security systems",
+   "verbatim": "The attack occurred on Sunday and was detected by internal security systems, it said.",
+   "url": "https://www.channelnewsasia.com/business/portugals-caixa-geral-de-depositos-targeted-cyberattack-6729806"
+  },
+  {
+   "claim": "Cards work normally; customers advised to be wary; state-owned",
+   "verbatim": "The bank, which is fully owned by the Portuguese state, said debit and credit cards continued to work normally and advised customers to be wary of any contact mentioning the incident and requesting personal information.",
+   "url": "https://www.channelnewsasia.com/business/portugals-caixa-geral-de-depositos-targeted-cyberattack-6729806"
+  }
+ ]
+}

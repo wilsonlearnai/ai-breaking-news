@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and has a clear hook. It is not cut off and has no raw English. The one real problem is the photo, an abstract architectural image unrelated to the bank or the attack. The automatic caption-English finding is not repeated here.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: caption has an untranslated English phrase: \"No evidence of a breach of our customers' data or \" (translate it into Chinese)",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 0,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is an abstract architectural shot (a round opening with light and shadow). It does not show a bank, a bank app, or anything that says cyberattack or Portugal. The reader cannot tell it relates to the story.",
+   "fix": "Use a clear photo of the bank's building or branch signage, or a relevant image of a banking app or a cyberattack. Do not use an abstract architecture shot."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
