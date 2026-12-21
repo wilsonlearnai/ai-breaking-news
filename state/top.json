@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-21T11:56+08:00",
+ "generated_myt": "2026-12-21T12:01+08:00",
  "top": [
   {
-   "key": "export-passes-restrictions-scandal-senate",
+   "key": "export-nvidia-passes-restrictions-scandal",
    "headline": "US Senate passes chip export restrictions in wake of Nvidia scandal",
    "score": 44,
    "bar": 12,
@@ -23,18 +23,18 @@
    "outlets": 4
   },
   {
+   "key": "investigation-megaspeed-pressure-singapore-tightens",
+   "headline": "Singapore Tightens Pressure on Megaspeed With New Investigation",
+   "score": 21.0,
+   "bar": 12,
+   "outlets": 2
+  },
+  {
    "key": "cyberattack-disrupts-libyan-state-websites",
    "headline": "Cyberattack disrupts Libyan state websites",
    "score": 18,
    "bar": 12,
    "outlets": 3
-  },
-  {
-   "key": "alberta-canada-cyberattack-people-province",
-   "headline": "Canada’s Alberta province says cyberattack may affect 350,000 people",
-   "score": 14,
-   "bar": 12,
-   "outlets": 2
   }
  ]
 }

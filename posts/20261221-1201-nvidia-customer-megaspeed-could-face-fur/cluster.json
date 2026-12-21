@@ -1,0 +1,43 @@
+{
+ "key": "action-customer-further-megaspeed-singapore",
+ "score": 20.1,
+ "outlets": 2,
+ "tech": 5,
+ "my": true,
+ "age_h": 1.9,
+ "headline": "Nvidia customer Megaspeed could face further action in Singapore",
+ "first_seen": "2026-12-21T02:09:37+00:00",
+ "sources": [
+  {
+   "outlet": "BusinessToday",
+   "title": "Singapore To Take Further Action Against Megaspeed And Related Companies",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTnUyd0JHcHliSXRPUDlESDRDRm1Ed3l4ellzSkkybVFvVHVjZHp3d1ZXbFdFd293V1ZRQ2w0cXZxcU5LalNJVFBqTnU1RGdjTWNreGQxRnRpSHZjZk05cVJfV013X2c4eXZIQkFxb0NSODN0aFJVWFZjcHBYUHhDemRrMnBsQ0xVNFNETUxiN0FmbFVPa1E5dVgwRi1DWW1ZYzRndHpxM3lKZEhNVG1EZGx4UFdVVEdI?oc=5",
+   "date": "2026-12-21T02:09:37+00:00",
+   "summary": "Singapore To Take Further Action Against Megaspeed And Related Companies BusinessToday Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.57
+  },
+  {
+   "outlet": "CNBC",
+   "title": "Nvidia customer Megaspeed could face further action in Singapore",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+   "date": "2026-12-21T03:38:01+00:00",
+   "summary": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.57
+  }
+ ],
+ "lane": "multi",
+ "bar": 8,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Singapore signals new action on Nvidia chip customer Megaspeed after US blacklisting over chip diversion.",
+  "outlets": 2
+ }
+}

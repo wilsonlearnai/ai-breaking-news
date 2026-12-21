@@ -1937,5 +1937,12 @@
   "audience_fit": 2,
   "reason": "Minor regional PC product launch in Malaysia; niche, not major news.",
   "outlets": 2
+ },
+ "action-customer-further-megaspeed-singapore": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Singapore signals new action on Nvidia chip customer Megaspeed after US blacklisting over chip diversion.",
+  "outlets": 2
  }
 }

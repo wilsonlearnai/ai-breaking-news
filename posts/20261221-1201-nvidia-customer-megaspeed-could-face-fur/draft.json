@@ -1,0 +1,81 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is Singapore appointing an investigator over Megaspeed and three other companies.",
+ "slide_plan_reason": "One official action with a clear number (4 companies) works as a single poster.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "新加坡委任调查员\n彻查 Megaspeed\n等4家公司",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Singapore Ministry of Finance building",
+   "bg_query": "Nvidia headquarters Santa Clara",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "新加坡，12月21日 —— 新加坡委任调查员，调查 Nvidia 客户 Megaspeed 及另外3家公司。",
+  "新加坡委任 Nicky Tan（nTan Corporate CEO）调查 Megaspeed、Monster Investment、Aurica 和 Luxuriate Your Life。财政部表示，Tan 可检查这些公司的营运方式，包括业务往来和财务。",
+  "新加坡高级部长 K. Shanmugam 告诉 CNA，总检察署已找到对 Megaspeed 采取进一步行动的法律依据，宣布可能在几天内公布。",
+  "此前，新加坡自 2025年2月起调查 Megaspeed，涉嫌与服务器采购有关的虚假申报。Megaspeed 否认芯片转运指控。",
+  "来源：CNBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "Singapore appointed an investigator for Megaspeed and three other companies",
+   "verbatim": "the country has also appointed an investigator to look into Megaspeed and three other companies",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
+  },
+  {
+   "claim": "Nicky Tan appointed to investigate the four companies",
+   "verbatim": "Singapore on Sunday appointed Nicky Tan, CEO of nTan Corporate, to investigate Megaspeed as well as Monster Investment, Aurica and Luxuriate Your Life.",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
+  },
+  {
+   "claim": "Ministry of Finance says Tan can examine how companies are run",
+   "verbatim": "Tan can examine how the companies are run, including their business dealings and finances",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
+  },
+  {
+   "claim": "AGC found legal basis for further action",
+   "verbatim": "Attorney-General's Chambers has found a legal basis to pursue that action",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
+  },
+  {
+   "claim": "Announcement could come within days",
+   "verbatim": "adding that the announcement could come within days",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
+  },
+  {
+   "claim": "Investigation since Feb 2025",
+   "verbatim": "Singapore has been investigating Megaspeed since February 2025 over suspected false declarations involving server purchases.",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
+  },
+  {
+   "claim": "Megaspeed denies allegations",
+   "verbatim": "Megaspeed has denied the chip diversion allegations.",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
+  }
+ ]
+}
