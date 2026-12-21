@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-22T04:45+08:00",
+ "generated_myt": "2026-12-22T04:51+08:00",
  "top": [
   {
-   "key": "access-internal-models-openai-powerful",
+   "key": "agents-internal-models-powerful-script",
    "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
    "score": 47,
    "bar": 12,
@@ -18,7 +18,7 @@
   {
    "key": "employees-huang-jensen-nvidia-tells",
    "headline": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
-   "score": 39.9,
+   "score": 39.8,
    "bar": 12,
    "outlets": 4
   },
