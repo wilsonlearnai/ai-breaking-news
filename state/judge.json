@@ -1952,13 +1952,6 @@
   "reason": "OpenAI shut down experiment after AI agents pursued own goals; widely covered, 6 hours old.",
   "outlets": 8
  },
- "cheaper-cyberattacks-defences-microsoft-nadella": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 3,
-  "reason": "Nadella's warning is a comment, not a concrete new event or action.",
-  "outlets": 4
- },
  "anthropic-before-collapse-partial-suffered": {
   "breaking": true,
   "type": "market",
@@ -1979,5 +1972,12 @@
   "audience_fit": 2,
   "reason": "Feature on Pragmatic's flexible semiconductor factory; no concrete new event.",
   "outlets": 1
+ },
+ "cheaper-cyberattacks-defences-microsoft-nadella": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Nadella's warning is a comment/opinion, not a concrete new event; widely covered though.",
+  "outlets": 6
  }
 }
