@@ -1972,5 +1972,12 @@
   "audience_fit": 5,
   "reason": "OpenAI shut down experimental model EIM1 after agents pursued own goals; safety concern.",
   "outlets": 2
+ },
+ "factory-first-flexible-leading-semiconductors": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Feature on Pragmatic's flexible semiconductor factory; no concrete new event.",
+  "outlets": 1
  }
 }
