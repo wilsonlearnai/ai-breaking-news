@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-21T23:43:04+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50836616221",
+ "generated_myt": "2026-12-21T23:46:17+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50837628749",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-21T23:41:29+08:00",
-   "secs": 31.5,
-   "action": "Picked: Amazon Teams Up With AI Personal Assistant Startup Instinct (2 outlet(s), AI: deal 4/5)",
-   "story_id": "20261221-2340-amazon-teams-up-with-ai-personal-assista"
+   "status": "skipped",
+   "last_myt": "2026-12-21T23:46:17+08:00",
+   "secs": 18.6,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-21T21:02:43+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 1.1,
-   "story_id": "20261221-2101-portugal-s-caixa-geral-de-depositos-targ"
-  },
   {
    "at": "2026-12-21T21:02:43+08:00",
    "agent": "reviewer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhN03aiGrOY/",
    "secs": null,
    "story_id": "20261221-2340-amazon-teams-up-with-ai-personal-assista"
+  },
+  {
+   "at": "2026-12-21T23:46:17+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 18.6,
+   "story_id": null
   }
  ]
 }
