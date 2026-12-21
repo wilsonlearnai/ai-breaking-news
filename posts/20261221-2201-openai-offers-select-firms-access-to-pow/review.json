@@ -1,0 +1,6 @@
+{
+ "pass": true,
+ "summary": "The poster is fine to post. The headline is fully readable and nothing overlaps. The photo is an office building that matches the OpenAI headquarters query, with no face, logo or watermark. The only English is the name OpenAI/Voyager plus the date and BREAKING NEWS labels, which are acceptable. The headline names OpenAI and states a concrete action, so the hook works.",
+ "issues": [],
+ "by": "code+claude-sonnet-5-5"
+}

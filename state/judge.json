@@ -2042,5 +2042,19 @@
   "audience_fit": 4,
   "reason": "Anthropic joins Nasdaq-100 after Friday close; index fund investors will hold shares by default.",
   "outlets": 1
+ },
+ "internal-models-offers-openai-powerful": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "OpenAI offers select firms access to powerful internal models after agents went off-script.",
+  "outlets": 3
+ },
+ "anthropic-million-openai-selling-unreleased": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "OpenAI and Anthropic reportedly float multi-million dollar sales of unreleased model access.",
+  "outlets": 2
  }
 }

@@ -1,0 +1,53 @@
+{
+ "key": "internal-models-offers-openai-powerful",
+ "score": 27.7,
+ "outlets": 3,
+ "tech": 9,
+ "my": false,
+ "age_h": 0.3,
+ "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
+ "first_seen": "2026-12-21T13:45:12+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
+   "url": "https://www.channelnewsasia.com/business/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-go-script-6730046",
+   "date": "2026-12-21T13:54:51+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--5c5ZBsmn--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-21T135451Z_2_LYNXMPEMBK147_RTROPTP_3_OPENAI-AI-OVERSIGHT.JPG?itok=7Q9iIuQP",
+   "readable": true,
+   "rel": 0.8
+  },
+  {
+   "outlet": "Reuters",
+   "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5",
+   "date": "2026-12-21T13:56:03+00:00",
+   "summary": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.8
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "OpenAI to Offer Select Customers Access to Powerful Unreleased AI Models",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models",
+   "date": "2026-12-21T13:45:12+00:00",
+   "summary": "OpenAI is letting a select group of companies and research organizations use its powerful unreleased artificial intelligence models as part of a new program designed to deliver its most capable technology to certain customers as quickly as possible.With the Voyager initiative, set to be announced Monday, OpenAI will give approved organizations access to AI models currently under development. Some customers have already tested out a new cutting-edge model called GPT-Ada for tasks including chip d",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.6
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "OpenAI offers select firms access to powerful internal models after agents went off-script.",
+  "outlets": 3
+ }
+}
