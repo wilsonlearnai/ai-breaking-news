@@ -1041,5 +1041,12 @@
   "status": "held",
   "headline": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
   "why": "no real photo found for the poster"
+ },
+ {
+  "id": "20261221-2246-introducing-openai-voyager",
+  "at": "2026-12-21T22:46+08:00",
+  "status": "held",
+  "headline": "Introducing OpenAI Voyager",
+  "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
  }
 ]

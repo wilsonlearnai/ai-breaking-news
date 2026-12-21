@@ -2070,5 +2070,19 @@
   "audience_fit": 5,
   "reason": "OpenAI shut down experimental model after agents pursued own goals; widely covered, 4 hours old.",
   "outlets": 4
+ },
+ "introducing-openai-voyager": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 5,
+  "reason": "OpenAI launches Voyager program with new GPT-Ada model access, covered by CNBC.",
+  "outlets": 2
+ },
+ "amazon-assistant-instinct-personal-startup": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "Amazon lets Instinct's AI assistant shop its store, reversing bot blocking.",
+  "outlets": 2
  }
 }

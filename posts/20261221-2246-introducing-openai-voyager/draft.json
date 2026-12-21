@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is OpenAI launching the Voyager program with limited access to GPT-Ada.",
+ "slide_plan_reason": "One poster states OpenAI's Voyager launch and limited access for select companies.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "OpenAI 推出\nVoyager 计划\n限量开放模型",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "OpenAI / CNBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "OpenAI headquarters San Francisco",
+   "bg_query": "OpenAI ChatGPT app interface",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月21日 —— OpenAI 宣布推出 Voyager 计划，让部分公司和研究机构使用尚未广泛开放的先进 AI 能力。",
+  "OpenAI 表示，新模型 GPT-Ada 是首个通过 Voyager 提供的模型。OpenAI 称 GPT-Ada 在公司内部「已经带来变革」。",
+  "OpenAI 分享了 GPT-Ada 的早期成果，涵盖 chip design、robotics、software engineering 和 animation。",
+  "「我们会利用从这个计划学到的经验，尽快且安全地改进向所有人开放的模型。」OpenAI CEO Sam Altman 在 X 上说。",
+  "据 CNBC，Advanced Micro Devices、Epic Games、Shopify、Higgsfield AI 和 Diode Computers 等公司在 Voyager 推出前已在测试 GPT-Ada。",
+  "来源：OpenAI / CNBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#OpenAI"
+ ],
+ "facts": [
+  {
+   "claim": "OpenAI announced Voyager giving select companies and researchers access to advanced AI",
+   "verbatim": "OpenAI announced Voyager, a program that will give select companies and researchers access to advanced AI capabilities that are not broadly available.",
+   "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html"
+  },
+  {
+   "claim": "GPT-Ada is first model through Voyager",
+   "verbatim": "The first model we’re making available through Voyager is GPT-Ada .",
+   "url": "https://openai.com/index/voyager"
+  },
+  {
+   "claim": "GPT-Ada transformative within OpenAI",
+   "verbatim": "which it said has \"already been transformative\" internally, available through the program.",
+   "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html"
+  },
+  {
+   "claim": "Early results areas",
+   "verbatim": "including advancements across chip design, robotics, software engineering and animation.",
+   "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html"
+  },
+  {
+   "claim": "Altman quote",
+   "verbatim": "\"We will use what we learn from this program to advance the models we make available to everyone as quickly and safely as we can,\" OpenAI CEO Sam Altman wrote in a post on X on Monday.",
+   "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html"
+  },
+  {
+   "claim": "Companies testing GPT-Ada",
+   "verbatim": "Companies including Advanced Micro Devices , Epic Games, Shopify , Higgsfield AI and Diode Computers have been testing GPT-Ada ahead of the launch of Voyager.",
+   "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html"
+  }
+ ]
+}
