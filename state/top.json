@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-22T03:35+08:00",
+ "generated_myt": "2026-12-22T03:40+08:00",
  "top": [
   {
-   "key": "internal-models-powerful-script-select",
+   "key": "agents-internal-models-powerful-select",
    "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
    "score": 47,
    "bar": 12,
@@ -30,11 +30,11 @@
    "outlets": 4
   },
   {
-   "key": "anthropic-claude-constitution-misuse-revises",
-   "headline": "Anthropic revises Claude Constitution to curb AI agent misuse",
-   "score": 25.6,
+   "key": "harder-insurers-poses-predict-risks",
+   "headline": "AI poses harder-to-predict risks for insurers in 2027",
+   "score": 24,
    "bar": 12,
-   "outlets": 3
+   "outlets": 4
   }
  ]
 }
