@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-22T05:17:15+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50900835097",
+ "generated_myt": "2026-12-22T05:21:09+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50901792828",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-22T05:16:19+08:00",
-   "secs": 16.1,
-   "action": "Picked: Anthropic and OpenAI announce new models as safety debate intensifies (1 outlet(s), AI: launch 4/5)",
-   "story_id": "20261222-0516-anthropic-and-openai-announce-new-models"
+   "last_myt": "2026-12-22T05:21:09+08:00",
+   "secs": 15.0,
+   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T02:05:51+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: \"We're intentionally starting with a small number o\" (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261222-0156-openai-to-offer-select-customers-access"
-  },
   {
    "at": "2026-12-22T02:06:29+08:00",
    "agent": "designer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261222-0516-anthropic-and-openai-announce-new-models"
+  },
+  {
+   "at": "2026-12-22T05:21:09+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
+   "secs": 15.0,
+   "story_id": null
   }
  ]
 }
