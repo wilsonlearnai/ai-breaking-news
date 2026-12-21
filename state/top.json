@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-22T02:46+08:00",
+ "generated_myt": "2026-12-22T02:50+08:00",
  "top": [
   {
-   "key": "agents-internal-offers-powerful-select",
+   "key": "agents-internal-models-powerful-script",
    "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
    "score": 47,
    "bar": 12,
@@ -32,7 +32,7 @@
   {
    "key": "anthropic-claude-constitution-misuse-revises",
    "headline": "Anthropic revises Claude Constitution to curb AI agent misuse",
-   "score": 26.4,
+   "score": 26.3,
    "bar": 12,
    "outlets": 3
   }

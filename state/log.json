@@ -1111,5 +1111,12 @@
   "status": "held",
   "headline": "Italy regulator probes Google and Microsoft over AI and Xbox gaming",
   "why": "no real photo found for the poster"
+ },
+ {
+  "id": "20261222-0250-dutch-prosecutors-say-shinyhunters-hacki",
+  "at": "2026-12-22T02:50+08:00",
+  "status": "held",
+  "headline": "Dutch prosecutors say ShinyHunters hacking probe suspect ordered murder of Google researcher",
+  "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
  }
 ]

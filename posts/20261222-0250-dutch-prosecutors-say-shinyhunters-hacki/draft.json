@@ -1,0 +1,83 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": true,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One fact: Dutch prosecutors accuse a ShinyHunters suspect of hiring a killer targeting a Google researcher.",
+ "slide_plan_reason": "The poster states only the prosecutors' accusation, labelled unproven.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "荷兰检方指控\nShinyHunters\n成员买凶杀研究员",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Wired / Reuters",
+   "hero": "",
+   "sub": "指控，未证实",
+   "bg_wiki": "",
+   "front_query": "Mandiant Google office",
+   "bg_query": "Instructure Canvas software",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月22日 —— 荷兰检方在法庭上指控，ShinyHunters 嫌犯 Pepijn van der Stap 涉嫌买凶杀害 Google 安全研究员 Austin Larsen。以上为指控，未证实。",
+  "据 Wired 报道，检方首次公开两名目标的身份。检方称，Van der Stap 向一名自称 “Alex” 的不明人士承诺付款，雇他杀害两人。",
+  "荷兰媒体 RTL 指另一名目标是 ShinyHunters 前成员 Adel E。",
+  "Larsen 向 Wired 表示：「Even after facing repeated threats and harassment from these groups over the years, the allegations in this case represent a serious escalation.」",
+  "Van der Stap 否认：据 RTL 刊出的机器翻译引述，他称谋杀指令 “not seriously intended”。FBI 未即时回应 Wired 的置评请求。",
+  "早前，Van der Stap 的逮捕和指控已在9月公布，Larsen 当时获 FBI 警告自己是目标。",
+  "来源：Wired / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Dutch prosecutors named the two targets of the alleged murder-for-hire plot",
+   "verbatim": "In a Dutch court on Monday, prosecutors for the first time named the two would-be victims of a murder-for-hire plot allegedly carried out by Pepijn van der Stap",
+   "url": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/"
+  },
+  {
+   "claim": "Van der Stap promised payment to Alex to kill two people",
+   "verbatim": "Van der Stap promised payment to an unidentified person who went by the name “Alex,\" allegedly hiring him to kill two people.",
+   "url": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/"
+  },
+  {
+   "claim": "Other target Adel E identified by RTL; Larsen is the Google researcher",
+   "verbatim": "One has been identified by Dutch news outlet RTL as Adel E, a former member of ShinyHunters.",
+   "url": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/"
+  },
+  {
+   "claim": "Larsen quote",
+   "verbatim": "the allegations in this case represent a serious escalation, and I am grateful to the FBI and Dutch authorities for their work.",
+   "url": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/"
+  },
+  {
+   "claim": "Van der Stap said orders not seriously intended",
+   "verbatim": "has said that the murder orders were “not seriously intended.” The FBI didn't immediately respond to WIRED's request for comment.",
+   "url": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/"
+  },
+  {
+   "claim": "FBI warned Larsen in September when arrest announced",
+   "verbatim": "he had been warned by the FBI of his targeting by Van der Stap in September, when the Dutch hacker's arrest and charges were first announced.",
+   "url": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/"
+  },
+  {
+   "claim": "Reuters headline: Dutch prosecutors say suspect ordered murder of Google researcher",
+   "verbatim": "Dutch prosecutors say ShinyHunters hacking probe suspect ordered murder of Google researcher",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMlFSYU5ObWktQlBYNmpwVnBrbjdiY205SENmdmhVcFRpYUhLSUV1bFFxRG8xM0RmZmFzSHNMQmt0Wkp6VW9qWURJX3pGNl9ZLWhkZFJwVS1RX2hCY0dJNERRd1pHWG9kUXRzVWVieWlHNzg5a0NvYURXV3NJQnlxb1MxV3hfRGdSOS13S1pBcjRoYnBMTFk0QjN6Z1Z6eG80VXFtQmJLcEMtQVd1ZEktLXd2SExvaEFDaXQzTHRSRGdsU2R1M0cwS2NxOA?oc=5"
+  }
+ ]
+}

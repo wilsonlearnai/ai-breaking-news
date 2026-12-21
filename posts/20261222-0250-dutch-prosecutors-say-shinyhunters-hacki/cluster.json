@@ -1,0 +1,43 @@
+{
+ "key": "ordered-prosecutors-researcher-shinyhunters-suspect",
+ "score": 16.5,
+ "outlets": 2,
+ "tech": 5,
+ "my": false,
+ "age_h": 2.5,
+ "headline": "Dutch prosecutors say ShinyHunters hacking probe suspect ordered murder of Google researcher",
+ "first_seen": "2026-12-21T16:23:31+00:00",
+ "sources": [
+  {
+   "outlet": "Wired",
+   "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
+   "url": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
+   "date": "2026-12-21T16:23:31+00:00",
+   "summary": "Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.",
+   "image_url": "https://media.wired.com/photos/6b2951c335de1bf6a27a2c11/master/pass/Security_Suspected%20ShinyHunters%20Hacker%20Accused%20of%20Hiring%20a%20Hitman%20to%20Kill%20a%20Top%20Security%20Researcher_v1.png.jpg",
+   "readable": true,
+   "rel": 0.69
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Dutch prosecutors say ShinyHunters hacking probe suspect ordered murder of Google researcher",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMlFSYU5ObWktQlBYNmpwVnBrbjdiY205SENmdmhVcFRpYUhLSUV1bFFxRG8xM0RmZmFzSHNMQmt0Wkp6VW9qWURJX3pGNl9ZLWhkZFJwVS1RX2hCY0dJNERRd1pHWG9kUXRzVWVieWlHNzg5a0NvYURXV3NJQnlxb1MxV3hfRGdSOS13S1pBcjRoYnBMTFk0QjN6Z1Z6eG80VXFtQmJLcEMtQVd1ZEktLXd2SExvaEFDaXQzTHRSRGdsU2R1M0cwS2NxOA?oc=5",
+   "date": "2026-12-21T18:18:19+00:00",
+   "summary": "Dutch prosecutors say ShinyHunters hacking probe suspect ordered murder of Google researcher Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.69
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Dutch prosecutors allege ShinyHunters suspect ordered murder of Google security researcher.",
+  "outlets": 2
+ }
+}
