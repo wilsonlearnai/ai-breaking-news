@@ -1,15 +1,8 @@
 {
- "generated_myt": "2026-12-23T04:15+08:00",
+ "generated_myt": "2026-12-23T04:25+08:00",
  "top": [
   {
-   "key": "employees-huang-jensen-nvidia-tells",
-   "headline": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
-   "score": 44,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
-   "key": "daughter-experimental-openai-organize-wedding",
+   "key": "agents-daughter-experimental-organize-wedding",
    "headline": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
    "score": 43,
    "bar": 12,
@@ -23,11 +16,18 @@
    "outlets": 6
   },
   {
+   "key": "created-emergencies-jensen-nvidia-succession",
+   "headline": "Jensen Huang Says Nvidia Created Succession Plan for Emergencies",
+   "score": 36,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
    "key": "anthropic-autonomy-improvement-safeguards-unveils",
    "headline": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
-   "score": 35,
+   "score": 27,
    "bar": 12,
-   "outlets": 5
+   "outlets": 4
   },
   {
    "key": "china-chips-domestic-model-moonshot",
