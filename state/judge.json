@@ -1,11 +1,4 @@
 {
- "cyberattacks-derailed-games-researchers-video": {
-  "breaking": true,
-  "type": "research",
-  "audience_fit": 3,
-  "reason": "Tracebit research shows video games can distract AI agents running cyberattacks; new, covered by two outlets.",
-  "outlets": 2
- },
  "agents-communicate-microsoft-neuralese-worried": {
   "breaking": false,
   "type": "analysis",
@@ -2097,6 +2090,13 @@
   "type": "deal",
   "audience_fit": 3,
   "reason": "SAP acquiring Pigment, a software acquisition to boost its AI push, reported just now.",
+  "outlets": 1
+ },
+ "billion-catch-deal.-pigment-source": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "SAP reportedly acquiring Pigment for about $3 billion to boost AI push.",
   "outlets": 1
  }
 }

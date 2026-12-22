@@ -1,0 +1,33 @@
+{
+ "key": "billion-catch-deal.-pigment-source",
+ "score": 13.0,
+ "outlets": 1,
+ "tech": 5,
+ "my": false,
+ "age_h": 0.0,
+ "headline": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+ "first_seen": "2026-12-22T08:03:00+00:00",
+ "sources": [
+  {
+   "outlet": "CNBC",
+   "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+   "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+   "date": "2026-12-22T08:03:00+00:00",
+   "summary": "After spending tens of billions of dollars to build up a cloud portfolio, SAP is now opening its wallet in an attempt to play a bigger role in AI.",
+   "image_url": "",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "SAP reportedly acquiring Pigment for about $3 billion to boost AI push.",
+  "outlets": 1
+ }
+}

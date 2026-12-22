@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-22T16:01:30+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51005845680",
+ "generated_myt": "2026-12-22T16:07:00+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51006674871",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-22T16:01:30+08:00",
-   "secs": 23.9,
-   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-22T16:06:29+08:00",
+   "secs": 38.3,
+   "action": "Picked: SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion (1 outlet(s), AI: deal 4/5)",
+   "story_id": "20261222-1605-sap-looks-to-catch-up-in-ai-with-pigment"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-22T13:31:51+08:00",
-   "secs": 15.5,
-   "action": "Wrote 1 poster + caption (numbers · The one standalone fact is Moonshot AI's claim that Kimi K3.2 Flash runs on Huawei and Alibaba chips · One poster states the",
-   "story_id": "20261222-1331-china-s-moonshot-ai-says-new-model-can-r"
+   "last_myt": "2026-12-22T16:06:48+08:00",
+   "secs": 14.3,
+   "action": "Wrote 1 poster + caption (numbers · The single striking fact is SAP's exclusive talks to buy Pigment at a reported US$3B. · One poster: SAP in exclusive talks t",
+   "story_id": "20261222-1605-sap-looks-to-catch-up-in-ai-with-pigment"
   },
   "checker": {
-   "status": "held",
-   "last_myt": "2026-12-22T13:31:51+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-22T16:06:48+08:00",
    "secs": 0.0,
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'without any loss in model quality' (translate it into Chinese)",
-   "story_id": "20261222-1331-china-s-moonshot-ai-says-new-model-can-r"
+   "action": "All facts found in sources",
+   "story_id": "20261222-1605-sap-looks-to-catch-up-in-ai-with-pigment"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-22T13:32:05+08:00",
-   "secs": 1.3,
+   "last_myt": "2026-12-22T16:07:00+08:00",
+   "secs": 1.4,
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261222-1331-china-s-moonshot-ai-says-new-model-can-r"
+   "story_id": "20261222-1605-sap-looks-to-catch-up-in-ai-with-pigment"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T09:12:42+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261222-0911-nvidia-scandal-propels-congress-to-crack"
-  },
-  {
-   "at": "2026-12-22T09:16:35+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 36.7,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-22T09:41:20+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Asian shares drift as US chip curb sours AI mood (2 outlet(s), AI: market 4/5)",
-   "secs": 25.1,
-   "story_id": "20261222-0940-asian-shares-drift-as-us-chip-curb-sours"
-  },
-  {
-   "at": "2026-12-22T09:41:38+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is the US House approving broad chip export-control legislation. · One poster states the House ap",
-   "secs": 11.9,
-   "story_id": "20261222-0940-asian-shares-drift-as-us-chip-curb-sours"
-  },
   {
    "at": "2026-12-22T09:41:38+08:00",
    "agent": "checker",
@@ -525,6 +493,38 @@
    "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
    "secs": 23.9,
    "story_id": null
+  },
+  {
+   "at": "2026-12-22T16:06:29+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion (1 outlet(s), AI: deal 4/5)",
+   "secs": 38.3,
+   "story_id": "20261222-1605-sap-looks-to-catch-up-in-ai-with-pigment"
+  },
+  {
+   "at": "2026-12-22T16:06:48+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single striking fact is SAP's exclusive talks to buy Pigment at a reported US$3B. · One poster: SAP in exclusive talks t",
+   "secs": 14.3,
+   "story_id": "20261222-1605-sap-looks-to-catch-up-in-ai-with-pigment"
+  },
+  {
+   "at": "2026-12-22T16:06:48+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261222-1605-sap-looks-to-catch-up-in-ai-with-pigment"
+  },
+  {
+   "at": "2026-12-22T16:07:00+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 1.4,
+   "story_id": "20261222-1605-sap-looks-to-catch-up-in-ai-with-pigment"
   }
  ]
 }

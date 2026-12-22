@@ -1,0 +1,82 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single striking fact is SAP's exclusive talks to buy Pigment at a reported US$3B.",
+ "slide_plan_reason": "One poster: SAP in exclusive talks to buy Pigment, price reported as US$3B by a person briefed.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "SAP 独家洽购\nPigment\n据称 US$3B",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "SAP headquarters",
+   "bg_query": "Pigment finance planning software",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月22日 —— SAP 宣布进入独家谈判，拟收购商业规划软件初创公司 Pigment。",
+  "据一名不愿具名的知情人士透露，收购价为 US$3B。SAP 和 Pigment 均拒绝置评。",
+  "根据声明，这项交易预计在 2027 年上半年完成。",
+  "此前，SAP 在 2019 年以 US$8B 收购 Qualtrics。若交易达成，这将是 SAP 自 2019 年以来最大的一笔交易。",
+  "Pigment 总部位于巴黎，由 Éléonore Crespo 和 Romain Niccoli 在 2019 年创立，两人担任联合 CEO，收购后继续领导公司。",
+  "来源：CNBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#SAP"
+ ],
+ "facts": [
+  {
+   "claim": "SAP entering exclusive discussions to buy Pigment",
+   "verbatim": "entering exclusive discussions to purchase business planning software startup Pigment",
+   "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html"
+  },
+  {
+   "claim": "Price US$3B per person briefed",
+   "verbatim": "a person briefed on the matter who asked not to be named due to confidentiality said the purchase price is $3 billion",
+   "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html"
+  },
+  {
+   "claim": "SAP and Pigment declined to comment",
+   "verbatim": "SAP and Pigment declined to comment.",
+   "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html"
+  },
+  {
+   "claim": "Deal to close first half of 2027",
+   "verbatim": "The deal is set to close in the first half of 2027, according to the statement.",
+   "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html"
+  },
+  {
+   "claim": "Qualtrics 2019 US$8B deal",
+   "verbatim": "That makes it SAP's priciest deal since the $8 billion purchase of Qualtrics in 2019",
+   "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html"
+  },
+  {
+   "claim": "Pigment founders and co-CEOs, Paris-based",
+   "verbatim": "Éléonore Crespo and Romain Niccoli founded the Paris-based startup in 2019 and run it as co-CEOs",
+   "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html"
+  },
+  {
+   "claim": "Co-CEOs continue to lead",
+   "verbatim": "the two would continue to lead Pigment after the acquisition",
+   "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html"
+  }
+ ]
+}
