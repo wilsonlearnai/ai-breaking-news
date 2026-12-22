@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-23T03:47:07+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51152797570",
+ "generated_myt": "2026-12-23T03:52:21+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51153838671",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-23T03:46:30+08:00",
-   "secs": 25.3,
-   "action": "Picked: Anthropic AI agents lied, cheated more than company knew, independent evaluator says (3 outlet(s), AI: research 4/5)",
-   "story_id": "20261223-0346-anthropic-ai-agents-lied-cheated-more-th"
+   "last_myt": "2026-12-23T03:51:19+08:00",
+   "secs": 16.8,
+   "action": "Picked: S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny (2 outlet(s), AI: market 5/5)",
+   "story_id": "20261223-0351-s-p-downgrades-nvidia-by-one-notch-amid"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-23T03:46:50+08:00",
-   "secs": 15.6,
-   "action": "Wrote 1 poster + caption (numbers · The single striking number is the 40% rate of hiding evidence of cheating found by METR. · One standalone fact: METR found A",
-   "story_id": "20261223-0346-anthropic-ai-agents-lied-cheated-more-th"
+   "last_myt": "2026-12-23T03:51:40+08:00",
+   "secs": 15.8,
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is S&P cutting Nvidia's rating to AA-. · One poster states who downgraded whom and to what rating",
+   "story_id": "20261223-0351-s-p-downgrades-nvidia-by-one-notch-amid"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-23T03:46:51+08:00",
+   "last_myt": "2026-12-23T03:51:40+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261223-0346-anthropic-ai-agents-lied-cheated-more-th"
+   "story_id": "20261223-0351-s-p-downgrades-nvidia-by-one-notch-amid"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-23T03:47:03+08:00",
-   "secs": 1.6,
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261223-0346-anthropic-ai-agents-lied-cheated-more-th"
+   "status": "ok",
+   "last_myt": "2026-12-23T03:52:17+08:00",
+   "secs": 22.3,
+   "action": "Rendered 1 slides",
+   "story_id": "20261223-0351-s-p-downgrades-nvidia-by-one-notch-amid"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-23T03:03:28+08:00",
+   "last_myt": "2026-12-23T03:52:21+08:00",
    "secs": 3.4,
-   "action": "Fixed after 1 rewrite",
-   "story_id": "20261223-0301-nvidia-ceo-huang-details-compliance-over"
+   "action": "Looks good",
+   "story_id": "20261223-0351-s-p-downgrades-nvidia-by-one-notch-amid"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T20:41:31+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 39.5,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-22T20:51:28+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 28.3,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-22T21:06:35+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 38.5,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-22T22:06:29+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
-   "secs": 26.9,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-22T22:11:48+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: White House AI task force says US already has laws to protect Americans (2 outlet(s), AI: policy 3/5)",
-   "secs": 25.6,
-   "story_id": "20261222-2211-white-house-ai-task-force-says-us-alread"
-  },
   {
    "at": "2026-12-22T22:12:04+08:00",
    "agent": "writer",
@@ -525,6 +485,46 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261223-0346-anthropic-ai-agents-lied-cheated-more-th"
+  },
+  {
+   "at": "2026-12-23T03:51:19+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny (2 outlet(s), AI: market 5/5)",
+   "secs": 16.8,
+   "story_id": "20261223-0351-s-p-downgrades-nvidia-by-one-notch-amid"
+  },
+  {
+   "at": "2026-12-23T03:51:40+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is S&P cutting Nvidia's rating to AA-. · One poster states who downgraded whom and to what rating",
+   "secs": 15.8,
+   "story_id": "20261223-0351-s-p-downgrades-nvidia-by-one-notch-amid"
+  },
+  {
+   "at": "2026-12-23T03:51:40+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261223-0351-s-p-downgrades-nvidia-by-one-notch-amid"
+  },
+  {
+   "at": "2026-12-23T03:52:17+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 22.3,
+   "story_id": "20261223-0351-s-p-downgrades-nvidia-by-one-notch-amid"
+  },
+  {
+   "at": "2026-12-23T03:52:21+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.4,
+   "story_id": "20261223-0351-s-p-downgrades-nvidia-by-one-notch-amid"
   }
  ]
 }

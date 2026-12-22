@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "23 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "S&P 下调\nNvidia 评级\n至 AA-",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "object",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261223-0351-s-p-downgrades-nvidia-by-one-notch-amid/web_7a155255.jpg",
+   "credit": "图片：rawpixel",
+   "_src": "https://www.rawpixel.com/image/11176651/computer-chip-technology-image",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}
