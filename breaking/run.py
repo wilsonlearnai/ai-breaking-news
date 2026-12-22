@@ -22,7 +22,7 @@ def emit(**kv):
             for k, v in kv.items(): f.write(f"{k}={v}\n")
 
 def py(*a):
-    return subprocess.run([sys.executable, *map(str, a)], capture_output=True, text=True)
+    return subprocess.run([sys.executable, "-X", "faulthandler", *map(str, a)], capture_output=True, text=True)  # faulthandler: a native crash (exit -11) prints the Python stack
 
 def ensure_cli():
     # subscription mode: judge + writer call the Claude Code CLI (CLAUDE_CODE_OAUTH_TOKEN); install only when needed
@@ -181,8 +181,10 @@ def designer():
         if se: why = "photo search FAILED (" + se[-1][13:160].strip() + "), not a missing photo"
         agents.record("designer", "held", why, time.time() - t0, c["pid"]); return ctx(status="held", why=why)
     if a.returncode:
-        err = [l for l in (a.stderr or a.stdout).strip().splitlines() if l.strip() and not re.search(r"Warning|warn|onnxruntime|device_discovery|^\s+(g|px|im) ?=", l)]
-        why = f"render failed (exit {a.returncode}): " + (err[-1].strip() if err else "no error text")[:200]
+        lines = [l for l in (a.stderr or a.stdout).strip().splitlines() if l.strip() and not re.search(r"Warning|warn|onnxruntime|device_discovery|^\s+(g|px|im) ?=", l)]
+        crash = [l.strip() for l in lines if l.lstrip().startswith(("File ", "Fatal Python", "Current thread"))][-3:]  # faulthandler stack
+        crumb = [l for l in lines if l.startswith(("imgsearch", "cutout"))][-1:]
+        why = f"render failed (exit {a.returncode}): " + " | ".join(crumb + crash + lines[-1:])[:300]
         try: why += retry_later(out)  # a renderer crash is usually transient: try the story again at the next check (max 2 more)
         except Exception: pass
         agents.record("designer", "error", why, time.time() - t0, c["pid"]); return ctx(status="error", why=why)
