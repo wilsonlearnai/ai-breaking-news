@@ -1328,5 +1328,12 @@
   "status": "ready",
   "headline": "Italy's bid for EU-backed AI gigafactory at risk as state-backed firms balk, sources say",
   "why": ""
+ },
+ {
+  "id": "20261223-0301-nvidia-ceo-huang-details-compliance-over",
+  "at": "2026-12-23T03:01+08:00",
+  "status": "ready",
+  "headline": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks",
+  "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: \"There's leakages as the technology that we build i\" (translate it into Chinese))"
  }
 ]

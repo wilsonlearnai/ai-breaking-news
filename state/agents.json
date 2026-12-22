@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-23T02:16:12+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51133447855",
+ "generated_myt": "2026-12-23T03:03:28+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51143164118",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-23T02:16:12+08:00",
-   "secs": 16.4,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-23T03:02:15+08:00",
+   "secs": 38.9,
+   "action": "Picked: Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks (2 outlet(s), AI: policy 4/5)",
+   "story_id": "20261223-0301-nvidia-ceo-huang-details-compliance-over"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-23T02:12:10+08:00",
-   "secs": 22.6,
-   "action": "Wrote 1 poster + caption (numbers · One fact: Italy's EU AI gigafactory bid is at risk as state-backed firms balk. · The poster states only that state-backed fi",
-   "story_id": "20261223-0211-italy-s-bid-for-eu-backed-ai-gigafactory"
+   "last_myt": "2026-12-23T03:03:21+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261223-0301-nvidia-ceo-huang-details-compliance-over"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-23T02:12:10+08:00",
+   "last_myt": "2026-12-23T03:03:21+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261223-0211-italy-s-bid-for-eu-backed-ai-gigafactory"
+   "story_id": "20261223-0301-nvidia-ceo-huang-details-compliance-over"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-23T02:12:35+08:00",
-   "secs": 14.2,
+   "last_myt": "2026-12-23T03:03:08+08:00",
+   "secs": 14.1,
    "action": "Rendered 1 slides",
-   "story_id": "20261223-0211-italy-s-bid-for-eu-backed-ai-gigafactory"
+   "story_id": "20261223-0301-nvidia-ceo-huang-details-compliance-over"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-23T02:12:38+08:00",
-   "secs": 3.6,
-   "action": "Looks good",
-   "story_id": "20261223-0211-italy-s-bid-for-eu-backed-ai-gigafactory"
+   "last_myt": "2026-12-23T03:03:28+08:00",
+   "secs": 3.4,
+   "action": "Fixed after 1 rewrite",
+   "story_id": "20261223-0301-nvidia-ceo-huang-details-compliance-over"
   },
   "publisher": {
    "status": "ok",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T18:01:39+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 32.2,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-22T18:16:12+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 16.0,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-22T18:21:14+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 21.3,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-22T18:36:00+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: China threatens 'countermeasures' over new US chip restrictions (2 outlet(s), AI: policy 5/5)",
-   "secs": 588.3,
-   "story_id": "20261222-1826-china-threatens-countermeasures-over-new"
-  },
-  {
-   "at": "2026-12-22T18:36:21+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is China threatening countermeasures after the US passed AI chip export c · One poster: China vow",
-   "secs": 15.5,
-   "story_id": "20261222-1826-china-threatens-countermeasures-over-new"
-  },
-  {
-   "at": "2026-12-22T18:36:21+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261222-1826-china-threatens-countermeasures-over-new"
-  },
-  {
-   "at": "2026-12-22T18:36:40+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 1.5,
-   "story_id": "20261222-1826-china-threatens-countermeasures-over-new"
-  },
-  {
-   "at": "2026-12-22T18:36:47+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261222-1826-china-threatens-countermeasures-over-new"
-  },
   {
    "at": "2026-12-22T18:41:10+08:00",
    "agent": "scout",
@@ -525,6 +461,70 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 16.4,
    "story_id": null
+  },
+  {
+   "at": "2026-12-23T03:02:15+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks (2 outlet(s), AI: policy 4/5)",
+   "secs": 38.9,
+   "story_id": "20261223-0301-nvidia-ceo-huang-details-compliance-over"
+  },
+  {
+   "at": "2026-12-23T03:02:36+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single concrete action is Nvidia keeping ownership of some AI chip systems and renting them out · One standalone fact: H",
+   "secs": 15.1,
+   "story_id": "20261223-0301-nvidia-ceo-huang-details-compliance-over"
+  },
+  {
+   "at": "2026-12-23T03:02:36+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: \"There's leakages as the technology that we build i\" (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261223-0301-nvidia-ceo-huang-details-compliance-over"
+  },
+  {
+   "at": "2026-12-23T03:03:08+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 14.1,
+   "story_id": "20261223-0301-nvidia-ceo-huang-details-compliance-over"
+  },
+  {
+   "at": "2026-12-23T03:03:12+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: \"There's leakages as the technology that we bui",
+   "secs": 3.9,
+   "story_id": "20261223-0301-nvidia-ceo-huang-details-compliance-over"
+  },
+  {
+   "at": "2026-12-23T03:03:21+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261223-0301-nvidia-ceo-huang-details-compliance-over"
+  },
+  {
+   "at": "2026-12-23T03:03:21+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261223-0301-nvidia-ceo-huang-details-compliance-over"
+  },
+  {
+   "at": "2026-12-23T03:03:28+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Fixed after 1 rewrite",
+   "secs": 3.4,
+   "story_id": "20261223-0301-nvidia-ceo-huang-details-compliance-over"
   }
  ]
 }

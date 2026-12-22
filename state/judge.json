@@ -1,25 +1,4 @@
 {
- "analyst-earnings-estimates-guidance-nvidia": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 3,
-  "reason": "Analyst opinion suggesting Nvidia should cut guidance; speculative, not a concrete new event.",
-  "outlets": 1
- },
- "innovation-microsoft-president-public-trust": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Executive warning and call for action; opinion-style, no concrete new event.",
-  "outlets": 1
- },
- "2030-centre-demand-double-japan": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 3,
-  "reason": "JLL forecast report on data centre demand; projection, not a concrete new event.",
-  "outlets": 5
- },
  "100mw-capacity-centre-singapore-working": {
   "breaking": true,
   "type": "deal",
@@ -2098,5 +2077,26 @@
   "audience_fit": 3,
   "reason": "Italy's EU AI gigafactory bid at risk as state-backed firms hesitate.",
   "outlets": 2
+ },
+ "compliance-details-nvidia-overhaul-rebuild": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Nvidia CEO announces compliance overhaul, renting chip systems to track location and stop illegal exports.",
+  "outlets": 2
+ },
+ "concerns-downgrades-governance-nvidia-scrutiny": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 5,
+  "reason": "S&P downgrades Nvidia a notch over governance and export scrutiny.",
+  "outlets": 2
+ },
+ "agents-garrison-goals.-lovely-pursuing": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Opinion piece on AI agents' risks, not a new event.",
+  "outlets": 1
  }
 }
