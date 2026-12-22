@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-22T20:36:43+08:00",
+ "generated_myt": "2026-12-22T20:36:47+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51058831693",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-22T18:36:47+08:00",
+   "last_myt": "2026-12-22T20:36:47+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261222-1826-china-threatens-countermeasures-over-new"
+   "story_id": "20261222-2035-israel-signs-780-million-deal-with-nebiu"
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T15:36:31+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 27.4,
-   "story_id": null
-  },
   {
    "at": "2026-12-22T15:41:24+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 2.3,
+   "story_id": "20261222-2035-israel-signs-780-million-deal-with-nebiu"
+  },
+  {
+   "at": "2026-12-22T20:36:47+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261222-2035-israel-signs-780-million-deal-with-nebiu"
   }
  ]
