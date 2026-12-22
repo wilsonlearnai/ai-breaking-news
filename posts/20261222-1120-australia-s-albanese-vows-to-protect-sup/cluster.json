@@ -1,0 +1,73 @@
+{
+ "key": "albanese-australia-cyberattacks-protect-supply",
+ "score": 35,
+ "outlets": 5,
+ "tech": 3,
+ "my": false,
+ "age_h": 4.0,
+ "headline": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks",
+ "first_seen": "2026-12-21T23:18:14+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks",
+   "url": "https://www.channelnewsasia.com/world/australia-albanese-vows-protect-supply-chains-amid-cyberattacks-6731011",
+   "date": "2026-12-22T03:17:17+00:00",
+   "summary": "Australian authorities believe overseas criminal syndicates are behind many of the recent cyberattacks, with officials warning that a second wave could be coming.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--ErKEn9LG--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-22T015518Z_2_LYNXMPEMBL03H_RTROPTP_3_AUSTRALIA-CYBER.JPG?itok=d8HwsY0l",
+   "readable": true,
+   "rel": 0.83
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOanVuQm5zRTh2QUZRelJnZU8tUmp4b3d2bHRkZkxOd0pQUDc5YTNhWkctU1U4Z2g1YVF1U1Z6T21FN0xqX2xiejBvUVdZMjFwUnIyQTR1QjlLSTRpTzR1RXdFMGFiYm1rZThQUUpLVkljVl9KRjZDOHJMekFyelI2SWF3VTFtSDZyb2FHcWdScDFUZXRCVlRsWm8zNVRqckZlTDByR01HN0dkeG5BY3RZbzUxZl9WMGdXbjczRmxhY0ZCUQ?oc=5",
+   "date": "2026-12-22T01:55:32+00:00",
+   "summary": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.79
+  },
+  {
+   "outlet": "Straits Times Tech",
+   "title": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNG9BbUVubVhsaHVpSzF5Z1ZRZ0Z3RXUwWURHQjZuLWZVRDMzaUp2TjNBcnhPRU1XM1pHU0I5dktpTGIzVkFVbkJTZW9yTTZzTmJ3bGxxRDJ1eWo1Y2tEYy1zNmxMUDBJUUhFN3k5LXpoZjZrS3VTRFA1dFV0cWNrSFhaU3Z0WkZzR2xwNUVXMU1fdzRHTFJYTWNoNEZiOWZoWU1XRTBha0Nxd3IyRGc?oc=5",
+   "date": "2026-12-22T01:57:00+00:00",
+   "summary": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.79
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "Australia’s Albanese Vows Vigilance Against Hacking Wave",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/australia-faces-wave-of-scams-after-hacks-cyber-minister-says",
+   "date": "2026-12-21T23:18:14+00:00",
+   "summary": "Australia’s government vowed to be vigilant against the ongoing wave of cyberattacks, as the country reels from the hacks of government websites, supermarkets, retailers, wealth managers and other companies.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.63
+  },
+  {
+   "outlet": "NST",
+   "title": "Australia warns second wave of cyberattacks could be coming",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORndhQy16VjV6RWRxUTRnTDZwVUh4cEs4bjBzdTZUc1EtUWlBOTBka0tMbUM5c0w0M0p6T3EzZ0ZLZURBYjg5dS1LMlBMYmlpXzYtX2NPdmJ5NTlyQjRyQmZpeE1oc3JTbHlfa0xQS3AxYXR0MUdWUHYxSk5CcGVyUExhaWRhUE5xSlZUODN1Qm9UXzdLUENWWWU3TThnMFh6ajJoVURNeEF1Y3fSAbABQVVfeXFMTy1YWVM3RUdkNEFQRjNvamx5S0EwUWdtaDBHOUMzaE8ya0NTaWpDMExoRmRWR29xZXRtblQ5elJzX2x1ZGtTY1p5TDNTdmdMbjRRV29kWlJNYlA1SndWcFRaYmZGRVBmX19nVWhXWmdQS2lGdDB0RzhUd1hhY0dvUjRGcTZNWjQ0cVhJVzJqeHVPU0lYRWdibjVrcjczdnd4Y3ZSZFJkdTJvUlVRY2NMRWo?oc=5",
+   "date": "2026-12-22T00:25:50+00:00",
+   "summary": "Australia warns second wave of cyberattacks could be coming NST Online",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.51
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Wave of cyberattacks in Australia; PM vows supply chain protection, second wave warned.",
+  "outlets": 5
+ }
+}

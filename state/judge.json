@@ -41,13 +41,6 @@
   "reason": "Guardian explainer on unanswered questions after Huang's hearings; follow-up analysis, not a new concrete event.",
   "outlets": 1
  },
- "albanese-australia-cyberattacks-discuss-leaders": {
-  "breaking": false,
-  "type": "policy",
-  "audience_fit": 3,
-  "reason": "Planned meeting ahead of talks; no concrete new event yet, only intended discussion on cybersecurity.",
-  "outlets": 2
- },
  "apps-dear-download-fake-mobile": {
   "breaking": false,
   "type": "analysis",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "SpaceX caught Super Heavy booster on Flight 16 launch with 24 Starlink satellites today.",
   "outlets": 2
+ },
+ "albanese-australia-cyberattacks-protect-supply": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Wave of cyberattacks in Australia; PM vows supply chain protection, second wave warned.",
+  "outlets": 5
  }
 }
