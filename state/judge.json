@@ -1,11 +1,4 @@
 {
- "bubble-industry-kashkari-seeing-signs": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Fed official's opinion on AI bubble; commentary, no concrete event.",
-  "outlets": 4
- },
  "datacenters-environment-humans-significant-space": {
   "breaking": true,
   "type": "policy",
@@ -2098,5 +2091,12 @@
   "audience_fit": 3,
   "reason": "Watchdog reprimands HMRC over undisclosed 2023 hack affecting 8.5m taxpayers; newly reported, though breach is old.",
   "outlets": 1
+ },
+ "controls-export-passes-stocks-tightening": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "House passed bill tightening AI chip export controls; chip stocks fall, ASML warns of shortages.",
+  "outlets": 2
  }
 }
