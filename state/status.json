@@ -1,30 +1,18 @@
 {
- "generated_myt": "2026-12-23T03:52+08:00",
+ "generated_myt": "2026-12-23T04:51+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-23T03:50+08:00",
+ "last_run_myt": "2026-12-23T04:50+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.3,
  "stories_24h": {
-  "held": 23,
-  "ready": 7,
+  "held": 22,
+  "ready": 6,
   "error": 2
  },
  "stories": [
-  {
-   "at": "2026-12-22T04:20+08:00",
-   "status": "held",
-   "headline": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
-  {
-   "at": "2026-12-22T04:25+08:00",
-   "status": "ready",
-   "headline": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
-   "why": ""
-  },
   {
    "at": "2026-12-22T05:10+08:00",
    "status": "held",
