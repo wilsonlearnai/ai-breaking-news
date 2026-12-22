@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-22T13:02:11+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50976989923",
+ "generated_myt": "2026-12-22T13:06:13+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50977704252",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-22T13:01:37+08:00",
-   "secs": 31.0,
-   "action": "Picked: China's securities regulator vows to step up efforts against AI risks, state media says (3 outlet(s), AI: policy 3/5)",
-   "story_id": "20261222-1301-china-s-securities-regulator-vows-to-ste"
+   "last_myt": "2026-12-22T13:06:13+08:00",
+   "secs": 23.9,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T07:56:50+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 1.0,
-   "story_id": "20261222-0755-anthropic-debuts-new-models-with-controv"
-  },
   {
    "at": "2026-12-22T07:56:54+08:00",
    "agent": "publisher",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261222-1301-china-s-securities-regulator-vows-to-ste"
+  },
+  {
+   "at": "2026-12-22T13:06:13+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "secs": 23.9,
+   "story_id": null
   }
  ]
 }
