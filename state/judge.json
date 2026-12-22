@@ -1,11 +1,4 @@
 {
- "chatgpt-codex-elevated-error-rates": {
-  "breaking": true,
-  "type": "launch",
-  "audience_fit": 4,
-  "reason": "Ongoing ChatGPT and Codex outage with elevated errors affecting many users now.",
-  "outlets": 1
- },
  "australia-cyberattack-million-since-woolworths": {
   "breaking": true,
   "type": "security",
@@ -2097,6 +2090,13 @@
   "type": "legal",
   "audience_fit": 2,
   "reason": "Niche court case about AI-enhanced photo; minor, limited audience interest, not major news.",
+  "outlets": 2
+ },
+ "china-chip-countermeasures-restrictions-threatens": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 5,
+  "reason": "Congress passed expansive AI chip export curbs; China threatens countermeasures, allies criticise.",
   "outlets": 2
  }
 }

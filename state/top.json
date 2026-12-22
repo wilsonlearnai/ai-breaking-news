@@ -1,40 +1,40 @@
 {
- "generated_myt": "2026-12-22T18:20+08:00",
+ "generated_myt": "2026-12-22T18:26+08:00",
  "top": [
   {
    "key": "daughter-experimental-openai-organize-wedding",
    "headline": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-   "score": 47,
-   "bar": 12,
-   "outlets": 6
-  },
-  {
-   "key": "antitrust-blocking-exclusive-scrutiny-whatsapp",
-   "headline": "EXCLUSIVE: WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
-   "score": 43.3,
-   "bar": 12,
-   "outlets": 7
-  },
-  {
-   "key": "anthropic-autonomy-improvement-safeguards-unveils",
-   "headline": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
-   "score": 35,
+   "score": 39,
    "bar": 12,
    "outlets": 5
   },
   {
-   "key": "access-internal-offers-openai-powerful",
-   "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
-   "score": 34,
+   "key": "introducing-openai-voyager",
+   "headline": "Introducing OpenAI Voyager",
+   "score": 24,
    "bar": 12,
-   "outlets": 5
+   "outlets": 3
   },
   {
-   "key": "anthropic-controversial-models-research-restrictions",
-   "headline": "Anthropic debuts new models with controversial restrictions on AI research",
-   "score": 32,
+   "key": "concerns-control-nvidia-passes-senate",
+   "headline": "US Senate passes export-control bill amid Nvidia concerns",
+   "score": 22,
    "bar": 12,
-   "outlets": 5
+   "outlets": 2
+  },
+  {
+   "key": "employees-holiday-letter-tirelessly-trust.",
+   "headline": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+   "score": 22,
+   "bar": 12,
+   "outlets": 2
+  },
+  {
+   "key": "against-china-exports-measures-restrict",
+   "headline": "China vows measures against US laws to restrict AI chip exports",
+   "score": 18,
+   "bar": 12,
+   "outlets": 2
   }
  ]
 }

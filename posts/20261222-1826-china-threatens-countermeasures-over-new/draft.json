@@ -1,0 +1,97 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is China threatening countermeasures after the US passed AI chip export control bills.",
+ "slide_plan_reason": "One poster: China vows countermeasures over the new US chip export legislation.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "中国威胁反制\n美国通过\nAI chip 新法",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Nvidia AI chip",
+   "bg_query": "United States Capitol",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "北京，12月22日 —— 中国商务部发言人表示，若美国一意孤行，中国将坚决采取反制措施，此前美国国会议员通过收紧 AI chip 出口管制的立法。",
+  "商务部发言人称，该法案「过度泛化国家安全概念」，并严重破坏国际经贸秩序。发言人形容这些措施「性质恶劣」。",
+  "其中的 CHIP Security Act 将建立机制，核实出口 chip 的所在位置，并要求获授权的 chip 出口商报告任何疑似转运。AI Overwatch Act 将让国会对美国商务部的 chip 出口决定拥有更大监督权。MATCH Act 则寻求对美国盟友施加类似的出口限制。",
+  "法案现交由总统 Donald Trump 签署成法或否决。",
+  "欧盟委员会主席 Ursula von der Leyen 批评该立法。荷兰首相 Rob Jetten 称 MATCH Act「没有必要」。",
+  "来源：CNA / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#芯片"
+ ],
+ "facts": [
+  {
+   "claim": "China accused the US and threatened countermeasures after lawmakers passed chip export control legislation on Dec 22",
+   "verbatim": "China accused the United States on Tuesday (Dec 22) of undermining international rules and threatened \"countermeasures\" after US lawmakers passed legislation to tighten export controls on chips crucial to AI.",
+   "url": "https://www.channelnewsasia.com/east-asia/china-threatens-countermeasures-new-us-chip-restrictions-egregious-6731696"
+  },
+  {
+   "claim": "Commerce ministry said bill overstretches national security",
+   "verbatim": "the new Bill \"overstretches the concept of 'national security' and seriously undermines the international economic and trade order\".",
+   "url": "https://www.channelnewsasia.com/east-asia/china-threatens-countermeasures-new-us-chip-restrictions-egregious-6731696"
+  },
+  {
+   "claim": "Spokesperson called measures egregious and vowed countermeasures",
+   "verbatim": "China's commerce ministry spokesperson called the measures \"egregious in nature\" and said they \"disregard international rules\".",
+   "url": "https://www.channelnewsasia.com/east-asia/china-threatens-countermeasures-new-us-chip-restrictions-egregious-6731696"
+  },
+  {
+   "claim": "China will take countermeasures if US insists",
+   "verbatim": "If the United States insists on going its own way, China will resolutely take countermeasures to firmly safeguard its national sovereignty",
+   "url": "https://www.channelnewsasia.com/east-asia/china-threatens-countermeasures-new-us-chip-restrictions-egregious-6731696"
+  },
+  {
+   "claim": "CHIP Security Act details",
+   "verbatim": "the CHIP Security Act, would establish a mechanism to verify the location of chips intended for export. It would also require authorised chip exporters to report any suspected diversion.",
+   "url": "https://www.channelnewsasia.com/east-asia/china-threatens-countermeasures-new-us-chip-restrictions-egregious-6731696"
+  },
+  {
+   "claim": "AI Overwatch Act details",
+   "verbatim": "A second Bill, the AI Overwatch Act, would give Congress greater oversight of US Commerce Department decisions on chip exports.",
+   "url": "https://www.channelnewsasia.com/east-asia/china-threatens-countermeasures-new-us-chip-restrictions-egregious-6731696"
+  },
+  {
+   "claim": "MATCH Act details",
+   "verbatim": "The third, the MATCH Act, seeks to impose similar export restrictions on US allies, particularly on shipments to China.",
+   "url": "https://www.channelnewsasia.com/east-asia/china-threatens-countermeasures-new-us-chip-restrictions-egregious-6731696"
+  },
+  {
+   "claim": "Package heads to Trump",
+   "verbatim": "The package now heads to Trump, who has staunchly defended Nvidia and Huang, to sign into law or veto.",
+   "url": "https://www.channelnewsasia.com/east-asia/china-threatens-countermeasures-new-us-chip-restrictions-egregious-6731696"
+  },
+  {
+   "claim": "Von der Leyen criticised legislation",
+   "verbatim": "EU chief Ursula von der Leyen criticised the legislation, saying the move \"would introduce extraterritorial export control measures.",
+   "url": "https://www.channelnewsasia.com/east-asia/china-threatens-countermeasures-new-us-chip-restrictions-egregious-6731696"
+  },
+  {
+   "claim": "Dutch PM called MATCH Act unnecessary",
+   "verbatim": "Dutch Prime Minister Rob Jetten called the MATCH Act \"unnecessary\" in a statement on X late Monday",
+   "url": "https://www.channelnewsasia.com/east-asia/china-threatens-countermeasures-new-us-chip-restrictions-egregious-6731696"
+  }
+ ]
+}

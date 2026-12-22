@@ -1,0 +1,43 @@
+{
+ "key": "china-chip-countermeasures-restrictions-threatens",
+ "score": 13,
+ "outlets": 2,
+ "tech": 5,
+ "my": false,
+ "age_h": 4.1,
+ "headline": "China threatens 'countermeasures' over new US chip restrictions",
+ "first_seen": "2026-12-22T06:21:43+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "China threatens 'countermeasures' over new US chip restrictions",
+   "url": "https://www.channelnewsasia.com/east-asia/china-threatens-countermeasures-new-us-chip-restrictions-egregious-6731696",
+   "date": "2026-12-22T08:38:57+00:00",
+   "summary": "Washington's push to tighten AI chip export controls has drawn criticism not just from China but also from its European allies.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--F5PT91pH--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-21T213655Z_1_LYNXMPEMBK1Q3_RTROPTP_3_NVIDIA-CEO-LUTNICK-CHINA.JPG?itok=-7JRi1WN",
+   "readable": true,
+   "rel": 0.77
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "China Slams US ‘Frenzy’ of Chip Curbs, Vows Countermeasures",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty",
+   "date": "2026-12-22T06:21:43+00:00",
+   "summary": "China slammed expansive new chip curbs passed by Congress and threatened to retaliate, accusing Washington of coercion and infringing on other nations’ sovereignty.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.54
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 5,
+  "reason": "Congress passed expansive AI chip export curbs; China threatens countermeasures, allies criticise.",
+  "outlets": 2
+ }
+}
