@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-22T17:20+08:00",
+ "generated_myt": "2026-12-22T17:25+08:00",
  "top": [
   {
-   "key": "agents-daughter-experimental-organize-wedding",
+   "key": "daughter-experimental-openai-organize-wedding",
    "headline": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
    "score": 47,
    "bar": 12,
@@ -23,7 +23,7 @@
    "outlets": 5
   },
   {
-   "key": "agents-internal-models-openai-powerful",
+   "key": "access-internal-models-powerful-script",
    "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
    "score": 34,
    "bar": 12,
@@ -32,7 +32,7 @@
   {
    "key": "antitrust-blocking-exclusive-scrutiny-whatsapp",
    "headline": "EXCLUSIVE: WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
-   "score": 32.3,
+   "score": 32.2,
    "bar": 12,
    "outlets": 5
   }

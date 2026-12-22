@@ -1,11 +1,4 @@
 {
- "anthropic-concerned-industry-technology-unpredictable": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 3,
-  "reason": "Interview comments and opinion from Amodei; no concrete new event or announcement.",
-  "outlets": 1
- },
  "bubble-industry-kashkari-seeing-signs": {
   "breaking": false,
   "type": "analysis",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "New Reuters exclusive: India antitrust scrutiny of WhatsApp blocking rival AI agents.",
   "outlets": 3
+ },
+ "8.5m-failed-hackers-stole-taxpayers": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Watchdog reprimands HMRC over undisclosed 2023 hack affecting 8.5m taxpayers; newly reported, though breach is old.",
+  "outlets": 1
  }
 }
