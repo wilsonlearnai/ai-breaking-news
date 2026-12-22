@@ -1,0 +1,81 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One sourced action: China's CSRC vows to step up efforts against AI risks in capital markets.",
+ "slide_plan_reason": "The poster states the CSRC's pledge on AI risks, the single standalone fact in the sources.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "中国证监会\n誓加强防范\n资本市场 AI 风险",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters / The Straits Times",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "China Securities Regulatory Commission building",
+   "bg_query": "Shanghai Lujiazui financial district",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "上海，12月22日 —— 中国证监会（CSRC）誓言加强力度，减轻 AI 对资本市场公平性和系统安全构成的风险。",
+  "据 China Securities Journal 报道，CSRC 科技监管副主任 Liu Tiebin 在一场行业会议上表示，AI 的使用增加了数据泄露风险，也让投资者更难辨别虚假信息。",
+  "Liu 说，中国应建立全面的风险防范体系，加强 encryption，并推动在投资中安全合规地使用 AI。",
+  "Liu 表示，在核心业务中部署或升级 AI agents 之前，必须先通过安全评估。他也说，监管机构应打击以 AI 进行股票推荐和散播虚假信息的非法行为。",
+  "来源：CNA / Reuters / The Straits Times"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#中国证监会"
+ ],
+ "facts": [
+  {
+   "claim": "CSRC vows to increase efforts against AI risks to fairness and system security in capital markets",
+   "verbatim": "China's securities regulator has vowed to increase efforts to mitigate risks posed by AI to fairness and system security in capital markets",
+   "url": "https://www.channelnewsasia.com/east-asia/chinas-securities-regulator-vows-step-up-efforts-against-ai-risks-state-media-says-6731186"
+  },
+  {
+   "claim": "Liu Tiebin is deputy director of technology supervision at CSRC; reported by China Securities Journal",
+   "verbatim": "Liu Tiebin, deputy director of technology supervision at the China Securities Regulatory Commission (CSRC)",
+   "url": "https://www.channelnewsasia.com/east-asia/chinas-securities-regulator-vows-step-up-efforts-against-ai-risks-state-media-says-6731186"
+  },
+  {
+   "claim": "AI increased data breach risks and made fake information harder to identify",
+   "verbatim": "Liu told an industry conference that the use of AI has increased data breach risks.",
+   "url": "https://www.channelnewsasia.com/east-asia/chinas-securities-regulator-vows-step-up-efforts-against-ai-risks-state-media-says-6731186"
+  },
+  {
+   "claim": "Fake information harder for investors to identify",
+   "verbatim": "It has also made it harder for investors to identify fake information as well as to identify risks and responsibility.",
+   "url": "https://www.channelnewsasia.com/east-asia/chinas-securities-regulator-vows-step-up-efforts-against-ai-risks-state-media-says-6731186"
+  },
+  {
+   "claim": "Build risk prevention system, strengthen encryption, safe AI use",
+   "verbatim": "Liu said China should build a sweeping risk prevention system, strengthen encryption and promote the safe and compliant use of AI in investment.",
+   "url": "https://www.channelnewsasia.com/east-asia/chinas-securities-regulator-vows-step-up-efforts-against-ai-risks-state-media-says-6731186"
+  },
+  {
+   "claim": "Security assessments prerequisite for AI agents in core business",
+   "verbatim": "Liu said security assessments should be a prerequisite for deploying or upgrading AI agents in core business operations",
+   "url": "https://www.channelnewsasia.com/east-asia/chinas-securities-regulator-vows-step-up-efforts-against-ai-risks-state-media-says-6731186"
+  },
+  {
+   "claim": "Crack down on illegal AI stock recommendations and false information",
+   "verbatim": "crack down on the illegal use of AI for stock recommendations and false information dissemination.",
+   "url": "https://www.channelnewsasia.com/east-asia/chinas-securities-regulator-vows-step-up-efforts-against-ai-risks-state-media-says-6731186"
+  }
+ ]
+}

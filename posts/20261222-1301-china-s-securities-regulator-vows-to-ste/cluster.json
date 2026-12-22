@@ -1,0 +1,53 @@
+{
+ "key": "against-china-efforts-regulator-securities",
+ "score": 22.8,
+ "outlets": 3,
+ "tech": 4,
+ "my": false,
+ "age_h": 1.2,
+ "headline": "China's securities regulator vows to step up efforts against AI risks, state media says",
+ "first_seen": "2026-12-22T03:48:55+00:00",
+ "sources": [
+  {
+   "outlet": "Reuters",
+   "title": "China's securities regulator vows to step up efforts against AI risks, state media says",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYThtRzVFWEl0UFNIOTRkdHFONmIxQWlYaG9YTk1wUTRYMWN3NHA3bWhWSGU2UjdkSmhpQm1acXgtQ1M2aWczbUVocGJSTGlKSVpIRTNnUkl3OE5tNlhLSlNGSFVIQkdSZ1FTQXVTWVF2LXVXTy03VktlclhfNlFxaUFmdkhKN19kbHZrREgzem9qa0VIX3VXSWhScFdtYmZteEhyc29TX3dIZFA0aElmV2dNdjhGWE9xMjFQM2JBaVBuaVpmZ3VnSEdR?oc=5",
+   "date": "2026-12-22T03:48:55+00:00",
+   "summary": "China's securities regulator vows to step up efforts against AI risks, state media says Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Straits Times Tech",
+   "title": "China’s securities regulator vows to step up efforts against AI risks, state media says",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb1ZjT2ZuTXBBa2N5MmtWZFdTTjNFV3Q4VVBGT3pTSXR0aFFmMElhc2xESXNCaG9QeEtPT2ZCQTNGdUQ5RE9MZ3NmZFQ1THBORlNMV2RoNzQ1NmpKTTlnZDlDVDlGOEQzeTY3NTllQzg4bkd4b0J1WTdPS29SLUN2OGtCdktGeXBjLVpjM3hzczItODB3cTlBVk5adWVaa2t5N1hpbmlHSUdnZjZoYmZCandZY0pCTHlfUm1kVTg1Q0JEUjA0QVlRYw?oc=5",
+   "date": "2026-12-22T04:42:00+00:00",
+   "summary": "China’s securities regulator vows to step up efforts against AI risks, state media says The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "China's securities regulator vows to step up efforts against AI risks, state media says",
+   "url": "https://www.channelnewsasia.com/east-asia/chinas-securities-regulator-vows-step-up-efforts-against-ai-risks-state-media-says-6731186",
+   "date": "2026-12-22T04:50:00+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--QJWkhigQ--/c_crop,h_449,w_799,x_1,y_42/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-22T034820Z_1_LYNXMPEMBL06U_RTROPTP_3_AI-HEALTH-ANXIETY.JPG?itok=RLdQSb0I",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "China's securities regulator pledges stronger action on AI risks, reported 1 hour ago.",
+  "outlets": 3
+ }
+}
