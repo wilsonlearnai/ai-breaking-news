@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-22T09:42:20+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50946772486",
+ "generated_myt": "2026-12-22T09:46:12+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50947539809",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-22T09:41:20+08:00",
-   "secs": 25.1,
-   "action": "Picked: Asian shares drift as US chip curb sours AI mood (2 outlet(s), AI: market 4/5)",
-   "story_id": "20261222-0940-asian-shares-drift-as-us-chip-curb-sours"
+   "status": "skipped",
+   "last_myt": "2026-12-22T09:46:12+08:00",
+   "secs": 19.9,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T05:11:59+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261222-0510-anthropic-launches-claude-opus-5-6-and-s"
-  },
   {
    "at": "2026-12-22T05:16:19+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhO5dC8FCpw/",
    "secs": null,
    "story_id": "20261222-0940-asian-shares-drift-as-us-chip-curb-sours"
+  },
+  {
+   "at": "2026-12-22T09:46:12+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 19.9,
+   "story_id": null
   }
  ]
 }
