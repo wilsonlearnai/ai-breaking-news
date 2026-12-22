@@ -1,11 +1,4 @@
 {
- "azure-flags-microsoft-outage-services": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 5,
-  "reason": "Global Azure outage across 60+ regions including Malaysia, happened hours ago, widely impactful.",
-  "outlets": 2
- },
  "affecting-including-malaysia-microsoft-regions": {
   "breaking": true,
   "type": "security",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "Israel government signs $780M AI computing deal with Nebius, reported just now by Reuters.",
   "outlets": 2
+ },
+ "chalamet-democrats-guardrails-praise-timoth": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Celebrity SNL remark and political reaction; no concrete AI event or policy change.",
+  "outlets": 1
  }
 }

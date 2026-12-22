@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-22T20:36:47+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51058831693",
+ "generated_myt": "2026-12-22T20:41:31+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51059834687",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-22T20:36:13+08:00",
-   "secs": 21.8,
-   "action": "Picked: Israel signs $780 million deal with Nebius for AI computing power (2 outlet(s), AI: deal 4/5)",
-   "story_id": "20261222-2035-israel-signs-780-million-deal-with-nebiu"
+   "last_myt": "2026-12-22T20:41:31+08:00",
+   "secs": 39.5,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T15:41:24+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
-   "secs": 31.4,
-   "story_id": null
-  },
   {
    "at": "2026-12-22T15:46:13+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261222-2035-israel-signs-780-million-deal-with-nebiu"
+  },
+  {
+   "at": "2026-12-22T20:41:31+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "secs": 39.5,
+   "story_id": null
   }
  ]
 }
