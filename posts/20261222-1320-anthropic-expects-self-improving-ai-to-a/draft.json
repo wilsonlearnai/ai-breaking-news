@@ -1,0 +1,65 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single fact is FT's report that Anthropic expects self-improving AI as early as next summer.",
+ "slide_plan_reason": "One attributed report with a concrete timeline stands alone as the poster.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "据 FT 报道\nAnthropic 预计\n明夏现自我改进AI",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / CNA / Financial Times",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Anthropic Claude app",
+   "bg_query": "Anthropic headquarters San Francisco",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月22日 —— 据 Financial Times 周二报道，Anthropic 预计最早明年夏天出现能大幅自我改进、无需人类干预的 AI 系统。",
+  "FT 引述 Anthropic 内部估计称，公司预计 recursive self-improvement 技术到明年年中，能够创造出可执行最具经济价值工作的 AI model。",
+  "Reuters 表示暂时无法证实这份报道。",
+  "来源：Reuters / CNA / Financial Times"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Anthropic"
+ ],
+ "facts": [
+  {
+   "claim": "Anthropic expects self-improving AI as early as next summer, per FT, citing internal estimates",
+   "verbatim": "Anthropic expects to see AI systems capable of significantly improving themselves without human intervention as early as next summer",
+   "url": "https://www.channelnewsasia.com/business/anthropic-expects-self-improving-ai-arrive-next-summer-ft-reports-6731336"
+  },
+  {
+   "claim": "FT reported on Tuesday citing internal estimates",
+   "verbatim": "the Financial Times reported on Tuesday, citing the company's internal estimates",
+   "url": "https://www.channelnewsasia.com/business/anthropic-expects-self-improving-ai-arrive-next-summer-ft-reports-6731336"
+  },
+  {
+   "claim": "Models doing most economically valuable work by middle of next year",
+   "verbatim": "capable of creating AI models that can perform the most economically valuable work by the middle of next year",
+   "url": "https://www.channelnewsasia.com/business/anthropic-expects-self-improving-ai-arrive-next-summer-ft-reports-6731336"
+  },
+  {
+   "claim": "Reuters could not verify",
+   "verbatim": "Reuters could not immediately verify the report.",
+   "url": "https://www.channelnewsasia.com/business/anthropic-expects-self-improving-ai-arrive-next-summer-ft-reports-6731336"
+  }
+ ]
+}

@@ -1,11 +1,4 @@
 {
- "amazon-everyone.-humanoids-robots-wants": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Profile-style feature on Fauna Robotics' goals; no concrete new event.",
-  "outlets": 1
- },
  "britain-deliveries-frontline-packages-sodden": {
   "breaking": false,
   "type": "analysis",
@@ -2098,5 +2091,12 @@
   "audience_fit": 3,
   "reason": "China's securities regulator pledges stronger action on AI risks, reported 1 hour ago.",
   "outlets": 3
+ },
+ "anthropic-arrive-expects-improving-summer": {
+  "breaking": true,
+  "type": "research",
+  "audience_fit": 4,
+  "reason": "Anthropic reportedly expects self-improving AI by next summer, per FT via Reuters; fresh report.",
+  "outlets": 2
  }
 }
