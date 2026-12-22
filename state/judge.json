@@ -1,11 +1,4 @@
 {
- "attacks-companies-gumtree-latest-premier": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 4,
-  "reason": "New wave of data breaches hit Premier Inn, Gumtree, Jet2, Wizz Air after Ryanair.",
-  "outlets": 1
- },
  "companies-cyberattack-onslaught-racing-shuffling": {
   "breaking": false,
   "type": "analysis",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "Wave of cyberattacks in Australia; PM vows supply chain protection, second wave warned.",
   "outlets": 5
+ },
+ "against-albanese-australia-hacking-vigilance": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Cyberattack wave hits Australian government, supermarkets, retailers; PM responds, second wave feared.",
+  "outlets": 2
  }
 }

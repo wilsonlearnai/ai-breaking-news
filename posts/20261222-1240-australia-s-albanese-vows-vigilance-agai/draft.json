@@ -1,0 +1,78 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The 90+ organisations hit in December is the single striking number.",
+ "slide_plan_reason": "One poster states the count of Australian organisations hit by cyber incidents.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "澳洲逾90家机构\n12月遭网络\n攻击事件",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Woolworths supermarket Australia",
+   "bg_query": "Australian Signals Directorate",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "悉尼，12月22日 —— 据 IronSights 编制的名单，12月已有逾 90 家澳洲机构遭网络攻击事件波及。",
+  "IronSights 是澳洲网络安全公司。过去两周，零售、银行、医疗和服务业，以及联邦和州政府部门都遭到攻击。",
+  "Woolworths 是澳洲最大超市，供应链受影响，部分货架空缺。其网购服务已停两周，预计新年前难以恢复。",
+  "澳洲总理 Albanese 表示，政府正尽一切努力保护消费者和企业，让供应链在圣诞节至新年期间持续运作。",
+  "澳洲信号局 (Australian Signals Directorate) 局长 Abigail Bradshaw 说，大部分事件相信涉及海外的网络犯罪分子。",
+  "网络安全部长 Tony Burke 警告，可能出现第二波网络攻击。",
+  "来源：CNA / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "More than 90 organisations hit in December per IronSights",
+   "verbatim": "More than 90 Australian organisations have been hit by cyber incidents in December, according to a list compiled by Australian cybersecurity company IronSights.",
+   "url": "https://www.channelnewsasia.com/world/australia-albanese-vows-protect-supply-chains-amid-cyberattacks-6731011"
+  },
+  {
+   "claim": "Sectors affected over two weeks",
+   "verbatim": "Australian businesses have faced a spate of cyberattacks over the past two weeks, affecting the retail, banking, healthcare and services sectors, as well as federal and state government departments.",
+   "url": "https://www.channelnewsasia.com/world/australia-albanese-vows-protect-supply-chains-amid-cyberattacks-6731011"
+  },
+  {
+   "claim": "Woolworths disruption",
+   "verbatim": "Its online shopping services have been unavailable for two weeks and are unlikely to be restored before the new year.",
+   "url": "https://www.channelnewsasia.com/world/australia-albanese-vows-protect-supply-chains-amid-cyberattacks-6731011"
+  },
+  {
+   "claim": "Albanese statement",
+   "verbatim": "his government was doing everything possible to protect consumers and businesses and keep supply chains running through Christmas and into the new year",
+   "url": "https://www.channelnewsasia.com/world/australia-albanese-vows-protect-supply-chains-amid-cyberattacks-6731011"
+  },
+  {
+   "claim": "Bradshaw on overseas criminals",
+   "verbatim": "most reported incidents believed to involve sophisticated cybercriminals based overseas.",
+   "url": "https://www.channelnewsasia.com/world/australia-albanese-vows-protect-supply-chains-amid-cyberattacks-6731011"
+  },
+  {
+   "claim": "Burke second wave",
+   "verbatim": "Cyber Security Minister Tony Burke warned Tuesday that a second wave of cyberattacks could be coming",
+   "url": "https://www.channelnewsasia.com/world/australia-albanese-vows-protect-supply-chains-amid-cyberattacks-6731011"
+  }
+ ]
+}
