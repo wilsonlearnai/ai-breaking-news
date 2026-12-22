@@ -1,11 +1,4 @@
 {
- "airlines-cyberattack-external-provider-service": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 3,
-  "reason": "New cyberattack on LOT Polish Airlines' external service provider reported an hour ago.",
-  "outlets": 2
- },
  "affair-answers-jensen-looming-questions": {
   "breaking": false,
   "type": "analysis",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "Moonshot AI announces new model running on domestic Chinese chips, relevant to AI chip race.",
   "outlets": 3
+ },
+ "bankers-central-inflation-mettle-test": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Forward-looking outlook piece on central banking in 2027; no concrete new event.",
+  "outlets": 2
  }
 }
