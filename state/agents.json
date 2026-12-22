@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-23T02:13:01+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51132346060",
+ "generated_myt": "2026-12-23T02:16:12+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51133447855",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-23T02:11:41+08:00",
-   "secs": 32.9,
-   "action": "Picked: Italy's bid for EU-backed AI gigafactory at risk as state-backed firms balk, sources say (2 outlet(s), AI: policy 3/5)",
-   "story_id": "20261223-0211-italy-s-bid-for-eu-backed-ai-gigafactory"
+   "status": "skipped",
+   "last_myt": "2026-12-23T02:16:12+08:00",
+   "secs": 16.4,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T17:41:10+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 15.1,
-   "story_id": null
-  },
   {
    "at": "2026-12-22T18:01:39+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhQq0kRjemk/",
    "secs": null,
    "story_id": "20261223-0211-italy-s-bid-for-eu-backed-ai-gigafactory"
+  },
+  {
+   "at": "2026-12-23T02:16:12+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 16.4,
+   "story_id": null
   }
  ]
 }
