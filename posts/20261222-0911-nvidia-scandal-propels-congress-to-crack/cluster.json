@@ -1,0 +1,43 @@
+{
+ "key": "congress-exports-nvidia-propels-scandal",
+ "score": 16.9,
+ "outlets": 2,
+ "tech": 8,
+ "my": false,
+ "age_h": 2.1,
+ "headline": "Nvidia scandal propels Congress to crack down on chip exports",
+ "first_seen": "2026-12-21T23:05:26+00:00",
+ "sources": [
+  {
+   "outlet": "The Verge",
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "date": "2026-12-21T23:05:26+00:00",
+   "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.64
+  },
+  {
+   "outlet": "The Edge Malaysia",
+   "title": "AI chip curbs passed by Congress in wake of Nvidia scandal",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1Q2VQX01sNDV4R2U3SW1PcnNrSWdXSDBZTEJmTTFLb1ItbEtncVlybVFwUWFBdWotaF9qY1ZaUmFKYXJ5YzdHbHR0ejFWcFY2?oc=5",
+   "date": "2026-12-22T01:01:29+00:00",
+   "summary": "AI chip curbs passed by Congress in wake of Nvidia scandal The Edge Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.64
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 5,
+  "reason": "Congress passed three AI chip export control bills 331-0 after Nvidia security scandal; heads to Trump.",
+  "outlets": 2
+ }
+}

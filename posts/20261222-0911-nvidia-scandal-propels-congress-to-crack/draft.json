@@ -1,0 +1,78 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The 331-0 House vote on three chip export bills is the single striking number.",
+ "slide_plan_reason": "One poster states the 331-0 vote sending three chip export control bills to Trump.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "众议院331-0\n通过3项芯片\n出口管制法案",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Verge / The Edge Malaysia",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "United States Capitol building",
+   "bg_query": "Nvidia headquarters Santa Clara",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿，12月22日 —— 美国众议院以 331-0 投票通过一套芯片出口管制法案，送交总统 Donald Trump。",
+  "法案包括 AI OVERWATCH Act、MATCH Act 和 Chip Security Act。参议院早前已以一致同意方式通过。",
+  "The Verge 报道，这些法案将加强国会对芯片出口的监督，增加对芯片制造设备的限制，并要求先进芯片具备出口前检查位置的机制。",
+  "Trump 是否会签署法案目前未明朗，白宫未立即回应置评请求。",
+  "「This is just the first step of many we will take against Nvidia, Huang, and anyone else who sells us out by sending our most advanced chips, manufacturing equipment, and other critical technology to China.」候任参议院多数党领袖 Chuck Schumer 在声明中说。",
+  "此前，Nvidia 上个月底表示，将要求美国以外的 neocloud 客户使用追踪工具，掌握其产品的去向。",
+  "来源：The Verge / The Edge Malaysia"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#芯片出口"
+ ],
+ "facts": [
+  {
+   "claim": "House voted 331-0 to send three chip export bills to the president",
+   "verbatim": "The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act to the president.",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+  },
+  {
+   "claim": "Senate passed by unanimous consent",
+   "verbatim": "It followed the Senate’s passage of the legislation by unanimous consent",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+  },
+  {
+   "claim": "Bills' content",
+   "verbatim": "the bills would give Congress stronger oversight of chip exports, increase restrictions on manufacturing equipment to make chips, and require advanced chips to have mechanisms to check their location before export.",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+  },
+  {
+   "claim": "Trump signing unclear, White House no comment",
+   "verbatim": "It’s not yet clear whether Trump will sign the package, and the White House did not immediately respond to a request for comment",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+  },
+  {
+   "claim": "Schumer quote",
+   "verbatim": "“This is just the first step of many we will take against Nvidia, Huang, and anyone else who sells us out by sending our most advanced chips, manufacturing equipment, and other critical technology to China,” incoming Senate Majority Leader Chuck Schumer (D-NY) said in a statement.",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+  },
+  {
+   "claim": "Nvidia tracking tool requirement",
+   "verbatim": "Nvidia said late last month that it would require neocloud customers outside the US to use a tracking tool to keep tabs on where its products end up.",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+  }
+ ]
+}

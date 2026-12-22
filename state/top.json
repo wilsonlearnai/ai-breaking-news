@@ -1,19 +1,19 @@
 {
- "generated_myt": "2026-12-22T09:06+08:00",
+ "generated_myt": "2026-12-22T09:11+08:00",
  "top": [
   {
-   "key": "chip-controls-export-passes-senate",
-   "headline": "US Senate passes new chip export controls",
-   "score": 47,
-   "bar": 12,
-   "outlets": 6
-  },
-  {
-   "key": "arrange-experiment-openai-virtual-wedding",
+   "key": "agents-arrange-experiment-virtual-wedding",
    "headline": "OpenAI halts experiment after agents arrange virtual wedding",
    "score": 46,
    "bar": 12,
    "outlets": 7
+  },
+  {
+   "key": "concerns-control-export-passes-senate",
+   "headline": "US Senate passes export-control bill amid Nvidia concerns",
+   "score": 40,
+   "bar": 12,
+   "outlets": 5
   },
   {
    "key": "employees-huang-jensen-nvidia-tells",
@@ -23,7 +23,7 @@
    "outlets": 4
   },
   {
-   "key": "access-internal-offers-powerful-script",
+   "key": "access-agents-internal-models-powerful",
    "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
    "score": 34,
    "bar": 12,

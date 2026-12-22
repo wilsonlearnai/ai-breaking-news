@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-22T08:56:12+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50939664294",
+ "generated_myt": "2026-12-22T09:12:37+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50942041385",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-22T08:56:12+08:00",
-   "secs": 16.1,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-22T09:11:49+08:00",
+   "secs": 24.7,
+   "action": "Picked: Nvidia scandal propels Congress to crack down on chip exports (2 outlet(s), AI: policy 5/5)",
+   "story_id": "20261222-0911-nvidia-scandal-propels-congress-to-crack"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-22T08:51:34+08:00",
-   "secs": 21.0,
-   "action": "Wrote 1 poster + caption (numbers · One concrete action: US lawmakers unanimously passed a chip export bill combining three bills. · The unanimous passage of th",
-   "story_id": "20261222-0850-us-lawmakers-pass-chip-export-restrictio"
+   "last_myt": "2026-12-22T09:12:09+08:00",
+   "secs": 13.9,
+   "action": "Wrote 1 poster + caption (numbers · The 331-0 House vote on three chip export bills is the single striking number. · One poster states the 331-0 vote sending th",
+   "story_id": "20261222-0911-nvidia-scandal-propels-congress-to-crack"
   },
   "checker": {
-   "status": "ok",
-   "last_myt": "2026-12-22T08:51:34+08:00",
+   "status": "held",
+   "last_myt": "2026-12-22T09:12:09+08:00",
    "secs": 0.0,
-   "action": "All facts found in sources",
-   "story_id": "20261222-0850-us-lawmakers-pass-chip-export-restrictio"
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'This is just the first step of many we will take a' (translate it into Chinese)",
+   "story_id": "20261222-0911-nvidia-scandal-propels-congress-to-crack"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-22T08:51:45+08:00",
-   "secs": 1.1,
+   "last_myt": "2026-12-22T09:12:37+08:00",
+   "secs": 9.7,
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261222-0850-us-lawmakers-pass-chip-export-restrictio"
+   "story_id": "20261222-0911-nvidia-scandal-propels-congress-to-crack"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T04:22:05+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261222-0420-introducing-claude-opus-5-6-and-claude-s"
-  },
-  {
-   "at": "2026-12-22T04:26:19+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday lett (3 outlet(s), AI: people 4/5)",
-   "secs": 25.3,
-   "story_id": "20261222-0425-nvidia-ceo-jensen-huang-vows-to-work-tir"
-  },
-  {
-   "at": "2026-12-22T04:26:40+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Huang's holiday email to Nvidia staff saying he let them down and will · One poster states Hua",
-   "secs": 15.9,
-   "story_id": "20261222-0425-nvidia-ceo-jensen-huang-vows-to-work-tir"
-  },
-  {
-   "at": "2026-12-22T04:26:40+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261222-0425-nvidia-ceo-jensen-huang-vows-to-work-tir"
-  },
   {
    "at": "2026-12-22T04:27:04+08:00",
    "agent": "designer",
@@ -525,6 +493,38 @@
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "secs": 16.1,
    "story_id": null
+  },
+  {
+   "at": "2026-12-22T09:11:49+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Nvidia scandal propels Congress to crack down on chip exports (2 outlet(s), AI: policy 5/5)",
+   "secs": 24.7,
+   "story_id": "20261222-0911-nvidia-scandal-propels-congress-to-crack"
+  },
+  {
+   "at": "2026-12-22T09:12:09+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The 331-0 House vote on three chip export bills is the single striking number. · One poster states the 331-0 vote sending th",
+   "secs": 13.9,
+   "story_id": "20261222-0911-nvidia-scandal-propels-congress-to-crack"
+  },
+  {
+   "at": "2026-12-22T09:12:09+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'This is just the first step of many we will take a' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261222-0911-nvidia-scandal-propels-congress-to-crack"
+  },
+  {
+   "at": "2026-12-22T09:12:37+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 9.7,
+   "story_id": "20261222-0911-nvidia-scandal-propels-congress-to-crack"
   }
  ]
 }
