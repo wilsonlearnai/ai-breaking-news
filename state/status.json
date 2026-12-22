@@ -1,24 +1,18 @@
 {
- "generated_myt": "2026-12-22T19:26+08:00",
+ "generated_myt": "2026-12-22T20:21+08:00",
  "workflow_state": "active",
- "runs_1h": 13,
- "last_run_myt": "2026-12-22T19:25+08:00",
+ "runs_1h": 12,
+ "last_run_myt": "2026-12-22T20:20+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
- "max_gap_min": 5.4,
+ "max_gap_min": 5.3,
  "stories_24h": {
-  "held": 31,
+  "held": 30,
   "ready": 8,
   "error": 2
  },
  "stories": [
-  {
-   "at": "2026-12-21T20:16+08:00",
-   "status": "held",
-   "headline": "Nvidia’s troubles spur shareholder push for boardroom changes",
-   "why": "no real photo found for the poster"
-  },
   {
    "at": "2026-12-21T20:45+08:00",
    "status": "held",
