@@ -1,24 +1,18 @@
 {
- "generated_myt": "2026-12-22T21:16+08:00",
+ "generated_myt": "2026-12-22T22:13+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-22T21:15+08:00",
+ "last_run_myt": "2026-12-22T22:10+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.3,
  "stories_24h": {
-  "ready": 8,
-  "held": 29,
+  "held": 30,
+  "ready": 7,
   "error": 2
  },
  "stories": [
-  {
-   "at": "2026-12-21T22:01+08:00",
-   "status": "ready",
-   "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
-   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: \"We're intentionally starting with a small number o\" (translate it into Chinese))"
-  },
   {
    "at": "2026-12-21T22:21+08:00",
    "status": "held",
@@ -246,6 +240,12 @@
    "status": "held",
    "headline": "Israel signs $780 million deal with Nebius for AI computing power",
    "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-22T22:11+08:00",
+   "status": "held",
+   "headline": "White House AI task force says US already has laws to protect Americans",
+   "why": "no real photo found for the poster"
   }
  ],
  "failing_feeds": {},
