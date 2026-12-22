@@ -1,0 +1,54 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is S&P cutting Nvidia's rating to 'AA-'.",
+ "slide_plan_reason": "One poster states the downgrade of Nvidia to 'AA-' by S&P Global Ratings.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "S&P 下调\nNvidia 评级\n至 AA-",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Nvidia chip",
+   "bg_query": "Nvidia headquarters Santa Clara",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月22日 —— S&P Global Ratings 将 Nvidia 的评级下调至 \"AA-\"。",
+  "S&P 在数日前曾指出这家 chip 巨头存在 governance 风险。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "S&P Global Ratings downgraded Nvidia's rating to AA- after flagging governance risks",
+   "verbatim": "S&P Global Ratings on Tuesday downgraded Nvidia's rating to \"AA-\" days after flagging governance risks at the chip giant.",
+   "url": "https://www.channelnewsasia.com/business/sp-downgrades-nvidia-rating-aa-6732576"
+  },
+  {
+   "claim": "Date of the news is Dec 22",
+   "verbatim": "Dec 22 : S&P Global Ratings on Tuesday downgraded Nvidia's rating to \"AA-\"",
+   "url": "https://www.channelnewsasia.com/business/sp-downgrades-nvidia-rating-aa-6732576"
+  }
+ ]
+}

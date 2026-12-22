@@ -1,11 +1,4 @@
 {
- "challenge-foreign-homegrown-launch-service": {
-  "breaking": true,
-  "type": "launch",
-  "audience_fit": 3,
-  "reason": "South Korea government to launch free national AI service, challenging foreign AI rivals; fresh Reuters report.",
-  "outlets": 2
- },
  "anthropic-know-models-warns-work": {
   "breaking": false,
   "type": "analysis",
@@ -2097,6 +2090,13 @@
   "type": "policy",
   "audience_fit": 4,
   "reason": "US House unanimously passes bill restricting China's access to advanced AI chips, rebuking Trump.",
+  "outlets": 2
+ },
+ "downgrades-nvidia-rating": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 4,
+  "reason": "S&P cut Nvidia's credit rating to AA-, a fresh move involving a major chip giant.",
   "outlets": 2
  }
 }

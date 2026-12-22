@@ -1,0 +1,43 @@
+{
+ "key": "downgrades-nvidia-rating",
+ "score": 18.9,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.1,
+ "headline": "S&P downgrades Nvidia rating to 'AA-'",
+ "first_seen": "2026-12-22T17:12:31+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "S&P downgrades Nvidia rating to 'AA-'",
+   "url": "https://www.channelnewsasia.com/business/sp-downgrades-nvidia-rating-aa-6732576",
+   "date": "2026-12-22T17:12:31+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--AgVabdCe--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-22T171231Z_1_LYNXMPEMBL1FH_RTROPTP_3_INTEL-CHINA.JPG?itok=Ky7nVB3Y",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "S&P downgrades Nvidia rating to 'AA-'",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHY0MV9sMHRpdVFMSUtKWl92cnpqSjJmc1dLVHVGN1dhLUNNNEpqMEY1eWxKaHowb3IwOW1Ha3lhQXVuUUp2LWpseHRHRVdlNDY2NUotX29YU0UtVlRTaHI1Zm1TR01uNkR0b2RESEF6ZG1hNWJrX1JSc2JNd1JPLTFPdGs?oc=5",
+   "date": "2026-12-22T17:13:43+00:00",
+   "summary": "S&P downgrades Nvidia rating to 'AA-' Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 4,
+  "reason": "S&P cut Nvidia's credit rating to AA-, a fresh move involving a major chip giant.",
+  "outlets": 2
+ }
+}
