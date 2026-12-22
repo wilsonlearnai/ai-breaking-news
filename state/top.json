@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-22T15:36+08:00",
+ "generated_myt": "2026-12-22T15:40+08:00",
  "top": [
   {
-   "key": "daughter-experimental-openai-organize-wedding",
+   "key": "create-daughter-experimental-organize-wedding",
    "headline": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
    "score": 35,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "internal-models-offers-openai-powerful",
+   "key": "access-internal-models-powerful-script",
    "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
    "score": 34,
    "bar": 12,
@@ -23,18 +23,18 @@
    "outlets": 5
   },
   {
-   "key": "albanese-australia-chains-cyberattacks-protect",
-   "headline": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks",
-   "score": 31,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
    "key": "employees-huang-jensen-nvidia-tells",
    "headline": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
    "score": 30,
    "bar": 12,
    "outlets": 3
+  },
+  {
+   "key": "anthropic-autonomy-improvement-safeguards-unveils",
+   "headline": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
+   "score": 27,
+   "bar": 12,
+   "outlets": 4
   }
  ]
 }
