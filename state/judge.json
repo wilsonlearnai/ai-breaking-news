@@ -1,11 +1,4 @@
 {
- "cancels-flights-indigo-microsoft-services": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 5,
-  "reason": "Microsoft services outage forced IndiGo flight cancellations; wide impact, hours old, Malaysian coverage.",
-  "outlets": 5
- },
  "challenge-foreign-homegrown-launch-service": {
   "breaking": true,
   "type": "launch",
@@ -2098,5 +2091,12 @@
   "audience_fit": 2,
   "reason": "Newsletter-style reflection on AI's job impact; opinion/feature, no concrete new event.",
   "outlets": 1
+ },
+ "control-emphatic-export-rebuke-unanimously": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "US House unanimously passes bill restricting China's access to advanced AI chips, rebuking Trump.",
+  "outlets": 2
  }
 }

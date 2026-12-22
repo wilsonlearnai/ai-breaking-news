@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "23 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "美国众议院\n331-0通过\nchip出口法案",
+   "layout": "poster",
+   "source": "The Guardian / CNBC",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261223-0105-us-house-unanimously-passes-export-contr/web_9a724c48.jpg",
+   "credit": "图片：rawpixel",
+   "_src": "https://www.rawpixel.com/image/7690476/united-states-capitol",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261223-0105-us-house-unanimously-passes-export-contr/web_b8933149.jpg",
+   "bg_credit": "背景：Wikimedia Commons",
+   "_bg_src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261223-0105-us-house-unanimously-passes-export-contr/cut_main.png"
+  }
+ ]
+}

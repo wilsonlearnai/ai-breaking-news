@@ -1,0 +1,43 @@
+{
+ "key": "control-emphatic-export-rebuke-unanimously",
+ "score": 23.8,
+ "outlets": 2,
+ "tech": 9,
+ "my": false,
+ "age_h": 2.2,
+ "headline": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+ "first_seen": "2026-12-22T14:55:11+00:00",
+ "sources": [
+  {
+   "outlet": "The Guardian",
+   "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+   "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+   "date": "2026-12-22T14:55:11+00:00",
+   "summary": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence technology in a move fueled by the backlash to the recent Nvidia scandal. The House of Representatives unanimously passed the Export Controls Modernization Act a day after it secured unanimous passage in the ",
+   "image_url": "https://i.guim.co.uk/img/media/ace011b19c9fd6fad8465216fbd7977934b2405e/503_0_4899_3918/master/4899.jpg?width=140&quality=85&auto=format&fit=max&s=5ad08de680775bab77ba59423e90465a",
+   "readable": true,
+   "rel": 0.65
+  },
+  {
+   "outlet": "CNBC",
+   "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+   "date": "2026-12-22T17:04:39+00:00",
+   "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.65
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "US House unanimously passes bill restricting China's access to advanced AI chips, rebuking Trump.",
+  "outlets": 2
+ }
+}

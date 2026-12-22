@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and has a clear hook. The picture is the problem: a sepia Capitol engraving sits in a hard-edged box on top of the Nvidia background, and it looks like a messy double image.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The front image is an old sepia engraving of the Capitol cut out as a hard-edged rectangle. It is pasted over the Nvidia building background, and the sign behind it is partly covered (\"CIA\", \"2788\"). The two images clash and look like a ghosted double image. The result looks unprofessional.",
+   "fix": "Use one clean, modern photo of the US Capitol, or blend the cut-out properly with no visible rectangular edges. Alternatively use a clear Nvidia or chip photo with no overlay."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
