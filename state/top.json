@@ -1,15 +1,22 @@
 {
- "generated_myt": "2026-12-22T21:01+08:00",
+ "generated_myt": "2026-12-22T21:05+08:00",
  "top": [
   {
-   "key": "create-daughter-experimental-organize-wedding",
+   "key": "agents-daughter-experimental-organize-wedding",
    "headline": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
    "score": 47,
    "bar": 12,
    "outlets": 6
   },
   {
-   "key": "agents-internal-openai-powerful-script",
+   "key": "anthropic-autonomy-improvement-safeguards-unveils",
+   "headline": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
+   "score": 35,
+   "bar": 12,
+   "outlets": 5
+  },
+  {
+   "key": "agents-internal-offers-powerful-select",
    "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
    "score": 34,
    "bar": 12,
@@ -23,18 +30,11 @@
    "outlets": 5
   },
   {
-   "key": "anthropic-controversial-debuts-research-restrictions",
+   "key": "anthropic-controversial-models-research-restrictions",
    "headline": "Anthropic debuts new models with controversial restrictions on AI research",
    "score": 32,
    "bar": 12,
    "outlets": 5
-  },
-  {
-   "key": "employees-huang-jensen-nvidia-tells",
-   "headline": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
-   "score": 30,
-   "bar": 12,
-   "outlets": 3
   }
  ]
 }

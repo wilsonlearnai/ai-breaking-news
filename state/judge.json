@@ -1,11 +1,4 @@
 {
- "affecting-including-malaysia-microsoft-regions": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 5,
-  "reason": "Ongoing Azure global outage across 60+ regions including Malaysia, hitting many users and services.",
-  "outlets": 3
- },
  "across-microsoft-multiple-outage-regions": {
   "breaking": true,
   "type": "security",
@@ -2097,6 +2090,13 @@
   "type": "analysis",
   "audience_fit": 2,
   "reason": "Celebrity SNL remark and political reaction; no concrete AI event or policy change.",
+  "outlets": 1
+ },
+ "everything-hospitals-makes-nurses-pushing": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Feature on nurses' complaints about hospital AI tools; no concrete new event.",
   "outlets": 1
  }
 }
