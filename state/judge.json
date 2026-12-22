@@ -1,11 +1,4 @@
 {
- "internet-jingoistic-slop-video-viking": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Cultural commentary on a viral AI video; feature, not a concrete new event.",
-  "outlets": 1
- },
  "cyberattacks-derailed-games-researchers-video": {
   "breaking": true,
   "type": "research",
@@ -2098,5 +2091,12 @@
   "audience_fit": 2,
   "reason": "Think tank warning about AI's fiscal risk to UK; report/opinion, not a concrete event.",
   "outlets": 4
+ },
+ "catchup-looks-pigment-play-purchase": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 3,
+  "reason": "SAP acquiring Pigment, a software acquisition to boost its AI push, reported just now.",
+  "outlets": 1
  }
 }
