@@ -1,11 +1,4 @@
 {
- "agents-communicate-microsoft-neuralese-worried": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 3,
-  "reason": "Explainer on a term from Microsoft's warning; not a concrete new event.",
-  "outlets": 1
- },
  "hikers-human-keeps-stranding-wilderness": {
   "breaking": false,
   "type": "analysis",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "SAP reportedly acquiring Pigment for about $3 billion to boost AI push.",
   "outlets": 1
+ },
+ "organisations-preparedness-public-strengthen-threat": {
+  "breaking": false,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "General advisory urging cyber preparedness; no concrete new event or incident reported.",
+  "outlets": 3
  }
 }
