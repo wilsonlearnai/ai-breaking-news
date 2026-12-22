@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-23T07:05+08:00",
+ "generated_myt": "2026-12-23T07:10+08:00",
  "top": [
   {
    "key": "create-daughter-experimental-organize-wedding",
@@ -23,18 +23,18 @@
    "outlets": 4
   },
   {
-   "key": "anthropic-autonomy-improvement-safeguards-unveils",
-   "headline": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
-   "score": 35,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
    "key": "anthropic-cheated-company-evaluator-independent",
    "headline": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
    "score": 31,
    "bar": 12,
    "outlets": 4
+  },
+  {
+   "key": "china-chips-domestic-model-moonshot",
+   "headline": "China’s Moonshot AI says new model can run on domestic chips",
+   "score": 27,
+   "bar": 12,
+   "outlets": 5
   }
  ]
 }
