@@ -1,11 +1,4 @@
 {
- "hikers-human-keeps-stranding-wilderness": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Feature on chatbot-planned hikes going wrong; no single new event.",
-  "outlets": 1
- },
  "anthropic-concerned-industry-technology-unpredictable": {
   "breaking": false,
   "type": "analysis",
@@ -2097,6 +2090,13 @@
   "type": "policy",
   "audience_fit": 3,
   "reason": "General advisory urging cyber preparedness; no concrete new event or incident reported.",
+  "outlets": 3
+ },
+ "antitrust-blocking-exclusive-scrutiny-whatsapp": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 4,
+  "reason": "New Reuters exclusive: India antitrust scrutiny of WhatsApp blocking rival AI agents.",
   "outlets": 3
  }
 }

@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and the hook is clear. The layout has no blank areas and no stray English sentences. The one problem is the cropped WhatsApp logo and wordmark used as the picture. The automatic fact_check finding is not repeated here.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: caption has an untranslated English phrase: \"Meta's policy confers on Meta an unreviewable disc\" (translate it into Chinese)",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 0,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The photo is a close-up of the WhatsApp logo with the 'WhatsApp' wordmark. The icon is cropped at the edges, and the wordmark is cut off at the left edge and blurred. It is a logo and wordmark picture, not a news image.",
+   "fix": "Replace it with a photo without a cropped logo or wordmark. For example, use the Competition Commission of India building or a phone screen with no readable brand text. If the logo stays, show the whole icon uncropped."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

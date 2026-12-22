@@ -1,0 +1,53 @@
+{
+ "key": "antitrust-blocking-exclusive-scrutiny-whatsapp",
+ "score": 24.8,
+ "outlets": 3,
+ "tech": 4,
+ "my": false,
+ "age_h": 0.2,
+ "headline": "EXCLUSIVE: WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
+ "first_seen": "2026-12-22T08:40:03+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Exclusive-WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
+   "url": "https://www.channelnewsasia.com/business/exclusive-whatsapp-hit-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-6731711",
+   "date": "2026-12-22T08:40:03+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--p8rkIqUt--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-22T084003Z_1_LYNXMPEMBL0K3_RTROPTP_3_META-INDIA-ANTITRUST.JPG?itok=3pu4TbYN",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "EXCLUSIVE: WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQblVwSHZTdWpsVWg1VFg4RUF3YUQ4X1BidHFuaG5xRDNKZjhUbTgwMDQ0YVpKU2REdWI0Tl9JZmprb2s1bzVzRmRWeUlINmZuQV9qUDRTbG1aTjF1UE1RckxGZk1neTBDUE9IaE5pdUY0MklmQTdCZDVqVmVHSFVqeUdtVmw3WnUyLXZEMlFDX1dRZXB5Wi1QbE90dWd6YVZodDRodW1ZdGJKdzFoeXhIcF9oRTN3dURPQWc?oc=5",
+   "date": "2026-12-22T08:41:42+00:00",
+   "summary": "EXCLUSIVE: WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Edge Malaysia",
+   "title": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5QRTdWR1Z1bjZVNHlfRjJBejJrM1Fqbi0yTWRSZEdmdTl3STBXYjFTZHdZeWJCWkdtdUtCRFFTbFpaeVZjRW56UkZCLWgtVHJ3?oc=5",
+   "date": "2026-12-22T08:45:19+00:00",
+   "summary": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents The Edge Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 4,
+  "reason": "New Reuters exclusive: India antitrust scrutiny of WhatsApp blocking rival AI agents.",
+  "outlets": 3
+ }
+}

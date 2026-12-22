@@ -1,0 +1,81 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": true,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "India's antitrust watchdog examining Meta's blocking of rival AI agents on WhatsApp is the single standalone fact.",
+ "slide_plan_reason": "One poster states the CCI scrutiny of Meta's WhatsApp AI agent ban, labelled as an unproven allegation.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "印度审查 Meta\n封锁对手\nAI agent",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / CNA / The Edge Malaysia",
+   "hero": "",
+   "sub": "指控，未证实",
+   "bg_wiki": "",
+   "front_query": "Competition Commission of India building New Delhi",
+   "bg_query": "Meta headquarters Menlo Park",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "新德里，12月22日 —— 印度反垄断机构 Competition Commission of India (CCI) 将审查 Meta 在 WhatsApp 封锁对手 AI agent 的指控，文件显示。",
+  "非营利组织 Together We Fight Society 在 12月19日提交保密文件，指控 Meta 滥用市场主导地位，并要求发出临时命令，在审查期间解除禁令。该组织指，对手 AI agent 在 12月14日被 WhatsApp 封锁，Muse 两天后进入印度。",
+  "该组织在文件中指，Meta 的政策让 Meta 对哪些竞争对手的产品可以在 WhatsApp 上使用，拥有不受审查的酌情权。",
+  "早前，Meta 的政策也在欧盟、巴西和英国引来反垄断审查。英国竞争监管机构上周下令 Meta 在调查期间允许对手 agent。Meta 在其他市场反驳有关挑战，称市场上有许多 AI 选择。CCI、Instinct 和该组织未回应 Reuters 的置评请求。",
+  "来源：Reuters / CNA / The Edge Malaysia"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Meta"
+ ],
+ "facts": [
+  {
+   "claim": "India's antitrust watchdog will examine allegations Meta abuses dominant position by blocking rival AI agents on WhatsApp",
+   "verbatim": "India's antitrust watchdog will examine allegations that Meta is abusing its dominant position in the country by blocking rival AI agents on WhatsApp, documents show",
+   "url": "https://www.channelnewsasia.com/business/exclusive-whatsapp-hit-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-6731711"
+  },
+  {
+   "claim": "December 19 filing by Together We Fight Society seeking interim order",
+   "verbatim": "follows a December 19 confidential filing by the non-profit group Together We Fight Society. The group accuses Meta of abusing its dominant position and is seeking an interim order that would lift the ban",
+   "url": "https://www.channelnewsasia.com/business/exclusive-whatsapp-hit-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-6731711"
+  },
+  {
+   "claim": "Blocked December 14, Muse entered India two days later",
+   "verbatim": "rival AI agents were blocked from WhatsApp on December 14, and Muse entered India two days later.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-whatsapp-hit-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-6731711"
+  },
+  {
+   "claim": "Filing says policy gives Meta unreviewable discretion",
+   "verbatim": "confers on Meta an unreviewable discretion over which of its competitors' products are permitted (on WhatsApp),\" the non-profit argues in its filing.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-whatsapp-hit-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-6731711"
+  },
+  {
+   "claim": "Scrutiny in EU, Brazil, Britain; UK ordered Meta to allow rival agents",
+   "verbatim": "Meta's policy has also drawn antitrust scrutiny in the EU, Brazil and Britain. In Britain, the competition regulator last week ordered Meta to allow rival agents while the investigation is ongoing.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-whatsapp-hit-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-6731711"
+  },
+  {
+   "claim": "No response to comment requests",
+   "verbatim": "The CCI, Instinct and Together We Fight Society did not respond to Reuters requests for comment.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-whatsapp-hit-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-6731711"
+  },
+  {
+   "claim": "Meta contested in other markets",
+   "verbatim": "Meta has contested antitrust challenges on the same subject in other markets, arguing that there are many AI",
+   "url": "https://www.channelnewsasia.com/business/exclusive-whatsapp-hit-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-6731711"
+  }
+ ]
+}
