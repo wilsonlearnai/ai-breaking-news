@@ -1,30 +1,18 @@
 {
- "generated_myt": "2026-12-23T04:51+08:00",
+ "generated_myt": "2026-12-23T05:46+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-23T04:50+08:00",
+ "last_run_myt": "2026-12-23T05:45+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.3,
  "stories_24h": {
-  "held": 22,
   "ready": 6,
+  "held": 20,
   "error": 2
  },
  "stories": [
-  {
-   "at": "2026-12-22T05:10+08:00",
-   "status": "held",
-   "headline": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
-  {
-   "at": "2026-12-22T05:16+08:00",
-   "status": "held",
-   "headline": "Anthropic and OpenAI announce new models as safety debate intensifies",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
   {
    "at": "2026-12-22T06:01+08:00",
    "status": "ready",
