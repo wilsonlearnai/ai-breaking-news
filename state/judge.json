@@ -1,11 +1,4 @@
 {
- "agencies-energy-exclusive-hacking-patent": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 4,
-  "reason": "New AI-driven hacking wave hits US space, energy and patent agencies, per Reuters exclusive.",
-  "outlets": 2
- },
  "anthropic-divide-oracle-tech-trade": {
   "breaking": false,
   "type": "market",
@@ -2098,5 +2091,12 @@
   "audience_fit": 2,
   "reason": "Opinion piece on GST; mixed summaries, no concrete new event or tech angle.",
   "outlets": 2
+ },
+ "forcing-otherwise-replaced-seniorize-workers": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Feature on AI changing entry-level work; no concrete new event.",
+  "outlets": 1
  }
 }
