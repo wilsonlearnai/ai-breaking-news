@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-22T20:31:42+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51057875746",
+ "generated_myt": "2026-12-22T20:36:43+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51058831693",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-22T20:31:42+08:00",
-   "secs": 42.6,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-22T20:36:13+08:00",
+   "secs": 21.8,
+   "action": "Picked: Israel signs $780 million deal with Nebius for AI computing power (2 outlet(s), AI: deal 4/5)",
+   "story_id": "20261222-2035-israel-signs-780-million-deal-with-nebiu"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-22T18:36:21+08:00",
-   "secs": 15.5,
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is China threatening countermeasures after the US passed AI chip export c · One poster: China vow",
-   "story_id": "20261222-1826-china-threatens-countermeasures-over-new"
+   "last_myt": "2026-12-22T20:36:24+08:00",
+   "secs": 6.2,
+   "action": "Wrote 1 poster + caption (numbers · The US$780M six-year deal is the single striking fact. · One poster states who signed the deal with whom and its value.)",
+   "story_id": "20261222-2035-israel-signs-780-million-deal-with-nebiu"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-22T18:36:21+08:00",
+   "last_myt": "2026-12-22T20:36:24+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261222-1826-china-threatens-countermeasures-over-new"
+   "story_id": "20261222-2035-israel-signs-780-million-deal-with-nebiu"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-22T18:36:40+08:00",
-   "secs": 1.5,
+   "last_myt": "2026-12-22T20:36:43+08:00",
+   "secs": 2.3,
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261222-1826-china-threatens-countermeasures-over-new"
+   "story_id": "20261222-2035-israel-signs-780-million-deal-with-nebiu"
   },
   "reviewer": {
    "status": "error",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T14:56:27+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 15.2,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-22T15:02:05+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 62.0,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-22T15:11:34+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 22.5,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-22T15:16:26+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 15.2,
-   "story_id": null
-  },
   {
    "at": "2026-12-22T15:36:31+08:00",
    "agent": "scout",
@@ -525,6 +493,38 @@
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "secs": 42.6,
    "story_id": null
+  },
+  {
+   "at": "2026-12-22T20:36:13+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Israel signs $780 million deal with Nebius for AI computing power (2 outlet(s), AI: deal 4/5)",
+   "secs": 21.8,
+   "story_id": "20261222-2035-israel-signs-780-million-deal-with-nebiu"
+  },
+  {
+   "at": "2026-12-22T20:36:24+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The US$780M six-year deal is the single striking fact. · One poster states who signed the deal with whom and its value.)",
+   "secs": 6.2,
+   "story_id": "20261222-2035-israel-signs-780-million-deal-with-nebiu"
+  },
+  {
+   "at": "2026-12-22T20:36:24+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261222-2035-israel-signs-780-million-deal-with-nebiu"
+  },
+  {
+   "at": "2026-12-22T20:36:43+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 2.3,
+   "story_id": "20261222-2035-israel-signs-780-million-deal-with-nebiu"
   }
  ]
 }

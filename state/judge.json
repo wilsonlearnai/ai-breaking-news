@@ -1,11 +1,4 @@
 {
- "banks-bounce-central-nvidia-stocks": {
-  "breaking": false,
-  "type": "market",
-  "audience_fit": 3,
-  "reason": "General Asia market wrap ahead of central banks and Nvidia; no concrete tech event.",
-  "outlets": 6
- },
  "azure-flags-microsoft-outage-services": {
   "breaking": true,
   "type": "security",
@@ -2098,5 +2091,12 @@
   "audience_fit": 3,
   "reason": "Year-end trend overview of model rollouts, not a concrete new event.",
   "outlets": 1
+ },
+ "computing-israel-million-nebius-power": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "Israel government signs $780M AI computing deal with Nebius, reported just now by Reuters.",
+  "outlets": 2
  }
 }

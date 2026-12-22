@@ -1,0 +1,43 @@
+{
+ "key": "computing-israel-million-nebius-power",
+ "score": 16.9,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.1,
+ "headline": "Israel signs $780 million deal with Nebius for AI computing power",
+ "first_seen": "2026-12-22T12:28:18+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Israel signs $780 million deal with Nebius for AI computing power",
+   "url": "https://www.channelnewsasia.com/business/israel-signs-780-million-deal-nebius-ai-computing-power-6732076",
+   "date": "2026-12-22T12:28:18+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--8LPVdLst--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-22T122818Z_1_LYNXMPEMBL0YQ_RTROPTP_3_BRITAIN-AI-NEBIUS.JPG?itok=e7zvj9ce",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Israel signs $780 million deal with Nebius for AI computing power",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3BpelRxX2Joanp5YlJIZWxEMHFjWEFiQ0JrWFA2RnZoMlhZeWpvZlBKVUY2TVA3dnVGU1JzbnJtRjlZNW5tbkFPdXB2Y1d1cHNDTzhpVlFGNXlhTFFSWnM3SGhxSkhEWGswMzNDQ2NSY0Y5d0RjNXB4REFYZlFIWkVVN0FaMUZUb2FrM05nV2RNTW54Tm1GZmpmajZBZVo0SEY0ejMyRjBHWHROY0Z6N2gzeHE?oc=5",
+   "date": "2026-12-22T12:28:33+00:00",
+   "summary": "Israel signs $780 million deal with Nebius for AI computing power Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "Israel government signs $780M AI computing deal with Nebius, reported just now by Reuters.",
+  "outlets": 2
+ }
+}

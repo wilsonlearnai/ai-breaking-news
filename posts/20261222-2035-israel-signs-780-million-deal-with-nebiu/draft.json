@@ -1,0 +1,54 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The US$780M six-year deal is the single striking fact.",
+ "slide_plan_reason": "One poster states who signed the deal with whom and its value.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "以色列签约\nNebius\nUS$7.8亿AI算力",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Nebius data centre",
+   "bg_query": "Israel Ministry of Finance Jerusalem",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "耶路撒冷,12月22日 —— 以色列已与 AI cloud 公司 Nebius 签下为期六年的合约,价值 26亿 shekels(US$7.8亿)。",
+  "合约内容是由 Nebius 向以色列经济提供先进的 AI infrastructure 服务和 computing power。",
+  "来源:Reuters / CNA"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nebius"
+ ],
+ "facts": [
+  {
+   "claim": "Israel signed a six-year deal worth 2.6 billion shekels ($780 million) with Nebius for AI infrastructure and computing power",
+   "verbatim": "Israel has signed a six-year deal worth 2.6 billion shekels ($780 million) with AI cloud firm Nebius to provide advanced AI infrastructure services and computing power to Israel's economy.",
+   "url": "https://www.channelnewsasia.com/business/israel-signs-780-million-deal-nebius-ai-computing-power-6732076"
+  },
+  {
+   "claim": "Dateline Jerusalem, Dec 22",
+   "verbatim": "JERUSALEM, Dec 22 : Israel has signed a six-year deal worth 2.6 billion shekels ($780 million)",
+   "url": "https://www.channelnewsasia.com/business/israel-signs-780-million-deal-nebius-ai-computing-power-6732076"
+  }
+ ]
+}
