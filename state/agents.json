@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-23T02:07:03+08:00",
+ "generated_myt": "2026-12-23T02:07:09+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51131243721",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-23T01:07:30+08:00",
+   "last_myt": "2026-12-23T02:07:09+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261223-0105-us-house-unanimously-passes-export-contr"
+   "story_id": "20261223-0206-major-xbox-outage-resolved-after-gamers"
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T17:37:04+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 23.2,
-   "story_id": "20261222-1735-chip-stocks-fall-after-house-passes-bill"
-  },
   {
    "at": "2026-12-22T17:37:08+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 1.1,
+   "story_id": "20261223-0206-major-xbox-outage-resolved-after-gamers"
+  },
+  {
+   "at": "2026-12-23T02:07:09+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261223-0206-major-xbox-outage-resolved-after-gamers"
   }
  ]
