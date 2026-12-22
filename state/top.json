@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-22T12:01+08:00",
+ "generated_myt": "2026-12-22T12:05+08:00",
  "top": [
   {
-   "key": "agents-arrange-experiment-virtual-wedding",
+   "key": "arrange-experiment-openai-virtual-wedding",
    "headline": "OpenAI halts experiment after agents arrange virtual wedding",
    "score": 55,
    "bar": 12,
@@ -23,7 +23,7 @@
    "outlets": 6
   },
   {
-   "key": "agents-internal-models-openai-powerful",
+   "key": "internal-models-offers-openai-powerful",
    "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
    "score": 34,
    "bar": 12,
