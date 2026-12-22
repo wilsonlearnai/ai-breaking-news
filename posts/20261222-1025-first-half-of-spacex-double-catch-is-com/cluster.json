@@ -1,0 +1,43 @@
+{
+ "key": "catch-complete-double-first-spacex",
+ "score": 14,
+ "outlets": 2,
+ "tech": 4,
+ "my": false,
+ "age_h": 5.2,
+ "headline": "First Half of SpaceX Double Catch Is Complete",
+ "first_seen": "2026-12-21T21:16:08+00:00",
+ "sources": [
+  {
+   "outlet": "Bloomberg",
+   "title": "First Half of SpaceX Double Catch Is Complete",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-21/first-half-of-spacex-double-catch-is-complete-video",
+   "date": "2026-12-21T21:43:32+00:00",
+   "summary": "SpaceX's Starship blasted off from its base in Texas Monday afternoon carrying 24 Starlink satellites. A few minutes later, the ship's booster successfully came back to Earth and was captured on the launchpad. Now for the first time, SpaceX wants to catch both halves of the ship in the same mission. The return of the spacecraft is scheduled to take place Tuesday afternoon. (Source: Bloomberg)",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.88
+  },
+  {
+   "outlet": "Engadget",
+   "title": "SpaceX recovers Super Heavy booster in its second Starship double catch attempt",
+   "url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/",
+   "date": "2026-12-22T02:11:05+00:00",
+   "summary": "SpaceX has successfully captured Flight 16's Super Heavy booster. It will try to catch Starship next.",
+   "image_url": "https://www.engadget.com/img/gallery/spacex-recovers-super-heavy-booster-in-its-second-starship-double-catch-attempt/l-intro-1797905212.jpg",
+   "readable": true,
+   "rel": 0.73
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "SpaceX caught Super Heavy booster on Flight 16 launch with 24 Starlink satellites today.",
+  "outlets": 2
+ }
+}

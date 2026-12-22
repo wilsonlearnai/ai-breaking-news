@@ -1,0 +1,76 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The booster catch plus 24 Starlink satellites is the one concrete, sourced fact.",
+ "slide_plan_reason": "One poster states SpaceX catching the Super Heavy booster on Flight 16 with 24 satellites deployed.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "SpaceX 回收\nSuper Heavy\n部署24颗卫星",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Engadget / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "SpaceX Super Heavy booster Mechazilla tower",
+   "bg_query": "SpaceX Starbase Texas launch tower",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月21日 —— SpaceX 成功接住 Starship 第 16 次试飞所用的 Super Heavy booster。",
+  "Super Heavy 与上级分离后飞回发射塔,被发射塔的机械臂在升空数分钟后于半空接住。Starship 则继续升空,部署 24 颗 Starlink V3 卫星,为星座增加 1 Terabit 容量。",
+  "SpaceX 表示,只有在一切正常且发射塔能安全接住时,才会尝试回收 Starship。如有需要,飞行控制团队可提前结束任务,让 Starship 坠入太平洋。",
+  "早前,SpaceX 在第 15 次试飞首次接住 Starship,但未能回收当次使用的 booster。",
+  "来源:Engadget / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#SpaceX"
+ ],
+ "facts": [
+  {
+   "claim": "SpaceX caught the Super Heavy booster used for Flight 16",
+   "verbatim": "SpaceX has successfully caught the Super Heavy booster it used to launch the Starship vehicle for its 16th test flight.",
+   "url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/"
+  },
+  {
+   "claim": "24 Starlink V3 satellites, 1 Terabit capacity",
+   "verbatim": "Starship flew higher to deploy 24 Starlink V3 satellites that add 1 Terabit of capacity to the internet constellation",
+   "url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/"
+  },
+  {
+   "claim": "Caught a few minutes after liftoff on December 21",
+   "verbatim": "captured the booster as it hovered mid-air just a few minutes after liftoff on the afternoon of December 21",
+   "url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/"
+  },
+  {
+   "claim": "Starship recovery only if safe; can splash into Pacific",
+   "verbatim": "SpaceX says it will only attempt a recovery if everything's in order and the launch tower can safely catch the vehicle.",
+   "url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/"
+  },
+  {
+   "claim": "Mission can end early with Pacific splashdown",
+   "verbatim": "the flight control team can end the mission early and direct Starship to splash into the Pacific Ocean",
+   "url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/"
+  },
+  {
+   "claim": "Flight 15 caught Starship but not booster",
+   "verbatim": "It caught Starship for the first time ever, but it wasn't able to recover the booster used for the launch.",
+   "url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/"
+  }
+ ]
+}

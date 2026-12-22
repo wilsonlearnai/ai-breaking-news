@@ -1,11 +1,4 @@
 {
- "machines-mathematics-problems-reserved-tackle": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 3,
-  "reason": "Feature-style piece on AI in mathematics; no concrete new event stated.",
-  "outlets": 4
- },
  "attacks-companies-gumtree-latest-premier": {
   "breaking": true,
   "type": "security",
@@ -2097,6 +2090,13 @@
   "type": "market",
   "audience_fit": 4,
   "reason": "Asian shares move as new US chip curb hits AI sentiment; fresh market reaction.",
+  "outlets": 2
+ },
+ "catch-complete-double-first-spacex": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "SpaceX caught Super Heavy booster on Flight 16 launch with 24 Starlink satellites today.",
   "outlets": 2
  }
 }
