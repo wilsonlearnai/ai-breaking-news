@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-23T07:40+08:00",
+ "generated_myt": "2026-12-23T07:46+08:00",
  "top": [
   {
-   "key": "daughter-experimental-openai-organize-wedding",
+   "key": "create-daughter-experimental-organize-wedding",
    "headline": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
    "score": 43,
    "bar": 12,
@@ -30,11 +30,11 @@
    "outlets": 4
   },
   {
-   "key": "downgrades-nvidia-rating",
-   "headline": "S&P downgrades Nvidia rating to 'AA-'",
-   "score": 27.6,
+   "key": "hugging-incident-inference-mandates-research",
+   "headline": "OpenAI mandates safety cases for inference research after Hugging Face incident",
+   "score": 31,
    "bar": 12,
-   "outlets": 4
+   "outlets": 5
   }
  ]
 }
