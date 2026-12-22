@@ -1,17 +1,17 @@
 {
- "generated_myt": "2026-12-22T18:45+08:00",
+ "generated_myt": "2026-12-22T18:50+08:00",
  "top": [
   {
-   "key": "agents-daughter-experimental-organize-wedding",
+   "key": "create-daughter-experimental-organize-wedding",
    "headline": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-   "score": 47,
+   "score": 43,
    "bar": 12,
-   "outlets": 6
+   "outlets": 5
   },
   {
    "key": "antitrust-blocking-exclusive-scrutiny-whatsapp",
    "headline": "EXCLUSIVE: WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
-   "score": 42.9,
+   "score": 42.8,
    "bar": 12,
    "outlets": 7
   },
@@ -23,14 +23,14 @@
    "outlets": 5
   },
   {
-   "key": "agents-internal-offers-powerful-script",
+   "key": "internal-models-openai-powerful-script",
    "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
    "score": 34,
    "bar": 12,
    "outlets": 5
   },
   {
-   "key": "anthropic-controversial-models-research-restrictions",
+   "key": "anthropic-controversial-debuts-research-restrictions",
    "headline": "Anthropic debuts new models with controversial restrictions on AI research",
    "score": 32,
    "bar": 12,
