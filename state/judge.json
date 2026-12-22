@@ -1,11 +1,4 @@
 {
- "across-microsoft-multiple-outage-regions": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 5,
-  "reason": "Global Azure outage across 60+ regions including Malaysia, happening hours ago, hitting many users.",
-  "outlets": 3
- },
  "australia-bunnings-customer-further-wesfarmers": {
   "breaking": true,
   "type": "security",
@@ -2097,6 +2090,13 @@
   "type": "analysis",
   "audience_fit": 2,
   "reason": "Feature on nurses' complaints about hospital AI tools; no concrete new event.",
+  "outlets": 1
+ },
+ "agents-bringing-oversight-security-time": {
+  "breaking": false,
+  "type": "pr",
+  "audience_fit": 2,
+  "reason": "Google DeepMind's own post about an early assessment of its security agent; marketing-style, niche.}",
   "outlets": 1
  }
 }
