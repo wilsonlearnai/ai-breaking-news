@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-22T09:16:35+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50942834815",
+ "generated_myt": "2026-12-22T09:42:02+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50946772486",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-22T09:16:35+08:00",
-   "secs": 36.7,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-22T09:41:20+08:00",
+   "secs": 25.1,
+   "action": "Picked: Asian shares drift as US chip curb sours AI mood (2 outlet(s), AI: market 4/5)",
+   "story_id": "20261222-0940-asian-shares-drift-as-us-chip-curb-sours"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-22T09:12:09+08:00",
-   "secs": 13.9,
-   "action": "Wrote 1 poster + caption (numbers · The 331-0 House vote on three chip export bills is the single striking number. · One poster states the 331-0 vote sending th",
-   "story_id": "20261222-0911-nvidia-scandal-propels-congress-to-crack"
+   "last_myt": "2026-12-22T09:41:38+08:00",
+   "secs": 11.9,
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is the US House approving broad chip export-control legislation. · One poster states the House ap",
+   "story_id": "20261222-0940-asian-shares-drift-as-us-chip-curb-sours"
   },
   "checker": {
-   "status": "held",
-   "last_myt": "2026-12-22T09:12:09+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-22T09:41:38+08:00",
    "secs": 0.0,
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'This is just the first step of many we will take a' (translate it into Chinese)",
-   "story_id": "20261222-0911-nvidia-scandal-propels-congress-to-crack"
+   "action": "All facts found in sources",
+   "story_id": "20261222-0940-asian-shares-drift-as-us-chip-curb-sours"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-22T09:12:37+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-22T09:41:57+08:00",
    "secs": 9.7,
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261222-0911-nvidia-scandal-propels-congress-to-crack"
+   "action": "Rendered 1 slides",
+   "story_id": "20261222-0940-asian-shares-drift-as-us-chip-curb-sours"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-22T06:03:04+08:00",
-   "secs": 3.5,
-   "action": "Fixed after 1 rewrite",
-   "story_id": "20261222-0601-us-senator-warren-urges-doj-scrutiny-of"
+   "last_myt": "2026-12-22T09:42:02+08:00",
+   "secs": 4.2,
+   "action": "Looks good",
+   "story_id": "20261222-0940-asian-shares-drift-as-us-chip-curb-sours"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T04:27:29+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhOVawNDFqd/",
-   "secs": null,
-   "story_id": "20261222-0425-nvidia-ceo-jensen-huang-vows-to-work-tir"
-  },
-  {
-   "at": "2026-12-22T04:31:18+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 15.2,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-22T05:11:21+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Bui (5 outlet(s), AI: launch 5/5)",
-   "secs": 23.4,
-   "story_id": "20261222-0510-anthropic-launches-claude-opus-5-6-and-s"
-  },
-  {
-   "at": "2026-12-22T05:11:40+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Anthropic launching Claude Opus 5.6 and Sonnet 5.6 at unchanged prices · One poster states the",
-   "secs": 14.1,
-   "story_id": "20261222-0510-anthropic-launches-claude-opus-5-6-and-s"
-  },
-  {
-   "at": "2026-12-22T05:11:41+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261222-0510-anthropic-launches-claude-opus-5-6-and-s"
-  },
   {
    "at": "2026-12-22T05:11:55+08:00",
    "agent": "designer",
@@ -525,6 +485,46 @@
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "secs": 36.7,
    "story_id": null
+  },
+  {
+   "at": "2026-12-22T09:41:20+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Asian shares drift as US chip curb sours AI mood (2 outlet(s), AI: market 4/5)",
+   "secs": 25.1,
+   "story_id": "20261222-0940-asian-shares-drift-as-us-chip-curb-sours"
+  },
+  {
+   "at": "2026-12-22T09:41:38+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is the US House approving broad chip export-control legislation. · One poster states the House ap",
+   "secs": 11.9,
+   "story_id": "20261222-0940-asian-shares-drift-as-us-chip-curb-sours"
+  },
+  {
+   "at": "2026-12-22T09:41:38+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261222-0940-asian-shares-drift-as-us-chip-curb-sours"
+  },
+  {
+   "at": "2026-12-22T09:41:57+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 9.7,
+   "story_id": "20261222-0940-asian-shares-drift-as-us-chip-curb-sours"
+  },
+  {
+   "at": "2026-12-22T09:42:02+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 4.2,
+   "story_id": "20261222-0940-asian-shares-drift-as-us-chip-curb-sours"
   }
  ]
 }

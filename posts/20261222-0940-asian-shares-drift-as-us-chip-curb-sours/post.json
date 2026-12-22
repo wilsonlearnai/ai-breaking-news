@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "22 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "美国众议院通过\n芯片出口管制法案",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261222-0940-asian-shares-drift-as-us-chip-curb-sours/web_c4e65075.jpg",
+   "credit": "图片：rawpixel",
+   "_src": "https://www.rawpixel.com/image/8044069/photo-image-public-domain-house-united-states",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

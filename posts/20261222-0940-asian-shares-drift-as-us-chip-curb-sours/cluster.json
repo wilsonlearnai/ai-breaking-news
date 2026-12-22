@@ -1,0 +1,43 @@
+{
+ "key": "asian-curb-drift-shares-sours",
+ "score": 15.8,
+ "outlets": 2,
+ "tech": 5,
+ "my": false,
+ "age_h": 0.2,
+ "headline": "Asian shares drift as US chip curb sours AI mood",
+ "first_seen": "2026-12-22T01:30:46+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Asian shares drift as US chip curb sours AI mood",
+   "url": "https://www.channelnewsasia.com/business/asian-shares-drift-us-chip-curb-sours-ai-mood-6730996",
+   "date": "2026-12-22T01:30:46+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--2A0PDWBV--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-22T013023Z_1_LYNXMPEMBL02O_RTROPTP_3_GLOBAL-MARKET-JAPAN.JPG?itok=CtrlLK9f",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Asian shares drift as US chip curb sours AI mood",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5",
+   "date": "2026-12-22T01:30:55+00:00",
+   "summary": "Asian shares drift as US chip curb sours AI mood Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 4,
+  "reason": "Asian shares move as new US chip curb hits AI sentiment; fresh market reaction.",
+  "outlets": 2
+ }
+}

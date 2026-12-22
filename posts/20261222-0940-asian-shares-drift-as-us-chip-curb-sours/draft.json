@@ -1,0 +1,65 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is the US House approving broad chip export-control legislation.",
+ "slide_plan_reason": "One poster states the House approval of the chip export-control bill, leaving out market details.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "美国众议院通过\n芯片出口管制法案",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "United States Capitol House of Representatives",
+   "bg_query": "Korea Exchange Seoul Kospi",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "香港，12月22日 —— 美国众议院通过广泛的芯片出口管制法案，旨在打击中国取得敏感美国技术。",
+  "亚洲股市周二走弱，MSCI 亚太区（日本除外）指数下跌 0.8%。South Korea 的 Kospi 下跌 2%，SK Hynix 跌幅超过 3%。",
+  "据报道，该法案也将迫使 Netherlands 和 Japan 等盟友采取更严格的出口管制，否则其设备将面对美国单方面限制。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#芯片"
+ ],
+ "facts": [
+  {
+   "claim": "US House approved chip export-control legislation targeting Chinese access",
+   "verbatim": "the US House of Representatives approved broad export-control legislation to crack down on Chinese access to sensitive American technology",
+   "url": "https://www.channelnewsasia.com/business/asian-shares-drift-us-chip-curb-sours-ai-mood-6730996"
+  },
+  {
+   "claim": "Kospi down 2%, SK Hynix down more than 3%",
+   "verbatim": "South Korea's Kospi weakened 2 per cent, with market heavyweight SK Hynix down more than 3 per cent.",
+   "url": "https://www.channelnewsasia.com/business/asian-shares-drift-us-chip-curb-sours-ai-mood-6730996"
+  },
+  {
+   "claim": "MSCI Asia-Pacific ex-Japan index down 0.8%",
+   "verbatim": "MSCI's broadest index of Asia-Pacific shares outside Japan was down 0.8 per cent, pulling back from a one-week high.",
+   "url": "https://www.channelnewsasia.com/business/asian-shares-drift-us-chip-curb-sours-ai-mood-6730996"
+  },
+  {
+   "claim": "Allies must adopt tougher controls or face US restrictions",
+   "verbatim": "allies such as the Netherlands and Japan to adopt tougher export",
+   "url": "https://www.channelnewsasia.com/business/asian-shares-drift-us-chip-curb-sours-ai-mood-6730996"
+  }
+ ]
+}

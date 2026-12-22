@@ -1,11 +1,4 @@
 {
- "breach-flagging-party-passenger-ryanair": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 4,
-  "reason": "Third-party payment provider breach hits Jet2 (75,000) and Ryanair (500,000) passengers' personal data.",
-  "outlets": 2
- },
  "machines-mathematics-problems-reserved-tackle": {
   "breaking": false,
   "type": "analysis",
@@ -2097,6 +2090,13 @@
   "type": "policy",
   "audience_fit": 5,
   "reason": "Congress passed three AI chip export control bills 331-0 after Nvidia security scandal; heads to Trump.",
+  "outlets": 2
+ },
+ "asian-curb-drift-shares-sours": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 4,
+  "reason": "Asian shares move as new US chip curb hits AI sentiment; fresh market reaction.",
   "outlets": 2
  }
 }
