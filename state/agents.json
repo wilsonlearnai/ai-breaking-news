@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-22T08:51:45+08:00",
+ "generated_myt": "2026-12-22T08:51:49+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50938877469",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261222-0601-us-senator-warren-urges-doj-scrutiny-of"
   },
   "publisher": {
-   "status": "skipped",
-   "last_myt": "2026-12-22T08:47:07+08:00",
+   "status": "held",
+   "last_myt": "2026-12-22T08:51:49+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (error)",
-   "story_id": "20261222-0845-us-lawmakers-pass-chip-export-restrictio"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261222-0850-us-lawmakers-pass-chip-export-restrictio"
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T04:21:43+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261222-0420-introducing-claude-opus-5-6-and-claude-s"
-  },
   {
    "at": "2026-12-22T04:22:00+08:00",
    "agent": "designer",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 1.1,
+   "story_id": "20261222-0850-us-lawmakers-pass-chip-export-restrictio"
+  },
+  {
+   "at": "2026-12-22T08:51:49+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261222-0850-us-lawmakers-pass-chip-export-restrictio"
   }
  ]
