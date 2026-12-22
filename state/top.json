@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-22T12:31+08:00",
+ "generated_myt": "2026-12-22T12:35+08:00",
  "top": [
   {
    "key": "agents-arrange-experiment-virtual-wedding",
@@ -16,14 +16,7 @@
    "outlets": 6
   },
   {
-   "key": "albanese-australia-cyberattacks-protect-supply",
-   "headline": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks",
-   "score": 39,
-   "bar": 12,
-   "outlets": 6
-  },
-  {
-   "key": "agents-internal-models-powerful-script",
+   "key": "access-agents-internal-models-powerful",
    "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
    "score": 34,
    "bar": 12,
@@ -33,6 +26,13 @@
    "key": "anthropic-controversial-debuts-research-restrictions",
    "headline": "Anthropic debuts new models with controversial restrictions on AI research",
    "score": 32,
+   "bar": 12,
+   "outlets": 5
+  },
+  {
+   "key": "albanese-australia-cyberattacks-protect-supply",
+   "headline": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks",
+   "score": 31,
    "bar": 12,
    "outlets": 5
   }
