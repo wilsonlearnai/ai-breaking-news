@@ -1,0 +1,81 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is Nvidia forming an interim chief operating team, per CEO Huang.",
+ "slide_plan_reason": "One poster states that Huang and the board formed an interim team in case he is suddenly unable to lead.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Nvidia 成立\n临时营运团队",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Jensen_Huang",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Jensen Huang Nvidia CEO",
+   "bg_query": "Nvidia headquarters Santa Clara",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿，12月22日 —— Nvidia CEO Jensen Huang 表示，他与董事会已成立临时首席营运团队，在他突然无法领导公司时接手。",
+  "Huang 在 No Priors podcast 上说，该团队由 chief financial officer 与负责 chips 和系统的销售及供应链主管组成，确保公司交出季度业绩「without missing a heartbeat」。",
+  "Huang 说，Nvidia 此前缺乏临时架构，「in the event I'm hit by a bus, and recently it felt like I was」。他也说，他最近已向管理团队和董事会提交书面继任计划。",
+  "此前，Nvidia 在11月12日宣布 Huang 辞职，董事会在11月23日让他复职。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "Huang said he and the board formed an interim chief operating team in case he is unable to lead",
+   "verbatim": "Nvidia CEO Jensen Huang said he and the board formed an interim chief operating team to step in if he is suddenly unable to lead",
+   "url": "https://www.channelnewsasia.com/world/nvidia-jensen-huang-interim-team-crisis-6732626"
+  },
+  {
+   "claim": "Podcast released Tuesday Dec 22; team composition",
+   "verbatim": "Speaking on the No Priors podcast, released on Tuesday (Dec 22), Huang said the team pairs the chief financial officer with sales and supply-chain leaders",
+   "url": "https://www.channelnewsasia.com/world/nvidia-jensen-huang-interim-team-crisis-6732626"
+  },
+  {
+   "claim": "Quarterly results without missing a heartbeat",
+   "verbatim": "deliver quarterly results \"without missing a heartbeat\"",
+   "url": "https://www.channelnewsasia.com/world/nvidia-jensen-huang-interim-team-crisis-6732626"
+  },
+  {
+   "claim": "Bus quote",
+   "verbatim": "in the event I'm hit by a bus, and recently it felt like I was,",
+   "url": "https://www.channelnewsasia.com/world/nvidia-jensen-huang-interim-team-crisis-6732626"
+  },
+  {
+   "claim": "Written succession plan shared",
+   "verbatim": "He said he recently shared with the management team and board a written succession plan that will be refined over time.",
+   "url": "https://www.channelnewsasia.com/world/nvidia-jensen-huang-interim-team-crisis-6732626"
+  },
+  {
+   "claim": "Resignation Nov 12",
+   "verbatim": "Nvidia announced Huang's resignation on Nov 12",
+   "url": "https://www.channelnewsasia.com/world/nvidia-jensen-huang-interim-team-crisis-6732626"
+  },
+  {
+   "claim": "Reinstated Nov 23",
+   "verbatim": "The board reinstated him on Nov 23 after Trump administration officials assured directors",
+   "url": "https://www.channelnewsasia.com/world/nvidia-jensen-huang-interim-team-crisis-6732626"
+  }
+ ]
+}

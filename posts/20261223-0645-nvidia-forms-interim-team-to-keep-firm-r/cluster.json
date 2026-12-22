@@ -1,0 +1,53 @@
+{
+ "key": "crisis-forms-interim-nvidia-running",
+ "score": 26.0,
+ "outlets": 3,
+ "tech": 8,
+ "my": false,
+ "age_h": 4.0,
+ "headline": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says",
+ "first_seen": "2026-12-22T18:47:00+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says",
+   "url": "https://www.channelnewsasia.com/world/nvidia-jensen-huang-interim-team-crisis-6732626",
+   "date": "2026-12-22T18:47:00+00:00",
+   "summary": "Nvidia will keep ownership of some AI chip systems and rent them to customers so it can track their location and prevent illegal exports.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--HrlwFW0g--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-22T150538Z_1_LYNXMPEMBL17W_RTROPTP_3_NVIDIA-HUANG-AI.JPG?itok=CYRyXFBM",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPODJvWXBGU2lrdERMakdPdVBmUlpKZ1F6UnRjSmtUNnF2dm1xMS1rdnNwcm5QNVdyQ2Uta0VfN2JYUU5TdFVETGZ2c1lUOWs3dDlRRWxrSGtscGItcURaeFNaVGJTRVpLcms2R20ydFVReFFwOVBzRjlaSEQ2eUlnN3VCYTdSaFFLX1ZSUHp6RlJ6eDFwUjV1TXF2dmVQZVZIVG4yZFY0NDM2NVNxWUQ5VFkwdzZUbVdUYlkyNEZB?oc=5",
+   "date": "2026-12-22T19:35:37+00:00",
+   "summary": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Straits Times Tech",
+   "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Jensen Huang says",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWjltQXpiRHJGLXZmYlBHSzRTaVA5NWI4MUdJSFdkOHM5QzM0MXhmLXl0UkVucW1iSzZCVG9SQXM0dHByeWVqeUFkMWpqUDNwclVDYzhkeTVpQU1TVWx2ZlVMVDNKNXpkRS14MDk4SF83VlppNV83aElfMmJLRG1JYlh6TnRuOWwzZDlYMXhFbEZCTHg1YnUyOXY5WmZQeFB2S3ZSYkMwRTZ5OWNhcE82NkRZZE5Fb2JmdTcxdThlal9ZMENqRjg2OQ?oc=5",
+   "date": "2026-12-22T22:05:00+00:00",
+   "summary": "Nvidia forms interim team to keep firm running in a crisis, CEO Jensen Huang says The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Nvidia forms crisis team and will rent AI chip systems to track location, prevent illegal exports.",
+  "outlets": 3
+ }
+}

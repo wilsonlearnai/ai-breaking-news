@@ -1,11 +1,4 @@
 {
- "anthropic-divide-oracle-tech-trade": {
-  "breaking": false,
-  "type": "market",
-  "audience_fit": 2,
-  "reason": "Vague market commentary; no concrete new event or detail given.}",
-  "outlets": 1
- },
  "attacks-deliver-giants-leaders-solution": {
   "breaking": false,
   "type": "analysis",
@@ -2098,5 +2091,12 @@
   "audience_fit": 3,
   "reason": "Feature on AI changing entry-level work; no concrete new event.",
   "outlets": 1
+ },
+ "crisis-forms-interim-nvidia-running": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Nvidia forms crisis team and will rent AI chip systems to track location, prevent illegal exports.",
+  "outlets": 3
  }
 }
