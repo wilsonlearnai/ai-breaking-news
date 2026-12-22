@@ -1,17 +1,17 @@
 {
- "generated_myt": "2026-12-23T02:35+08:00",
+ "generated_myt": "2026-12-23T02:45+08:00",
  "top": [
-  {
-   "key": "agents-daughter-experimental-organize-wedding",
-   "headline": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-   "score": 47,
-   "bar": 12,
-   "outlets": 6
-  },
   {
    "key": "employees-huang-jensen-nvidia-tells",
    "headline": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
    "score": 44,
+   "bar": 12,
+   "outlets": 5
+  },
+  {
+   "key": "create-daughter-experimental-organize-wedding",
+   "headline": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+   "score": 43,
    "bar": 12,
    "outlets": 5
   },
