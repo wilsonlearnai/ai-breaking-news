@@ -1,24 +1,18 @@
 {
- "generated_myt": "2026-12-22T12:36+08:00",
+ "generated_myt": "2026-12-22T13:32+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-22T12:35+08:00",
+ "last_run_myt": "2026-12-22T13:30+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 28,
+  "held": 31,
   "ready": 8,
   "error": 1
  },
  "stories": [
-  {
-   "at": "2026-12-21T13:11+08:00",
-   "status": "held",
-   "headline": "OpenAI halts AI experiment after agents begin pursuing own goals, arrange virtual wedding",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
   {
    "at": "2026-12-21T14:05+08:00",
    "status": "held",
@@ -233,6 +227,30 @@
    "at": "2026-12-22T11:20+08:00",
    "status": "held",
    "headline": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-22T12:40+08:00",
+   "status": "held",
+   "headline": "Australia’s Albanese Vows Vigilance Against Hacking Wave",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-22T13:01+08:00",
+   "status": "held",
+   "headline": "China's securities regulator vows to step up efforts against AI risks, state media says",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-22T13:20+08:00",
+   "status": "held",
+   "headline": "Anthropic expects self-improving AI to arrive by next summer, FT reports",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-22T13:31+08:00",
+   "status": "held",
+   "headline": "China’s Moonshot AI says new model can run on domestic chips",
    "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
   }
  ],
