@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-23T03:52:21+08:00",
+ "generated_myt": "2026-12-23T03:52:39+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51153838671",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261223-0351-s-p-downgrades-nvidia-by-one-notch-amid"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-23T03:47:07+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-23T03:52:39+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261223-0346-anthropic-ai-agents-lied-cheated-more-th"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhQ2O4nGhus/",
+   "story_id": "20261223-0351-s-p-downgrades-nvidia-by-one-notch-amid"
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T22:12:04+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is the White House AI task force memo saying existing US laws already pro · One poster states the",
-   "secs": 10.9,
-   "story_id": "20261222-2211-white-house-ai-task-force-says-us-alread"
-  },
   {
    "at": "2026-12-22T22:12:04+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 3.4,
+   "story_id": "20261223-0351-s-p-downgrades-nvidia-by-one-notch-amid"
+  },
+  {
+   "at": "2026-12-23T03:52:39+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhQ2O4nGhus/",
+   "secs": null,
    "story_id": "20261223-0351-s-p-downgrades-nvidia-by-one-notch-amid"
   }
  ]
