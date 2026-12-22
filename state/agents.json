@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-22T16:16:35+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51008485246",
+ "generated_myt": "2026-12-22T16:21:17+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51009382991",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-22T16:16:35+08:00",
-   "secs": 15.1,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-22T16:21:17+08:00",
+   "secs": 20.1,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T09:42:20+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhO5dC8FCpw/",
-   "secs": null,
-   "story_id": "20261222-0940-asian-shares-drift-as-us-chip-curb-sours"
-  },
   {
    "at": "2026-12-22T09:46:12+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "secs": 15.1,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-22T16:21:17+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "secs": 20.1,
    "story_id": null
   }
  ]
