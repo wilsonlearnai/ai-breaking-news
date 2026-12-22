@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-23T07:33:18+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51198190582",
+ "generated_myt": "2026-12-23T07:36:12+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51199080287",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-23T07:32:06+08:00",
-   "secs": 65.3,
-   "action": "Picked: Bitcoin Surges After Anthropic Research on Quantum Threat (2 outlet(s), AI: research 4/5)",
-   "story_id": "20261223-0731-bitcoin-surges-after-anthropic-research"
+   "status": "skipped",
+   "last_myt": "2026-12-23T07:36:12+08:00",
+   "secs": 15.9,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T01:26:10+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 16.3,
-   "story_id": null
-  },
   {
    "at": "2026-12-23T02:06:33+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhRPeuFmpYo/",
    "secs": null,
    "story_id": "20261223-0731-bitcoin-surges-after-anthropic-research"
+  },
+  {
+   "at": "2026-12-23T07:36:12+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 15.9,
+   "story_id": null
   }
  ]
 }

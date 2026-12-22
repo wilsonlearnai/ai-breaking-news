@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-23T07:31+08:00",
+ "generated_myt": "2026-12-23T07:35+08:00",
  "top": [
   {
-   "key": "daughter-experimental-openai-organize-wedding",
+   "key": "create-daughter-experimental-organize-wedding",
    "headline": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
    "score": 43,
    "bar": 12,
@@ -16,16 +16,16 @@
    "outlets": 6
   },
   {
+   "key": "anthropic-cheated-company-evaluator-independent",
+   "headline": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+   "score": 39,
+   "bar": 12,
+   "outlets": 6
+  },
+  {
    "key": "created-emergencies-jensen-nvidia-succession",
    "headline": "Jensen Huang Says Nvidia Created Succession Plan for Emergencies",
    "score": 36,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "anthropic-cheated-company-evaluator-independent",
-   "headline": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
-   "score": 31,
    "bar": 12,
    "outlets": 4
   },
