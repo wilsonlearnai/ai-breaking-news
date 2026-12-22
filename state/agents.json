@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-22T08:06:36+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50931487162",
+ "generated_myt": "2026-12-22T08:31:23+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50935633881",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-22T08:06:36+08:00",
-   "secs": 14.9,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-22T08:31:23+08:00",
+   "secs": 21.3,
+   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T03:32:01+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The Senate's unanimous advance of the AI chip export package is the single standalone fact. · One poster: Senate unanimously",
-   "secs": 13.8,
-   "story_id": "20261222-0331-us-house-to-vote-on-sweeping-chips-expor"
-  },
   {
    "at": "2026-12-22T03:32:01+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "secs": 14.9,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-22T08:31:23+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
+   "secs": 21.3,
    "story_id": null
   }
  ]
