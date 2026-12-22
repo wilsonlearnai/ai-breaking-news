@@ -1,11 +1,4 @@
 {
- "facebook-instagram-issues-outage-whatsapp": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 5,
-  "reason": "Meta outage hitting WhatsApp, Facebook, Instagram now; affects huge number of users.",
-  "outlets": 5
- },
  "albanese-anthropic-controls-gambling-survival": {
   "breaking": false,
   "type": "policy",
@@ -2098,5 +2091,12 @@
   "audience_fit": 3,
   "reason": "White House AI task force statement on existing US laws for AI protection, just reported.",
   "outlets": 2
+ },
+ "careful-chatgpt-determined-nowhere-safety": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "First-person feature on a lawsuit filed earlier; not a new event today.",
+  "outlets": 1
  }
 }
