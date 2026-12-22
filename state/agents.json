@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-23T02:07:09+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51131243721",
+ "generated_myt": "2026-12-23T02:12:38+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51132346060",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-23T02:06:33+08:00",
-   "secs": 27.0,
-   "action": "Picked: Major Xbox outage resolved after gamers were unable to log in and play games (2 outlet(s), AI: security 4/5)",
-   "story_id": "20261223-0206-major-xbox-outage-resolved-after-gamers"
+   "last_myt": "2026-12-23T02:11:41+08:00",
+   "secs": 32.9,
+   "action": "Picked: Italy's bid for EU-backed AI gigafactory at risk as state-backed firms balk, sources say (2 outlet(s), AI: policy 3/5)",
+   "story_id": "20261223-0211-italy-s-bid-for-eu-backed-ai-gigafactory"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-23T02:06:52+08:00",
-   "secs": 13.6,
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is that thousands of Xbox users could not log in or play games. · One poster: Xbox outage left th",
-   "story_id": "20261223-0206-major-xbox-outage-resolved-after-gamers"
+   "last_myt": "2026-12-23T02:12:10+08:00",
+   "secs": 22.6,
+   "action": "Wrote 1 poster + caption (numbers · One fact: Italy's EU AI gigafactory bid is at risk as state-backed firms balk. · The poster states only that state-backed fi",
+   "story_id": "20261223-0211-italy-s-bid-for-eu-backed-ai-gigafactory"
   },
   "checker": {
-   "status": "held",
-   "last_myt": "2026-12-23T02:06:53+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-23T02:12:10+08:00",
    "secs": 0.0,
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Sign-in and other online services have now recover' (translate it into Chinese)",
-   "story_id": "20261223-0206-major-xbox-outage-resolved-after-gamers"
+   "action": "All facts found in sources",
+   "story_id": "20261223-0211-italy-s-bid-for-eu-backed-ai-gigafactory"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-23T02:07:03+08:00",
-   "secs": 1.1,
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261223-0206-major-xbox-outage-resolved-after-gamers"
+   "status": "ok",
+   "last_myt": "2026-12-23T02:12:35+08:00",
+   "secs": 14.2,
+   "action": "Rendered 1 slides",
+   "story_id": "20261223-0211-italy-s-bid-for-eu-backed-ai-gigafactory"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-23T01:24:12+08:00",
-   "secs": 3.5,
+   "last_myt": "2026-12-23T02:12:38+08:00",
+   "secs": 3.6,
    "action": "Looks good",
-   "story_id": "20261223-0121-s-p-downgrades-nvidia-rating-to-aa"
+   "story_id": "20261223-0211-italy-s-bid-for-eu-backed-ai-gigafactory"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T17:37:08+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'Multilateral Alignment of Technology Controls",
-   "secs": 4.2,
-   "story_id": "20261222-1735-chip-stocks-fall-after-house-passes-bill"
-  },
-  {
-   "at": "2026-12-22T17:37:15+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261222-1735-chip-stocks-fall-after-house-passes-bill"
-  },
-  {
-   "at": "2026-12-22T17:37:15+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261222-1735-chip-stocks-fall-after-house-passes-bill"
-  },
-  {
-   "at": "2026-12-22T17:37:16+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 1.0,
-   "story_id": "20261222-1735-chip-stocks-fall-after-house-passes-bill"
-  },
-  {
-   "at": "2026-12-22T17:37:16+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.0,
-   "story_id": "20261222-1735-chip-stocks-fall-after-house-passes-bill"
-  },
   {
    "at": "2026-12-22T17:37:20+08:00",
    "agent": "publisher",
@@ -525,6 +485,46 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261223-0206-major-xbox-outage-resolved-after-gamers"
+  },
+  {
+   "at": "2026-12-23T02:11:41+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Italy's bid for EU-backed AI gigafactory at risk as state-backed firms balk, sources say (2 outlet(s), AI: policy 3/5)",
+   "secs": 32.9,
+   "story_id": "20261223-0211-italy-s-bid-for-eu-backed-ai-gigafactory"
+  },
+  {
+   "at": "2026-12-23T02:12:10+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · One fact: Italy's EU AI gigafactory bid is at risk as state-backed firms balk. · The poster states only that state-backed fi",
+   "secs": 22.6,
+   "story_id": "20261223-0211-italy-s-bid-for-eu-backed-ai-gigafactory"
+  },
+  {
+   "at": "2026-12-23T02:12:10+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261223-0211-italy-s-bid-for-eu-backed-ai-gigafactory"
+  },
+  {
+   "at": "2026-12-23T02:12:35+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 14.2,
+   "story_id": "20261223-0211-italy-s-bid-for-eu-backed-ai-gigafactory"
+  },
+  {
+   "at": "2026-12-23T02:12:38+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.6,
+   "story_id": "20261223-0211-italy-s-bid-for-eu-backed-ai-gigafactory"
   }
  ]
 }

@@ -1321,5 +1321,12 @@
   "status": "held",
   "headline": "Major Xbox outage resolved after gamers were unable to log in and play games",
   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+ },
+ {
+  "id": "20261223-0211-italy-s-bid-for-eu-backed-ai-gigafactory",
+  "at": "2026-12-23T02:11+08:00",
+  "status": "ready",
+  "headline": "Italy's bid for EU-backed AI gigafactory at risk as state-backed firms balk, sources say",
+  "why": ""
  }
 ]

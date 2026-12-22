@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "23 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "意大利 AI 工厂\n竞标恐生变\n国营企业却步",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261223-0211-italy-s-bid-for-eu-backed-ai-gigafactory/web_eb2a8a7e.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Telecom_Italia_-_Sede_Corso_Italia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}
