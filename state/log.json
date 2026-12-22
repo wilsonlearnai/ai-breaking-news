@@ -1335,5 +1335,12 @@
   "status": "ready",
   "headline": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks",
   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: \"There's leakages as the technology that we build i\" (translate it into Chinese))"
+ },
+ {
+  "id": "20261223-0346-anthropic-ai-agents-lied-cheated-more-th",
+  "at": "2026-12-23T03:46+08:00",
+  "status": "held",
+  "headline": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+  "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
  }
 ]

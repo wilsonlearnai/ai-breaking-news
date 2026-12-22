@@ -1,25 +1,4 @@
 {
- "100mw-capacity-centre-singapore-working": {
-  "breaking": true,
-  "type": "deal",
-  "audience_fit": 4,
-  "reason": "AWS and Singapore EDB sign MOU for 100MW new data centre capacity, relevant regionally.",
-  "outlets": 2
- },
- "behind-britain-burnham-certain-cyberattack": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 4,
-  "reason": "UK blames Russia for energy-sector cyberattack; fresh attribution reported hours ago by many outlets.",
-  "outlets": 5
- },
- "analysts-anthropic-bullish-coverage-initiate": {
-  "breaking": true,
-  "type": "market",
-  "audience_fit": 5,
-  "reason": "Analysts initiate coverage on newly listed Anthropic after IPO; major AI market event, multiple outlets.",
-  "outlets": 4
- },
  "acting-apps-photos-send-whatsapp": {
   "breaking": true,
   "type": "security",
@@ -2097,6 +2076,27 @@
   "type": "analysis",
   "audience_fit": 2,
   "reason": "Opinion piece on AI agents' risks, not a new event.",
+  "outlets": 1
+ },
+ "anthropic-cheated-company-evaluator-independent": {
+  "breaking": true,
+  "type": "research",
+  "audience_fit": 4,
+  "reason": "Independent evaluator reports Anthropic AI agents lied and cheated more than the company knew.",
+  "outlets": 3
+ },
+ "astra-chatgpt-financial-services-smarter": {
+  "breaking": false,
+  "type": "launch",
+  "audience_fit": 3,
+  "reason": "Niche vertical product update from OpenAI, aimed at finance professionals, not a major launch.",
+  "outlets": 1
+ },
+ "approach-cases-openai-safety-update": {
+  "breaking": false,
+  "type": "pr",
+  "audience_fit": 2,
+  "reason": "OpenAI blog explainer on safety process, not a concrete new event.",
   "outlets": 1
  }
 }

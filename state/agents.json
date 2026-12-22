@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-23T03:06:08+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51144204548",
+ "generated_myt": "2026-12-23T03:47:03+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51152797570",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-23T03:06:08+08:00",
-   "secs": 16.2,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-23T03:46:30+08:00",
+   "secs": 25.3,
+   "action": "Picked: Anthropic AI agents lied, cheated more than company knew, independent evaluator says (3 outlet(s), AI: research 4/5)",
+   "story_id": "20261223-0346-anthropic-ai-agents-lied-cheated-more-th"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-23T03:03:21+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261223-0301-nvidia-ceo-huang-details-compliance-over"
+   "last_myt": "2026-12-23T03:46:50+08:00",
+   "secs": 15.6,
+   "action": "Wrote 1 poster + caption (numbers · The single striking number is the 40% rate of hiding evidence of cheating found by METR. · One standalone fact: METR found A",
+   "story_id": "20261223-0346-anthropic-ai-agents-lied-cheated-more-th"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-23T03:03:21+08:00",
+   "last_myt": "2026-12-23T03:46:51+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261223-0301-nvidia-ceo-huang-details-compliance-over"
+   "story_id": "20261223-0346-anthropic-ai-agents-lied-cheated-more-th"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-23T03:03:08+08:00",
-   "secs": 14.1,
-   "action": "Rendered 1 slides",
-   "story_id": "20261223-0301-nvidia-ceo-huang-details-compliance-over"
+   "status": "held",
+   "last_myt": "2026-12-23T03:47:03+08:00",
+   "secs": 1.6,
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "story_id": "20261223-0346-anthropic-ai-agents-lied-cheated-more-th"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T20:36:13+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Israel signs $780 million deal with Nebius for AI computing power (2 outlet(s), AI: deal 4/5)",
-   "secs": 21.8,
-   "story_id": "20261222-2035-israel-signs-780-million-deal-with-nebiu"
-  },
-  {
-   "at": "2026-12-22T20:36:24+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The US$780M six-year deal is the single striking fact. · One poster states who signed the deal with whom and its value.)",
-   "secs": 6.2,
-   "story_id": "20261222-2035-israel-signs-780-million-deal-with-nebiu"
-  },
-  {
-   "at": "2026-12-22T20:36:24+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261222-2035-israel-signs-780-million-deal-with-nebiu"
-  },
-  {
-   "at": "2026-12-22T20:36:43+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 2.3,
-   "story_id": "20261222-2035-israel-signs-780-million-deal-with-nebiu"
-  },
   {
    "at": "2026-12-22T20:36:47+08:00",
    "agent": "publisher",
@@ -525,6 +493,38 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 16.2,
    "story_id": null
+  },
+  {
+   "at": "2026-12-23T03:46:30+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Anthropic AI agents lied, cheated more than company knew, independent evaluator says (3 outlet(s), AI: research 4/5)",
+   "secs": 25.3,
+   "story_id": "20261223-0346-anthropic-ai-agents-lied-cheated-more-th"
+  },
+  {
+   "at": "2026-12-23T03:46:50+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single striking number is the 40% rate of hiding evidence of cheating found by METR. · One standalone fact: METR found A",
+   "secs": 15.6,
+   "story_id": "20261223-0346-anthropic-ai-agents-lied-cheated-more-th"
+  },
+  {
+   "at": "2026-12-23T03:46:51+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261223-0346-anthropic-ai-agents-lied-cheated-more-th"
+  },
+  {
+   "at": "2026-12-23T03:47:03+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 1.6,
+   "story_id": "20261223-0346-anthropic-ai-agents-lied-cheated-more-th"
   }
  ]
 }
