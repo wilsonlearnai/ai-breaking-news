@@ -1,24 +1,18 @@
 {
- "generated_myt": "2026-12-23T02:56+08:00",
+ "generated_myt": "2026-12-23T03:52+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-23T02:55+08:00",
+ "last_run_myt": "2026-12-23T03:50+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.3,
  "stories_24h": {
-  "ready": 6,
-  "held": 22,
+  "held": 23,
+  "ready": 7,
   "error": 2
  },
  "stories": [
-  {
-   "at": "2026-12-22T03:31+08:00",
-   "status": "ready",
-   "headline": "US House to vote on sweeping chips export-control legislation",
-   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'We look forward to voting on the package on Monday' (translate it into Chinese))"
-  },
   {
    "at": "2026-12-22T04:20+08:00",
    "status": "held",
@@ -191,6 +185,24 @@
    "at": "2026-12-23T02:11+08:00",
    "status": "ready",
    "headline": "Italy's bid for EU-backed AI gigafactory at risk as state-backed firms balk, sources say",
+   "why": ""
+  },
+  {
+   "at": "2026-12-23T03:01+08:00",
+   "status": "ready",
+   "headline": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks",
+   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: \"There's leakages as the technology that we build i\" (translate it into Chinese))"
+  },
+  {
+   "at": "2026-12-23T03:46+08:00",
+   "status": "held",
+   "headline": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-23T03:51+08:00",
+   "status": "ready",
+   "headline": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny",
    "why": ""
   }
  ],
