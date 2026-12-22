@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-23T01:07:30+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51118035367",
+ "generated_myt": "2026-12-23T01:11:32+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51119185904",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-23T01:06:14+08:00",
-   "secs": 23.1,
-   "action": "Picked: US House unanimously passes export-control bill in emphatic rebuke to Trump (2 outlet(s), AI: policy 4/5)",
-   "story_id": "20261223-0105-us-house-unanimously-passes-export-contr"
+   "last_myt": "2026-12-23T01:11:32+08:00",
+   "secs": 24.9,
+   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T16:52:30+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261222-1650-exclusive-whatsapp-hit-with-india-antitr"
-  },
   {
    "at": "2026-12-22T16:55:56+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261223-0105-us-house-unanimously-passes-export-contr"
+  },
+  {
+   "at": "2026-12-23T01:11:32+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
+   "secs": 24.9,
+   "story_id": null
   }
  ]
 }
