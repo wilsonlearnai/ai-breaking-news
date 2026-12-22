@@ -1,42 +1,18 @@
 {
- "generated_myt": "2026-12-22T22:13+08:00",
+ "generated_myt": "2026-12-22T23:11+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-22T22:10+08:00",
- "runs_24h": 292,
+ "last_run_myt": "2026-12-22T23:10+08:00",
+ "runs_24h": 291,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.3,
  "stories_24h": {
-  "held": 30,
-  "ready": 7,
+  "held": 27,
+  "ready": 6,
   "error": 2
  },
  "stories": [
-  {
-   "at": "2026-12-21T22:21+08:00",
-   "status": "held",
-   "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
-  {
-   "at": "2026-12-21T22:31+08:00",
-   "status": "held",
-   "headline": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-   "why": "no real photo found for the poster"
-  },
-  {
-   "at": "2026-12-21T22:46+08:00",
-   "status": "held",
-   "headline": "Introducing OpenAI Voyager",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
-  {
-   "at": "2026-12-21T22:50+08:00",
-   "status": "ready",
-   "headline": "OpenAI, Anthropic float selling access to unreleased models in multi-million dollar deals, Axios reports",
-   "why": ""
-  },
   {
    "at": "2026-12-21T23:35+08:00",
    "status": "held",
