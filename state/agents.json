@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-22T13:32:09+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50981547909",
+ "generated_myt": "2026-12-22T13:36:13+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50982294089",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-22T13:31:30+08:00",
-   "secs": 27.0,
-   "action": "Picked: China’s Moonshot AI says new model can run on domestic chips (3 outlet(s), AI: launch 4/5)",
-   "story_id": "20261222-1331-china-s-moonshot-ai-says-new-model-can-r"
+   "last_myt": "2026-12-22T13:36:13+08:00",
+   "secs": 25.5,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T08:46:40+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261222-0845-us-lawmakers-pass-chip-export-restrictio"
-  },
   {
    "at": "2026-12-22T08:47:01+08:00",
    "agent": "designer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261222-1331-china-s-moonshot-ai-says-new-model-can-r"
+  },
+  {
+   "at": "2026-12-22T13:36:13+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "secs": 25.5,
+   "story_id": null
   }
  ]
 }
