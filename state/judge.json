@@ -1,11 +1,4 @@
 {
- "albanese-anthropic-controls-gambling-survival": {
-  "breaking": false,
-  "type": "policy",
-  "audience_fit": 2,
-  "reason": "Australian Greens call for AI controls; political commentary, not Malaysia-relevant.",
-  "outlets": 1
- },
  "cancels-flights-indigo-microsoft-services": {
   "breaking": true,
   "type": "security",
@@ -2097,6 +2090,13 @@
   "type": "analysis",
   "audience_fit": 3,
   "reason": "First-person feature on a lawsuit filed earlier; not a new event today.",
+  "outlets": 1
+ },
+ "2026-changed-most-predicted-work": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Newsletter-style reflection on AI's job impact; opinion/feature, no concrete new event.",
   "outlets": 1
  }
 }
