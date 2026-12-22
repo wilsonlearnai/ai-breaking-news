@@ -1,40 +1,40 @@
 {
- "generated_myt": "2026-12-23T04:31+08:00",
+ "generated_myt": "2026-12-23T04:45+08:00",
  "top": [
   {
-   "key": "daughter-experimental-openai-organize-wedding",
+   "key": "create-daughter-experimental-organize-wedding",
    "headline": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-   "score": 35,
+   "score": 43,
+   "bar": 12,
+   "outlets": 5
+  },
+  {
+   "key": "agents-antitrust-blocking-scrutiny-whatsapp",
+   "headline": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
+   "score": 39,
+   "bar": 12,
+   "outlets": 6
+  },
+  {
+   "key": "created-emergencies-jensen-nvidia-succession",
+   "headline": "Jensen Huang Says Nvidia Created Succession Plan for Emergencies",
+   "score": 36,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "introducing-openai-voyager",
-   "headline": "Introducing OpenAI Voyager",
-   "score": 24,
+   "key": "anthropic-autonomy-improvement-safeguards-unveils",
+   "headline": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
+   "score": 35,
    "bar": 12,
-   "outlets": 3
+   "outlets": 5
   },
   {
-   "key": "employees-holiday-nvidia-tirelessly-trust.",
-   "headline": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
-   "score": 22,
+   "key": "china-chips-domestic-model-moonshot",
+   "headline": "China’s Moonshot AI says new model can run on domestic chips",
+   "score": 27,
    "bar": 12,
-   "outlets": 2
-  },
-  {
-   "key": "control-emphatic-export-rebuke-unanimously",
-   "headline": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
-   "score": 22,
-   "bar": 12,
-   "outlets": 2
-  },
-  {
-   "key": "against-china-exports-measures-restrict",
-   "headline": "China vows measures against US laws to restrict AI chip exports",
-   "score": 18,
-   "bar": 12,
-   "outlets": 2
+   "outlets": 5
   }
  ]
 }

@@ -1,11 +1,4 @@
 {
- "acting-apps-photos-send-whatsapp": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 5,
-  "reason": "Global Meta outage hit WhatsApp and Instagram for hours, affecting many Malaysian users.",
-  "outlets": 2
- },
  "agencies-energy-exclusive-hacking-patent": {
   "breaking": true,
   "type": "security",
@@ -2098,5 +2091,12 @@
   "audience_fit": 2,
   "reason": "OpenAI blog explainer on safety process, not a concrete new event.",
   "outlets": 1
+ },
+ "asking-gst-questions-right": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Opinion piece on GST; mixed summaries, no concrete new event or tech angle.",
+  "outlets": 2
  }
 }
