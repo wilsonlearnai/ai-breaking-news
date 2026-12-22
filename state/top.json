@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-22T09:15+08:00",
+ "generated_myt": "2026-12-22T09:21+08:00",
  "top": [
   {
-   "key": "arrange-experiment-openai-virtual-wedding",
+   "key": "agents-arrange-experiment-virtual-wedding",
    "headline": "OpenAI halts experiment after agents arrange virtual wedding",
    "score": 46,
    "bar": 12,
    "outlets": 7
   },
   {
-   "key": "concerns-control-export-nvidia-senate",
+   "key": "concerns-control-export-passes-senate",
    "headline": "US Senate passes export-control bill amid Nvidia concerns",
    "score": 40,
    "bar": 12,
@@ -23,7 +23,7 @@
    "outlets": 4
   },
   {
-   "key": "agents-internal-openai-powerful-script",
+   "key": "agents-internal-models-powerful-script",
    "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
    "score": 34,
    "bar": 12,
