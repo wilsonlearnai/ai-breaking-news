@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-23T02:12:38+08:00",
+ "generated_myt": "2026-12-23T02:13:01+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51132346060",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261223-0211-italy-s-bid-for-eu-backed-ai-gigafactory"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-23T02:07:09+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-23T02:13:01+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261223-0206-major-xbox-outage-resolved-after-gamers"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhQq0kRjemk/",
+   "story_id": "20261223-0211-italy-s-bid-for-eu-backed-ai-gigafactory"
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T17:37:20+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261222-1735-chip-stocks-fall-after-house-passes-bill"
-  },
   {
    "at": "2026-12-22T17:41:10+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 3.6,
+   "story_id": "20261223-0211-italy-s-bid-for-eu-backed-ai-gigafactory"
+  },
+  {
+   "at": "2026-12-23T02:13:01+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhQq0kRjemk/",
+   "secs": null,
    "story_id": "20261223-0211-italy-s-bid-for-eu-backed-ai-gigafactory"
   }
  ]
