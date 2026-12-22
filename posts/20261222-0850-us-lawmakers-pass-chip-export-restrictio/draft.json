@@ -1,0 +1,102 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One concrete action: US lawmakers unanimously passed a chip export bill combining three bills.",
+ "slide_plan_reason": "The unanimous passage of the China chip export bill is the single standalone fact.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "美国议员一致通过\n对华chip\n出口限制法案",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "US House of Representatives chamber",
+   "bg_query": "ASML headquarters",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿，12月21日 —— 美国议员周一（12月21日）一致通过一项旨在收紧AI chip出口管制的法案。",
+  "该法案由三项法案合并而成。法案现送交美国总统 Donald Trump 签署成法，Trump 可能否决。",
+  "其中 CHIP Security Act 将设立机制核实出口 chip 的位置，并要求获授权的 chip 出口商报告任何疑似转移。AI Overwatch Act 让国会加强监督美国商务部对 chip 出口的决定。MATCH Act 寻求对美国盟友施加类似出口限制。",
+  "「这个十年和这个世纪将被定义为美国对中国。这就是目前的利害关系。」众议院外交事务委员会主席 Brian Mast 在众议院会上说。",
+  "中国外交部发言人郭嘉昆表示，如果法案成为法律，中国将采取「果断措施」。欧盟的 Ursula von der Leyen 和荷兰首相 Rob Jetten 批评 MATCH Act。",
+  "来源：CNA"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#芯片"
+ ],
+ "facts": [
+  {
+   "claim": "US lawmakers unanimously passed the bill on Monday Dec 21",
+   "verbatim": "US lawmakers on Monday (Dec 21) unanimously passed a major bill aimed at tightening export controls on semiconductor chips crucial to artificial intelligence (AI) technology",
+   "url": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781"
+  },
+  {
+   "claim": "Combination of three bills",
+   "verbatim": "lawmakers said passing the new measure - a combination of three bills - was crucial to maintaining Washington's lead in the tech race",
+   "url": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781"
+  },
+  {
+   "claim": "Bills go to Trump who could veto",
+   "verbatim": "The bills now head to US President Donald Trump to sign into law. Trump, who has opposed such restrictions, could veto it.",
+   "url": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781"
+  },
+  {
+   "claim": "CHIP Security Act",
+   "verbatim": "the CHIP Security Act, would establish a mechanism to verify the location of chips intended for export. It would also require authorised chip exporters to report any suspected diversion.",
+   "url": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781"
+  },
+  {
+   "claim": "AI Overwatch Act",
+   "verbatim": "the AI Overwatch Act, would give Congress greater oversight of US Commerce Department decisions on chip exports.",
+   "url": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781"
+  },
+  {
+   "claim": "MATCH Act",
+   "verbatim": "The third, the MATCH Act, seeks to impose similar export restrictions on US allies, particularly on shipments to China.",
+   "url": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781"
+  },
+  {
+   "claim": "Mast quote",
+   "verbatim": "I personally believe that this decade and this century will be framed as the United States of America versus China. That is the stakes of what's going on,\" said Brian Mast, chair of the House Foreign Affairs Committee.",
+   "url": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781"
+  },
+  {
+   "claim": "China vows resolute measures",
+   "verbatim": "with Beijing vowing to take \"resolute measures\" if the legislation becomes law",
+   "url": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781"
+  },
+  {
+   "claim": "Guo Jiakun is foreign ministry spokesman",
+   "verbatim": "foreign ministry spokesman Guo Jiakun said before the House voted on the legislation.",
+   "url": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781"
+  },
+  {
+   "claim": "Jetten called MATCH Act unnecessary",
+   "verbatim": "Prime Minister Rob Jetten of the Netherlands called the MATCH Act \"unnecessary\" in a statement on X late Monday",
+   "url": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781"
+  },
+  {
+   "claim": "von der Leyen criticised",
+   "verbatim": "EU chief Ursula von der Leyen criticised the legislation, saying the move \"would introduce extraterritorial export control measures.",
+   "url": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781"
+  }
+ ]
+}
