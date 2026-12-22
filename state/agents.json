@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-22T11:22:07+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50962153230",
+ "generated_myt": "2026-12-22T11:26:12+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50962906005",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-22T11:21:27+08:00",
-   "secs": 37.7,
-   "action": "Picked: Australia's Albanese vows to protect supply chains amid wave of cyberattacks (5 outlet(s), AI: security 4/5)",
-   "story_id": "20261222-1120-australia-s-albanese-vows-to-protect-sup"
+   "last_myt": "2026-12-22T11:26:12+08:00",
+   "secs": 20.4,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T06:03:22+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhOgZPFDKDZ/",
-   "secs": null,
-   "story_id": "20261222-0601-us-senator-warren-urges-doj-scrutiny-of"
-  },
   {
    "at": "2026-12-22T06:06:39+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261222-1120-australia-s-albanese-vows-to-protect-sup"
+  },
+  {
+   "at": "2026-12-22T11:26:12+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "secs": 20.4,
+   "story_id": null
   }
  ]
 }
