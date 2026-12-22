@@ -1,14 +1,14 @@
 {
- "generated_myt": "2026-12-22T16:21+08:00",
+ "generated_myt": "2026-12-22T17:16+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-22T16:20+08:00",
+ "last_run_myt": "2026-12-22T17:15+08:00",
  "runs_24h": 291,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 30,
+  "held": 31,
   "ready": 8,
   "error": 1
  },
@@ -246,6 +246,12 @@
    "status": "held",
    "headline": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
    "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-22T16:50+08:00",
+   "status": "held",
+   "headline": "EXCLUSIVE: WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
+   "why": "no real photo found for the poster"
   }
  ],
  "failing_feeds": {},
