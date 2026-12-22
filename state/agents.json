@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-22T16:07:04+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51006674871",
+ "generated_myt": "2026-12-22T16:11:30+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51007588475",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-22T16:06:29+08:00",
-   "secs": 38.3,
-   "action": "Picked: SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion (1 outlet(s), AI: deal 4/5)",
-   "story_id": "20261222-1605-sap-looks-to-catch-up-in-ai-with-pigment"
+   "last_myt": "2026-12-22T16:11:30+08:00",
+   "secs": 15.2,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T09:41:57+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 9.7,
-   "story_id": "20261222-0940-asian-shares-drift-as-us-chip-curb-sours"
-  },
   {
    "at": "2026-12-22T09:42:02+08:00",
    "agent": "reviewer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261222-1605-sap-looks-to-catch-up-in-ai-with-pigment"
+  },
+  {
+   "at": "2026-12-22T16:11:30+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "secs": 15.2,
+   "story_id": null
   }
  ]
 }
