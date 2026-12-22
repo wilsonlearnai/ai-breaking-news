@@ -1,0 +1,72 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The one standalone fact is Moonshot AI's claim that Kimi K3.2 Flash runs on Huawei and Alibaba chips.",
+ "slide_plan_reason": "One poster states the company's announcement and nothing else.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Moonshot 称\nKimi 新模型可用\n华为阿里 chip",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Malay Mail / AFP",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Moonshot AI Kimi Beijing",
+   "bg_query": "Huawei Ascend AI chip",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "北京，12月22日 —— Moonshot AI 宣布推出首个轻量模型 Kimi K3.2 Flash，并称它可在国产 chip 上运行。",
+  "Moonshot AI 称，Kimi K3.2 Flash 主打速度和成本效益，适合日常使用。",
+  "公司声明指，该模型已针对多种 chip 进行适配和优化，可由使用 Huawei 和 Alibaba 等中国企业所生产 chip 的 data centre 运行。",
+  "Moonshot AI 称，模型能「fully leverage」部分国产 chip 的算力，并且「without any loss in model quality」。",
+  "此前，这家总部在北京的 startup 在夏季发布了 Kimi K3。",
+  "来源：Malay Mail / AFP、The Straits Times、NST"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#MoonshotAI"
+ ],
+ "facts": [
+  {
+   "claim": "Moonshot AI launched first lightweight model and said it can run on domestic chips",
+   "verbatim": "Chinese startup Moonshot AI launched its first lightweight model today and said it can run on domestic chips",
+   "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/22/moonshot-ai-says-new-kimi-model-can-run-on-huawei-alibaba-chips-with-no-loss-in-quality/248093"
+  },
+  {
+   "claim": "Model name and focus on speed and cost efficiency",
+   "verbatim": "Moonshot AI said “Kimi K3.2 Flash” is designed for everyday use with a “focus on speed and cost efficiency”.",
+   "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/22/moonshot-ai-says-new-kimi-model-can-run-on-huawei-alibaba-chips-with-no-loss-in-quality/248093"
+  },
+  {
+   "claim": "Adapted on chips from Huawei and Alibaba",
+   "verbatim": "so it can be powered by data centres using advanced silicon made by the likes of Chinese giants Huawei and Alibaba, a company statement said.",
+   "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/22/moonshot-ai-says-new-kimi-model-can-run-on-huawei-alibaba-chips-with-no-loss-in-quality/248093"
+  },
+  {
+   "claim": "Fully leverage and no loss in quality",
+   "verbatim": "Moonshot AI said its new model can “fully leverage” select domestic chips’ computing capacity to run efficiently, “without any loss in model quality”.",
+   "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/22/moonshot-ai-says-new-kimi-model-can-run-on-huawei-alibaba-chips-with-no-loss-in-quality/248093"
+  },
+  {
+   "claim": "Beijing-based, released Kimi K3 in the summer",
+   "verbatim": "The Beijing-based startup rattled the US tech industry in the summer with the much-hyped release of “Kimi K3”.",
+   "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/22/moonshot-ai-says-new-kimi-model-can-run-on-huawei-alibaba-chips-with-no-loss-in-quality/248093"
+  }
+ ]
+}

@@ -1,11 +1,4 @@
 {
- "britain-deliveries-frontline-packages-sodden": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 1,
-  "reason": "Reader-stories feature on UK parcel delivery; not AI or tech, not Malaysia-relevant.",
-  "outlets": 1
- },
  "airlines-cyberattack-external-provider-service": {
   "breaking": true,
   "type": "security",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "Anthropic reportedly expects self-improving AI by next summer, per FT via Reuters; fresh report.",
   "outlets": 2
+ },
+ "china-chips-domestic-model-moonshot": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "Moonshot AI announces new model running on domestic Chinese chips, relevant to AI chip race.",
+  "outlets": 3
  }
 }

@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-22T13:26:03+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50980766881",
+ "generated_myt": "2026-12-22T13:32:05+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50981547909",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-22T13:26:03+08:00",
-   "secs": 15.4,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-22T13:31:30+08:00",
+   "secs": 27.0,
+   "action": "Picked: China’s Moonshot AI says new model can run on domestic chips (3 outlet(s), AI: launch 4/5)",
+   "story_id": "20261222-1331-china-s-moonshot-ai-says-new-model-can-r"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-22T13:22:02+08:00",
-   "secs": 11.6,
-   "action": "Wrote 1 poster + caption (numbers · The single fact is FT's report that Anthropic expects self-improving AI as early as next summer. · One attributed report wit",
-   "story_id": "20261222-1320-anthropic-expects-self-improving-ai-to-a"
+   "last_myt": "2026-12-22T13:31:51+08:00",
+   "secs": 15.5,
+   "action": "Wrote 1 poster + caption (numbers · The one standalone fact is Moonshot AI's claim that Kimi K3.2 Flash runs on Huawei and Alibaba chips · One poster states the",
+   "story_id": "20261222-1331-china-s-moonshot-ai-says-new-model-can-r"
   },
   "checker": {
-   "status": "ok",
-   "last_myt": "2026-12-22T13:22:02+08:00",
+   "status": "held",
+   "last_myt": "2026-12-22T13:31:51+08:00",
    "secs": 0.0,
-   "action": "All facts found in sources",
-   "story_id": "20261222-1320-anthropic-expects-self-improving-ai-to-a"
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'without any loss in model quality' (translate it into Chinese)",
+   "story_id": "20261222-1331-china-s-moonshot-ai-says-new-model-can-r"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-22T13:24:37+08:00",
-   "secs": 121.7,
+   "last_myt": "2026-12-22T13:32:05+08:00",
+   "secs": 1.3,
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261222-1320-anthropic-expects-self-improving-ai-to-a"
+   "story_id": "20261222-1331-china-s-moonshot-ai-says-new-model-can-r"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T08:06:36+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 14.9,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-22T08:31:23+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
-   "secs": 21.3,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-22T08:41:07+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 19.5,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-22T08:46:20+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: US lawmakers pass chip export restrictions aimed at China (3 outlet(s), AI: policy 5/5)",
-   "secs": 22.1,
-   "story_id": "20261222-0845-us-lawmakers-pass-chip-export-restrictio"
-  },
   {
    "at": "2026-12-22T08:46:40+08:00",
    "agent": "writer",
@@ -525,6 +493,38 @@
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "secs": 15.4,
    "story_id": null
+  },
+  {
+   "at": "2026-12-22T13:31:30+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: China’s Moonshot AI says new model can run on domestic chips (3 outlet(s), AI: launch 4/5)",
+   "secs": 27.0,
+   "story_id": "20261222-1331-china-s-moonshot-ai-says-new-model-can-r"
+  },
+  {
+   "at": "2026-12-22T13:31:51+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The one standalone fact is Moonshot AI's claim that Kimi K3.2 Flash runs on Huawei and Alibaba chips · One poster states the",
+   "secs": 15.5,
+   "story_id": "20261222-1331-china-s-moonshot-ai-says-new-model-can-r"
+  },
+  {
+   "at": "2026-12-22T13:31:51+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'without any loss in model quality' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261222-1331-china-s-moonshot-ai-says-new-model-can-r"
+  },
+  {
+   "at": "2026-12-22T13:32:05+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 1.3,
+   "story_id": "20261222-1331-china-s-moonshot-ai-says-new-model-can-r"
   }
  ]
 }

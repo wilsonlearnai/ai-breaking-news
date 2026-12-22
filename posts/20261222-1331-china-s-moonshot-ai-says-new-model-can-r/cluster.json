@@ -1,0 +1,53 @@
+{
+ "key": "china-chips-domestic-model-moonshot",
+ "score": 21.5,
+ "outlets": 3,
+ "tech": 8,
+ "my": false,
+ "age_h": 1.5,
+ "headline": "China’s Moonshot AI says new model can run on domestic chips",
+ "first_seen": "2026-12-22T04:03:00+00:00",
+ "sources": [
+  {
+   "outlet": "Straits Times Tech",
+   "title": "China’s Moonshot AI says new model can run on domestic chips",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSmFTTldCaGFDWXF3bGxNSjZoTGNIWmFJYVVoOGptTkFmc3NRdnB1MDV1R0x4cnVqRnhZUVpGcW5EbW9CVVk1b1JVYzAwOVlveWZiSVRCR0VUMG9oVmgxaVNpekNtMEVZY0lCUm9LTjhBS0tUdGpIeFdMcGZfWGhjZFlYa2hNamxnUFdFdmRZeWwwVXVNb09NZmlwYVFTNjZoQy1ud1JITG4ybV9lTl9qdUswd2s?oc=5",
+   "date": "2026-12-22T04:03:00+00:00",
+   "summary": "China’s Moonshot AI says new model can run on domestic chips The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.84
+  },
+  {
+   "outlet": "NST",
+   "title": "China's Moonshot AI says new model can run on domestic chips",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSkRrOTk4WXFwNmQwVUsxRkpkNHlTWFR6MGlidE5BMmMyMG1NZS02Q3AtS2VhaFhxUzhieFJMTU9mYndobWRrTTNDT0dxUldqSFFjbzNyR0Q0M2Z4ZFhqb2NpSlNWOHhtRXBsbmUzVktiaUpfd3VINzFkMHZSUUFsVFJpNzlJN1VxRUNpVXhQQmV2SUhVYjJpR0ZIeGl1V3lnUzBXVm1PendpZ1dQclBuUnVPWEfSAboBQVVfeXFMUGdXajUzZ0VJREJNcTZyeU9iQ2FjTmR3WmxDU0tCZ2RtY1pNR3ZxUmlQMFoxcWJDbWtlb09aeGVHN3dvdVRyRTJJYThPbEVnYzFVUlVpWkM1c1hocjJZOC1yNWZSeGxraURoSFExTVRqY29YZXBHa3NsQjlDTDlsTGN2UGZKSUNpTnFtM2J2NXNXVFlMRGxXZGxpa1lJZzlKdDdXUDM2R1dZdHVjdmo3NXpMbHUxS3pYeE1R?oc=5",
+   "date": "2026-12-22T04:10:40+00:00",
+   "summary": "China's Moonshot AI says new model can run on domestic chips NST Online",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.84
+  },
+  {
+   "outlet": "Malay Mail",
+   "title": "Moonshot AI says new Kimi model can run on Huawei, Alibaba chips with no loss in quality",
+   "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/22/moonshot-ai-says-new-kimi-model-can-run-on-huawei-alibaba-chips-with-no-loss-in-quality/248093",
+   "date": "2026-12-22T05:23:00+00:00",
+   "summary": "BEIJING, Dec 22 — Chinese startup Moonshot AI launched its first lightweight model today and said it can run on domestic...",
+   "image_url": "https://www.malaymail.com/malaymail/uploads/images/2026/12/22/380985.webp",
+   "readable": true,
+   "rel": 0.68
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "Moonshot AI announces new model running on domestic Chinese chips, relevant to AI chip race.",
+  "outlets": 3
+ }
+}
