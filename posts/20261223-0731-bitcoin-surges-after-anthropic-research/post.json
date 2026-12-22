@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "23 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Anthropic 研究\nBitcoin 涨 8%\n报 US$48,411",
+   "layout": "poster",
+   "source": "CNBC",
+   "cutout_kind": "object",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261223-0731-bitcoin-surges-after-anthropic-research/web_f753611c.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Bitcoin_coin_in_plastic_packaging.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

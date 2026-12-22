@@ -1,11 +1,4 @@
 {
- "attacks-deliver-giants-leaders-solution": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 3,
-  "reason": "Leaders urging AI firms on cyber threats at G20; no concrete new event, mostly pressure and reassurance.",
-  "outlets": 1
- },
  "apollo-athene-breach-fuelled-reveals": {
   "breaking": true,
   "type": "security",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "Nvidia forms crisis team and will rent AI chip systems to track location, prevent illegal exports.",
   "outlets": 3
+ },
+ "anthropic-bitcoin-quantum-research-surges": {
+  "breaking": true,
+  "type": "research",
+  "audience_fit": 4,
+  "reason": "Anthropic quantum-security research on wallets lifted Bitcoin; new, ties AI, crypto and security.",
+  "outlets": 2
  }
 }

@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-23T06:51:25+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51190746285",
+ "generated_myt": "2026-12-23T07:32:59+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51198190582",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-23T06:51:25+08:00",
-   "secs": 32.1,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-23T07:32:06+08:00",
+   "secs": 65.3,
+   "action": "Picked: Bitcoin Surges After Anthropic Research on Quantum Threat (2 outlet(s), AI: research 4/5)",
+   "story_id": "20261223-0731-bitcoin-surges-after-anthropic-research"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-23T06:47:32+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261223-0645-nvidia-forms-interim-team-to-keep-firm-r"
+   "last_myt": "2026-12-23T07:32:25+08:00",
+   "secs": 14.1,
+   "action": "Wrote 1 poster + caption (numbers · Bitcoin 在 Anthropic 发布研究后上涨 8%，是最具体的数字事实。 · 单一事实：Anthropic 发布量子研究后 Bitcoin 涨 8%。)",
+   "story_id": "20261223-0731-bitcoin-surges-after-anthropic-research"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-23T06:47:32+08:00",
+   "last_myt": "2026-12-23T07:32:25+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261223-0645-nvidia-forms-interim-team-to-keep-firm-r"
+   "story_id": "20261223-0731-bitcoin-surges-after-anthropic-research"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-23T06:47:18+08:00",
-   "secs": 5.9,
+   "last_myt": "2026-12-23T07:32:53+08:00",
+   "secs": 11.4,
    "action": "Rendered 1 slides",
-   "story_id": "20261223-0645-nvidia-forms-interim-team-to-keep-firm-r"
+   "story_id": "20261223-0731-bitcoin-surges-after-anthropic-research"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-23T06:47:40+08:00",
-   "secs": 3.4,
-   "action": "Fixed after 1 rewrite",
-   "story_id": "20261223-0645-nvidia-forms-interim-team-to-keep-firm-r"
+   "last_myt": "2026-12-23T07:32:59+08:00",
+   "secs": 5.4,
+   "action": "Looks good (1 small notes)",
+   "story_id": "20261223-0731-bitcoin-surges-after-anthropic-research"
   },
   "publisher": {
    "status": "ok",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T01:11:32+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
-   "secs": 24.9,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-23T01:21:34+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: S&P downgrades Nvidia rating to 'AA-' (2 outlet(s), AI: market 4/5)",
-   "secs": 27.1,
-   "story_id": "20261223-0121-s-p-downgrades-nvidia-rating-to-aa"
-  },
-  {
-   "at": "2026-12-23T01:21:50+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is S&P cutting Nvidia's rating to 'AA-'. · One poster states the downgrade of Nvidia to 'AA-' by ",
-   "secs": 10.9,
-   "story_id": "20261223-0121-s-p-downgrades-nvidia-rating-to-aa"
-  },
-  {
-   "at": "2026-12-23T01:21:50+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261223-0121-s-p-downgrades-nvidia-rating-to-aa"
-  },
-  {
-   "at": "2026-12-23T01:24:09+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 110.8,
-   "story_id": "20261223-0121-s-p-downgrades-nvidia-rating-to-aa"
-  },
   {
    "at": "2026-12-23T01:24:12+08:00",
    "agent": "reviewer",
@@ -525,6 +485,46 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 32.1,
    "story_id": null
+  },
+  {
+   "at": "2026-12-23T07:32:06+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Bitcoin Surges After Anthropic Research on Quantum Threat (2 outlet(s), AI: research 4/5)",
+   "secs": 65.3,
+   "story_id": "20261223-0731-bitcoin-surges-after-anthropic-research"
+  },
+  {
+   "at": "2026-12-23T07:32:25+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · Bitcoin 在 Anthropic 发布研究后上涨 8%，是最具体的数字事实。 · 单一事实：Anthropic 发布量子研究后 Bitcoin 涨 8%。)",
+   "secs": 14.1,
+   "story_id": "20261223-0731-bitcoin-surges-after-anthropic-research"
+  },
+  {
+   "at": "2026-12-23T07:32:25+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261223-0731-bitcoin-surges-after-anthropic-research"
+  },
+  {
+   "at": "2026-12-23T07:32:53+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 11.4,
+   "story_id": "20261223-0731-bitcoin-surges-after-anthropic-research"
+  },
+  {
+   "at": "2026-12-23T07:32:59+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good (1 small notes)",
+   "secs": 5.4,
+   "story_id": "20261223-0731-bitcoin-surges-after-anthropic-research"
   }
  ]
 }

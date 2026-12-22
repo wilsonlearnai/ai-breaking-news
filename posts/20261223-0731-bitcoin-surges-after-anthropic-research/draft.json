@@ -1,0 +1,76 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Bitcoin 在 Anthropic 发布研究后上涨 8%，是最具体的数字事实。",
+ "slide_plan_reason": "单一事实：Anthropic 发布量子研究后 Bitcoin 涨 8%。",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Anthropic 研究\nBitcoin 涨 8%\n报 US$48,411",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Bitcoin physical coin",
+   "bg_query": "GitHub website interface",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月22日 —— Anthropic 在 GitHub 发布研究后，Bitcoin 价格上涨 8%，报 US$48,411.44。",
+  "据 Coin Metrics，Bitcoin 周二晚上上涨 8%。持有 Bitcoin 的公司 Strategy 和 Strive 在延长交易时段分别上涨 4% 和 5%。",
+  "据 CNBC，该研究显示量子计算目前不会对保护 Bitcoin 网络的加密构成迫在眉睫的威胁。Bloomberg 最先报道这项研究。",
+  "此前，Google Quantum AI 与瑞典 KTH Royal Institute of Technology 的研究人员本月早些时候发布报告，Bitcoin 当时也出现类似上涨。",
+  "来源：CNBC / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Bitcoin"
+ ],
+ "facts": [
+  {
+   "claim": "Bitcoin surged 8% to $48,411.44",
+   "verbatim": "The price of bitcoin surged 8% to $48,411.44, according to Coin Metrics.",
+   "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html"
+  },
+  {
+   "claim": "Strategy and Strive rose 4% and 5%",
+   "verbatim": "In extended trading, corporate bitcoin holders Strategy and Strive advanced 4% and 5%, respectively.",
+   "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html"
+  },
+  {
+   "claim": "Anthropic research shows quantum computing not immediate threat",
+   "verbatim": "Anthropic published research showing that quantum computing does not pose an immediate threat to the encryption protecting the Bitcoin network",
+   "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html"
+  },
+  {
+   "claim": "Posted on GitHub; Bloomberg first reported",
+   "verbatim": "The company behind Claude posted the research on GitHub, a website where developers share technical work.",
+   "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html"
+  },
+  {
+   "claim": "Bloomberg first reported",
+   "verbatim": "Bloomberg first reported on the research.",
+   "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html"
+  },
+  {
+   "claim": "Earlier report by Google Quantum AI and KTH",
+   "verbatim": "researchers from Google Quantum AI and Sweden's KTH Royal Institute of Technology published a report that appeared to temper concerns",
+   "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html"
+  }
+ ]
+}

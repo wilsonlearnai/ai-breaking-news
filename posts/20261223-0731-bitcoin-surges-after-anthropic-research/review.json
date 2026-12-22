@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The layout is clean. The headline is fully readable, there are no blank areas and no raw English sentences, and the Bitcoin coin photo fits the Bitcoin price story. The only problem is a muddled headline hook, because the Anthropic–Bitcoin link is unclear.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "The headline puts \"Anthropic 研究\" next to \"Bitcoin 涨 8%\", so it is unclear who did what. A reader can't tell whether Anthropic's research is about Bitcoin or caused the rise. The Bitcoin price move is the only striking fact, and it is muddled by the Anthropic mention.",
+   "fix": "Rewrite the headline so the subject and the striking fact are clear, for example \"Bitcoin 一日涨 8% 报 US$48,411\". If Anthropic is truly part of the story, say what the research found."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

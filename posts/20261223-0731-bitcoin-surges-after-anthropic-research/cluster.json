@@ -1,0 +1,43 @@
+{
+ "key": "anthropic-bitcoin-quantum-research-surges",
+ "score": 21.4,
+ "outlets": 2,
+ "tech": 8,
+ "my": false,
+ "age_h": 2.6,
+ "headline": "Bitcoin Surges After Anthropic Research on Quantum Threat",
+ "first_seen": "2026-12-22T20:56:21+00:00",
+ "sources": [
+  {
+   "outlet": "Bloomberg",
+   "title": "Bitcoin Surges After Anthropic Research on Quantum Threat",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github",
+   "date": "2026-12-22T20:56:21+00:00",
+   "summary": "Bitcoin rallied after Anthropic published research on GitHub, a popular collaboration platform for software developers, examining how digital wallets could withstand the threat of quantum computing.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.63
+  },
+  {
+   "outlet": "CNBC",
+   "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+   "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+   "date": "2026-12-22T23:20:25+00:00",
+   "summary": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.63
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "research",
+  "audience_fit": 4,
+  "reason": "Anthropic quantum-security research on wallets lifted Bitcoin; new, ties AI, crypto and security.",
+  "outlets": 2
+ }
+}
