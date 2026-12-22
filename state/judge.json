@@ -1,11 +1,4 @@
 {
- "affair-answers-jensen-looming-questions": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 3,
-  "reason": "Guardian explainer on unanswered questions after Huang's hearings; follow-up analysis, not a new concrete event.",
-  "outlets": 1
- },
  "apps-dear-download-fake-mobile": {
   "breaking": false,
   "type": "analysis",
@@ -2097,6 +2090,13 @@
   "type": "analysis",
   "audience_fit": 2,
   "reason": "Forward-looking outlook piece on central banking in 2027; no concrete new event.",
+  "outlets": 2
+ },
+ "agency-attacks-cybersecurity-heightened-holidays": {
+  "breaking": false,
+  "type": "security",
+  "audience_fit": 2,
+  "reason": "General holiday-season warning, no concrete attack or incident reported; Italy-focused advisory.",
   "outlets": 2
  }
 }

@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-22T15:02:05+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50995730324",
+ "generated_myt": "2026-12-22T15:11:34+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50997400183",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-22T15:02:05+08:00",
-   "secs": 62.0,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-22T15:11:34+08:00",
+   "secs": 22.5,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T08:51:34+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261222-0850-us-lawmakers-pass-chip-export-restrictio"
-  },
   {
    "at": "2026-12-22T08:51:45+08:00",
    "agent": "designer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "secs": 62.0,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-22T15:11:34+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "secs": 22.5,
    "story_id": null
   }
  ]
