@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-23T06:48:01+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51189788940",
+ "generated_myt": "2026-12-23T06:51:25+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51190746285",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-23T06:46:39+08:00",
-   "secs": 40.2,
-   "action": "Picked: Nvidia forms interim team to keep firm running in a crisis, CEO Huang says (3 outlet(s), AI: policy 4/5)",
-   "story_id": "20261223-0645-nvidia-forms-interim-team-to-keep-firm-r"
+   "status": "skipped",
+   "last_myt": "2026-12-23T06:51:25+08:00",
+   "secs": 32.1,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T01:07:30+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261223-0105-us-house-unanimously-passes-export-contr"
-  },
   {
    "at": "2026-12-23T01:11:32+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhRKS9wmihm/",
    "secs": null,
    "story_id": "20261223-0645-nvidia-forms-interim-team-to-keep-firm-r"
+  },
+  {
+   "at": "2026-12-23T06:51:25+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 32.1,
+   "story_id": null
   }
  ]
 }
