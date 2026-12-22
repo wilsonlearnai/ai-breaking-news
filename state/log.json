@@ -1181,5 +1181,12 @@
   "status": "held",
   "headline": "Muse Network: Connect Your Muses and Get More Done Together",
   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+ },
+ {
+  "id": "20261222-0845-us-lawmakers-pass-chip-export-restrictio",
+  "at": "2026-12-22T08:45+08:00",
+  "status": "error",
+  "headline": "US lawmakers pass chip export restrictions aimed at China",
+  "why": "render failed (exit -11): } (will retry at the next check)"
  }
 ]

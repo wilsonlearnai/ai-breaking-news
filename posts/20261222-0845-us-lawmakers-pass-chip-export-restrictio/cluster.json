@@ -1,0 +1,53 @@
+{
+ "key": "aimed-china-export-lawmakers-restrictions",
+ "score": 16.8,
+ "outlets": 3,
+ "tech": 3,
+ "my": true,
+ "age_h": 2.2,
+ "headline": "US lawmakers pass chip export restrictions aimed at China",
+ "first_seen": "2026-12-21T22:32:00+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "US lawmakers pass chip export restrictions aimed at China",
+   "url": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781",
+   "date": "2026-12-21T22:32:00+00:00",
+   "summary": "House lawmakers said passing the new measure - a combination of three bills - was crucial to maintaining Washington's lead in the tech race.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--GU4y3RKp--/c_crop,h_449,w_799,x_1,y_1/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-10T232045Z_2_LYNXMPEMB92JG_RTROPTP_3_USA-CONGRESS-SHUTDOWN.JPG?itok=xMm07YKk",
+   "readable": true,
+   "rel": 0.82
+  },
+  {
+   "outlet": "NST",
+   "title": "US lawmakers pass chip export restrictions aimed at China",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSmlXYnFkc1NKaTI3SV9ETmV6QW43R3A0ZEN2UGIxaHk4QkRtaDlHc0dRRGNqaG1FMkNUVXpTZ0R5NDBvU1FvQ0MzeXc4Z3VtM2tMZS15VUlmeUJjcnFqVXJPLW1adF9GSWV5eVhQaHR6ME91ZjJfN1BXLVpMTXJxQ0c0b0ZWbXBYX25KaTl1dloxNG9LYzA1ejQ4WGtaSlROZnNObWFGbzfSAa4BQVVfeXFMTWFkZWwwT3hFX2xmY0ozMnNWMWNCeVc4enMxU0dzd0N3d0ZnQmI5SFJvT1BNckpFNTBKdGllTE0zeWtTdTNmRjhDMm1oUDJoZUQ2VUU3c1g1RlVGZlV6aUFfU1pNOHhydVRHZzlUTndvZGZfV3YtUk56SGt1bU1LbmpCNThhOHFUUnJESktfUnoxRklSLVlWWjZ1TzRPVzBJdnBSZWVLRU1PWVBTdWp3?oc=5",
+   "date": "2026-12-21T22:57:17+00:00",
+   "summary": "US lawmakers pass chip export restrictions aimed at China NST Online",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.75
+  },
+  {
+   "outlet": "BusinessToday",
+   "title": "US House Passes China Chip Export Restrictions, Sends Bill To Trump",
+   "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNdGNqS3BadWZTZ3hoOGwzUEI2ZldZcjNlMEVWTXFjRXc5TW9ucDVQNDNQOE5UVENHaE9fWGZJNmU3QndIVURuYTQzUnBHZWFZdVkyM0FkTE02a0hhYkJFUTMxVmZfeDlhbk0yUDJPMTdNZzlHMDdLbEc4VUM0VzQ0cU05M0ozQmJpNmJUUVZnakVsdGF2LXRnb2VBRXJ1OXV0SU5yNGRXaVBWa21XZWV2VlljOXV5ekdIa1JXemhEbThpWVpubkowbmtJcE1zbWJhbGxUbXhiaUhWcEZGN0tTT2Jad3JHbG9ORDNYakdfY052djFSX0dzYy0xR2hOQXZFWnk1QXp1bG1ndks4ci1IdkxTR25ueklBaHNseFczSjBKcXVpMnRYcG44WFQ4X1FnNWc0MXFKeGVZTVlfTXpESEw1dw?oc=5",
+   "date": "2026-12-22T00:33:47+00:00",
+   "summary": "US House Passes China Chip Export Restrictions, Sends Bill To Trump BusinessToday Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.57
+  }
+ ],
+ "lane": "multi",
+ "bar": 8,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 5,
+  "reason": "US House passes chip export curbs on China, 2 hours ago; Malaysia covered.",
+  "outlets": 3
+ }
+}

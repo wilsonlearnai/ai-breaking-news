@@ -1,19 +1,19 @@
 {
- "generated_myt": "2026-12-22T08:40+08:00",
+ "generated_myt": "2026-12-22T08:45+08:00",
  "top": [
-  {
-   "key": "agents-arrange-experiment-virtual-wedding",
-   "headline": "OpenAI halts experiment after agents arrange virtual wedding",
-   "score": 54,
-   "bar": 12,
-   "outlets": 8
-  },
   {
    "key": "chip-controls-export-passes-senate",
    "headline": "US Senate passes new chip export controls",
    "score": 47,
    "bar": 12,
    "outlets": 6
+  },
+  {
+   "key": "agents-experiment-including-openai-wedding",
+   "headline": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
+   "score": 46,
+   "bar": 12,
+   "outlets": 7
   },
   {
    "key": "employees-huang-jensen-nvidia-tells",
@@ -23,7 +23,7 @@
    "outlets": 4
   },
   {
-   "key": "access-internal-offers-powerful-select",
+   "key": "agents-internal-openai-powerful-select",
    "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
    "score": 34,
    "bar": 12,

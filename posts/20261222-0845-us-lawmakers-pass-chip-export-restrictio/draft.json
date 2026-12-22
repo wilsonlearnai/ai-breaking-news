@@ -1,0 +1,87 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The unanimous House passage of the chip export bill is the single standalone fact.",
+ "slide_plan_reason": "One poster states who passed what: US lawmakers unanimously passed chip export restrictions.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "美国众议院\n一致通过\n芯片出口限制",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "United States Capitol",
+   "bg_query": "Nvidia chip",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿，12月21日 —— 美国国会议员一致通过一项法案，收紧对 AI 所需半导体 chip 的出口管制。",
+  "该措施由三项法案合并而成，目前已送交总统 Donald Trump 签署成为法律。",
+  "其中 CHIP Security Act 将建立机制，核实出口 chip 的所在位置。AI Overwatch Act 让国会加强监督美国商务部的 chip 出口决定。",
+  "「我个人相信，这十年、这个世纪将被定义为美国对中国。这就是目前事情的关键。」众议院外交事务委员会主席 Brian Mast 在众议院会上说。",
+  "中国外交部发言人郭嘉昆表示，若法案成为法律，中国将采取「坚决措施」。",
+  "来源：CNA"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#芯片"
+ ],
+ "facts": [
+  {
+   "claim": "US lawmakers unanimously passed chip export control bill on Dec 21",
+   "verbatim": "US lawmakers on Monday (Dec 21) unanimously passed a major bill aimed at tightening export controls on semiconductor chips crucial to artificial intelligence (AI) technology",
+   "url": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781"
+  },
+  {
+   "claim": "passed on the House floor, combination of three bills",
+   "verbatim": "On the floor of the House of Representatives, lawmakers said passing the new measure - a combination of three bills - was crucial",
+   "url": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781"
+  },
+  {
+   "claim": "bills head to Trump",
+   "verbatim": "The bills now head to US President Donald Trump to sign into law.",
+   "url": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781"
+  },
+  {
+   "claim": "CHIP Security Act location verification",
+   "verbatim": "the CHIP Security Act, would establish a mechanism to verify the location of chips intended for export.",
+   "url": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781"
+  },
+  {
+   "claim": "AI Overwatch Act",
+   "verbatim": "the AI Overwatch Act, would give Congress greater oversight of US Commerce Department decisions on chip exports.",
+   "url": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781"
+  },
+  {
+   "claim": "Mast quote",
+   "verbatim": "I personally believe that this decade and this century will be framed as the United States of America versus China. That is the stakes of what's going on,\" said Brian Mast, chair of the House Foreign Affairs Committee.",
+   "url": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781"
+  },
+  {
+   "claim": "Beijing vows resolute measures",
+   "verbatim": "with Beijing vowing to take \"resolute measures\" if the legislation becomes law",
+   "url": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781"
+  },
+  {
+   "claim": "Guo Jiakun is foreign ministry spokesman",
+   "verbatim": "foreign ministry spokesman Guo Jiakun said before the House voted on the legislation.",
+   "url": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781"
+  }
+ ]
+}

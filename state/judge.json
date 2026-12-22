@@ -1,11 +1,4 @@
 {
- "ambitions-betting-energy-homegrown-startups": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Feature on European energy startups; no concrete new event or specific deal.",
-  "outlets": 1
- },
  "affecting-breach-data-passengers-ryanair": {
   "breaking": true,
   "type": "security",
@@ -2098,5 +2091,12 @@
   "audience_fit": 2,
   "reason": "Cramer stock-pick opinion on Cisco and Arista, not a concrete new event.",
   "outlets": 1
+ },
+ "aimed-china-export-lawmakers-restrictions": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 5,
+  "reason": "US House passes chip export curbs on China, 2 hours ago; Malaysia covered.",
+  "outlets": 3
  }
 }
