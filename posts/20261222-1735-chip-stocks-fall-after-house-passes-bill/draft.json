@@ -1,0 +1,82 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The 331-0 House vote is the single striking number that stands on its own.",
+ "slide_plan_reason": "One poster states the 331-0 House vote on AI chip export controls.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "美众议院\n331-0 通过\nchip 出口管制案",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "ASML EUV lithography machine",
+   "bg_query": "ASML headquarters Veldhoven",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月22日 —— 美国众议院以 331-0 的票数通过一系列先进 AI chip 出口管制法案。",
+  "法案包括《半导体硬件技术管制多边协调法案》（MATCH Act），整套提案将送交总统 Donald Trump。据 CNBC，新管制旨在减缓中国开发 AI chip 的进度。",
+  "Nvidia 在延长交易中下跌 3.87%，AMD 下跌 4.3%。",
+  "ASML 表示，国会就 MATCH Act 的投票不会立即改变公司运营，但担心法案可能削弱其在中国履行服务义务的能力。",
+  "ASML 并称，公司仍计划在 2027 年将 DUV immersion 产能提高 30%。",
+  "来源：CNBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#chip"
+ ],
+ "facts": [
+  {
+   "claim": "House voted 331-0",
+   "verbatim": "The House overwhelmingly approved the legislation by a vote of 331-0 on Monday",
+   "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+  },
+  {
+   "claim": "Package sent to Trump",
+   "verbatim": "sending the package of export control proposals to President Donald Trump 's desk",
+   "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+  },
+  {
+   "claim": "Purpose",
+   "verbatim": "are intended to slow China's development of artificial intelligence chips",
+   "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+  },
+  {
+   "claim": "MATCH Act name",
+   "verbatim": "the Multilateral Alignment of Technology Controls on Hardware Act, or MATCH Act",
+   "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+  },
+  {
+   "claim": "Nvidia and AMD fall",
+   "verbatim": "Nvidia was down 3.87%, and AMD fell 4.3% in extended trading on Tuesday morning.",
+   "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+  },
+  {
+   "claim": "ASML no immediate change",
+   "verbatim": "ASML said the Congressional vote on the MATCH Act does not in itself introduce immediate changes to the company's operations",
+   "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+  },
+  {
+   "claim": "ASML capacity 30%",
+   "verbatim": "it still plans to increase capacity for DUV immersion in 2027 by 30%",
+   "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+  }
+ ]
+}

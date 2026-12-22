@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and has a clear hook (331-0 vote on a chip export bill). The only real problem is the background picture, an old painting of a burned Capitol that does not suit a breaking-news story. The automatic fact_check flag about an English phrase in the caption does not show on the poster, so I did not report it again.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: caption has an untranslated English phrase: 'Multilateral Alignment of Technology Controls on H' (translate it into Chinese)",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is an old painting of the burned Capitol (War of 1812 era), with soot marks and ruined walls. It looks like a historical illustration and does not fit a breaking news story about a chip export bill vote today.",
+   "fix": "Replace it with a current photo of the Capitol building or the House chamber, or a chip/semiconductor image that fits the story."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
