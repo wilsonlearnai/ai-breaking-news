@@ -1,0 +1,43 @@
+{
+ "key": "gamers-games-outage-resolved-unable",
+ "score": 16.7,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 2.3,
+ "headline": "Major Xbox outage resolved after gamers were unable to log in and play games",
+ "first_seen": "2026-12-22T15:45:32+00:00",
+ "sources": [
+  {
+   "outlet": "BBC",
+   "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+   "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T17:21:29+00:00",
+   "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
+   "readable": true,
+   "rel": 0.62
+  },
+  {
+   "outlet": "Outage news",
+   "title": "Xbox outage: Thousands are unable to log in to their accounts or play games",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSllUX2FoalFjWGhTeFE0RkxGdGVDSkhKVXdicC1XR3RYRmZLZjJiLWxRY2ZaU1FTQTlNYTB4OU9QT1AzN21BM0JfMW8zTFV1ckRVOHBReXZKUXBYLVFaR0NQbkdJeHY5d3BESnhqMU0xQ2lUXzJuMms0c19PX2tFZEJNZllvc2RyUU8tVllYUUR3VE5iUjY2NTRCN09iTjlmOWdBOVhSOFJwNGpSYnA5U2Z1dHQ4dS1ENEw3YkRXOWY4TUI4dkpPTEpCZXZDM0d4NG9UZzBDcVk?oc=5",
+   "date": "2026-12-22T16:19:53+00:00",
+   "summary": "Xbox outage: Thousands are unable to log in to their accounts or play games Yahoo Tech",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.59
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Major Xbox outage stopped thousands logging in; resolved, affects many gamers.",
+  "outlets": 2
+ }
+}

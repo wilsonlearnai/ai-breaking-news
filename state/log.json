@@ -1314,5 +1314,12 @@
   "status": "ready",
   "headline": "S&P downgrades Nvidia rating to 'AA-'",
   "why": ""
+ },
+ {
+  "id": "20261223-0206-major-xbox-outage-resolved-after-gamers",
+  "at": "2026-12-23T02:06+08:00",
+  "status": "held",
+  "headline": "Major Xbox outage resolved after gamers were unable to log in and play games",
+  "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
  }
 ]

@@ -1,18 +1,4 @@
 {
- "anthropic-know-models-warns-work": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 3,
-  "reason": "CEO warning on AI interpretability; opinion-style, no concrete new event",
-  "outlets": 4
- },
- "ebrahim-guidance-nvidia-sector-should": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 3,
-  "reason": "Analyst opinion suggesting Nvidia should cut guidance; hypothetical, not a concrete new event.",
-  "outlets": 1
- },
  "analyst-earnings-estimates-guidance-nvidia": {
   "breaking": false,
   "type": "analysis",
@@ -2097,6 +2083,20 @@
   "type": "market",
   "audience_fit": 4,
   "reason": "S&P cut Nvidia's credit rating to AA-, a fresh move involving a major chip giant.",
+  "outlets": 2
+ },
+ "gamers-games-outage-resolved-unable": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Major Xbox outage stopped thousands logging in; resolved, affects many gamers.",
+  "outlets": 2
+ },
+ "backed-firms-gigafactory-sources-state": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "Italy's EU AI gigafactory bid at risk as state-backed firms hesitate.",
   "outlets": 2
  }
 }

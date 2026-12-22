@@ -1,0 +1,76 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is that thousands of Xbox users could not log in or play games.",
+ "slide_plan_reason": "One poster: Xbox outage left thousands unable to sign in, now resolved.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Xbox 大规模宕机\n数千玩家\n无法登录",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "BBC / Yahoo Tech",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Xbox console",
+   "bg_query": "Xbox Live app interface",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月23日 —— Xbox 发生大规模宕机，数千名玩家无法登录 Xbox Live 账户及玩游戏，目前服务已恢复。",
+  "据 outage tracker Downdetector，数千人从 1030 GMT 起通报服务出现问题，尤其是启动游戏和登录。",
+  "Xbox 状态页面称，账户及个人资料服务出现 major outage，需要登录的功能包括大部分游戏、apps 和社交活动均无法使用。",
+  "Xbox support 在 X 上表示：「Sign-in and other online services have now recovered.」造成中断的原因目前不明。",
+  "来源：BBC / Yahoo Tech"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Xbox"
+ ],
+ "facts": [
+  {
+   "claim": "Thousands reported problems from 1030 GMT, particularly launching games and logging in",
+   "verbatim": "thousands of people reported problems with the service from 1030 GMT on Tuesday - particularly with launching games and logging in.",
+   "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Services recovered",
+   "verbatim": "Sign-in and other online services have now recovered.",
+   "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Cause unclear",
+   "verbatim": "It is unclear what caused the disruption.",
+   "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Status page major outage in account and profile section",
+   "verbatim": "there was a major outage in the account and profile section of its services.",
+   "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Features requiring sign-in unavailable",
+   "verbatim": "Features that require sign-in like most games, apps and social activity won't be available",
+   "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Headline: thousands unable to log in or play",
+   "verbatim": "Xbox outage: Thousands are unable to log in to their accounts or play games",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSllUX2FoalFjWGhTeFE0RkxGdGVDSkhKVXdicC1XR3RYRmZLZjJiLWxRY2ZaU1FTQTlNYTB4OU9QT1AzN21BM0JfMW8zTFV1ckRVOHBReXZKUXBYLVFaR0NQbkdJeHY5d3BESnhqMU0xQ2lUXzJuMms0c19PX2tFZEJNZllvc2RyUU8tVllYUUR3VE5iUjY2NTRCN09iTjlmOWdBOVhSOFJwNGpSYnA5U2Z1dHQ4dS1ENEw3YkRXOWY4TUI4dkpPTEpCZXZDM0d4NG9UZzBDcVk?oc=5"
+  }
+ ]
+}
