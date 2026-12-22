@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-22T16:50+08:00",
+ "generated_myt": "2026-12-22T16:55+08:00",
  "top": [
   {
-   "key": "daughter-experimental-openai-organize-wedding",
+   "key": "create-daughter-experimental-organize-wedding",
    "headline": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-   "score": 35,
+   "score": 43,
    "bar": 12,
-   "outlets": 4
+   "outlets": 5
   },
   {
    "key": "anthropic-autonomy-improvement-safeguards-unveils",
@@ -16,14 +16,7 @@
    "outlets": 5
   },
   {
-   "key": "albanese-australia-cyberattacks-protect-supply",
-   "headline": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks",
-   "score": 35,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
-   "key": "access-internal-openai-powerful-script",
+   "key": "internal-models-offers-powerful-script",
    "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
    "score": 34,
    "bar": 12,
@@ -35,6 +28,13 @@
    "score": 32,
    "bar": 12,
    "outlets": 5
+  },
+  {
+   "key": "employees-huang-jensen-nvidia-tells",
+   "headline": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
+   "score": 30,
+   "bar": 12,
+   "outlets": 3
   }
  ]
 }
