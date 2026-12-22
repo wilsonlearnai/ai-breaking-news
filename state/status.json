@@ -1,24 +1,18 @@
 {
- "generated_myt": "2026-12-23T05:46+08:00",
+ "generated_myt": "2026-12-23T06:41+08:00",
  "workflow_state": "active",
- "runs_1h": 12,
- "last_run_myt": "2026-12-23T05:45+08:00",
+ "runs_1h": 13,
+ "last_run_myt": "2026-12-23T06:40+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.3,
  "stories_24h": {
-  "ready": 6,
   "held": 20,
-  "error": 2
+  "error": 2,
+  "ready": 5
  },
  "stories": [
-  {
-   "at": "2026-12-22T06:01+08:00",
-   "status": "ready",
-   "headline": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition",
-   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'NVIDIA already dominates the AI chip market' (translate it into Chinese))"
-  },
   {
    "at": "2026-12-22T06:45+08:00",
    "status": "held",
