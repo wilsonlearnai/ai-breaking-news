@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-22T10:36:11+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50955325833",
+ "generated_myt": "2026-12-22T10:41:10+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50956089503",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-22T10:36:11+08:00",
-   "secs": 19.6,
-   "action": "31/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-22T10:41:10+08:00",
+   "secs": 15.3,
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T06:02:14+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single fact is Warren's call for DOJ scrutiny of Nvidia's US$12.93B Hugging Face deal. · One standalone fact: who acted,",
-   "secs": 12.3,
-   "story_id": "20261222-0601-us-senator-warren-urges-doj-scrutiny-of"
-  },
   {
    "at": "2026-12-22T06:02:14+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "31/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "secs": 19.6,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-22T10:41:10+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "secs": 15.3,
    "story_id": null
   }
  ]
