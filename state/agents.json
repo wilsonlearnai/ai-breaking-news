@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-22T16:31:38+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51011243676",
+ "generated_myt": "2026-12-22T16:36:21+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51012152178",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-22T16:31:38+08:00",
-   "secs": 36.8,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-22T16:36:21+08:00",
+   "secs": 15.5,
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T10:26:34+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The booster catch plus 24 Starlink satellites is the one concrete, sourced fact. · One poster states SpaceX catching the Sup",
-   "secs": 13.6,
-   "story_id": "20261222-1025-first-half-of-spacex-double-catch-is-com"
-  },
   {
    "at": "2026-12-22T10:26:34+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "secs": 36.8,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-22T16:36:21+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "secs": 15.5,
    "story_id": null
   }
  ]
