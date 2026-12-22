@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-22T22:06:29+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51077278508",
+ "generated_myt": "2026-12-22T22:13:03+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51078377578",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-22T22:06:29+08:00",
-   "secs": 26.9,
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-22T22:11:48+08:00",
+   "secs": 25.6,
+   "action": "Picked: White House AI task force says US already has laws to protect Americans (2 outlet(s), AI: policy 3/5)",
+   "story_id": "20261222-2211-white-house-ai-task-force-says-us-alread"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-22T20:36:24+08:00",
-   "secs": 6.2,
-   "action": "Wrote 1 poster + caption (numbers · The US$780M six-year deal is the single striking fact. · One poster states who signed the deal with whom and its value.)",
-   "story_id": "20261222-2035-israel-signs-780-million-deal-with-nebiu"
+   "last_myt": "2026-12-22T22:13:01+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261222-2211-white-house-ai-task-force-says-us-alread"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-22T20:36:24+08:00",
+   "last_myt": "2026-12-22T22:12:04+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261222-2035-israel-signs-780-million-deal-with-nebiu"
+   "story_id": "20261222-2211-white-house-ai-task-force-says-us-alread"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-22T20:36:43+08:00",
-   "secs": 2.3,
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261222-2035-israel-signs-780-million-deal-with-nebiu"
+   "last_myt": "2026-12-22T22:13:03+08:00",
+   "secs": 1.2,
+   "action": "no real photo found for the poster",
+   "story_id": "20261222-2211-white-house-ai-task-force-says-us-alread"
   },
   "reviewer": {
    "status": "error",
-   "last_myt": "2026-12-22T17:37:16+08:00",
+   "last_myt": "2026-12-22T22:13:03+08:00",
    "secs": 0.0,
    "action": "Review failed: no slides to review",
-   "story_id": "20261222-1735-chip-stocks-fall-after-house-passes-bill"
+   "story_id": "20261222-2211-white-house-ai-task-force-says-us-alread"
   },
   "publisher": {
    "status": "held",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T16:01:30+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
-   "secs": 23.9,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-22T16:06:29+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion (1 outlet(s), AI: deal 4/5)",
-   "secs": 38.3,
-   "story_id": "20261222-1605-sap-looks-to-catch-up-in-ai-with-pigment"
-  },
-  {
-   "at": "2026-12-22T16:06:48+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single striking fact is SAP's exclusive talks to buy Pigment at a reported US$3B. · One poster: SAP in exclusive talks t",
-   "secs": 14.3,
-   "story_id": "20261222-1605-sap-looks-to-catch-up-in-ai-with-pigment"
-  },
-  {
-   "at": "2026-12-22T16:06:48+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261222-1605-sap-looks-to-catch-up-in-ai-with-pigment"
-  },
-  {
-   "at": "2026-12-22T16:07:00+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 1.4,
-   "story_id": "20261222-1605-sap-looks-to-catch-up-in-ai-with-pigment"
-  },
-  {
-   "at": "2026-12-22T16:07:04+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261222-1605-sap-looks-to-catch-up-in-ai-with-pigment"
-  },
-  {
-   "at": "2026-12-22T16:11:30+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 15.2,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-22T16:16:35+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 15.1,
-   "story_id": null
-  },
   {
    "at": "2026-12-22T16:21:17+08:00",
    "agent": "scout",
@@ -525,6 +461,70 @@
    "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
    "secs": 26.9,
    "story_id": null
+  },
+  {
+   "at": "2026-12-22T22:11:48+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: White House AI task force says US already has laws to protect Americans (2 outlet(s), AI: policy 3/5)",
+   "secs": 25.6,
+   "story_id": "20261222-2211-white-house-ai-task-force-says-us-alread"
+  },
+  {
+   "at": "2026-12-22T22:12:04+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is the White House AI task force memo saying existing US laws already pro · One poster states the",
+   "secs": 10.9,
+   "story_id": "20261222-2211-white-house-ai-task-force-says-us-alread"
+  },
+  {
+   "at": "2026-12-22T22:12:04+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261222-2211-white-house-ai-task-force-says-us-alread"
+  },
+  {
+   "at": "2026-12-22T22:12:48+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 22.4,
+   "story_id": "20261222-2211-white-house-ai-task-force-says-us-alread"
+  },
+  {
+   "at": "2026-12-22T22:12:54+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The White House cutout is crude. It has jagged, torn edges and a flat roof strip sticking out to the",
+   "secs": 5.8,
+   "story_id": "20261222-2211-white-house-ai-task-force-says-us-alread"
+  },
+  {
+   "at": "2026-12-22T22:13:01+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261222-2211-white-house-ai-task-force-says-us-alread"
+  },
+  {
+   "at": "2026-12-22T22:13:03+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 1.2,
+   "story_id": "20261222-2211-white-house-ai-task-force-says-us-alread"
+  },
+  {
+   "at": "2026-12-22T22:13:03+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.0,
+   "story_id": "20261222-2211-white-house-ai-task-force-says-us-alread"
   }
  ]
 }

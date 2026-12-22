@@ -1,0 +1,43 @@
+{
+ "key": "already-americans-house-protect-white",
+ "score": 15.8,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.2,
+ "headline": "White House AI task force says US already has laws to protect Americans",
+ "first_seen": "2026-12-22T13:58:57+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "White House AI task force says US already has laws to protect Americans",
+   "url": "https://www.channelnewsasia.com/business/white-house-ai-task-force-says-us-already-has-laws-protect-americans-6732231",
+   "date": "2026-12-22T13:58:57+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--B5wkMd_e--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-22T140514Z_2_LYNXMPEMBL13E_RTROPTP_3_AI-CANVA.JPG?itok=KIEtQ75F",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "White House AI task force says US already has laws to protect Americans",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSEZWeDBUZlQ4WmpjWWtLT1BDVkI5dy1GWTBIdzY5S0owbkNXOUlDU0hod1dIOHlxYUhaQk5EM24xbXEwWUwwOU02eGx3cDVrM01tc0FWc0N0Z1BwaGViWjkxOGNIbkVwZUpRaGthSTFPbE4wUm8wb09WN0k5RVhfZzhzVXpsVnRVNnFwU01hSWpKNGREUGtTLVFud21FdmVJV2tqRE5fWlJWWmN5dm5XMG9QanVubUhKYUVzQldR?oc=5",
+   "date": "2026-12-22T13:59:20+00:00",
+   "summary": "White House AI task force says US already has laws to protect Americans Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "White House AI task force statement on existing US laws for AI protection, just reported.",
+  "outlets": 2
+ }
+}

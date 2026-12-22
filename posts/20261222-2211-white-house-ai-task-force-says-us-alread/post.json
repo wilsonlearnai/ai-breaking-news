@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "22 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "白宫 AI 小组\n称现行法律\n已保护美国人",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261222-2211-white-house-ai-task-force-says-us-alread/web_57bdd8f3.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/a/af/WhiteHouseSouthFacade.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261222-2211-white-house-ai-task-force-says-us-alread/web_5e954f95.jpg",
+   "bg_credit": "背景：rawpixel",
+   "_bg_src": "https://www.rawpixel.com/image/6076005/united-states-capitol-washington",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261222-2211-white-house-ai-task-force-says-us-alread/cut_main.png"
+  }
+ ]
+}

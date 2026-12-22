@@ -1,11 +1,4 @@
 {
- "australia-bunnings-customer-further-wesfarmers": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 3,
-  "reason": "New customer data breach disclosed at Bunnings, reported 1.4 hours ago by Reuters.",
-  "outlets": 2
- },
  "facebook-instagram-issues-outage-whatsapp": {
   "breaking": true,
   "type": "security",
@@ -2098,5 +2091,12 @@
   "audience_fit": 2,
   "reason": "Google DeepMind's own post about an early assessment of its security agent; marketing-style, niche.}",
   "outlets": 1
+ },
+ "already-americans-house-protect-white": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "White House AI task force statement on existing US laws for AI protection, just reported.",
+  "outlets": 2
  }
 }

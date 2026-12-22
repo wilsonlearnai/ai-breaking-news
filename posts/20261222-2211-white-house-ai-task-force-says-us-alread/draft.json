@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is the White House AI task force memo saying existing US laws already protect Americans from AI harms.",
+ "slide_plan_reason": "One poster states the task force memo's main finding, with a single uncut place photo.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "白宫 AI 小组\n称现行法律\n已保护美国人",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "White House north facade Washington",
+   "bg_query": "Eisenhower Executive Office Building",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿,12月22日 —— 白宫 AI task force 发表备忘录,列出据称已保护美国人免受 AI 相关伤害的现行美国法律。",
+  "该备忘录指,AI developers 最终要为「其产品造成的伤害」负责。White House 在 X 上的帖文说,备忘录旨在记录已涵盖消费者的保护措施。",
+  "White House 说,备忘录建议各机构考虑,是否需要现代化现有规则或引入新规则,特别是针对青少年。",
+  "此前,Trump 多次拒绝制定新 AI 规管的呼吁,表示美国将依靠现行法律监管这项技术。",
+  "来源:CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#AI监管"
+ ],
+ "facts": [
+  {
+   "claim": "White House AI task force outlined current US laws safeguarding Americans from AI harms",
+   "verbatim": "A White House task force on artificial intelligence on Tuesday outlined current US laws that it said safeguarded Americans from AI-related harms",
+   "url": "https://www.channelnewsasia.com/business/white-house-ai-task-force-says-us-already-has-laws-protect-americans-6732231"
+  },
+  {
+   "claim": "AI developers responsible for harms",
+   "verbatim": "AI developers were ultimately \"responsible for harms caused by their products\"",
+   "url": "https://www.channelnewsasia.com/business/white-house-ai-task-force-says-us-already-has-laws-protect-americans-6732231"
+  },
+  {
+   "claim": "memo aimed to document existing protections, per White House post on X",
+   "verbatim": "the legal memorandum aimed to document protections already covering consumers, according to a White House post on X",
+   "url": "https://www.channelnewsasia.com/business/white-house-ai-task-force-says-us-already-has-laws-protect-americans-6732231"
+  },
+  {
+   "claim": "Memo recommends agencies consider modernizing rules or new rules, particularly for youth",
+   "verbatim": "agencies consider whether the modernization of their existing rules or the introduction of new rules is advisable",
+   "url": "https://www.channelnewsasia.com/business/white-house-ai-task-force-says-us-already-has-laws-protect-americans-6732231"
+  },
+  {
+   "claim": "Trump has rejected calls for new AI regulations",
+   "verbatim": "Trump has repeatedly rejected calls for new AI regulations, saying that the US will rely on existing laws",
+   "url": "https://www.channelnewsasia.com/business/white-house-ai-task-force-says-us-already-has-laws-protect-americans-6732231"
+  }
+ ]
+}

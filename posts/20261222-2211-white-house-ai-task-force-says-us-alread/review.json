@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable, has no raw English and no blank areas, and works as a hook. The one real problem is the badly cut-out White House photo, which has jagged edges, stray fragments and a ghosted overlap with the Capitol background.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The White House cutout is crude. It has jagged, torn edges and a flat roof strip sticking out to the left and right. A dark smudge sits under the building. It looks pasted on, and it merges with the Capitol dome and buildings behind it like a ghosted double image.",
+   "fix": "Use a clean, full photo of the White House, or redo the cutout with smooth edges. Remove the stray roof strip and smudge, or drop the cutout and use a single uncut photo."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
