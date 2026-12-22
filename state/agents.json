@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-22T22:13:10+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51078377578",
+ "generated_myt": "2026-12-22T22:16:27+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51079498538",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-22T22:11:48+08:00",
-   "secs": 25.6,
-   "action": "Picked: White House AI task force says US already has laws to protect Americans (2 outlet(s), AI: policy 3/5)",
-   "story_id": "20261222-2211-white-house-ai-task-force-says-us-alread"
+   "last_myt": "2026-12-22T22:16:27+08:00",
+   "secs": 26.1,
+   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T16:26:04+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 15.2,
-   "story_id": null
-  },
   {
    "at": "2026-12-22T16:31:38+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261222-2211-white-house-ai-task-force-says-us-alread"
+  },
+  {
+   "at": "2026-12-22T22:16:27+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
+   "secs": 26.1,
+   "story_id": null
   }
  ]
 }
