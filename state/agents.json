@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-22T15:56:07+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51004967852",
+ "generated_myt": "2026-12-22T16:01:30+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51005845680",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-22T15:56:07+08:00",
-   "secs": 19.5,
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-22T16:01:30+08:00",
+   "secs": 23.9,
+   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T09:12:37+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 9.7,
-   "story_id": "20261222-0911-nvidia-scandal-propels-congress-to-crack"
-  },
   {
    "at": "2026-12-22T09:12:42+08:00",
    "agent": "publisher",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
    "secs": 19.5,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-22T16:01:30+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none breaking",
+   "secs": 23.9,
    "story_id": null
   }
  ]
