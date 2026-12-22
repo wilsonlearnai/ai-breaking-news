@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-23T07:32:59+08:00",
+ "generated_myt": "2026-12-23T07:33:18+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51198190582",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "ok",
-   "last_myt": "2026-12-23T06:48:01+08:00",
+   "last_myt": "2026-12-23T07:33:18+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhRKS9wmihm/",
-   "story_id": "20261223-0645-nvidia-forms-interim-team-to-keep-firm-r"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhRPeuFmpYo/",
+   "story_id": "20261223-0731-bitcoin-surges-after-anthropic-research"
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T01:24:12+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 3.5,
-   "story_id": "20261223-0121-s-p-downgrades-nvidia-rating-to-aa"
-  },
   {
    "at": "2026-12-23T01:26:10+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good (1 small notes)",
    "secs": 5.4,
+   "story_id": "20261223-0731-bitcoin-surges-after-anthropic-research"
+  },
+  {
+   "at": "2026-12-23T07:33:18+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhRPeuFmpYo/",
+   "secs": null,
    "story_id": "20261223-0731-bitcoin-surges-after-anthropic-research"
   }
  ]
