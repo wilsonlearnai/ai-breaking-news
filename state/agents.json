@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-22T13:51:05+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50984567391",
+ "generated_myt": "2026-12-22T14:56:27+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50994902625",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-22T13:51:05+08:00",
-   "secs": 15.5,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-22T14:56:27+08:00",
+   "secs": 15.2,
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T08:51:08+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: US lawmakers pass chip export restrictions aimed at China (3 outlet(s), AI: policy 5/5)",
-   "secs": 15.2,
-   "story_id": "20261222-0850-us-lawmakers-pass-chip-export-restrictio"
-  },
   {
    "at": "2026-12-22T08:51:34+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "secs": 15.5,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-22T14:56:27+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "secs": 15.2,
    "story_id": null
   }
  ]
