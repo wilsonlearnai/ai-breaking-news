@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-22T09:12:42+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50942041385",
+ "generated_myt": "2026-12-22T09:16:35+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50942834815",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-22T09:11:49+08:00",
-   "secs": 24.7,
-   "action": "Picked: Nvidia scandal propels Congress to crack down on chip exports (2 outlet(s), AI: policy 5/5)",
-   "story_id": "20261222-0911-nvidia-scandal-propels-congress-to-crack"
+   "last_myt": "2026-12-22T09:16:35+08:00",
+   "secs": 36.7,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T04:27:08+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 3.8,
-   "story_id": "20261222-0425-nvidia-ceo-jensen-huang-vows-to-work-tir"
-  },
   {
    "at": "2026-12-22T04:27:29+08:00",
    "agent": "publisher",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261222-0911-nvidia-scandal-propels-congress-to-crack"
+  },
+  {
+   "at": "2026-12-22T09:16:35+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "secs": 36.7,
+   "story_id": null
   }
  ]
 }
