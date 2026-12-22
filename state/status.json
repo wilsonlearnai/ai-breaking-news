@@ -1,24 +1,18 @@
 {
- "generated_myt": "2026-12-23T01:01+08:00",
+ "generated_myt": "2026-12-23T01:56+08:00",
  "workflow_state": "active",
- "runs_1h": 12,
- "last_run_myt": "2026-12-23T01:00+08:00",
- "runs_24h": 291,
+ "runs_1h": 13,
+ "last_run_myt": "2026-12-23T01:55+08:00",
+ "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.3,
  "stories_24h": {
+  "ready": 6,
   "held": 24,
-  "ready": 5,
   "error": 2
  },
  "stories": [
-  {
-   "at": "2026-12-22T01:40+08:00",
-   "status": "held",
-   "headline": "Spain's traffic authority says services hit by cyberattack",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
   {
    "at": "2026-12-22T01:56+08:00",
    "status": "ready",
@@ -198,6 +192,18 @@
    "status": "held",
    "headline": "White House AI task force says US already has laws to protect Americans",
    "why": "no real photo found for the poster"
+  },
+  {
+   "at": "2026-12-23T01:05+08:00",
+   "status": "held",
+   "headline": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+   "why": "no real photo found for the poster"
+  },
+  {
+   "at": "2026-12-23T01:21+08:00",
+   "status": "ready",
+   "headline": "S&P downgrades Nvidia rating to 'AA-'",
+   "why": ""
   }
  ],
  "failing_feeds": {},
