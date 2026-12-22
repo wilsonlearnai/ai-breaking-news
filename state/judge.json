@@ -1,11 +1,4 @@
 {
- "apps-dear-download-fake-mobile": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Consumer advice feature on fake app icons; no concrete new event.",
-  "outlets": 1
- },
  "internet-jingoistic-slop-video-viking": {
   "breaking": false,
   "type": "analysis",
@@ -2097,6 +2090,13 @@
   "type": "security",
   "audience_fit": 2,
   "reason": "General holiday-season warning from Italy's agency; no concrete attack or incident reported.",
+  "outlets": 4
+ },
+ "britain-finances-public-rollout-think": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Think tank warning about AI's fiscal risk to UK; report/opinion, not a concrete event.",
   "outlets": 4
  }
 }
