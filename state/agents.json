@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-22T09:12:37+08:00",
+ "generated_myt": "2026-12-22T09:12:42+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/50942041385",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-22T08:51:49+08:00",
+   "last_myt": "2026-12-22T09:12:42+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261222-0850-us-lawmakers-pass-chip-export-restrictio"
+   "story_id": "20261222-0911-nvidia-scandal-propels-congress-to-crack"
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T04:27:04+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 6.2,
-   "story_id": "20261222-0425-nvidia-ceo-jensen-huang-vows-to-work-tir"
-  },
   {
    "at": "2026-12-22T04:27:08+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 9.7,
+   "story_id": "20261222-0911-nvidia-scandal-propels-congress-to-crack"
+  },
+  {
+   "at": "2026-12-22T09:12:42+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261222-0911-nvidia-scandal-propels-congress-to-crack"
   }
  ]
