@@ -184,7 +184,7 @@ def designer():
         lines = [l for l in (a.stderr or a.stdout).strip().splitlines() if l.strip() and not re.search(r"Warning|warn|onnxruntime|device_discovery|^\s+(g|px|im) ?=", l)]
         crash = [l.strip() for l in lines if l.lstrip().startswith(("File ", "Fatal Python", "Current thread"))][-3:]  # faulthandler stack
         crumb = [l for l in lines if l.startswith(("imgsearch", "cutout"))][-1:]
-        why = f"render failed (exit {a.returncode}): " + " | ".join(crumb + crash + lines[-1:])[:300]
+        why = f"render failed (exit {a.returncode}): " + " | ".join(crumb + crash + lines[-1:])[:600]
         try: why += retry_later(out)  # a renderer crash is usually transient: try the story again at the next check (max 2 more)
         except Exception: pass
         agents.record("designer", "error", why, time.time() - t0, c["pid"]); return ctx(status="error", why=why)
@@ -228,7 +228,7 @@ def finish():
     st, why = c.get("status", "error"), c.get("why", "")
     if st in ("ready", "posted") and why: why = "fixed by rewrite (first pass: " + why[:200] + ")"  # the ready post is the corrected one; keep the first-pass note clearly labelled
     log = json.loads((STATE / "log.json").read_text()) if (STATE / "log.json").exists() else []
-    log.append({"id": c["pid"], "at": c["at"], "status": st, "headline": c["headline"], "why": why[:300]})
+    log.append({"id": c["pid"], "at": c["at"], "status": st, "headline": c["headline"], "why": why[:700]})
     (STATE / "log.json").write_text(json.dumps(log[-500:], ensure_ascii=False, indent=1), "utf-8")
     emit(status=st, post_dir=f"posts/{c['pid']}", story_id=c["pid"],
          headline=c["headline"].replace("\n", " "), why=why[:300].replace("\n", " "))

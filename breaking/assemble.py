@@ -42,10 +42,13 @@ try:
 except Exception:  # optional: without OpenCV only the alt-text rule applies
     _FACES = None
 
+import threading
+_FACE_LOCK = threading.Lock()  # imgsearch checks candidates in 6 threads; the OpenCV cascade is shared and not thread-safe (segfault, exit -11)
+
 def n_faces(im):
     if _FACES is None: return 0
     s = 800 / max(im.size); g = np.array(im.resize((int(im.width * s), int(im.height * s))).convert("L"))
-    return len(_FACES.detectMultiScale(g, 1.1, 6, minSize=(48, 48)))
+    with _FACE_LOCK: return len(_FACES.detectMultiScale(g, 1.1, 6, minSize=(48, 48)))
 
 def clean_url(u):
     return re.sub(r"(ichef\.bbci\.co\.uk/ace/)branded_news/", r"\1standard/", u)  # no burnt-in BBC NEWS bar
