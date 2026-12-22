@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-22T07:55+08:00",
+ "generated_myt": "2026-12-22T08:01+08:00",
  "top": [
   {
    "key": "chip-controls-export-passes-senate",
    "headline": "US Senate passes new chip export controls",
-   "score": 51,
+   "score": 47,
    "bar": 12,
-   "outlets": 7
+   "outlets": 6
   },
   {
    "key": "employees-huang-jensen-nvidia-tells",
@@ -16,7 +16,7 @@
    "outlets": 4
   },
   {
-   "key": "internal-offers-powerful-script-select",
+   "key": "internal-openai-powerful-script-select",
    "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
    "score": 34,
    "bar": 12,

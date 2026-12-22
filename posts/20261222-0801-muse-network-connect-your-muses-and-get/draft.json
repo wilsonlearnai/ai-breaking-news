@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single concrete action is Meta launching Muse Network so users' Muse agents can work together.",
+ "slide_plan_reason": "One fact: Meta launches Muse Network connecting personal AI agents.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Meta 推出\nMuse Network\n让 AI agent 互通",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Meta / Engadget",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Meta Muse app",
+   "bg_query": "Meta headquarters Menlo Park",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月22日 —— Meta 宣布推出 Muse Network，让用户的 Muse 与所信任之人的 Muse 协作。",
+  "据 Meta，Muse 可以比对日程、传达信息、获取答案，协助家人、朋友和同事协调计划。Meta 也让 spaces 可以分享。",
+  "Meta 称，两个 Muse 之间通过 encrypted channel 直接沟通，用户可以在连接页面实时查看完整对话。",
+  "目前 Muse Network 已在 Muse app 上线，也将登陆 WhatsApp，但 Meta 尚未给出时间表。",
+  "此前，Engadget 报道，Meta 在 October 因研究人员发现漏洞暴露用户私人信息，曾停用分享 Muse chats 的功能。",
+  "来源：Meta / Engadget"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Meta"
+ ],
+ "facts": [
+  {
+   "claim": "Meta introduced Muse Network to connect Muses of different people",
+   "verbatim": "Today, we’re introducing Muse Network to let you connect your Muse with the Muses of people you trust",
+   "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+  },
+  {
+   "claim": "Muse can compare calendars, relay information, get answers",
+   "verbatim": "comparing calendars, relaying information, getting answers, and keeping everyone on the same page",
+   "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+  },
+  {
+   "claim": "Spaces are shareable",
+   "verbatim": "We’re also making spaces shareable, so you’ll be able to collaborate on plans and explore your interests together.",
+   "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+  },
+  {
+   "claim": "Encrypted channel and real-time viewing",
+   "verbatim": "they communicate directly over an encrypted channel. You can follow their full conversation on the connection page in real-time",
+   "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+  },
+  {
+   "claim": "Available in Muse app, WhatsApp no timeline",
+   "verbatim": "For now, Muse Network is available in the Muse app. It will also be rolling out to WhatsApp, but Meta hasn't given a timeline for that yet.",
+   "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/"
+  },
+  {
+   "claim": "October feature disabled after vulnerability",
+   "verbatim": "In October, Meta had to disable a feature for sharing Muse chats after researchers found a vulnerability that exposed users' private information.",
+   "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/"
+  }
+ ]
+}

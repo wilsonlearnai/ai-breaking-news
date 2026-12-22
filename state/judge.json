@@ -1,18 +1,4 @@
 {
- "6.3-astra-gpt-introducing": {
-  "breaking": true,
-  "type": "launch",
-  "audience_fit": 5,
-  "reason": "OpenAI launched new flagship GPT-6.3 Astra an hour ago; widely covered by major outlets.",
-  "outlets": 5
- },
- "clearance.-jensen-possible-security-unsure": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 3,
-  "reason": "Follow-up analysis questioning Huang's testimony; not a concrete new event itself.",
-  "outlets": 1
- },
  "crisis-deepens-increased-nvidia-scrutiny": {
   "breaking": false,
   "type": "analysis",
@@ -2098,5 +2084,19 @@
   "audience_fit": 5,
   "reason": "Anthropic launched Claude Opus 5.6 and Sonnet 5.6 today, with controversial AI research restrictions.",
   "outlets": 5
+ },
+ "connect-done-muses-network-together": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 3,
+  "reason": "Meta launches Muse Network, letting personal AI assistants coordinate plans and tasks between people.",
+  "outlets": 2
+ },
+ "improvement-limit-piloting-self-speed": {
+  "breaking": false,
+  "type": "research",
+  "audience_fit": 3,
+  "reason": "Anthropic post about piloting AI self-improvement speed limit; no summary, details unclear, seems policy proposal.",
+  "outlets": 1
  }
 }
