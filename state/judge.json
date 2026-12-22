@@ -1,11 +1,4 @@
 {
- "datacenters-environment-humans-significant-space": {
-  "breaking": true,
-  "type": "policy",
-  "audience_fit": 4,
-  "reason": "FCC approved SpaceX's 1m space datacenter satellite network without environmental review; advocates warn of costs.",
-  "outlets": 1
- },
  "chatgpt-codex-elevated-error-rates": {
   "breaking": true,
   "type": "launch",
@@ -2097,6 +2090,13 @@
   "type": "policy",
   "audience_fit": 4,
   "reason": "House passed bill tightening AI chip export controls; chip stocks fall, ASML warns of shortages.",
+  "outlets": 2
+ },
+ "diamond-dispute-enhance-gives-weight": {
+  "breaking": false,
+  "type": "legal",
+  "audience_fit": 2,
+  "reason": "Niche court case about AI-enhanced photo; minor, limited audience interest, not major news.",
   "outlets": 2
  }
 }
