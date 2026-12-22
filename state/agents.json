@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-23T03:47:03+08:00",
+ "generated_myt": "2026-12-23T03:47:07+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51152797570",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261223-0301-nvidia-ceo-huang-details-compliance-over"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-23T03:03:54+08:00",
+   "status": "held",
+   "last_myt": "2026-12-23T03:47:07+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhQwo9WGDgo/",
-   "story_id": "20261223-0301-nvidia-ceo-huang-details-compliance-over"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261223-0346-anthropic-ai-agents-lied-cheated-more-th"
   }
  },
  "history": [
-  {
-   "at": "2026-12-22T20:36:47+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261222-2035-israel-signs-780-million-deal-with-nebiu"
-  },
   {
    "at": "2026-12-22T20:41:31+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 1.6,
+   "story_id": "20261223-0346-anthropic-ai-agents-lied-cheated-more-th"
+  },
+  {
+   "at": "2026-12-23T03:47:07+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261223-0346-anthropic-ai-agents-lied-cheated-more-th"
   }
  ]
