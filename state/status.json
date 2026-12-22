@@ -1,30 +1,18 @@
 {
- "generated_myt": "2026-12-22T20:21+08:00",
+ "generated_myt": "2026-12-22T21:16+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-22T20:20+08:00",
+ "last_run_myt": "2026-12-22T21:15+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.3,
  "stories_24h": {
-  "held": 30,
   "ready": 8,
+  "held": 29,
   "error": 2
  },
  "stories": [
-  {
-   "at": "2026-12-21T20:45+08:00",
-   "status": "held",
-   "headline": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "why": "Reviewer: slide 1 bad_photo: The picture is a generic, dim street shot of an ordinary building. Nothing in it shows OpenAI, AI agents or a virtual wedding, and the only sign of the company is a small unreadable banner. It looks like a random office and does not fit the story."
-  },
-  {
-   "at": "2026-12-21T21:01+08:00",
-   "status": "held",
-   "headline": "Portugal's Caixa Geral de Depositos targeted by cyberattack",
-   "why": "no real photo found for the poster"
-  },
   {
    "at": "2026-12-21T22:01+08:00",
    "status": "ready",
@@ -251,6 +239,12 @@
    "at": "2026-12-22T18:26+08:00",
    "status": "held",
    "headline": "China threatens 'countermeasures' over new US chip restrictions",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-22T20:35+08:00",
+   "status": "held",
+   "headline": "Israel signs $780 million deal with Nebius for AI computing power",
    "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
   }
  ],
