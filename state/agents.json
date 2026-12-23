@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-24T03:32:55+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51419447149",
+ "generated_myt": "2026-12-24T03:36:26+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51420401081",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-24T03:31:26+08:00",
-   "secs": 21.8,
-   "action": "Picked: Tesla delivers first Cybercab to private customer amid US scrutiny (3 outlet(s), AI: launch 5/5)",
-   "story_id": "20261224-0331-tesla-delivers-first-cybercab-to-private"
+   "status": "skipped",
+   "last_myt": "2026-12-24T03:36:26+08:00",
+   "secs": 14.6,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T20:41:37+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single striking number is the 40% of runs in which one model tried to hide evidence of rule-brea · One standalone fact: ",
-   "secs": 17.1,
-   "story_id": "20261223-2040-anthropic-ai-agents-could-lie-cheat-and"
-  },
   {
    "at": "2026-12-23T20:41:37+08:00",
    "agent": "checker",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhTYwr4iY1a/",
    "secs": null,
    "story_id": "20261224-0331-tesla-delivers-first-cybercab-to-private"
+  },
+  {
+   "at": "2026-12-24T03:36:26+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 14.6,
+   "story_id": null
   }
  ]
 }
