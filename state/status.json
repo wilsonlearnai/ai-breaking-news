@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-24T05:51+08:00",
+ "generated_myt": "2026-12-24T06:46+08:00",
  "workflow_state": "active",
- "runs_1h": 13,
- "last_run_myt": "2026-12-24T05:50+08:00",
- "runs_24h": 293,
+ "runs_1h": 12,
+ "last_run_myt": "2026-12-24T06:45+08:00",
+ "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "ready": 6,
-  "held": 11
+  "ready": 5,
+  "held": 12
  },
  "stories": [
-  {
-   "at": "2026-12-23T06:45+08:00",
-   "status": "ready",
-   "headline": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says",
-   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: \"in the event I'm hit by a bus, and recently it fel\" (translate it into Chinese))"
-  },
   {
    "at": "2026-12-23T07:31+08:00",
    "status": "ready",
@@ -113,6 +107,12 @@
    "status": "ready",
    "headline": "Tesla delivers first Cybercab to private customer amid US scrutiny",
    "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'First Cybercab delivery to an external customer' (translate it into Chinese))"
+  },
+  {
+   "at": "2026-12-24T06:16+08:00",
+   "status": "held",
+   "headline": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
   }
  ],
  "failing_feeds": {},
