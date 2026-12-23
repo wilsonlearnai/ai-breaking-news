@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-23T18:16:15+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51307026040",
+ "generated_myt": "2026-12-23T18:36:51+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51310881098",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-23T18:16:15+08:00",
-   "secs": 24.7,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-23T18:36:17+08:00",
+   "secs": 22.1,
+   "action": "Picked: EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sou (5 outlet(s), AI: policy 5/5)",
+   "story_id": "20261223-1835-exclusive-china-weighs-broader-rare-eart"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-23T18:12:42+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261223-1811-trump-reportedly-warns-ai-chip-export-cu"
+   "last_myt": "2026-12-23T18:36:36+08:00",
+   "secs": 13.7,
+   "action": "Wrote 1 poster + caption (numbers · One sourced fact: China is weighing broader rare earth export curbs in response to the US chip Bill. · The single standalone",
+   "story_id": "20261223-1835-exclusive-china-weighs-broader-rare-eart"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-23T18:11:50+08:00",
+   "last_myt": "2026-12-23T18:36:36+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261223-1811-trump-reportedly-warns-ai-chip-export-cu"
+   "story_id": "20261223-1835-exclusive-china-weighs-broader-rare-eart"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-23T18:12:47+08:00",
-   "secs": 5.0,
-   "action": "no real photo found for the poster",
-   "story_id": "20261223-1811-trump-reportedly-warns-ai-chip-export-cu"
+   "last_myt": "2026-12-23T18:36:51+08:00",
+   "secs": 1.9,
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "story_id": "20261223-1835-exclusive-china-weighs-broader-rare-eart"
   },
   "reviewer": {
    "status": "error",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T07:32:06+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Bitcoin Surges After Anthropic Research on Quantum Threat (2 outlet(s), AI: research 4/5)",
-   "secs": 65.3,
-   "story_id": "20261223-0731-bitcoin-surges-after-anthropic-research"
-  },
-  {
-   "at": "2026-12-23T07:32:25+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · Bitcoin 在 Anthropic 发布研究后上涨 8%，是最具体的数字事实。 · 单一事实：Anthropic 发布量子研究后 Bitcoin 涨 8%。)",
-   "secs": 14.1,
-   "story_id": "20261223-0731-bitcoin-surges-after-anthropic-research"
-  },
-  {
-   "at": "2026-12-23T07:32:25+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261223-0731-bitcoin-surges-after-anthropic-research"
-  },
-  {
-   "at": "2026-12-23T07:32:53+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 11.4,
-   "story_id": "20261223-0731-bitcoin-surges-after-anthropic-research"
-  },
   {
    "at": "2026-12-23T07:32:59+08:00",
    "agent": "reviewer",
@@ -525,6 +493,38 @@
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "secs": 24.7,
    "story_id": null
+  },
+  {
+   "at": "2026-12-23T18:36:17+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sou (5 outlet(s), AI: policy 5/5)",
+   "secs": 22.1,
+   "story_id": "20261223-1835-exclusive-china-weighs-broader-rare-eart"
+  },
+  {
+   "at": "2026-12-23T18:36:36+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · One sourced fact: China is weighing broader rare earth export curbs in response to the US chip Bill. · The single standalone",
+   "secs": 13.7,
+   "story_id": "20261223-1835-exclusive-china-weighs-broader-rare-eart"
+  },
+  {
+   "at": "2026-12-23T18:36:36+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261223-1835-exclusive-china-weighs-broader-rare-eart"
+  },
+  {
+   "at": "2026-12-23T18:36:51+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 1.9,
+   "story_id": "20261223-1835-exclusive-china-weighs-broader-rare-eart"
   }
  ]
 }

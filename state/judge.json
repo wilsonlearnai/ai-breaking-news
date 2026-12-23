@@ -1,11 +1,4 @@
 {
- "begins-burnham-challenge-getting-onboard": {
-  "breaking": false,
-  "type": "policy",
-  "audience_fit": 3,
-  "reason": "UK PM begins push for G20 AI safeguards deal; talks, not concrete outcome.",
-  "outlets": 1
- },
  "chatgpt-claims-computer-openai-skydive": {
   "breaking": true,
   "type": "launch",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "Trump reportedly warns AI chip export curbs on China could spark large trade war.",
   "outlets": 1
+ },
+ "broader-exclusive-export-showdown-sources": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 5,
+  "reason": "China weighing wider rare earth export curbs over US chip bill; hits chip supply chains.",
+  "outlets": 5
  }
 }

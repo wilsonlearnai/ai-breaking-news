@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One sourced fact: China is weighing broader rare earth export curbs in response to the US chip Bill.",
+ "slide_plan_reason": "The single standalone fact is Beijing weighing sweeping rare earth curbs, per Reuters sources.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "据消息人士透露\n中国考虑扩大\n稀土出口限制",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "rare earth magnets China",
+   "bg_query": "United States Capitol",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "北京，12月23日 —— 据两名知情人士向 Reuters 透露，中国正考虑推出更全面的稀土出口限制，包括可能全面禁止出口。",
+  "此举是针对美国限制中国获取先进 AI chip 和芯片制造设备的立法。其中一人称，北京也在考虑是否把管制扩大到含有中国稀土的外国制造芯片设备。",
+  "美国国会 12月21日 通过该法案。美国总统 Donald Trump 在 12月22日 没有透露是否会签署。",
+  "Reuters 表示无法确定北京是否已决定实施任何措施。",
+  "此前，中国商务部在 12月22日 威胁采取未具体说明的反制措施。",
+  "来源：Reuters / CNA"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#稀土"
+ ],
+ "facts": [
+  {
+   "claim": "China weighing broader rare earth curbs incl. possible ban, in retaliation for US chip legislation",
+   "verbatim": "China is considering sweeping new rare earth export restrictions, including a possible outright ban, in retaliation for US legislation targeting its access to advanced artificial intelligence chips",
+   "url": "https://www.channelnewsasia.com/east-asia/china-weighs-broader-rare-earth-curbs-in-response-us-chip-bill-sources-6734031"
+  },
+  {
+   "claim": "Beijing weighing extending controls to foreign-made chipmaking equipment",
+   "verbatim": "Beijing is also weighing whether to extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, one of the people said",
+   "url": "https://www.channelnewsasia.com/east-asia/china-weighs-broader-rare-earth-curbs-in-response-us-chip-bill-sources-6734031"
+  },
+  {
+   "claim": "US Congress approved the legislation Dec 21",
+   "verbatim": "The US Congress on Monday (Dec 21) approved legislation that would pressure allies",
+   "url": "https://www.channelnewsasia.com/east-asia/china-weighs-broader-rare-earth-curbs-in-response-us-chip-bill-sources-6734031"
+  },
+  {
+   "claim": "Trump declined to say whether he would sign",
+   "verbatim": "President Donald Trump declined on Dec 22 to say whether he would sign the Bill",
+   "url": "https://www.channelnewsasia.com/east-asia/china-weighs-broader-rare-earth-curbs-in-response-us-chip-bill-sources-6734031"
+  },
+  {
+   "claim": "Reuters could not determine if Beijing decided",
+   "verbatim": "Reuters could not determine whether Beijing had decided to implement any of the measures",
+   "url": "https://www.channelnewsasia.com/east-asia/china-weighs-broader-rare-earth-curbs-in-response-us-chip-bill-sources-6734031"
+  },
+  {
+   "claim": "Commerce Ministry threatened countermeasures Dec 22",
+   "verbatim": "China’s Commerce Ministry on Dec 22 threatened unspecified countermeasures",
+   "url": "https://www.channelnewsasia.com/east-asia/china-weighs-broader-rare-earth-curbs-in-response-us-chip-bill-sources-6734031"
+  }
+ ]
+}

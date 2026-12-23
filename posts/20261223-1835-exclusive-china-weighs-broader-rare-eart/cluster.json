@@ -1,0 +1,73 @@
+{
+ "key": "broader-exclusive-export-showdown-sources",
+ "score": 37.1,
+ "outlets": 5,
+ "tech": 5,
+ "my": true,
+ "age_h": 1.9,
+ "headline": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+ "first_seen": "2026-12-23T08:44:43+00:00",
+ "sources": [
+  {
+   "outlet": "Reuters",
+   "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
+   "date": "2026-12-23T09:26:22+00:00",
+   "summary": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.93
+  },
+  {
+   "outlet": "Straits Times Tech",
+   "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSlBudG01OTlvNGp0aUhUaTNROWdqS2VnaHN0Z0c0aVgtdVpTSjNmOUVXeS1kaXA5NGFRSU1Pc2RHYXBranZLbThnbm0wa0hmdjFWd0ZvbkZUZDR4eVhXRS1lRHpWbk1sMnpZd1lvTlFzNGdQVTRZQzFIbkRtU1kyTEtwVzc5NDZvZG5FZ1Q1VTVUdEtJZTBGZzZrNld6LXh6cEZoRG9Ock0zM0ZyWVBHWGJfR3hWbXJIeW5HUw?oc=5",
+   "date": "2026-12-23T08:50:00+00:00",
+   "summary": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.91
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/china-weighs-rare-earth-curbs-over-us-chip-bill-reuters-says",
+   "date": "2026-12-23T08:51:22+00:00",
+   "summary": "Beijing is considering broad new rare earth export curbs in response to sweeping US legislation limiting Chinese access to advanced AI chips, Reuters reported, citing people familiar with the matter.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.9
+  },
+  {
+   "outlet": "The Edge Malaysia",
+   "title": "China weighs broader rare earth export curbs in showdown over US chip bill — Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85M2NGbUlud01IN1hXZC1QQkF2R21OcWZrMjd2bW9vZEJJbURqazJ5Q2VCdmlMV3AyeldIVTBaZkxQQTZzcXpKR2dsdlpoMXlQ?oc=5",
+   "date": "2026-12-23T08:44:43+00:00",
+   "summary": "China weighs broader rare earth export curbs in showdown over US chip bill — Reuters The Edge Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.88
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "China weighs broader rare earth curbs in response to US chip Bill: Sources",
+   "url": "https://www.channelnewsasia.com/east-asia/china-weighs-broader-rare-earth-curbs-in-response-us-chip-bill-sources-6734031",
+   "date": "2026-12-23T10:29:15+00:00",
+   "summary": "The move is in retaliation for US legislation targeting its access to advanced AI chips and chipmaking equipment, two people familiar with the matter told Reuters.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--A95gfzSj--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-23T092539Z_3_LYNXMPEMBM0KI_RTROPTP_3_CHINA-RAREEARTHS-UNIVERSITIES.JPG?itok=S_beE50M",
+   "readable": true,
+   "rel": 0.88
+  }
+ ],
+ "lane": "multi",
+ "bar": 8,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 5,
+  "reason": "China weighing wider rare earth export curbs over US chip bill; hits chip supply chains.",
+  "outlets": 5
+ }
+}
