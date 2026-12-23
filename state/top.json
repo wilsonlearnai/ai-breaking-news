@@ -1,15 +1,8 @@
 {
- "generated_myt": "2026-12-23T17:05+08:00",
+ "generated_myt": "2026-12-23T17:16+08:00",
  "top": [
   {
-   "key": "anthropic-cheated-company-evaluator-independent",
-   "headline": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
-   "score": 42,
-   "bar": 12,
-   "outlets": 6
-  },
-  {
-   "key": "curbs-downgrade-export-nasdaq-nvidia",
+   "key": "downgrade-export-lower-nasdaq-nvidia",
    "headline": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
    "score": 30,
    "bar": 12,
@@ -35,6 +28,13 @@
    "score": 27,
    "bar": 12,
    "outlets": 3
+  },
+  {
+   "key": "anthropic-cheated-company-evaluator-independent",
+   "headline": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+   "score": 27,
+   "bar": 12,
+   "outlets": 4
   }
  ]
 }

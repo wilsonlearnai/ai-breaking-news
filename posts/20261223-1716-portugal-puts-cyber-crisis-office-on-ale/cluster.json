@@ -1,0 +1,43 @@
+{
+ "key": "attacks-crisis-driven-office-portugal",
+ "score": 15.9,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.1,
+ "headline": "Portugal puts cyber crisis office on alert as AI-driven attacks surge",
+ "first_seen": "2026-12-23T09:08:41+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Portugal puts cyber crisis office on alert as AI-driven attacks surge",
+   "url": "https://www.channelnewsasia.com/business/portugal-puts-cyber-crisis-office-alert-ai-driven-attacks-surge-6733926",
+   "date": "2026-12-23T09:08:41+00:00",
+   "summary": "",
+   "image_url": "",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Portugal puts cyber crisis office on alert as AI-driven attacks surge",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTGFDS2kwdm5YRHZRWVVXWi1LaFllUWVOaWN1b1dvbWsyRGJVZmpOeElnTEloX2IzTFdaUFR0NHRKUjVaMUFadE9wM2lVSThnU2NpU291eWk1dzBuaUFYSE95MTFvSUZGbFYyYlQ1MWItdm9LbTFCYXYzZm9LWU9FQnpUUFJjY0NsWTVQaUxPa0tIdTY3TnBkdkdYa2hTMVNjZWNqNHdrYWxvZGJiTlBiNklKeGVhWlk?oc=5",
+   "date": "2026-12-23T09:09:01+00:00",
+   "summary": "Portugal puts cyber crisis office on alert as AI-driven attacks surge Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Portugal raises cyber crisis alert over surging AI-driven attacks; new, but regional and few details.",
+  "outlets": 2
+ }
+}

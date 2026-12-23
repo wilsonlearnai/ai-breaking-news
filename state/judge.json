@@ -1,11 +1,4 @@
 {
- "creator-service-streaming-tiktok-videos": {
-  "breaking": true,
-  "type": "deal",
-  "audience_fit": 4,
-  "reason": "Disney and TikTok partnership brings creator short videos to Disney+; big platform deal.",
-  "outlets": 3
- },
  "assistant-emails-errands-google-launches": {
   "breaking": true,
   "type": "launch",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "Feature-style overview of Nvidia's investment spree; no single new event.",
   "outlets": 1
+ },
+ "attacks-crisis-driven-office-portugal": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Portugal raises cyber crisis alert over surging AI-driven attacks; new, but regional and few details.",
+  "outlets": 2
  }
 }

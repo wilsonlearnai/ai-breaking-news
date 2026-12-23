@@ -1,0 +1,65 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is Portugal putting its Cyber Crisis Office on alert over AI-driven attacks.",
+ "slide_plan_reason": "One government action with a clear cause fits a single poster.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "葡萄牙启动\n网络危机办公室\n应对AI攻击",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Portugal Cyber Crisis Office",
+   "bg_query": "Lisbon Portugal government building",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "里斯本,12月23日 —— 葡萄牙政府宣布,已将负责协调全国大规模网络事件应对的 Cyber Crisis Office 进入警戒状态。",
+  "政府指,近期网络威胁形势明显恶化,AI-driven attacks 激增。",
+  "政府形容事件数量及漏洞被攻击利用的速度「a very sharp increase in the number of incidents and the speed of offensive exploitation of vulnerabilities」。",
+  "来源:CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Portugal put its Cyber Crisis Office on alert citing AI-driven attacks",
+   "verbatim": "Portugal has put on alert its Cyber Crisis Office, the body responsible for coordinating the national response to large-scale cyber incidents",
+   "url": "https://www.channelnewsasia.com/business/portugal-puts-cyber-crisis-office-alert-ai-driven-attacks-surge-6733926"
+  },
+  {
+   "claim": "Government cited a sharp rise in AI-driven attacks",
+   "verbatim": "citing a sharp rise in AI-driven attacks",
+   "url": "https://www.channelnewsasia.com/business/portugal-puts-cyber-crisis-office-alert-ai-driven-attacks-surge-6733926"
+  },
+  {
+   "claim": "Quote on incidents and exploitation speed",
+   "verbatim": "a very sharp increase in the number of incidents and the speed of offensive exploitation of vulnerabilities",
+   "url": "https://www.channelnewsasia.com/business/portugal-puts-cyber-crisis-office-alert-ai-driven-attacks-surge-6733926"
+  },
+  {
+   "claim": "Dateline Lisbon, Dec 23",
+   "verbatim": "LISBON, Dec 23 : Portugal has put on alert its Cyber Crisis Office",
+   "url": "https://www.channelnewsasia.com/business/portugal-puts-cyber-crisis-office-alert-ai-driven-attacks-surge-6733926"
+  }
+ ]
+}
