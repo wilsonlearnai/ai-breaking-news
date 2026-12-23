@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-24T00:53:13+08:00",
+ "generated_myt": "2026-12-24T00:53:17+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51386583471",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-23T22:51:50+08:00",
+   "last_myt": "2026-12-24T00:53:17+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261223-2250-trump-reportedly-warns-ai-chip-export-cu"
+   "story_id": "20261224-0050-asml-plans-lobbying-push-against-u-s-ai"
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T18:11:50+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261223-1811-trump-reportedly-warns-ai-chip-export-cu"
-  },
   {
    "at": "2026-12-23T18:12:29+08:00",
    "agent": "designer",
@@ -524,6 +516,14 @@
    "status": "error",
    "action": "Review failed: no slides to review",
    "secs": 0.0,
+   "story_id": "20261224-0050-asml-plans-lobbying-push-against-u-s-ai"
+  },
+  {
+   "at": "2026-12-24T00:53:17+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261224-0050-asml-plans-lobbying-push-against-u-s-ai"
   }
  ]
