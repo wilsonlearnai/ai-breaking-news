@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-23T17:17:35+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51295522656",
+ "generated_myt": "2026-12-23T17:21:00+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51296483863",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-23T17:16:46+08:00",
-   "secs": 29.8,
-   "action": "Picked: Portugal puts cyber crisis office on alert as AI-driven attacks surge (2 outlet(s), AI: security 3/5)",
-   "story_id": "20261223-1716-portugal-puts-cyber-crisis-office-on-ale"
+   "last_myt": "2026-12-23T17:21:00+08:00",
+   "secs": 15.1,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T06:41:11+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 16.0,
-   "story_id": null
-  },
   {
    "at": "2026-12-23T06:46:39+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261223-1716-portugal-puts-cyber-crisis-office-on-ale"
+  },
+  {
+   "at": "2026-12-23T17:21:00+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "secs": 15.1,
+   "story_id": null
   }
  ]
 }
