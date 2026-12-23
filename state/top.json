@@ -1,6 +1,13 @@
 {
- "generated_myt": "2026-12-23T09:25+08:00",
+ "generated_myt": "2026-12-23T09:40+08:00",
  "top": [
+  {
+   "key": "anthropic-cheated-company-evaluator-independent",
+   "headline": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+   "score": 42,
+   "bar": 12,
+   "outlets": 6
+  },
   {
    "key": "agents-antitrust-blocking-scrutiny-whatsapp",
    "headline": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
@@ -14,13 +21,6 @@
    "score": 36,
    "bar": 12,
    "outlets": 4
-  },
-  {
-   "key": "anthropic-cheated-company-evaluator-independent",
-   "headline": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
-   "score": 35,
-   "bar": 12,
-   "outlets": 5
   },
   {
    "key": "control-export-leaves-trump-whether",
