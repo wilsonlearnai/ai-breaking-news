@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-24T00:40+08:00",
+ "generated_myt": "2026-12-24T00:45+08:00",
  "top": [
   {
    "key": "anthropic-cheated-company-evaluator-independent",
@@ -7,6 +7,13 @@
    "score": 35,
    "bar": 12,
    "outlets": 5
+  },
+  {
+   "key": "downgrade-export-lower-nasdaq-nvidia",
+   "headline": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+   "score": 30,
+   "bar": 12,
+   "outlets": 4
   },
   {
    "key": "hugging-incident-inference-mandates-research",
@@ -28,13 +35,6 @@
    "score": 27,
    "bar": 12,
    "outlets": 4
-  },
-  {
-   "key": "downgrade-export-lower-nasdaq-nvidia",
-   "headline": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
-   "score": 23,
-   "bar": 12,
-   "outlets": 3
   }
  ]
 }
