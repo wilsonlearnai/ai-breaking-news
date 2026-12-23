@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-24T02:25+08:00",
+ "generated_myt": "2026-12-24T02:30+08:00",
  "top": [
   {
    "key": "anthropic-cheated-company-evaluator-independent",
@@ -25,12 +25,12 @@
   {
    "key": "against-retaliation-senator-spacex-whistleblower",
    "headline": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
-   "score": 23.5,
+   "score": 23.4,
    "bar": 12,
    "outlets": 2
   },
   {
-   "key": "curbs-downgrade-export-nasdaq-nvidia",
+   "key": "downgrade-export-lower-nasdaq-nvidia",
    "headline": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
    "score": 23,
    "bar": 12,
