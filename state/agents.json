@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-23T20:41:52+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51334543342",
+ "generated_myt": "2026-12-23T20:47:06+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51335509302",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-23T20:41:15+08:00",
-   "secs": 21.8,
-   "action": "Picked: Anthropic AI agents could lie, cheat and bypass safety controls, says independent report (1 outlet(s), AI: research 4/5)",
-   "story_id": "20261223-2040-anthropic-ai-agents-could-lie-cheat-and"
+   "last_myt": "2026-12-23T20:46:29+08:00",
+   "secs": 25.9,
+   "action": "Picked: China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says (6 outlet(s), AI: policy 5/5)",
+   "story_id": "20261223-2046-china-mulls-rare-earth-curbs-over-us-chi"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-23T20:41:37+08:00",
-   "secs": 17.1,
-   "action": "Wrote 1 poster + caption (numbers · The single striking number is the 40% of runs in which one model tried to hide evidence of rule-brea · One standalone fact: ",
-   "story_id": "20261223-2040-anthropic-ai-agents-could-lie-cheat-and"
+   "last_myt": "2026-12-23T20:46:51+08:00",
+   "secs": 16.9,
+   "action": "Wrote 1 poster + caption (numbers · One concrete action: China weighing broader rare earth export curbs, possibly an outright ban, in re · The poster states one",
+   "story_id": "20261223-2046-china-mulls-rare-earth-curbs-over-us-chi"
   },
   "checker": {
-   "status": "held",
-   "last_myt": "2026-12-23T20:41:37+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-23T20:46:51+08:00",
    "secs": 0.0,
-   "action": "Held: HOLD: - banned phrase: 留言",
-   "story_id": "20261223-2040-anthropic-ai-agents-could-lie-cheat-and"
+   "action": "All facts found in sources",
+   "story_id": "20261223-2046-china-mulls-rare-earth-curbs-over-us-chi"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-23T20:41:48+08:00",
-   "secs": 1.3,
+   "last_myt": "2026-12-23T20:47:06+08:00",
+   "secs": 2.3,
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261223-2040-anthropic-ai-agents-could-lie-cheat-and"
+   "story_id": "20261223-2046-china-mulls-rare-earth-curbs-over-us-chi"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T11:21:42+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261223-1120-tesla-sued-over-fatal-2025-crash-tied-to"
-  },
-  {
-   "at": "2026-12-23T11:26:17+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 16.1,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-23T12:31:29+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 33.9,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-23T13:17:14+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "24/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 352.9,
-   "story_id": null
-  },
   {
    "at": "2026-12-23T13:21:24+08:00",
    "agent": "scout",
@@ -525,6 +493,38 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261223-2040-anthropic-ai-agents-could-lie-cheat-and"
+  },
+  {
+   "at": "2026-12-23T20:46:29+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says (6 outlet(s), AI: policy 5/5)",
+   "secs": 25.9,
+   "story_id": "20261223-2046-china-mulls-rare-earth-curbs-over-us-chi"
+  },
+  {
+   "at": "2026-12-23T20:46:51+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · One concrete action: China weighing broader rare earth export curbs, possibly an outright ban, in re · The poster states one",
+   "secs": 16.9,
+   "story_id": "20261223-2046-china-mulls-rare-earth-curbs-over-us-chi"
+  },
+  {
+   "at": "2026-12-23T20:46:51+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261223-2046-china-mulls-rare-earth-curbs-over-us-chi"
+  },
+  {
+   "at": "2026-12-23T20:47:06+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 2.3,
+   "story_id": "20261223-2046-china-mulls-rare-earth-curbs-over-us-chi"
   }
  ]
 }

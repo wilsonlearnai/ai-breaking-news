@@ -1,11 +1,4 @@
 {
- "computers-control-openai-skydive-users": {
-  "breaking": true,
-  "type": "launch",
-  "audience_fit": 4,
-  "reason": "OpenAI rolls out Skydive voice computer control in ChatGPT.",
-  "outlets": 2
- },
  "apple-delaying-recap-rewind-siri": {
   "breaking": true,
   "type": "launch",
@@ -2098,5 +2091,12 @@
   "audience_fit": 5,
   "reason": "Trump reportedly warns AI chip export curbs on China risk large-scale trade war.",
   "outlets": 1
+ },
+ "china-curbs-earth-mulls-reuters": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 5,
+  "reason": "China weighs rare earth export curbs against US AI chip bill; hits chips supply chain, Malaysia relevant.",
+  "outlets": 6
  }
 }
