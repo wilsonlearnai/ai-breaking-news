@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-24T07:12:03+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51460618601",
+ "generated_myt": "2026-12-24T07:15:59+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51461464637",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-24T07:11:30+08:00",
-   "secs": 39.8,
-   "action": "Picked: SK Hynix to Commit $10 Billion to AI, Semiconductor Fund (3 outlet(s), AI: funding 4/5)",
-   "story_id": "20261224-0710-sk-hynix-to-commit-10-billion-to-ai-semi"
+   "last_myt": "2026-12-24T07:15:59+08:00",
+   "secs": 14.8,
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T22:51:29+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261223-2250-trump-reportedly-warns-ai-chip-export-cu"
-  },
   {
    "at": "2026-12-23T22:51:46+08:00",
    "agent": "designer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261224-0710-sk-hynix-to-commit-10-billion-to-ai-semi"
+  },
+  {
+   "at": "2026-12-24T07:15:59+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "secs": 14.8,
+   "story_id": null
   }
  ]
 }
