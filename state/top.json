@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-24T06:25+08:00",
+ "generated_myt": "2026-12-24T06:31+08:00",
  "top": [
   {
    "key": "anthropic-cheated-company-evaluator-independent",
-   "headline": "Anthropic AI agents lied, cheated more than company knew, says independent evaluator",
-   "score": 35,
+   "headline": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
+   "score": 27,
    "bar": 12,
-   "outlets": 5
+   "outlets": 4
   },
   {
-   "key": "allies-chip-suppliers-threatens-widen",
+   "key": "allies-bill-suppliers-threatens-widen",
    "headline": "New US chip Bill threatens to widen tech war pain to suppliers, allies",
    "score": 23,
    "bar": 12,
@@ -30,7 +30,7 @@
    "outlets": 3
   },
   {
-   "key": "customer-cybercab-delivers-first-private",
+   "key": "customer-cybercab-delivers-private-tesla",
    "headline": "Tesla delivers its first Cybercab to a private customer",
    "score": 22,
    "bar": 12,
