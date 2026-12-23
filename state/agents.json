@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-23T10:32:34+08:00",
+ "generated_myt": "2026-12-23T10:32:57+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51228691755",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "ok",
-   "last_myt": "2026-12-23T07:33:18+08:00",
+   "last_myt": "2026-12-23T10:32:57+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhRPeuFmpYo/",
-   "story_id": "20261223-0731-bitcoin-surges-after-anthropic-research"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhRkCF1Ce-Q/",
+   "story_id": "20261223-1031-trump-leaves-open-whether-he-ll-sign-ai"
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T02:12:10+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261223-0211-italy-s-bid-for-eu-backed-ai-gigafactory"
-  },
   {
    "at": "2026-12-23T02:12:35+08:00",
    "agent": "designer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 3.2,
+   "story_id": "20261223-1031-trump-leaves-open-whether-he-ll-sign-ai"
+  },
+  {
+   "at": "2026-12-23T10:32:57+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhRkCF1Ce-Q/",
+   "secs": null,
    "story_id": "20261223-1031-trump-leaves-open-whether-he-ll-sign-ai"
   }
  ]
