@@ -1,0 +1,87 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": true,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The 11.2 seconds figure in the family's claim is the most striking single fact.",
+ "slide_plan_reason": "One poster: family sues Tesla, claiming the system detected the truck 11.2 seconds before impact but did not brake.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Tesla 被家属起诉\n称系统11.2秒前\n测到卡车未刹车",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "指控，未证实",
+   "bg_wiki": "",
+   "front_query": "Tesla Model 3",
+   "bg_query": "Tesla Cybercab",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月22日 —— 美国伊利诺伊州一名医生的家属起诉 Tesla，指控其驾驶辅助软件在侦测到半挂卡车横越车道后，没有发出警告或刹车。",
+  "诉状指，44岁的肾脏科医生 Syed Imam 于 2025年5月驾驶启用 Autopilot 的 Model 3，在伊利诺伊州 Monmouth 附近的 US Route 67 北行时，一辆牵引挂车驶入其行车路径。",
+  "诉状称，车辆的摄像头系统在撞击前 11.2 秒识别出卡车，并预测它会横越路径，但车辆没有刹车、转向或警告驾驶者。Tesla 以公路速度驶入拖车下方，Imam 不幸身亡。以上均为诉讼指控，未证实。",
+  "此前，NHTSA 过去十年已就涉及先进驾驶辅助系统的 Tesla 车祸展开近 50 项特别调查，约有 24 人死亡。2025年8月，Tesla 在一宗 2019年 Autopilot 致命车祸中被裁定须承担部分责任，并被命令向受害者支付 US$243M，该裁决正在上诉。",
+  "Tesla 和 NHTSA 未立即回应置评请求。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Tesla"
+ ],
+ "facts": [
+  {
+   "claim": "Family sued Tesla alleging software failed to warn or brake",
+   "verbatim": "has sued Tesla, alleging the company's driver-assistance software failed to warn or brake after detecting a semi-truck crossing the car's path on a highway",
+   "url": "https://www.channelnewsasia.com/business/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-6733116"
+  },
+  {
+   "claim": "Camera identified truck 11.2 seconds before impact, did not brake, steer or warn",
+   "verbatim": "camera system identified the truck 11.2 seconds before impact and then predicted it would cross its path, but it did not brake, steer or warn the driver",
+   "url": "https://www.channelnewsasia.com/business/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-6733116"
+  },
+  {
+   "claim": "Imam details and location",
+   "verbatim": "Syed Imam, a 44-year-old nephrologist from Peoria, was driving north on US Route 67 near Monmouth, Illinois, in May 2025 in his Model 3 with Autopilot engaged",
+   "url": "https://www.channelnewsasia.com/business/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-6733116"
+  },
+  {
+   "claim": "Tesla drove under trailer, killing Imam",
+   "verbatim": "The Tesla drove under the trailer at highway speed, killing Imam.",
+   "url": "https://www.channelnewsasia.com/business/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-6733116"
+  },
+  {
+   "claim": "NHTSA investigations and deaths",
+   "verbatim": "NHTSA) has opened nearly 50 special investigations into Tesla crashes involving advanced driver-assistance systems, with about two dozen deaths reported",
+   "url": "https://www.channelnewsasia.com/business/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-6733116"
+  },
+  {
+   "claim": "August 2025 ruling US$243M",
+   "verbatim": "in August 2025, Tesla was found partially liable and was ordered to pay $243 million to victims of a 2019 fatal crash of an Autopilot-equipped Model S",
+   "url": "https://www.channelnewsasia.com/business/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-6733116"
+  },
+  {
+   "claim": "Ruling under appeal",
+   "verbatim": "The ruling is under appeal.",
+   "url": "https://www.channelnewsasia.com/business/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-6733116"
+  },
+  {
+   "claim": "No immediate response",
+   "verbatim": "Tesla and NHTSA did not immediately respond to requests for comment.",
+   "url": "https://www.channelnewsasia.com/business/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-6733116"
+  }
+ ]
+}

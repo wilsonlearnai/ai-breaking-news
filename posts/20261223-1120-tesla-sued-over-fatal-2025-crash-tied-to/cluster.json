@@ -1,0 +1,53 @@
+{
+ "key": "assistance-crash-driver-fatal-technology",
+ "score": 21.0,
+ "outlets": 3,
+ "tech": 3,
+ "my": false,
+ "age_h": 1.0,
+ "headline": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+ "first_seen": "2026-12-23T02:19:43+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+   "url": "https://www.channelnewsasia.com/business/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-6733116",
+   "date": "2026-12-23T02:19:43+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--tPUbL7I_--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-23T021943Z_2_LYNXMPEMBM04G_RTROPTP_3_TESLA-LAWSUIT-AUTOPILOT.JPG?itok=BSHidPAu",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRlVRZkR0RnAwU0FheHZZRVM5ZVJtdE1OQkthbW14LXNnOG9RVXhuYlBFdkFHa1JIblBvSkFySjJjMGotUDZDVVR1TEJfbDZ4WjBhTGp6WDBrSFZnZkU4ZFhTS3Y3b1loWmNVRXVvLUFrdzUzc2EzTXpDZ2FWaVdFWWViTnBQa0RPQThGSEN2eEdUdXI1RWllU0Q5Q1NOZmY3WkZ6cmNRUERTd2wwUmZQMlVKX1F0NXhETkRV?oc=5",
+   "date": "2026-12-23T02:19:57+00:00",
+   "summary": "Tesla sued over fatal 2025 crash tied to driver-assistance technology Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcUx6c3d2TDh6N0lBaURuSHFzcXN5dWJ4VWQzbWU0a0dxc0RvLU5wRWNvcHU0V1ZTTXNlU2NQQnUtZ0N3MkdKUGd0d0JldERZNTNndF9qVXFBVkpNUTRNaGZyc2R0cXoxRUVjb21sWVpFZDFiam83cUhMTDdnRlA4QkF4SF9xZGF4UUVWN1haaHNabWxWQWFmanFXYmhYc3JROTBpRlJHZmlOZ3NyZk9CbzJFbXlGZTBmajBXY2hGdw?oc=5",
+   "date": "2026-12-23T02:20:00+00:00",
+   "summary": "Tesla sued over fatal 2025 crash tied to driver-assistance technology The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 4,
+  "reason": "New lawsuit against Tesla over fatal 2025 crash involving driver-assistance technology.",
+  "outlets": 3
+ }
+}
