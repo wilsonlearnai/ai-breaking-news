@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-23T09:40+08:00",
+ "generated_myt": "2026-12-23T10:01+08:00",
  "top": [
   {
    "key": "anthropic-cheated-company-evaluator-independent",
@@ -23,18 +23,18 @@
    "outlets": 4
   },
   {
+   "key": "curbs-downgrade-export-nasdaq-nvidia",
+   "headline": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+   "score": 30,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
    "key": "control-export-leaves-trump-whether",
    "headline": "Trump leaves open whether he’ll sign AI chip export control bill",
    "score": 29,
    "bar": 12,
    "outlets": 4
-  },
-  {
-   "key": "agents-experiment-openai-virtual-wedding",
-   "headline": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
-   "score": 27,
-   "bar": 12,
-   "outlets": 3
   }
  ]
 }
