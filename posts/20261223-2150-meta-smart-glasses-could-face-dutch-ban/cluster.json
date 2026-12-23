@@ -1,0 +1,63 @@
+{
+ "key": "backlash-dutch-glasses-privacy-smart",
+ "score": 25.2,
+ "outlets": 4,
+ "tech": 7,
+ "my": false,
+ "age_h": 3.8,
+ "headline": "Meta smart glasses could face Dutch ban over privacy backlash",
+ "first_seen": "2026-12-23T10:00:00+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Meta smart glasses could face Dutch ban over privacy backlash",
+   "url": "https://www.channelnewsasia.com/business/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash-6734376",
+   "date": "2026-12-23T13:42:25+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--K_OSObP5--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-23T134839Z_3_LYNXMPEMBM101_RTROPTP_3_NETHERLANDS-META-SMART-GLASSES.JPG?itok=7nZ1lKZC",
+   "readable": true,
+   "rel": 0.8
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Meta smart glasses could face Dutch ban over privacy backlash",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkJaYlpmTW5uLWhReF9pdmNMVVdJRGNiOTBMXzlxNjlDd1BiTjFvX2NLd3F0YkQ2TFNPQ0U4YVpKLWVlZ2xDdFN0dHhmcEwxLVd1ZUdtUmZPa1VvOTBUMEZpVG5CUmNvd2lpdE9WaktoSjR4Z01FZndlbm9sMnVXcERJb1FLSlNqd3g0RE5xbnMxQ3FaR1BCU2NfLVE5ZmMxNkN3cENIR0NLdmdYdE9sQjhmakpEWEk?oc=5",
+   "date": "2026-12-23T13:42:47+00:00",
+   "summary": "Meta smart glasses could face Dutch ban over privacy backlash Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.8
+  },
+  {
+   "outlet": "The Verge",
+   "title": "Meta is glasslighting me on smart glasses privacy",
+   "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+   "date": "2026-12-23T12:30:00+00:00",
+   "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before […]",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.5
+  },
+  {
+   "outlet": "Wired",
+   "title": "I Put Both Meta’s and Google’s AI Agents on My Face",
+   "url": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/",
+   "date": "2026-12-23T10:00:00+00:00",
+   "summary": "The latest smart glasses from the two tech giants can now host their competing AI agents. I wore both glasses in a head-to-head test. My results were mixed.",
+   "image_url": "https://media.wired.com/photos/6b258390de91bf915b236710/master/pass/DSC_0787.jpg",
+   "readable": true,
+   "rel": 0.43
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Meta smart glasses face possible Dutch ban over privacy concerns; reported by multiple outlets today.",
+  "outlets": 4
+ }
+}

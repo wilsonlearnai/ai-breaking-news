@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-23T20:52:02+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51336456691",
+ "generated_myt": "2026-12-23T21:51:45+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51348315823",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-23T20:52:02+08:00",
-   "secs": 61.7,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-23T21:51:10+08:00",
+   "secs": 21.0,
+   "action": "Picked: Meta smart glasses could face Dutch ban over privacy backlash (4 outlet(s), AI: policy 4/5)",
+   "story_id": "20261223-2150-meta-smart-glasses-could-face-dutch-ban"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-23T20:46:51+08:00",
-   "secs": 16.9,
-   "action": "Wrote 1 poster + caption (numbers · One concrete action: China weighing broader rare earth export curbs, possibly an outright ban, in re · The poster states one",
-   "story_id": "20261223-2046-china-mulls-rare-earth-curbs-over-us-chi"
+   "last_myt": "2026-12-23T21:51:30+08:00",
+   "secs": 15.0,
+   "action": "Wrote 1 poster + caption (numbers · The Amsterdam court ruling date on a possible Dutch sales ban is the single concrete, dated fact. · One poster: Meta smart g",
+   "story_id": "20261223-2150-meta-smart-glasses-could-face-dutch-ban"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-23T20:46:51+08:00",
+   "last_myt": "2026-12-23T21:51:31+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261223-2046-china-mulls-rare-earth-curbs-over-us-chi"
+   "story_id": "20261223-2150-meta-smart-glasses-could-face-dutch-ban"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-23T20:47:06+08:00",
-   "secs": 2.3,
+   "last_myt": "2026-12-23T21:51:45+08:00",
+   "secs": 1.2,
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261223-2046-china-mulls-rare-earth-curbs-over-us-chi"
+   "story_id": "20261223-2150-meta-smart-glasses-could-face-dutch-ban"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T14:06:23+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Singapore raising its National Cyber Threat Alert Level to a heightene · One poster states the",
-   "secs": 13.1,
-   "story_id": "20261223-1405-singapore-s-cyber-security-agency-raises"
-  },
-  {
-   "at": "2026-12-23T14:06:23+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261223-1405-singapore-s-cyber-security-agency-raises"
-  },
-  {
-   "at": "2026-12-23T14:06:36+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 1.2,
-   "story_id": "20261223-1405-singapore-s-cyber-security-agency-raises"
-  },
-  {
-   "at": "2026-12-23T14:06:40+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261223-1405-singapore-s-cyber-security-agency-raises"
-  },
   {
    "at": "2026-12-23T14:11:42+08:00",
    "agent": "scout",
@@ -525,6 +493,38 @@
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "secs": 61.7,
    "story_id": null
+  },
+  {
+   "at": "2026-12-23T21:51:10+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Meta smart glasses could face Dutch ban over privacy backlash (4 outlet(s), AI: policy 4/5)",
+   "secs": 21.0,
+   "story_id": "20261223-2150-meta-smart-glasses-could-face-dutch-ban"
+  },
+  {
+   "at": "2026-12-23T21:51:30+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The Amsterdam court ruling date on a possible Dutch sales ban is the single concrete, dated fact. · One poster: Meta smart g",
+   "secs": 15.0,
+   "story_id": "20261223-2150-meta-smart-glasses-could-face-dutch-ban"
+  },
+  {
+   "at": "2026-12-23T21:51:31+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261223-2150-meta-smart-glasses-could-face-dutch-ban"
+  },
+  {
+   "at": "2026-12-23T21:51:45+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 1.2,
+   "story_id": "20261223-2150-meta-smart-glasses-could-face-dutch-ban"
   }
  ]
 }

@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The Amsterdam court ruling date on a possible Dutch sales ban is the single concrete, dated fact.",
+ "slide_plan_reason": "One poster: Meta smart glasses face a Dutch ban case with a ruling due December 24.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Meta 智能眼镜\n荷兰禁售案\n12月24日裁决",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Meta Ray-Ban smart glasses",
+   "bg_query": "Amsterdam District Court building",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "阿姆斯特丹，12月23日 —— Meta 的智能眼镜能否继续在荷兰销售，Amsterdam 法院将于12月24日裁决。",
+  "荷兰消费者及数字权利团体 The Firewall 和 Offlimits 要求暂停销售，直到眼镜无法在未经许可下录下他人。",
+  "「人们互相偷窥，而 Meta 在一旁监看。」The Firewall 律师 Nienke de Bruijn 说。",
+  "Meta 向荷兰法院表示，眼镜在录制时有明显的警告灯，若检测到被遮挡会自动停止。Meta 的眼镜合作伙伴 EssilorLuxottica 的律师称，拟议的禁令不成比例。",
+  "此前，据研究机构 Omdia，Meta 去年出货 740万 副 AI 眼镜，占全球总量的 89%。",
+  "来源：Reuters / CNA"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Meta"
+ ],
+ "facts": [
+  {
+   "claim": "Amsterdam court to rule December 24",
+   "verbatim": "The Amsterdam court is set to rule on December 24.",
+   "url": "https://www.channelnewsasia.com/business/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash-6734376"
+  },
+  {
+   "claim": "Complainants want sales halted",
+   "verbatim": "Complainants The Firewall and Offlimits want sales halted until the glasses can no longer record people without permission",
+   "url": "https://www.channelnewsasia.com/business/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash-6734376"
+  },
+  {
+   "claim": "De Bruijn quote",
+   "verbatim": "\"People spy on one another while Meta looks over their shoulder,\" said Nienke de Bruijn, a lawyer for digital rights group The Firewall",
+   "url": "https://www.channelnewsasia.com/business/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash-6734376"
+  },
+  {
+   "claim": "Meta warning light and auto stop",
+   "verbatim": "Meta told the Dutch court its glasses feature an obvious warning light when they are recording and stop automatically if they detect it is obstructed.",
+   "url": "https://www.channelnewsasia.com/business/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash-6734376"
+  },
+  {
+   "claim": "EssilorLuxottica lawyers called ban disproportionate",
+   "verbatim": "Lawyers for Meta's eyewear partner EssilorLuxottica called the proposed Dutch ban disproportionate given that its competitors sell similar glasses.",
+   "url": "https://www.channelnewsasia.com/business/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash-6734376"
+  },
+  {
+   "claim": "Meta shipments and share",
+   "verbatim": "Meta shipped 7.4 million pairs of AI glasses last year, 89 per cent of the global total, according to research firm Omdia.",
+   "url": "https://www.channelnewsasia.com/business/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash-6734376"
+  }
+ ]
+}

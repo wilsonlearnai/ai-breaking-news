@@ -1,11 +1,4 @@
 {
- "apple-delaying-recap-rewind-siri": {
-  "breaking": true,
-  "type": "launch",
-  "audience_fit": 3,
-  "reason": "Apple delays Siri Recap and Live Rewind for new Watch models; overlaps story 1.",
-  "outlets": 3
- },
  "another-declaring-microsoft-outage-suffers": {
   "breaking": true,
   "type": "security",
@@ -2098,5 +2091,12 @@
   "audience_fit": 5,
   "reason": "China weighs rare earth export curbs against US AI chip bill; hits chips supply chain, Malaysia relevant.",
   "outlets": 6
+ },
+ "backlash-dutch-glasses-privacy-smart": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Meta smart glasses face possible Dutch ban over privacy concerns; reported by multiple outlets today.",
+  "outlets": 4
  }
 }

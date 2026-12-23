@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-23T21:45+08:00",
+ "generated_myt": "2026-12-23T21:50+08:00",
  "top": [
   {
    "key": "anthropic-cheated-company-evaluator-independent",
@@ -9,11 +9,11 @@
    "outlets": 5
   },
   {
-   "key": "bolster-consumers-cyberattack-defenses-government",
-   "headline": "Canada's banks bolster cyberattack defenses as government tells consumers to keep cash on hand",
-   "score": 32.3,
+   "key": "curbs-downgrade-export-nasdaq-nvidia",
+   "headline": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+   "score": 30,
    "bar": 12,
-   "outlets": 5
+   "outlets": 4
   },
   {
    "key": "hugging-incident-inference-mandates-research",
@@ -30,11 +30,11 @@
    "outlets": 3
   },
   {
-   "key": "downgrade-export-lower-nasdaq-nvidia",
-   "headline": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
-   "score": 23,
+   "key": "backlash-dutch-glasses-privacy-smart",
+   "headline": "Meta smart glasses could face Dutch ban over privacy backlash",
+   "score": 25.2,
    "bar": 12,
-   "outlets": 3
+   "outlets": 4
   }
  ]
 }
