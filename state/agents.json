@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-24T06:56:27+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51458054852",
+ "generated_myt": "2026-12-24T07:01:52+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51458942349",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-24T06:55:58+08:00",
-   "secs": 19.9,
-   "action": "Picked: SK Hynix says it will invest $10 billion in AI, semiconductors (2 outlet(s), AI: funding 4/5)",
-   "story_id": "20261224-0655-sk-hynix-says-it-will-invest-10-billion"
+   "last_myt": "2026-12-24T07:01:52+08:00",
+   "secs": 35.7,
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T21:51:51+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261223-2150-meta-smart-glasses-could-face-dutch-ban"
-  },
   {
    "at": "2026-12-23T21:56:00+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261224-0655-sk-hynix-says-it-will-invest-10-billion"
+  },
+  {
+   "at": "2026-12-24T07:01:52+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "secs": 35.7,
+   "story_id": null
   }
  ]
 }
