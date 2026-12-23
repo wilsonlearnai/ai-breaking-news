@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-24T02:50+08:00",
+ "generated_myt": "2026-12-24T02:55+08:00",
  "top": [
   {
    "key": "anthropic-cheated-company-evaluator-independent",
@@ -16,14 +16,14 @@
    "outlets": 3
   },
   {
-   "key": "against-openai-retaliation-senator-whistleblower",
-   "headline": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
-   "score": 23.1,
+   "key": "bolster-consumers-cyberattack-defenses-government",
+   "headline": "Canada's banks bolster cyberattack defenses as government tells consumers to keep cash on hand",
+   "score": 27,
    "bar": 12,
-   "outlets": 2
+   "outlets": 4
   },
   {
-   "key": "downgrade-export-lower-nasdaq-nvidia",
+   "key": "curbs-downgrade-export-nasdaq-nvidia",
    "headline": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
    "score": 23,
    "bar": 12,
