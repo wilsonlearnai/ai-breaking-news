@@ -1,13 +1,6 @@
 {
- "generated_myt": "2026-12-24T07:21+08:00",
+ "generated_myt": "2026-12-24T07:25+08:00",
  "top": [
-  {
-   "key": "customer-cybercab-delivers-private-tesla",
-   "headline": "Tesla delivers its first Cybercab to a private customer",
-   "score": 30,
-   "bar": 12,
-   "outlets": 6
-  },
   {
    "key": "anthropic-cheated-company-evaluator-independent",
    "headline": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
@@ -16,25 +9,32 @@
    "outlets": 4
   },
   {
+   "key": "customer-cybercab-delivers-first-private",
+   "headline": "Tesla delivers its first Cybercab to a private customer",
+   "score": 26,
+   "bar": 12,
+   "outlets": 5
+  },
+  {
    "key": "billion-commit-fund-hynix-semiconductor",
    "headline": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund",
-   "score": 24.5,
+   "score": 24.4,
    "bar": 12,
    "outlets": 3
   },
   {
-   "key": "allies-pain-suppliers-threatens-widen",
+   "key": "against-retaliation-senator-spacex-whistleblower",
+   "headline": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+   "score": 24,
+   "bar": 12,
+   "outlets": 3
+  },
+  {
+   "key": "allies-suppliers-tech-threatens-widen",
    "headline": "New US chip Bill threatens to widen tech war pain to suppliers, allies",
    "score": 23,
    "bar": 12,
    "outlets": 3
-  },
-  {
-   "key": "boss-chatgpt-employee-exasperation-management",
-   "headline": "‘Our boss is ChatGPT’: Employee exasperation at management by AI",
-   "score": 23,
-   "bar": 12,
-   "outlets": 4
   }
  ]
 }
