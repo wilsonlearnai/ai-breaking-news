@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-23T13:01+08:00",
+ "generated_myt": "2026-12-23T13:05+08:00",
  "top": [
   {
    "key": "anthropic-cheated-company-evaluator-independent",
@@ -16,6 +16,13 @@
    "outlets": 6
   },
   {
+   "key": "employees-huang-jensen-nvidia-tells",
+   "headline": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
+   "score": 30,
+   "bar": 12,
+   "outlets": 3
+  },
+  {
    "key": "curbs-downgrade-export-nasdaq-nvidia",
    "headline": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
    "score": 30,
@@ -23,18 +30,11 @@
    "outlets": 4
   },
   {
-   "key": "assistance-crash-driver-technology-tesla",
+   "key": "assistance-crash-driver-fatal-technology",
    "headline": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
-   "score": 27.3,
+   "score": 27.2,
    "bar": 12,
    "outlets": 4
-  },
-  {
-   "key": "anthropic-bitcoin-quantum-rallies-research",
-   "headline": "Bitcoin rallies after Anthropic research on quantum threat",
-   "score": 27,
-   "bar": 12,
-   "outlets": 3
   }
  ]
 }
