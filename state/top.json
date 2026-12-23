@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-23T17:01+08:00",
+ "generated_myt": "2026-12-23T17:05+08:00",
  "top": [
   {
    "key": "anthropic-cheated-company-evaluator-independent",
@@ -16,6 +16,13 @@
    "outlets": 4
   },
   {
+   "key": "control-export-leaves-trump-whether",
+   "headline": "Trump leaves open whether he’ll sign AI chip export control bill",
+   "score": 29,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
    "key": "hugging-incident-inference-mandates-research",
    "headline": "OpenAI mandates safety cases for inference research after Hugging Face incident",
    "score": 27,
@@ -28,13 +35,6 @@
    "score": 27,
    "bar": 12,
    "outlets": 3
-  },
-  {
-   "key": "assistance-crash-driver-fatal-technology",
-   "headline": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
-   "score": 26,
-   "bar": 12,
-   "outlets": 4
   }
  ]
 }
