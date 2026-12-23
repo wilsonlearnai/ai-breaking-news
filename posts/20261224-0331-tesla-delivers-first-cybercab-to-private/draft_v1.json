@@ -1,0 +1,82 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single fact is Tesla's first Cybercab delivery to a private customer, announced by Musk.",
+ "slide_plan_reason": "One poster states the first private Cybercab delivery and leaves out the NHTSA probe details.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Tesla 交付首辆\nCybercab\n给私人客户",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Elon_Musk",
+   "source": "CNA / TechCrunch / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Tesla Cybercab",
+   "bg_query": "Tesla Giga Texas factory",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "12月23日 —— Tesla CEO Elon Musk 表示，Tesla 已将首辆 Cybercab 交付给外部客户。",
+  "这是 Tesla 首次把没有方向盘和踏板的双座 robotaxi 卖给私人客户。Musk 在 X 上转发了 Matt Holm 的视频，Holm 是 Tesla Owners Club of Austin 的负责人。",
+  "据报道，Tesla 向部分买家提供 Cybercab，售价 US$29,990，另加每月 US$299 的自动驾驶订阅费。车辆只能在 Tesla robotaxi 获批的区域内使用。",
+  "「First Cybercab delivery to an external customer」Musk 在 X 上写道。",
+  "此前，美国 National Highway Traffic Safety Administration 在 9月 对 Tesla 将 Cybercab 认证为符合联邦车辆安全标准的做法展开调查，涉及约 1,000 辆车。该调查并不构成 Tesla 违反联邦安全法规的结论。",
+  "来源：CNA / TechCrunch / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Tesla"
+ ],
+ "facts": [
+  {
+   "claim": "Tesla delivered first Cybercab to external customer, Musk said Wednesday",
+   "verbatim": "Tesla has delivered its first Cybercab to an external customer, CEO Elon Musk said on Wednesday",
+   "url": "https://www.channelnewsasia.com/business/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-6734741"
+  },
+  {
+   "claim": "First sale to private customer of robotaxi without steering wheel or pedals",
+   "verbatim": "The delivery marks Tesla's first sale of its purpose-built robotaxi without a steering wheel or pedals to a private customer",
+   "url": "https://www.channelnewsasia.com/business/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-6734741"
+  },
+  {
+   "claim": "Musk quote and Matt Holm video",
+   "verbatim": "\"First Cybercab delivery to an external customer,\" Musk wrote on social media platform X, reposting a video from Matt Holm, president of the Tesla Owners Club of Austin",
+   "url": "https://www.channelnewsasia.com/business/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-6734741"
+  },
+  {
+   "claim": "Price and subscription",
+   "verbatim": "Tesla has offered the vehicle to select buyers for $29,990, with an additional $299 monthly subscription for autonomous driving capabilities.",
+   "url": "https://www.channelnewsasia.com/business/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-6734741"
+  },
+  {
+   "claim": "Restricted to approved areas",
+   "verbatim": "The vehicles are restricted to areas approved for Tesla's robotaxi operations, limiting where private owners can use them.",
+   "url": "https://www.channelnewsasia.com/business/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-6734741"
+  },
+  {
+   "claim": "NHTSA probe opened in September",
+   "verbatim": "The US National Highway Traffic Safety Administration opened an investigation in September into Tesla's decision to certify the Cybercab as compliant with federal vehicle safety standards",
+   "url": "https://www.channelnewsasia.com/business/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-6734741"
+  },
+  {
+   "claim": "Probe covers 1,000 vehicles, no finding of violation",
+   "verbatim": "The probe, which covers an estimated 1,000 vehicles, does not constitute a finding that Tesla violated federal safety regulations.",
+   "url": "https://www.channelnewsasia.com/business/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-6734741"
+  }
+ ]
+}

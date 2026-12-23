@@ -1,11 +1,4 @@
 {
- "driverless-kodiak-launches-service-trucking": {
-  "breaking": true,
-  "type": "launch",
-  "audience_fit": 4,
-  "reason": "Kodiak launches fully driverless long-haul trucking for IKEA in Texas, a milestone for autonomous freight.",
-  "outlets": 2
- },
  "billion-cloudflare-forecasts-raises-revenue": {
   "breaking": true,
   "type": "deal",
@@ -2098,5 +2091,12 @@
   "audience_fit": 3,
   "reason": "Investor stock-buying commentary on Nvidia and CoreWeave; not a concrete major event.",
   "outlets": 1
+ },
+ "customer-cybercab-delivers-private-scrutiny": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 5,
+  "reason": "Tesla delivers first Cybercab robotaxi to a private customer, with US regulatory scrutiny.",
+  "outlets": 3
  }
 }

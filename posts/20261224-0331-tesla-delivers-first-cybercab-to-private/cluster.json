@@ -1,0 +1,53 @@
+{
+ "key": "customer-cybercab-delivers-private-scrutiny",
+ "score": 20.6,
+ "outlets": 3,
+ "tech": 4,
+ "my": false,
+ "age_h": 1.4,
+ "headline": "Tesla delivers first Cybercab to private customer amid US scrutiny",
+ "first_seen": "2026-12-23T18:07:45+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Tesla delivers first Cybercab to private customer amid US scrutiny",
+   "url": "https://www.channelnewsasia.com/business/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-6734741",
+   "date": "2026-12-23T18:07:45+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--09dE7nlS--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-23T180948Z_2_LYNXMPEMBM1F5_RTROPTP_3_TESLA-AUTONOMY-CYBERCAB.JPG?itok=E2pMyLZu",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Tesla delivers first Cybercab to private customer amid US scrutiny",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbGxqSXhIWUZ6eGJwRzgzY1JIUy1EQ1VzXzVLNmhGR08xYnFEM1QzRlM4bjcwaW8tNzJZM1l3a3phdVk1d2lpNmNtcHo0OWJVN040V2o1SS1fWDdQU1J5QWhCd0ZnSmQ4bkZfckE0ckFRWm9kMTdyZU5LaWZaNVpsa1lZZEl2Wlh4aEN6NEY2NjA4Um5Mdk0zOS1mMUYxMWJDS0oyVW8wYzVjc0tLS3hPcGkzb244b3ExOXU5Q19IWHBMUFV3N0tYeA?oc=5",
+   "date": "2026-12-23T18:11:14+00:00",
+   "summary": "Tesla delivers first Cybercab to private customer amid US scrutiny Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "TechCrunch",
+   "title": "Tesla delivers its first Cybercab to a private customer",
+   "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+   "date": "2026-12-23T19:27:01+00:00",
+   "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+   "image_url": "",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 5,
+  "reason": "Tesla delivers first Cybercab robotaxi to a private customer, with US regulatory scrutiny.",
+  "outlets": 3
+ }
+}

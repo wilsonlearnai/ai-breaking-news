@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-24T03:11:18+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51415384652",
+ "generated_myt": "2026-12-24T03:32:33+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51419447149",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-24T03:11:18+08:00",
-   "secs": 21.6,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-24T03:31:26+08:00",
+   "secs": 21.8,
+   "action": "Picked: Tesla delivers first Cybercab to private customer amid US scrutiny (3 outlet(s), AI: launch 5/5)",
+   "story_id": "20261224-0331-tesla-delivers-first-cybercab-to-private"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-24T02:22:15+08:00",
+   "last_myt": "2026-12-24T03:32:24+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261224-0221-us-senator-warns-meta-google-openai-spac"
+   "story_id": "20261224-0331-tesla-delivers-first-cybercab-to-private"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-24T02:22:15+08:00",
+   "last_myt": "2026-12-24T03:32:24+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261224-0221-us-senator-warns-meta-google-openai-spac"
+   "story_id": "20261224-0331-tesla-delivers-first-cybercab-to-private"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-24T02:22:04+08:00",
-   "secs": 15.7,
+   "last_myt": "2026-12-24T03:32:07+08:00",
+   "secs": 6.3,
    "action": "Rendered 1 slides",
-   "story_id": "20261224-0221-us-senator-warns-meta-google-openai-spac"
+   "story_id": "20261224-0331-tesla-delivers-first-cybercab-to-private"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-24T02:22:24+08:00",
-   "secs": 4.1,
+   "last_myt": "2026-12-24T03:32:33+08:00",
+   "secs": 4.7,
    "action": "Fixed after 1 rewrite",
-   "story_id": "20261224-0221-us-senator-warns-meta-google-openai-spac"
+   "story_id": "20261224-0331-tesla-delivers-first-cybercab-to-private"
   },
   "publisher": {
    "status": "ok",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T19:11:46+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The concrete government action, a checklist advising emergency cash and 72 hours of supplies, is the · One poster states the",
-   "secs": 14.5,
-   "story_id": "20261223-1911-canada-s-banks-bolster-cyberattack-defen"
-  },
-  {
-   "at": "2026-12-23T19:11:47+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261223-1911-canada-s-banks-bolster-cyberattack-defen"
-  },
-  {
-   "at": "2026-12-23T19:12:14+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 14.5,
-   "story_id": "20261223-1911-canada-s-banks-bolster-cyberattack-defen"
-  },
-  {
-   "at": "2026-12-23T19:12:19+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 4.5,
-   "story_id": "20261223-1911-canada-s-banks-bolster-cyberattack-defen"
-  },
-  {
-   "at": "2026-12-23T19:12:39+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhSfg21j0zp/",
-   "secs": null,
-   "story_id": "20261223-1911-canada-s-banks-bolster-cyberattack-defen"
-  },
-  {
-   "at": "2026-12-23T19:16:28+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 15.0,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-23T20:01:50+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 41.6,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-23T20:31:52+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 28.2,
-   "story_id": null
-  },
   {
    "at": "2026-12-23T20:41:15+08:00",
    "agent": "scout",
@@ -525,6 +461,70 @@
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "secs": 21.6,
    "story_id": null
+  },
+  {
+   "at": "2026-12-24T03:31:26+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Tesla delivers first Cybercab to private customer amid US scrutiny (3 outlet(s), AI: launch 5/5)",
+   "secs": 21.8,
+   "story_id": "20261224-0331-tesla-delivers-first-cybercab-to-private"
+  },
+  {
+   "at": "2026-12-24T03:31:47+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single fact is Tesla's first Cybercab delivery to a private customer, announced by Musk. · One poster states the first p",
+   "secs": 15.1,
+   "story_id": "20261224-0331-tesla-delivers-first-cybercab-to-private"
+  },
+  {
+   "at": "2026-12-24T03:31:47+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'First Cybercab delivery to an external customer' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261224-0331-tesla-delivers-first-cybercab-to-private"
+  },
+  {
+   "at": "2026-12-24T03:32:07+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 6.3,
+   "story_id": "20261224-0331-tesla-delivers-first-cybercab-to-private"
+  },
+  {
+   "at": "2026-12-24T03:32:15+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'First Cybercab delivery to an external custome",
+   "secs": 8.3,
+   "story_id": "20261224-0331-tesla-delivers-first-cybercab-to-private"
+  },
+  {
+   "at": "2026-12-24T03:32:24+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261224-0331-tesla-delivers-first-cybercab-to-private"
+  },
+  {
+   "at": "2026-12-24T03:32:24+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261224-0331-tesla-delivers-first-cybercab-to-private"
+  },
+  {
+   "at": "2026-12-24T03:32:33+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Fixed after 1 rewrite",
+   "secs": 4.7,
+   "story_id": "20261224-0331-tesla-delivers-first-cybercab-to-private"
   }
  ]
 }
