@@ -1,24 +1,18 @@
 {
- "generated_myt": "2026-12-23T15:11+08:00",
+ "generated_myt": "2026-12-23T16:06+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-23T15:10+08:00",
+ "last_run_myt": "2026-12-23T16:05+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 12,
+  "held": 11,
   "error": 1,
   "ready": 7
  },
  "stories": [
-  {
-   "at": "2026-12-22T16:05+08:00",
-   "status": "held",
-   "headline": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
   {
    "at": "2026-12-22T16:50+08:00",
    "status": "held",
