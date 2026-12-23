@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-23T13:21:24+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51255226608",
+ "generated_myt": "2026-12-23T14:06:36+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51262254619",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-23T13:21:24+08:00",
-   "secs": 16.0,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-23T14:06:05+08:00",
+   "secs": 20.7,
+   "action": "Picked: Singapore’s Cyber Security Agency raises threat alert level; calls for reinforcing of cybe (2 outlet(s), AI: security 4/5)",
+   "story_id": "20261223-1405-singapore-s-cyber-security-agency-raises"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-23T11:21:27+08:00",
-   "secs": 21.8,
-   "action": "Wrote 1 poster + caption (numbers · The 11.2 seconds figure in the family's claim is the most striking single fact. · One poster: family sues Tesla, claiming th",
-   "story_id": "20261223-1120-tesla-sued-over-fatal-2025-crash-tied-to"
+   "last_myt": "2026-12-23T14:06:23+08:00",
+   "secs": 13.1,
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Singapore raising its National Cyber Threat Alert Level to a heightene · One poster states the",
+   "story_id": "20261223-1405-singapore-s-cyber-security-agency-raises"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-23T11:21:27+08:00",
+   "last_myt": "2026-12-23T14:06:23+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261223-1120-tesla-sued-over-fatal-2025-crash-tied-to"
+   "story_id": "20261223-1405-singapore-s-cyber-security-agency-raises"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-23T11:21:37+08:00",
+   "last_myt": "2026-12-23T14:06:36+08:00",
    "secs": 1.2,
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261223-1120-tesla-sued-over-fatal-2025-crash-tied-to"
+   "story_id": "20261223-1405-singapore-s-cyber-security-agency-raises"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T03:03:21+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261223-0301-nvidia-ceo-huang-details-compliance-over"
-  },
-  {
-   "at": "2026-12-23T03:03:28+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Fixed after 1 rewrite",
-   "secs": 3.4,
-   "story_id": "20261223-0301-nvidia-ceo-huang-details-compliance-over"
-  },
-  {
-   "at": "2026-12-23T03:03:54+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhQwo9WGDgo/",
-   "secs": null,
-   "story_id": "20261223-0301-nvidia-ceo-huang-details-compliance-over"
-  },
-  {
-   "at": "2026-12-23T03:06:08+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 16.2,
-   "story_id": null
-  },
   {
    "at": "2026-12-23T03:46:30+08:00",
    "agent": "scout",
@@ -525,6 +493,38 @@
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "secs": 16.0,
    "story_id": null
+  },
+  {
+   "at": "2026-12-23T14:06:05+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Singapore’s Cyber Security Agency raises threat alert level; calls for reinforcing of cybe (2 outlet(s), AI: security 4/5)",
+   "secs": 20.7,
+   "story_id": "20261223-1405-singapore-s-cyber-security-agency-raises"
+  },
+  {
+   "at": "2026-12-23T14:06:23+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Singapore raising its National Cyber Threat Alert Level to a heightene · One poster states the",
+   "secs": 13.1,
+   "story_id": "20261223-1405-singapore-s-cyber-security-agency-raises"
+  },
+  {
+   "at": "2026-12-23T14:06:23+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261223-1405-singapore-s-cyber-security-agency-raises"
+  },
+  {
+   "at": "2026-12-23T14:06:36+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 1.2,
+   "story_id": "20261223-1405-singapore-s-cyber-security-agency-raises"
   }
  ]
 }

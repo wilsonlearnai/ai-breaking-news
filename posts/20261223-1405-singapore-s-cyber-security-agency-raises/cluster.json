@@ -1,0 +1,43 @@
+{
+ "key": "defences-raises-reinforcing-security-singapore",
+ "score": 15.9,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.1,
+ "headline": "Singapore’s Cyber Security Agency raises threat alert level; calls for reinforcing of cyber defences",
+ "first_seen": "2026-12-23T06:00:00+00:00",
+ "sources": [
+  {
+   "outlet": "Straits Times Tech",
+   "title": "Singapore’s Cyber Security Agency raises threat alert level; calls for reinforcing of cyber defences",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMHAySmlaT0huekszc19PUmNFd1pLempiMTJ1Rzk5VWVoalhnUnBXMGtHZG9NT3laRVFNd3hDaEJmbmhnS2c0eTdfV3plUW85a2lsNzJRakNJV1lPY2RncjRuYlhNV0FhUUZnRTlVTi0zX2Q4Q0dHbGJXREROLVZqb3BNU0MxTWRqMXU1WVJ6aEJsU0pwMTRyR0tMcFNFazZQWXF4X055YjgxQ21KemZ6RHZZUlpYMHFGUm1UcUNGbnRudkdIS3ljN1FsUlY1WUUwTlN6NlRn?oc=5",
+   "date": "2026-12-23T06:00:00+00:00",
+   "summary": "Singapore’s Cyber Security Agency raises threat alert level; calls for reinforcing of cyber defences The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.66
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "Singapore raises cyber threat alert level to 'heightened state', urges companies to take immediate action",
+   "url": "https://www.channelnewsasia.com/singapore/singapore-raises-cyber-threat-level-heightened-alert-6733416",
+   "date": "2026-12-23T06:00:18+00:00",
+   "summary": "In an open letter, the chief executive of the Cyber Security Agency of Singapore outlined four measures businesses should adopt immediately: \"Lock down, find first, fix fast and be ready\".",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--XTpTI-Lh--/c_crop,h_843,w_1500,x_0,y_85/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2021/12/17/cal_9480.jpg?itok=yqqzKE77",
+   "readable": true,
+   "rel": 0.66
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Singapore's CSA raised its threat alert level, urging businesses to strengthen cyber defences immediately.",
+  "outlets": 2
+ }
+}

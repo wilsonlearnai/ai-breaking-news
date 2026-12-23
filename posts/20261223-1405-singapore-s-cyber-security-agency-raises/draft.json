@@ -1,0 +1,72 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is Singapore raising its National Cyber Threat Alert Level to a heightened state of alert.",
+ "slide_plan_reason": "One poster states the alert-level raise by CSA, the clearest self-contained fact.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "新加坡提高\n网络威胁警戒\n至高度戒备",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / The Straits Times",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Cyber Security Agency of Singapore",
+   "bg_query": "Singapore Marina Bay skyline",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "新加坡，12月23日 —— 新加坡将 National Cyber Threat Alert Level 提高至「heightened state of alert」。",
+  "Cyber Security Agency of Singapore（CSA）促请各公司加强网络防御，原因是近几个月网络入侵事件激增。",
+  "CSA 此前报告，9月至11月中旬每月通报的网络事件平均数量，是1月至8月平均数的三倍。",
+  "CSA 首席执行官 Gwenda Fong 在12月23日致企业领袖的公开信中，促请新加坡每个组织立即采取行动，加强网络防御和韧性。",
+  "Personal Data Protection Commission（PDPC）同日宣布，将加强对未履行保护个人数据义务的组织的执法。",
+  "来源：CNA / The Straits Times"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Singapore raised its National Cyber Threat Alert Level to heightened state of alert",
+   "verbatim": "Singapore has raised its National Cyber Threat Alert Level to a \"heightened state of alert\"",
+   "url": "https://www.channelnewsasia.com/singapore/singapore-raises-cyber-threat-level-heightened-alert-6733416"
+  },
+  {
+   "claim": "CSA urged companies to beef up defences after surge in breaches",
+   "verbatim": "with the Cyber Security Agency of Singapore (CSA) urging companies to beef up their cyber defences following a surge in online breaches in recent months",
+   "url": "https://www.channelnewsasia.com/singapore/singapore-raises-cyber-threat-level-heightened-alert-6733416"
+  },
+  {
+   "claim": "Monthly incidents Sept to mid-Nov triple Jan-Aug average",
+   "verbatim": "the average monthly number of reported cyber incidents from September to mid-November was triple the January to August average",
+   "url": "https://www.channelnewsasia.com/singapore/singapore-raises-cyber-threat-level-heightened-alert-6733416"
+  },
+  {
+   "claim": "Open letter by CSA chief executive Gwenda Fong on Dec 23",
+   "verbatim": "In an open letter to business leaders on Wednesday (Dec 23), CSA chief executive Gwenda Fong urged every organisation in Singapore",
+   "url": "https://www.channelnewsasia.com/singapore/singapore-raises-cyber-threat-level-heightened-alert-6733416"
+  },
+  {
+   "claim": "PDPC stepping up enforcement",
+   "verbatim": "The Personal Data Protection Commission (PDPC) also announced on Wednesday that it is stepping up enforcement against organisations that fail to comply",
+   "url": "https://www.channelnewsasia.com/singapore/singapore-raises-cyber-threat-level-heightened-alert-6733416"
+  }
+ ]
+}

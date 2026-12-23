@@ -1,11 +1,4 @@
 {
- "blair-build-centres-must-support": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Opinion remarks by ex-PM Blair urging UK data centres; no concrete new event.",
-  "outlets": 1
- },
  "agent-gemini-google-muse-takes": {
   "breaking": true,
   "type": "launch",
@@ -2098,5 +2091,12 @@
   "audience_fit": 2,
   "reason": "Expert commentary on humanizing AI; opinion piece, no concrete new event.",
   "outlets": 1
+ },
+ "defences-raises-reinforcing-security-singapore": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Singapore's CSA raised its threat alert level, urging businesses to strengthen cyber defences immediately.",
+  "outlets": 2
  }
 }
