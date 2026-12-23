@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-23T07:36:12+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51199080287",
+ "generated_myt": "2026-12-23T08:21:14+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51207038411",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-23T07:36:12+08:00",
-   "secs": 15.9,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "status": "ok",
+   "last_myt": "2026-12-23T08:21:14+08:00",
+   "secs": 22.7,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T02:06:33+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Major Xbox outage resolved after gamers were unable to log in and play games (2 outlet(s), AI: security 4/5)",
-   "secs": 27.0,
-   "story_id": "20261223-0206-major-xbox-outage-resolved-after-gamers"
-  },
   {
    "at": "2026-12-23T02:06:52+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "skipped",
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 15.9,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-23T08:21:14+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "secs": 22.7,
    "story_id": null
   }
  ]

@@ -1,11 +1,4 @@
 {
- "apollo-athene-breach-fuelled-reveals": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 3,
-  "reason": "Athene (Apollo) discloses new data breach; Reuters reports, tied to AI-driven hacking surge.}",
-  "outlets": 2
- },
  "apple-import-supreme-turns-watch": {
   "breaking": true,
   "type": "legal",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "Anthropic quantum-security research on wallets lifted Bitcoin; new, ties AI, crypto and security.",
   "outlets": 2
+ },
+ "christmas-cramer-gifts-stocks-these": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Opinion-style stock picks from a commentator, not a concrete new event.",
+  "outlets": 1
  }
 }
