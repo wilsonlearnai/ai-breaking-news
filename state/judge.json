@@ -1,18 +1,4 @@
 {
- "company-controls-crucial-dispute-heading": {
-  "breaking": true,
-  "type": "policy",
-  "audience_fit": 4,
-  "reason": "Proposed US export curbs hit ASML China sales; Dutch PM to raise at G20.",
-  "outlets": 1
- },
- "compute-india-invests-nvidia-rupees": {
-  "breaking": true,
-  "type": "funding",
-  "audience_fit": 3,
-  "reason": "Nvidia invests in L&T's compute unit; new AI infrastructure investment in India.",
-  "outlets": 2
- },
  "chipotle-powered-predicts-restaurants-tool": {
   "breaking": false,
   "type": "launch",
@@ -2097,6 +2083,20 @@
   "type": "policy",
   "audience_fit": 2,
   "reason": "ASIC suspending online services until Jan 4; likely system migration, limited relevance to Malaysia.",
+  "outlets": 3
+ },
+ "control-export-leaves-trump-whether": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Trump noncommittal on signing bipartisan AI chip export control bill targeting China, hours ago.",
+  "outlets": 4
+ },
+ "assistance-driver-fatal-technology-tesla": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 4,
+  "reason": "New lawsuit against Tesla over fatal 2025 crash involving driver-assistance technology.",
   "outlets": 3
  }
 }

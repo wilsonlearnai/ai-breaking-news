@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-23T09:46:09+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51221393436",
+ "generated_myt": "2026-12-23T10:32:34+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51228691755",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-23T09:46:09+08:00",
-   "secs": 25.1,
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-23T10:31:41+08:00",
+   "secs": 33.4,
+   "action": "Picked: Trump leaves open whether he’ll sign AI chip export control bill (4 outlet(s), AI: policy 4/5)",
+   "story_id": "20261223-1031-trump-leaves-open-whether-he-ll-sign-ai"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-23T07:32:25+08:00",
-   "secs": 14.1,
-   "action": "Wrote 1 poster + caption (numbers · Bitcoin 在 Anthropic 发布研究后上涨 8%，是最具体的数字事实。 · 单一事实：Anthropic 发布量子研究后 Bitcoin 涨 8%。)",
-   "story_id": "20261223-0731-bitcoin-surges-after-anthropic-research"
+   "last_myt": "2026-12-23T10:31:58+08:00",
+   "secs": 11.7,
+   "action": "Wrote 1 poster + caption (numbers · Trump 对已获国会一致通过的 AI chip 出口管制法案只回应 \"We'll see\"，这是最独立的一个事实。 · 一张海报只讲 Trump 未承诺签署法案这一件事。)",
+   "story_id": "20261223-1031-trump-leaves-open-whether-he-ll-sign-ai"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-23T07:32:25+08:00",
+   "last_myt": "2026-12-23T10:31:58+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261223-0731-bitcoin-surges-after-anthropic-research"
+   "story_id": "20261223-1031-trump-leaves-open-whether-he-ll-sign-ai"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-23T07:32:53+08:00",
-   "secs": 11.4,
+   "last_myt": "2026-12-23T10:32:31+08:00",
+   "secs": 18.0,
    "action": "Rendered 1 slides",
-   "story_id": "20261223-0731-bitcoin-surges-after-anthropic-research"
+   "story_id": "20261223-1031-trump-leaves-open-whether-he-ll-sign-ai"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-23T07:32:59+08:00",
-   "secs": 5.4,
-   "action": "Looks good (1 small notes)",
-   "story_id": "20261223-0731-bitcoin-surges-after-anthropic-research"
+   "last_myt": "2026-12-23T10:32:34+08:00",
+   "secs": 3.2,
+   "action": "Looks good",
+   "story_id": "20261223-1031-trump-leaves-open-whether-he-ll-sign-ai"
   },
   "publisher": {
    "status": "ok",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T02:06:53+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Sign-in and other online services have now recover' (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261223-0206-major-xbox-outage-resolved-after-gamers"
-  },
-  {
-   "at": "2026-12-23T02:07:03+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 1.1,
-   "story_id": "20261223-0206-major-xbox-outage-resolved-after-gamers"
-  },
-  {
-   "at": "2026-12-23T02:07:09+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261223-0206-major-xbox-outage-resolved-after-gamers"
-  },
-  {
-   "at": "2026-12-23T02:11:41+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Italy's bid for EU-backed AI gigafactory at risk as state-backed firms balk, sources say (2 outlet(s), AI: policy 3/5)",
-   "secs": 32.9,
-   "story_id": "20261223-0211-italy-s-bid-for-eu-backed-ai-gigafactory"
-  },
-  {
-   "at": "2026-12-23T02:12:10+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · One fact: Italy's EU AI gigafactory bid is at risk as state-backed firms balk. · The poster states only that state-backed fi",
-   "secs": 22.6,
-   "story_id": "20261223-0211-italy-s-bid-for-eu-backed-ai-gigafactory"
-  },
   {
    "at": "2026-12-23T02:12:10+08:00",
    "agent": "checker",
@@ -525,6 +485,46 @@
    "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
    "secs": 25.1,
    "story_id": null
+  },
+  {
+   "at": "2026-12-23T10:31:41+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Trump leaves open whether he’ll sign AI chip export control bill (4 outlet(s), AI: policy 4/5)",
+   "secs": 33.4,
+   "story_id": "20261223-1031-trump-leaves-open-whether-he-ll-sign-ai"
+  },
+  {
+   "at": "2026-12-23T10:31:58+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · Trump 对已获国会一致通过的 AI chip 出口管制法案只回应 \"We'll see\"，这是最独立的一个事实。 · 一张海报只讲 Trump 未承诺签署法案这一件事。)",
+   "secs": 11.7,
+   "story_id": "20261223-1031-trump-leaves-open-whether-he-ll-sign-ai"
+  },
+  {
+   "at": "2026-12-23T10:31:58+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261223-1031-trump-leaves-open-whether-he-ll-sign-ai"
+  },
+  {
+   "at": "2026-12-23T10:32:31+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 18.0,
+   "story_id": "20261223-1031-trump-leaves-open-whether-he-ll-sign-ai"
+  },
+  {
+   "at": "2026-12-23T10:32:34+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.2,
+   "story_id": "20261223-1031-trump-leaves-open-whether-he-ll-sign-ai"
   }
  ]
 }

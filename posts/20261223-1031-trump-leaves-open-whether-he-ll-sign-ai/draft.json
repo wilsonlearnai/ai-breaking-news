@@ -1,0 +1,72 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Trump 对已获国会一致通过的 AI chip 出口管制法案只回应 \"We'll see\"，这是最独立的一个事实。",
+ "slide_plan_reason": "一张海报只讲 Trump 未承诺签署法案这一件事。",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Trump 未承诺\n签署 AI chip\n出口管制法案",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Donald_Trump",
+   "source": "CNBC / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Donald Trump Mar-a-Lago",
+   "bg_query": "United States Capitol",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "棕榈滩，12月22日 —— 美国总统 Trump 被问及是否会签署 AI chip 出口管制法案时说「We'll see」，没有承诺签署。",
+  "该法案是跨党派的 Export Controls Modernization Act，旨在收紧向中国出口先进 AI chip 的限制，并增加国会的监督权。",
+  "「We'll see」Trump 在 Mar-a-Lago 外对记者说。",
+  "众议院周一以 331-0 通过法案，参议院周日一致通过。",
+  "此前，该法案通过之际，Nvidia CEO Jensen Huang 和商务部长 Howard Lutnick 已因先进美国 AI chip 流向中国一事，受到数周的跨党派审视。",
+  "来源：CNBC / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#芯片出口"
+ ],
+ "facts": [
+  {
+   "claim": "Trump said 'We'll see' when asked whether he would sign the bill",
+   "verbatim": "\"We'll see,\" Trump told reporters outside his Mar-a-Lago club in Palm Beach, Florida, when asked whether he would sign the bill",
+   "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+  },
+  {
+   "claim": "Trump declined to commit on Tuesday; bill tightens export controls on advanced AI chips",
+   "verbatim": "President Donald Trump on Tuesday declined to commit to signing bipartisan legislation aimed at tightening U.S. export controls on advanced artificial intelligence chips.",
+   "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+  },
+  {
+   "claim": "House 331-0, Senate unanimous",
+   "verbatim": "The House passed the Export Controls Modernization Act 331-0 Monday after the Senate approved it unanimously on Sunday.",
+   "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+  },
+  {
+   "claim": "Bill content: restrict authorization of exports, congressional oversight",
+   "verbatim": "The bill would restrict the Trump administration's ability to authorize exports of advanced AI chips to China",
+   "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+  },
+  {
+   "claim": "Scrutiny of Huang and Lutnick",
+   "verbatim": "The bill's passage follows weeks of bipartisan scrutiny of Nvidia CEO Jensen Huang and Commerce Secretary Howard Lutnick over the diversion of advanced U.S. AI chips to China.",
+   "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "key": "control-export-leaves-trump-whether",
+ "score": 29.1,
+ "outlets": 4,
+ "tech": 5,
+ "my": false,
+ "age_h": 3.9,
+ "headline": "Trump leaves open whether he’ll sign AI chip export control bill",
+ "first_seen": "2026-12-22T22:38:03+00:00",
+ "sources": [
+  {
+   "outlet": "CNBC",
+   "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+   "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+   "date": "2026-12-22T22:38:03+00:00",
+   "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.87
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5",
+   "date": "2026-12-23T00:51:51+00:00",
+   "summary": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.68
+  },
+  {
+   "outlet": "NST",
+   "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORWxCanhPUDJJZFVhaFVMd1NCdVB0UThmbXpPQWgyRHpwNzdlaW05SzU1OUJiazVpd0ZUUDVTV29EcHRYeEVlQjQtUjN3a05ydnljenlXUmp6YTF1TjNfejFselROUWVEblltclUxWkEybnBRcVV0ako3SjdoZjBDWjB1Sy1TaFA3NDVIa0Vlb1htTWRCa2J2dFV4dHpCTFdNUnZvY1BwRm5oYlJlaW1mZHdRVzI1NmNFMUlWR9IBwgFBVV95cUxPSDB6a0VUWWtfMjlVSGNjZkt5R2gybE1VOENpNm9rRDNfZExIVFRyQ0lWWXQ2R2ZPNFlRTlFwVThod2sxVzlxV2Y2bmxlRkh5d1hEUXdSOGNacWpCakoxRl9zUzF0cDVEWGtPazVjSmNjZU1kck5IU0lnZ0prWHdHMERCZGxudUNSd0c2Wmg5bXhjX0ZBZ25UYjJiSkdfbE11ZkxvZklBVWxRZ3NJUGdGVUJTdzRQdksxOHRqVGFveTE3QQ?oc=5",
+   "date": "2026-12-23T01:20:05+00:00",
+   "summary": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill NST Online",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.68
+  },
+  {
+   "outlet": "Straits Times Tech",
+   "title": "Trump leaves veto open for chip export curb bill",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZlRsamFQNm92QUtBY1pPVTlxaF8tWUdNdm9FRjJnZmw5WENYVTgyaklHSWdTV3R6QnJMSjUyaWVOT2c4aGhodzNSNWRQMTZrMjkyWlZLWFJvSW1vNDViTWM1QVhnUnh0eTU1Wk1tT2VtYi1WTUUyUDVuYVZ3YTY2aHZjVEZfMzJTUHdJNmtidDUtZXZpd0lKOC1WTWVXRkREcEtBdHNNZ0tnam00?oc=5",
+   "date": "2026-12-22T22:59:00+00:00",
+   "summary": "Trump leaves veto open for chip export curb bill The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.59
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Trump noncommittal on signing bipartisan AI chip export control bill targeting China, hours ago.",
+  "outlets": 4
+ }
+}
