@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-24T00:56:01+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51387602478",
+ "generated_myt": "2026-12-24T01:56:03+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51400095794",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-24T00:56:01+08:00",
-   "secs": 15.6,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-24T01:56:03+08:00",
+   "secs": 19.8,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T18:12:34+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The picture is an old engraved print of the US Capitol. It includes a page of tiny printed text and t",
-   "secs": 4.9,
-   "story_id": "20261223-1811-trump-reportedly-warns-ai-chip-export-cu"
-  },
   {
    "at": "2026-12-23T18:12:42+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "secs": 15.6,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-24T01:56:03+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "secs": 19.8,
    "story_id": null
   }
  ]
