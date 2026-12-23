@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-24T02:22:24+08:00",
+ "generated_myt": "2026-12-24T02:22:45+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51405274239",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261224-0221-us-senator-warns-meta-google-openai-spac"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-24T00:53:17+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-24T02:22:45+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261224-0050-asml-plans-lobbying-push-against-u-s-ai"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhTQu4IkWPN/",
+   "story_id": "20261224-0221-us-senator-warns-meta-google-openai-spac"
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T18:36:55+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261223-1835-exclusive-china-weighs-broader-rare-eart"
-  },
   {
    "at": "2026-12-23T18:41:30+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Fixed after 1 rewrite",
    "secs": 4.1,
+   "story_id": "20261224-0221-us-senator-warns-meta-google-openai-spac"
+  },
+  {
+   "at": "2026-12-24T02:22:45+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhTQu4IkWPN/",
+   "secs": null,
    "story_id": "20261224-0221-us-senator-warns-meta-google-openai-spac"
   }
  ]
