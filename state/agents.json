@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-24T06:17:19+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51450983119",
+ "generated_myt": "2026-12-24T06:21:06+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51451902662",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-24T06:16:38+08:00",
-   "secs": 29.3,
-   "action": "Picked: U.S., China extend trade truce by six months as Trump weighs AI chip export bill (2 outlet(s), AI: policy 4/5)",
-   "story_id": "20261224-0616-u-s-china-extend-trade-truce-by-six-mont"
+   "last_myt": "2026-12-24T06:21:06+08:00",
+   "secs": 15.2,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T20:47:06+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 2.3,
-   "story_id": "20261223-2046-china-mulls-rare-earth-curbs-over-us-chi"
-  },
   {
    "at": "2026-12-23T20:47:11+08:00",
    "agent": "publisher",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261224-0616-u-s-china-extend-trade-truce-by-six-mont"
+  },
+  {
+   "at": "2026-12-24T06:21:06+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "secs": 15.2,
+   "story_id": null
   }
  ]
 }
