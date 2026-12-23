@@ -1,0 +1,87 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The 331–0 House vote is the one concrete, striking number in the story.",
+ "slide_plan_reason": "One poster states the 331–0 House passage of the chip export curbs.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "众议院331–0\n通过对华\nchip 出口限制",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "House of Representatives chamber Washington",
+   "bg_query": "ASML lithography machine",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿，12月23日 —— 美国众议院以 331–0 通过参议院已批准的法案，收紧对中国的先进 chip 出口管制。",
+  "该法案将收紧对先进 chip 和 chipmaking equipment 的管制。",
+  "据 The Wall Street Journal 报道，Trump 警告，这项法案可能引发「large-scale trade war」。法案由他决定批准或否决。",
+  "据 Reuters 引述两名知情人士，中国正考虑扩大稀土出口限制作为回应。中国商务部发言人说，如果美国坚持单边行动，中国将坚决采取反制措施。",
+  "欧盟委员会表示对新规获通过感到遗憾。白宫和中国外交部未立即回应置评请求。",
+  "来源：CNBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#chip"
+ ],
+ "facts": [
+  {
+   "claim": "House passed 331–0",
+   "verbatim": "The House passed the Senate-approved package 331–0 on Monday.",
+   "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+  },
+  {
+   "claim": "Bill tightens controls on chips and equipment",
+   "verbatim": "It would tighten controls on advanced chips and chipmaking equipment.",
+   "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+  },
+  {
+   "claim": "Trump warned of trade war per WSJ",
+   "verbatim": "Legislation would \"likely cause a large-scale trade war, and worse,\" the president added.",
+   "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+  },
+  {
+   "claim": "Trump can approve or veto",
+   "verbatim": "Trump said the new bill, which he has the power to approve or veto, could hit the U.S. chip sector",
+   "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+  },
+  {
+   "claim": "China weighing rare earth restrictions",
+   "verbatim": "China is weighing broader rare earth export restrictions in response to the U.S. bill, Reuters reported, citing two people familiar with the matter.",
+   "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+  },
+  {
+   "claim": "China Ministry of Commerce countermeasures",
+   "verbatim": "If the US persists in its unilateral actions, China will resolutely take countermeasures,",
+   "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+  },
+  {
+   "claim": "European Commission regrets",
+   "verbatim": "The European Commission on Monday said it \"regrets\" the adoption of the new rules",
+   "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+  },
+  {
+   "claim": "No immediate response",
+   "verbatim": "The White House and China's Foreign Ministry did not immediately respond to a request for comment.",
+   "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+  }
+ ]
+}

@@ -1,11 +1,4 @@
 {
- "estimates-forecasts-oracle-quarter-revenue": {
-  "breaking": true,
-  "type": "market",
-  "audience_fit": 4,
-  "reason": "Oracle guides Q3 revenue above estimates on AI cloud demand; big-tech earnings.",
-  "outlets": 3
- },
  "bandwidth-limited-models-sharpen-windows": {
   "breaking": false,
   "type": "pr",
@@ -2098,5 +2091,12 @@
   "audience_fit": 2,
   "reason": "Podcast year-end recap and 2027 preview; not a new event.",
   "outlets": 2
+ },
+ "cancelled-market-nvidia-orders-secondhand": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 4,
+  "reason": "Cancelled Nvidia orders after US export crackdown cause secondhand GPU glut.",
+  "outlets": 1
  }
 }
