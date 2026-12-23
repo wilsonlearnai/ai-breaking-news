@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-24T04:15+08:00",
+ "generated_myt": "2026-12-24T04:20+08:00",
  "top": [
   {
    "key": "anthropic-cheated-company-evaluator-independent",
@@ -16,13 +16,6 @@
    "outlets": 4
   },
   {
-   "key": "backlash-dutch-glasses-privacy-smart",
-   "headline": "Meta smart glasses could face Dutch ban over privacy backlash",
-   "score": 25,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
    "key": "curbs-downgrade-export-nasdaq-nvidia",
    "headline": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
    "score": 23,
@@ -30,11 +23,18 @@
    "outlets": 3
   },
   {
-   "key": "allies-suppliers-tech-threatens-widen",
+   "key": "allies-pain-suppliers-threatens-widen",
    "headline": "New US chip Bill threatens to widen tech war pain to suppliers, allies",
    "score": 23,
    "bar": 12,
    "outlets": 3
+  },
+  {
+   "key": "glasses-global-growing-privacy-pushback",
+   "headline": "Smart glasses face growing global privacy pushback",
+   "score": 23,
+   "bar": 12,
+   "outlets": 4
   }
  ]
 }

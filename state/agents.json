@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-24T03:36:26+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51420401081",
+ "generated_myt": "2026-12-24T04:21:12+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51429331861",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-24T03:36:26+08:00",
-   "secs": 14.6,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "status": "ok",
+   "last_myt": "2026-12-24T04:21:12+08:00",
+   "secs": 19.2,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T20:41:37+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - banned phrase: 留言",
-   "secs": 0.0,
-   "story_id": "20261223-2040-anthropic-ai-agents-could-lie-cheat-and"
-  },
   {
    "at": "2026-12-23T20:41:48+08:00",
    "agent": "designer",
@@ -524,6 +516,14 @@
    "status": "skipped",
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 14.6,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-24T04:21:12+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "secs": 19.2,
    "story_id": null
   }
  ]
