@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-23T10:06+08:00",
+ "generated_myt": "2026-12-23T10:16+08:00",
  "top": [
   {
    "key": "anthropic-cheated-company-evaluator-independent",
@@ -16,13 +16,6 @@
    "outlets": 6
   },
   {
-   "key": "created-emergencies-jensen-nvidia-succession",
-   "headline": "Jensen Huang Says Nvidia Created Succession Plan for Emergencies",
-   "score": 36,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
    "key": "control-export-leaves-trump-whether",
    "headline": "Trump leaves open whether he’ll sign AI chip export control bill",
    "score": 29,
@@ -35,6 +28,13 @@
    "score": 27,
    "bar": 12,
    "outlets": 3
+  },
+  {
+   "key": "china-chips-domestic-model-moonshot",
+   "headline": "China’s Moonshot AI says new model can run on domestic chips",
+   "score": 27,
+   "bar": 12,
+   "outlets": 5
   }
  ]
 }
