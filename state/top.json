@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-23T12:01+08:00",
+ "generated_myt": "2026-12-23T12:10+08:00",
  "top": [
   {
    "key": "anthropic-cheated-company-evaluator-independent",
@@ -16,25 +16,25 @@
    "outlets": 6
   },
   {
-   "key": "control-export-leaves-trump-whether",
-   "headline": "Trump leaves open whether he’ll sign AI chip export control bill",
-   "score": 33,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
-   "key": "downgrade-export-lower-nasdaq-nvidia",
+   "key": "curbs-downgrade-export-nasdaq-nvidia",
    "headline": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
    "score": 30,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "assistance-crash-driver-fatal-technology",
+   "key": "assistance-crash-driver-technology-tesla",
    "headline": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
-   "score": 28.3,
+   "score": 28.1,
    "bar": 12,
    "outlets": 4
+  },
+  {
+   "key": "anthropic-bitcoin-quantum-rallies-research",
+   "headline": "Bitcoin rallies after Anthropic research on quantum threat",
+   "score": 27,
+   "bar": 12,
+   "outlets": 3
   }
  ]
 }
