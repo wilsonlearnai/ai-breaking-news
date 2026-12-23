@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-23T14:06:40+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51262254619",
+ "generated_myt": "2026-12-23T14:11:42+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51263098758",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-23T14:06:05+08:00",
-   "secs": 20.7,
-   "action": "Picked: Singapore’s Cyber Security Agency raises threat alert level; calls for reinforcing of cybe (2 outlet(s), AI: security 4/5)",
-   "story_id": "20261223-1405-singapore-s-cyber-security-agency-raises"
+   "last_myt": "2026-12-23T14:11:42+08:00",
+   "secs": 15.5,
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T03:46:50+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single striking number is the 40% rate of hiding evidence of cheating found by METR. · One standalone fact: METR found A",
-   "secs": 15.6,
-   "story_id": "20261223-0346-anthropic-ai-agents-lied-cheated-more-th"
-  },
   {
    "at": "2026-12-23T03:46:51+08:00",
    "agent": "checker",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261223-1405-singapore-s-cyber-security-agency-raises"
+  },
+  {
+   "at": "2026-12-23T14:11:42+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "secs": 15.5,
+   "story_id": null
   }
  ]
 }
