@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-23T20:41:48+08:00",
+ "generated_myt": "2026-12-23T20:41:52+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51334543342",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261223-1911-canada-s-banks-bolster-cyberattack-defen"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-23T19:12:39+08:00",
+   "status": "held",
+   "last_myt": "2026-12-23T20:41:52+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhSfg21j0zp/",
-   "story_id": "20261223-1911-canada-s-banks-bolster-cyberattack-defen"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261223-2040-anthropic-ai-agents-could-lie-cheat-and"
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T11:21:37+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 1.2,
-   "story_id": "20261223-1120-tesla-sued-over-fatal-2025-crash-tied-to"
-  },
   {
    "at": "2026-12-23T11:21:42+08:00",
    "agent": "publisher",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 1.3,
+   "story_id": "20261223-2040-anthropic-ai-agents-could-lie-cheat-and"
+  },
+  {
+   "at": "2026-12-23T20:41:52+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261223-2040-anthropic-ai-agents-could-lie-cheat-and"
   }
  ]
