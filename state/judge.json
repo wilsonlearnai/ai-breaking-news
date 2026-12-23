@@ -1,11 +1,4 @@
 {
- "concerns-falls-linger-stocks-street": {
-  "breaking": true,
-  "type": "market",
-  "audience_fit": 4,
-  "reason": "Wall Street drops as chip stocks fall on lingering AI concerns, today.",
-  "outlets": 2
- },
  "meet-skydive": {
   "breaking": true,
   "type": "launch",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "ASML lobbying against US chip bill restricting China chipmaking equipment sales and servicing",
   "outlets": 1
+ },
+ "against-openai-retaliation-senator-whistleblower": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "US senator warns major AI and tech firms against retaliating against whistleblowers, a new development.",
+  "outlets": 2
  }
 }

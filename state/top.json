@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-24T02:01+08:00",
+ "generated_myt": "2026-12-24T02:21+08:00",
  "top": [
   {
    "key": "anthropic-cheated-company-evaluator-independent",
@@ -9,6 +9,13 @@
    "outlets": 5
   },
   {
+   "key": "hugging-incident-inference-mandates-research",
+   "headline": "OpenAI mandates safety cases for inference research after Hugging Face incident",
+   "score": 27,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
    "key": "anthropic-bitcoin-quantum-rallies-research",
    "headline": "Bitcoin rallies after Anthropic research on quantum threat",
    "score": 27,
@@ -16,22 +23,15 @@
    "outlets": 3
   },
   {
-   "key": "bolster-consumers-cyberattack-defenses-government",
-   "headline": "Canada's banks bolster cyberattack defenses as government tells consumers to keep cash on hand",
-   "score": 27,
+   "key": "against-openai-retaliation-senator-whistleblower",
+   "headline": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+   "score": 23.5,
    "bar": 12,
-   "outlets": 4
+   "outlets": 2
   },
   {
    "key": "curbs-downgrade-export-nasdaq-nvidia",
    "headline": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
-   "score": 23,
-   "bar": 12,
-   "outlets": 3
-  },
-  {
-   "key": "allies-bill-suppliers-threatens-widen",
-   "headline": "New US chip Bill threatens to widen tech war pain to suppliers, allies",
    "score": 23,
    "bar": 12,
    "outlets": 3

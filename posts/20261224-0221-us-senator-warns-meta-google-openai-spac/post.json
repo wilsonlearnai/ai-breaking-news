@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "24 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "美国参议员警告\nMeta、Google\n勿报复吹哨人",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "person",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261224-0221-us-senator-warns-meta-google-openai-spac/face_RichardBlumenthal.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/3/35/Richard_Blumenthal_Official_Portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "crop": [
+    100,
+    50,
+    15
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261224-0221-us-senator-warns-meta-google-openai-spac/web_8dba99f9.jpg",
+   "bg_credit": "背景：Wikimedia Commons",
+   "_bg_src": "https://upload.wikimedia.org/wikipedia/commons/2/27/Capitol_Building_Full_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261224-0221-us-senator-warns-meta-google-openai-spac/cut_main.png"
+  }
+ ]
+}

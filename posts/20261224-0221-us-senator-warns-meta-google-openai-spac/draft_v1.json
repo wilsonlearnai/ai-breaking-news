@@ -1,0 +1,70 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single fact is a senator's letters to four named tech CEOs warning against whistleblower retaliation.",
+ "slide_plan_reason": "One named actor and one concrete action make a standalone poster.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "美国参议员警告\nMeta、Google\n勿报复吹哨人",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Richard_Blumenthal",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Richard Blumenthal senator",
+   "bg_query": "United States Capitol",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿,12月23日 —— 美国参议员 Richard Blumenthal 表示,他已致函 Meta、Google、OpenAI 和 SpaceX 的 CEO,警告公司不得报复吹哨人。",
+  "Blumenthal 是来自康涅狄格州的民主党参议员。他说,信函也警告公司不得阻止吹哨人配合国会调查。",
+  "「The Subcommittee expects you to fully comply with state and federal whistleblower laws.」Blumenthal 在致高管的信中写道。",
+  "此前,报道指 Blumenthal 明年将出任一个参议院小组委员会的主席,该小组委员会负责调查政府各部门的不当行为。",
+  "来源:CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯"
+ ],
+ "facts": [
+  {
+   "claim": "Blumenthal sent letters to Meta, Google, OpenAI and SpaceX CEOs warning against retaliating against whistleblowers",
+   "verbatim": "said on Wednesday he sent letters to the chief executives of Meta, Alphabet's Google, OpenAI and SpaceXSI warning the companies against retaliating against whistleblowers",
+   "url": "https://www.channelnewsasia.com/business/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-6734716"
+  },
+  {
+   "claim": "Blumenthal is a Democrat from Connecticut",
+   "verbatim": "US Senator Richard Blumenthal, a Democrat from Connecticut",
+   "url": "https://www.channelnewsasia.com/business/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-6734716"
+  },
+  {
+   "claim": "Letters warn against deterring cooperation with investigations",
+   "verbatim": "or deterring them from cooperating with congressional investigations",
+   "url": "https://www.channelnewsasia.com/business/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-6734716"
+  },
+  {
+   "claim": "Quote from letter",
+   "verbatim": "The Subcommittee expects you to fully comply with state and federal whistleblower laws",
+   "url": "https://www.channelnewsasia.com/business/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-6734716"
+  },
+  {
+   "claim": "Subcommittee chair next year",
+   "verbatim": "Blumenthal is slated to chair a Senate subcommittee next year that is responsible for investigating misconduct across all branches of government.",
+   "url": "https://www.channelnewsasia.com/business/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-6734716"
+  }
+ ]
+}

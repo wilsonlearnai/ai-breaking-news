@@ -1,0 +1,43 @@
+{
+ "key": "against-openai-retaliation-senator-whistleblower",
+ "score": 23.5,
+ "outlets": 2,
+ "tech": 5,
+ "my": false,
+ "age_h": 0.5,
+ "headline": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+ "first_seen": "2026-12-23T17:53:57+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+   "url": "https://www.channelnewsasia.com/business/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-6734716",
+   "date": "2026-12-23T17:53:57+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--HENV-bTG--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-23T180202Z_2_LYNXMPEMBM1EF_RTROPTP_3_UKRAINE-CRISIS-USA.JPG?itok=hAfIS_Cb",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNVJaWkQ4Njh4ZUpDMWc2dk02XzJpbjRqVFhPQkpIeGJXc0JCcldfWm5XRzQ5WXpiaGIxUTJfNklZMHhaakFkYXJsQW9nZ1IwemktTG9xWFhxS2E2eW5OUzRKNmtZZHpPUU9NNW5GYzVmbEt5R3owUkdmZTgweGxZOS1mQmc0ekYxVzl3MngzcGhYRExjQ3pwa21FaUVCS1hwQ1JSZTVPTHpIWldfVFhXM3ZUS1ZnM2ZiWUVlUDRyb2lFT01UYWRoSA?oc=5",
+   "date": "2026-12-23T17:58:37+00:00",
+   "summary": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "US senator warns major AI and tech firms against retaliating against whistleblowers, a new development.",
+  "outlets": 2
+ }
+}

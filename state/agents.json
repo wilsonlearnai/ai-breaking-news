@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-24T02:01:17+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51401165344",
+ "generated_myt": "2026-12-24T02:22:24+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51405274239",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-24T02:01:17+08:00",
-   "secs": 15.0,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-24T02:21:23+08:00",
+   "secs": 21.1,
+   "action": "Picked: US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation (2 outlet(s), AI: policy 3/5)",
+   "story_id": "20261224-0221-us-senator-warns-meta-google-openai-spac"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-24T00:53:12+08:00",
+   "last_myt": "2026-12-24T02:22:15+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261224-0050-asml-plans-lobbying-push-against-u-s-ai"
+   "story_id": "20261224-0221-us-senator-warns-meta-google-openai-spac"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-24T00:53:12+08:00",
+   "last_myt": "2026-12-24T02:22:15+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261224-0050-asml-plans-lobbying-push-against-u-s-ai"
+   "story_id": "20261224-0221-us-senator-warns-meta-google-openai-spac"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-24T00:53:13+08:00",
-   "secs": 0.8,
-   "action": "no real photo found for the poster",
-   "story_id": "20261224-0050-asml-plans-lobbying-push-against-u-s-ai"
+   "status": "ok",
+   "last_myt": "2026-12-24T02:22:04+08:00",
+   "secs": 15.7,
+   "action": "Rendered 1 slides",
+   "story_id": "20261224-0221-us-senator-warns-meta-google-openai-spac"
   },
   "reviewer": {
-   "status": "error",
-   "last_myt": "2026-12-24T00:53:13+08:00",
-   "secs": 0.0,
-   "action": "Review failed: no slides to review",
-   "story_id": "20261224-0050-asml-plans-lobbying-push-against-u-s-ai"
+   "status": "ok",
+   "last_myt": "2026-12-24T02:22:24+08:00",
+   "secs": 4.1,
+   "action": "Fixed after 1 rewrite",
+   "story_id": "20261224-0221-us-senator-warns-meta-google-openai-spac"
   },
   "publisher": {
    "status": "held",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T18:12:47+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 5.0,
-   "story_id": "20261223-1811-trump-reportedly-warns-ai-chip-export-cu"
-  },
-  {
-   "at": "2026-12-23T18:12:47+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.0,
-   "story_id": "20261223-1811-trump-reportedly-warns-ai-chip-export-cu"
-  },
-  {
-   "at": "2026-12-23T18:12:53+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261223-1811-trump-reportedly-warns-ai-chip-export-cu"
-  },
-  {
-   "at": "2026-12-23T18:16:15+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 24.7,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-23T18:36:17+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sou (5 outlet(s), AI: policy 5/5)",
-   "secs": 22.1,
-   "story_id": "20261223-1835-exclusive-china-weighs-broader-rare-eart"
-  },
-  {
-   "at": "2026-12-23T18:36:36+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · One sourced fact: China is weighing broader rare earth export curbs in response to the US chip Bill. · The single standalone",
-   "secs": 13.7,
-   "story_id": "20261223-1835-exclusive-china-weighs-broader-rare-eart"
-  },
-  {
-   "at": "2026-12-23T18:36:36+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261223-1835-exclusive-china-weighs-broader-rare-eart"
-  },
-  {
-   "at": "2026-12-23T18:36:51+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 1.9,
-   "story_id": "20261223-1835-exclusive-china-weighs-broader-rare-eart"
-  },
   {
    "at": "2026-12-23T18:36:55+08:00",
    "agent": "publisher",
@@ -525,6 +461,70 @@
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "secs": 15.0,
    "story_id": null
+  },
+  {
+   "at": "2026-12-24T02:21:23+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation (2 outlet(s), AI: policy 3/5)",
+   "secs": 21.1,
+   "story_id": "20261224-0221-us-senator-warns-meta-google-openai-spac"
+  },
+  {
+   "at": "2026-12-24T02:21:38+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single fact is a senator's letters to four named tech CEOs warning against whistleblower retalia · One named actor and o",
+   "secs": 10.6,
+   "story_id": "20261224-0221-us-senator-warns-meta-google-openai-spac"
+  },
+  {
+   "at": "2026-12-24T02:21:38+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'The Subcommittee expects you to fully comply with ' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261224-0221-us-senator-warns-meta-google-openai-spac"
+  },
+  {
+   "at": "2026-12-24T02:22:04+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 15.7,
+   "story_id": "20261224-0221-us-senator-warns-meta-google-openai-spac"
+  },
+  {
+   "at": "2026-12-24T02:22:08+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'The Subcommittee expects you to fully comply w",
+   "secs": 3.4,
+   "story_id": "20261224-0221-us-senator-warns-meta-google-openai-spac"
+  },
+  {
+   "at": "2026-12-24T02:22:15+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261224-0221-us-senator-warns-meta-google-openai-spac"
+  },
+  {
+   "at": "2026-12-24T02:22:15+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261224-0221-us-senator-warns-meta-google-openai-spac"
+  },
+  {
+   "at": "2026-12-24T02:22:24+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Fixed after 1 rewrite",
+   "secs": 4.1,
+   "story_id": "20261224-0221-us-senator-warns-meta-google-openai-spac"
   }
  ]
 }
