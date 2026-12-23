@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-23T13:40+08:00",
+ "generated_myt": "2026-12-23T13:46+08:00",
  "top": [
   {
    "key": "anthropic-cheated-company-evaluator-independent",
@@ -30,11 +30,11 @@
    "outlets": 4
   },
   {
-   "key": "anthropic-bitcoin-quantum-rallies-research",
-   "headline": "Bitcoin rallies after Anthropic research on quantum threat",
+   "key": "hugging-incident-inference-mandates-research",
+   "headline": "OpenAI mandates safety cases for inference research after Hugging Face incident",
    "score": 27,
    "bar": 12,
-   "outlets": 3
+   "outlets": 4
   }
  ]
 }
