@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-24T02:22:45+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51405274239",
+ "generated_myt": "2026-12-24T02:25:58+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51406276553",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-24T02:21:23+08:00",
-   "secs": 21.1,
-   "action": "Picked: US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation (2 outlet(s), AI: policy 3/5)",
-   "story_id": "20261224-0221-us-senator-warns-meta-google-openai-spac"
+   "status": "skipped",
+   "last_myt": "2026-12-24T02:25:58+08:00",
+   "secs": 14.8,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T18:41:30+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 19.9,
-   "story_id": null
-  },
   {
    "at": "2026-12-23T19:11:27+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhTQu4IkWPN/",
    "secs": null,
    "story_id": "20261224-0221-us-senator-warns-meta-google-openai-spac"
+  },
+  {
+   "at": "2026-12-24T02:25:58+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 14.8,
+   "story_id": null
   }
  ]
 }
