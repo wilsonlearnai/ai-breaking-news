@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-23T10:32:57+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51228691755",
+ "generated_myt": "2026-12-23T10:36:12+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51229479890",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-23T10:31:41+08:00",
-   "secs": 33.4,
-   "action": "Picked: Trump leaves open whether he’ll sign AI chip export control bill (4 outlet(s), AI: policy 4/5)",
-   "story_id": "20261223-1031-trump-leaves-open-whether-he-ll-sign-ai"
+   "status": "skipped",
+   "last_myt": "2026-12-23T10:36:12+08:00",
+   "secs": 20.9,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T02:12:35+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 14.2,
-   "story_id": "20261223-0211-italy-s-bid-for-eu-backed-ai-gigafactory"
-  },
   {
    "at": "2026-12-23T02:12:38+08:00",
    "agent": "reviewer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhRkCF1Ce-Q/",
    "secs": null,
    "story_id": "20261223-1031-trump-leaves-open-whether-he-ll-sign-ai"
+  },
+  {
+   "at": "2026-12-23T10:36:12+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 20.9,
+   "story_id": null
   }
  ]
 }
