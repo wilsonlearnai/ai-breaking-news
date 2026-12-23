@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-23T18:36:55+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51310881098",
+ "generated_myt": "2026-12-23T18:41:30+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51311836594",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-23T18:36:17+08:00",
-   "secs": 22.1,
-   "action": "Picked: EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sou (5 outlet(s), AI: policy 5/5)",
-   "story_id": "20261223-1835-exclusive-china-weighs-broader-rare-eart"
+   "last_myt": "2026-12-23T18:41:30+08:00",
+   "secs": 19.9,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T07:33:18+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhRPeuFmpYo/",
-   "secs": null,
-   "story_id": "20261223-0731-bitcoin-surges-after-anthropic-research"
-  },
   {
    "at": "2026-12-23T07:36:12+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261223-1835-exclusive-china-weighs-broader-rare-eart"
+  },
+  {
+   "at": "2026-12-23T18:41:30+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "secs": 19.9,
+   "story_id": null
   }
  ]
 }
