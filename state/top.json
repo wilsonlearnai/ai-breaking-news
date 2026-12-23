@@ -1,40 +1,40 @@
 {
- "generated_myt": "2026-12-23T16:25+08:00",
+ "generated_myt": "2026-12-23T16:35+08:00",
  "top": [
   {
-   "key": "anthropic-cheated-company-evaluator-independent",
-   "headline": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
-   "score": 42,
+   "key": "control-emphatic-export-passes-unanimously",
+   "headline": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+   "score": 22,
    "bar": 12,
-   "outlets": 6
+   "outlets": 2
   },
   {
-   "key": "agents-antitrust-blocking-scrutiny-whatsapp",
-   "headline": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
-   "score": 39,
+   "key": "anthropic-bitcoin-quantum-research-surges",
+   "headline": "Bitcoin Surges After Anthropic Research on Quantum Threat",
+   "score": 20,
    "bar": 12,
-   "outlets": 6
+   "outlets": 2
   },
   {
-   "key": "curbs-downgrade-export-nasdaq-nvidia",
-   "headline": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
-   "score": 30,
+   "key": "bill-curbing-exports-looking-trump",
+   "headline": "Trump Says He’s ‘Looking At’ Bill Curbing Chip Exports",
+   "score": 17,
    "bar": 12,
-   "outlets": 4
+   "outlets": 2
   },
   {
-   "key": "hugging-incident-inference-mandates-research",
-   "headline": "OpenAI mandates safety cases for inference research after Hugging Face incident",
-   "score": 27,
+   "key": "anthropic-chaotic-dizzying-rollouts-setting",
+   "headline": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+   "score": 15,
    "bar": 12,
-   "outlets": 4
+   "outlets": 1
   },
   {
-   "key": "anthropic-bitcoin-quantum-rallies-research",
-   "headline": "Bitcoin rallies after Anthropic research on quantum threat",
-   "score": 27,
+   "key": "christmas-cramer-gifts-great-stocks",
+   "headline": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+   "score": 15,
    "bar": 12,
-   "outlets": 3
+   "outlets": 1
   }
  ]
 }

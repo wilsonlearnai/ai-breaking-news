@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-23T16:01:29+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51281694726",
+ "generated_myt": "2026-12-23T16:45:46+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51288033385",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-23T16:01:29+08:00",
-   "secs": 29.1,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-23T16:45:46+08:00",
+   "secs": 590.1,
+   "action": "24/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T04:46:10+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 7 candidate(s), AI judge: none breaking",
-   "secs": 20.4,
-   "story_id": null
-  },
   {
    "at": "2026-12-23T05:01:29+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "secs": 29.1,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-23T16:45:46+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "24/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "secs": 590.1,
    "story_id": null
   }
  ]
