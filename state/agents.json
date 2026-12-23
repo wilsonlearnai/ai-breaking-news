@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-23T22:16:18+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51353436200",
+ "generated_myt": "2026-12-23T22:26:01+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51355510048",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-23T22:16:18+08:00",
-   "secs": 27.4,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-23T22:26:01+08:00",
+   "secs": 21.1,
+   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T14:31:51+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single concrete fact is CapitaStar's confirmed breach with unauthorised eCapitaVoucher redemptio · One poster states the",
-   "secs": 9.8,
-   "story_id": "20261223-1431-capitastar-rewards-app-back-up-after-dat"
-  },
   {
    "at": "2026-12-23T14:31:51+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "secs": 27.4,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-23T22:26:01+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
+   "secs": 21.1,
    "story_id": null
   }
  ]

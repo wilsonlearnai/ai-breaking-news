@@ -1,11 +1,4 @@
 {
- "bloomberg-features-indefinitely-powered-smartwatch": {
-  "breaking": true,
-  "type": "launch",
-  "audience_fit": 4,
-  "reason": "Apple indefinitely delays some AI smartwatch features, per Bloomberg; affects many Apple Watch users.",
-  "outlets": 4
- },
  "estimates-forecasts-oracle-quarter-revenue": {
   "breaking": true,
   "type": "market",
@@ -2097,6 +2090,13 @@
   "type": "research",
   "audience_fit": 3,
   "reason": "Official internet user statistics report; data is September-based, a routine stats release, not major event.",
+  "outlets": 2
+ },
+ "ahead-look-podcast-power-recap": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Podcast year-end recap and 2027 preview; not a new event.",
   "outlets": 2
  }
 }
