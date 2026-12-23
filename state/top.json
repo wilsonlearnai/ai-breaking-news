@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-24T07:46+08:00",
+ "generated_myt": "2026-12-24T07:50+08:00",
  "top": [
   {
-   "key": "against-google-retaliation-senator-whistleblower",
+   "key": "against-openai-retaliation-senator-whistleblower",
    "headline": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
    "score": 28,
    "bar": 12,
@@ -14,6 +14,13 @@
    "score": 26,
    "bar": 12,
    "outlets": 5
+  },
+  {
+   "key": "backlash-dutch-glasses-privacy-smart",
+   "headline": "Meta smart glasses could face Dutch ban over privacy backlash",
+   "score": 25,
+   "bar": 12,
+   "outlets": 4
   },
   {
    "key": "billion-commit-fund-hynix-semiconductor",
@@ -28,13 +35,6 @@
    "score": 23,
    "bar": 12,
    "outlets": 4
-  },
-  {
-   "key": "anthropic-cheated-company-evaluator-independent",
-   "headline": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
-   "score": 23,
-   "bar": 12,
-   "outlets": 3
   }
  ]
 }
