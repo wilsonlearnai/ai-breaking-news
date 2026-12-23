@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-23T08:36+08:00",
+ "generated_myt": "2026-12-23T09:15+08:00",
  "top": [
   {
    "key": "agents-antitrust-blocking-scrutiny-whatsapp",
@@ -23,18 +23,18 @@
    "outlets": 5
   },
   {
-   "key": "hugging-incident-inference-mandates-research",
-   "headline": "OpenAI mandates safety cases for inference research after Hugging Face incident",
-   "score": 31,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
    "key": "agents-experiment-openai-virtual-wedding",
    "headline": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
    "score": 27,
    "bar": 12,
    "outlets": 3
+  },
+  {
+   "key": "china-chips-domestic-model-moonshot",
+   "headline": "China’s Moonshot AI says new model can run on domestic chips",
+   "score": 27,
+   "bar": 12,
+   "outlets": 5
   }
  ]
 }
