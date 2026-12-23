@@ -1,14 +1,14 @@
 {
- "generated_myt": "2026-12-23T23:56+08:00",
+ "generated_myt": "2026-12-24T00:53+08:00",
  "workflow_state": "active",
- "runs_1h": 12,
- "last_run_myt": "2026-12-23T23:55+08:00",
- "runs_24h": 292,
+ "runs_1h": 13,
+ "last_run_myt": "2026-12-24T00:50+08:00",
+ "runs_24h": 293,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 13,
+  "held": 14,
   "ready": 8
  },
  "stories": [
@@ -137,6 +137,12 @@
    "status": "held",
    "headline": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
    "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-24T00:50+08:00",
+   "status": "held",
+   "headline": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+   "why": "no real photo found for the poster"
   }
  ],
  "failing_feeds": {},
