@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-24T02:40+08:00",
+ "generated_myt": "2026-12-24T02:45+08:00",
  "top": [
   {
    "key": "anthropic-cheated-company-evaluator-independent",
@@ -16,22 +16,22 @@
    "outlets": 3
   },
   {
-   "key": "bolster-consumers-cyberattack-defenses-government",
-   "headline": "Canada's banks bolster cyberattack defenses as government tells consumers to keep cash on hand",
-   "score": 27,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "against-google-retaliation-senator-whistleblower",
+   "key": "against-retaliation-senator-spacex-whistleblower",
    "headline": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
-   "score": 23.2,
+   "score": 23.1,
    "bar": 12,
    "outlets": 2
   },
   {
    "key": "curbs-downgrade-export-nasdaq-nvidia",
    "headline": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+   "score": 23,
+   "bar": 12,
+   "outlets": 3
+  },
+  {
+   "key": "allies-bill-suppliers-threatens-widen",
+   "headline": "New US chip Bill threatens to widen tech war pain to suppliers, allies",
    "score": 23,
    "bar": 12,
    "outlets": 3
