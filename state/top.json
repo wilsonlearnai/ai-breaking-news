@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-23T08:05+08:00",
+ "generated_myt": "2026-12-23T08:11+08:00",
  "top": [
   {
-   "key": "agents-daughter-experimental-organize-wedding",
+   "key": "daughter-experimental-openai-organize-wedding",
    "headline": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
    "score": 43,
    "bar": 12,
@@ -11,13 +11,6 @@
   {
    "key": "agents-antitrust-blocking-scrutiny-whatsapp",
    "headline": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
-   "score": 39,
-   "bar": 12,
-   "outlets": 6
-  },
-  {
-   "key": "anthropic-cheated-company-evaluator-independent",
-   "headline": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
    "score": 39,
    "bar": 12,
    "outlets": 6
@@ -32,6 +25,13 @@
   {
    "key": "hugging-incident-inference-mandates-research",
    "headline": "OpenAI mandates safety cases for inference research after Hugging Face incident",
+   "score": 31,
+   "bar": 12,
+   "outlets": 5
+  },
+  {
+   "key": "anthropic-cheated-company-evaluator-independent",
+   "headline": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
    "score": 31,
    "bar": 12,
    "outlets": 5
