@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-24T01:55+08:00",
+ "generated_myt": "2026-12-24T02:01+08:00",
  "top": [
   {
    "key": "anthropic-cheated-company-evaluator-independent",
@@ -7,13 +7,6 @@
    "score": 35,
    "bar": 12,
    "outlets": 5
-  },
-  {
-   "key": "hugging-incident-inference-mandates-research",
-   "headline": "OpenAI mandates safety cases for inference research after Hugging Face incident",
-   "score": 27,
-   "bar": 12,
-   "outlets": 4
   },
   {
    "key": "anthropic-bitcoin-quantum-rallies-research",
@@ -32,6 +25,13 @@
   {
    "key": "curbs-downgrade-export-nasdaq-nvidia",
    "headline": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+   "score": 23,
+   "bar": 12,
+   "outlets": 3
+  },
+  {
+   "key": "allies-bill-suppliers-threatens-widen",
+   "headline": "New US chip Bill threatens to widen tech war pain to suppliers, allies",
    "score": 23,
    "bar": 12,
    "outlets": 3
