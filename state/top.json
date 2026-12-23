@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-23T08:31+08:00",
+ "generated_myt": "2026-12-23T08:36+08:00",
  "top": [
   {
    "key": "agents-antitrust-blocking-scrutiny-whatsapp",
@@ -16,13 +16,6 @@
    "outlets": 4
   },
   {
-   "key": "created-daughter-staged-virtual-wedding",
-   "headline": "OpenAI agents staged a virtual wedding and created a 'daughter' model",
-   "score": 35,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
    "key": "anthropic-cheated-company-evaluator-independent",
    "headline": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
    "score": 35,
@@ -30,8 +23,15 @@
    "outlets": 5
   },
   {
-   "key": "anthropic-autonomy-improvement-safeguards-unveils",
-   "headline": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
+   "key": "hugging-incident-inference-mandates-research",
+   "headline": "OpenAI mandates safety cases for inference research after Hugging Face incident",
+   "score": 31,
+   "bar": 12,
+   "outlets": 5
+  },
+  {
+   "key": "agents-experiment-openai-virtual-wedding",
+   "headline": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
    "score": 27,
    "bar": 12,
    "outlets": 3
