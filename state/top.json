@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-24T07:01+08:00",
+ "generated_myt": "2026-12-24T07:05+08:00",
  "top": [
   {
    "key": "anthropic-cheated-company-evaluator-independent",
@@ -9,7 +9,21 @@
    "outlets": 4
   },
   {
-   "key": "allies-pain-suppliers-threatens-widen",
+   "key": "backlash-dutch-glasses-privacy-smart",
+   "headline": "Meta smart glasses could face Dutch ban over privacy backlash",
+   "score": 25,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "$10-billion-hynix-invest-semiconductors",
+   "headline": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+   "score": 24.7,
+   "bar": 12,
+   "outlets": 3
+  },
+  {
+   "key": "allies-bill-suppliers-threatens-widen",
    "headline": "New US chip Bill threatens to widen tech war pain to suppliers, allies",
    "score": 23,
    "bar": 12,
@@ -21,20 +35,6 @@
    "score": 23,
    "bar": 12,
    "outlets": 4
-  },
-  {
-   "key": "control-emphatic-export-passes-unanimously",
-   "headline": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
-   "score": 22,
-   "bar": 12,
-   "outlets": 2
-  },
-  {
-   "key": "assistance-crash-driver-fatal-technology",
-   "headline": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
-   "score": 22,
-   "bar": 12,
-   "outlets": 3
   }
  ]
 }
