@@ -1,12 +1,19 @@
 {
- "generated_myt": "2026-12-23T07:55+08:00",
+ "generated_myt": "2026-12-23T08:01+08:00",
  "top": [
   {
-   "key": "agents-daughter-experimental-organize-wedding",
+   "key": "create-daughter-experimental-organize-wedding",
    "headline": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
    "score": 43,
    "bar": 12,
    "outlets": 5
+  },
+  {
+   "key": "agents-antitrust-blocking-scrutiny-whatsapp",
+   "headline": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
+   "score": 39,
+   "bar": 12,
+   "outlets": 6
   },
   {
    "key": "anthropic-cheated-company-evaluator-independent",
@@ -21,13 +28,6 @@
    "score": 36,
    "bar": 12,
    "outlets": 4
-  },
-  {
-   "key": "agents-antitrust-blocking-scrutiny-whatsapp",
-   "headline": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
-   "score": 31,
-   "bar": 12,
-   "outlets": 5
   },
   {
    "key": "hugging-incident-inference-mandates-research",
