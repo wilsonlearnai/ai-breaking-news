@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-23T17:21:00+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51296483863",
+ "generated_myt": "2026-12-23T18:12:47+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51306046511",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-23T17:21:00+08:00",
-   "secs": 15.1,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-23T18:11:31+08:00",
+   "secs": 23.5,
+   "action": "Picked: Trump reportedly warns AI chip export curbs risk ‘large scale trade war’ (1 outlet(s), AI: policy 4/5)",
+   "story_id": "20261223-1811-trump-reportedly-warns-ai-chip-export-cu"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-23T17:16:59+08:00",
-   "secs": 7.5,
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Portugal putting its Cyber Crisis Office on alert over AI-driven attac · One government action",
-   "story_id": "20261223-1716-portugal-puts-cyber-crisis-office-on-ale"
+   "last_myt": "2026-12-23T18:12:42+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261223-1811-trump-reportedly-warns-ai-chip-export-cu"
   },
   "checker": {
-   "status": "held",
-   "last_myt": "2026-12-23T17:16:59+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-23T18:11:50+08:00",
    "secs": 0.0,
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'a very sharp increase in the number of incidents a' (translate it into Chinese)",
-   "story_id": "20261223-1716-portugal-puts-cyber-crisis-office-on-ale"
+   "action": "All facts found in sources",
+   "story_id": "20261223-1811-trump-reportedly-warns-ai-chip-export-cu"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-23T17:17:27+08:00",
-   "secs": 1.6,
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261223-1716-portugal-puts-cyber-crisis-office-on-ale"
+   "last_myt": "2026-12-23T18:12:47+08:00",
+   "secs": 5.0,
+   "action": "no real photo found for the poster",
+   "story_id": "20261223-1811-trump-reportedly-warns-ai-chip-export-cu"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-23T10:32:34+08:00",
-   "secs": 3.2,
-   "action": "Looks good",
-   "story_id": "20261223-1031-trump-leaves-open-whether-he-ll-sign-ai"
+   "status": "error",
+   "last_myt": "2026-12-23T18:12:47+08:00",
+   "secs": 0.0,
+   "action": "Review failed: no slides to review",
+   "story_id": "20261223-1811-trump-reportedly-warns-ai-chip-export-cu"
   },
   "publisher": {
    "status": "held",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T06:46:39+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Nvidia forms interim team to keep firm running in a crisis, CEO Huang says (3 outlet(s), AI: policy 4/5)",
-   "secs": 40.2,
-   "story_id": "20261223-0645-nvidia-forms-interim-team-to-keep-firm-r"
-  },
-  {
-   "at": "2026-12-23T06:46:57+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Nvidia forming an interim chief operating team, per CEO Huang. · One poster states that Huang ",
-   "secs": 13.5,
-   "story_id": "20261223-0645-nvidia-forms-interim-team-to-keep-firm-r"
-  },
-  {
-   "at": "2026-12-23T06:46:58+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: \"in the event I'm hit by a bus, and recently it fel\" (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261223-0645-nvidia-forms-interim-team-to-keep-firm-r"
-  },
-  {
-   "at": "2026-12-23T06:47:18+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 5.9,
-   "story_id": "20261223-0645-nvidia-forms-interim-team-to-keep-firm-r"
-  },
-  {
-   "at": "2026-12-23T06:47:24+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: \"in the event I'm hit by a bus, and recently it",
-   "secs": 5.4,
-   "story_id": "20261223-0645-nvidia-forms-interim-team-to-keep-firm-r"
-  },
-  {
-   "at": "2026-12-23T06:47:32+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261223-0645-nvidia-forms-interim-team-to-keep-firm-r"
-  },
-  {
-   "at": "2026-12-23T06:47:32+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261223-0645-nvidia-forms-interim-team-to-keep-firm-r"
-  },
-  {
-   "at": "2026-12-23T06:47:40+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Fixed after 1 rewrite",
-   "secs": 3.4,
-   "story_id": "20261223-0645-nvidia-forms-interim-team-to-keep-firm-r"
-  },
   {
    "at": "2026-12-23T06:48:01+08:00",
    "agent": "publisher",
@@ -525,6 +461,70 @@
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "secs": 15.1,
    "story_id": null
+  },
+  {
+   "at": "2026-12-23T18:11:31+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Trump reportedly warns AI chip export curbs risk ‘large scale trade war’ (1 outlet(s), AI: policy 4/5)",
+   "secs": 23.5,
+   "story_id": "20261223-1811-trump-reportedly-warns-ai-chip-export-cu"
+  },
+  {
+   "at": "2026-12-23T18:11:50+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The 331–0 House vote is the single hardest, standalone fact in the story. · One poster states the 331–0 House vote on tighte",
+   "secs": 14.1,
+   "story_id": "20261223-1811-trump-reportedly-warns-ai-chip-export-cu"
+  },
+  {
+   "at": "2026-12-23T18:11:50+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261223-1811-trump-reportedly-warns-ai-chip-export-cu"
+  },
+  {
+   "at": "2026-12-23T18:12:29+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 29.5,
+   "story_id": "20261223-1811-trump-reportedly-warns-ai-chip-export-cu"
+  },
+  {
+   "at": "2026-12-23T18:12:34+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The picture is an old engraved print of the US Capitol. It includes a page of tiny printed text and t",
+   "secs": 4.9,
+   "story_id": "20261223-1811-trump-reportedly-warns-ai-chip-export-cu"
+  },
+  {
+   "at": "2026-12-23T18:12:42+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261223-1811-trump-reportedly-warns-ai-chip-export-cu"
+  },
+  {
+   "at": "2026-12-23T18:12:47+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 5.0,
+   "story_id": "20261223-1811-trump-reportedly-warns-ai-chip-export-cu"
+  },
+  {
+   "at": "2026-12-23T18:12:47+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.0,
+   "story_id": "20261223-1811-trump-reportedly-warns-ai-chip-export-cu"
   }
  ]
 }

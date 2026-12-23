@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and has a clear hook. The one problem is the picture: it's an old scanned engraving with printed text and a caption, so it needs replacing with a clean modern photo.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is an old engraved print of the US Capitol. It includes a page of tiny printed text and the caption 'UNITED STATES CAPITOL', so it looks like a scanned book page or screenshot of text. It also has a visible border and paper edges, and it feels dated for breaking news.",
+   "fix": "Replace it with a clean modern photo of the Capitol or the House chamber. It should have no printed captions, borders or scanned-page text."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

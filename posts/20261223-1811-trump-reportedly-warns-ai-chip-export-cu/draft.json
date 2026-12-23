@@ -1,0 +1,87 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The 331–0 House vote is the single hardest, standalone fact in the story.",
+ "slide_plan_reason": "One poster states the 331–0 House vote on tighter chip export controls to China.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "众议院331–0\n通过对华芯片\n出口管制法案",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC / WSJ / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "US Capitol building dome exterior",
+   "bg_query": "Nvidia H200 chip",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿，12月23日 —— 美国众议院周一以 331–0 通过参议院已批准的法案，收紧对先进芯片和芯片制造设备的出口管制。",
+  "该法案旨在减缓中国开发 AI chip 的速度。总统 Donald Trump 有权批准或否决该法案。",
+  "据 The Wall Street Journal 报道，Trump 警告该法案可能引发「large-scale trade war」。",
+  "据 Reuters 引述两名知情人士报道，中国正考虑新的稀土出口限制，包括全面禁令，作为回应。",
+  "White House 和中国外交部暂未回应置评请求。",
+  "来源：CNBC / The Wall Street Journal / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#芯片"
+ ],
+ "facts": [
+  {
+   "claim": "House passed Senate-approved package 331–0 on Monday",
+   "verbatim": "The House passed the Senate-approved package 331–0 on Monday.",
+   "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+  },
+  {
+   "claim": "It would tighten controls on advanced chips and chipmaking equipment",
+   "verbatim": "It would tighten controls on advanced chips and chipmaking equipment.",
+   "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+  },
+  {
+   "claim": "Intention of slowing China's development of AI chips",
+   "verbatim": "with the intention of slowing China's development of AI chips",
+   "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+  },
+  {
+   "claim": "Trump has power to approve or veto",
+   "verbatim": "the new bill, which he has the power to approve or veto",
+   "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+  },
+  {
+   "claim": "Trump warned of trade war per WSJ",
+   "verbatim": "could spark a \"large-scale trade war,\" according to a report from The Wall Street Journal",
+   "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+  },
+  {
+   "claim": "China weighing rare earth restrictions per Reuters",
+   "verbatim": "China is also weighing new rare earth export restrictions, including an outright ban, in retaliation for new U.S. chip curbs, Reuters reported on Wednesday.",
+   "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+  },
+  {
+   "claim": "Two people familiar",
+   "verbatim": "citing two people familiar with the matter",
+   "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+  },
+  {
+   "claim": "No immediate response",
+   "verbatim": "The White House and China's Foreign Ministry did not immediately respond to a request for comment.",
+   "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+  }
+ ]
+}

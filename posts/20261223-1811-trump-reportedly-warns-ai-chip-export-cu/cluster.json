@@ -1,0 +1,33 @@
+{
+ "key": "curbs-export-reportedly-scale-warns",
+ "score": 11.8,
+ "outlets": 1,
+ "tech": 5,
+ "my": false,
+ "age_h": 0.2,
+ "headline": "Trump reportedly warns AI chip export curbs risk ‘large scale trade war’",
+ "first_seen": "2026-12-23T09:57:33+00:00",
+ "sources": [
+  {
+   "outlet": "CNBC",
+   "title": "Trump reportedly warns AI chip export curbs risk ‘large scale trade war’",
+   "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+   "date": "2026-12-23T09:57:33+00:00",
+   "summary": "U.S. President Donald Trump has reportedly warned new legislation restricting the export of advanced AI chips to China could cause a \"large-scale trade war.\"",
+   "image_url": "",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Trump reportedly warns AI chip export curbs on China could spark large trade war.",
+  "outlets": 1
+ }
+}

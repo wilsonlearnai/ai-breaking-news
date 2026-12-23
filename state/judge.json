@@ -1,11 +1,4 @@
 {
- "assistant-emails-errands-google-launches": {
-  "breaking": true,
-  "type": "launch",
-  "audience_fit": 5,
-  "reason": "Google launches Gemini assistant handling emails and errands; major AI product launch.",
-  "outlets": 2
- },
  "begins-burnham-challenge-getting-onboard": {
   "breaking": false,
   "type": "policy",
@@ -2098,5 +2091,12 @@
   "audience_fit": 3,
   "reason": "Portugal raises cyber crisis alert over surging AI-driven attacks; new, but regional and few details.",
   "outlets": 2
+ },
+ "curbs-export-reportedly-scale-warns": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Trump reportedly warns AI chip export curbs on China could spark large trade war.",
+  "outlets": 1
  }
 }
