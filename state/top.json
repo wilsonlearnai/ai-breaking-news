@@ -1,17 +1,17 @@
 {
- "generated_myt": "2026-12-23T17:30+08:00",
+ "generated_myt": "2026-12-23T17:51+08:00",
  "top": [
+  {
+   "key": "anthropic-cheated-company-evaluator-independent",
+   "headline": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+   "score": 35,
+   "bar": 12,
+   "outlets": 5
+  },
   {
    "key": "curbs-downgrade-export-nasdaq-nvidia",
    "headline": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
    "score": 30,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "control-export-leaves-trump-whether",
-   "headline": "Trump leaves open whether he’ll sign AI chip export control bill",
-   "score": 29,
    "bar": 12,
    "outlets": 4
   },
@@ -30,9 +30,9 @@
    "outlets": 3
   },
   {
-   "key": "anthropic-cheated-company-evaluator-independent",
-   "headline": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
-   "score": 27,
+   "key": "assistance-crash-driver-technology-tesla",
+   "headline": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+   "score": 26,
    "bar": 12,
    "outlets": 4
   }
