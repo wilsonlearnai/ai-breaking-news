@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-24T03:32:33+08:00",
+ "generated_myt": "2026-12-24T03:32:55+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51419447149",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "ok",
-   "last_myt": "2026-12-24T02:22:45+08:00",
+   "last_myt": "2026-12-24T03:32:55+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhTQu4IkWPN/",
-   "story_id": "20261224-0221-us-senator-warns-meta-google-openai-spac"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhTYwr4iY1a/",
+   "story_id": "20261224-0331-tesla-delivers-first-cybercab-to-private"
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T20:41:15+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Anthropic AI agents could lie, cheat and bypass safety controls, says independent report (1 outlet(s), AI: research 4/5)",
-   "secs": 21.8,
-   "story_id": "20261223-2040-anthropic-ai-agents-could-lie-cheat-and"
-  },
   {
    "at": "2026-12-23T20:41:37+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Fixed after 1 rewrite",
    "secs": 4.7,
+   "story_id": "20261224-0331-tesla-delivers-first-cybercab-to-private"
+  },
+  {
+   "at": "2026-12-24T03:32:55+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhTYwr4iY1a/",
+   "secs": null,
    "story_id": "20261224-0331-tesla-delivers-first-cybercab-to-private"
   }
  ]
