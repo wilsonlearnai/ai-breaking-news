@@ -1,0 +1,43 @@
+{
+ "key": "capitastar-redemptions-rewards-unauthorised-voucher",
+ "score": 17.3,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 1.7,
+ "headline": "CapitaStar rewards app back up after data breach; some unauthorised voucher redemptions made",
+ "first_seen": "2026-12-23T04:52:00+00:00",
+ "sources": [
+  {
+   "outlet": "Straits Times Tech",
+   "title": "CapitaStar rewards app back up after data breach; some unauthorised voucher redemptions made",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdXVxcHc4WDExOW5XQnJQMVFHTmw1cE5yVVNhdjRBRGNUMUUyUktTMExtTlA3OXBlZmh2d2VMajFlWGVnYU9vTUJwUVNIQ1dfYXpDRFQ2UnZHSkRLT1NtYXJzVUxhNjNlb210d0pIZkNyYk4yVzVxVnNQd1VFUnhOVU42bVBScjAzY3J5bTdqTVFiUkhiNm1kdWsyVTJtb3hRVkFjbHJ5b09oS3doYzZwak9lQVpZRjJpRFE1MmtRWGVYQnY5SzU0WTln?oc=5",
+   "date": "2026-12-23T04:52:00+00:00",
+   "summary": "CapitaStar rewards app back up after data breach; some unauthorised voucher redemptions made The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.74
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "CapitaStar rewards app hit by cyber breach; unauthorised e-voucher redemptions detected",
+   "url": "https://www.channelnewsasia.com/singapore/capitaland-capitastar-app-cybersecurity-incident-6733361",
+   "date": "2026-12-23T05:17:00+00:00",
+   "summary": "Initial investigations showed that certain users' personal information, including their names, email addresses and mobile numbers, was accessed without authorisation, said CapitaStar.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--fDkaYLeB--/c_crop,h_527,w_937,x_1,y_110/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/23/screenshot-2026-12-23-122837.png?itok=E9KmKlPz",
+   "readable": true,
+   "rel": 0.74
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Rewards app data breach exposed personal info, unauthorised voucher redemptions; Singapore-based, regional relevance.",
+  "outlets": 2
+ }
+}

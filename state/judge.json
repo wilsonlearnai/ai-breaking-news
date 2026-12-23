@@ -1,18 +1,4 @@
 {
- "holiday-norad-openai-santa-tracks": {
-  "breaking": false,
-  "type": "pr",
-  "audience_fit": 2,
-  "reason": "Holiday marketing activities with ChatGPT and NORAD, minor promotional update.",
-  "outlets": 1
- },
- "better-companies-getting-invest-should": {
-  "breaking": false,
-  "type": "pr",
-  "audience_fit": 2,
-  "reason": "NVIDIA blog series post; marketing content, no concrete new event.",
-  "outlets": 1
- },
  "creator-service-streaming-tiktok-videos": {
   "breaking": true,
   "type": "deal",
@@ -2098,5 +2084,19 @@
   "audience_fit": 3,
   "reason": "Feature on AI toys in China; no concrete new event, market data is from 2024.",
   "outlets": 2
+ },
+ "capitastar-redemptions-rewards-unauthorised-voucher": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Rewards app data breach exposed personal info, unauthorised voucher redemptions; Singapore-based, regional relevance.",
+  "outlets": 2
+ },
+ "billion-chipmaker-companies-investment-reliance": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 4,
+  "reason": "Feature-style overview of Nvidia's investment spree; no single new event.",
+  "outlets": 1
  }
 }

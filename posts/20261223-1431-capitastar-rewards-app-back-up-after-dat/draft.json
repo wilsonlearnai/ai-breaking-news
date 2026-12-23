@@ -1,0 +1,86 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single concrete fact is CapitaStar's confirmed breach with unauthorised eCapitaVoucher redemptions.",
+ "slide_plan_reason": "One poster states the confirmed CapitaStar app breach and voucher redemptions.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "CapitaStar app\n遭入侵\n电子券被盗用",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / The Straits Times",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "CapitaStar app",
+   "bg_query": "CapitaLand headquarters Singapore",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "新加坡，12月23日 —— CapitaLand 旗下购物奖励计划 CapitaStar 确认，其手机应用遭未经授权访问。",
+  "CapitaStar 表示，初步调查显示部分用户的姓名、email 地址和手机号码被未经授权访问。部分账户也出现未经授权的 eCapitaVoucher 兑换。",
+  "CapitaStar 称，目前没有迹象显示付款卡资料或账户凭证外泄。公司正直接联系受影响会员，并在恢复他们的余额。",
+  "此前，该事件于 12月20日 被发现。应用于 12月21日 下线，现已恢复上线。CapitaStar 已通知 Personal Data Protection Commission，并已报警。",
+  "来源：CNA / The Straits Times"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "CapitaStar investigating unauthorised access to its mobile app",
+   "verbatim": "CapitaStar is investigating a cybersecurity incident involving unauthorised access to its mobile application.",
+   "url": "https://www.channelnewsasia.com/singapore/capitaland-capitastar-app-cybersecurity-incident-6733361"
+  },
+  {
+   "claim": "Names, emails, mobile numbers accessed",
+   "verbatim": "certain users' personal information, including their names, email addresses and mobile numbers, was accessed without authorisation.",
+   "url": "https://www.channelnewsasia.com/singapore/capitaland-capitastar-app-cybersecurity-incident-6733361"
+  },
+  {
+   "claim": "Unauthorised voucher redemptions",
+   "verbatim": "Unauthorised eCapitaVoucher redemptions were made against certain accounts, CapitaStar said.",
+   "url": "https://www.channelnewsasia.com/singapore/capitaland-capitastar-app-cybersecurity-incident-6733361"
+  },
+  {
+   "claim": "No indication of card details compromised",
+   "verbatim": "There has been no indication that payment card details or account credentials were compromised, it added.",
+   "url": "https://www.channelnewsasia.com/singapore/capitaland-capitastar-app-cybersecurity-incident-6733361"
+  },
+  {
+   "claim": "Contacting members, restoring balances",
+   "verbatim": "it was contacting affected members directly and was in the process of restoring their balances.",
+   "url": "https://www.channelnewsasia.com/singapore/capitaland-capitastar-app-cybersecurity-incident-6733361"
+  },
+  {
+   "claim": "App offline Dec 21, back online",
+   "verbatim": "The app was taken offline on Dec 21 as an added precaution",
+   "url": "https://www.channelnewsasia.com/singapore/capitaland-capitastar-app-cybersecurity-incident-6733361"
+  },
+  {
+   "claim": "Identified Dec 20",
+   "verbatim": "The incident was first identified on Dec 20, and investigations and containment measures were initiated immediately",
+   "url": "https://www.channelnewsasia.com/singapore/capitaland-capitastar-app-cybersecurity-incident-6733361"
+  },
+  {
+   "claim": "PDPC notified and police report",
+   "verbatim": "CapitaStar said it notified the Personal Data Protection Commission on Tuesday and has lodged a police report.",
+   "url": "https://www.channelnewsasia.com/singapore/capitaland-capitastar-app-cybersecurity-incident-6733361"
+  }
+ ]
+}
