@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The concrete government action, a checklist advising emergency cash and 72 hours of supplies, is the clearest standalone fact.",
+ "slide_plan_reason": "One poster states the government advice to keep emergency cash for cyberattack disruptions.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "加拿大政府建议\n民众备紧急现金\n应对网络攻击",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Mark_Carney",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Mark Carney Prime Minister of Canada",
+   "bg_query": "Royal Bank of Canada Toronto",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "多伦多，12月23日 —— 加拿大政府建议民众准备紧急现金，以应对网络攻击可能造成的数字金融网络中断。",
+  "Carney 领导的自由党政府本月发布详细清单，建议民众准备小面额紧急现金，以及可维持 72 小时的基本物资。",
+  "Hack-Canada 报告，今年加拿大已公开披露超过 500 起数据泄露，2025 年为 450 起。Alberta 省政府称，本月约 350,000 人的数据可能已被泄露。",
+  "此前，联邦政府在11月下旬发现未经授权的活动后，暂时下线多个面向公众的网页。",
+  "Bank of Nova Scotia 的 CEO Scott Thomson 本月表示，银行预计将把 C$6 billion 技术预算的近 10% 至 15% 用于网络安全准备。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Government published checklist advising emergency cash and 72 hours supplies",
+   "verbatim": "Carney's Liberal government this month published a detailed checklist to help Canadians prepare for digital disruptions, including by keeping emergency cash in small bills and basic supplies to survive for 72 hours.",
+   "url": "https://www.channelnewsasia.com/business/canadas-banks-bolster-cyberattack-defenses-government-tells-consumers-keep-cash-hand-6734116"
+  },
+  {
+   "claim": "Hack-Canada breach count",
+   "verbatim": "reported that there have been more than 500 publicly disclosed breaches in Canada so far this year, up from 450 in 2025.",
+   "url": "https://www.channelnewsasia.com/business/canadas-banks-bolster-cyberattack-defenses-government-tells-consumers-keep-cash-hand-6734116"
+  },
+  {
+   "claim": "Alberta 350,000 people data",
+   "verbatim": "about 350,000 people's data was likely compromised this month.",
+   "url": "https://www.channelnewsasia.com/business/canadas-banks-bolster-cyberattack-defenses-government-tells-consumers-keep-cash-hand-6734116"
+  },
+  {
+   "claim": "Federal government took web pages offline in late November",
+   "verbatim": "The federal government took several public-facing website pages offline temporarily in late November after detecting unauthorized activity.",
+   "url": "https://www.channelnewsasia.com/business/canadas-banks-bolster-cyberattack-defenses-government-tells-consumers-keep-cash-hand-6734116"
+  },
+  {
+   "claim": "Scotiabank cyber spending",
+   "verbatim": "Bank of Nova Scotia's CEO Scott Thomson said this month that the bank expects to spend nearly 10 per cent to 15 per cent of its C$6 billion technology budget on cyber readiness.",
+   "url": "https://www.channelnewsasia.com/business/canadas-banks-bolster-cyberattack-defenses-government-tells-consumers-keep-cash-hand-6734116"
+  },
+  {
+   "claim": "Dateline Toronto Dec 23",
+   "verbatim": "TORONTO, Dec 23 : Canadian banks are spending millions on cybersecurity to protect deposits and client information",
+   "url": "https://www.channelnewsasia.com/business/canadas-banks-bolster-cyberattack-defenses-government-tells-consumers-keep-cash-hand-6734116"
+  }
+ ]
+}

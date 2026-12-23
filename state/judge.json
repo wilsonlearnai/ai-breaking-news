@@ -1,11 +1,4 @@
 {
- "chatgpt-claims-computer-openai-skydive": {
-  "breaking": true,
-  "type": "launch",
-  "audience_fit": 4,
-  "reason": "OpenAI upgrades ChatGPT macOS app with fast computer-control feature Skydive.",
-  "outlets": 2
- },
  "27.3-apple-expands-siri-update": {
   "breaking": true,
   "type": "launch",
@@ -2098,5 +2091,12 @@
   "audience_fit": 5,
   "reason": "China weighing wider rare earth export curbs over US chip bill; hits chip supply chains.",
   "outlets": 5
+ },
+ "bolster-consumers-cyberattack-defenses-government": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Canada's banks harden against cyberattack; government tells consumers to keep cash on hand.",
+  "outlets": 2
  }
 }

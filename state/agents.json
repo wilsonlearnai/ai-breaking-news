@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-23T18:41:30+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51311836594",
+ "generated_myt": "2026-12-23T19:12:19+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51317550969",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-23T18:41:30+08:00",
-   "secs": 19.9,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-23T19:11:27+08:00",
+   "secs": 26.4,
+   "action": "Picked: Canada's banks bolster cyberattack defenses as government tells consumers to keep cash on (2 outlet(s), AI: security 4/5)",
+   "story_id": "20261223-1911-canada-s-banks-bolster-cyberattack-defen"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-23T18:36:36+08:00",
-   "secs": 13.7,
-   "action": "Wrote 1 poster + caption (numbers · One sourced fact: China is weighing broader rare earth export curbs in response to the US chip Bill. · The single standalone",
-   "story_id": "20261223-1835-exclusive-china-weighs-broader-rare-eart"
+   "last_myt": "2026-12-23T19:11:46+08:00",
+   "secs": 14.5,
+   "action": "Wrote 1 poster + caption (numbers · The concrete government action, a checklist advising emergency cash and 72 hours of supplies, is the · One poster states the",
+   "story_id": "20261223-1911-canada-s-banks-bolster-cyberattack-defen"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-23T18:36:36+08:00",
+   "last_myt": "2026-12-23T19:11:47+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261223-1835-exclusive-china-weighs-broader-rare-eart"
+   "story_id": "20261223-1911-canada-s-banks-bolster-cyberattack-defen"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-23T18:36:51+08:00",
-   "secs": 1.9,
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261223-1835-exclusive-china-weighs-broader-rare-eart"
+   "status": "ok",
+   "last_myt": "2026-12-23T19:12:14+08:00",
+   "secs": 14.5,
+   "action": "Rendered 1 slides",
+   "story_id": "20261223-1911-canada-s-banks-bolster-cyberattack-defen"
   },
   "reviewer": {
-   "status": "error",
-   "last_myt": "2026-12-23T18:12:47+08:00",
-   "secs": 0.0,
-   "action": "Review failed: no slides to review",
-   "story_id": "20261223-1811-trump-reportedly-warns-ai-chip-export-cu"
+   "status": "ok",
+   "last_myt": "2026-12-23T19:12:19+08:00",
+   "secs": 4.5,
+   "action": "Looks good",
+   "story_id": "20261223-1911-canada-s-banks-bolster-cyberattack-defen"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T07:36:12+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 15.9,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-23T08:21:14+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 22.7,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-23T09:46:09+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
-   "secs": 25.1,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-23T10:31:41+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Trump leaves open whether he’ll sign AI chip export control bill (4 outlet(s), AI: policy 4/5)",
-   "secs": 33.4,
-   "story_id": "20261223-1031-trump-leaves-open-whether-he-ll-sign-ai"
-  },
-  {
-   "at": "2026-12-23T10:31:58+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · Trump 对已获国会一致通过的 AI chip 出口管制法案只回应 \"We'll see\"，这是最独立的一个事实。 · 一张海报只讲 Trump 未承诺签署法案这一件事。)",
-   "secs": 11.7,
-   "story_id": "20261223-1031-trump-leaves-open-whether-he-ll-sign-ai"
-  },
   {
    "at": "2026-12-23T10:31:58+08:00",
    "agent": "checker",
@@ -525,6 +485,46 @@
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "secs": 19.9,
    "story_id": null
+  },
+  {
+   "at": "2026-12-23T19:11:27+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Canada's banks bolster cyberattack defenses as government tells consumers to keep cash on (2 outlet(s), AI: security 4/5)",
+   "secs": 26.4,
+   "story_id": "20261223-1911-canada-s-banks-bolster-cyberattack-defen"
+  },
+  {
+   "at": "2026-12-23T19:11:46+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The concrete government action, a checklist advising emergency cash and 72 hours of supplies, is the · One poster states the",
+   "secs": 14.5,
+   "story_id": "20261223-1911-canada-s-banks-bolster-cyberattack-defen"
+  },
+  {
+   "at": "2026-12-23T19:11:47+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261223-1911-canada-s-banks-bolster-cyberattack-defen"
+  },
+  {
+   "at": "2026-12-23T19:12:14+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 14.5,
+   "story_id": "20261223-1911-canada-s-banks-bolster-cyberattack-defen"
+  },
+  {
+   "at": "2026-12-23T19:12:19+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 4.5,
+   "story_id": "20261223-1911-canada-s-banks-bolster-cyberattack-defen"
   }
  ]
 }
