@@ -1,0 +1,28 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and the layout is fine. The photo is the main problem: it is an unrelated street and temple scene, so it must be replaced. The hook is also a bit vague.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: caption has an untranslated English phrase: 'does not in itself introduce immediate changes' (translate it into Chinese)",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is a street scene with a red temple building and a concrete drainage channel. It has nothing to do with ASML, chip equipment or the MATCH Act. It looks like a random Wikimedia Commons photo.",
+   "fix": "Replace it with a relevant image, such as an ASML lithography machine, the ASML headquarters or a chip fab."
+  },
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "The headline names ASML and the MATCH Act, but it has no striking fact. 'Damages China services' is vague, and readers may not know what the MATCH Act is.",
+   "fix": "Add a concrete consequence or a short explanation of the Act, for example 'ASML 警告 MATCH Act 恐冲击对华芯片设备服务'."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

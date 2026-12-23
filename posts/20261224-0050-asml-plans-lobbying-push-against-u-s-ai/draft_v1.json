@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "ASML's own statement on the MATCH Act servicing risk in China is the single clearest sourced fact.",
+ "slide_plan_reason": "One poster states ASML's concern about the MATCH Act's effect on servicing its machines in China.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "ASML 担忧\nMATCH Act\n损害中国服务",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "ASML lithography machine",
+   "bg_query": "ASML headquarters Netherlands",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月23日 —— ASML 发表声明，表示担忧美国的 MATCH Act 可能削弱公司在中国履行服务义务的能力。",
+  "ASML 称，这可能使公司的知识产权和专业技术面临风险。美国国会两院已在周日和周一一致通过这批芯片管制法案。",
+  "ASML 表示，该公司的设备非常复杂，安装后会有一名 field engineer 常驻现场。",
+  "此前，ASML 表示，这次投票「does not in itself introduce immediate changes」，公司仍打算在 2027 年将 DUV immersion 产能提高 30%。",
+  "来源：CNBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#ASML"
+ ],
+ "facts": [
+  {
+   "claim": "ASML statement on Tuesday about MATCH Act risk to servicing in China and IP",
+   "verbatim": "Overall we remain concerned that the MATCH Act could weaken ASML's ability to fulfill servicing obligations in China, putting our intellectual property and expertise at risk",
+   "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
+  },
+  {
+   "claim": "Congress passed bills unanimously Sunday and Monday",
+   "verbatim": "Both chambers of Congress passed the package of chip control bills unanimously on Sunday and Monday.",
+   "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
+  },
+  {
+   "claim": "field engineer on-site at all times",
+   "verbatim": "its equipment is so complex that it employs a field engineer on-site at all times after installation",
+   "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
+  },
+  {
+   "claim": "vote does not introduce immediate changes; 30% DUV capacity increase in 2027",
+   "verbatim": "it still intends to increase DUV immersion capacity by 30% in 2027 due to strong global demand",
+   "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
+  },
+  {
+   "claim": "quote on no immediate changes",
+   "verbatim": "does not in itself introduce immediate changes",
+   "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
+  }
+ ]
+}

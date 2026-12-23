@@ -1,0 +1,33 @@
+{
+ "key": "against-lobbying-nvidia-plans-targeted",
+ "score": 14.6,
+ "outlets": 1,
+ "tech": 8,
+ "my": false,
+ "age_h": 0.4,
+ "headline": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+ "first_seen": "2026-12-23T16:24:32+00:00",
+ "sources": [
+  {
+   "outlet": "CNBC",
+   "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+   "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+   "date": "2026-12-23T16:24:32+00:00",
+   "summary": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
+   "image_url": "",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "ASML lobbying against US chip bill restricting China chipmaking equipment sales and servicing",
+  "outlets": 1
+ }
+}

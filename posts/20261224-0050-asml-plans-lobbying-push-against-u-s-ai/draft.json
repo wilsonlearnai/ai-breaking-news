@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "ASML's plan to lobby over the MATCH Act's ban on servicing its machines in China is the clearest concrete action.",
+ "slide_plan_reason": "One poster states that ASML plans to lobby US lawmakers to change the MATCH Act so it can service equipment in China.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "ASML 拟游说\n修改 MATCH Act\n保中国设备服务",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "ASML Veldhoven headquarters",
+   "bg_query": "ASML lithography machine",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月23日 —— 据 CNBC 报道，ASML 计划游说美国议员修改 MATCH Act 的实施机制，以保护已在中国的设备。",
+  "知情人士称，ASML 希望保留为现有设备提供服务的能力，并争取逐案申请许可，而不是全面禁售。",
+  "按现有条文，MATCH Act 将禁止 ASML 向中国出售部分较不先进的芯片制造设备，也不能为中国现有设备提供服务。",
+  "美国国会两院已在周日和周一一致通过这批芯片管制法案。",
+  "ASML 表示，这次投票本身不会立即带来变化，公司仍打算在 2027 年将 DUV 浸没式光刻机产能提高 30%。",
+  "来源：CNBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#ASML"
+ ],
+ "facts": [
+  {
+   "claim": "ASML plans to lobby to change MATCH Act implementation to protect equipment in China",
+   "verbatim": "aims to lobby U.S. lawmakers to change the implementation mechanisms in the MATCH Act so that it can protect its equipment already in China, according to a person with knowledge of the matter",
+   "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
+  },
+  {
+   "claim": "case-by-case licences",
+   "verbatim": "The company will also push for the ability to seek licenses on a case-by-case basis, rather than a blanket ban on sales.",
+   "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
+  },
+  {
+   "claim": "Act would stop sales and servicing",
+   "verbatim": "the MATCH Act would stop ASML from selling some of its less advanced chipmaking machines into China or from servicing its existing equipment",
+   "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
+  },
+  {
+   "claim": "Congress passed unanimously",
+   "verbatim": "Both chambers of Congress passed the package of chip control bills unanimously on Sunday and Monday.",
+   "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
+  },
+  {
+   "claim": "no immediate changes; 30% DUV capacity in 2027",
+   "verbatim": "it still intends to increase DUV immersion capacity by 30% in 2027 due to strong global demand",
+   "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
+  },
+  {
+   "claim": "vote no immediate changes",
+   "verbatim": "does not in itself introduce immediate changes",
+   "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
+  }
+ ]
+}

@@ -1,11 +1,4 @@
 {
- "bandwidth-limited-models-sharpen-windows": {
-  "breaking": false,
-  "type": "pr",
-  "audience_fit": 2,
-  "reason": "Microsoft blog-style feature on small AI video models; marketing, not a concrete major event.",
-  "outlets": 1
- },
  "concerns-falls-linger-stocks-street": {
   "breaking": true,
   "type": "market",
@@ -2097,6 +2090,13 @@
   "type": "market",
   "audience_fit": 4,
   "reason": "Cancelled Nvidia orders after US export crackdown cause secondhand GPU glut.",
+  "outlets": 1
+ },
+ "against-lobbying-nvidia-plans-targeted": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "ASML lobbying against US chip bill restricting China chipmaking equipment sales and servicing",
   "outlets": 1
  }
 }
