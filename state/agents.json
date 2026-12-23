@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-23T20:47:11+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51335509302",
+ "generated_myt": "2026-12-23T20:52:02+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51336456691",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-23T20:46:29+08:00",
-   "secs": 25.9,
-   "action": "Picked: China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says (6 outlet(s), AI: policy 5/5)",
-   "story_id": "20261223-2046-china-mulls-rare-earth-curbs-over-us-chi"
+   "last_myt": "2026-12-23T20:52:02+08:00",
+   "secs": 61.7,
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T14:06:05+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Singapore’s Cyber Security Agency raises threat alert level; calls for reinforcing of cybe (2 outlet(s), AI: security 4/5)",
-   "secs": 20.7,
-   "story_id": "20261223-1405-singapore-s-cyber-security-agency-raises"
-  },
   {
    "at": "2026-12-23T14:06:23+08:00",
    "agent": "writer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261223-2046-china-mulls-rare-earth-curbs-over-us-chi"
+  },
+  {
+   "at": "2026-12-23T20:52:02+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "secs": 61.7,
+   "story_id": null
   }
  ]
 }
