@@ -1,11 +1,4 @@
 {
- "agent-gemini-google-muse-takes": {
-  "breaking": true,
-  "type": "launch",
-  "audience_fit": 4,
-  "reason": "Google launches free Gemini Agent, rivaling Meta's Muse, in four countries.",
-  "outlets": 4
- },
  "holiday-norad-openai-santa-tracks": {
   "breaking": false,
   "type": "pr",
@@ -2097,6 +2090,13 @@
   "type": "security",
   "audience_fit": 4,
   "reason": "Singapore's CSA raised its threat alert level, urging businesses to strengthen cyber defences immediately.",
+  "outlets": 2
+ },
+ "china-concerns-despite-hearts-safety": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Feature on AI toys in China; no concrete new event, market data is from 2024.",
   "outlets": 2
  }
 }
