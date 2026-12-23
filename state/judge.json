@@ -1,11 +1,4 @@
 {
- "meet-skydive": {
-  "breaking": true,
-  "type": "launch",
-  "audience_fit": 4,
-  "reason": "OpenAI launches Skydive, letting ChatGPT see and control your Mac in real time.",
-  "outlets": 1
- },
  "driverless-kodiak-launches-service-trucking": {
   "breaking": true,
   "type": "launch",
@@ -2098,5 +2091,12 @@
   "audience_fit": 3,
   "reason": "US senator warns major AI and tech firms against retaliating against whistleblowers, a new development.",
   "outlets": 2
+ },
+ "altimeter-buying-coreweave-gerstner-stocks": {
+  "breaking": false,
+  "type": "market",
+  "audience_fit": 3,
+  "reason": "Investor stock-buying commentary on Nvidia and CoreWeave; not a concrete major event.",
+  "outlets": 1
  }
 }
