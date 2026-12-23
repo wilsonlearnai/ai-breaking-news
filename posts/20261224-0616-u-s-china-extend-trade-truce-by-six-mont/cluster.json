@@ -1,0 +1,43 @@
+{
+ "key": "china-export-extend-months-weighs",
+ "score": 16.7,
+ "outlets": 2,
+ "tech": 5,
+ "my": false,
+ "age_h": 0.3,
+ "headline": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+ "first_seen": "2026-12-23T22:00:39+00:00",
+ "sources": [
+  {
+   "outlet": "NST",
+   "title": "US, China extend trade truce until July 10",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa2tRTnFwMXBxQVlMUjhNUmhOdUl0dVNwUkpBM3c0X3pkRlJGTHdhdXR3YWozWlQwaEphSzd6LWV6X01sTUt1VVZ2WFByTWM1cFlKTDhnZjJIRGFrRGhvUUhNUjJZMDh3emhtNUpkTFVScFVHNXdOUU5wbnlGLXNQLWVncFh6T0VtNzYza3NHVnhTaXJqd1JMaExhRWZqNkF30gGmAUFVX3lxTFBLRWk4Z1lReWx2XzRXSlNiOXhMZXpyV1JSSmtBNGdOdUhEYXd5TEZWVXg1OXY3ZWY4bFViRGsybFlRQVpVTnI4RmczSkZsaVl0MGx3RmlqRnhnM2FxOTc4b2o3cERHV2NaZ0NSX3dwWUVBTXdiU29aVGhJdmI4OW8tQjJfVGRxSmYtMGRmSGNHUjA3Umd3djJGa2ZEcHkxZFBXQVcwTGc?oc=5",
+   "date": "2026-12-23T22:00:39+00:00",
+   "summary": "US, China extend trade truce until July 10 NST Online",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.85
+  },
+  {
+   "outlet": "CNBC",
+   "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+   "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+   "date": "2026-12-23T22:12:49+00:00",
+   "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.85
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "US-China trade truce extended; Trump weighing tighter AI chip export controls, affecting chip supply chains.",
+  "outlets": 2
+ }
+}

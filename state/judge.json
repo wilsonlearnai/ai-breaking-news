@@ -1,11 +1,4 @@
 {
- "billion-cloudflare-forecasts-raises-revenue": {
-  "breaking": true,
-  "type": "deal",
-  "audience_fit": 4,
-  "reason": "Cloudflare announces $8.6B AI deal and raises revenue forecasts, major tech company news.",
-  "outlets": 3
- },
  "concerns-florida-investigating-privacy-states": {
   "breaking": true,
   "type": "legal",
@@ -2098,5 +2091,12 @@
   "audience_fit": 5,
   "reason": "Tesla delivers first Cybercab robotaxi to a private customer, with US regulatory scrutiny.",
   "outlets": 3
+ },
+ "china-export-extend-months-weighs": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "US-China trade truce extended; Trump weighing tighter AI chip export controls, affecting chip supply chains.",
+  "outlets": 2
  }
 }

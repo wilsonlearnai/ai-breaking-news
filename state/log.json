@@ -1468,5 +1468,12 @@
   "status": "ready",
   "headline": "Tesla delivers first Cybercab to private customer amid US scrutiny",
   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'First Cybercab delivery to an external customer' (translate it into Chinese))"
+ },
+ {
+  "id": "20261224-0616-u-s-china-extend-trade-truce-by-six-mont",
+  "at": "2026-12-24T06:16+08:00",
+  "status": "held",
+  "headline": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+  "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
  }
 ]
