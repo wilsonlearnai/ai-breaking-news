@@ -1,11 +1,4 @@
 {
- "another-declaring-microsoft-outage-suffers": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 4,
-  "reason": "Microsoft suffers new outage, a month after declaring Code Red.",
-  "outlets": 2
- },
  "bloomberg-features-indefinitely-powered-smartwatch": {
   "breaking": true,
   "type": "launch",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "Meta smart glasses face possible Dutch ban over privacy concerns; reported by multiple outlets today.",
   "outlets": 4
+ },
+ "adoption-billion-generative-internet-surges": {
+  "breaking": false,
+  "type": "research",
+  "audience_fit": 3,
+  "reason": "Official internet user statistics report; data is September-based, a routine stats release, not major event.",
+  "outlets": 2
  }
 }
