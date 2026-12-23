@@ -1,29 +1,17 @@
 {
- "generated_myt": "2026-12-24T00:53+08:00",
+ "generated_myt": "2026-12-24T01:51+08:00",
  "workflow_state": "active",
- "runs_1h": 13,
- "last_run_myt": "2026-12-24T00:50+08:00",
- "runs_24h": 293,
+ "runs_1h": 12,
+ "last_run_myt": "2026-12-24T01:50+08:00",
+ "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 14,
-  "ready": 8
+  "held": 13,
+  "ready": 7
  },
  "stories": [
-  {
-   "at": "2026-12-23T01:05+08:00",
-   "status": "held",
-   "headline": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
-   "why": "no real photo found for the poster"
-  },
-  {
-   "at": "2026-12-23T01:21+08:00",
-   "status": "ready",
-   "headline": "S&P downgrades Nvidia rating to 'AA-'",
-   "why": ""
-  },
   {
    "at": "2026-12-23T02:06+08:00",
    "status": "held",
