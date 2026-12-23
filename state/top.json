@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-24T02:36+08:00",
+ "generated_myt": "2026-12-24T02:40+08:00",
  "top": [
   {
    "key": "anthropic-cheated-company-evaluator-independent",
@@ -7,13 +7,6 @@
    "score": 35,
    "bar": 12,
    "outlets": 5
-  },
-  {
-   "key": "hugging-incident-inference-mandates-research",
-   "headline": "OpenAI mandates safety cases for inference research after Hugging Face incident",
-   "score": 27,
-   "bar": 12,
-   "outlets": 4
   },
   {
    "key": "anthropic-bitcoin-quantum-rallies-research",
@@ -32,9 +25,16 @@
   {
    "key": "against-google-retaliation-senator-whistleblower",
    "headline": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
-   "score": 23.3,
+   "score": 23.2,
    "bar": 12,
    "outlets": 2
+  },
+  {
+   "key": "curbs-downgrade-export-nasdaq-nvidia",
+   "headline": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+   "score": 23,
+   "bar": 12,
+   "outlets": 3
   }
  ]
 }
