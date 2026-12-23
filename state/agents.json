@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-24T00:53:17+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51386583471",
+ "generated_myt": "2026-12-24T00:56:01+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51387602478",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-24T00:51:10+08:00",
-   "secs": 21.7,
-   "action": "Picked: ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia (1 outlet(s), AI: policy 4/5)",
-   "story_id": "20261224-0050-asml-plans-lobbying-push-against-u-s-ai"
+   "last_myt": "2026-12-24T00:56:01+08:00",
+   "secs": 15.6,
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T18:12:29+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 29.5,
-   "story_id": "20261223-1811-trump-reportedly-warns-ai-chip-export-cu"
-  },
   {
    "at": "2026-12-23T18:12:34+08:00",
    "agent": "reviewer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261224-0050-asml-plans-lobbying-push-against-u-s-ai"
+  },
+  {
+   "at": "2026-12-24T00:56:01+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "secs": 15.6,
+   "story_id": null
   }
  ]
 }
