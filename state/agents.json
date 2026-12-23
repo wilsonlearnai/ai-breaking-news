@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-23T19:12:39+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51317550969",
+ "generated_myt": "2026-12-23T19:16:28+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51318518979",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-23T19:11:27+08:00",
-   "secs": 26.4,
-   "action": "Picked: Canada's banks bolster cyberattack defenses as government tells consumers to keep cash on (2 outlet(s), AI: security 4/5)",
-   "story_id": "20261223-1911-canada-s-banks-bolster-cyberattack-defen"
+   "status": "skipped",
+   "last_myt": "2026-12-23T19:16:28+08:00",
+   "secs": 15.0,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T10:32:31+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 18.0,
-   "story_id": "20261223-1031-trump-leaves-open-whether-he-ll-sign-ai"
-  },
   {
    "at": "2026-12-23T10:32:34+08:00",
    "agent": "reviewer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhSfg21j0zp/",
    "secs": null,
    "story_id": "20261223-1911-canada-s-banks-bolster-cyberattack-defen"
+  },
+  {
+   "at": "2026-12-23T19:16:28+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 15.0,
+   "story_id": null
   }
  ]
 }
