@@ -1,0 +1,76 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The US$10B fund commitment is the single striking number of the story.",
+ "slide_plan_reason": "One poster states SK Hynix's US$10B AI and semiconductor fund investment.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "SK Hynix 宣布\n投资 US$10B\n设立 AI 基金",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "SK Hynix semiconductor chip",
+   "bg_query": "SK Hynix headquarters Icheon",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "首尔,12月24日 —— SK Hynix 宣布将在 2027 年通过设立基金,投资 US$10B 于 AI 和半导体领域。",
+  "SK Hynix 在周四的监管文件中表示,投资将按季度以现金分期进行,并会挑选外部资产管理公司管理该基金。",
+  "公司表示,董事会在周三的会议上批准了这项投资计划。公司称投资是为了提升企业价值,股东回报政策维持不变。",
+  "Bloomberg 报道,这笔投资为 13.4 trillion won(US$10B)。",
+  "来源:CNA / Reuters / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#SKHynix"
+ ],
+ "facts": [
+  {
+   "claim": "SK Hynix will invest $10 billion in 2027 in AI and semiconductors via a fund",
+   "verbatim": "the company will invest $10 billion in 2027 in artificial intelligence and semiconductors by setting up a fund",
+   "url": "https://www.channelnewsasia.com/business/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-6735011"
+  },
+  {
+   "claim": "Cash installments quarterly, external asset manager",
+   "verbatim": "The investment will be made in cash installments on a quarterly basis, the South Korean chipmaker said. It will select an external asset manager for the fund.",
+   "url": "https://www.channelnewsasia.com/business/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-6735011"
+  },
+  {
+   "claim": "Board approved on Wednesday",
+   "verbatim": "The board approved the investment plan at a meeting on Wednesday, SK said in a press release.",
+   "url": "https://www.channelnewsasia.com/business/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-6735011"
+  },
+  {
+   "claim": "Shareholder return policy unchanged",
+   "verbatim": "while its shareholder return policy will remain unchanged",
+   "url": "https://www.channelnewsasia.com/business/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-6735011"
+  },
+  {
+   "claim": "Regulatory filing Thursday, Seoul Dec 24",
+   "verbatim": "SK Hynix said in a regulatory filing on Thursday that the company will invest $10 billion",
+   "url": "https://www.channelnewsasia.com/business/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-6735011"
+  },
+  {
+   "claim": "13.4 trillion won",
+   "verbatim": "plans to invest 13.4 trillion won ($10 billion) in a new investment fund focused on artificial-intelligence and semiconductors",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund"
+  }
+ ]
+}

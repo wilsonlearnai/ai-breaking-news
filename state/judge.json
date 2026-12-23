@@ -1,11 +1,4 @@
 {
- "commercial-driverless-highways-public-trucking": {
-  "breaking": true,
-  "type": "launch",
-  "audience_fit": 4,
-  "reason": "Kodiak launches driverless trucking without safety drivers on Texas public highways for Ikea.",
-  "outlets": 3
- },
  "chatgpt-delays-files-opening-sharing": {
   "breaking": true,
   "type": "security",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "SK Hynix announces new $10 billion investment in AI and semiconductors, just reported.",
   "outlets": 2
+ },
+ "billion-commit-fund-hynix-semiconductor": {
+  "breaking": true,
+  "type": "funding",
+  "audience_fit": 4,
+  "reason": "SK Hynix plans $10B AI and semiconductor investment fund, reported by major outlets just now.",
+  "outlets": 3
  }
 }

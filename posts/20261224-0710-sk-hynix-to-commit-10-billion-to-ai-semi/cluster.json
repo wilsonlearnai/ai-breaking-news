@@ -1,0 +1,53 @@
+{
+ "key": "billion-commit-fund-hynix-semiconductor",
+ "score": 24.6,
+ "outlets": 3,
+ "tech": 5,
+ "my": false,
+ "age_h": 0.4,
+ "headline": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund",
+ "first_seen": "2026-12-23T22:48:48+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+   "url": "https://www.channelnewsasia.com/business/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-6735011",
+   "date": "2026-12-23T22:48:48+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--NWW4xRxY--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-23T224954Z_2_LYNXMPEMBM1O9_RTROPTP_3_SK-HYNIX-JAPAN.JPG?itok=JBCf53VU",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
+   "date": "2026-12-23T22:57:34+00:00",
+   "summary": "SK Hynix Inc. plans to invest 13.4 trillion won ($10 billion) in a new investment fund focused on artificial-intelligence and semiconductors, as the South Korean chipmakers seeks to capitalize on the industry’s long-term growth.",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNczZlUjlKajdLaWZrQmN2QXh3WjFLcFM5cnZhQ21vN3pMaEZVbmEyRjBOSGtwWDhsRTRJSmVlTlMyVl9MZEJqUjR3cTBobmhDdXQtelAteG5tcmE3Tm8zc3VEZE9yQjhuNHJ2QjJMbFZ3TVN4YUQ2Qm1JNU45aFJ3MVlkRVZveUFzTVIxRlVxUWNrbC11MnQ2SWtaQTFfUEFheXBSdjVaUQ?oc=5",
+   "date": "2026-12-23T23:03:12+00:00",
+   "summary": "SK Hynix says it will invest $10 billion in AI, semiconductors Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "funding",
+  "audience_fit": 4,
+  "reason": "SK Hynix plans $10B AI and semiconductor investment fund, reported by major outlets just now.",
+  "outlets": 3
+ }
+}

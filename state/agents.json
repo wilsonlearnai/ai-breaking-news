@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-24T07:01:52+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51458942349",
+ "generated_myt": "2026-12-24T07:11:58+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51460618601",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-24T07:01:52+08:00",
-   "secs": 35.7,
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-24T07:11:30+08:00",
+   "secs": 39.8,
+   "action": "Picked: SK Hynix to Commit $10 Billion to AI, Semiconductor Fund (3 outlet(s), AI: funding 4/5)",
+   "story_id": "20261224-0710-sk-hynix-to-commit-10-billion-to-ai-semi"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-24T06:56:09+08:00",
-   "secs": 6.1,
-   "action": "Wrote 1 poster + caption (numbers · The US$10B investment figure from SK Hynix is the single standalone fact. · One poster: SK Hynix will invest US$10B in 2027 ",
-   "story_id": "20261224-0655-sk-hynix-says-it-will-invest-10-billion"
+   "last_myt": "2026-12-24T07:11:45+08:00",
+   "secs": 9.7,
+   "action": "Wrote 1 poster + caption (numbers · The US$10B fund commitment is the single striking number of the story. · One poster states SK Hynix's US$10B AI and semicond",
+   "story_id": "20261224-0710-sk-hynix-to-commit-10-billion-to-ai-semi"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-24T06:56:09+08:00",
+   "last_myt": "2026-12-24T07:11:45+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261224-0655-sk-hynix-says-it-will-invest-10-billion"
+   "story_id": "20261224-0710-sk-hynix-to-commit-10-billion-to-ai-semi"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-24T06:56:22+08:00",
-   "secs": 1.3,
+   "last_myt": "2026-12-24T07:11:58+08:00",
+   "secs": 1.6,
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261224-0655-sk-hynix-says-it-will-invest-10-billion"
+   "story_id": "20261224-0710-sk-hynix-to-commit-10-billion-to-ai-semi"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T21:56:00+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 15.8,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-23T22:16:18+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 27.4,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-23T22:26:01+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
-   "secs": 21.1,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-23T22:51:09+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’ (1 outlet(s), AI: policy 5/5)",
-   "secs": 21.8,
-   "story_id": "20261223-2250-trump-reportedly-warns-ai-chip-export-cu"
-  },
   {
    "at": "2026-12-23T22:51:29+08:00",
    "agent": "writer",
@@ -525,6 +493,38 @@
    "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
    "secs": 35.7,
    "story_id": null
+  },
+  {
+   "at": "2026-12-24T07:11:30+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: SK Hynix to Commit $10 Billion to AI, Semiconductor Fund (3 outlet(s), AI: funding 4/5)",
+   "secs": 39.8,
+   "story_id": "20261224-0710-sk-hynix-to-commit-10-billion-to-ai-semi"
+  },
+  {
+   "at": "2026-12-24T07:11:45+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The US$10B fund commitment is the single striking number of the story. · One poster states SK Hynix's US$10B AI and semicond",
+   "secs": 9.7,
+   "story_id": "20261224-0710-sk-hynix-to-commit-10-billion-to-ai-semi"
+  },
+  {
+   "at": "2026-12-24T07:11:45+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261224-0710-sk-hynix-to-commit-10-billion-to-ai-semi"
+  },
+  {
+   "at": "2026-12-24T07:11:58+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 1.6,
+   "story_id": "20261224-0710-sk-hynix-to-commit-10-billion-to-ai-semi"
   }
  ]
 }
