@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-23T15:31:46+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51276572557",
+ "generated_myt": "2026-12-23T15:35:59+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51277400806",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-23T15:31:46+08:00",
-   "secs": 24.6,
-   "action": "31/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-23T15:35:59+08:00",
+   "secs": 15.5,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T03:52:39+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhQ2O4nGhus/",
-   "secs": null,
-   "story_id": "20261223-0351-s-p-downgrades-nvidia-by-one-notch-amid"
-  },
   {
    "at": "2026-12-23T03:56:33+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "31/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "secs": 24.6,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-23T15:35:59+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "secs": 15.5,
    "story_id": null
   }
  ]
