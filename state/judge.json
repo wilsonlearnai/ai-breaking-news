@@ -1,11 +1,4 @@
 {
- "concerns-florida-investigating-privacy-states": {
-  "breaking": true,
-  "type": "legal",
-  "audience_fit": 4,
-  "reason": "Florida joins states investigating Meta's Muse AI agent over privacy concerns.",
-  "outlets": 2
- },
  "commercial-driverless-highways-public-trucking": {
   "breaking": true,
   "type": "launch",
@@ -2097,6 +2090,13 @@
   "type": "policy",
   "audience_fit": 4,
   "reason": "US-China trade truce extended; Trump weighing tighter AI chip export controls, affecting chip supply chains.",
+  "outlets": 2
+ },
+ "$10-billion-hynix-invest-semiconductors": {
+  "breaking": true,
+  "type": "funding",
+  "audience_fit": 4,
+  "reason": "SK Hynix announces new $10 billion investment in AI and semiconductors, just reported.",
   "outlets": 2
  }
 }
