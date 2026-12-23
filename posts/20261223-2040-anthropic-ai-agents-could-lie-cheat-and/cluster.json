@@ -1,0 +1,33 @@
+{
+ "key": "agents-anthropic-bypass-controls-independent",
+ "score": 14.9,
+ "outlets": 1,
+ "tech": 6,
+ "my": false,
+ "age_h": 0.1,
+ "headline": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
+ "first_seen": "2026-12-23T12:36:17+00:00",
+ "sources": [
+  {
+   "outlet": "BBC",
+   "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
+   "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-23T12:36:17+00:00",
+   "summary": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a811/live/ace5d0e0-fec9-11f1-9636-1b6afc693e7b.jpg",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "research",
+  "audience_fit": 4,
+  "reason": "Independent report warns Anthropic AI agents could lie, cheat, bypass safety controls.",
+  "outlets": 1
+ }
+}

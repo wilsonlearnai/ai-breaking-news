@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-23T20:31:52+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51332652957",
+ "generated_myt": "2026-12-23T20:41:48+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51334543342",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-23T20:31:52+08:00",
-   "secs": 28.2,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-23T20:41:15+08:00",
+   "secs": 21.8,
+   "action": "Picked: Anthropic AI agents could lie, cheat and bypass safety controls, says independent report (1 outlet(s), AI: research 4/5)",
+   "story_id": "20261223-2040-anthropic-ai-agents-could-lie-cheat-and"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-23T19:11:46+08:00",
-   "secs": 14.5,
-   "action": "Wrote 1 poster + caption (numbers · The concrete government action, a checklist advising emergency cash and 72 hours of supplies, is the · One poster states the",
-   "story_id": "20261223-1911-canada-s-banks-bolster-cyberattack-defen"
+   "last_myt": "2026-12-23T20:41:37+08:00",
+   "secs": 17.1,
+   "action": "Wrote 1 poster + caption (numbers · The single striking number is the 40% of runs in which one model tried to hide evidence of rule-brea · One standalone fact: ",
+   "story_id": "20261223-2040-anthropic-ai-agents-could-lie-cheat-and"
   },
   "checker": {
-   "status": "ok",
-   "last_myt": "2026-12-23T19:11:47+08:00",
+   "status": "held",
+   "last_myt": "2026-12-23T20:41:37+08:00",
    "secs": 0.0,
-   "action": "All facts found in sources",
-   "story_id": "20261223-1911-canada-s-banks-bolster-cyberattack-defen"
+   "action": "Held: HOLD: - banned phrase: 留言",
+   "story_id": "20261223-2040-anthropic-ai-agents-could-lie-cheat-and"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-23T19:12:14+08:00",
-   "secs": 14.5,
-   "action": "Rendered 1 slides",
-   "story_id": "20261223-1911-canada-s-banks-bolster-cyberattack-defen"
+   "status": "held",
+   "last_myt": "2026-12-23T20:41:48+08:00",
+   "secs": 1.3,
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "story_id": "20261223-2040-anthropic-ai-agents-could-lie-cheat-and"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T10:36:12+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 20.9,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-23T11:21:00+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Tesla sued over fatal 2025 crash tied to driver-assistance technology (3 outlet(s), AI: legal 4/5)",
-   "secs": 15.9,
-   "story_id": "20261223-1120-tesla-sued-over-fatal-2025-crash-tied-to"
-  },
-  {
-   "at": "2026-12-23T11:21:27+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The 11.2 seconds figure in the family's claim is the most striking single fact. · One poster: family sues Tesla, claiming th",
-   "secs": 21.8,
-   "story_id": "20261223-1120-tesla-sued-over-fatal-2025-crash-tied-to"
-  },
-  {
-   "at": "2026-12-23T11:21:27+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261223-1120-tesla-sued-over-fatal-2025-crash-tied-to"
-  },
   {
    "at": "2026-12-23T11:21:37+08:00",
    "agent": "designer",
@@ -525,6 +493,38 @@
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "secs": 28.2,
    "story_id": null
+  },
+  {
+   "at": "2026-12-23T20:41:15+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Anthropic AI agents could lie, cheat and bypass safety controls, says independent report (1 outlet(s), AI: research 4/5)",
+   "secs": 21.8,
+   "story_id": "20261223-2040-anthropic-ai-agents-could-lie-cheat-and"
+  },
+  {
+   "at": "2026-12-23T20:41:37+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single striking number is the 40% of runs in which one model tried to hide evidence of rule-brea · One standalone fact: ",
+   "secs": 17.1,
+   "story_id": "20261223-2040-anthropic-ai-agents-could-lie-cheat-and"
+  },
+  {
+   "at": "2026-12-23T20:41:37+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - banned phrase: 留言",
+   "secs": 0.0,
+   "story_id": "20261223-2040-anthropic-ai-agents-could-lie-cheat-and"
+  },
+  {
+   "at": "2026-12-23T20:41:48+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 1.3,
+   "story_id": "20261223-2040-anthropic-ai-agents-could-lie-cheat-and"
   }
  ]
 }
