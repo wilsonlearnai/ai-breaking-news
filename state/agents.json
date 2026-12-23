@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-23T11:21:37+08:00",
+ "generated_myt": "2026-12-23T11:21:42+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51236636956",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261223-1031-trump-leaves-open-whether-he-ll-sign-ai"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-23T10:32:57+08:00",
+   "status": "held",
+   "last_myt": "2026-12-23T11:21:42+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhRkCF1Ce-Q/",
-   "story_id": "20261223-1031-trump-leaves-open-whether-he-ll-sign-ai"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261223-1120-tesla-sued-over-fatal-2025-crash-tied-to"
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T03:02:36+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single concrete action is Nvidia keeping ownership of some AI chip systems and renting them out · One standalone fact: H",
-   "secs": 15.1,
-   "story_id": "20261223-0301-nvidia-ceo-huang-details-compliance-over"
-  },
   {
    "at": "2026-12-23T03:02:36+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 1.2,
+   "story_id": "20261223-1120-tesla-sued-over-fatal-2025-crash-tied-to"
+  },
+  {
+   "at": "2026-12-23T11:21:42+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261223-1120-tesla-sued-over-fatal-2025-crash-tied-to"
   }
  ]
