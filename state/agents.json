@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-23T20:01:50+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51326944977",
+ "generated_myt": "2026-12-23T20:31:52+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51332652957",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-23T20:01:50+08:00",
-   "secs": 41.6,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-23T20:31:52+08:00",
+   "secs": 28.2,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T10:32:57+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhRkCF1Ce-Q/",
-   "secs": null,
-   "story_id": "20261223-1031-trump-leaves-open-whether-he-ll-sign-ai"
-  },
   {
    "at": "2026-12-23T10:36:12+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "secs": 41.6,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-23T20:31:52+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "secs": 28.2,
    "story_id": null
   }
  ]

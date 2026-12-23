@@ -1,18 +1,4 @@
 {
- "27.3-apple-expands-siri-update": {
-  "breaking": true,
-  "type": "launch",
-  "audience_fit": 4,
-  "reason": "Apple released iOS 27.3 with expanded Siri AI and health features.",
-  "outlets": 2
- },
- "alert-banks-governments-high-tech": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 3,
-  "reason": "Explainer on P-256 and quantum threat; no concrete new event stated.",
-  "outlets": 1
- },
  "competition-operate-orders-watchdog-whatsapp": {
   "breaking": true,
   "type": "policy",
@@ -2097,6 +2083,20 @@
   "type": "security",
   "audience_fit": 4,
   "reason": "Canada's banks harden against cyberattack; government tells consumers to keep cash on hand.",
+  "outlets": 2
+ },
+ "anthropic-enters-openai-users-voice": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Trend feature on voice AI competition; no concrete new event.",
+  "outlets": 1
+ },
+ "altman-certainly-description-doesn-real": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Profile and entertainment piece about film depicting Sam Altman; not news.",
   "outlets": 2
  }
 }
