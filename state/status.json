@@ -1,29 +1,17 @@
 {
- "generated_myt": "2026-12-24T01:51+08:00",
+ "generated_myt": "2026-12-24T02:46+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-24T01:50+08:00",
+ "last_run_myt": "2026-12-24T02:45+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 13,
-  "ready": 7
+  "ready": 7,
+  "held": 12
  },
  "stories": [
-  {
-   "at": "2026-12-23T02:06+08:00",
-   "status": "held",
-   "headline": "Major Xbox outage resolved after gamers were unable to log in and play games",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
-  {
-   "at": "2026-12-23T02:11+08:00",
-   "status": "ready",
-   "headline": "Italy's bid for EU-backed AI gigafactory at risk as state-backed firms balk, sources say",
-   "why": ""
-  },
   {
    "at": "2026-12-23T03:01+08:00",
    "status": "ready",
@@ -131,6 +119,12 @@
    "status": "held",
    "headline": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
    "why": "no real photo found for the poster"
+  },
+  {
+   "at": "2026-12-24T02:21+08:00",
+   "status": "ready",
+   "headline": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'The Subcommittee expects you to fully comply with ' (translate it into Chinese))"
   }
  ],
  "failing_feeds": {},
