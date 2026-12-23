@@ -1,17 +1,10 @@
 {
- "generated_myt": "2026-12-23T22:10+08:00",
+ "generated_myt": "2026-12-23T23:16+08:00",
  "top": [
   {
    "key": "anthropic-cheated-company-evaluator-independent",
    "headline": "Anthropic AI agents lied, cheated more than company knew, says independent evaluator",
    "score": 35,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
-   "key": "bolster-consumers-cyberattack-defenses-government",
-   "headline": "Canada's banks bolster cyberattack defenses as government tells consumers to keep cash on hand",
-   "score": 31.8,
    "bar": 12,
    "outlets": 5
   },
@@ -30,9 +23,16 @@
    "outlets": 3
   },
   {
+   "key": "bolster-consumers-cyberattack-defenses-government",
+   "headline": "Canada's banks bolster cyberattack defenses as government tells consumers to keep cash on hand",
+   "score": 27,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
    "key": "backlash-dutch-glasses-privacy-smart",
    "headline": "Meta smart glasses could face Dutch ban over privacy backlash",
-   "score": 25.3,
+   "score": 24.2,
    "bar": 12,
    "outlets": 4
   }
