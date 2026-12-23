@@ -1,11 +1,4 @@
 {
- "chipotle-powered-predicts-restaurants-tool": {
-  "breaking": false,
-  "type": "launch",
-  "audience_fit": 2,
-  "reason": "Chipotle internal AI forecasting tool; minor business product update, limited audience interest.",
-  "outlets": 2
- },
  "blair-build-centres-must-support": {
   "breaking": false,
   "type": "analysis",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "New lawsuit against Tesla over fatal 2025 crash involving driver-assistance technology.",
   "outlets": 3
+ },
+ "experts-humanizing-openai-shows-wedding": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Expert commentary on humanizing AI; opinion piece, no concrete new event.",
+  "outlets": 1
  }
 }

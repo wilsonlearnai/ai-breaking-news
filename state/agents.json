@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-23T11:26:17+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51237415749",
+ "generated_myt": "2026-12-23T12:31:29+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51247532507",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-23T11:26:17+08:00",
-   "secs": 16.1,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-23T12:31:29+08:00",
+   "secs": 33.9,
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T03:03:08+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 14.1,
-   "story_id": "20261223-0301-nvidia-ceo-huang-details-compliance-over"
-  },
   {
    "at": "2026-12-23T03:03:12+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "secs": 16.1,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-23T12:31:29+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "secs": 33.9,
    "story_id": null
   }
  ]
