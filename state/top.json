@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-23T21:01+08:00",
+ "generated_myt": "2026-12-23T21:05+08:00",
  "top": [
   {
    "key": "anthropic-cheated-company-evaluator-independent",
@@ -9,7 +9,7 @@
    "outlets": 5
   },
   {
-   "key": "downgrade-export-lower-nasdaq-nvidia",
+   "key": "curbs-downgrade-export-nasdaq-nvidia",
    "headline": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
    "score": 30,
    "bar": 12,
@@ -32,7 +32,7 @@
   {
    "key": "bolster-consumers-cyberattack-defenses-government",
    "headline": "Canada's banks bolster cyberattack defenses as government tells consumers to keep cash on hand",
-   "score": 25.0,
+   "score": 24.9,
    "bar": 12,
    "outlets": 4
   }
