@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-23T11:21:42+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51236636956",
+ "generated_myt": "2026-12-23T11:26:17+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51237415749",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-23T11:21:00+08:00",
-   "secs": 15.9,
-   "action": "Picked: Tesla sued over fatal 2025 crash tied to driver-assistance technology (3 outlet(s), AI: legal 4/5)",
-   "story_id": "20261223-1120-tesla-sued-over-fatal-2025-crash-tied-to"
+   "last_myt": "2026-12-23T11:26:17+08:00",
+   "secs": 16.1,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T03:02:36+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: \"There's leakages as the technology that we build i\" (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261223-0301-nvidia-ceo-huang-details-compliance-over"
-  },
   {
    "at": "2026-12-23T03:03:08+08:00",
    "agent": "designer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261223-1120-tesla-sued-over-fatal-2025-crash-tied-to"
+  },
+  {
+   "at": "2026-12-23T11:26:17+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "secs": 16.1,
+   "story_id": null
   }
  ]
 }
