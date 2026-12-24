@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-24T15:36:36+08:00",
+ "generated_myt": "2026-12-24T15:36:41+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51537233634",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-24T15:12:06+08:00",
+   "last_myt": "2026-12-24T15:36:41+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261224-1510-malaysia-s-under-16-social-media-ban-fac"
+   "story_id": "20261224-1535-renesas-to-develop-humanoid-chips-with-r"
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T09:32:47+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'This avoids unnecessary disruption to the econ",
-   "secs": 5.0,
-   "story_id": "20261224-0931-us-china-to-extend-trade-truce-for-six-m"
-  },
   {
    "at": "2026-12-24T09:32:55+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 1.6,
+   "story_id": "20261224-1535-renesas-to-develop-humanoid-chips-with-r"
+  },
+  {
+   "at": "2026-12-24T15:36:41+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261224-1535-renesas-to-develop-humanoid-chips-with-r"
   }
  ]
