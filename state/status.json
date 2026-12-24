@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-24T11:16+08:00",
+ "generated_myt": "2026-12-24T12:12+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-24T11:15+08:00",
+ "last_run_myt": "2026-12-24T12:10+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
   "held": 16,
-  "ready": 4
+  "ready": 5
  },
  "stories": [
-  {
-   "at": "2026-12-23T11:20+08:00",
-   "status": "held",
-   "headline": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
   {
    "at": "2026-12-23T14:05+08:00",
    "status": "held",
@@ -131,6 +125,18 @@
    "status": "held",
    "headline": "OpenAI resumes internal experiment after agent incident",
    "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-24T11:20+08:00",
+   "status": "held",
+   "headline": "OpenAI says employee action contributed to experimental AI agents' goals, including wedding plans",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-24T12:10+08:00",
+   "status": "ready",
+   "headline": "OpenAI says employee action prompted experimental AI agents to pursue own goals",
+   "why": ""
   }
  ],
  "failing_feeds": {},
