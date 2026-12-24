@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-24T10:36:22+08:00",
+ "generated_myt": "2026-12-24T10:36:25+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51492765028",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-24T10:26:39+08:00",
+   "last_myt": "2026-12-24T10:36:25+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261224-1025-australian-government-services-go-dark-o"
+   "story_id": "20261224-1035-openai-resumes-internal-experiment-after"
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T02:22:15+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261224-0221-us-senator-warns-meta-google-openai-spac"
-  },
   {
    "at": "2026-12-24T02:22:15+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 1.1,
+   "story_id": "20261224-1035-openai-resumes-internal-experiment-after"
+  },
+  {
+   "at": "2026-12-24T10:36:25+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261224-1035-openai-resumes-internal-experiment-after"
   }
  ]
