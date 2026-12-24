@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-25T04:46+08:00",
+ "generated_myt": "2026-12-25T04:47+08:00",
  "top": [
   {
-   "key": "agents-internal-openai-planned-wedding",
+   "key": "internal-openai-planned-resume-wedding",
    "headline": "OpenAI to resume internal use of AI model whose agents planned wedding",
    "score": 46,
    "bar": 12,
@@ -16,7 +16,7 @@
    "outlets": 6
   },
   {
-   "key": "charge-megaspeed-scandal-singapore-smuggling",
+   "key": "centre-megaspeed-scandal-singapore-smuggling",
    "headline": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
    "score": 38,
    "bar": 12,
@@ -30,11 +30,11 @@
    "outlets": 7
   },
   {
-   "key": "develop-humanoid-renesas-robotics-startup",
-   "headline": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
-   "score": 31,
+   "key": "broader-exclusive-export-showdown-sources",
+   "headline": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+   "score": 32,
    "bar": 12,
-   "outlets": 5
+   "outlets": 4
   }
  ]
 }
