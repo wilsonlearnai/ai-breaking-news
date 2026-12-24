@@ -1,8 +1,15 @@
 {
- "generated_myt": "2026-12-24T10:10+08:00",
+ "generated_myt": "2026-12-24T10:15+08:00",
  "top": [
   {
-   "key": "customer-cybercab-delivers-first-private",
+   "key": "assistance-driver-fatal-technology-tesla",
+   "headline": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+   "score": 26,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "customer-cybercab-delivers-private-tesla",
    "headline": "Tesla delivers its first Cybercab to a private customer",
    "score": 26,
    "bar": 12,
@@ -23,18 +30,11 @@
    "outlets": 4
   },
   {
-   "key": "against-google-retaliation-senator-whistleblower",
+   "key": "against-openai-retaliation-senator-whistleblower",
    "headline": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
    "score": 24,
    "bar": 12,
    "outlets": 3
-  },
-  {
-   "key": "boss-chatgpt-employee-exasperation-management",
-   "headline": "‘Our boss is ChatGPT’: Employee exasperation at management by AI",
-   "score": 23,
-   "bar": 12,
-   "outlets": 4
   }
  ]
 }
