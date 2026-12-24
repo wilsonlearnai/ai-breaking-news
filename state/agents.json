@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-25T00:51:25+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51628446668",
+ "generated_myt": "2026-12-25T01:16:30+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51632461943",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-25T00:51:25+08:00",
-   "secs": 30.6,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-25T01:16:30+08:00",
+   "secs": 38.7,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T12:56:17+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Megaspeed International to be charged with offences linked to alleged criminal proceeds (3 outlet(s), AI: legal 4/5)",
-   "secs": 26.9,
-   "story_id": "20261224-1255-megaspeed-international-to-be-charged-wi"
-  },
   {
    "at": "2026-12-24T12:56:36+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "secs": 30.6,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-25T01:16:30+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "secs": 38.7,
    "story_id": null
   }
  ]

@@ -1,11 +1,4 @@
 {
- "anthropic-humans-longer-point-which": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 3,
-  "reason": "Executive's claim about singularity is opinion, not a concrete new event.",
-  "outlets": 1
- },
  "agent-creative-flow-google-helpful": {
   "breaking": false,
   "type": "launch",
@@ -2097,6 +2090,13 @@
   "type": "analysis",
   "audience_fit": 2,
   "reason": "Investor opinion interview on cybersecurity investing; no concrete new event.",
+  "outlets": 1
+ },
+ "chatbots-people-public-vulnerable-warning": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Charity's call for a public warning on AI chatbots; advocacy, not a concrete major event.",
   "outlets": 1
  }
 }
