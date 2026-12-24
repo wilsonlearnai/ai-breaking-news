@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-24T13:31:47+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51518233370",
+ "generated_myt": "2026-12-24T13:41:10+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51519682910",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-24T13:31:47+08:00",
-   "secs": 25.1,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-24T13:41:10+08:00",
+   "secs": 19.2,
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T06:55:58+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: SK Hynix says it will invest $10 billion in AI, semiconductors (2 outlet(s), AI: funding 4/5)",
-   "secs": 19.9,
-   "story_id": "20261224-0655-sk-hynix-says-it-will-invest-10-billion"
-  },
   {
    "at": "2026-12-24T06:56:09+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "secs": 25.1,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-24T13:41:10+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "secs": 19.2,
    "story_id": null
   }
  ]
