@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-24T08:01+08:00",
+ "generated_myt": "2026-12-24T08:05+08:00",
  "top": [
   {
    "key": "against-google-retaliation-senator-whistleblower",
@@ -16,9 +16,16 @@
    "outlets": 5
   },
   {
+   "key": "backlash-dutch-glasses-privacy-smart",
+   "headline": "Meta smart glasses could face Dutch ban over privacy backlash",
+   "score": 25,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
    "key": "billion-commit-fund-hynix-semiconductor",
    "headline": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund",
-   "score": 23.8,
+   "score": 23.7,
    "bar": 12,
    "outlets": 3
   },
@@ -28,13 +35,6 @@
    "score": 23,
    "bar": 12,
    "outlets": 4
-  },
-  {
-   "key": "control-emphatic-export-passes-unanimously",
-   "headline": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
-   "score": 22,
-   "bar": 12,
-   "outlets": 2
   }
  ]
 }
