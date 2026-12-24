@@ -1,40 +1,40 @@
 {
- "generated_myt": "2026-12-25T04:16+08:00",
+ "generated_myt": "2026-12-25T04:20+08:00",
  "top": [
   {
-   "key": "slowed-spacex-starlink-ukraine-unauthorised",
-   "headline": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-   "score": 48,
-   "bar": 12,
-   "outlets": 7
-  },
-  {
-   "key": "internal-openai-planned-resume-wedding",
+   "key": "agents-internal-planned-resume-wedding",
    "headline": "OpenAI to resume internal use of AI model whose agents planned wedding",
    "score": 46,
    "bar": 12,
    "outlets": 7
   },
   {
-   "key": "charge-megaspeed-scandal-singapore-smuggling",
+   "key": "acknowledges-slowing-spacex-starlink-ukraine",
+   "headline": "SpaceX Acknowledges Slowing Starlink Over Ukraine Drone Use",
+   "score": 40,
+   "bar": 12,
+   "outlets": 6
+  },
+  {
+   "key": "megaspeed-nvidia-scandal-singapore-smuggling",
    "headline": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
    "score": 38,
    "bar": 12,
    "outlets": 6
   },
   {
-   "key": "customer-cybercab-delivers-private-tesla",
+   "key": "customer-cybercab-delivers-first-private",
    "headline": "Tesla delivers its first Cybercab to a private customer",
    "score": 34,
    "bar": 12,
    "outlets": 7
   },
   {
-   "key": "broader-exclusive-showdown-sources-weighs",
-   "headline": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
-   "score": 32,
+   "key": "develop-humanoid-renesas-robotics-startup",
+   "headline": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
+   "score": 31,
    "bar": 12,
-   "outlets": 4
+   "outlets": 5
   }
  ]
 }
