@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-25T05:20+08:00",
+ "generated_myt": "2026-12-25T06:16+08:00",
  "workflow_state": "active",
- "runs_1h": 13,
- "last_run_myt": "2026-12-25T05:20+08:00",
- "runs_24h": 293,
+ "runs_1h": 12,
+ "last_run_myt": "2026-12-25T06:15+08:00",
+ "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
   "held": 13,
-  "ready": 3
+  "ready": 4
  },
  "stories": [
   {
@@ -107,6 +107,12 @@
    "status": "held",
    "headline": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
    "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-25T06:01+08:00",
+   "status": "ready",
+   "headline": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+   "why": ""
   }
  ],
  "failing_feeds": {},
