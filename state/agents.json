@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-24T10:31:05+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51492021944",
+ "generated_myt": "2026-12-24T10:36:22+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51492765028",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-24T10:31:05+08:00",
-   "secs": 14.9,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-24T10:35:57+08:00",
+   "secs": 20.1,
+   "action": "Picked: OpenAI resumes internal experiment after agent incident (3 outlet(s), AI: security 4/5)",
+   "story_id": "20261224-1035-openai-resumes-internal-experiment-after"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-24T10:26:24+08:00",
-   "secs": 11.5,
-   "action": "Wrote 1 poster + caption (numbers · The single concrete fact is Australian government services offline until Jan 4. · One poster states that several Australian ",
-   "story_id": "20261224-1025-australian-government-services-go-dark-o"
+   "last_myt": "2026-12-24T10:36:12+08:00",
+   "secs": 9.8,
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is that OpenAI resumed internal use of the EIM-1 experiment it had halted · One poster states Ope",
+   "story_id": "20261224-1035-openai-resumes-internal-experiment-after"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-24T10:26:24+08:00",
+   "last_myt": "2026-12-24T10:36:12+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261224-1025-australian-government-services-go-dark-o"
+   "story_id": "20261224-1035-openai-resumes-internal-experiment-after"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-24T10:26:35+08:00",
-   "secs": 1.0,
+   "last_myt": "2026-12-24T10:36:22+08:00",
+   "secs": 1.1,
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261224-1025-australian-government-services-go-dark-o"
+   "story_id": "20261224-1035-openai-resumes-internal-experiment-after"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T02:21:38+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single fact is a senator's letters to four named tech CEOs warning against whistleblower retalia · One named actor and o",
-   "secs": 10.6,
-   "story_id": "20261224-0221-us-senator-warns-meta-google-openai-spac"
-  },
-  {
-   "at": "2026-12-24T02:21:38+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'The Subcommittee expects you to fully comply with ' (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261224-0221-us-senator-warns-meta-google-openai-spac"
-  },
-  {
-   "at": "2026-12-24T02:22:04+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 15.7,
-   "story_id": "20261224-0221-us-senator-warns-meta-google-openai-spac"
-  },
-  {
-   "at": "2026-12-24T02:22:08+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'The Subcommittee expects you to fully comply w",
-   "secs": 3.4,
-   "story_id": "20261224-0221-us-senator-warns-meta-google-openai-spac"
-  },
   {
    "at": "2026-12-24T02:22:15+08:00",
    "agent": "writer",
@@ -525,6 +493,38 @@
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "secs": 14.9,
    "story_id": null
+  },
+  {
+   "at": "2026-12-24T10:35:57+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: OpenAI resumes internal experiment after agent incident (3 outlet(s), AI: security 4/5)",
+   "secs": 20.1,
+   "story_id": "20261224-1035-openai-resumes-internal-experiment-after"
+  },
+  {
+   "at": "2026-12-24T10:36:12+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is that OpenAI resumed internal use of the EIM-1 experiment it had halted · One poster states Ope",
+   "secs": 9.8,
+   "story_id": "20261224-1035-openai-resumes-internal-experiment-after"
+  },
+  {
+   "at": "2026-12-24T10:36:12+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261224-1035-openai-resumes-internal-experiment-after"
+  },
+  {
+   "at": "2026-12-24T10:36:22+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 1.1,
+   "story_id": "20261224-1035-openai-resumes-internal-experiment-after"
   }
  ]
 }

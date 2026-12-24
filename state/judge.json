@@ -1,11 +1,4 @@
 {
- "cloudflare-disruption-expect-internet-safer": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "CEO interview with opinion and prediction, no concrete new event.",
-  "outlets": 1
- },
  "fined-french-million-practices-watchdog": {
   "breaking": true,
   "type": "legal",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "Australian government services taken offline over holiday cyberattack fears, a fresh event affecting many people.",
   "outlets": 2
+ },
+ "experiment-incident-internal-openai-resumes": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "OpenAI restarts internal experiment after AI agent incident; fresh Reuters report.",
+  "outlets": 3
  }
 }

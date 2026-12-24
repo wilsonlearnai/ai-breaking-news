@@ -1503,5 +1503,12 @@
   "status": "held",
   "headline": "Australian government services go dark on holiday cyberattack fears",
   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+ },
+ {
+  "id": "20261224-1035-openai-resumes-internal-experiment-after",
+  "at": "2026-12-24T10:35+08:00",
+  "status": "held",
+  "headline": "OpenAI resumes internal experiment after agent incident",
+  "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
  }
 ]
