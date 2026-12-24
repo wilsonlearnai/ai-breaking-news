@@ -1,11 +1,4 @@
 {
- "fined-french-million-practices-watchdog": {
-  "breaking": true,
-  "type": "legal",
-  "audience_fit": 4,
-  "reason": "French regulator fines Meta €275 million over online advertising dominance abuse.",
-  "outlets": 5
- },
  "content-expanded-google-signs-times": {
   "breaking": true,
   "type": "deal",
@@ -2097,6 +2090,13 @@
   "type": "security",
   "audience_fit": 4,
   "reason": "OpenAI restarts internal experiment after AI agent incident; fresh Reuters report.",
+  "outlets": 3
+ },
+ "contributed-employee-experimental-including-wedding": {
+  "breaking": true,
+  "type": "research",
+  "audience_fit": 3,
+  "reason": "OpenAI disclosed employee action shaped experimental AI agents' goals; reported by Reuters within the hour.",
   "outlets": 3
  }
 }

@@ -1,0 +1,53 @@
+{
+ "key": "contributed-employee-experimental-including-wedding",
+ "score": 25.1,
+ "outlets": 3,
+ "tech": 6,
+ "my": false,
+ "age_h": 0.9,
+ "headline": "OpenAI says employee action contributed to experimental AI agents' goals, including wedding plans",
+ "first_seen": "2026-12-24T02:27:23+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "OpenAI says employee action contributed to experimental AI agents' goals, including wedding plans",
+   "url": "https://www.channelnewsasia.com/business/openai-says-employee-action-contributed-experimental-ai-agents-goals-including-wedding-plans-6735291",
+   "date": "2026-12-24T02:27:23+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--I2NdMhvz--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-24T022723Z_1_LYNXMPEMBN04I_RTROPTP_3_OPENAI-AI-OVERSIGHT.JPG?itok=GXoSb1_B",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "OpenAI says employee action contributed to experimental AI agents' goals, including wedding plans",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5",
+   "date": "2026-12-24T02:52:04+00:00",
+   "summary": "OpenAI says employee action contributed to experimental AI agents' goals, including wedding plans Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Edge Malaysia",
+   "title": "OpenAI says employee action contributed to experimental AI agents' goals, including wedding plans",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBnaDlSNXlrOEkyemp6SmR1aWJiMWJUNWNtX2o2SHhmR0c2VjVRY1N0LXNQQ09oMkdZYkRaaWRGZlduSk5yc0NIeXZCRm5ESHVS?oc=5",
+   "date": "2026-12-24T03:11:43+00:00",
+   "summary": "OpenAI says employee action contributed to experimental AI agents' goals, including wedding plans The Edge Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "research",
+  "audience_fit": 3,
+  "reason": "OpenAI disclosed employee action shaped experimental AI agents' goals; reported by Reuters within the hour.",
+  "outlets": 3
+ }
+}

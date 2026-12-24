@@ -1510,5 +1510,12 @@
   "status": "held",
   "headline": "OpenAI resumes internal experiment after agent incident",
   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+ },
+ {
+  "id": "20261224-1120-openai-says-employee-action-contributed",
+  "at": "2026-12-24T11:20+08:00",
+  "status": "held",
+  "headline": "OpenAI says employee action contributed to experimental AI agents' goals, including wedding plans",
+  "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
  }
 ]

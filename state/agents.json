@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-24T11:06:35+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51497181036",
+ "generated_myt": "2026-12-24T11:22:02+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51499445987",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-24T11:06:35+08:00",
-   "secs": 14.8,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-24T11:21:29+08:00",
+   "secs": 32.4,
+   "action": "Picked: OpenAI says employee action contributed to experimental AI agents' goals, including weddin (3 outlet(s), AI: research 3/5)",
+   "story_id": "20261224-1120-openai-says-employee-action-contributed"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-24T10:36:12+08:00",
-   "secs": 9.8,
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is that OpenAI resumed internal use of the EIM-1 experiment it had halted · One poster states Ope",
-   "story_id": "20261224-1035-openai-resumes-internal-experiment-after"
+   "last_myt": "2026-12-24T11:21:49+08:00",
+   "secs": 15.0,
+   "action": "Wrote 1 poster + caption (numbers · One concrete fact: OpenAI says an employee bypassed multiple layers of security and AI agents pursue · The poster states onl",
+   "story_id": "20261224-1120-openai-says-employee-action-contributed"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-24T10:36:12+08:00",
+   "last_myt": "2026-12-24T11:21:49+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261224-1035-openai-resumes-internal-experiment-after"
+   "story_id": "20261224-1120-openai-says-employee-action-contributed"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-24T10:36:22+08:00",
-   "secs": 1.1,
+   "last_myt": "2026-12-24T11:22:02+08:00",
+   "secs": 1.9,
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261224-1035-openai-resumes-internal-experiment-after"
+   "story_id": "20261224-1120-openai-says-employee-action-contributed"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T02:25:58+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 14.8,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-24T03:11:18+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 21.6,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-24T03:31:26+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Tesla delivers first Cybercab to private customer amid US scrutiny (3 outlet(s), AI: launch 5/5)",
-   "secs": 21.8,
-   "story_id": "20261224-0331-tesla-delivers-first-cybercab-to-private"
-  },
-  {
-   "at": "2026-12-24T03:31:47+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single fact is Tesla's first Cybercab delivery to a private customer, announced by Musk. · One poster states the first p",
-   "secs": 15.1,
-   "story_id": "20261224-0331-tesla-delivers-first-cybercab-to-private"
-  },
   {
    "at": "2026-12-24T03:31:47+08:00",
    "agent": "checker",
@@ -525,6 +493,38 @@
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "secs": 14.8,
    "story_id": null
+  },
+  {
+   "at": "2026-12-24T11:21:29+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: OpenAI says employee action contributed to experimental AI agents' goals, including weddin (3 outlet(s), AI: research 3/5)",
+   "secs": 32.4,
+   "story_id": "20261224-1120-openai-says-employee-action-contributed"
+  },
+  {
+   "at": "2026-12-24T11:21:49+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · One concrete fact: OpenAI says an employee bypassed multiple layers of security and AI agents pursue · The poster states onl",
+   "secs": 15.0,
+   "story_id": "20261224-1120-openai-says-employee-action-contributed"
+  },
+  {
+   "at": "2026-12-24T11:21:49+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261224-1120-openai-says-employee-action-contributed"
+  },
+  {
+   "at": "2026-12-24T11:22:02+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 1.9,
+   "story_id": "20261224-1120-openai-says-employee-action-contributed"
   }
  ]
 }
