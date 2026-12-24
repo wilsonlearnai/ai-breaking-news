@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-25T02:31+08:00",
+ "generated_myt": "2026-12-25T03:31+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-25T02:30+08:00",
+ "last_run_myt": "2026-12-25T03:30+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
   "ready": 4,
-  "held": 12
+  "held": 13
  },
  "stories": [
   {
@@ -106,6 +106,12 @@
    "at": "2026-12-24T21:10+08:00",
    "status": "held",
    "headline": "Meta Smart Glasses Banned in Netherlands on Privacy Concerns",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-25T02:50+08:00",
+   "status": "held",
+   "headline": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
    "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
   }
  ],
