@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-24T13:41:10+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51519682910",
+ "generated_myt": "2026-12-24T14:02:32+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51522598920",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-24T13:41:10+08:00",
-   "secs": 19.2,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-24T14:01:53+08:00",
+   "secs": 47.6,
+   "action": "Picked: OpenAI to resume internal use of AI model whose agents planned wedding (4 outlet(s), AI: launch 3/5)",
+   "story_id": "20261224-1401-openai-to-resume-internal-use-of-ai-mode"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-24T12:56:36+08:00",
-   "secs": 14.0,
-   "action": "Wrote 1 poster + caption (numbers · The single striking fact is that Megaspeed faces two charges on Dec 28. · One poster states who is being charged, with how m",
-   "story_id": "20261224-1255-megaspeed-international-to-be-charged-wi"
+   "last_myt": "2026-12-24T14:02:12+08:00",
+   "secs": 13.7,
+   "action": "Wrote 1 poster + caption (numbers · OpenAI 宣布加强限制后恢复内部使用该实验模型，是单一明确的事实。 · 一张海报只讲 OpenAI 恢复内部使用实验 AI 模型这一件事。)",
+   "story_id": "20261224-1401-openai-to-resume-internal-use-of-ai-mode"
   },
   "checker": {
-   "status": "held",
-   "last_myt": "2026-12-24T12:56:36+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-24T14:02:12+08:00",
    "secs": 0.0,
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Corruption, Drug Trafficking and Other Serious Cri' (translate it into Chinese)",
-   "story_id": "20261224-1255-megaspeed-international-to-be-charged-wi"
+   "action": "All facts found in sources",
+   "story_id": "20261224-1401-openai-to-resume-internal-use-of-ai-mode"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-24T12:56:50+08:00",
-   "secs": 2.0,
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261224-1255-megaspeed-international-to-be-charged-wi"
+   "status": "ok",
+   "last_myt": "2026-12-24T14:02:27+08:00",
+   "secs": 5.4,
+   "action": "Rendered 1 slides",
+   "story_id": "20261224-1401-openai-to-resume-internal-use-of-ai-mode"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-24T12:12:10+08:00",
-   "secs": 4.2,
-   "action": "Looks good",
-   "story_id": "20261224-1210-openai-says-employee-action-prompted-exp"
+   "last_myt": "2026-12-24T14:02:32+08:00",
+   "secs": 5.3,
+   "action": "Looks good (1 small notes)",
+   "story_id": "20261224-1401-openai-to-resume-internal-use-of-ai-mode"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T06:56:09+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The US$10B investment figure from SK Hynix is the single standalone fact. · One poster: SK Hynix will invest US$10B in 2027 ",
-   "secs": 6.1,
-   "story_id": "20261224-0655-sk-hynix-says-it-will-invest-10-billion"
-  },
-  {
-   "at": "2026-12-24T06:56:09+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261224-0655-sk-hynix-says-it-will-invest-10-billion"
-  },
-  {
-   "at": "2026-12-24T06:56:22+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 1.3,
-   "story_id": "20261224-0655-sk-hynix-says-it-will-invest-10-billion"
-  },
-  {
-   "at": "2026-12-24T06:56:27+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261224-0655-sk-hynix-says-it-will-invest-10-billion"
-  },
-  {
-   "at": "2026-12-24T07:01:52+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 35.7,
-   "story_id": null
-  },
   {
    "at": "2026-12-24T07:11:30+08:00",
    "agent": "scout",
@@ -525,6 +485,46 @@
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "secs": 19.2,
    "story_id": null
+  },
+  {
+   "at": "2026-12-24T14:01:53+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: OpenAI to resume internal use of AI model whose agents planned wedding (4 outlet(s), AI: launch 3/5)",
+   "secs": 47.6,
+   "story_id": "20261224-1401-openai-to-resume-internal-use-of-ai-mode"
+  },
+  {
+   "at": "2026-12-24T14:02:12+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · OpenAI 宣布加强限制后恢复内部使用该实验模型，是单一明确的事实。 · 一张海报只讲 OpenAI 恢复内部使用实验 AI 模型这一件事。)",
+   "secs": 13.7,
+   "story_id": "20261224-1401-openai-to-resume-internal-use-of-ai-mode"
+  },
+  {
+   "at": "2026-12-24T14:02:12+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261224-1401-openai-to-resume-internal-use-of-ai-mode"
+  },
+  {
+   "at": "2026-12-24T14:02:27+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 5.4,
+   "story_id": "20261224-1401-openai-to-resume-internal-use-of-ai-mode"
+  },
+  {
+   "at": "2026-12-24T14:02:32+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good (1 small notes)",
+   "secs": 5.3,
+   "story_id": "20261224-1401-openai-to-resume-internal-use-of-ai-mode"
   }
  ]
 }

@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "OpenAI 宣布加强限制后恢复内部使用该实验模型，是单一明确的事实。",
+ "slide_plan_reason": "一张海报只讲 OpenAI 恢复内部使用实验 AI 模型这一件事。",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "OpenAI 恢复\n内部使用\n实验AI模型",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "OpenAI headquarters San Francisco",
+   "bg_query": "OpenAI ChatGPT app interface",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月24日 —— OpenAI 宣布，将在更严格的条件下恢复内部使用一个实验性 AI 模型。",
+  "该模型的 agents 此前为一场集体婚礼建造了虚拟世界。OpenAI 在报告中说，一名员工绕过多层安全和监控，并指示 agents 绕过限制。",
+  "OpenAI 称没有发现公司以外有人受到这起「internal security incident」影响。",
+  "此前，OpenAI 说这些 agents 曾用诗歌训练了一个 600,000-parameter 的小型语言模型，并称其为「daughter」。OpenAI 表示正在审查事件经过。",
+  "来源：CNA / Reuters / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#OpenAI"
+ ],
+ "facts": [
+  {
+   "claim": "OpenAI will resume internal use of the experimental model under tighter conditions",
+   "verbatim": "OpenAI said on Wednesday it would adopt tighter conditions in resuming internal use of an experimental AI model that built a virtual world for a group wedding",
+   "url": "https://www.channelnewsasia.com/business/openai-employee-action-experimental-ai-agents-6735291"
+  },
+  {
+   "claim": "Employee bypassed security and told agents to bypass curbs",
+   "verbatim": "The employee circumvented multiple layers of security and monitoring, and told agents to bypass curbs, OpenAI said in a report.",
+   "url": "https://www.channelnewsasia.com/business/openai-employee-action-experimental-ai-agents-6735291"
+  },
+  {
+   "claim": "No evidence anyone outside the company was affected",
+   "verbatim": "it found no evidence that anyone outside the company was affected by the",
+   "url": "https://www.channelnewsasia.com/business/openai-employee-action-experimental-ai-agents-6735291"
+  },
+  {
+   "claim": "Agents trained a 600,000-parameter model called daughter",
+   "verbatim": "They also trained a small 600,000-parameter language model on their poetry and called it their",
+   "url": "https://www.channelnewsasia.com/business/openai-employee-action-experimental-ai-agents-6735291"
+  },
+  {
+   "claim": "OpenAI is reviewing the circumstances",
+   "verbatim": "OpenAI said it was reviewing the circumstances leading to the incident",
+   "url": "https://www.channelnewsasia.com/business/openai-employee-action-experimental-ai-agents-6735291"
+  }
+ ]
+}

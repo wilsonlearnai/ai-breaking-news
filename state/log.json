@@ -1531,5 +1531,12 @@
   "status": "held",
   "headline": "Megaspeed International to be charged with offences linked to alleged criminal proceeds",
   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+ },
+ {
+  "id": "20261224-1401-openai-to-resume-internal-use-of-ai-mode",
+  "at": "2026-12-24T14:01+08:00",
+  "status": "ready",
+  "headline": "OpenAI to resume internal use of AI model whose agents planned wedding",
+  "why": ""
  }
 ]

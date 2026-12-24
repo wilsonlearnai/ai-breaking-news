@@ -1,11 +1,4 @@
 {
- "customer-cyberattack-data-exposed-sainsbury": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 4,
-  "reason": "Sainsbury's confirms customer data exposed in cyberattack.",
-  "outlets": 3
- },
  "assisted-driving-member-states-tesla": {
   "breaking": true,
   "type": "policy",
@@ -2098,5 +2091,12 @@
   "audience_fit": 2,
   "reason": "Feature piece on AI's impact on South Korea; no concrete new event.",
   "outlets": 1
+ },
+ "agents-internal-openai-planned-wedding": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 3,
+  "reason": "OpenAI resumes internal use of an AI model; reported by Reuters 3.6 hours ago.",
+  "outlets": 4
  }
 }

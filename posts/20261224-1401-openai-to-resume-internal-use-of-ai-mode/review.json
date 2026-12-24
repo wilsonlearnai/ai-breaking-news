@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The layout is clean. The headline is fully readable, and there are no cut-off text, blank-area or raw-English problems. The photo is a building that looks like OpenAI's San Francisco headquarters, which fits the story, and it has no logo or watermark cut off. The only issue is a vague, minor headline hook.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "The headline says OpenAI resumed internal use of an experimental AI model. It doesn't say which model or why it matters, and \"恢复\" (resumed) leaves out what was stopped before. A reader has no striking fact to stop on.",
+   "fix": "Name the specific model or the reason it was paused, and add a concrete fact. For example, state what was halted and why it is back."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
