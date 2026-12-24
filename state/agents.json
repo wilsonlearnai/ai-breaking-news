@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-24T10:26:35+08:00",
+ "generated_myt": "2026-12-24T10:26:39+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51491241328",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261224-0931-us-china-to-extend-trade-truce-for-six-m"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-24T09:33:33+08:00",
+   "status": "held",
+   "last_myt": "2026-12-24T10:26:39+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhUCBqyGC75/",
-   "story_id": "20261224-0931-us-china-to-extend-trade-truce-for-six-m"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261224-1025-australian-government-services-go-dark-o"
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T02:01:17+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 15.0,
-   "story_id": null
-  },
   {
    "at": "2026-12-24T02:21:23+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 1.0,
+   "story_id": "20261224-1025-australian-government-services-go-dark-o"
+  },
+  {
+   "at": "2026-12-24T10:26:39+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261224-1025-australian-government-services-go-dark-o"
   }
  ]
