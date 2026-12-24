@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-24T14:20+08:00",
+ "generated_myt": "2026-12-24T14:25+08:00",
  "top": [
   {
-   "key": "internal-openai-planned-resume-wedding",
+   "key": "agents-internal-openai-planned-wedding",
    "headline": "OpenAI to resume internal use of AI model whose agents planned wedding",
-   "score": 31.1,
+   "score": 31.0,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "customer-cybercab-delivers-first-private",
+   "key": "customer-cybercab-delivers-private-tesla",
    "headline": "Tesla delivers its first Cybercab to a private customer",
    "score": 26,
    "bar": 12,
@@ -25,7 +25,7 @@
   {
    "key": "breach-classified-documents-korean-military",
    "headline": "Data breach at South Korean power corp leads to leak of classified military documents",
-   "score": 26.0,
+   "score": 26,
    "bar": 12,
    "outlets": 4
   },
