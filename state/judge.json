@@ -1,11 +1,4 @@
 {
- "bubble-judgement": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 1,
-  "reason": "Essay-style opinion on human judgement and superintelligent AI.",
-  "outlets": 1
- },
  "according-data-really-scientists-use": {
   "breaking": false,
   "type": "research",
@@ -2097,6 +2090,13 @@
   "type": "policy",
   "audience_fit": 4,
   "reason": "SpaceX confirms Starlink speed limits in Ukraine over drone use, new statement 6 hours ago.",
+  "outlets": 1
+ },
+ "altman-greater-moment-oversight-urgent": {
+  "breaking": false,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "Altman repeats call for federal AI oversight; statement, not a concrete new event.”",
   "outlets": 1
  }
 }
