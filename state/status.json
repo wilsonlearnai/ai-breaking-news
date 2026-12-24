@@ -1,29 +1,17 @@
 {
- "generated_myt": "2026-12-24T20:21+08:00",
+ "generated_myt": "2026-12-24T21:16+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-24T20:20+08:00",
+ "last_run_myt": "2026-12-24T21:15+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 14,
+  "held": 15,
   "ready": 5
  },
  "stories": [
-  {
-   "at": "2026-12-23T20:40+08:00",
-   "status": "held",
-   "headline": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
-  {
-   "at": "2026-12-23T20:46+08:00",
-   "status": "held",
-   "headline": "China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
   {
    "at": "2026-12-23T21:50+08:00",
    "status": "held",
@@ -124,6 +112,24 @@
    "at": "2026-12-24T15:35+08:00",
    "status": "held",
    "headline": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-24T20:35+08:00",
+   "status": "held",
+   "headline": "Meta ordered to stop selling smart glasses in the Netherlands",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-24T20:45+08:00",
+   "status": "held",
+   "headline": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-24T21:10+08:00",
+   "status": "held",
+   "headline": "Meta Smart Glasses Banned in Netherlands on Privacy Concerns",
    "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
   }
  ],
