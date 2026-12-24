@@ -1,22 +1,15 @@
 {
- "generated_myt": "2026-12-24T09:50+08:00",
+ "generated_myt": "2026-12-24T09:56+08:00",
  "top": [
   {
-   "key": "despite-extend-months-tensions-trade",
-   "headline": "US, China to extend trade truce for six months despite chip tensions",
-   "score": 36.2,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
-   "key": "assistance-driver-fatal-technology-tesla",
+   "key": "assistance-crash-driver-fatal-technology",
    "headline": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
    "score": 26,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "customer-cybercab-delivers-first-private",
+   "key": "customer-cybercab-delivers-private-tesla",
    "headline": "Tesla delivers its first Cybercab to a private customer",
    "score": 26,
    "bar": 12,
@@ -35,6 +28,13 @@
    "score": 25,
    "bar": 12,
    "outlets": 4
+  },
+  {
+   "key": "against-openai-retaliation-senator-whistleblower",
+   "headline": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+   "score": 24,
+   "bar": 12,
+   "outlets": 3
   }
  ]
 }
