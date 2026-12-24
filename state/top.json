@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-24T18:45+08:00",
+ "generated_myt": "2026-12-24T18:50+08:00",
  "top": [
   {
    "key": "internal-openai-planned-resume-wedding",
    "headline": "OpenAI to resume internal use of AI model whose agents planned wedding",
-   "score": 42,
+   "score": 46,
    "bar": 12,
-   "outlets": 6
+   "outlets": 7
   },
   {
    "key": "develop-humanoid-renesas-robotics-startup",
@@ -30,11 +30,11 @@
    "outlets": 6
   },
   {
-   "key": "healthcare-potentially-residents-singapore-suspected",
-   "headline": "Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached",
-   "score": 26.1,
+   "key": "caution-choppy-higher-inflation-nvidia",
+   "headline": "Wall St ends higher on Nvidia, but trade choppy as inflation data spurs caution",
+   "score": 26,
    "bar": 12,
-   "outlets": 4
+   "outlets": 3
   }
  ]
 }
