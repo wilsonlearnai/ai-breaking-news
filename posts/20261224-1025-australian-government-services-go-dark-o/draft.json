@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single concrete fact is Australian government services offline until Jan 4.",
+ "slide_plan_reason": "One poster states that several Australian government services were taken offline until Jan 4 over cyberattack fears.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "澳洲多项政府服务\n下线至1月4日",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / The Straits Times",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Australian Securities and Investments Commission building",
+   "bg_query": "Woolworths supermarket Australia",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "悉尼，12月24日 —— 澳洲多项政府服务自周三晚间起下线，预计 1月4日 恢复。",
+  "受影响的服务由澳洲金融监管机构、employment ministry、treasury 和税务局运营。",
+  "此举是在 Signals Directorate 警告假期期间人手和监控减少，可能让机构“more exposed”之后。",
+  "澳洲证券与投资委员会表示，暂停在线服务是为了降低 attack surface 和保护系统内的资料。",
+  "此前，澳洲本月遭遇一波网络攻击，据 IronSights 整理的名单，超过 90 个澳洲机构受影响。",
+  "来源：CNA / The Straits Times"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Services offline, back Jan 4, from Wednesday evening",
+   "verbatim": "From Wednesday evening, services run by Australia's financial regulator, employment ministry, treasury and taxation office were unavailable.",
+   "url": "https://www.channelnewsasia.com/world/australia-government-services-down-holiday-cyberattack-fears-6735031"
+  },
+  {
+   "claim": "Back online Jan 4",
+   "verbatim": "Services were planned to go back online on Jan 4 .",
+   "url": "https://www.channelnewsasia.com/world/australia-government-services-down-holiday-cyberattack-fears-6735031"
+  },
+  {
+   "claim": "Signals Directorate warning",
+   "verbatim": "reduced staffing and monitoring over the holiday season risked leaving organisations \"more exposed\" to threats.",
+   "url": "https://www.channelnewsasia.com/world/australia-government-services-down-holiday-cyberattack-fears-6735031"
+  },
+  {
+   "claim": "ASIC statement",
+   "verbatim": "taking \"precautionary measures to reduce its attack surface, exposure to cyber threats, and protect the information held on its systems by temporarily suspending online services\".",
+   "url": "https://www.channelnewsasia.com/world/australia-government-services-down-holiday-cyberattack-fears-6735031"
+  },
+  {
+   "claim": "90 organisations hit",
+   "verbatim": "More than 90 Australian organisations have been hit, according to a list compiled by cybersecurity company IronSights.",
+   "url": "https://www.channelnewsasia.com/world/australia-government-services-down-holiday-cyberattack-fears-6735031"
+  },
+  {
+   "claim": "Wave of attacks this month",
+   "verbatim": "Australia has suffered an unprecedented wave of cyberattacks on businesses and organisations this month.",
+   "url": "https://www.channelnewsasia.com/world/australia-government-services-down-holiday-cyberattack-fears-6735031"
+  }
+ ]
+}

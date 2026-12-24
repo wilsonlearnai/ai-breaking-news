@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-24T10:21:02+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51490493683",
+ "generated_myt": "2026-12-24T10:26:35+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51491241328",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-24T10:21:02+08:00",
-   "secs": 14.7,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-24T10:26:08+08:00",
+   "secs": 21.6,
+   "action": "Picked: Australian government services go dark on holiday cyberattack fears (2 outlet(s), AI: security 4/5)",
+   "story_id": "20261224-1025-australian-government-services-go-dark-o"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-24T09:32:55+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261224-0931-us-china-to-extend-trade-truce-for-six-m"
+   "last_myt": "2026-12-24T10:26:24+08:00",
+   "secs": 11.5,
+   "action": "Wrote 1 poster + caption (numbers · The single concrete fact is Australian government services offline until Jan 4. · One poster states that several Australian ",
+   "story_id": "20261224-1025-australian-government-services-go-dark-o"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-24T09:32:55+08:00",
+   "last_myt": "2026-12-24T10:26:24+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261224-0931-us-china-to-extend-trade-truce-for-six-m"
+   "story_id": "20261224-1025-australian-government-services-go-dark-o"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-24T09:32:42+08:00",
-   "secs": 24.9,
-   "action": "Rendered 1 slides",
-   "story_id": "20261224-0931-us-china-to-extend-trade-truce-for-six-m"
+   "status": "held",
+   "last_myt": "2026-12-24T10:26:35+08:00",
+   "secs": 1.0,
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "story_id": "20261224-1025-australian-government-services-go-dark-o"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T00:53:13+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.0,
-   "story_id": "20261224-0050-asml-plans-lobbying-push-against-u-s-ai"
-  },
-  {
-   "at": "2026-12-24T00:53:17+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261224-0050-asml-plans-lobbying-push-against-u-s-ai"
-  },
-  {
-   "at": "2026-12-24T00:56:01+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 15.6,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-24T01:56:03+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 19.8,
-   "story_id": null
-  },
   {
    "at": "2026-12-24T02:01:17+08:00",
    "agent": "scout",
@@ -525,6 +493,38 @@
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "secs": 14.7,
    "story_id": null
+  },
+  {
+   "at": "2026-12-24T10:26:08+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Australian government services go dark on holiday cyberattack fears (2 outlet(s), AI: security 4/5)",
+   "secs": 21.6,
+   "story_id": "20261224-1025-australian-government-services-go-dark-o"
+  },
+  {
+   "at": "2026-12-24T10:26:24+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single concrete fact is Australian government services offline until Jan 4. · One poster states that several Australian ",
+   "secs": 11.5,
+   "story_id": "20261224-1025-australian-government-services-go-dark-o"
+  },
+  {
+   "at": "2026-12-24T10:26:24+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261224-1025-australian-government-services-go-dark-o"
+  },
+  {
+   "at": "2026-12-24T10:26:35+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 1.0,
+   "story_id": "20261224-1025-australian-government-services-go-dark-o"
   }
  ]
 }

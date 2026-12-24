@@ -1,11 +1,4 @@
 {
- "chip-makers-nvidia-rival-scandal": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 3,
-  "reason": "Speculative analysis of rivals' prospects; the scandal itself isn't detailed as a new event.",
-  "outlets": 1
- },
  "cloudflare-disruption-expect-internet-safer": {
   "breaking": false,
   "type": "analysis",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "US-China trade truce extended six months; chip tensions affect tech supply chains, widely covered.",
   "outlets": 6
+ },
+ "australian-cyberattack-government-holiday-services": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Australian government services taken offline over holiday cyberattack fears, a fresh event affecting many people.",
+  "outlets": 2
  }
 }

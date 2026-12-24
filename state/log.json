@@ -1496,5 +1496,12 @@
   "status": "ready",
   "headline": "US, China to extend trade truce for six months despite chip tensions",
   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'This avoids unnecessary disruption to the economy,' (translate it into Chinese))"
+ },
+ {
+  "id": "20261224-1025-australian-government-services-go-dark-o",
+  "at": "2026-12-24T10:25+08:00",
+  "status": "held",
+  "headline": "Australian government services go dark on holiday cyberattack fears",
+  "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
  }
 ]

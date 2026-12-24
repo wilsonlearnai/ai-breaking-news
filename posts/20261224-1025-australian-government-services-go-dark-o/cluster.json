@@ -1,0 +1,43 @@
+{
+ "key": "australian-cyberattack-government-holiday-services",
+ "score": 14.5,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 3.5,
+ "headline": "Australian government services go dark on holiday cyberattack fears",
+ "first_seen": "2026-12-23T22:55:00+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Australian government services go dark on holiday cyberattack fears",
+   "url": "https://www.channelnewsasia.com/world/australia-government-services-down-holiday-cyberattack-fears-6735031",
+   "date": "2026-12-23T22:55:00+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--4BVe5bzI--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/24/2026-12-21t181344z_273372000_rc2b8oa48zds_rtrmadp_3_netherlands-cybersecurity-court.JPG?itok=e83iZJz3",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Straits Times Tech",
+   "title": "Australian government services go dark on holiday cyberattack fears",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTUtHT0I5czFuR1M3MHQ2djZITlBOODNlUm1WQWh5LVo4SWo5NnhVMDdnelRQUC0zUEFwVUNPMlM5LVFwSjF5QkhHMXNYVmo0T1R3cUZ4RlVmemRGQTJVbUhWOTJXT3Zkcl9tS0dNclpDRjBQWlBjd1Z5Qm5oTkw0ZGhHbklQeWNvc1F5VGE4WE55UFdtdkZUOXJkSHVhZTgwR0xrZG92X090emZ4VDE0QUgxRGVJU0picnBmQWJmNW1hQQ?oc=5",
+   "date": "2026-12-24T01:07:00+00:00",
+   "summary": "Australian government services go dark on holiday cyberattack fears The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Australian government services taken offline over holiday cyberattack fears, a fresh event affecting many people.",
+  "outlets": 2
+ }
+}
