@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-24T16:45+08:00",
+ "generated_myt": "2026-12-24T16:50+08:00",
  "top": [
   {
    "key": "agents-internal-openai-planned-wedding",
@@ -16,7 +16,14 @@
    "outlets": 6
   },
   {
-   "key": "customer-cybercab-delivers-first-private",
+   "key": "broader-exclusive-showdown-sources-weighs",
+   "headline": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+   "score": 32,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "customer-cybercab-delivers-private-tesla",
    "headline": "Tesla delivers its first Cybercab to a private customer",
    "score": 30,
    "bar": 12,
@@ -28,13 +35,6 @@
    "score": 28,
    "bar": 12,
    "outlets": 5
-  },
-  {
-   "key": "caution-choppy-higher-inflation-nvidia",
-   "headline": "Wall St ends higher on Nvidia, but trade choppy as inflation data spurs caution",
-   "score": 26,
-   "bar": 12,
-   "outlets": 3
   }
  ]
 }
