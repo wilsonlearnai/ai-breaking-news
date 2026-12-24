@@ -1,0 +1,53 @@
+{
+ "key": "access-beijing-china-countermeasures-restricting",
+ "score": 21.2,
+ "outlets": 3,
+ "tech": 5,
+ "my": false,
+ "age_h": 2.8,
+ "headline": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures",
+ "first_seen": "2026-12-24T20:31:00+00:00",
+ "sources": [
+  {
+   "outlet": "Straits Times Tech",
+   "title": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObUt5NDhSdFpLVnJOOHk3bV9wdDlielJBWkRERzVXSUEtM1c5TFpXNmxHNGdyMGFGSVY0VWdzZHQzamoyWVBIUkdSUkJvdEw4eWROUFd3aVQtVk5jc1BSUHNsWlZSTWFjUlFkeENlcHpLejFDaGU1X3hXVWU0dGZGbVd3WGhoNFYzdUpTZG44djFiZEZlc201QnhXT2FRZmdOLTd1QkxDeWFsbDZBYTM3WENNdU1SMWdWMVkzbjFENlozZU1vdUJWYmlPaGNWNGtO?oc=5",
+   "date": "2026-12-24T20:31:00+00:00",
+   "summary": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+   "date": "2026-12-24T21:50:57+00:00",
+   "summary": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "Trump to sign Bill restricting China's access to AI chips; Beijing warns of countermeasures",
+   "url": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-warns-countermeasures-6736406",
+   "date": "2026-12-24T23:08:00+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--pAFAfYit--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-24T202905Z_5_LYNXMPEMBN0YM_RTROPTP_3_NVIDIA-CEO-LUTNICK-CHINA.JPG?itok=74CJe2C9",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 5,
+  "reason": "Trump signing bill limiting China's AI chip access; Beijing threatens countermeasures, hitting chip industry.",
+  "outlets": 3
+ }
+}

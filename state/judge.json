@@ -1,11 +1,4 @@
 {
- "chatgpt-load-plugin-private-skills": {
-  "breaking": false,
-  "type": "security",
-  "audience_fit": 1,
-  "reason": "Minor status-page issue affecting some private plugin skills; fix already rolling out.",
-  "outlets": 1
- },
  "coinbase-customers-launches-perpetual-trading": {
   "breaking": true,
   "type": "launch",
@@ -2098,5 +2091,12 @@
   "audience_fit": 5,
   "reason": "Trump to sign bill restricting Chinese access to advanced AI chips; affects chipmakers and markets.",
   "outlets": 1
+ },
+ "access-beijing-china-countermeasures-restricting": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 5,
+  "reason": "Trump signing bill limiting China's AI chip access; Beijing threatens countermeasures, hitting chip industry.",
+  "outlets": 3
  }
 }

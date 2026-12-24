@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "25 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Trump 将签署\n限制中国获取\nAI chip 法案",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "person",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261225-0715-trump-to-sign-bill-restricting-china-s-a/face_DonaldTrump.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "crop": [
+    100,
+    50,
+    15
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261225-0715-trump-to-sign-bill-restricting-china-s-a/photo1.jpg",
+   "bg_credit": "背景：CNA Tech",
+   "_bg_src": "https://dam.mediacorp.sg/image/upload/s--mM5dT_HU--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-24T202905Z_5_LYNXMPEMBN0YM_RTROPTP_3_NVIDIA-CEO-LUTNICK-CHINA.JPG?itok=ZU_NyDJr",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261225-0715-trump-to-sign-bill-restricting-china-s-a/cut_main.png"
+  }
+ ]
+}
