@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-24T12:12:30+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51506699888",
+ "generated_myt": "2026-12-24T12:16:04+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51507427819",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-24T12:11:17+08:00",
-   "secs": 23.4,
-   "action": "Picked: OpenAI says employee action prompted experimental AI agents to pursue own goals (6 outlet(s), AI: research 4/5)",
-   "story_id": "20261224-1210-openai-says-employee-action-prompted-exp"
+   "status": "skipped",
+   "last_myt": "2026-12-24T12:16:04+08:00",
+   "secs": 15.1,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T04:21:12+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 19.2,
-   "story_id": null
-  },
   {
    "at": "2026-12-24T06:16:38+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhUUOkbHPlY/",
    "secs": null,
    "story_id": "20261224-1210-openai-says-employee-action-prompted-exp"
+  },
+  {
+   "at": "2026-12-24T12:16:04+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 15.1,
+   "story_id": null
   }
  ]
 }
