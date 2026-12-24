@@ -1,15 +1,22 @@
 {
- "generated_myt": "2026-12-24T16:25+08:00",
+ "generated_myt": "2026-12-24T16:31+08:00",
  "top": [
   {
    "key": "develop-humanoid-renesas-robotics-startup",
    "headline": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
-   "score": 36.0,
+   "score": 35.9,
    "bar": 12,
    "outlets": 6
   },
   {
-   "key": "customer-cybercab-delivers-first-private",
+   "key": "internal-openai-planned-resume-wedding",
+   "headline": "OpenAI to resume internal use of AI model whose agents planned wedding",
+   "score": 34,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "customer-cybercab-delivers-private-tesla",
    "headline": "Tesla delivers its first Cybercab to a private customer",
    "score": 30,
    "bar": 12,
@@ -28,13 +35,6 @@
    "score": 26,
    "bar": 12,
    "outlets": 3
-  },
-  {
-   "key": "breach-classified-documents-korean-military",
-   "headline": "Data breach at South Korean power corp leads to leak of classified military documents",
-   "score": 26,
-   "bar": 12,
-   "outlets": 4
   }
  ]
 }
