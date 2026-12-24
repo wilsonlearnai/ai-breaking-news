@@ -1,19 +1,19 @@
 {
- "generated_myt": "2026-12-24T11:01+08:00",
+ "generated_myt": "2026-12-24T11:06+08:00",
  "top": [
-  {
-   "key": "alert-cyber-hacks-heightened-singapore",
-   "headline": "Singapore puts banks on heightened alert as cyber hacks rise",
-   "score": 26,
-   "bar": 12,
-   "outlets": 4
-  },
   {
    "key": "customer-cybercab-delivers-first-private",
    "headline": "Tesla delivers its first Cybercab to a private customer",
    "score": 26,
    "bar": 12,
    "outlets": 5
+  },
+  {
+   "key": "caution-choppy-higher-inflation-nvidia",
+   "headline": "Wall St ends higher on Nvidia, but trade choppy as inflation data spurs caution",
+   "score": 26,
+   "bar": 12,
+   "outlets": 3
   },
   {
    "key": "backlash-dutch-glasses-privacy-smart",
