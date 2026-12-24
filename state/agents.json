@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-24T12:56:50+08:00",
+ "generated_myt": "2026-12-24T12:56:54+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51513122720",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261224-1210-openai-says-employee-action-prompted-exp"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-24T12:12:30+08:00",
+   "status": "held",
+   "last_myt": "2026-12-24T12:56:54+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhUUOkbHPlY/",
-   "story_id": "20261224-1210-openai-says-employee-action-prompted-exp"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261224-1255-megaspeed-international-to-be-charged-wi"
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T06:17:19+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261224-0616-u-s-china-extend-trade-truce-by-six-mont"
-  },
   {
    "at": "2026-12-24T06:21:06+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 2.0,
+   "story_id": "20261224-1255-megaspeed-international-to-be-charged-wi"
+  },
+  {
+   "at": "2026-12-24T12:56:54+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261224-1255-megaspeed-international-to-be-charged-wi"
   }
  ]
