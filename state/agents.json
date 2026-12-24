@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-24T14:02:50+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51522598920",
+ "generated_myt": "2026-12-24T14:06:11+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51523314921",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-24T14:01:53+08:00",
-   "secs": 47.6,
-   "action": "Picked: OpenAI to resume internal use of AI model whose agents planned wedding (4 outlet(s), AI: launch 3/5)",
-   "story_id": "20261224-1401-openai-to-resume-internal-use-of-ai-mode"
+   "status": "skipped",
+   "last_myt": "2026-12-24T14:06:11+08:00",
+   "secs": 19.5,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T07:11:45+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The US$10B fund commitment is the single striking number of the story. · One poster states SK Hynix's US$10B AI and semicond",
-   "secs": 9.7,
-   "story_id": "20261224-0710-sk-hynix-to-commit-10-billion-to-ai-semi"
-  },
   {
    "at": "2026-12-24T07:11:45+08:00",
    "agent": "checker",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhUg2ubkYsY/",
    "secs": null,
    "story_id": "20261224-1401-openai-to-resume-internal-use-of-ai-mode"
+  },
+  {
+   "at": "2026-12-24T14:06:11+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 19.5,
+   "story_id": null
   }
  ]
 }
