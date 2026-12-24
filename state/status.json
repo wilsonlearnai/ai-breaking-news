@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-24T13:11+08:00",
+ "generated_myt": "2026-12-24T14:06+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-24T13:10+08:00",
+ "last_run_myt": "2026-12-24T14:05+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 17,
-  "ready": 5
+  "held": 16,
+  "ready": 6
  },
  "stories": [
-  {
-   "at": "2026-12-23T14:05+08:00",
-   "status": "held",
-   "headline": "Singapore’s Cyber Security Agency raises threat alert level; calls for reinforcing of cyber defences",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
   {
    "at": "2026-12-23T14:31+08:00",
    "status": "held",
@@ -143,6 +137,12 @@
    "status": "held",
    "headline": "Megaspeed International to be charged with offences linked to alleged criminal proceeds",
    "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-24T14:01+08:00",
+   "status": "ready",
+   "headline": "OpenAI to resume internal use of AI model whose agents planned wedding",
+   "why": ""
   }
  ],
  "failing_feeds": {},
