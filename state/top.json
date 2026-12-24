@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-24T19:55+08:00",
+ "generated_myt": "2026-12-24T20:01+08:00",
  "top": [
   {
-   "key": "agents-internal-openai-planned-wedding",
+   "key": "internal-openai-planned-resume-wedding",
    "headline": "OpenAI to resume internal use of AI model whose agents planned wedding",
    "score": 46,
    "bar": 12,
@@ -16,7 +16,7 @@
    "outlets": 6
   },
   {
-   "key": "customer-cybercab-delivers-private-tesla",
+   "key": "customer-cybercab-delivers-first-private",
    "headline": "Tesla delivers its first Cybercab to a private customer",
    "score": 34,
    "bar": 12,
@@ -32,7 +32,7 @@
   {
    "key": "healthcare-potentially-residents-singapore-suspected",
    "headline": "Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached",
-   "score": 29.0,
+   "score": 28.9,
    "bar": 12,
    "outlets": 5
   }
