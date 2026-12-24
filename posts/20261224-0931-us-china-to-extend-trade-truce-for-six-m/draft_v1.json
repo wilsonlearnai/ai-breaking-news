@@ -1,0 +1,82 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is the US-China trade truce extended by six months to July 10.",
+ "slide_plan_reason": "One poster states the six-month extension through July 10 and leaves out the chip bill and Cabinet feud.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "美中贸易休战\n延长6个月\n至7月10日",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Donald_Trump",
+   "source": "CNBC / CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Donald Trump Mar-a-Lago",
+   "bg_query": "White House Washington",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿，12月23日 —— 美国与中国同意将贸易休战延长6个月，至7月10日。",
+  "美国财政部长 Scott Bessent 与美国贸易代表 Jamieson Greer 发表联合声明宣布，原定1月10日到期的协议将延长至7月10日。",
+  "「This avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries.」Bessent 与 Greer 在联合声明中说。",
+  "Trump 周三在 Florida 的活动上表示，双方将避免关税进一步升级。中方暂未就此作出官方回应。",
+  "此前，Trump 正在考虑是否签署收紧先进 AI chip 出口管制的两党法案。该延长是自9月以来的第二次。",
+  "来源：CNBC / CNA"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#美中贸易"
+ ],
+ "facts": [
+  {
+   "claim": "US and China extended trade truce by six months",
+   "verbatim": "The U.S. and China agreed Wednesday to extend their trade truce by six months",
+   "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+  },
+  {
+   "claim": "Truce extended from Jan. 10 to July 10 via joint statement by Bessent and Greer",
+   "verbatim": "announced in a joint statement that the agreement, which was set to expire Jan. 10, would be extended through July 10.",
+   "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+  },
+  {
+   "claim": "Bessent and Greer quote",
+   "verbatim": "This avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries,",
+   "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+  },
+  {
+   "claim": "Trump said both sides avoid escalation on tariffs",
+   "verbatim": "Trump said \"both sides will avoid further escalation\" on tariffs",
+   "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+  },
+  {
+   "claim": "China no official comment",
+   "verbatim": "China did not immediately offer official comment on the announcement.",
+   "url": "https://www.channelnewsasia.com/world/us-china-trade-truce-extended-jul-10-6734941"
+  },
+  {
+   "claim": "Trump weighs signing chip export bill",
+   "verbatim": "as President Donald Trump weighs whether to sign sweeping bipartisan legislation tightening U.S. export controls on advanced artificial intelligence chips.",
+   "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+  },
+  {
+   "claim": "Second extension since September",
+   "verbatim": "The extension, the second since September, follows Trump and Xi's fourth in-person meeting this year",
+   "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+  }
+ ]
+}

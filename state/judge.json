@@ -1,11 +1,4 @@
 {
- "computer-control-openai-rolls-talking": {
-  "breaking": true,
-  "type": "launch",
-  "audience_fit": 4,
-  "reason": "OpenAI launches Skydive voice interface for controlling a computer.",
-  "outlets": 1
- },
  "chip-makers-nvidia-rival-scandal": {
   "breaking": false,
   "type": "analysis",
@@ -2098,5 +2091,12 @@
   "audience_fit": 3,
   "reason": "Newsletter on proposed India guidelines; experts commenting, no concrete new rule.",
   "outlets": 1
+ },
+ "despite-extend-months-tensions-trade": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "US-China trade truce extended six months; chip tensions affect tech supply chains, widely covered.",
+  "outlets": 6
  }
 }

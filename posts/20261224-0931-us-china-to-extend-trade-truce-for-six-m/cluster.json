@@ -1,0 +1,83 @@
+{
+ "key": "despite-extend-months-tensions-trade",
+ "score": 40,
+ "outlets": 6,
+ "tech": 5,
+ "my": false,
+ "age_h": 4.1,
+ "headline": "US, China to extend trade truce for six months despite chip tensions",
+ "first_seen": "2026-12-23T21:23:00+00:00",
+ "sources": [
+  {
+   "outlet": "Reuters",
+   "title": "US, China to extend trade truce for six months despite chip tensions",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+   "date": "2026-12-24T00:17:14+00:00",
+   "summary": "US, China to extend trade truce for six months despite chip tensions Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.79
+  },
+  {
+   "outlet": "The Star",
+   "title": "US, China to extend trade truce for six months despite chip tensions",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWEpYalhMd2V3d0JYNEJodnZTNjVjcFRvZW01dnBxQXQ5RDE3YmlnTVR0R1c3WC14cWh3MWlCcDItZThyTG5TbWs2blBzZzRqWHJnQzczeVJsNHRKQnlPODI3aU5PZ2xqT2x4amlDb2hSQkpOYkJMeklrNDRaQUJ1RnJMLVNTY3JLa21UOFlmcXFlRFdCamlQZzVSa0pKbWFEU2FUWUVDZkZEZFFHb1BQcTVfbWZTSHF1Nk9vOG02a0hucUd5OTY4?oc=5",
+   "date": "2026-12-24T01:03:00+00:00",
+   "summary": "US, China to extend trade truce for six months despite chip tensions The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.79
+  },
+  {
+   "outlet": "The Edge Malaysia",
+   "title": "US, China to extend trade truce for six months despite chip tensions",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB4VHZzQ3pSSHA1Uk1aWk5HSFJSV1J4SmR6MElEb1NuUUlkY1c3NWZ3a0xTSmhjN2ZKVEFHWkxjc1p4b1VrUkJERzhtTWhFWGhV?oc=5",
+   "date": "2026-12-24T01:22:30+00:00",
+   "summary": "US, China to extend trade truce for six months despite chip tensions The Edge Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.79
+  },
+  {
+   "outlet": "CNBC",
+   "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+   "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+   "date": "2026-12-23T22:12:49+00:00",
+   "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.71
+  },
+  {
+   "outlet": "Straits Times Tech",
+   "title": "US, China agree to extend trade truce for six months until July 10",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOXY0Z3ZCM3c1b3pXRlNLOWxiVlR4SS0tei16clY2X043dko5STljTHVralFGNUdRWVJjMUhieTh5aUV2T3RJMHI4d1FpZ2s0UllJUlg0ZjlTRjByMnRBcWJnVzNZbGc5SXl3dUpSejE3czNmNWtzRWRDTnh0ajgtNjJCUUlvTm9OZ3FMeHk2YlRUSmZoMDF0cE0zQjdtcHRLTHFPZGhHdzFUWHlD?oc=5",
+   "date": "2026-12-23T22:00:00+00:00",
+   "summary": "US, China agree to extend trade truce for six months until July 10 The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.69
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "US says China trade truce extended until Jul 10",
+   "url": "https://www.channelnewsasia.com/world/us-china-trade-truce-extended-jul-10-6734941",
+   "date": "2026-12-23T21:23:00+00:00",
+   "summary": "Washington said the US and China agreed to a six-month extension of the Busan Agreement, which was due to expire in January.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--twhweYn6--/c_crop,h_561,w_997,x_1,y_17/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/China_APEC_Trump_Taiwan_56728.jpg?itok=NJAORZuO",
+   "readable": true,
+   "rel": 0.57
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "US-China trade truce extended six months; chip tensions affect tech supply chains, widely covered.",
+  "outlets": 6
+ }
+}

@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-24T08:11:17+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51470400650",
+ "generated_myt": "2026-12-24T09:33:07+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51482977992",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-24T08:11:17+08:00",
-   "secs": 27.4,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-24T09:31:50+08:00",
+   "secs": 23.1,
+   "action": "Picked: US, China to extend trade truce for six months despite chip tensions (6 outlet(s), AI: policy 4/5)",
+   "story_id": "20261224-0931-us-china-to-extend-trade-truce-for-six-m"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-24T07:11:45+08:00",
-   "secs": 9.7,
-   "action": "Wrote 1 poster + caption (numbers · The US$10B fund commitment is the single striking number of the story. · One poster states SK Hynix's US$10B AI and semicond",
-   "story_id": "20261224-0710-sk-hynix-to-commit-10-billion-to-ai-semi"
+   "last_myt": "2026-12-24T09:32:55+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261224-0931-us-china-to-extend-trade-truce-for-six-m"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-24T07:11:45+08:00",
+   "last_myt": "2026-12-24T09:32:55+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261224-0710-sk-hynix-to-commit-10-billion-to-ai-semi"
+   "story_id": "20261224-0931-us-china-to-extend-trade-truce-for-six-m"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-24T07:11:58+08:00",
-   "secs": 1.6,
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261224-0710-sk-hynix-to-commit-10-billion-to-ai-semi"
+   "status": "ok",
+   "last_myt": "2026-12-24T09:32:42+08:00",
+   "secs": 24.9,
+   "action": "Rendered 1 slides",
+   "story_id": "20261224-0931-us-china-to-extend-trade-truce-for-six-m"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-24T03:32:33+08:00",
-   "secs": 4.7,
+   "last_myt": "2026-12-24T09:33:07+08:00",
+   "secs": 3.7,
    "action": "Fixed after 1 rewrite",
-   "story_id": "20261224-0331-tesla-delivers-first-cybercab-to-private"
+   "story_id": "20261224-0931-us-china-to-extend-trade-truce-for-six-m"
   },
   "publisher": {
    "status": "held",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T00:06:02+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 15.1,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-24T00:21:10+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
-   "secs": 19.8,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-24T00:26:12+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 19.5,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-24T00:51:10+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia (1 outlet(s), AI: policy 4/5)",
-   "secs": 21.7,
-   "story_id": "20261224-0050-asml-plans-lobbying-push-against-u-s-ai"
-  },
-  {
-   "at": "2026-12-24T00:51:28+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · ASML's own statement on the MATCH Act servicing risk in China is the single clearest sourced fact. · One poster states ASML'",
-   "secs": 12.7,
-   "story_id": "20261224-0050-asml-plans-lobbying-push-against-u-s-ai"
-  },
-  {
-   "at": "2026-12-24T00:51:28+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'does not in itself introduce immediate changes' (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261224-0050-asml-plans-lobbying-push-against-u-s-ai"
-  },
-  {
-   "at": "2026-12-24T00:52:50+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 11.6,
-   "story_id": "20261224-0050-asml-plans-lobbying-push-against-u-s-ai"
-  },
-  {
-   "at": "2026-12-24T00:52:56+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'does not in itself introduce immediate changes",
-   "secs": 5.3,
-   "story_id": "20261224-0050-asml-plans-lobbying-push-against-u-s-ai"
-  },
   {
    "at": "2026-12-24T00:53:12+08:00",
    "agent": "writer",
@@ -525,6 +461,70 @@
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "secs": 27.4,
    "story_id": null
+  },
+  {
+   "at": "2026-12-24T09:31:50+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: US, China to extend trade truce for six months despite chip tensions (6 outlet(s), AI: policy 4/5)",
+   "secs": 23.1,
+   "story_id": "20261224-0931-us-china-to-extend-trade-truce-for-six-m"
+  },
+  {
+   "at": "2026-12-24T09:32:09+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is the US-China trade truce extended by six months to July 10. · One poster states the six-month ",
+   "secs": 13.5,
+   "story_id": "20261224-0931-us-china-to-extend-trade-truce-for-six-m"
+  },
+  {
+   "at": "2026-12-24T09:32:09+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'This avoids unnecessary disruption to the economy,' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261224-0931-us-china-to-extend-trade-truce-for-six-m"
+  },
+  {
+   "at": "2026-12-24T09:32:42+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 24.9,
+   "story_id": "20261224-0931-us-china-to-extend-trade-truce-for-six-m"
+  },
+  {
+   "at": "2026-12-24T09:32:47+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'This avoids unnecessary disruption to the econ",
+   "secs": 5.0,
+   "story_id": "20261224-0931-us-china-to-extend-trade-truce-for-six-m"
+  },
+  {
+   "at": "2026-12-24T09:32:55+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261224-0931-us-china-to-extend-trade-truce-for-six-m"
+  },
+  {
+   "at": "2026-12-24T09:32:55+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261224-0931-us-china-to-extend-trade-truce-for-six-m"
+  },
+  {
+   "at": "2026-12-24T09:33:07+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Fixed after 1 rewrite",
+   "secs": 3.7,
+   "story_id": "20261224-0931-us-china-to-extend-trade-truce-for-six-m"
   }
  ]
 }

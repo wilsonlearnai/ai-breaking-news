@@ -1489,5 +1489,12 @@
   "status": "held",
   "headline": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund",
   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+ },
+ {
+  "id": "20261224-0931-us-china-to-extend-trade-truce-for-six-m",
+  "at": "2026-12-24T09:31+08:00",
+  "status": "ready",
+  "headline": "US, China to extend trade truce for six months despite chip tensions",
+  "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'This avoids unnecessary disruption to the economy,' (translate it into Chinese))"
  }
 ]

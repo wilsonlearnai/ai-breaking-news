@@ -1,0 +1,22 @@
+[
+ {
+  "outlet": "CNBC",
+  "url": "https://image.cnbcfm.com/api/v1/image/108577044-1798064069460-108577044-1798062758728-gettyimages-2295806857-AFP_C8UX3MD.jpeg?v=1798064085&w=1920&h=1080"
+ },
+ {
+  "outlet": "CNA Tech",
+  "url": "https://dam.mediacorp.sg/image/upload/s--fZ-5XW0X--/c_crop,h_561,w_997,x_1,y_17/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/v1/one-cms/core/China_APEC_Trump_Taiwan_56728.jpg?itok=A9kgDe3n"
+ },
+ {
+  "outlet": "CNA Tech",
+  "url": "https://www.channelnewsasia.com/profiles/custom/mediacorp/themes/mc_core_theme/images/google-play.webp",
+  "alt": "",
+  "caption": ""
+ },
+ {
+  "outlet": "CNA Tech",
+  "url": "https://www.channelnewsasia.com/profiles/custom/mediacorp/themes/mc_core_theme/images/app-store.webp",
+  "alt": "",
+  "caption": ""
+ }
+]
