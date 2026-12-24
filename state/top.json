@@ -1,12 +1,19 @@
 {
- "generated_myt": "2026-12-24T09:10+08:00",
+ "generated_myt": "2026-12-24T09:15+08:00",
  "top": [
   {
    "key": "china-despite-extend-months-tensions",
    "headline": "US, China to extend trade truce for six months despite chip tensions",
-   "score": 33.2,
+   "score": 33.1,
    "bar": 12,
    "outlets": 5
+  },
+  {
+   "key": "caution-choppy-higher-inflation-nvidia",
+   "headline": "Wall St ends higher on Nvidia, but trade choppy as inflation data spurs caution",
+   "score": 26.1,
+   "bar": 12,
+   "outlets": 3
   },
   {
    "key": "customer-cybercab-delivers-first-private",
@@ -28,13 +35,6 @@
    "score": 24,
    "bar": 12,
    "outlets": 3
-  },
-  {
-   "key": "boss-chatgpt-employee-exasperation-management",
-   "headline": "‘Our boss is ChatGPT’: Employee exasperation at management by AI",
-   "score": 23,
-   "bar": 12,
-   "outlets": 4
   }
  ]
 }
