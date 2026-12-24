@@ -1,6 +1,20 @@
 {
- "generated_myt": "2026-12-24T11:20+08:00",
+ "generated_myt": "2026-12-24T11:25+08:00",
  "top": [
+  {
+   "key": "contributed-employee-experimental-including-wedding",
+   "headline": "OpenAI says employee action contributed to experimental AI agents' goals, including wedding plans",
+   "score": 33.0,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "breach-classified-documents-korean-military",
+   "headline": "Data breach at South Korean power corp leads to leak of classified military documents",
+   "score": 28.9,
+   "bar": 12,
+   "outlets": 4
+  },
   {
    "key": "customer-cybercab-delivers-first-private",
    "headline": "Tesla delivers its first Cybercab to a private customer",
@@ -16,25 +30,11 @@
    "outlets": 3
   },
   {
-   "key": "contributed-employee-experimental-including-wedding",
-   "headline": "OpenAI says employee action contributed to experimental AI agents' goals, including wedding plans",
-   "score": 25.1,
-   "bar": 12,
-   "outlets": 3
-  },
-  {
    "key": "backlash-dutch-glasses-privacy-smart",
    "headline": "Meta smart glasses could face Dutch ban over privacy backlash",
    "score": 25,
    "bar": 12,
    "outlets": 4
-  },
-  {
-   "key": "against-retaliation-senator-spacex-whistleblower",
-   "headline": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
-   "score": 24,
-   "bar": 12,
-   "outlets": 3
   }
  ]
 }
