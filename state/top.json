@@ -1,6 +1,13 @@
 {
- "generated_myt": "2026-12-24T20:50+08:00",
+ "generated_myt": "2026-12-24T20:55+08:00",
  "top": [
+  {
+   "key": "banned-concerns-glasses-netherlands-privacy",
+   "headline": "Meta Smart Glasses Banned in Netherlands Over Privacy Concerns",
+   "score": 53,
+   "bar": 12,
+   "outlets": 9
+  },
   {
    "key": "slowed-spacex-starlink-ukraine-unauthorised",
    "headline": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
@@ -16,25 +23,18 @@
    "outlets": 7
   },
   {
-   "key": "glasses-netherlands-ordered-selling-smart",
-   "headline": "Meta ordered to stop selling smart glasses in the Netherlands",
-   "score": 41.5,
-   "bar": 12,
-   "outlets": 7
-  },
-  {
-   "key": "develop-humanoid-renesas-robotics-startup",
-   "headline": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
-   "score": 35,
-   "bar": 12,
-   "outlets": 6
-  },
-  {
-   "key": "customer-cybercab-delivers-private-tesla",
+   "key": "customer-cybercab-delivers-first-private",
    "headline": "Tesla delivers its first Cybercab to a private customer",
    "score": 34,
    "bar": 12,
    "outlets": 7
+  },
+  {
+   "key": "broader-exclusive-showdown-sources-weighs",
+   "headline": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+   "score": 32,
+   "bar": 12,
+   "outlets": 4
   }
  ]
 }
