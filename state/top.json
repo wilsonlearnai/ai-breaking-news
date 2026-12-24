@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-24T18:06+08:00",
+ "generated_myt": "2026-12-24T18:10+08:00",
  "top": [
   {
-   "key": "agents-internal-planned-resume-wedding",
+   "key": "agents-internal-openai-planned-wedding",
    "headline": "OpenAI to resume internal use of AI model whose agents planned wedding",
    "score": 42,
    "bar": 12,
@@ -16,6 +16,13 @@
    "outlets": 6
   },
   {
+   "key": "customer-cybercab-delivers-first-private",
+   "headline": "Tesla delivers its first Cybercab to a private customer",
+   "score": 34,
+   "bar": 12,
+   "outlets": 7
+  },
+  {
    "key": "broader-exclusive-export-showdown-sources",
    "headline": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
    "score": 32,
@@ -23,16 +30,9 @@
    "outlets": 4
   },
   {
-   "key": "customer-cybercab-delivers-first-private",
-   "headline": "Tesla delivers its first Cybercab to a private customer",
-   "score": 30,
-   "bar": 12,
-   "outlets": 6
-  },
-  {
    "key": "healthcare-potentially-residents-singapore-suspected",
    "headline": "Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached",
-   "score": 26.8,
+   "score": 26.7,
    "bar": 12,
    "outlets": 4
   }
