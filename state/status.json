@@ -1,14 +1,14 @@
 {
- "generated_myt": "2026-12-24T15:30+08:00",
+ "generated_myt": "2026-12-24T16:26+08:00",
  "workflow_state": "active",
- "runs_1h": 12,
- "last_run_myt": "2026-12-24T15:25+08:00",
- "runs_24h": 292,
+ "runs_1h": 13,
+ "last_run_myt": "2026-12-24T16:25+08:00",
+ "runs_24h": 293,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 16,
+  "held": 17,
   "ready": 6
  },
  "stories": [
@@ -142,6 +142,12 @@
    "at": "2026-12-24T15:10+08:00",
    "status": "held",
    "headline": "Malaysia’s under-16 social media ban: Facebook, Instagram, TikTok and YouTube to roll out age verification from 1 January 2027",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-24T15:35+08:00",
+   "status": "held",
+   "headline": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
    "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
   }
  ],
