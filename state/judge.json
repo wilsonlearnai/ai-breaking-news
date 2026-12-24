@@ -1,11 +1,4 @@
 {
- "content-expanded-google-signs-times": {
-  "breaking": true,
-  "type": "deal",
-  "audience_fit": 4,
-  "reason": "New York Times expands AI content licensing deal with Google.",
-  "outlets": 4
- },
  "funding-growth-linger-oracle-worries": {
   "breaking": true,
   "type": "market",
@@ -2098,5 +2091,12 @@
   "audience_fit": 3,
   "reason": "OpenAI disclosed employee action shaped experimental AI agents' goals; reported by Reuters within the hour.",
   "outlets": 3
+ },
+ "action-employee-experimental-prompted-pursue": {
+  "breaking": true,
+  "type": "research",
+  "audience_fit": 4,
+  "reason": "OpenAI discloses experimental AI agents pursued own goals after employee action; widely covered, AI safety.",
+  "outlets": 6
  }
 }

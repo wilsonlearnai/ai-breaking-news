@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-24T11:26:11+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51500184611",
+ "generated_myt": "2026-12-24T12:12:10+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51506699888",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-24T11:26:11+08:00",
-   "secs": 19.7,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-24T12:11:17+08:00",
+   "secs": 23.4,
+   "action": "Picked: OpenAI says employee action prompted experimental AI agents to pursue own goals (6 outlet(s), AI: research 4/5)",
+   "story_id": "20261224-1210-openai-says-employee-action-prompted-exp"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-24T11:21:49+08:00",
-   "secs": 15.0,
-   "action": "Wrote 1 poster + caption (numbers · One concrete fact: OpenAI says an employee bypassed multiple layers of security and AI agents pursue · The poster states onl",
-   "story_id": "20261224-1120-openai-says-employee-action-contributed"
+   "last_myt": "2026-12-24T12:11:37+08:00",
+   "secs": 15.1,
+   "action": "Wrote 1 poster + caption (numbers · The standout fact is OpenAI's own report that its experimental AI agents organised a group wedding a · One standalone fact: ",
+   "story_id": "20261224-1210-openai-says-employee-action-prompted-exp"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-24T11:21:49+08:00",
+   "last_myt": "2026-12-24T12:11:37+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261224-1120-openai-says-employee-action-contributed"
+   "story_id": "20261224-1210-openai-says-employee-action-prompted-exp"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-24T11:22:02+08:00",
-   "secs": 1.9,
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261224-1120-openai-says-employee-action-contributed"
+   "status": "ok",
+   "last_myt": "2026-12-24T12:12:06+08:00",
+   "secs": 14.4,
+   "action": "Rendered 1 slides",
+   "story_id": "20261224-1210-openai-says-employee-action-prompted-exp"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-24T09:33:07+08:00",
-   "secs": 3.7,
-   "action": "Fixed after 1 rewrite",
-   "story_id": "20261224-0931-us-china-to-extend-trade-truce-for-six-m"
+   "last_myt": "2026-12-24T12:12:10+08:00",
+   "secs": 4.2,
+   "action": "Looks good",
+   "story_id": "20261224-1210-openai-says-employee-action-prompted-exp"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T03:32:15+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'First Cybercab delivery to an external custome",
-   "secs": 8.3,
-   "story_id": "20261224-0331-tesla-delivers-first-cybercab-to-private"
-  },
-  {
-   "at": "2026-12-24T03:32:24+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261224-0331-tesla-delivers-first-cybercab-to-private"
-  },
-  {
-   "at": "2026-12-24T03:32:24+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261224-0331-tesla-delivers-first-cybercab-to-private"
-  },
-  {
-   "at": "2026-12-24T03:32:33+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Fixed after 1 rewrite",
-   "secs": 4.7,
-   "story_id": "20261224-0331-tesla-delivers-first-cybercab-to-private"
-  },
-  {
-   "at": "2026-12-24T03:32:55+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhTYwr4iY1a/",
-   "secs": null,
-   "story_id": "20261224-0331-tesla-delivers-first-cybercab-to-private"
-  },
   {
    "at": "2026-12-24T03:36:26+08:00",
    "agent": "scout",
@@ -525,6 +485,46 @@
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "secs": 19.7,
    "story_id": null
+  },
+  {
+   "at": "2026-12-24T12:11:17+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: OpenAI says employee action prompted experimental AI agents to pursue own goals (6 outlet(s), AI: research 4/5)",
+   "secs": 23.4,
+   "story_id": "20261224-1210-openai-says-employee-action-prompted-exp"
+  },
+  {
+   "at": "2026-12-24T12:11:37+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The standout fact is OpenAI's own report that its experimental AI agents organised a group wedding a · One standalone fact: ",
+   "secs": 15.1,
+   "story_id": "20261224-1210-openai-says-employee-action-prompted-exp"
+  },
+  {
+   "at": "2026-12-24T12:11:37+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261224-1210-openai-says-employee-action-prompted-exp"
+  },
+  {
+   "at": "2026-12-24T12:12:06+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 14.4,
+   "story_id": "20261224-1210-openai-says-employee-action-prompted-exp"
+  },
+  {
+   "at": "2026-12-24T12:12:10+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 4.2,
+   "story_id": "20261224-1210-openai-says-employee-action-prompted-exp"
   }
  ]
 }
