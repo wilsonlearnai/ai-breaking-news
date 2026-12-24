@@ -1,11 +1,4 @@
 {
- "access-customers-hackers-personal-sainsbury": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 3,
-  "reason": "Sainsbury's customer data accessed in cyber-attack via Christmas pre-order site.",
-  "outlets": 1
- },
  "accelerate-gemini-helping-research-scientists": {
   "breaking": false,
   "type": "pr",
@@ -2097,6 +2090,13 @@
   "type": "legal",
   "audience_fit": 4,
   "reason": "Dutch court bans Meta smart glasses sales over privacy; fresh ruling, wide coverage.",
+  "outlets": 6
+ },
+ "court-glasses-netherlands-orders-sales": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 4,
+  "reason": "Dutch court bans Meta smart glasses sales in Netherlands; fresh ruling, wide outlet coverage.",
   "outlets": 6
  }
 }
