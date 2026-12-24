@@ -1,14 +1,14 @@
 {
- "generated_myt": "2026-12-24T12:12+08:00",
+ "generated_myt": "2026-12-24T13:11+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-24T12:10+08:00",
+ "last_run_myt": "2026-12-24T13:10+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 16,
+  "held": 17,
   "ready": 5
  },
  "stories": [
@@ -137,6 +137,12 @@
    "status": "ready",
    "headline": "OpenAI says employee action prompted experimental AI agents to pursue own goals",
    "why": ""
+  },
+  {
+   "at": "2026-12-24T12:55+08:00",
+   "status": "held",
+   "headline": "Megaspeed International to be charged with offences linked to alleged criminal proceeds",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
   }
  ],
  "failing_feeds": {},
