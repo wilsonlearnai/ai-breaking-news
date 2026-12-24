@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-24T14:02:32+08:00",
+ "generated_myt": "2026-12-24T14:02:50+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51522598920",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261224-1401-openai-to-resume-internal-use-of-ai-mode"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-24T12:56:54+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-24T14:02:50+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261224-1255-megaspeed-international-to-be-charged-wi"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhUg2ubkYsY/",
+   "story_id": "20261224-1401-openai-to-resume-internal-use-of-ai-mode"
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T07:11:30+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: SK Hynix to Commit $10 Billion to AI, Semiconductor Fund (3 outlet(s), AI: funding 4/5)",
-   "secs": 39.8,
-   "story_id": "20261224-0710-sk-hynix-to-commit-10-billion-to-ai-semi"
-  },
   {
    "at": "2026-12-24T07:11:45+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good (1 small notes)",
    "secs": 5.3,
+   "story_id": "20261224-1401-openai-to-resume-internal-use-of-ai-mode"
+  },
+  {
+   "at": "2026-12-24T14:02:50+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhUg2ubkYsY/",
+   "secs": null,
    "story_id": "20261224-1401-openai-to-resume-internal-use-of-ai-mode"
   }
  ]
