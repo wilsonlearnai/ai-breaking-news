@@ -1,11 +1,4 @@
 {
- "deceptive-disrupting-operation-recruitment-ukraine": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 4,
-  "reason": "Anthropic disrupted Claude misuse in deceptive Russian recruitment operation for Ukraine war.",
-  "outlets": 1
- },
  "anthropic-blacklist-helping-invested-pentagon": {
   "breaking": true,
   "type": "policy",
@@ -2098,5 +2091,12 @@
   "audience_fit": 2,
   "reason": "Central bank comments on AI affecting rates; macro commentary, not a concrete tech event.}",
   "outlets": 5
+ },
+ "avoid-datacenters-environmental-harms-placing": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Explainer-style feature on offshore datacenters' environmental risks; no concrete new event.",
+  "outlets": 1
  }
 }
