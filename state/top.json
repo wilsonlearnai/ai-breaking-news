@@ -1,13 +1,6 @@
 {
- "generated_myt": "2026-12-24T22:55+08:00",
+ "generated_myt": "2026-12-24T23:01+08:00",
  "top": [
-  {
-   "key": "banned-concerns-glasses-netherlands-privacy",
-   "headline": "Meta Smart Glasses Banned in Netherlands on Privacy Concerns",
-   "score": 74.4,
-   "bar": 12,
-   "outlets": 12
-  },
   {
    "key": "slowed-spacex-starlink-ukraine-unauthorised",
    "headline": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
@@ -23,18 +16,25 @@
    "outlets": 7
   },
   {
-   "key": "customer-cybercab-delivers-first-private",
+   "key": "customer-cybercab-delivers-private-tesla",
    "headline": "Tesla delivers its first Cybercab to a private customer",
    "score": 42,
    "bar": 12,
    "outlets": 8
   },
   {
-   "key": "centre-megaspeed-scandal-singapore-smuggling",
+   "key": "charge-megaspeed-scandal-singapore-smuggling",
    "headline": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
    "score": 34,
    "bar": 12,
    "outlets": 5
+  },
+  {
+   "key": "broader-exclusive-export-showdown-sources",
+   "headline": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+   "score": 32,
+   "bar": 12,
+   "outlets": 4
   }
  ]
 }
