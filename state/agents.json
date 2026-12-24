@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-24T15:12:06+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51533276324",
+ "generated_myt": "2026-12-24T15:16:35+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51534073108",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-24T15:11:32+08:00",
-   "secs": 39.5,
-   "action": "Picked: Malaysia’s under-16 social media ban: Facebook, Instagram, TikTok and YouTube to roll out (5 outlet(s), AI: policy 5/5)",
-   "story_id": "20261224-1510-malaysia-s-under-16-social-media-ban-fac"
+   "last_myt": "2026-12-24T15:16:35+08:00",
+   "secs": 19.2,
+   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T08:11:17+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 27.4,
-   "story_id": null
-  },
   {
    "at": "2026-12-24T09:31:50+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261224-1510-malaysia-s-under-16-social-media-ban-fac"
+  },
+  {
+   "at": "2026-12-24T15:16:35+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
+   "secs": 19.2,
+   "story_id": null
   }
  ]
 }
