@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-24T15:25+08:00",
+ "generated_myt": "2026-12-24T15:31+08:00",
  "top": [
   {
    "key": "caution-choppy-higher-inflation-nvidia",
@@ -16,7 +16,7 @@
    "outlets": 4
   },
   {
-   "key": "action-employee-experimental-prompted-pursue",
+   "key": "action-employee-experimental-openai-prompted",
    "headline": "OpenAI says employee action prompted experimental AI agents to pursue own goals",
    "score": 26,
    "bar": 12,
@@ -32,7 +32,7 @@
   {
    "key": "affecting-factor-highlights-japan-schedule",
    "headline": "Bank of Japan highlights AI as key factor affecting rate-hike schedule",
-   "score": 24.7,
+   "score": 24.6,
    "bar": 12,
    "outlets": 4
   }
