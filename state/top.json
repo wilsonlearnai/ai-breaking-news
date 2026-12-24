@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-24T10:20+08:00",
+ "generated_myt": "2026-12-24T10:30+08:00",
  "top": [
   {
    "key": "customer-cybercab-delivers-private-tesla",
@@ -23,18 +23,18 @@
    "outlets": 4
   },
   {
-   "key": "against-openai-retaliation-senator-whistleblower",
+   "key": "against-google-retaliation-senator-whistleblower",
    "headline": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
    "score": 24,
    "bar": 12,
    "outlets": 3
   },
   {
-   "key": "boss-chatgpt-employee-exasperation-management",
-   "headline": "‘Our boss is ChatGPT’: Employee exasperation at management by AI",
-   "score": 23,
+   "key": "control-emphatic-export-passes-unanimously",
+   "headline": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+   "score": 22,
    "bar": 12,
-   "outlets": 4
+   "outlets": 2
   }
  ]
 }

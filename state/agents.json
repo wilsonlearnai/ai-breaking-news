@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-24T10:26:39+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51491241328",
+ "generated_myt": "2026-12-24T10:31:05+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51492021944",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-24T10:26:08+08:00",
-   "secs": 21.6,
-   "action": "Picked: Australian government services go dark on holiday cyberattack fears (2 outlet(s), AI: security 4/5)",
-   "story_id": "20261224-1025-australian-government-services-go-dark-o"
+   "last_myt": "2026-12-24T10:31:05+08:00",
+   "secs": 14.9,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T02:21:23+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation (2 outlet(s), AI: policy 3/5)",
-   "secs": 21.1,
-   "story_id": "20261224-0221-us-senator-warns-meta-google-openai-spac"
-  },
   {
    "at": "2026-12-24T02:21:38+08:00",
    "agent": "writer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261224-1025-australian-government-services-go-dark-o"
+  },
+  {
+   "at": "2026-12-24T10:31:05+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "secs": 14.9,
+   "story_id": null
   }
  ]
 }
