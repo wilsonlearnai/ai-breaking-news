@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-24T11:10+08:00",
+ "generated_myt": "2026-12-24T11:15+08:00",
  "top": [
   {
-   "key": "customer-cybercab-delivers-private-tesla",
+   "key": "customer-cybercab-delivers-first-private",
    "headline": "Tesla delivers its first Cybercab to a private customer",
    "score": 26,
    "bar": 12,
@@ -32,7 +32,7 @@
   {
    "key": "experiment-incident-internal-openai-resumes",
    "headline": "OpenAI resumes internal experiment after agent incident",
-   "score": 22.3,
+   "score": 22.2,
    "bar": 12,
    "outlets": 3
   }
