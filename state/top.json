@@ -1,10 +1,10 @@
 {
- "generated_myt": "2026-12-24T09:21+08:00",
+ "generated_myt": "2026-12-24T09:25+08:00",
  "top": [
   {
    "key": "china-despite-extend-months-tensions",
    "headline": "US, China to extend trade truce for six months despite chip tensions",
-   "score": 33.0,
+   "score": 33,
    "bar": 12,
    "outlets": 5
   },
@@ -18,7 +18,7 @@
   {
    "key": "caution-choppy-higher-inflation-nvidia",
    "headline": "Wall St ends higher on Nvidia, but trade choppy as inflation data spurs caution",
-   "score": 26.0,
+   "score": 26,
    "bar": 12,
    "outlets": 3
   },
@@ -30,7 +30,7 @@
    "outlets": 4
   },
   {
-   "key": "against-openai-retaliation-senator-whistleblower",
+   "key": "against-google-retaliation-senator-whistleblower",
    "headline": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
    "score": 24,
    "bar": 12,
