@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-25T04:06:01+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51658280732",
+ "generated_myt": "2026-12-25T06:01:57+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51674526030",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-25T04:06:01+08:00",
-   "secs": 15.5,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-25T06:01:20+08:00",
+   "secs": 20.3,
+   "action": "Picked: Trump says he will approve crackdown on Chinese access to advanced AI chips (1 outlet(s), AI: policy 5/5)",
+   "story_id": "20261225-0601-trump-says-he-will-approve-crackdown-on"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-25T03:01:04+08:00",
-   "secs": 15.3,
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is SpaceX's confirmation that it limited satellite speeds in Ukraine in O · One poster states Spa",
-   "story_id": "20261225-0250-musk-s-spacex-says-it-restricted-satelli"
+   "last_myt": "2026-12-25T06:01:38+08:00",
+   "secs": 13.4,
+   "action": "Wrote 1 poster + caption (numbers · Trump 明确表示将签署 AI chip 出口限制法案，是最具体的新闻事实。 · 单一事实：Trump 表示不会否决并将签署国会一致通过的 AI chip 出口限制法案。)",
+   "story_id": "20261225-0601-trump-says-he-will-approve-crackdown-on"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-25T03:01:05+08:00",
+   "last_myt": "2026-12-25T06:01:38+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261225-0250-musk-s-spacex-says-it-restricted-satelli"
+   "story_id": "20261225-0601-trump-says-he-will-approve-crackdown-on"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-25T03:01:14+08:00",
-   "secs": 0.9,
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261225-0250-musk-s-spacex-says-it-restricted-satelli"
+   "status": "ok",
+   "last_myt": "2026-12-25T06:01:54+08:00",
+   "secs": 5.5,
+   "action": "Rendered 1 slides",
+   "story_id": "20261225-0601-trump-says-he-will-approve-crackdown-on"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-24T14:02:32+08:00",
-   "secs": 5.3,
-   "action": "Looks good (1 small notes)",
-   "story_id": "20261224-1401-openai-to-resume-internal-use-of-ai-mode"
+   "last_myt": "2026-12-25T06:01:57+08:00",
+   "secs": 3.2,
+   "action": "Looks good",
+   "story_id": "20261225-0601-trump-says-he-will-approve-crackdown-on"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T14:02:12+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · OpenAI 宣布加强限制后恢复内部使用该实验模型，是单一明确的事实。 · 一张海报只讲 OpenAI 恢复内部使用实验 AI 模型这一件事。)",
-   "secs": 13.7,
-   "story_id": "20261224-1401-openai-to-resume-internal-use-of-ai-mode"
-  },
-  {
-   "at": "2026-12-24T14:02:12+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261224-1401-openai-to-resume-internal-use-of-ai-mode"
-  },
-  {
-   "at": "2026-12-24T14:02:27+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 5.4,
-   "story_id": "20261224-1401-openai-to-resume-internal-use-of-ai-mode"
-  },
-  {
-   "at": "2026-12-24T14:02:32+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good (1 small notes)",
-   "secs": 5.3,
-   "story_id": "20261224-1401-openai-to-resume-internal-use-of-ai-mode"
-  },
-  {
-   "at": "2026-12-24T14:02:50+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhUg2ubkYsY/",
-   "secs": null,
-   "story_id": "20261224-1401-openai-to-resume-internal-use-of-ai-mode"
-  },
   {
    "at": "2026-12-24T14:06:11+08:00",
    "agent": "scout",
@@ -525,6 +485,46 @@
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "secs": 15.5,
    "story_id": null
+  },
+  {
+   "at": "2026-12-25T06:01:20+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Trump says he will approve crackdown on Chinese access to advanced AI chips (1 outlet(s), AI: policy 5/5)",
+   "secs": 20.3,
+   "story_id": "20261225-0601-trump-says-he-will-approve-crackdown-on"
+  },
+  {
+   "at": "2026-12-25T06:01:38+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · Trump 明确表示将签署 AI chip 出口限制法案，是最具体的新闻事实。 · 单一事实：Trump 表示不会否决并将签署国会一致通过的 AI chip 出口限制法案。)",
+   "secs": 13.4,
+   "story_id": "20261225-0601-trump-says-he-will-approve-crackdown-on"
+  },
+  {
+   "at": "2026-12-25T06:01:38+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261225-0601-trump-says-he-will-approve-crackdown-on"
+  },
+  {
+   "at": "2026-12-25T06:01:54+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 5.5,
+   "story_id": "20261225-0601-trump-says-he-will-approve-crackdown-on"
+  },
+  {
+   "at": "2026-12-25T06:01:57+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.2,
+   "story_id": "20261225-0601-trump-says-he-will-approve-crackdown-on"
   }
  ]
 }

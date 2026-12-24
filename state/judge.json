@@ -1,11 +1,4 @@
 {
- "according-data-really-scientists-use": {
-  "breaking": false,
-  "type": "research",
-  "audience_fit": 2,
-  "reason": "Company blog research on scientists' AI use; feature-style, not a major new event.",
-  "outlets": 1
- },
  "chatgpt-load-plugin-private-skills": {
   "breaking": false,
   "type": "security",
@@ -2097,6 +2090,13 @@
   "type": "policy",
   "audience_fit": 3,
   "reason": "Altman repeats call for federal AI oversight; statement, not a concrete new event.”",
+  "outlets": 1
+ },
+ "access-advanced-approve-chinese-crackdown": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 5,
+  "reason": "Trump to sign bill restricting Chinese access to advanced AI chips; affects chipmakers and markets.",
   "outlets": 1
  }
 }

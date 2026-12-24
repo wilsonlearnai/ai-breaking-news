@@ -1,0 +1,76 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Trump 明确表示将签署 AI chip 出口限制法案，是最具体的新闻事实。",
+ "slide_plan_reason": "单一事实：Trump 表示不会否决并将签署国会一致通过的 AI chip 出口限制法案。",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Trump 将签署\nAI chip 出口\n限制法案",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Donald_Trump",
+   "source": "The Guardian",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Donald Trump",
+   "bg_query": "United States Capitol",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "12月24日 —— Trump 表示，他将批准限制中国获取美国敏感 chip 技术的措施，并签署新的 AI chip 及芯片制造设备出口限制法案。",
+  "该法案已获国会一致通过。法案赋予国会对先进 chip 出口的权力，并要求企业追踪自己的 chip，以打击走私。",
+  "「我认为这项法案可能引发很多问题，但我会签署。我不会否决。」Trump 在接受 NBC News 电话采访时说。",
+  "中国外交部发言人表示，中国将采取坚决措施维护自身利益。欧盟委员会发言人 Olof Gill 说，欧盟保留所有选项。",
+  "来源：The Guardian"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#AIchip"
+ ],
+ "facts": [
+  {
+   "claim": "Trump will approve crackdown and sign law on AI chip export restrictions",
+   "verbatim": "Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chips and chipmaking equipment.",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+  },
+  {
+   "claim": "Congress unanimously approved",
+   "verbatim": "The new US restrictions had been unanimously approved by Congress",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+  },
+  {
+   "claim": "Trump quote to NBC News",
+   "verbatim": "“I think it’s a bill that can cause lots of problems but I’m going to sign it,” Trump told NBC News in a phone interview. “I’m not going to do a veto.”",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+  },
+  {
+   "claim": "Bill gives Congress power and requires chip tracking",
+   "verbatim": "gives Congress power over advanced chip exports and imposes new regulations for businesses to track their chips to combat smuggling",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+  },
+  {
+   "claim": "China response",
+   "verbatim": "China will take resolute measures to firmly safeguard its sovereignty, security and development interests",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+  },
+  {
+   "claim": "EU keeps options on the table, Olof Gill",
+   "verbatim": "we keep all options on the table to protect our legitimate EU interests,” a European Commission spokesperson, Olof Gill, said in Brussels.",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "access-advanced-approve-chinese-crackdown",
+ "score": 11.7,
+ "outlets": 1,
+ "tech": 5,
+ "my": false,
+ "age_h": 0.3,
+ "headline": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+ "first_seen": "2026-12-24T21:41:34+00:00",
+ "sources": [
+  {
+   "outlet": "The Guardian",
+   "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+   "date": "2026-12-24T21:41:34+00:00",
+   "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chips and chipmaking equipment. The new US restrictions had been unanimously approved by Congress and prompted ⁠by the scandal involving Jensen Huang, AI chip leader Nvidia’s CEO. Continue reading...",
+   "image_url": "https://i.guim.co.uk/img/media/d3a7866cee00d701a5d12b00ded213298af4ce35/1492_1554_4937_3950/master/4937.jpg?width=140&quality=85&auto=format&fit=max&s=d7c2747d00c45c31ded8bbf476b5eb53",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 5,
+  "reason": "Trump to sign bill restricting Chinese access to advanced AI chips; affects chipmakers and markets.",
+  "outlets": 1
+ }
+}
