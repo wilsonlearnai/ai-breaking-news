@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-24T22:11+08:00",
+ "generated_myt": "2026-12-24T23:06+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-24T22:10+08:00",
+ "last_run_myt": "2026-12-24T23:05+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 14,
+  "held": 13,
   "ready": 5
  },
  "stories": [
-  {
-   "at": "2026-12-23T22:50+08:00",
-   "status": "held",
-   "headline": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
   {
    "at": "2026-12-24T00:50+08:00",
    "status": "held",
