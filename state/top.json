@@ -1,6 +1,13 @@
 {
- "generated_myt": "2026-12-24T23:55+08:00",
+ "generated_myt": "2026-12-25T00:01+08:00",
  "top": [
+  {
+   "key": "glasses-netherlands-ordered-selling-smart",
+   "headline": "Meta ordered to stop selling smart glasses in the Netherlands",
+   "score": 74,
+   "bar": 12,
+   "outlets": 12
+  },
   {
    "key": "slowed-spacex-starlink-ukraine-unauthorised",
    "headline": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
@@ -9,32 +16,25 @@
    "outlets": 7
   },
   {
-   "key": "agents-internal-openai-planned-wedding",
+   "key": "despite-extend-months-tensions-truce",
+   "headline": "US, China agree to extend trade truce for six months despite chip tensions",
+   "score": 48,
+   "bar": 12,
+   "outlets": 7
+  },
+  {
+   "key": "agents-internal-planned-resume-wedding",
    "headline": "OpenAI to resume internal use of AI model whose agents planned wedding",
    "score": 46,
    "bar": 12,
    "outlets": 7
   },
   {
-   "key": "customer-cybercab-delivers-first-private",
+   "key": "customer-cybercab-delivers-private-tesla",
    "headline": "Tesla delivers its first Cybercab to a private customer",
    "score": 42,
    "bar": 12,
    "outlets": 8
-  },
-  {
-   "key": "centre-megaspeed-scandal-singapore-smuggling",
-   "headline": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
-   "score": 34,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
-   "key": "broader-exclusive-showdown-sources-weighs",
-   "headline": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
-   "score": 32,
-   "bar": 12,
-   "outlets": 4
   }
  ]
 }
