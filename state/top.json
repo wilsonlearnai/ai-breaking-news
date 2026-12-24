@@ -1,13 +1,6 @@
 {
- "generated_myt": "2026-12-25T07:31+08:00",
+ "generated_myt": "2026-12-25T07:35+08:00",
  "top": [
-  {
-   "key": "agents-internal-planned-resume-wedding",
-   "headline": "OpenAI to resume internal use of AI model whose agents planned wedding",
-   "score": 46,
-   "bar": 12,
-   "outlets": 7
-  },
   {
    "key": "acknowledges-slowing-spacex-starlink-ukraine",
    "headline": "SpaceX Acknowledges Slowing Starlink Over Ukraine Drone Use",
@@ -16,25 +9,32 @@
    "outlets": 6
   },
   {
-   "key": "megaspeed-nvidia-scandal-singapore-smuggling",
-   "headline": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
-   "score": 38,
+   "key": "agents-internal-openai-planned-wedding",
+   "headline": "OpenAI to resume internal use of AI model whose agents planned wedding",
+   "score": 39,
    "bar": 12,
    "outlets": 6
   },
   {
    "key": "breach-classified-documents-korean-military",
    "headline": "Data breach at South Korean power corp leads to leak of classified military documents",
-   "score": 34,
+   "score": 27,
    "bar": 12,
-   "outlets": 5
+   "outlets": 4
   },
   {
    "key": "develop-humanoid-renesas-robotics-startup",
    "headline": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
-   "score": 31,
+   "score": 24,
    "bar": 12,
-   "outlets": 5
+   "outlets": 4
+  },
+  {
+   "key": "bring-charges-criminal-megaspeed-singapore",
+   "headline": "Singapore to Bring Criminal Charges in Megaspeed Probe",
+   "score": 23,
+   "bar": 12,
+   "outlets": 3
   }
  ]
 }
