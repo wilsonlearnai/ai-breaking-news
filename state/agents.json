@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-25T03:01:14+08:00",
+ "generated_myt": "2026-12-25T03:01:18+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51647247681",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-24T21:12:24+08:00",
+   "last_myt": "2026-12-25T03:01:18+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261224-2110-meta-smart-glasses-banned-in-netherlands"
+   "story_id": "20261225-0250-musk-s-spacex-says-it-restricted-satelli"
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T13:01:31+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 23.7,
-   "story_id": null
-  },
   {
    "at": "2026-12-24T13:31:47+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 0.9,
+   "story_id": "20261225-0250-musk-s-spacex-says-it-restricted-satelli"
+  },
+  {
+   "at": "2026-12-25T03:01:18+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261225-0250-musk-s-spacex-says-it-restricted-satelli"
   }
  ]
