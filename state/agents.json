@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-24T07:15:59+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51461464637",
+ "generated_myt": "2026-12-24T08:02:07+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51468816637",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-24T07:15:59+08:00",
-   "secs": 14.8,
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-24T08:02:07+08:00",
+   "secs": 61.3,
+   "action": "31/32 feeds ok · 1 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-23T22:51:46+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 0.9,
-   "story_id": "20261223-2250-trump-reportedly-warns-ai-chip-export-cu"
-  },
   {
    "at": "2026-12-23T22:51:50+08:00",
    "agent": "publisher",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
    "secs": 14.8,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-24T08:02:07+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "31/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "secs": 61.3,
    "story_id": null
   }
  ]
