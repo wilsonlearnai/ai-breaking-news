@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-25T03:31+08:00",
+ "generated_myt": "2026-12-25T04:26+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-25T03:30+08:00",
+ "last_run_myt": "2026-12-25T04:25+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "ready": 4,
-  "held": 13
+  "held": 13,
+  "ready": 3
  },
  "stories": [
-  {
-   "at": "2026-12-24T03:31+08:00",
-   "status": "ready",
-   "headline": "Tesla delivers first Cybercab to private customer amid US scrutiny",
-   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'First Cybercab delivery to an external customer' (translate it into Chinese))"
-  },
   {
    "at": "2026-12-24T06:16+08:00",
    "status": "held",
