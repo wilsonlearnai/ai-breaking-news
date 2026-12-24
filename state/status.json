@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-24T10:21+08:00",
+ "generated_myt": "2026-12-24T11:16+08:00",
  "workflow_state": "active",
- "runs_1h": 13,
- "last_run_myt": "2026-12-24T10:20+08:00",
- "runs_24h": 293,
+ "runs_1h": 12,
+ "last_run_myt": "2026-12-24T11:15+08:00",
+ "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "ready": 5,
-  "held": 14
+  "held": 16,
+  "ready": 4
  },
  "stories": [
-  {
-   "at": "2026-12-23T10:31+08:00",
-   "status": "ready",
-   "headline": "Trump leaves open whether he’ll sign AI chip export control bill",
-   "why": ""
-  },
   {
    "at": "2026-12-23T11:20+08:00",
    "status": "held",
@@ -125,6 +119,18 @@
    "status": "ready",
    "headline": "US, China to extend trade truce for six months despite chip tensions",
    "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'This avoids unnecessary disruption to the economy,' (translate it into Chinese))"
+  },
+  {
+   "at": "2026-12-24T10:25+08:00",
+   "status": "held",
+   "headline": "Australian government services go dark on holiday cyberattack fears",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-24T10:35+08:00",
+   "status": "held",
+   "headline": "OpenAI resumes internal experiment after agent incident",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
   }
  ],
  "failing_feeds": {},
