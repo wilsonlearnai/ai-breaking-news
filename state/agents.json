@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-25T03:01:18+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51647247681",
+ "generated_myt": "2026-12-25T03:06:04+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51649487717",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-25T03:00:44+08:00",
-   "secs": 597.2,
-   "action": "Picked: Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare (1 outlet(s), AI: policy 4/5)",
-   "story_id": "20261225-0250-musk-s-spacex-says-it-restricted-satelli"
+   "last_myt": "2026-12-25T03:06:04+08:00",
+   "secs": 16.0,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T13:31:47+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 25.1,
-   "story_id": null
-  },
   {
    "at": "2026-12-24T13:41:10+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261225-0250-musk-s-spacex-says-it-restricted-satelli"
+  },
+  {
+   "at": "2026-12-25T03:06:04+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "secs": 16.0,
+   "story_id": null
   }
  ]
 }

@@ -1,40 +1,40 @@
 {
- "generated_myt": "2026-12-25T02:50+08:00",
+ "generated_myt": "2026-12-25T03:05+08:00",
  "top": [
   {
-   "key": "banned-concerns-glasses-netherlands-privacy",
-   "headline": "Meta Smart Glasses Banned in Netherlands on Privacy Concerns",
-   "score": 43,
+   "key": "slowed-spacex-starlink-ukraine-unauthorised",
+   "headline": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+   "score": 48,
    "bar": 12,
    "outlets": 7
   },
   {
-   "key": "customer-cybercab-delivers-first-private",
+   "key": "agents-internal-planned-resume-wedding",
+   "headline": "OpenAI to resume internal use of AI model whose agents planned wedding",
+   "score": 46,
+   "bar": 12,
+   "outlets": 7
+  },
+  {
+   "key": "customer-cybercab-delivers-private-tesla",
    "headline": "Tesla delivers its first Cybercab to a private customer",
-   "score": 18,
+   "score": 34,
+   "bar": 12,
+   "outlets": 7
+  },
+  {
+   "key": "broader-exclusive-export-showdown-sources",
+   "headline": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+   "score": 32,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "export-reportedly-scale-trade-warns",
-   "headline": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
-   "score": 17,
+   "key": "develop-humanoid-renesas-robotics-startup",
+   "headline": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
+   "score": 31,
    "bar": 12,
-   "outlets": 2
-  },
-  {
-   "key": "export-extend-months-trade-weighs",
-   "headline": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-   "score": 17,
-   "bar": 12,
-   "outlets": 2
-  },
-  {
-   "key": "christmas-cramer-gifts-great-stocks",
-   "headline": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-   "score": 16.4,
-   "bar": 12,
-   "outlets": 1
+   "outlets": 5
   }
  ]
 }
