@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-24T13:06+08:00",
+ "generated_myt": "2026-12-24T13:11+08:00",
  "top": [
   {
-   "key": "agents-employee-experimental-openai-prompted",
+   "key": "action-employee-experimental-prompted-pursue",
    "headline": "OpenAI says employee action prompted experimental AI agents to pursue own goals",
    "score": 39.3,
    "bar": 12,
@@ -11,7 +11,7 @@
   {
    "key": "breach-classified-documents-korean-military",
    "headline": "Data breach at South Korean power corp leads to leak of classified military documents",
-   "score": 27.3,
+   "score": 27.2,
    "bar": 12,
    "outlets": 4
   },
