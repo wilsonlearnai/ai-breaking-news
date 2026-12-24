@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-24T09:36:01+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51483716429",
+ "generated_myt": "2026-12-24T10:21:02+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51490493683",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-24T09:36:01+08:00",
-   "secs": 15.0,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "status": "ok",
+   "last_myt": "2026-12-24T10:21:02+08:00",
+   "secs": 14.7,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T00:53:13+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 0.8,
-   "story_id": "20261224-0050-asml-plans-lobbying-push-against-u-s-ai"
-  },
   {
    "at": "2026-12-24T00:53:13+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "skipped",
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 15.0,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-24T10:21:02+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "secs": 14.7,
    "story_id": null
   }
  ]
