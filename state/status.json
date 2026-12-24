@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-24T14:06+08:00",
+ "generated_myt": "2026-12-24T15:01+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-24T14:05+08:00",
+ "last_run_myt": "2026-12-24T15:00+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 16,
+  "held": 15,
   "ready": 6
  },
  "stories": [
-  {
-   "at": "2026-12-23T14:31+08:00",
-   "status": "held",
-   "headline": "CapitaStar rewards app back up after data breach; some unauthorised voucher redemptions made",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
   {
    "at": "2026-12-23T17:16+08:00",
    "status": "held",
