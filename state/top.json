@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-24T15:01+08:00",
+ "generated_myt": "2026-12-24T15:06+08:00",
  "top": [
   {
    "key": "caution-choppy-higher-inflation-nvidia",
@@ -16,16 +16,9 @@
    "outlets": 4
   },
   {
-   "key": "agents-employee-experimental-openai-prompted",
+   "key": "agents-employee-experimental-prompted-pursue",
    "headline": "OpenAI says employee action prompted experimental AI agents to pursue own goals",
    "score": 26,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "affecting-factor-highlights-japan-schedule",
-   "headline": "Bank of Japan highlights AI as key factor affecting rate-hike schedule",
-   "score": 25.1,
    "bar": 12,
    "outlets": 4
   },
@@ -33,6 +26,13 @@
    "key": "backlash-dutch-glasses-privacy-smart",
    "headline": "Meta smart glasses could face Dutch ban over privacy backlash",
    "score": 25,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "affecting-factor-highlights-japan-schedule",
+   "headline": "Bank of Japan highlights AI as key factor affecting rate-hike schedule",
+   "score": 25.0,
    "bar": 12,
    "outlets": 4
   }
