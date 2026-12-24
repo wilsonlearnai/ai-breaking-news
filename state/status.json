@@ -1,14 +1,14 @@
 {
- "generated_myt": "2026-12-24T15:01+08:00",
+ "generated_myt": "2026-12-24T15:30+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-24T15:00+08:00",
+ "last_run_myt": "2026-12-24T15:25+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 15,
+  "held": 16,
   "ready": 6
  },
  "stories": [
@@ -137,6 +137,12 @@
    "status": "ready",
    "headline": "OpenAI to resume internal use of AI model whose agents planned wedding",
    "why": ""
+  },
+  {
+   "at": "2026-12-24T15:10+08:00",
+   "status": "held",
+   "headline": "Malaysia’s under-16 social media ban: Facebook, Instagram, TikTok and YouTube to roll out age verification from 1 January 2027",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
   }
  ],
  "failing_feeds": {},
