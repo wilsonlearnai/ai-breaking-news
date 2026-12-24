@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "MY",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is the 1 January 2027 start of age verification on four platforms for under-16s.",
+ "slide_plan_reason": "One poster: four platforms start age verification from 1 January 2027.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "4大平台2027年\n1月1日起\n验证16岁以下",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "SoyaCincau / The Star",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Instagram TikTok YouTube Facebook app icons phone",
+   "bg_query": "Malaysian Communications and Multimedia Commission headquarters",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "吉隆坡，12月24日 —— Facebook、Instagram、TikTok 和 YouTube 将从 2027年1月1日起，在马来西亚逐步推行 Multi-Layered Age Verification（MLAV）措施。",
+  "实施目标在 2027年3月31日前完成。从 2027年1月1日起，16岁以下儿童不得在这四个平台注册新账号。",
+  "通讯部、MCMC、Google、Meta 和 TikTok 今天发表联合声明，称措施将按照 Online Safety Act 2025 下的 Child Protection Code 实施。",
+  "对于现有账号，平台会先进行初步评估，被认定可能未满 16岁或接近 16岁的用户将被要求验证年龄。",
+  "此前，通讯部长 Fahmi Fadzil 在 2025年10月提议把社交媒体账号的最低年龄从 13岁提高到 16岁，该要求已于 2026年6月1日生效。",
+  "来源：SoyaCincau / The Star"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#社交媒体"
+ ],
+ "facts": [
+  {
+   "claim": "Four platforms roll out MLAV from 1 Jan 2027, completion by 31 March 2027",
+   "verbatim": "Starting 1st January 2027, Facebook , Instagram , TikTok and YouTube will progressively roll out Multi-Layered Age Verification (MLAV) measures in Malaysia, with implementation targeted for completion by 31st March 2027.",
+   "url": "https://soyacincau.com/2026/12/24/malaysia-under-16-social-media-ban-age-verification-process-1-jan-2027/"
+  },
+  {
+   "claim": "Under-16s cannot register new accounts from 1 Jan 2027",
+   "verbatim": "From 1st January 2027, children below the age of 16 will not be permitted to register new accounts on the four platforms.",
+   "url": "https://soyacincau.com/2026/12/24/malaysia-under-16-social-media-ban-age-verification-process-1-jan-2027/"
+  },
+  {
+   "claim": "Joint statement on 24 Dec 2026 by ministry, MCMC, Google, Meta, TikTok under CPC/ONSA",
+   "verbatim": "In a joint statement issued today, 24th December 2026, the Ministry of Communications, Malaysian Communications and Multimedia Commission (MCMC), Google, Meta and TikTok announced",
+   "url": "https://soyacincau.com/2026/12/24/malaysia-under-16-social-media-ban-age-verification-process-1-jan-2027/"
+  },
+  {
+   "claim": "Existing accounts assessed, those possibly under 16 asked to verify",
+   "verbatim": "Those identified as potentially under 16 or close to the age of 16 will be asked to verify their age.",
+   "url": "https://soyacincau.com/2026/12/24/malaysia-under-16-social-media-ban-age-verification-process-1-jan-2027/"
+  },
+  {
+   "claim": "Fahmi proposed raising age from 13 to 16 in Oct 2025; effective 1 June 2026",
+   "verbatim": "Communications Minister Fahmi Fadzil had proposed raising the minimum age for social media accounts from 13 to 16 back in October 2025.",
+   "url": "https://soyacincau.com/2026/12/24/malaysia-under-16-social-media-ban-age-verification-process-1-jan-2027/"
+  },
+  {
+   "claim": "Requirement took effect 1 June 2026",
+   "verbatim": "The minimum age requirement subsequently took effect on 1st June 2026",
+   "url": "https://soyacincau.com/2026/12/24/malaysia-under-16-social-media-ban-age-verification-process-1-jan-2027/"
+  }
+ ]
+}

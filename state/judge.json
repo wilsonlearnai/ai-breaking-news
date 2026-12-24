@@ -1,18 +1,4 @@
 {
- "huang-jensen-nvidia-returned-shares": {
-  "breaking": true,
-  "type": "market",
-  "audience_fit": 5,
-  "reason": "Nvidia stock falls 3.1% to lowest close since May 2025, erasing CEO-return gains.",
-  "outlets": 1
- },
- "content-criminalise-designing-lawmakers-produces": {
-  "breaking": true,
-  "type": "policy",
-  "audience_fit": 4,
-  "reason": "EU lawmakers criminalise designing or possessing AI systems that generate child abuse material.",
-  "outlets": 2
- },
  "concerns-funding-growth-payoff-shares": {
   "breaking": true,
   "type": "market",
@@ -2098,5 +2084,19 @@
   "audience_fit": 3,
   "reason": "Expert warning and outlook piece, no concrete new event.",
   "outlets": 1
+ },
+ "access-archives-cultural-public-threatening": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Feature on AI bots straining UK archives; not a concrete new event, UK-focused.",
+  "outlets": 1
+ },
+ "facebook-instagram-january-malaysia-verification": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 5,
+  "reason": "Malaysia confirms platforms' age verification for under-16 social media ban from January 2027.",
+  "outlets": 5
  }
 }

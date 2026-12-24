@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-24T14:51:23+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51530191004",
+ "generated_myt": "2026-12-24T15:12:01+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51533276324",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-24T14:51:23+08:00",
-   "secs": 22.3,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-24T15:11:32+08:00",
+   "secs": 39.5,
+   "action": "Picked: Malaysia’s under-16 social media ban: Facebook, Instagram, TikTok and YouTube to roll out (5 outlet(s), AI: policy 5/5)",
+   "story_id": "20261224-1510-malaysia-s-under-16-social-media-ban-fac"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-24T14:02:12+08:00",
-   "secs": 13.7,
-   "action": "Wrote 1 poster + caption (numbers · OpenAI 宣布加强限制后恢复内部使用该实验模型，是单一明确的事实。 · 一张海报只讲 OpenAI 恢复内部使用实验 AI 模型这一件事。)",
-   "story_id": "20261224-1401-openai-to-resume-internal-use-of-ai-mode"
+   "last_myt": "2026-12-24T15:11:48+08:00",
+   "secs": 10.5,
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is the 1 January 2027 start of age verification on four platforms for und · One poster: four plat",
+   "story_id": "20261224-1510-malaysia-s-under-16-social-media-ban-fac"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-24T14:02:12+08:00",
+   "last_myt": "2026-12-24T15:11:48+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261224-1401-openai-to-resume-internal-use-of-ai-mode"
+   "story_id": "20261224-1510-malaysia-s-under-16-social-media-ban-fac"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-24T14:02:27+08:00",
-   "secs": 5.4,
-   "action": "Rendered 1 slides",
-   "story_id": "20261224-1401-openai-to-resume-internal-use-of-ai-mode"
+   "status": "held",
+   "last_myt": "2026-12-24T15:12:01+08:00",
+   "secs": 3.0,
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "story_id": "20261224-1510-malaysia-s-under-16-social-media-ban-fac"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T07:11:58+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 1.6,
-   "story_id": "20261224-0710-sk-hynix-to-commit-10-billion-to-ai-semi"
-  },
-  {
-   "at": "2026-12-24T07:12:03+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261224-0710-sk-hynix-to-commit-10-billion-to-ai-semi"
-  },
-  {
-   "at": "2026-12-24T07:15:59+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 14.8,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-24T08:02:07+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "31/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 61.3,
-   "story_id": null
-  },
   {
    "at": "2026-12-24T08:06:02+08:00",
    "agent": "scout",
@@ -525,6 +493,38 @@
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "secs": 22.3,
    "story_id": null
+  },
+  {
+   "at": "2026-12-24T15:11:32+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Malaysia’s under-16 social media ban: Facebook, Instagram, TikTok and YouTube to roll out (5 outlet(s), AI: policy 5/5)",
+   "secs": 39.5,
+   "story_id": "20261224-1510-malaysia-s-under-16-social-media-ban-fac"
+  },
+  {
+   "at": "2026-12-24T15:11:48+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is the 1 January 2027 start of age verification on four platforms for und · One poster: four plat",
+   "secs": 10.5,
+   "story_id": "20261224-1510-malaysia-s-under-16-social-media-ban-fac"
+  },
+  {
+   "at": "2026-12-24T15:11:48+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261224-1510-malaysia-s-under-16-social-media-ban-fac"
+  },
+  {
+   "at": "2026-12-24T15:12:01+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 3.0,
+   "story_id": "20261224-1510-malaysia-s-under-16-social-media-ban-fac"
   }
  ]
 }
