@@ -1,11 +1,4 @@
 {
- "anthropic-blacklist-helping-invested-pentagon": {
-  "breaking": true,
-  "type": "policy",
-  "audience_fit": 4,
-  "reason": "Trump cyber chief pick invested in Anthropic after Pentagon blacklisting of the company.",
-  "outlets": 1
- },
  "access-customers-hackers-personal-sainsbury": {
   "breaking": true,
   "type": "security",
@@ -2098,5 +2091,12 @@
   "audience_fit": 2,
   "reason": "Explainer-style feature on offshore datacenters' environmental risks; no concrete new event.",
   "outlets": 1
+ },
+ "glasses-netherlands-ordered-selling-smart": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 4,
+  "reason": "Dutch court bans Meta smart glasses sales over privacy; fresh ruling, wide coverage.",
+  "outlets": 6
  }
 }

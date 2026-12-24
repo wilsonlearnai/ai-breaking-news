@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-24T20:31+08:00",
+ "generated_myt": "2026-12-24T20:35+08:00",
  "top": [
   {
    "key": "slowed-spacex-starlink-ukraine-unauthorised",
@@ -9,11 +9,18 @@
    "outlets": 7
   },
   {
-   "key": "agents-internal-planned-resume-wedding",
+   "key": "internal-openai-planned-resume-wedding",
    "headline": "OpenAI to resume internal use of AI model whose agents planned wedding",
    "score": 46,
    "bar": 12,
    "outlets": 7
+  },
+  {
+   "key": "glasses-netherlands-ordered-selling-smart",
+   "headline": "Meta ordered to stop selling smart glasses in the Netherlands",
+   "score": 37.7,
+   "bar": 12,
+   "outlets": 6
   },
   {
    "key": "develop-humanoid-renesas-robotics-startup",
@@ -23,18 +30,11 @@
    "outlets": 6
   },
   {
-   "key": "customer-cybercab-delivers-first-private",
+   "key": "customer-cybercab-delivers-private-tesla",
    "headline": "Tesla delivers its first Cybercab to a private customer",
    "score": 34,
    "bar": 12,
    "outlets": 7
-  },
-  {
-   "key": "broader-exclusive-export-showdown-sources",
-   "headline": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
-   "score": 32,
-   "bar": 12,
-   "outlets": 4
   }
  ]
 }

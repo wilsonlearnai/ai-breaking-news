@@ -1,0 +1,83 @@
+{
+ "key": "glasses-netherlands-ordered-selling-smart",
+ "score": 37.7,
+ "outlets": 6,
+ "tech": 3,
+ "my": false,
+ "age_h": 1.3,
+ "headline": "Meta ordered to stop selling smart glasses in the Netherlands",
+ "first_seen": "2026-12-24T11:18:26+00:00",
+ "sources": [
+  {
+   "outlet": "The Verge",
+   "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+   "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+   "date": "2026-12-24T12:34:55+00:00",
+   "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to immediately stopping sales of the glasses […]",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.92
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+   "url": "https://www.channelnewsasia.com/business/dutch-court-orders-meta-halt-sales-smart-glasses-in-netherlands-6736061",
+   "date": "2026-12-24T11:18:26+00:00",
+   "summary": "",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.9
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSDB5ZlpYdk9Udnd6QXRISm03c2hpU1diZmpkOXFjU0NMcmdxZm9QSUdqNjV5a3NabGtUaU9VRTNHUGpLdFY0RGt6Rnlxa3RneXhMV0JYajRoVUM5V0NDeVp2X3liaXFiWDhOY1YwajBYWGZLVVRsNUhqM29DTnZNTnBHUFFHcXRSVEdGR1htcGYzYkVHM1NsQVZsLWdFcEt1UzJQOC1ZcWE4QnhPbHVod0lqeloycTM3Qjl4NGRPVDd1NDUx?oc=5",
+   "date": "2026-12-24T11:26:00+00:00",
+   "summary": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.9
+  },
+  {
+   "outlet": "The Star",
+   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSDB5ZlpYdk9Udnd6QXRISm03c2hpU1diZmpkOXFjU0NMcmdxZm9QSUdqNjV5a3NabGtUaU9VRTNHUGpLdFY0RGt6Rnlxa3RneXhMV0JYajRoVUM5V0NDeVp2X3liaXFiWDhOY1YwajBYWGZLVVRsNUhqM29DTnZNTnBHUFFHcXRSVEdGR1htcGYzYkVHM1NsQVZsLWdFcEt1UzJQOC1ZcWE4QnhPbHVod0lqeloycTM3Qjl4NGRPVDd1NDUx?oc=5",
+   "date": "2026-12-24T11:26:00+00:00",
+   "summary": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.9
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands.",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5",
+   "date": "2026-12-24T11:19:56+00:00",
+   "summary": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands. Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.78
+  },
+  {
+   "outlet": "BBC",
+   "title": "Sale of Meta smart glasses banned in Netherlands",
+   "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T12:32:00+00:00",
+   "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da41/live/7948c190-ff94-11f1-857b-116d6e26972c.jpg",
+   "readable": true,
+   "rel": 0.55
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 4,
+  "reason": "Dutch court bans Meta smart glasses sales over privacy; fresh ruling, wide coverage.",
+  "outlets": 6
+ }
+}

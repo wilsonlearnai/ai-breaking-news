@@ -1,0 +1,72 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One court order: Meta must halt smart glasses sales in the Netherlands.",
+ "slide_plan_reason": "The single standalone fact is the Dutch court's order halting Meta's smart glasses sales.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "荷兰法院下令\nMeta 停售\n智能眼镜",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / BBC / The Verge",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Meta Ray-Ban smart glasses",
+   "bg_query": "Amsterdam District Court building",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "阿姆斯特丹，12月24日 —— 荷兰法院下令 Meta 立即停止在荷兰销售其智能眼镜。",
+  "Amsterdam District Court 同时禁止 Meta 处理荷兰居民的录像，或用这些录像训练 AI model。",
+  "若不遵守，Meta 从1月18日起每日面临€10万罚款，上限为€1000万。",
+  "此案由荷兰消费者协会 Consumentenbond 及权益组织 Offlimits 和 The Firewall 提起。",
+  "Meta 表示，该裁决「based on an incorrect assessment of how our products and privacy protections work」，并称将上诉。",
+  "来源：CNA / BBC / The Verge"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Meta"
+ ],
+ "facts": [
+  {
+   "claim": "Dutch court ordered Meta to halt smart glasses sales in the Netherlands",
+   "verbatim": "A Dutch court on Thursday ordered US tech giant Meta to immediately halt sales of its smart glasses in the Netherlands",
+   "url": "https://www.channelnewsasia.com/business/dutch-court-orders-meta-halt-sales-smart-glasses-in-netherlands-6736061"
+  },
+  {
+   "claim": "Court barred processing recordings and AI training",
+   "verbatim": "The Amsterdam District Court also barred Meta from processing recordings of people living in the Netherlands or using them to train artificial intelligence models.",
+   "url": "https://www.channelnewsasia.com/business/dutch-court-orders-meta-halt-sales-smart-glasses-in-netherlands-6736061"
+  },
+  {
+   "claim": "Penalties",
+   "verbatim": "The company faces penalties of €100,000 ($106,750) per day, capped at €10 million, for non-compliance, starting January 18.",
+   "url": "https://www.channelnewsasia.com/business/dutch-court-orders-meta-halt-sales-smart-glasses-in-netherlands-6736061"
+  },
+  {
+   "claim": "Complainants",
+   "verbatim": "The case was brought to the court by consumer association Consumentenbond and rights groups Offlimits and The Firewall.",
+   "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Meta will appeal and its statement",
+   "verbatim": "Meta said it would appeal the interim decision, which it said was \"based on an incorrect assessment of how our products and privacy protections work\".",
+   "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+  }
+ ]
+}

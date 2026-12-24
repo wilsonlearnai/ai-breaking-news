@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-24T20:16:15+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51582922337",
+ "generated_myt": "2026-12-24T20:36:48+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51586165584",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-24T20:16:15+08:00",
-   "secs": 22.0,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-24T20:36:15+08:00",
+   "secs": 25.1,
+   "action": "Picked: Meta ordered to stop selling smart glasses in the Netherlands (6 outlet(s), AI: legal 4/5)",
+   "story_id": "20261224-2035-meta-ordered-to-stop-selling-smart-glass"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-24T15:36:20+08:00",
-   "secs": 7.3,
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Renesas and Atom agreeing to jointly develop humanoid robot chips. · One poster: Renesas and A",
-   "story_id": "20261224-1535-renesas-to-develop-humanoid-chips-with-r"
+   "last_myt": "2026-12-24T20:36:34+08:00",
+   "secs": 13.9,
+   "action": "Wrote 1 poster + caption (numbers · One court order: Meta must halt smart glasses sales in the Netherlands. · The single standalone fact is the Dutch court's or",
+   "story_id": "20261224-2035-meta-ordered-to-stop-selling-smart-glass"
   },
   "checker": {
-   "status": "ok",
-   "last_myt": "2026-12-24T15:36:20+08:00",
+   "status": "held",
+   "last_myt": "2026-12-24T20:36:34+08:00",
    "secs": 0.0,
-   "action": "All facts found in sources",
-   "story_id": "20261224-1535-renesas-to-develop-humanoid-chips-with-r"
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'based on an incorrect assessment of how our produc' (translate it into Chinese)",
+   "story_id": "20261224-2035-meta-ordered-to-stop-selling-smart-glass"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-24T15:36:36+08:00",
-   "secs": 1.6,
+   "last_myt": "2026-12-24T20:36:48+08:00",
+   "secs": 1.9,
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261224-1535-renesas-to-develop-humanoid-chips-with-r"
+   "story_id": "20261224-2035-meta-ordered-to-stop-selling-smart-glass"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T10:26:08+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Australian government services go dark on holiday cyberattack fears (2 outlet(s), AI: security 4/5)",
-   "secs": 21.6,
-   "story_id": "20261224-1025-australian-government-services-go-dark-o"
-  },
-  {
-   "at": "2026-12-24T10:26:24+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single concrete fact is Australian government services offline until Jan 4. · One poster states that several Australian ",
-   "secs": 11.5,
-   "story_id": "20261224-1025-australian-government-services-go-dark-o"
-  },
-  {
-   "at": "2026-12-24T10:26:24+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261224-1025-australian-government-services-go-dark-o"
-  },
-  {
-   "at": "2026-12-24T10:26:35+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 1.0,
-   "story_id": "20261224-1025-australian-government-services-go-dark-o"
-  },
   {
    "at": "2026-12-24T10:26:39+08:00",
    "agent": "publisher",
@@ -525,6 +493,38 @@
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "secs": 22.0,
    "story_id": null
+  },
+  {
+   "at": "2026-12-24T20:36:15+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Meta ordered to stop selling smart glasses in the Netherlands (6 outlet(s), AI: legal 4/5)",
+   "secs": 25.1,
+   "story_id": "20261224-2035-meta-ordered-to-stop-selling-smart-glass"
+  },
+  {
+   "at": "2026-12-24T20:36:34+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · One court order: Meta must halt smart glasses sales in the Netherlands. · The single standalone fact is the Dutch court's or",
+   "secs": 13.9,
+   "story_id": "20261224-2035-meta-ordered-to-stop-selling-smart-glass"
+  },
+  {
+   "at": "2026-12-24T20:36:34+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'based on an incorrect assessment of how our produc' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261224-2035-meta-ordered-to-stop-selling-smart-glass"
+  },
+  {
+   "at": "2026-12-24T20:36:48+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 1.9,
+   "story_id": "20261224-2035-meta-ordered-to-stop-selling-smart-glass"
   }
  ]
 }
