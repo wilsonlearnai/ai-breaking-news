@@ -1,11 +1,4 @@
 {
- "accelerate-gemini-helping-research-scientists": {
-  "breaking": false,
-  "type": "pr",
-  "audience_fit": 2,
-  "reason": "Google blog showcasing how Gemini 4 is used in science; marketing feature, not new event.",
-  "outlets": 1
- },
  "dynamic-machine-programming-weird": {
   "breaking": false,
   "type": "research",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "Dutch court bans Meta smart glasses sales in Netherlands; fresh ruling, wide outlet coverage.",
   "outlets": 6
+ },
+ "banned-concerns-glasses-netherlands-privacy": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 5,
+  "reason": "Dutch court bans Meta smart glasses sales over privacy, widely reported, hours old.",
+  "outlets": 9
  }
 }
