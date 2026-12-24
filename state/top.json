@@ -1,6 +1,13 @@
 {
- "generated_myt": "2026-12-24T10:35+08:00",
+ "generated_myt": "2026-12-24T10:40+08:00",
  "top": [
+  {
+   "key": "experiment-incident-internal-openai-resumes",
+   "headline": "OpenAI resumes internal experiment after agent incident",
+   "score": 26.8,
+   "bar": 12,
+   "outlets": 4
+  },
   {
    "key": "customer-cybercab-delivers-first-private",
    "headline": "Tesla delivers its first Cybercab to a private customer",
@@ -23,16 +30,9 @@
    "outlets": 4
   },
   {
-   "key": "against-openai-retaliation-senator-whistleblower",
+   "key": "against-google-retaliation-senator-whistleblower",
    "headline": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
    "score": 24,
-   "bar": 12,
-   "outlets": 3
-  },
-  {
-   "key": "experiment-incident-internal-openai-resumes",
-   "headline": "OpenAI resumes internal experiment after agent incident",
-   "score": 22.9,
    "bar": 12,
    "outlets": 3
   }
