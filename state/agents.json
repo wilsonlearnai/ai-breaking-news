@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-24T09:33:07+08:00",
+ "generated_myt": "2026-12-24T09:33:33+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51482977992",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261224-0931-us-china-to-extend-trade-truce-for-six-m"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-24T07:12:03+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-24T09:33:33+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261224-0710-sk-hynix-to-commit-10-billion-to-ai-semi"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhUCBqyGC75/",
+   "story_id": "20261224-0931-us-china-to-extend-trade-truce-for-six-m"
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T00:53:12+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261224-0050-asml-plans-lobbying-push-against-u-s-ai"
-  },
   {
    "at": "2026-12-24T00:53:12+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Fixed after 1 rewrite",
    "secs": 3.7,
+   "story_id": "20261224-0931-us-china-to-extend-trade-truce-for-six-m"
+  },
+  {
+   "at": "2026-12-24T09:33:33+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhUCBqyGC75/",
+   "secs": null,
    "story_id": "20261224-0931-us-china-to-extend-trade-truce-for-six-m"
   }
  ]
