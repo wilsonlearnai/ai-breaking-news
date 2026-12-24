@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-24T17:05+08:00",
+ "generated_myt": "2026-12-24T17:11+08:00",
  "top": [
   {
    "key": "internal-openai-planned-resume-wedding",
@@ -11,12 +11,12 @@
   {
    "key": "develop-humanoid-renesas-robotics-startup",
    "headline": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
-   "score": 35.3,
+   "score": 35.2,
    "bar": 12,
    "outlets": 6
   },
   {
-   "key": "broader-exclusive-showdown-sources-weighs",
+   "key": "broader-exclusive-export-showdown-sources",
    "headline": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
    "score": 32,
    "bar": 12,
@@ -30,11 +30,11 @@
    "outlets": 6
   },
   {
-   "key": "affecting-chief-factor-highlights-timing",
-   "headline": "BOJ chief highlights AI as key factor affecting rate-hike pace, timing",
-   "score": 28,
+   "key": "healthcare-potentially-residents-singapore-suspected",
+   "headline": "Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached",
+   "score": 27.7,
    "bar": 12,
-   "outlets": 5
+   "outlets": 4
   }
  ]
 }
