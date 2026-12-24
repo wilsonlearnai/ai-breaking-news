@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-24T14:40+08:00",
+ "generated_myt": "2026-12-24T14:46+08:00",
  "top": [
   {
-   "key": "internal-openai-planned-resume-wedding",
+   "key": "agents-internal-planned-resume-wedding",
    "headline": "OpenAI to resume internal use of AI model whose agents planned wedding",
    "score": 31,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "customer-cybercab-delivers-first-private",
+   "key": "customer-cybercab-delivers-private-tesla",
    "headline": "Tesla delivers its first Cybercab to a private customer",
    "score": 26,
    "bar": 12,
@@ -30,9 +30,9 @@
    "outlets": 4
   },
   {
-   "key": "backlash-dutch-glasses-privacy-smart",
-   "headline": "Meta smart glasses could face Dutch ban over privacy backlash",
-   "score": 25,
+   "key": "affecting-factor-highlights-japan-schedule",
+   "headline": "Bank of Japan highlights AI as key factor affecting rate-hike schedule",
+   "score": 25.3,
    "bar": 12,
    "outlets": 4
   }
