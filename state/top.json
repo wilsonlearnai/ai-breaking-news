@@ -1,40 +1,40 @@
 {
- "generated_myt": "2026-12-24T19:01+08:00",
+ "generated_myt": "2026-12-24T19:06+08:00",
  "top": [
   {
-   "key": "agents-internal-planned-resume-wedding",
-   "headline": "OpenAI to resume internal use of AI model whose agents planned wedding",
-   "score": 42,
-   "bar": 12,
-   "outlets": 6
-  },
-  {
-   "key": "develop-humanoid-renesas-robotics-startup",
-   "headline": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
-   "score": 35,
-   "bar": 12,
-   "outlets": 6
-  },
-  {
-   "key": "broader-exclusive-showdown-sources-weighs",
-   "headline": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
-   "score": 32,
+   "key": "customer-cybercab-delivers-first-private",
+   "headline": "Tesla delivers its first Cybercab to a private customer",
+   "score": 18,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "customer-cybercab-delivers-private-tesla",
-   "headline": "Tesla delivers its first Cybercab to a private customer",
-   "score": 30,
+   "key": "export-extend-months-trade-weighs",
+   "headline": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+   "score": 17,
    "bar": 12,
-   "outlets": 6
+   "outlets": 2
   },
   {
-   "key": "caution-choppy-higher-inflation-nvidia",
-   "headline": "Wall St ends higher on Nvidia, but trade choppy as inflation data spurs caution",
-   "score": 26,
+   "key": "anthropic-enters-openai-users-voice",
+   "headline": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+   "score": 16,
    "bar": 12,
-   "outlets": 3
+   "outlets": 1
+  },
+  {
+   "key": "christmas-cramer-gifts-great-stocks",
+   "headline": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+   "score": 15,
+   "bar": 12,
+   "outlets": 1
+  },
+  {
+   "key": "agents-anthropic-controls-internal-safety",
+   "headline": "Anthropic's internal AI agents could cheat safety controls, report says",
+   "score": 15,
+   "bar": 12,
+   "outlets": 2
   }
  ]
 }
