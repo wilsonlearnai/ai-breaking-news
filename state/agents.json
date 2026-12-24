@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-24T12:12:10+08:00",
+ "generated_myt": "2026-12-24T12:12:30+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51506699888",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261224-1210-openai-says-employee-action-prompted-exp"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-24T11:22:07+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-24T12:12:30+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261224-1120-openai-says-employee-action-contributed"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhUUOkbHPlY/",
+   "story_id": "20261224-1210-openai-says-employee-action-prompted-exp"
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T03:36:26+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 14.6,
-   "story_id": null
-  },
   {
    "at": "2026-12-24T04:21:12+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 4.2,
+   "story_id": "20261224-1210-openai-says-employee-action-prompted-exp"
+  },
+  {
+   "at": "2026-12-24T12:12:30+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhUUOkbHPlY/",
+   "secs": null,
    "story_id": "20261224-1210-openai-says-employee-action-prompted-exp"
   }
  ]
