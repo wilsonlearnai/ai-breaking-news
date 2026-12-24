@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-25T07:17:29+08:00",
+ "generated_myt": "2026-12-25T07:17:49+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51684665732",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "ok",
-   "last_myt": "2026-12-25T06:02:19+08:00",
+   "last_myt": "2026-12-25T07:17:49+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhWOp9dn8L9/",
-   "story_id": "20261225-0601-trump-says-he-will-approve-crackdown-on"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhWXS8Oj7lc/",
+   "story_id": "20261225-0715-trump-to-sign-bill-restricting-china-s-a"
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T15:36:20+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261224-1535-renesas-to-develop-humanoid-chips-with-r"
-  },
   {
    "at": "2026-12-24T15:36:36+08:00",
    "agent": "designer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Fixed after 1 rewrite",
    "secs": 4.2,
+   "story_id": "20261225-0715-trump-to-sign-bill-restricting-china-s-a"
+  },
+  {
+   "at": "2026-12-25T07:17:49+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhWXS8Oj7lc/",
+   "secs": null,
    "story_id": "20261225-0715-trump-to-sign-bill-restricting-china-s-a"
   }
  ]
