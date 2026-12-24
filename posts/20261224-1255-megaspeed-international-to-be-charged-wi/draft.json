@@ -1,0 +1,86 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": true,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single striking fact is that Megaspeed faces two charges on Dec 28.",
+ "slide_plan_reason": "One poster states who is being charged, with how many charges and when.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Megaspeed 将\n12月28日\n被控两项罪名",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Bloomberg",
+   "hero": "",
+   "sub": "指控，未证实",
+   "bg_wiki": "",
+   "front_query": "Megaspeed International Singapore office",
+   "bg_query": "Nvidia headquarters Santa Clara",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "新加坡，12月24日 —— 新加坡云计算公司 Megaspeed International 将于 12月28日被控与处理犯罪所得相关的罪名。",
+  "据 CNA 看到的法庭记录，Megaspeed 将面对两项罪名，依据是 Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act。第一项涉及第 54(1)(b) 条，第二项涉及第 54(2)(b) 条。",
+  "截至周四的公开聆讯名单，该公司没有律师代表。法团若被定罪，可被罚款不超过 S$1 million，或犯罪所得价值的两倍，以较高者为准。",
+  "此前，内政部 (MHA) 在 11月12日表示，警方和 Singapore Customs 自 2025年2月起调查包括 Megaspeed 在内的公司及其主要负责人。Megaspeed 是 Nvidia 的客户。",
+  "来源：CNA / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Megaspeed"
+ ],
+ "facts": [
+  {
+   "claim": "Megaspeed to be charged Dec 28 over criminal proceeds",
+   "verbatim": "Singapore-based cloud computing firm Megaspeed International is set to be charged on Monday (Dec 28) with offences linked to the handling of criminal proceeds",
+   "url": "https://www.channelnewsasia.com/singapore/megaspeed-be-charged-criminal-proceeds-6735476"
+  },
+  {
+   "claim": "Two charges",
+   "verbatim": "Megaspeed is set to face two charges under the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act on Monday.",
+   "url": "https://www.channelnewsasia.com/singapore/megaspeed-be-charged-criminal-proceeds-6735476"
+  },
+  {
+   "claim": "Section 54(1)(b)",
+   "verbatim": "One charge is under section 54(1)(b) of the Act.",
+   "url": "https://www.channelnewsasia.com/singapore/megaspeed-be-charged-criminal-proceeds-6735476"
+  },
+  {
+   "claim": "Section 54(2)(b)",
+   "verbatim": "The other charge is under Section 54(2)(b) of the Act.",
+   "url": "https://www.channelnewsasia.com/singapore/megaspeed-be-charged-criminal-proceeds-6735476"
+  },
+  {
+   "claim": "Unrepresented",
+   "verbatim": "As of the public hearing list on Thursday, the company is unrepresented.",
+   "url": "https://www.channelnewsasia.com/singapore/megaspeed-be-charged-criminal-proceeds-6735476"
+  },
+  {
+   "claim": "Penalty",
+   "verbatim": "Corporate bodies convicted of either offence face a fine not exceeding S$1 million, or twice the value of the criminal proceeds, whichever is higher.",
+   "url": "https://www.channelnewsasia.com/singapore/megaspeed-be-charged-criminal-proceeds-6735476"
+  },
+  {
+   "claim": "MHA investigation",
+   "verbatim": "the Singapore Police Force (SPF) and Singapore Customs initiated an independent investigation in February 2025 into companies and their key officers, including Megaspeed",
+   "url": "https://www.channelnewsasia.com/singapore/megaspeed-be-charged-criminal-proceeds-6735476"
+  },
+  {
+   "claim": "Nvidia customer",
+   "verbatim": "Megaspeed was an Nvidia customer and has been at the centre of allegations that advanced Nvidia chips were diverted to China.",
+   "url": "https://www.channelnewsasia.com/singapore/megaspeed-be-charged-criminal-proceeds-6735476"
+  }
+ ]
+}

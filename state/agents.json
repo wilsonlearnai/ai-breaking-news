@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-24T12:16:04+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51507427819",
+ "generated_myt": "2026-12-24T12:56:50+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51513122720",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-24T12:16:04+08:00",
-   "secs": 15.1,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-24T12:56:17+08:00",
+   "secs": 26.9,
+   "action": "Picked: Megaspeed International to be charged with offences linked to alleged criminal proceeds (3 outlet(s), AI: legal 4/5)",
+   "story_id": "20261224-1255-megaspeed-international-to-be-charged-wi"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-24T12:11:37+08:00",
-   "secs": 15.1,
-   "action": "Wrote 1 poster + caption (numbers · The standout fact is OpenAI's own report that its experimental AI agents organised a group wedding a · One standalone fact: ",
-   "story_id": "20261224-1210-openai-says-employee-action-prompted-exp"
+   "last_myt": "2026-12-24T12:56:36+08:00",
+   "secs": 14.0,
+   "action": "Wrote 1 poster + caption (numbers · The single striking fact is that Megaspeed faces two charges on Dec 28. · One poster states who is being charged, with how m",
+   "story_id": "20261224-1255-megaspeed-international-to-be-charged-wi"
   },
   "checker": {
-   "status": "ok",
-   "last_myt": "2026-12-24T12:11:37+08:00",
+   "status": "held",
+   "last_myt": "2026-12-24T12:56:36+08:00",
    "secs": 0.0,
-   "action": "All facts found in sources",
-   "story_id": "20261224-1210-openai-says-employee-action-prompted-exp"
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Corruption, Drug Trafficking and Other Serious Cri' (translate it into Chinese)",
+   "story_id": "20261224-1255-megaspeed-international-to-be-charged-wi"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-24T12:12:06+08:00",
-   "secs": 14.4,
-   "action": "Rendered 1 slides",
-   "story_id": "20261224-1210-openai-says-employee-action-prompted-exp"
+   "status": "held",
+   "last_myt": "2026-12-24T12:56:50+08:00",
+   "secs": 2.0,
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "story_id": "20261224-1255-megaspeed-international-to-be-charged-wi"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T06:16:38+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: U.S., China extend trade truce by six months as Trump weighs AI chip export bill (2 outlet(s), AI: policy 4/5)",
-   "secs": 29.3,
-   "story_id": "20261224-0616-u-s-china-extend-trade-truce-by-six-mont"
-  },
-  {
-   "at": "2026-12-24T06:16:52+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is the US-China trade truce extended six months to July 10. · One poster: the truce extension by ",
-   "secs": 7.7,
-   "story_id": "20261224-0616-u-s-china-extend-trade-truce-by-six-mont"
-  },
-  {
-   "at": "2026-12-24T06:16:52+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'This avoids unnecessary disruption to the economy,' (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261224-0616-u-s-china-extend-trade-truce-by-six-mont"
-  },
-  {
-   "at": "2026-12-24T06:17:12+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 1.9,
-   "story_id": "20261224-0616-u-s-china-extend-trade-truce-by-six-mont"
-  },
   {
    "at": "2026-12-24T06:17:19+08:00",
    "agent": "publisher",
@@ -525,6 +493,38 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 15.1,
    "story_id": null
+  },
+  {
+   "at": "2026-12-24T12:56:17+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Megaspeed International to be charged with offences linked to alleged criminal proceeds (3 outlet(s), AI: legal 4/5)",
+   "secs": 26.9,
+   "story_id": "20261224-1255-megaspeed-international-to-be-charged-wi"
+  },
+  {
+   "at": "2026-12-24T12:56:36+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single striking fact is that Megaspeed faces two charges on Dec 28. · One poster states who is being charged, with how m",
+   "secs": 14.0,
+   "story_id": "20261224-1255-megaspeed-international-to-be-charged-wi"
+  },
+  {
+   "at": "2026-12-24T12:56:36+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Corruption, Drug Trafficking and Other Serious Cri' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261224-1255-megaspeed-international-to-be-charged-wi"
+  },
+  {
+   "at": "2026-12-24T12:56:50+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 2.0,
+   "story_id": "20261224-1255-megaspeed-international-to-be-charged-wi"
   }
  ]
 }

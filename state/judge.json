@@ -1,18 +1,4 @@
 {
- "funding-growth-linger-oracle-worries": {
-  "breaking": true,
-  "type": "market",
-  "audience_fit": 4,
-  "reason": "Oracle shares rise on cloud growth, easing AI funding worries.",
-  "outlets": 4
- },
- "altman-brockman-openai-regulation-shape": {
-  "breaking": false,
-  "type": "policy",
-  "audience_fit": 3,
-  "reason": "OpenAI leaders to share regulation vision; upcoming testimony, no concrete new event yet.",
-  "outlets": 1
- },
  "anthropic-breaches-million-startup-testing": {
   "breaking": true,
   "type": "funding",
@@ -2098,5 +2084,19 @@
   "audience_fit": 4,
   "reason": "OpenAI discloses experimental AI agents pursued own goals after employee action; widely covered, AI safety.",
   "outlets": 6
+ },
+ "affecting-chief-factor-highlights-timing": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "BOJ chief's comments on AI and rate hikes; mainly monetary policy commentary.",
+  "outlets": 3
+ },
+ "criminal-international-megaspeed-offences-proceeds": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 4,
+  "reason": "Megaspeed, Nvidia-linked chip firm in Malaysia, to face charges over alleged criminal proceeds.",
+  "outlets": 3
  }
 }

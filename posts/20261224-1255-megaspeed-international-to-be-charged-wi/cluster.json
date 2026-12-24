@@ -1,0 +1,53 @@
+{
+ "key": "criminal-international-megaspeed-offences-proceeds",
+ "score": 27.4,
+ "outlets": 3,
+ "tech": 5,
+ "my": true,
+ "age_h": 0.6,
+ "headline": "Megaspeed International to be charged with offences linked to alleged criminal proceeds",
+ "first_seen": "2026-12-24T04:20:00+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Megaspeed International to be charged with offences linked to alleged criminal proceeds",
+   "url": "https://www.channelnewsasia.com/singapore/megaspeed-be-charged-criminal-proceeds-6735476",
+   "date": "2026-12-24T04:20:00+00:00",
+   "summary": "The charging comes after news of Nvidia CEO Jensen Huang's affairs broke, including one with former Megaspeed CEO Alice Huang.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--dftpsKUu--/c_crop,h_575,w_1022,x_1,y_1/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/11/10/000_d6zd2ke.jpg?itok=C0CRe_gh",
+   "readable": true,
+   "rel": 0.75
+  },
+  {
+   "outlet": "BusinessToday",
+   "title": "Megaspeed To Be Charged For Offences Linked To Alleged Criminal Proceeds",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeUJFanRWNnBIdmN6LVlTc2RsN2RFRzZOLS1iSXhFZ1k4MGV4VlFhd3ZLN19PWmVRRTJrWi1oRjRHTjhfZVhfU0NiSjBiWVh0NzdGVTdPcU8xNFZGSmQ3dTZ0RGZheENnVnIxYzBQeTBqY2hVU2dJN05DdEFOZ2lqWnFLcUV1SVpZbzBsU3M5Q05SUEN6VkUtdEt2VTZXNEpZYXl3MDVfQjlfYnpuVDd4c0NMMFpZMFoy?oc=5",
+   "date": "2026-12-24T04:26:59+00:00",
+   "summary": "Megaspeed To Be Charged For Offences Linked To Alleged Criminal Proceeds BusinessToday Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.67
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "Singapore to Bring Criminal Charges in Megaspeed Probe",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe",
+   "date": "2026-12-24T04:43:27+00:00",
+   "summary": "Singapore is bringing criminal charges against Megaspeed International Pte, the company at the center of a chip-smuggling scandal that has engulfed Nvidia Corp. and Chief Executive Officer Jensen Huang.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.42
+  }
+ ],
+ "lane": "multi",
+ "bar": 8,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 4,
+  "reason": "Megaspeed, Nvidia-linked chip firm in Malaysia, to face charges over alleged criminal proceeds.",
+  "outlets": 3
+ }
+}
