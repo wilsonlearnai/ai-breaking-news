@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-24T20:36:48+08:00",
+ "generated_myt": "2026-12-24T20:36:55+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51586165584",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-24T15:36:41+08:00",
+   "last_myt": "2026-12-24T20:36:55+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261224-1535-renesas-to-develop-humanoid-chips-with-r"
+   "story_id": "20261224-2035-meta-ordered-to-stop-selling-smart-glass"
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T10:26:39+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261224-1025-australian-government-services-go-dark-o"
-  },
   {
    "at": "2026-12-24T10:31:05+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 1.9,
+   "story_id": "20261224-2035-meta-ordered-to-stop-selling-smart-glass"
+  },
+  {
+   "at": "2026-12-24T20:36:55+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261224-2035-meta-ordered-to-stop-selling-smart-glass"
   }
  ]
