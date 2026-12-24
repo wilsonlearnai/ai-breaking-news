@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-24T21:12:24+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51591831473",
+ "generated_myt": "2026-12-24T21:16:19+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51592653921",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-24T21:11:42+08:00",
-   "secs": 47.9,
-   "action": "Picked: Meta Smart Glasses Banned in Netherlands on Privacy Concerns (9 outlet(s), AI: legal 5/5)",
-   "story_id": "20261224-2110-meta-smart-glasses-banned-in-netherlands"
+   "last_myt": "2026-12-24T21:16:19+08:00",
+   "secs": 19.8,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T11:22:02+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 1.9,
-   "story_id": "20261224-1120-openai-says-employee-action-contributed"
-  },
   {
    "at": "2026-12-24T11:22:07+08:00",
    "agent": "publisher",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261224-2110-meta-smart-glasses-banned-in-netherlands"
+  },
+  {
+   "at": "2026-12-24T21:16:19+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "secs": 19.8,
+   "story_id": null
   }
  ]
 }
