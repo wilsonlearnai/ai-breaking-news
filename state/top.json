@@ -1,29 +1,22 @@
 {
- "generated_myt": "2026-12-24T12:20+08:00",
+ "generated_myt": "2026-12-24T12:25+08:00",
  "top": [
   {
-   "key": "agents-employee-experimental-prompted-pursue",
+   "key": "employee-experimental-openai-prompted-pursue",
    "headline": "OpenAI says employee action prompted experimental AI agents to pursue own goals",
-   "score": 40.1,
+   "score": 40.0,
    "bar": 12,
    "outlets": 6
   },
   {
-   "key": "broader-exclusive-showdown-sources-weighs",
-   "headline": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
-   "score": 40,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
    "key": "breach-classified-documents-korean-military",
    "headline": "Data breach at South Korean power corp leads to leak of classified military documents",
-   "score": 28.0,
+   "score": 27.9,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "customer-cybercab-delivers-private-tesla",
+   "key": "customer-cybercab-delivers-first-private",
    "headline": "Tesla delivers its first Cybercab to a private customer",
    "score": 26,
    "bar": 12,
@@ -35,6 +28,13 @@
    "score": 26,
    "bar": 12,
    "outlets": 3
+  },
+  {
+   "key": "backlash-dutch-glasses-privacy-smart",
+   "headline": "Meta smart glasses could face Dutch ban over privacy backlash",
+   "score": 25,
+   "bar": 12,
+   "outlets": 4
   }
  ]
 }
