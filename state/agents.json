@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-24T14:06:11+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51523314921",
+ "generated_myt": "2026-12-24T14:51:23+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51530191004",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-24T14:06:11+08:00",
-   "secs": 19.5,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "status": "ok",
+   "last_myt": "2026-12-24T14:51:23+08:00",
+   "secs": 22.3,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T07:11:45+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261224-0710-sk-hynix-to-commit-10-billion-to-ai-semi"
-  },
   {
    "at": "2026-12-24T07:11:58+08:00",
    "agent": "designer",
@@ -524,6 +516,14 @@
    "status": "skipped",
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 19.5,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-24T14:51:23+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "secs": 22.3,
    "story_id": null
   }
  ]

@@ -1,11 +1,4 @@
 {
- "assisted-driving-member-states-tesla": {
-  "breaking": true,
-  "type": "policy",
-  "audience_fit": 4,
-  "reason": "EU member states vote to approve Tesla assisted driving; duplicate of story 0.",
-  "outlets": 2
- },
  "huang-jensen-nvidia-returned-shares": {
   "breaking": true,
   "type": "market",
@@ -2098,5 +2091,12 @@
   "audience_fit": 3,
   "reason": "OpenAI resumes internal use of an AI model; reported by Reuters 3.6 hours ago.",
   "outlets": 4
+ },
+ "2027-accelerating-cyberattacks-damage-experts": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Expert warning and outlook piece, no concrete new event.",
+  "outlets": 1
  }
 }
