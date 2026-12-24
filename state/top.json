@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-24T16:15+08:00",
+ "generated_myt": "2026-12-24T16:20+08:00",
  "top": [
   {
    "key": "develop-humanoid-renesas-robotics-startup",
@@ -9,16 +9,16 @@
    "outlets": 6
   },
   {
+   "key": "customer-cybercab-delivers-private-tesla",
+   "headline": "Tesla delivers its first Cybercab to a private customer",
+   "score": 30,
+   "bar": 12,
+   "outlets": 6
+  },
+  {
    "key": "affecting-chief-factor-highlights-timing",
    "headline": "BOJ chief highlights AI as key factor affecting rate-hike pace, timing",
    "score": 28,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
-   "key": "customer-cybercab-delivers-first-private",
-   "headline": "Tesla delivers its first Cybercab to a private customer",
-   "score": 26,
    "bar": 12,
    "outlets": 5
   },
