@@ -1,0 +1,33 @@
+{
+ "key": "restricted-satellite-speeds-ukraine-warfare",
+ "score": 12,
+ "outlets": 1,
+ "tech": 4,
+ "my": false,
+ "age_h": 6.0,
+ "headline": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+ "first_seen": "2026-12-24T12:52:12+00:00",
+ "sources": [
+  {
+   "outlet": "BBC",
+   "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T12:52:12+00:00",
+   "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "SpaceX confirms Starlink speed limits in Ukraine over drone use, new statement 6 hours ago.",
+  "outlets": 1
+ }
+}

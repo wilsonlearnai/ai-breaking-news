@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is SpaceX's confirmation that it limited satellite speeds in Ukraine in October.",
+ "slide_plan_reason": "One poster states SpaceX's confirmation of the October speed limits in Ukraine.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "SpaceX 确认\n10月限制乌克兰\n卫星网速",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "BBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Starlink satellite dish",
+   "bg_query": "SpaceX Starshield satellite",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月25日 —— SpaceX 确认已在 10月对乌克兰的卫星互联网服务实施网速限制。",
+  "SpaceX 指控乌克兰违反合约，把服务用于无人机作战，但此说法未证实。乌克兰表示已就此事向 SpaceX 和美国军方要求说明。",
+  "SpaceX 称，与美国空军商业卫星通信办公室签有合约，涵盖「about 3,500 Starshield Roaming lines for Ukraine」。",
+  "此前，乌克兰总统 Zelensky 表示，Starshield 的使用速度被限制在 161km/h。",
+  "来源：BBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#SpaceX"
+ ],
+ "facts": [
+  {
+   "claim": "SpaceX confirmed it imposed speed limits in Ukraine in October",
+   "verbatim": "Elon Musk's SpaceX has confirmed it imposed speed limits on",
+   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "SpaceX alleges Ukraine violated contract through drone warfare use",
+   "verbatim": "alleging Kyiv had violated the terms of its contract by using it for drone warfare.",
+   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Ukraine asked SpaceX and US military for clarity",
+   "verbatim": "Ukraine says it has asked SpaceX and the US military for clarity on the issue.",
+   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "3,500 Starshield Roaming lines contract",
+   "verbatim": "about 3,500 Starshield Roaming lines for Ukraine",
+   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Zelensky said Starshield speed limited to 161km/h",
+   "verbatim": "limiting the speed of Starshield's use to 161km/h (100mph).",
+   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+  }
+ ]
+}

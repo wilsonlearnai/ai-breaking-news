@@ -1,11 +1,4 @@
 {
- "agent-creative-flow-google-helpful": {
-  "breaking": false,
-  "type": "launch",
-  "audience_fit": 2,
-  "reason": "Experimental preview of Flow agent for Ultra subscribers; minor product update.",
-  "outlets": 1
- },
  "bubble-judgement": {
   "breaking": false,
   "type": "analysis",
@@ -2097,6 +2090,13 @@
   "type": "analysis",
   "audience_fit": 2,
   "reason": "Charity's call for a public warning on AI chatbots; advocacy, not a concrete major event.",
+  "outlets": 1
+ },
+ "restricted-satellite-speeds-ukraine-warfare": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "SpaceX confirms Starlink speed limits in Ukraine over drone use, new statement 6 hours ago.",
   "outlets": 1
  }
 }
