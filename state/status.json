@@ -1,14 +1,14 @@
 {
- "generated_myt": "2026-12-24T09:26+08:00",
+ "generated_myt": "2026-12-24T10:21+08:00",
  "workflow_state": "active",
- "runs_1h": 12,
- "last_run_myt": "2026-12-24T09:25+08:00",
- "runs_24h": 292,
+ "runs_1h": 13,
+ "last_run_myt": "2026-12-24T10:20+08:00",
+ "runs_24h": 293,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "ready": 4,
+  "ready": 5,
   "held": 14
  },
  "stories": [
@@ -119,6 +119,12 @@
    "status": "held",
    "headline": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund",
    "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-24T09:31+08:00",
+   "status": "ready",
+   "headline": "US, China to extend trade truce for six months despite chip tensions",
+   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'This avoids unnecessary disruption to the economy,' (translate it into Chinese))"
   }
  ],
  "failing_feeds": {},
