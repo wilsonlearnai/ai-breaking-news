@@ -1,11 +1,4 @@
 {
- "chatgpt-delays-files-opening-sharing": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 3,
-  "reason": "Ongoing ChatGPT file access delays; minor outage affecting some users.",
-  "outlets": 1
- },
  "computer-control-openai-rolls-talking": {
   "breaking": true,
   "type": "launch",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "SK Hynix plans $10B AI and semiconductor investment fund, reported by major outlets just now.",
   "outlets": 3
+ },
+ "biggest-children-digital-markets-newsletter": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Newsletter on proposed India guidelines; experts commenting, no concrete new rule.",
+  "outlets": 1
  }
 }
