@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-24T15:16:35+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51534073108",
+ "generated_myt": "2026-12-24T15:36:36+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51537233634",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-24T15:16:35+08:00",
-   "secs": 19.2,
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-24T15:36:07+08:00",
+   "secs": 22.7,
+   "action": "Picked: Renesas to Develop Humanoid Chips With Robotics Startup Atom (3 outlet(s), AI: deal 3/5)",
+   "story_id": "20261224-1535-renesas-to-develop-humanoid-chips-with-r"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-24T15:11:48+08:00",
-   "secs": 10.5,
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is the 1 January 2027 start of age verification on four platforms for und · One poster: four plat",
-   "story_id": "20261224-1510-malaysia-s-under-16-social-media-ban-fac"
+   "last_myt": "2026-12-24T15:36:20+08:00",
+   "secs": 7.3,
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Renesas and Atom agreeing to jointly develop humanoid robot chips. · One poster: Renesas and A",
+   "story_id": "20261224-1535-renesas-to-develop-humanoid-chips-with-r"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-24T15:11:48+08:00",
+   "last_myt": "2026-12-24T15:36:20+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261224-1510-malaysia-s-under-16-social-media-ban-fac"
+   "story_id": "20261224-1535-renesas-to-develop-humanoid-chips-with-r"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-24T15:12:01+08:00",
-   "secs": 3.0,
+   "last_myt": "2026-12-24T15:36:36+08:00",
+   "secs": 1.6,
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261224-1510-malaysia-s-under-16-social-media-ban-fac"
+   "story_id": "20261224-1535-renesas-to-develop-humanoid-chips-with-r"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T09:31:50+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: US, China to extend trade truce for six months despite chip tensions (6 outlet(s), AI: policy 4/5)",
-   "secs": 23.1,
-   "story_id": "20261224-0931-us-china-to-extend-trade-truce-for-six-m"
-  },
-  {
-   "at": "2026-12-24T09:32:09+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is the US-China trade truce extended by six months to July 10. · One poster states the six-month ",
-   "secs": 13.5,
-   "story_id": "20261224-0931-us-china-to-extend-trade-truce-for-six-m"
-  },
-  {
-   "at": "2026-12-24T09:32:09+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'This avoids unnecessary disruption to the economy,' (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261224-0931-us-china-to-extend-trade-truce-for-six-m"
-  },
-  {
-   "at": "2026-12-24T09:32:42+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 24.9,
-   "story_id": "20261224-0931-us-china-to-extend-trade-truce-for-six-m"
-  },
   {
    "at": "2026-12-24T09:32:47+08:00",
    "agent": "reviewer",
@@ -525,6 +493,38 @@
    "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
    "secs": 19.2,
    "story_id": null
+  },
+  {
+   "at": "2026-12-24T15:36:07+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Renesas to Develop Humanoid Chips With Robotics Startup Atom (3 outlet(s), AI: deal 3/5)",
+   "secs": 22.7,
+   "story_id": "20261224-1535-renesas-to-develop-humanoid-chips-with-r"
+  },
+  {
+   "at": "2026-12-24T15:36:20+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Renesas and Atom agreeing to jointly develop humanoid robot chips. · One poster: Renesas and A",
+   "secs": 7.3,
+   "story_id": "20261224-1535-renesas-to-develop-humanoid-chips-with-r"
+  },
+  {
+   "at": "2026-12-24T15:36:20+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261224-1535-renesas-to-develop-humanoid-chips-with-r"
+  },
+  {
+   "at": "2026-12-24T15:36:36+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 1.6,
+   "story_id": "20261224-1535-renesas-to-develop-humanoid-chips-with-r"
   }
  ]
 }

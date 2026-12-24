@@ -1,0 +1,60 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is Renesas and Atom agreeing to jointly develop humanoid robot chips.",
+ "slide_plan_reason": "One poster: Renesas and Atom jointly develop humanoid robot chips.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Renesas 联手\nAtom 开发\nhumanoid chip",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Renesas Electronics chip",
+   "bg_query": "Renesas Electronics headquarters Tokyo",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "东京，12月24日 —— 日本 Renesas Electronics 与 humanoid robot 初创公司 Atom 宣布，双方同意联合开发 humanoid robot 使用的 chip。",
+  "两家公司表示，也将探讨这些 chip 在 semiconductor factories 的应用。",
+  "据 Bloomberg 报道，Renesas 与日本机器人初创公司 Atom Inc. 合作，希望把握 AI-powered machines 日益增长的需求。",
+  "来源：CNA / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Humanoid"
+ ],
+ "facts": [
+  {
+   "claim": "Renesas and Atom agreed to jointly develop chips for humanoid robots and explore use in semiconductor factories",
+   "verbatim": "they had agreed to jointly develop chips for humanoid robots and explore their use in semiconductor factories",
+   "url": "https://www.channelnewsasia.com/business/renesas-and-robotics-startup-atom-agree-develop-humanoid-robot-chips-6735766"
+  },
+  {
+   "claim": "Japan's Renesas Electronics and humanoid robot startup Atom; Tokyo, Dec 24",
+   "verbatim": "TOKYO, Dec 24 : Japan's Renesas Electronics and humanoid robot startup Atom said on Thursday",
+   "url": "https://www.channelnewsasia.com/business/renesas-and-robotics-startup-atom-agree-develop-humanoid-robot-chips-6735766"
+  },
+  {
+   "claim": "Renesas partnering with Atom Inc. to capitalize on demand for AI-powered machines",
+   "verbatim": "is partnering with Japanese robotics startup Atom Inc. to develop chips for humanoid robots, seeking to capitalize on growing demand for AI-powered machines",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom"
+  }
+ ]
+}

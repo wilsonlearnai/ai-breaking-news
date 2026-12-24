@@ -1,0 +1,53 @@
+{
+ "key": "develop-humanoid-renesas-robotics-startup",
+ "score": 20.8,
+ "outlets": 3,
+ "tech": 7,
+ "my": false,
+ "age_h": 2.2,
+ "headline": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
+ "first_seen": "2026-12-24T05:24:28+00:00",
+ "sources": [
+  {
+   "outlet": "Bloomberg",
+   "title": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom",
+   "date": "2026-12-24T05:24:28+00:00",
+   "summary": "Renesas Electronics Corp. is partnering with Japanese robotics startup Atom Inc. to develop chips for humanoid robots, seeking to capitalize on growing demand for AI-powered machines.",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Edge Malaysia",
+   "title": "Renesas to develop humanoid chips with robotics startup Atom",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wQ0p3V2RBU0xidHhNOWJYUEVUUEJURjRpQzRVX0tyaURYQUZmOGUteFpaWXlmRWdGMVZqQnFqcWRFaWV6cmg5OXNPejgxYXV1?oc=5",
+   "date": "2026-12-24T06:06:47+00:00",
+   "summary": "Renesas to develop humanoid chips with robotics startup Atom The Edge Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "Renesas and robotics startup Atom agree to develop humanoid robot chips",
+   "url": "https://www.channelnewsasia.com/business/renesas-and-robotics-startup-atom-agree-develop-humanoid-robot-chips-6735766",
+   "date": "2026-12-24T07:28:38+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--c6afxvWr--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-24T072838Z_1_LYNXMPEMBN0CS_RTROPTP_3_RENESAS-PRODUCTS.JPG?itok=K2iQHna3",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 3,
+  "reason": "Renesas partners with Atom to develop humanoid robot chips; new partnership, solid industry news.",
+  "outlets": 3
+ }
+}

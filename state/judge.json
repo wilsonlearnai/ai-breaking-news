@@ -1,11 +1,4 @@
 {
- "concerns-funding-growth-payoff-shares": {
-  "breaking": true,
-  "type": "market",
-  "audience_fit": 4,
-  "reason": "Oracle shares surge on cloud growth and funding plans easing AI worries.",
-  "outlets": 4
- },
  "deceptive-disrupting-operation-recruitment-ukraine": {
   "breaking": true,
   "type": "security",
@@ -2098,5 +2091,12 @@
   "audience_fit": 5,
   "reason": "Malaysia confirms platforms' age verification for under-16 social media ban from January 2027.",
   "outlets": 5
+ },
+ "develop-humanoid-renesas-robotics-startup": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 3,
+  "reason": "Renesas partners with Atom to develop humanoid robot chips; new partnership, solid industry news.",
+  "outlets": 3
  }
 }
