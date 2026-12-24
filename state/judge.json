@@ -1,11 +1,4 @@
 {
- "dynamic-machine-programming-weird": {
-  "breaking": false,
-  "type": "research",
-  "audience_fit": 2,
-  "reason": "Technical security research post on NGINX vulnerability; niche, not a concrete major incident.",
-  "outlets": 1
- },
  "anthropic-humans-longer-point-which": {
   "breaking": false,
   "type": "analysis",
@@ -2098,5 +2091,12 @@
   "audience_fit": 5,
   "reason": "Dutch court bans Meta smart glasses sales over privacy, widely reported, hours old.",
   "outlets": 9
+ },
+ "airbnb-cybersecurity-heitzmann-investor-weaponized": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Investor opinion interview on cybersecurity investing; no concrete new event.",
+  "outlets": 1
  }
 }
