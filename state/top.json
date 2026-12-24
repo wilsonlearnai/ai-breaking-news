@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-25T07:16+08:00",
+ "generated_myt": "2026-12-25T07:20+08:00",
  "top": [
   {
-   "key": "agents-internal-openai-planned-wedding",
+   "key": "internal-openai-planned-resume-wedding",
    "headline": "OpenAI to resume internal use of AI model whose agents planned wedding",
    "score": 46,
    "bar": 12,
@@ -16,23 +16,23 @@
    "outlets": 6
   },
   {
-   "key": "centre-megaspeed-scandal-singapore-smuggling",
+   "key": "charge-megaspeed-scandal-singapore-smuggling",
    "headline": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
    "score": 38,
    "bar": 12,
    "outlets": 6
   },
   {
-   "key": "develop-humanoid-renesas-robotics-startup",
-   "headline": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
-   "score": 31,
+   "key": "breach-classified-documents-korean-military",
+   "headline": "Data breach at South Korean power corp leads to leak of classified military documents",
+   "score": 34,
    "bar": 12,
    "outlets": 5
   },
   {
-   "key": "healthcare-potentially-residents-singapore-suspected",
-   "headline": "Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached",
-   "score": 28,
+   "key": "develop-humanoid-renesas-robotics-startup",
+   "headline": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
+   "score": 31,
    "bar": 12,
    "outlets": 5
   }
