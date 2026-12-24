@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-24T09:33:33+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51482977992",
+ "generated_myt": "2026-12-24T09:36:01+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51483716429",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-24T09:31:50+08:00",
-   "secs": 23.1,
-   "action": "Picked: US, China to extend trade truce for six months despite chip tensions (6 outlet(s), AI: policy 4/5)",
-   "story_id": "20261224-0931-us-china-to-extend-trade-truce-for-six-m"
+   "status": "skipped",
+   "last_myt": "2026-12-24T09:36:01+08:00",
+   "secs": 15.0,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T00:53:12+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261224-0050-asml-plans-lobbying-push-against-u-s-ai"
-  },
   {
    "at": "2026-12-24T00:53:13+08:00",
    "agent": "designer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhUCBqyGC75/",
    "secs": null,
    "story_id": "20261224-0931-us-china-to-extend-trade-truce-for-six-m"
+  },
+  {
+   "at": "2026-12-24T09:36:01+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 15.0,
+   "story_id": null
   }
  ]
 }
