@@ -1,8 +1,15 @@
 {
- "generated_myt": "2026-12-24T09:01+08:00",
+ "generated_myt": "2026-12-24T09:05+08:00",
  "top": [
   {
-   "key": "customer-cybercab-delivers-first-private",
+   "key": "agree-china-extend-months-trade",
+   "headline": "US, China agree to extend trade truce for six months until July 10",
+   "score": 29.3,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "customer-cybercab-delivers-private-tesla",
    "headline": "Tesla delivers its first Cybercab to a private customer",
    "score": 26,
    "bar": 12,
@@ -16,7 +23,7 @@
    "outlets": 4
   },
   {
-   "key": "against-openai-retaliation-senator-whistleblower",
+   "key": "against-google-retaliation-senator-whistleblower",
    "headline": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
    "score": 24,
    "bar": 12,
@@ -28,13 +35,6 @@
    "score": 23,
    "bar": 12,
    "outlets": 4
-  },
-  {
-   "key": "control-emphatic-export-rebuke-unanimously",
-   "headline": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
-   "score": 22,
-   "bar": 12,
-   "outlets": 2
   }
  ]
 }
