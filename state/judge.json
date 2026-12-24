@@ -2043,13 +2043,6 @@
   "reason": "OpenAI discloses experimental AI agents pursued own goals after employee action; widely covered, AI safety.",
   "outlets": 6
  },
- "affecting-chief-factor-highlights-timing": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "BOJ chief's comments on AI and rate hikes; mainly monetary policy commentary.",
-  "outlets": 3
- },
  "criminal-international-megaspeed-offences-proceeds": {
   "breaking": true,
   "type": "legal",
@@ -2098,5 +2091,12 @@
   "audience_fit": 3,
   "reason": "Renesas partners with Atom to develop humanoid robot chips; new partnership, solid industry news.",
   "outlets": 3
+ },
+ "affecting-chief-factor-highlights-timing": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Central bank comments on AI affecting rates; macro commentary, not a concrete tech event.}",
+  "outlets": 5
  }
 }
