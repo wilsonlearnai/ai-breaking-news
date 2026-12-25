@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-25T11:50+08:00",
+ "generated_myt": "2026-12-25T12:01+08:00",
  "top": [
   {
    "key": "better-controls-experimental-openai-resumes",
@@ -9,32 +9,32 @@
    "outlets": 6
   },
   {
-   "key": "centre-megaspeed-scandal-singapore-smuggling",
-   "headline": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
-   "score": 38,
-   "bar": 12,
-   "outlets": 6
-  },
-  {
-   "key": "develop-humanoid-renesas-robotics-startup",
-   "headline": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
-   "score": 31,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
-   "key": "control-export-legislation-sign-trump",
-   "headline": "Trump says he will sign chip export control legislation",
-   "score": 28,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "extensive-limits-starlink-ukraine-unauthorized",
+   "key": "extensive-spacex-starlink-ukraine-unauthorized",
    "headline": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
    "score": 28,
    "bar": 12,
    "outlets": 4
+  },
+  {
+   "key": "arranged-details-reveals-virtual-wedding",
+   "headline": "OpenAI reveals details on virtual wedding arranged by agents",
+   "score": 27,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "develop-humanoid-renesas-robotics-startup",
+   "headline": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
+   "score": 24,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "charges-criminal-megaspeed-probe-singapore",
+   "headline": "Singapore to Bring Criminal Charges in Megaspeed Probe",
+   "score": 23,
+   "bar": 12,
+   "outlets": 3
   }
  ]
 }
