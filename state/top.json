@@ -1,8 +1,15 @@
 {
- "generated_myt": "2026-12-25T14:35+08:00",
+ "generated_myt": "2026-12-25T14:40+08:00",
  "top": [
   {
-   "key": "extensive-limits-starlink-ukraine-unauthorized",
+   "key": "agency-customs-exposed-people-suspected",
+   "headline": "South Korea customs agency says suspected AI hack exposed data of about 860,000 people",
+   "score": 28.4,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "extensive-spacex-starlink-ukraine-unauthorized",
    "headline": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
    "score": 28,
    "bar": 12,
@@ -28,13 +35,6 @@
    "score": 23,
    "bar": 12,
    "outlets": 4
-  },
-  {
-   "key": "agree-despite-extend-months-tensions",
-   "headline": "US, China agree to extend trade truce for six months despite chip tensions",
-   "score": 21,
-   "bar": 12,
-   "outlets": 3
   }
  ]
 }
