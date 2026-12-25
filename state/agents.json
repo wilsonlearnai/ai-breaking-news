@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-26T02:06:00+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51826421104",
+ "generated_myt": "2026-12-26T03:45:16+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51837334117",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-26T02:06:00+08:00",
-   "secs": 14.4,
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-26T03:45:16+08:00",
+   "secs": 569.1,
+   "action": "24/32 feeds ok · 1 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-25T18:01:40+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: CIMB Clicks Web unavailable from 12am to 6am daily, OCTO app remains available with new RM (3 outlet(s), AI: security 5/5)",
-   "secs": 27.0,
-   "story_id": "20261225-1801-cimb-clicks-web-unavailable-from-12am-to"
-  },
   {
    "at": "2026-12-25T18:01:57+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
    "secs": 14.4,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-26T03:45:16+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "24/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "secs": 569.1,
    "story_id": null
   }
  ]
