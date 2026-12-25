@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-25T16:51+08:00",
+ "generated_myt": "2026-12-25T16:55+08:00",
  "top": [
   {
    "key": "extensive-limits-starlink-ukraine-unauthorized",
@@ -9,13 +9,6 @@
    "outlets": 4
   },
   {
-   "key": "healthcare-potentially-residents-singapore-suspected",
-   "headline": "Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached",
-   "score": 28,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
    "key": "arranged-details-reveals-virtual-wedding",
    "headline": "OpenAI reveals details on virtual wedding arranged by agents",
    "score": 27,
@@ -23,15 +16,22 @@
    "outlets": 4
   },
   {
-   "key": "despite-extend-months-tensions-truce",
+   "key": "despite-extend-months-tensions-trade",
    "headline": "US, China agree to extend trade truce for six months despite chip tensions",
    "score": 21,
    "bar": 12,
    "outlets": 3
   },
   {
-   "key": "better-controls-experimental-openai-resumes",
-   "headline": "OpenAI resumes use of experimental AI under better controls",
+   "key": "healthcare-potentially-residents-singapore-suspected",
+   "headline": "Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached",
+   "score": 21,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "heightened-level-threat-urges-vigilance",
+   "headline": "SC urges vigilance amid heightened cyber threat level",
    "score": 15,
    "bar": 12,
    "outlets": 3
