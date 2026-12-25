@@ -1,15 +1,8 @@
 {
- "generated_myt": "2026-12-25T13:45+08:00",
+ "generated_myt": "2026-12-25T13:50+08:00",
  "top": [
   {
-   "key": "better-controls-experimental-openai-resumes",
-   "headline": "OpenAI Resumes Use of Experimental AI Under Better Controls",
-   "score": 31,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
-   "key": "extensive-spacex-starlink-ukraine-unauthorized",
+   "key": "extensive-limits-starlink-ukraine-unauthorized",
    "headline": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
    "score": 28,
    "bar": 12,
@@ -33,6 +26,13 @@
    "key": "arranged-details-reveals-virtual-wedding",
    "headline": "OpenAI reveals details on virtual wedding arranged by agents",
    "score": 27,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "better-controls-experimental-openai-resumes",
+   "headline": "OpenAI Resumes Use of Experimental AI Under Better Controls",
+   "score": 23,
    "bar": 12,
    "outlets": 4
   }

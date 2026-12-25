@@ -1,11 +1,4 @@
 {
- "global-oversight-rejects-totally-trump": {
-  "breaking": true,
-  "type": "policy",
-  "audience_fit": 4,
-  "reason": "Trump rejects global AI oversight at G20; other leaders urge cooperation and safety rules.",
-  "outlets": 3
- },
  "billion-equipment-financing-provided-semafor": {
   "breaking": true,
   "type": "deal",
@@ -2098,5 +2091,12 @@
   "audience_fit": 2,
   "reason": "Opinion-style comments from former civil servant on AI in government; no concrete event.",
   "outlets": 1
+ },
+ "based-files-india-singapore-straive": {
+  "breaking": true,
+  "type": "funding",
+  "audience_fit": 2,
+  "reason": "Singapore-based Straive files for India IPO; niche for Malaysian audience.",
+  "outlets": 2
  }
 }
