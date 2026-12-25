@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-25T12:02:04+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51721075560",
+ "generated_myt": "2026-12-25T12:05:59+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51721681690",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-25T12:02:04+08:00",
-   "secs": 60.7,
-   "action": "31/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-25T12:05:59+08:00",
+   "secs": 15.4,
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T20:36:34+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · One court order: Meta must halt smart glasses sales in the Netherlands. · The single standalone fact is the Dutch court's or",
-   "secs": 13.9,
-   "story_id": "20261224-2035-meta-ordered-to-stop-selling-smart-glass"
-  },
   {
    "at": "2026-12-24T20:36:34+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "31/32 feeds ok · 1 candidate(s), AI judge: none breaking",
    "secs": 60.7,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-25T12:05:59+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "secs": 15.4,
    "story_id": null
   }
  ]
