@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-25T09:02+08:00",
+ "generated_myt": "2026-12-25T10:01+08:00",
  "workflow_state": "active",
- "runs_1h": 13,
- "last_run_myt": "2026-12-25T09:00+08:00",
- "runs_24h": 293,
+ "runs_1h": 12,
+ "last_run_myt": "2026-12-25T10:00+08:00",
+ "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "ready": 5,
-  "held": 10
+  "held": 10,
+  "ready": 4
  },
  "stories": [
-  {
-   "at": "2026-12-24T09:31+08:00",
-   "status": "ready",
-   "headline": "US, China to extend trade truce for six months despite chip tensions",
-   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'This avoids unnecessary disruption to the economy,' (translate it into Chinese))"
-  },
   {
    "at": "2026-12-24T10:25+08:00",
    "status": "held",
