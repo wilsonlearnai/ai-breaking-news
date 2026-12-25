@@ -1,12 +1,19 @@
 {
- "generated_myt": "2026-12-25T11:10+08:00",
+ "generated_myt": "2026-12-25T11:16+08:00",
  "top": [
   {
    "key": "better-controls-experimental-openai-resumes",
    "headline": "OpenAI Resumes Use of Experimental AI Under Better Controls",
-   "score": 46,
+   "score": 39,
    "bar": 12,
-   "outlets": 7
+   "outlets": 6
+  },
+  {
+   "key": "charge-megaspeed-scandal-singapore-smuggling",
+   "headline": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
+   "score": 38,
+   "bar": 12,
+   "outlets": 6
   },
   {
    "key": "develop-humanoid-renesas-robotics-startup",
@@ -14,13 +21,6 @@
    "score": 31,
    "bar": 12,
    "outlets": 5
-  },
-  {
-   "key": "centre-megaspeed-scandal-singapore-smuggling",
-   "headline": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
-   "score": 30,
-   "bar": 12,
-   "outlets": 4
   },
   {
    "key": "control-export-legislation-sign-trump",
