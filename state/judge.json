@@ -1,11 +1,4 @@
 {
- "cybersecurity-expanding-french-lawmakers-obligations": {
-  "breaking": true,
-  "type": "policy",
-  "audience_fit": 3,
-  "reason": "French parliament passed new cybersecurity law; recent regulation, limited Malaysian relevance.",
-  "outlets": 3
- },
  "chatbot-korea-official-trying-watch": {
   "breaking": false,
   "type": "analysis",
@@ -2097,6 +2090,13 @@
   "type": "security",
   "audience_fit": 5,
   "reason": "CIMB cut default daily transfer limit to RM1,000 over cyber threats; affects many Malaysians.",
+  "outlets": 4
+ },
+ "cimb-cuts-daily-limit-transfer": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "CIMB cuts transfer limit and online banking hours amid cybersecurity alert; affects many Malaysians.",
   "outlets": 4
  }
 }

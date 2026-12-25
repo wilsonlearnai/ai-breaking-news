@@ -1,0 +1,91 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "MY",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The default daily transfer limit cut from RM5,000 to RM1,000 is the one concrete number that stands on its own.",
+ "slide_plan_reason": "One poster states CIMB's cut of the default daily transfer limit to RM1,000.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "CIMB 下调\n默认转账限额\n至 RM1,000",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "SoyaCincau",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "CIMB OCTO app phone screen",
+   "bg_query": "CIMB Bank Kuala Lumpur headquarters",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月25日 —— CIMB Bank 宣布，即日起将 CIMB OCTO app 和 CIMB Clicks Web 的默认每日转账限额从 RM5,000 下调至 RM1,000。",
+  "此次下调幅度为 80%，包括 QR transfers，但不包括本人账户之间的转账。只有未更改过默认交易限额的客户会受影响。",
+  "CIMB 也宣布，从 12月25日至 1月4日，CIMB Clicks Web 每天只在早上 6 点至晚上 11:59 开放（马来西亚时间）。CIMB OCTO Biz 和 BizChannel@CIMB 网页版适用同样时间。",
+  "CIMB Debit Card 的每日消费限额为 RM10,000，直到另行通知。",
+  "据 CIMB，这些改变是保护客户的持续措施的一部分。CIMB 尚未公布何时恢复原本的默认交易限额。",
+  "来源：SoyaCincau"
+ ],
+ "hashtags": [
+  "#AI快讯"
+ ],
+ "facts": [
+  {
+   "claim": "CIMB cuts default daily transfer limit from RM5,000 to RM1,000",
+   "verbatim": "the bank is also reducing its default daily transfer limit from RM5,000 to RM1,000",
+   "url": "https://soyacincau.com/2026/12/25/cimb-bank-limited-hours-transation-limit-cimb-clicks-web-octo-biz-web/"
+  },
+  {
+   "claim": "80% cut on OCTO app and Clicks Web",
+   "verbatim": "CIMB is reducing its default daily transfer limit on both the CIMB OCTO app and CIMB Clicks Web by 80% from RM5,000 to RM1,000",
+   "url": "https://soyacincau.com/2026/12/25/cimb-bank-limited-hours-transation-limit-cimb-clicks-web-octo-biz-web/"
+  },
+  {
+   "claim": "QR transfers included, own-account transfers excluded",
+   "verbatim": "This includes QR transfers but excludes transfers between your own accounts.",
+   "url": "https://soyacincau.com/2026/12/25/cimb-bank-limited-hours-transation-limit-cimb-clicks-web-octo-biz-web/"
+  },
+  {
+   "claim": "Only customers who have not changed default limits are affected",
+   "verbatim": "the revised default transfer limits will only affect customers who have not changed their existing default transaction limits",
+   "url": "https://soyacincau.com/2026/12/25/cimb-bank-limited-hours-transation-limit-cimb-clicks-web-octo-biz-web/"
+  },
+  {
+   "claim": "Clicks Web hours 6am to 11:59pm",
+   "verbatim": "CIMB Clicks Web will only be available from 6am to 11:59pm daily (Malaysian time) due to maintenance.",
+   "url": "https://soyacincau.com/2026/12/25/cimb-bank-limited-hours-transation-limit-cimb-clicks-web-octo-biz-web/"
+  },
+  {
+   "claim": "Same hours apply to business banking web channels",
+   "verbatim": "The same restricted operating hours will also apply to business banking customers accessing CIMB OCTO Biz and BizChannel@CIMB via the web.",
+   "url": "https://soyacincau.com/2026/12/25/cimb-bank-limited-hours-transation-limit-cimb-clicks-web-octo-biz-web/"
+  },
+  {
+   "claim": "Debit card purchases limited to RM10,000 per day",
+   "verbatim": "CIMB Debit Card purchases will be limited to RM10,000 per day until further notice.",
+   "url": "https://soyacincau.com/2026/12/25/cimb-bank-limited-hours-transation-limit-cimb-clicks-web-octo-biz-web/"
+  },
+  {
+   "claim": "CIMB says changes are part of measures to protect customers",
+   "verbatim": "the changes are part of its ongoing measures to protect customers",
+   "url": "https://soyacincau.com/2026/12/25/cimb-bank-limited-hours-transation-limit-cimb-clicks-web-octo-biz-web/"
+  },
+  {
+   "claim": "No date yet for reinstating previous limits",
+   "verbatim": "CIMB has yet to announce when it will reinstate its previous default transaction limits",
+   "url": "https://soyacincau.com/2026/12/25/cimb-bank-limited-hours-transation-limit-cimb-clicks-web-octo-biz-web/"
+  }
+ ]
+}

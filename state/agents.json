@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-25T19:56:41+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51781073655",
+ "generated_myt": "2026-12-25T20:02:38+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51781683857",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-25T19:56:09+08:00",
-   "secs": 22.8,
-   "action": "Picked: CIMB cuts default daily transfer limit amid cybersecurity concerns (4 outlet(s), AI: security 5/5)",
-   "story_id": "20261225-1955-cimb-cuts-default-daily-transfer-limit-a"
+   "last_myt": "2026-12-25T20:01:41+08:00",
+   "secs": 29.5,
+   "action": "Picked: CIMB cuts daily transfer limit to RM1,000 (4 outlet(s), AI: security 5/5)",
+   "story_id": "20261225-2001-cimb-cuts-daily-transfer-limit-to-rm1-00"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-25T19:56:24+08:00",
-   "secs": 10.8,
-   "action": "Wrote 1 poster + caption (numbers · The default daily transfer limit cut from RM5,000 to RM1,000 is the one concrete, striking number. · One poster states the C",
-   "story_id": "20261225-1955-cimb-cuts-default-daily-transfer-limit-a"
+   "last_myt": "2026-12-25T20:02:36+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261225-2001-cimb-cuts-daily-transfer-limit-to-rm1-00"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-25T19:56:24+08:00",
+   "last_myt": "2026-12-25T20:02:36+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261225-1955-cimb-cuts-default-daily-transfer-limit-a"
+   "story_id": "20261225-2001-cimb-cuts-daily-transfer-limit-to-rm1-00"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-25T19:56:37+08:00",
-   "secs": 1.7,
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261225-1955-cimb-cuts-default-daily-transfer-limit-a"
+   "last_myt": "2026-12-25T20:02:38+08:00",
+   "secs": 1.5,
+   "action": "no real photo found for the poster",
+   "story_id": "20261225-2001-cimb-cuts-daily-transfer-limit-to-rm1-00"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-25T07:17:29+08:00",
-   "secs": 4.2,
-   "action": "Fixed after 1 rewrite",
-   "story_id": "20261225-0715-trump-to-sign-bill-restricting-china-s-a"
+   "status": "error",
+   "last_myt": "2026-12-25T20:02:38+08:00",
+   "secs": 0.1,
+   "action": "Review failed: no slides to review",
+   "story_id": "20261225-2001-cimb-cuts-daily-transfer-limit-to-rm1-00"
   },
   "publisher": {
    "status": "held",
@@ -46,78 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-25T00:32:00+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "31/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 61.3,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-25T00:35:59+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 15.3,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-25T00:51:25+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 30.6,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-25T01:16:30+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 38.7,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-25T03:00:44+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare (1 outlet(s), AI: policy 4/5)",
-   "secs": 597.2,
-   "story_id": "20261225-0250-musk-s-spacex-says-it-restricted-satelli"
-  },
-  {
-   "at": "2026-12-25T03:01:04+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is SpaceX's confirmation that it limited satellite speeds in Ukraine in O · One poster states Spa",
-   "secs": 15.3,
-   "story_id": "20261225-0250-musk-s-spacex-says-it-restricted-satelli"
-  },
-  {
-   "at": "2026-12-25T03:01:05+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261225-0250-musk-s-spacex-says-it-restricted-satelli"
-  },
-  {
-   "at": "2026-12-25T03:01:14+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 0.9,
-   "story_id": "20261225-0250-musk-s-spacex-says-it-restricted-satelli"
-  },
-  {
-   "at": "2026-12-25T03:01:18+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261225-0250-musk-s-spacex-says-it-restricted-satelli"
-  },
   {
    "at": "2026-12-25T03:06:04+08:00",
    "agent": "scout",
@@ -525,6 +453,78 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261225-1955-cimb-cuts-default-daily-transfer-limit-a"
+  },
+  {
+   "at": "2026-12-25T20:01:41+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: CIMB cuts daily transfer limit to RM1,000 (4 outlet(s), AI: security 5/5)",
+   "secs": 29.5,
+   "story_id": "20261225-2001-cimb-cuts-daily-transfer-limit-to-rm1-00"
+  },
+  {
+   "at": "2026-12-25T20:02:02+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The default daily transfer limit cut from RM5,000 to RM1,000 is the one concrete number that stands · One poster states CIMB",
+   "secs": 16.0,
+   "story_id": "20261225-2001-cimb-cuts-daily-transfer-limit-to-rm1-00"
+  },
+  {
+   "at": "2026-12-25T20:02:03+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - fact not found verbatim: From 25th December 2026 until 4th January 2027, CIMB Clicks Web will only be ava",
+   "secs": 0.0,
+   "story_id": "20261225-2001-cimb-cuts-daily-transfer-limit-to-rm1-00"
+  },
+  {
+   "at": "2026-12-25T20:02:19+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 4.9,
+   "story_id": "20261225-2001-cimb-cuts-daily-transfer-limit-to-rm1-00"
+  },
+  {
+   "at": "2026-12-25T20:02:24+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: fact not found verbatim: From 25th December 2026 until 4th January 2027, CIMB Clicks Web wi",
+   "secs": 4.3,
+   "story_id": "20261225-2001-cimb-cuts-daily-transfer-limit-to-rm1-00"
+  },
+  {
+   "at": "2026-12-25T20:02:36+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261225-2001-cimb-cuts-daily-transfer-limit-to-rm1-00"
+  },
+  {
+   "at": "2026-12-25T20:02:36+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261225-2001-cimb-cuts-daily-transfer-limit-to-rm1-00"
+  },
+  {
+   "at": "2026-12-25T20:02:38+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 1.5,
+   "story_id": "20261225-2001-cimb-cuts-daily-transfer-limit-to-rm1-00"
+  },
+  {
+   "at": "2026-12-25T20:02:38+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.1,
+   "story_id": "20261225-2001-cimb-cuts-daily-transfer-limit-to-rm1-00"
   }
  ]
 }

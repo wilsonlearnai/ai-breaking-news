@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-25T19:55+08:00",
+ "generated_myt": "2026-12-25T20:01+08:00",
  "top": [
   {
    "key": "arranged-details-reveals-virtual-wedding",
@@ -11,16 +11,9 @@
   {
    "key": "alarm-christmas-pope-sermon-sounds",
    "headline": "Pope Leo sounds alarm about AI in Christmas sermon",
-   "score": 17.8,
+   "score": 17.7,
    "bar": 12,
    "outlets": 3
-  },
-  {
-   "key": "altman-artificial-guide-movie-plays",
-   "headline": "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More",
-   "score": 15.1,
-   "bar": 12,
-   "outlets": 1
   },
   {
    "key": "better-controls-experimental-openai-resumes",
@@ -30,11 +23,18 @@
    "outlets": 3
   },
   {
-   "key": "christmas-cramer-great-stocks-these",
+   "key": "christmas-cramer-gifts-great-stocks",
    "headline": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
    "score": 15,
    "bar": 12,
    "outlets": 1
+  },
+  {
+   "key": "centre-megaspeed-scandal-singapore-smuggling",
+   "headline": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
+   "score": 15,
+   "bar": 12,
+   "outlets": 2
   }
  ]
 }

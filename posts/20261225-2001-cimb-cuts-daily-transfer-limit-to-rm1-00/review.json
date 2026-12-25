@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and the layout is fine. The photo is the problem: it shows a Lippo Bank building, not CIMB, and the Lippo logo is cropped. It needs replacing before posting.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: fact not found verbatim: From 25th December 2026 until 4th January 2027, CIMB Clicks Web will only be ava",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 0,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The photo shows a Lippo Bank building with 'LippoBank' logos. The story is about CIMB. The Lippo Bank wordmark is partly cut off at the top, and the bank doesn't match the headline.",
+   "fix": "Replace it with a photo of a CIMB branch, the CIMB logo or the CIMB Clicks/OCTO app screen. It must have no other bank's branding."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

@@ -1,0 +1,63 @@
+{
+ "key": "cimb-cuts-daily-limit-transfer",
+ "score": 20,
+ "outlets": 4,
+ "tech": 3,
+ "my": true,
+ "age_h": 5.8,
+ "headline": "CIMB cuts daily transfer limit to RM1,000",
+ "first_seen": "2026-12-25T06:14:27+00:00",
+ "sources": [
+  {
+   "outlet": "NST",
+   "title": "CIMB cuts daily transfer limit to RM1,000",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaEZsY1ZMQ0FFZ2FBZjM2OWw1Y1ZLdHJMMHdoa0k3N08xQ1hyMXd1TjJoYzl4Zjdyc2FoWUx1YnJaRTRsY3czX3c4cW1aUC13SXFvNUxQelVkamFGbmxvYTRielc5TlB3YUhCTFFqR2ZvQ2FZRkdRY0E0bkhzMTJPV2hQcFJpZjhXVEFqOTNJVFR5NHc0c3d0dUxBaWpBUmhuS3RVTNIBlwFBVV95cUxQb21ZbG9icW5uTEh6RGlfQnFmWlhKRElmMmk1MlBhYTY3QjJoU1ptVS1UQ3Rmb3hadVk1MEVBU2prWG1OZWlrUW9MckRnbzdfZV9DcHdFblppT1hiQldicUtsRzUzSW13aWRTNFF3SzhyeHJnQTZmRFZYQXFGWTJkUUtRLXgyTmhwemVPVVdxSFJENEZmSFhB?oc=5",
+   "date": "2026-12-25T07:30:36+00:00",
+   "summary": "CIMB cuts daily transfer limit to RM1,000 NST Online",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.84
+  },
+  {
+   "outlet": "BusinessToday",
+   "title": "CIMB Cuts Daily Transfer Limit To RM1,000, Restricts Online Banking Hours Amid Cybersecurity Alert",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQXhQYnBnYjNURWQ2WW1nZ3lVbFhOanIybjZxTUZiVHlZQkVlOXV4aWtsSHpYMkdEWlh5bTdjYzhkcG1kZENINlBFX01pM1E0aGxFeGpSZTVURXF0SkF5MDRwVHZRc1RQVnBod0o5bWdTWm0wTGNSRlJCU1Z4VEF4RjBEdzB1MWRXcHNjWTdncFZsYVIwM1Z3UEVZeG1Rd21FR0NWMVV2MDctYzRPOUZmNTMzQjBoQ1o2T0s2Q2lJOEEzN3UzcE03UTFJcC03ekVsUVJRbTlVS00?oc=5",
+   "date": "2026-12-25T10:20:16+00:00",
+   "summary": "CIMB Cuts Daily Transfer Limit To RM1,000, Restricts Online Banking Hours Amid Cybersecurity Alert BusinessToday Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.72
+  },
+  {
+   "outlet": "The Edge Malaysia",
+   "title": "CIMB cuts default daily transfer limit amid cybersecurity concerns",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JTWpjSjZjaDBvZkllRnhMWTFkRE9zLVhsNWFDaFkwbHdOT255bjVWYmtxTXZSN1RCd2hQZnNkWXhtWDE5ZEVXcUFrSUFvbWsx?oc=5",
+   "date": "2026-12-25T09:56:58+00:00",
+   "summary": "CIMB cuts default daily transfer limit amid cybersecurity concerns The Edge Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.66
+  },
+  {
+   "outlet": "SoyaCincau",
+   "title": "CIMB Clicks Web unavailable from 12am to 6am daily, OCTO app remains available with new RM1,000 default transfer limit",
+   "url": "https://soyacincau.com/2026/12/25/cimb-bank-limited-hours-transation-limit-cimb-clicks-web-octo-biz-web/",
+   "date": "2026-12-25T06:14:27+00:00",
+   "summary": "CIMB Bank has announced several changes to its online banking services effective today, 25th December 2026. Besides restricting the operating hours of its CIMB Clicks website, the bank is also reducing its default daily transfer limit from RM5,000 to RM1,000. According to CIMB, the changes are part of its ongoing measures to protect customers. The […]",
+   "image_url": "https://soyacincau.com/wp-content/uploads/2026/12/261225-cimb-octo-cimb-clicks-bank-scaled.jpg",
+   "readable": true,
+   "rel": 0.62
+  }
+ ],
+ "lane": "multi",
+ "bar": 8,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "CIMB cuts transfer limit and online banking hours amid cybersecurity alert; affects many Malaysians.",
+  "outlets": 4
+ }
+}
