@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-26T00:46:50+08:00",
+ "generated_myt": "2026-12-26T00:46:54+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51816675141",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-26T00:03:09+08:00",
+   "last_myt": "2026-12-26T00:46:54+08:00",
    "secs": null,
-   "action": "Telegram FAILED; not posted (held)",
-   "story_id": "20261226-0001-king-s-christmas-address-warns-against-l"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261226-0046-hackers-stole-payment-data-in-cyber-inci"
   }
  },
  "history": [
-  {
-   "at": "2026-12-25T13:21:15+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 22.2,
-   "story_id": null
-  },
   {
    "at": "2026-12-25T13:51:24+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 1.7,
+   "story_id": "20261226-0046-hackers-stole-payment-data-in-cyber-inci"
+  },
+  {
+   "at": "2026-12-26T00:46:54+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261226-0046-hackers-stole-payment-data-in-cyber-inci"
   }
  ]
