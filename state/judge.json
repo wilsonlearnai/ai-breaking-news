@@ -1,11 +1,4 @@
 {
- "admits-allstate-cyberattacks-finally-massive": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 4,
-  "reason": "Allstate confirms major outage caused by AI-driven cyberattacks; scope still under investigation.",
-  "outlets": 3
- },
  "cybersecurity-expanding-french-lawmakers-obligations": {
   "breaking": true,
   "type": "policy",
@@ -2097,6 +2090,13 @@
   "type": "security",
   "audience_fit": 5,
   "reason": "CIMB cuts transfer limit and restricts online banking hours over cyber threat; affects many Malaysians.",
+  "outlets": 4
+ },
+ "concerns-cybersecurity-default-limit-transfer": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "CIMB cut default daily transfer limit to RM1,000 over cyber threats; affects many Malaysians.",
   "outlets": 4
  }
 }

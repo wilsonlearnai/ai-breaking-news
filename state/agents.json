@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-25T19:51:00+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51780501728",
+ "generated_myt": "2026-12-25T19:56:37+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51781073655",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-25T19:51:00+08:00",
-   "secs": 14.2,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-25T19:56:09+08:00",
+   "secs": 22.8,
+   "action": "Picked: CIMB cuts default daily transfer limit amid cybersecurity concerns (4 outlet(s), AI: security 5/5)",
+   "story_id": "20261225-1955-cimb-cuts-default-daily-transfer-limit-a"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-25T18:26:38+08:00",
-   "secs": 10.0,
-   "action": "Wrote 1 poster + caption (numbers · The default daily transfer limit cut from RM5,000 to RM1,000 is the one striking number. · One poster states CIMB's cut of t",
-   "story_id": "20261225-1825-cimb-cuts-daily-transfer-limit-to-rm1-00"
+   "last_myt": "2026-12-25T19:56:24+08:00",
+   "secs": 10.8,
+   "action": "Wrote 1 poster + caption (numbers · The default daily transfer limit cut from RM5,000 to RM1,000 is the one concrete, striking number. · One poster states the C",
+   "story_id": "20261225-1955-cimb-cuts-default-daily-transfer-limit-a"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-25T18:26:38+08:00",
+   "last_myt": "2026-12-25T19:56:24+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261225-1825-cimb-cuts-daily-transfer-limit-to-rm1-00"
+   "story_id": "20261225-1955-cimb-cuts-default-daily-transfer-limit-a"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-25T18:27:01+08:00",
-   "secs": 1.6,
+   "last_myt": "2026-12-25T19:56:37+08:00",
+   "secs": 1.7,
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261225-1825-cimb-cuts-daily-transfer-limit-to-rm1-00"
+   "story_id": "20261225-1955-cimb-cuts-default-daily-transfer-limit-a"
   },
   "reviewer": {
    "status": "ok",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T22:46:14+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 16.1,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-24T23:06:27+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 15.1,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-25T00:02:14+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "31/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 56.9,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-25T00:06:04+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 19.6,
-   "story_id": null
-  },
   {
    "at": "2026-12-25T00:16:04+08:00",
    "agent": "scout",
@@ -525,6 +493,38 @@
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "secs": 14.2,
    "story_id": null
+  },
+  {
+   "at": "2026-12-25T19:56:09+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: CIMB cuts default daily transfer limit amid cybersecurity concerns (4 outlet(s), AI: security 5/5)",
+   "secs": 22.8,
+   "story_id": "20261225-1955-cimb-cuts-default-daily-transfer-limit-a"
+  },
+  {
+   "at": "2026-12-25T19:56:24+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The default daily transfer limit cut from RM5,000 to RM1,000 is the one concrete, striking number. · One poster states the C",
+   "secs": 10.8,
+   "story_id": "20261225-1955-cimb-cuts-default-daily-transfer-limit-a"
+  },
+  {
+   "at": "2026-12-25T19:56:24+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261225-1955-cimb-cuts-default-daily-transfer-limit-a"
+  },
+  {
+   "at": "2026-12-25T19:56:37+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 1.7,
+   "story_id": "20261225-1955-cimb-cuts-default-daily-transfer-limit-a"
   }
  ]
 }
