@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-25T13:51:24+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51734791214",
+ "generated_myt": "2026-12-25T17:06:13+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51760034813",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-25T13:51:24+08:00",
-   "secs": 26.8,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-25T17:06:13+08:00",
+   "secs": 20.9,
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T20:36:55+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261224-2035-meta-ordered-to-stop-selling-smart-glass"
-  },
   {
    "at": "2026-12-24T20:41:18+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "secs": 26.8,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-25T17:06:13+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "secs": 20.9,
    "story_id": null
   }
  ]
