@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-26T04:06:09+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51840830809",
+ "generated_myt": "2026-12-26T04:30:42+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51842629386",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-26T04:06:09+08:00",
-   "secs": 14.3,
-   "action": "32/32 feeds ok · no story above the bar",
+   "last_myt": "2026-12-26T04:30:42+08:00",
+   "secs": 578.0,
+   "action": "24/32 feeds ok · no story above the bar",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-25T18:04:29+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 121.9,
-   "story_id": "20261225-1801-cimb-clicks-web-unavailable-from-12am-to"
-  },
   {
    "at": "2026-12-25T18:04:36+08:00",
    "agent": "publisher",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · no story above the bar",
    "secs": 14.3,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-26T04:30:42+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "24/32 feeds ok · no story above the bar",
+   "secs": 578.0,
    "story_id": null
   }
  ]
