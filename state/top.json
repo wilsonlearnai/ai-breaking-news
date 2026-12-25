@@ -1,19 +1,19 @@
 {
- "generated_myt": "2026-12-25T18:46+08:00",
+ "generated_myt": "2026-12-25T18:50+08:00",
  "top": [
-  {
-   "key": "arranged-details-reveals-virtual-wedding",
-   "headline": "OpenAI reveals details on virtual wedding arranged by agents",
-   "score": 27,
-   "bar": 12,
-   "outlets": 4
-  },
   {
    "key": "alarm-christmas-pope-sermon-sounds",
    "headline": "Pope Leo sounds alarm about AI in Christmas sermon",
    "score": 26.9,
    "bar": 12,
    "outlets": 4
+  },
+  {
+   "key": "arranged-details-reveals-virtual-wedding",
+   "headline": "OpenAI reveals details on virtual wedding arranged by agents",
+   "score": 19,
+   "bar": 12,
+   "outlets": 3
   },
   {
    "key": "altman-artificial-guide-movie-plays",
@@ -30,7 +30,7 @@
    "outlets": 3
   },
   {
-   "key": "christmas-cramer-gifts-great-stocks",
+   "key": "christmas-cramer-gifts-stocks-these",
    "headline": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
    "score": 15,
    "bar": 12,
