@@ -1,19 +1,12 @@
 {
- "generated_myt": "2026-12-26T01:31+08:00",
+ "generated_myt": "2026-12-26T01:35+08:00",
  "top": [
   {
-   "key": "glasses-netherlands-ordered-selling-smart",
-   "headline": "Meta ordered to stop selling smart glasses in the Netherlands",
-   "score": 47,
+   "key": "concerns-glasses-netherlands-privacy-sales",
+   "headline": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
+   "score": 51,
    "bar": 12,
-   "outlets": 8
-  },
-  {
-   "key": "company-cyber-hackers-incident-payment",
-   "headline": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
-   "score": 24.1,
-   "bar": 12,
-   "outlets": 4
+   "outlets": 9
   },
   {
    "key": "alarm-christmas-pope-sermon-sounds",
@@ -26,6 +19,13 @@
    "key": "charles-christmas-eclipse-humanity-message",
    "headline": "King Charles warns AI must not eclipse humanity in Christmas message",
    "score": 24,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "company-hackers-incident-payment-stole",
+   "headline": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
+   "score": 24.0,
    "bar": 12,
    "outlets": 4
   },
