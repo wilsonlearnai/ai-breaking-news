@@ -1601,5 +1601,12 @@
   "status": "held",
   "headline": "CIMB Clicks Web unavailable from 12am to 6am daily, OCTO app remains available with new RM1,000 default transfer limit",
   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+ },
+ {
+  "id": "20261225-1825-cimb-cuts-daily-transfer-limit-to-rm1-00",
+  "at": "2026-12-25T18:25+08:00",
+  "status": "held",
+  "headline": "CIMB Cuts Daily Transfer Limit To RM1,000, Restricts Online Banking Hours Amid Cybersecurity Alert",
+  "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
  }
 ]

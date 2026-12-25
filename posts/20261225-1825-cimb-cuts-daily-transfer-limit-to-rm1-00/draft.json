@@ -1,0 +1,80 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "MY",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The default daily transfer limit cut from RM5,000 to RM1,000 is the one striking number.",
+ "slide_plan_reason": "One poster states CIMB's cut of the default transfer limit to RM1,000.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "CIMB 下调\n转账限额\n降至RM1,000",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "SoyaCincau / BusinessToday / NST / The Edge Malaysia",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "CIMB Bank branch",
+   "bg_query": "CIMB OCTO app",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月25日 —— CIMB Bank 宣布，将 CIMB OCTO app 和 CIMB Clicks Web 的默认每日转账限额由 RM5,000 降至 RM1,000，从 12月25日起生效。",
+  "该限额下调 80%，包括 QR 转账，但不包括自己账户之间的转账。CIMB 表示，此举是保护客户的持续措施之一。",
+  "从 12月25日至 2027年1月4日，CIMB Clicks Web 只在每日 6am 至 11:59pm 开放。CIMB OCTO app 仍可使用。",
+  "只有未更改过默认交易限额的客户会受影响。CIMB 尚未宣布何时恢复原来的默认限额。",
+  "来源：SoyaCincau / BusinessToday / NST / The Edge Malaysia"
+ ],
+ "hashtags": [
+  "#AI快讯"
+ ],
+ "facts": [
+  {
+   "claim": "Default daily transfer limit cut from RM5,000 to RM1,000, 80%, on OCTO and Clicks Web",
+   "verbatim": "CIMB is reducing its default daily transfer limit on both the CIMB OCTO app and CIMB Clicks Web by 80% from RM5,000 to RM1,000",
+   "url": "https://soyacincau.com/2026/12/25/cimb-bank-limited-hours-transation-limit-cimb-clicks-web-octo-biz-web/"
+  },
+  {
+   "claim": "Clicks Web hours 6am to 11:59pm until 4 Jan 2027",
+   "verbatim": "From 25th December 2026 until 4th January 2027 , CIMB Clicks Web will only be available from 6am to 11:59pm daily (Malaysian time) due to maintenance.",
+   "url": "https://soyacincau.com/2026/12/25/cimb-bank-limited-hours-transation-limit-cimb-clicks-web-octo-biz-web/"
+  },
+  {
+   "claim": "Includes QR transfers, excludes own accounts",
+   "verbatim": "This includes QR transfers but excludes transfers between your own accounts.",
+   "url": "https://soyacincau.com/2026/12/25/cimb-bank-limited-hours-transation-limit-cimb-clicks-web-octo-biz-web/"
+  },
+  {
+   "claim": "Only customers who have not changed defaults affected",
+   "verbatim": "the revised default transfer limits will only affect customers who have not changed their existing default transaction limits.",
+   "url": "https://soyacincau.com/2026/12/25/cimb-bank-limited-hours-transation-limit-cimb-clicks-web-octo-biz-web/"
+  },
+  {
+   "claim": "Part of measures to protect customers",
+   "verbatim": "the changes are part of its ongoing measures to protect customers.",
+   "url": "https://soyacincau.com/2026/12/25/cimb-bank-limited-hours-transation-limit-cimb-clicks-web-octo-biz-web/"
+  },
+  {
+   "claim": "No date for reinstating limits",
+   "verbatim": "CIMB has yet to announce when it will reinstate its previous default transaction limits.",
+   "url": "https://soyacincau.com/2026/12/25/cimb-bank-limited-hours-transation-limit-cimb-clicks-web-octo-biz-web/"
+  },
+  {
+   "claim": "OCTO app remains usable",
+   "verbatim": "you can still perform your banking transactions via the CIMB OCTO app as usual, subject to the applicable transaction limits.",
+   "url": "https://soyacincau.com/2026/12/25/cimb-bank-limited-hours-transation-limit-cimb-clicks-web-octo-biz-web/"
+  }
+ ]
+}
