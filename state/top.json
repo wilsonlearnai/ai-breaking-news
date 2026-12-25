@@ -1,40 +1,40 @@
 {
- "generated_myt": "2026-12-26T06:26+08:00",
+ "generated_myt": "2026-12-26T06:46+08:00",
  "top": [
   {
-   "key": "concerns-glasses-netherlands-privacy-smart",
+   "key": "concerns-glasses-netherlands-privacy-sales",
    "headline": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
-   "score": 31,
+   "score": 51,
+   "bar": 12,
+   "outlets": 9
+  },
+  {
+   "key": "charles-christmas-eclipse-humanity-message",
+   "headline": "King Charles warns AI must not eclipse humanity in Christmas message",
+   "score": 28,
    "bar": 12,
    "outlets": 5
   },
   {
-   "key": "christmas-cramer-gifts-stocks-these",
-   "headline": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-   "score": 15,
+   "key": "alarm-christmas-pope-sermon-sounds",
+   "headline": "Pope Leo sounds alarm about AI in Christmas sermon",
+   "score": 24,
    "bar": 12,
-   "outlets": 1
+   "outlets": 4
   },
   {
-   "key": "altman-artificial-guide-movie-plays",
-   "headline": "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More",
-   "score": 13,
+   "key": "cyber-incident-star",
+   "headline": "cyber incident - The Star",
+   "score": 21,
    "bar": 12,
-   "outlets": 1
+   "outlets": 4
   },
   {
-   "key": "became-chinese-nvidia-oldest-smuggling",
-   "headline": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
-   "score": 12,
+   "key": "arranged-details-reveals-virtual-wedding",
+   "headline": "OpenAI reveals details on virtual wedding arranged by agents",
+   "score": 19,
    "bar": 12,
-   "outlets": 1
-  },
-  {
-   "key": "restricted-satellite-spacex-ukraine-warfare",
-   "headline": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-   "score": 12,
-   "bar": 12,
-   "outlets": 1
+   "outlets": 3
   }
  ]
 }
