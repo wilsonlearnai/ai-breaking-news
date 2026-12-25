@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-25T14:10+08:00",
+ "generated_myt": "2026-12-25T14:16+08:00",
  "top": [
   {
    "key": "extensive-spacex-starlink-ukraine-unauthorized",
@@ -16,13 +16,6 @@
    "outlets": 5
   },
   {
-   "key": "centre-megaspeed-scandal-singapore-smuggling",
-   "headline": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
-   "score": 27,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
    "key": "arranged-details-reveals-virtual-wedding",
    "headline": "OpenAI reveals details on virtual wedding arranged by agents",
    "score": 27,
@@ -35,6 +28,13 @@
    "score": 23,
    "bar": 12,
    "outlets": 4
+  },
+  {
+   "key": "despite-extend-months-tensions-trade",
+   "headline": "US, China agree to extend trade truce for six months despite chip tensions",
+   "score": 21,
+   "bar": 12,
+   "outlets": 3
   }
  ]
 }
