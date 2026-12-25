@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-25T20:46+08:00",
+ "generated_myt": "2026-12-25T21:41+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-25T20:45+08:00",
+ "last_run_myt": "2026-12-25T21:40+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 6,
+  "held": 5,
   "ready": 2
  },
  "stories": [
-  {
-   "at": "2026-12-24T21:10+08:00",
-   "status": "held",
-   "headline": "Meta Smart Glasses Banned in Netherlands on Privacy Concerns",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
   {
    "at": "2026-12-25T02:50+08:00",
    "status": "held",
