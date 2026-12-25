@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-25T18:27:01+08:00",
+ "generated_myt": "2026-12-25T18:27:08+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51770168051",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-25T18:04:36+08:00",
+   "last_myt": "2026-12-25T18:27:08+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261225-1801-cimb-clicks-web-unavailable-from-12am-to"
+   "story_id": "20261225-1825-cimb-cuts-daily-transfer-limit-to-rm1-00"
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T21:12:24+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261224-2110-meta-smart-glasses-banned-in-netherlands"
-  },
   {
    "at": "2026-12-24T21:16:19+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 1.6,
+   "story_id": "20261225-1825-cimb-cuts-daily-transfer-limit-to-rm1-00"
+  },
+  {
+   "at": "2026-12-25T18:27:08+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261225-1825-cimb-cuts-daily-transfer-limit-to-rm1-00"
   }
  ]
