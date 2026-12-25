@@ -1,11 +1,4 @@
 {
- "chatbot-korea-official-trying-watch": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Video hands-on trial of a government chatbot; feature, not a concrete new event.",
-  "outlets": 1
- },
  "acknowledged-affairs-foreigners-nvidia-sources": {
   "breaking": true,
   "type": "analysis",
@@ -2098,5 +2091,12 @@
   "audience_fit": 5,
   "reason": "CIMB cuts transfer limit and online banking hours amid cybersecurity alert; affects many Malaysians.",
   "outlets": 4
+ },
+ "accelerating-cyberattacks.-familiar-looks-playbook": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Explainer-style feature on AI and cyberattacks; no concrete new event reported.",
+  "outlets": 1
  }
 }

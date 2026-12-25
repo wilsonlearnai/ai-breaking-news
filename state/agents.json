@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-25T20:35:58+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51784706628",
+ "generated_myt": "2026-12-25T20:46:36+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51787155050",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-25T20:35:58+08:00",
-   "secs": 596.3,
-   "action": "24/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-25T20:46:36+08:00",
+   "secs": 20.9,
+   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-25T06:01:20+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Trump says he will approve crackdown on Chinese access to advanced AI chips (1 outlet(s), AI: policy 5/5)",
-   "secs": 20.3,
-   "story_id": "20261225-0601-trump-says-he-will-approve-crackdown-on"
-  },
   {
    "at": "2026-12-25T06:01:38+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "24/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "secs": 596.3,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-25T20:46:36+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
+   "secs": 20.9,
    "story_id": null
   }
  ]
