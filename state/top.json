@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-25T09:55+08:00",
+ "generated_myt": "2026-12-25T10:00+08:00",
  "top": [
   {
    "key": "agents-internal-planned-resume-wedding",
@@ -7,13 +7,6 @@
    "score": 46,
    "bar": 12,
    "outlets": 7
-  },
-  {
-   "key": "control-export-legislation-sign-trump",
-   "headline": "Trump says he will sign chip export control legislation",
-   "score": 39,
-   "bar": 12,
-   "outlets": 5
   },
   {
    "key": "centre-megaspeed-scandal-singapore-smuggling",
@@ -35,6 +28,13 @@
    "score": 31,
    "bar": 12,
    "outlets": 5
+  },
+  {
+   "key": "chip-control-export-legislation-trump",
+   "headline": "Trump says he will sign chip export control legislation",
+   "score": 28,
+   "bar": 12,
+   "outlets": 4
   }
  ]
 }
