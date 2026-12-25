@@ -1,11 +1,4 @@
 {
- "close-lowest-nvidia-shares-since": {
-  "breaking": true,
-  "type": "market",
-  "audience_fit": 4,
-  "reason": "Nvidia stock drops 3.1% to lowest close since May 2025, erasing gains.",
-  "outlets": 1
- },
  "allstate-cyberattacks-financial-investigates-material": {
   "breaking": true,
   "type": "security",
@@ -2098,5 +2091,12 @@
   "audience_fit": 5,
   "reason": "CIMB limits online banking hours and cuts transfer limit amid cyber threat, affecting many Malaysians.",
   "outlets": 3
+ },
+ "diamond-dominik-gaming-review-teetering": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 1,
+  "reason": "Opinion-style year-in-games review; not a concrete new event.",
+  "outlets": 1
  }
 }
