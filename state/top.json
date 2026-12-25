@@ -1,40 +1,40 @@
 {
- "generated_myt": "2026-12-25T08:10+08:00",
+ "generated_myt": "2026-12-25T08:15+08:00",
  "top": [
   {
-   "key": "agents-internal-openai-planned-wedding",
-   "headline": "OpenAI to resume internal use of AI model whose agents planned wedding",
-   "score": 46,
-   "bar": 12,
-   "outlets": 7
-  },
-  {
-   "key": "megaspeed-nvidia-scandal-singapore-smuggling",
-   "headline": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
-   "score": 38,
+   "key": "concerns-glasses-netherlands-privacy-smart",
+   "headline": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
+   "score": 39,
    "bar": 12,
    "outlets": 6
   },
   {
-   "key": "breach-classified-documents-korean-military",
-   "headline": "Data breach at South Korean power corp leads to leak of classified military documents",
-   "score": 34,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
-   "key": "develop-humanoid-renesas-robotics-startup",
-   "headline": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
-   "score": 31,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
-   "key": "extensive-limits-starlink-ukraine-unauthorized",
+   "key": "extensive-spacex-starlink-ukraine-unauthorized",
    "headline": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
    "score": 28,
    "bar": 12,
    "outlets": 4
+  },
+  {
+   "key": "customer-cybercab-delivers-private-tesla",
+   "headline": "Tesla delivers its first Cybercab to a private customer",
+   "score": 18,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "export-extend-months-truce-weighs",
+   "headline": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+   "score": 17,
+   "bar": 12,
+   "outlets": 2
+  },
+  {
+   "key": "better-controls-experimental-openai-resumes",
+   "headline": "OpenAI Resumes Use of Experimental AI Under Better Controls",
+   "score": 15,
+   "bar": 12,
+   "outlets": 2
   }
  ]
 }
