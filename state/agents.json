@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-25T20:02:38+08:00",
+ "generated_myt": "2026-12-25T20:02:43+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51781683857",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-25T19:56:41+08:00",
+   "last_myt": "2026-12-25T20:02:43+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261225-1955-cimb-cuts-default-daily-transfer-limit-a"
+   "story_id": "20261225-2001-cimb-cuts-daily-transfer-limit-to-rm1-00"
   }
  },
  "history": [
-  {
-   "at": "2026-12-25T03:06:04+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 16.0,
-   "story_id": null
-  },
   {
    "at": "2026-12-25T03:16:13+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "error",
    "action": "Review failed: no slides to review",
    "secs": 0.1,
+   "story_id": "20261225-2001-cimb-cuts-daily-transfer-limit-to-rm1-00"
+  },
+  {
+   "at": "2026-12-25T20:02:43+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261225-2001-cimb-cuts-daily-transfer-limit-to-rm1-00"
   }
  ]
