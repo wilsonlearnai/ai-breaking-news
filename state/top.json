@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-26T03:01+08:00",
+ "generated_myt": "2026-12-26T03:05+08:00",
  "top": [
   {
    "key": "concerns-glasses-netherlands-privacy-sales",
@@ -23,18 +23,18 @@
    "outlets": 4
   },
   {
-   "key": "company-hackers-incident-italy-payment",
-   "headline": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
-   "score": 22.6,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
    "key": "arranged-details-reveals-virtual-wedding",
    "headline": "OpenAI reveals details on virtual wedding arranged by agents",
    "score": 19,
    "bar": 12,
    "outlets": 3
+  },
+  {
+   "key": "call-christmas-global-issues-wake",
+   "headline": "Pope Leo issues Christmas ‘wake-up’ call over AI and global wars",
+   "score": 17,
+   "bar": 12,
+   "outlets": 2
   }
  ]
 }
