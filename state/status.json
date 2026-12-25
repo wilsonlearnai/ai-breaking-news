@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-25T11:36+08:00",
+ "generated_myt": "2026-12-25T12:31+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-25T11:35+08:00",
+ "last_run_myt": "2026-12-25T12:30+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "ready": 4,
-  "held": 7
+  "held": 7,
+  "ready": 3
  },
  "stories": [
-  {
-   "at": "2026-12-24T12:10+08:00",
-   "status": "ready",
-   "headline": "OpenAI says employee action prompted experimental AI agents to pursue own goals",
-   "why": ""
-  },
   {
    "at": "2026-12-24T12:55+08:00",
    "status": "held",
