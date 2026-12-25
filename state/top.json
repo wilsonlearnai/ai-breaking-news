@@ -1,6 +1,13 @@
 {
- "generated_myt": "2026-12-25T17:45+08:00",
+ "generated_myt": "2026-12-25T17:51+08:00",
  "top": [
+  {
+   "key": "alarm-christmas-pope-sermon-sounds",
+   "headline": "Pope Leo sounds alarm about AI in Christmas sermon",
+   "score": 27.8,
+   "bar": 12,
+   "outlets": 4
+  },
   {
    "key": "arranged-details-reveals-virtual-wedding",
    "headline": "OpenAI reveals details on virtual wedding arranged by agents",
@@ -16,7 +23,7 @@
    "outlets": 3
   },
   {
-   "key": "despite-extend-months-tensions-truce",
+   "key": "china-despite-extend-months-tensions",
    "headline": "US, China agree to extend trade truce for six months despite chip tensions",
    "score": 21,
    "bar": 12,
@@ -28,13 +35,6 @@
    "score": 15,
    "bar": 12,
    "outlets": 3
-  },
-  {
-   "key": "christmas-cramer-great-stocks-these",
-   "headline": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-   "score": 15,
-   "bar": 12,
-   "outlets": 1
   }
  ]
 }
