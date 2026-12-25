@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-25T15:16+08:00",
+ "generated_myt": "2026-12-25T16:11+08:00",
  "workflow_state": "active",
  "runs_1h": 13,
- "last_run_myt": "2026-12-25T15:15+08:00",
- "runs_24h": 293,
+ "last_run_myt": "2026-12-25T16:10+08:00",
+ "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 5,
+  "held": 4,
   "ready": 2
  },
  "stories": [
-  {
-   "at": "2026-12-24T15:35+08:00",
-   "status": "held",
-   "headline": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
   {
    "at": "2026-12-24T20:35+08:00",
    "status": "held",
