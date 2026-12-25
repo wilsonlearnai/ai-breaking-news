@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-26T00:03:02+08:00",
+ "generated_myt": "2026-12-26T00:03:09+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51811093640",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-25T22:26:41+08:00",
+   "last_myt": "2026-12-26T00:03:09+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261225-2225-china-warns-of-global-economic-chaos-ove"
+   "action": "Telegram FAILED; not posted (held)",
+   "story_id": "20261226-0001-king-s-christmas-address-warns-against-l"
   }
  },
  "history": [
-  {
-   "at": "2026-12-25T08:41:22+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 31.9,
-   "story_id": null
-  },
   {
    "at": "2026-12-25T09:06:28+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "error",
    "action": "Review failed: no slides to review",
    "secs": 0.0,
+   "story_id": "20261226-0001-king-s-christmas-address-warns-against-l"
+  },
+  {
+   "at": "2026-12-26T00:03:09+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram FAILED; not posted (held)",
+   "secs": null,
    "story_id": "20261226-0001-king-s-christmas-address-warns-against-l"
   }
  ]
