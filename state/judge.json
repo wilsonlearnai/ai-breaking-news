@@ -1,11 +1,4 @@
 {
- "coinbase-customers-launches-perpetual-trading": {
-  "breaking": true,
-  "type": "launch",
-  "audience_fit": 3,
-  "reason": "Coinbase new stock perpetual futures product; finance/crypto trading, little AI or tech angle.",
-  "outlets": 1
- },
  "life-tech": {
   "breaking": false,
   "type": "analysis",
@@ -2098,5 +2091,12 @@
   "audience_fit": 5,
   "reason": "Trump signing bill limiting China's AI chip access; Beijing threatens countermeasures, hitting chip industry.",
   "outlets": 3
+ },
+ "caught-explain-interview-mistakes-ready": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Career advice feature on interviews, not a new concrete event.",
+  "outlets": 1
  }
 }
