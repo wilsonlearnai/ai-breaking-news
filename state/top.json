@@ -1,13 +1,6 @@
 {
- "generated_myt": "2026-12-25T13:10+08:00",
+ "generated_myt": "2026-12-25T13:15+08:00",
  "top": [
-  {
-   "key": "charge-megaspeed-scandal-singapore-smuggling",
-   "headline": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
-   "score": 38,
-   "bar": 12,
-   "outlets": 6
-  },
   {
    "key": "better-controls-experimental-openai-resumes",
    "headline": "OpenAI Resumes Use of Experimental AI Under Better Controls",
@@ -35,6 +28,13 @@
    "score": 28,
    "bar": 12,
    "outlets": 5
+  },
+  {
+   "key": "charge-megaspeed-scandal-singapore-smuggling",
+   "headline": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
+   "score": 27,
+   "bar": 12,
+   "outlets": 4
   }
  ]
 }
