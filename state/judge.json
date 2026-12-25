@@ -1,11 +1,4 @@
 {
- "billion-equipment-financing-provided-semafor": {
-  "breaking": true,
-  "type": "deal",
-  "audience_fit": 4,
-  "reason": "Report: Nvidia provided Oracle's $15.7 billion equipment financing, a major AI infrastructure deal.",
-  "outlets": 2
- },
  "close-lowest-nvidia-shares-since": {
   "breaking": true,
   "type": "market",
@@ -2098,5 +2091,12 @@
   "audience_fit": 2,
   "reason": "Singapore-based Straive files for India IPO; niche for Malaysian audience.",
   "outlets": 2
+ },
+ "available-default-remains-transfer-unavailable": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "CIMB limits online banking hours and cuts transfer limit amid cyber threat, affecting many Malaysians.",
+  "outlets": 3
  }
 }

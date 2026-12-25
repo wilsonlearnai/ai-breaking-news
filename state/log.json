@@ -1594,5 +1594,12 @@
   "status": "ready",
   "headline": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures",
   "why": ""
+ },
+ {
+  "id": "20261225-1801-cimb-clicks-web-unavailable-from-12am-to",
+  "at": "2026-12-25T18:01+08:00",
+  "status": "held",
+  "headline": "CIMB Clicks Web unavailable from 12am to 6am daily, OCTO app remains available with new RM1,000 default transfer limit",
+  "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
  }
 ]
