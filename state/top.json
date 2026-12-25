@@ -1,12 +1,19 @@
 {
- "generated_myt": "2026-12-26T00:40+08:00",
+ "generated_myt": "2026-12-26T00:50+08:00",
  "top": [
   {
-   "key": "glasses-netherlands-ordered-selling-smart",
-   "headline": "Meta ordered to stop selling smart glasses in the Netherlands",
-   "score": 47,
+   "key": "concerns-glasses-netherlands-privacy-smart",
+   "headline": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
+   "score": 51,
    "bar": 12,
-   "outlets": 8
+   "outlets": 9
+  },
+  {
+   "key": "company-hackers-incident-payment-stole",
+   "headline": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
+   "score": 24.7,
+   "bar": 12,
+   "outlets": 4
   },
   {
    "key": "alarm-christmas-pope-sermon-sounds",
@@ -18,7 +25,7 @@
   {
    "key": "charles-christmas-eclipse-humanity-message",
    "headline": "King Charles warns AI must not eclipse humanity in Christmas message",
-   "score": 22.5,
+   "score": 22.3,
    "bar": 12,
    "outlets": 3
   },
@@ -28,13 +35,6 @@
    "score": 19,
    "bar": 12,
    "outlets": 3
-  },
-  {
-   "key": "christmas-global-issues-wake-wars",
-   "headline": "Pope Leo issues Christmas ‘wake-up’ call over AI and global wars",
-   "score": 17,
-   "bar": 12,
-   "outlets": 2
   }
  ]
 }

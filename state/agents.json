@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-26T00:46:54+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51816675141",
+ "generated_myt": "2026-12-26T00:51:10+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51817282749",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-26T00:46:25+08:00",
-   "secs": 24.8,
-   "action": "Picked: Hackers stole payment data in cyber incident at Italy's Nexi, company blog says (2 outlet(s), AI: security 4/5)",
-   "story_id": "20261226-0046-hackers-stole-payment-data-in-cyber-inci"
+   "last_myt": "2026-12-26T00:51:10+08:00",
+   "secs": 18.3,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-25T13:51:24+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 26.8,
-   "story_id": null
-  },
   {
    "at": "2026-12-25T17:06:13+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261226-0046-hackers-stole-payment-data-in-cyber-inci"
+  },
+  {
+   "at": "2026-12-26T00:51:10+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "secs": 18.3,
+   "story_id": null
   }
  ]
 }
