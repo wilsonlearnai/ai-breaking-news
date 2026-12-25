@@ -1,0 +1,43 @@
+{
+ "key": "address-against-christmas-eclipse-humanity",
+ "score": 15.2,
+ "outlets": 2,
+ "tech": 7,
+ "my": false,
+ "age_h": 0.8,
+ "headline": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+ "first_seen": "2026-12-25T15:10:36+00:00",
+ "sources": [
+  {
+   "outlet": "The Guardian",
+   "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+   "date": "2026-12-25T15:10:36+00:00",
+   "summary": "Charles says AI has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House The king has said artificial intelligence has the potential for “tremendous good and also for great harm” in his Christmas address, as Queen Camilla missed the traditional Christmas Day service at Sandringham as she recovered from the flu . Charles warned against allowing the “white heat of technology” to eclipse the “light of humanity”. He also said that in his travels",
+   "image_url": "https://i.guim.co.uk/img/media/ad40eba8098c56bf2ac875480e9d25d1185988a8/508_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=18f9a748d04d3842642e8b34f16c8004",
+   "readable": true,
+   "rel": 0.68
+  },
+  {
+   "outlet": "NST",
+   "title": "King Charles warns technology must not eclipse 'light of humanity' in Christmas message",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNmx1emZwRWZ3LXdxRGdrckJ6c2RHMjhBOUJpUHdiLWxuWTR1QTByZU5kMkpxT285c1h1Z3VwMTg4Zzk2aUdtVjdwdGkzZXZEVXFsdU9RdFh0d05razJzSmstQjBISTdGRzllZzRpQkFqQXQ2aWJ2bWJmeDRmdTBwNVUtLVRkVk5mSEFyRktUNnV2Sjh3WW5SOVNYaV9mdDhYa1FiUXZ6b24tNzF5aWVucFBxNXdCb1gwR1pQQXJqVdIBxAFBVV95cUxObFVYNHNEWUFpYU1LRGYyMlB5WHlKZkZEenJkRjFxLXNrdkpIQ09jNnRqYzhldWk1cDR2WjFXS2RvdjF6TVJxcVFUZFo3NWJUNUJrMG9CeUhHMkdQbHZkMjZaVkVfcXUyN3VudFdfNHowMWNMdmpfbjJCel9CMTdrUFc2UTVremFzLVRvNHhxN1doeTcyM3A1NXpJNDUyUEs3clp6eUM2cHdiRG1jY05kSDdmSkgwZUVsRXVMTHM4OVZTcXpO?oc=5",
+   "date": "2026-12-25T15:54:47+00:00",
+   "summary": "King Charles warns technology must not eclipse 'light of humanity' in Christmas message NST Online",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.68
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "King Charles's Christmas address warns about AI's risks and benefits; a new statement, but not hard news.",
+  "outlets": 1
+ }
+}

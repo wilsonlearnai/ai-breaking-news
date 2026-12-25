@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-25T23:21:25+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51806153585",
+ "generated_myt": "2026-12-26T00:03:02+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51811093640",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-25T23:21:25+08:00",
-   "secs": 25.6,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-26T00:01:46+08:00",
+   "secs": 31.3,
+   "action": "Picked: King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humani (2 outlet(s), AI: policy 3/5)",
+   "story_id": "20261226-0001-king-s-christmas-address-warns-against-l"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-25T22:26:25+08:00",
-   "secs": 12.1,
-   "action": "Wrote 1 poster + caption (numbers · China's Commerce Ministry warning about the US chip export law is the single standalone fact. · One poster: China warns US c",
-   "story_id": "20261225-2225-china-warns-of-global-economic-chaos-ove"
+   "last_myt": "2026-12-26T00:03:00+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261226-0001-king-s-christmas-address-warns-against-l"
   },
   "checker": {
-   "status": "held",
-   "last_myt": "2026-12-25T22:26:26+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-26T00:03:00+08:00",
    "secs": 0.0,
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'seriously interferes with the sovereignty of other' (translate it into Chinese)",
-   "story_id": "20261225-2225-china-warns-of-global-economic-chaos-ove"
+   "action": "All facts found in sources",
+   "story_id": "20261226-0001-king-s-christmas-address-warns-against-l"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-25T22:26:37+08:00",
-   "secs": 1.5,
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261225-2225-china-warns-of-global-economic-chaos-ove"
+   "last_myt": "2026-12-26T00:03:02+08:00",
+   "secs": 1.4,
+   "action": "no real photo found for the poster",
+   "story_id": "20261226-0001-king-s-christmas-address-warns-against-l"
   },
   "reviewer": {
    "status": "error",
-   "last_myt": "2026-12-25T20:02:38+08:00",
-   "secs": 0.1,
+   "last_myt": "2026-12-26T00:03:02+08:00",
+   "secs": 0.0,
    "action": "Review failed: no slides to review",
-   "story_id": "20261225-2001-cimb-cuts-daily-transfer-limit-to-rm1-00"
+   "story_id": "20261226-0001-king-s-christmas-address-warns-against-l"
   },
   "publisher": {
    "status": "held",
@@ -46,78 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-25T07:17:10+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 14.0,
-   "story_id": "20261225-0715-trump-to-sign-bill-restricting-china-s-a"
-  },
-  {
-   "at": "2026-12-25T07:17:14+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The background is a crowd scene at the Capitol with Trump flags and banners. It looks like the 6 Janu",
-   "secs": 4.8,
-   "story_id": "20261225-0715-trump-to-sign-bill-restricting-china-s-a"
-  },
-  {
-   "at": "2026-12-25T07:17:22+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261225-0715-trump-to-sign-bill-restricting-china-s-a"
-  },
-  {
-   "at": "2026-12-25T07:17:29+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Fixed after 1 rewrite",
-   "secs": 4.2,
-   "story_id": "20261225-0715-trump-to-sign-bill-restricting-china-s-a"
-  },
-  {
-   "at": "2026-12-25T07:17:49+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhWXS8Oj7lc/",
-   "secs": null,
-   "story_id": "20261225-0715-trump-to-sign-bill-restricting-china-s-a"
-  },
-  {
-   "at": "2026-12-25T07:21:16+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 24.5,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-25T08:01:31+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 20.1,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-25T08:25:34+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "24/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 580.3,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-25T08:31:37+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 41.4,
-   "story_id": null
-  },
   {
    "at": "2026-12-25T08:41:22+08:00",
    "agent": "scout",
@@ -525,6 +453,78 @@
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "secs": 25.6,
    "story_id": null
+  },
+  {
+   "at": "2026-12-26T00:01:46+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humani (2 outlet(s), AI: policy 3/5)",
+   "secs": 31.3,
+   "story_id": "20261226-0001-king-s-christmas-address-warns-against-l"
+  },
+  {
+   "at": "2026-12-26T00:02:12+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · King Charles's Christmas address naming AI's potential for both great good and great harm is the sin · One poster: the king'",
+   "secs": 21.5,
+   "story_id": "20261226-0001-king-s-christmas-address-warns-against-l"
+  },
+  {
+   "at": "2026-12-26T00:02:13+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'both for tremendous good and also for great harm' (translate it into Chinese) - slide 1",
+   "secs": 0.0,
+   "story_id": "20261226-0001-king-s-christmas-address-warns-against-l"
+  },
+  {
+   "at": "2026-12-26T00:02:43+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 21.4,
+   "story_id": "20261226-0001-king-s-christmas-address-warns-against-l"
+  },
+  {
+   "at": "2026-12-26T00:02:47+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'both for tremendous good and also for great ha",
+   "secs": 4.3,
+   "story_id": "20261226-0001-king-s-christmas-address-warns-against-l"
+  },
+  {
+   "at": "2026-12-26T00:03:00+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261226-0001-king-s-christmas-address-warns-against-l"
+  },
+  {
+   "at": "2026-12-26T00:03:00+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261226-0001-king-s-christmas-address-warns-against-l"
+  },
+  {
+   "at": "2026-12-26T00:03:02+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 1.4,
+   "story_id": "20261226-0001-king-s-christmas-address-warns-against-l"
+  },
+  {
+   "at": "2026-12-26T00:03:02+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.0,
+   "story_id": "20261226-0001-king-s-christmas-address-warns-against-l"
   }
  ]
 }

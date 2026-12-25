@@ -1,0 +1,35 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and the hook is fine. The picture is the problem: it's a historical painting of a horseman, not King Charles III. It must be replaced before posting.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: caption has an untranslated English phrase: 'both for tremendous good and also for great harm' (translate it into Chinese)",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 1,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: slide 1: face Charles_III is not named in the sources",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 1,
+   "kind": "wrong_face",
+   "severity": "major",
+   "detail": "The picture is an old painting of a Napoleonic-era soldier on a horse. It isn't King Charles III, and it has nothing to do with a Christmas address about AI.",
+   "fix": "Replace it with a real recent photo of King Charles III, for example from his Christmas address. Otherwise use a relevant AI or royal-address image."
+  },
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The historical battle illustration doesn't fit the story. It looks like a random stock or archive image.",
+   "fix": "Use a news photo that matches the story, such as Charles III giving the Christmas speech."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

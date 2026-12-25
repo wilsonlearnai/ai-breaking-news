@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "King Charles's Christmas address naming AI's potential for both great good and great harm is the single standalone fact.",
+ "slide_plan_reason": "One poster: the king's Christmas address remarks on AI.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "英王查尔斯\n圣诞致辞谈 AI\n可大善也可大害",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Charles_III",
+   "source": "The Guardian / NST",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "King Charles III Christmas address",
+   "bg_query": "Highgrove House",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "12月25日 —— 英王查尔斯三世在圣诞致辞中表示,AI 既有“巨大好处”的潜力,也有“巨大伤害”的潜力。",
+  "查尔斯警告,不应让科技的“white heat”盖过“light of humanity”。",
+  "「Their potential is almost limitless – both for tremendous good and also for great harm.」国王在圣诞致辞中说。",
+  "他也说,人们帮助有需要者的愿望无法“written in computer code or embedded in a microchip”。这是国王首次在 Highgrove House 录制圣诞致辞。",
+  "此前,国王已召开两场 AI 公司领袖聚会,其中 12月的第二场会议公布了一套科技公司同意的 AI 指导原则。",
+  "来源:The Guardian / NST"
+ ],
+ "hashtags": [
+  "#AI快讯"
+ ],
+ "facts": [
+  {
+   "claim": "King said AI potential for tremendous good and great harm",
+   "verbatim": "Their potential is almost limitless – both for tremendous good and also for great harm.",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
+  },
+  {
+   "claim": "Charles warned white heat of technology should not eclipse light of humanity",
+   "verbatim": "Charles warned against allowing the “white heat of technology” to eclipse the “light of humanity”.",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
+  },
+  {
+   "claim": "Cannot be written in computer code or embedded in a microchip",
+   "verbatim": "something that cannot be written in computer code or embedded in a microchip",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
+  },
+  {
+   "claim": "First address recorded at Highgrove House",
+   "verbatim": "In his speech, the first to be recorded at Highgrove House, Charles said compassion and selflessness",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
+  },
+  {
+   "claim": "King convened two gatherings; second in December launched AI principles",
+   "verbatim": "convening two major gatherings of bosses from the world’s leading AI companies including Nvidia, Google DeepMind and OpenAI, with the second meeting in December launching a set of guiding principles on AI agreed by tech firms.",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
+  }
+ ]
+}
