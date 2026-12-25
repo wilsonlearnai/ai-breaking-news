@@ -1,19 +1,12 @@
 {
- "generated_myt": "2026-12-25T10:30+08:00",
+ "generated_myt": "2026-12-25T10:35+08:00",
  "top": [
   {
-   "key": "internal-openai-planned-resume-wedding",
-   "headline": "OpenAI to resume internal use of AI model whose agents planned wedding",
+   "key": "better-controls-experimental-openai-resumes",
+   "headline": "OpenAI Resumes Use of Experimental AI Under Better Controls",
    "score": 46,
    "bar": 12,
    "outlets": 7
-  },
-  {
-   "key": "control-export-legislation-sign-trump",
-   "headline": "Trump says he will sign chip export control legislation",
-   "score": 39,
-   "bar": 12,
-   "outlets": 5
   },
   {
    "key": "centre-megaspeed-scandal-singapore-smuggling",
@@ -28,6 +21,13 @@
    "score": 31,
    "bar": 12,
    "outlets": 5
+  },
+  {
+   "key": "control-export-legislation-sign-trump",
+   "headline": "Trump says he will sign chip export control legislation",
+   "score": 28,
+   "bar": 12,
+   "outlets": 4
   },
   {
    "key": "extensive-limits-starlink-ukraine-unauthorized",
