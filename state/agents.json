@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-25T07:21:16+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51685323672",
+ "generated_myt": "2026-12-25T08:01:31+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51690460519",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-25T07:21:16+08:00",
-   "secs": 24.5,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "status": "ok",
+   "last_myt": "2026-12-25T08:01:31+08:00",
+   "secs": 20.1,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-24T15:36:41+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261224-1535-renesas-to-develop-humanoid-chips-with-r"
-  },
   {
    "at": "2026-12-24T15:41:22+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "skipped",
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 24.5,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-25T08:01:31+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "secs": 20.1,
    "story_id": null
   }
  ]
