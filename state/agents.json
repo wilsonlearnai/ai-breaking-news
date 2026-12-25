@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-26T00:03:09+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51811093640",
+ "generated_myt": "2026-12-26T00:06:07+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51811697797",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-26T00:01:46+08:00",
-   "secs": 31.3,
-   "action": "Picked: King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humani (2 outlet(s), AI: policy 3/5)",
-   "story_id": "20261226-0001-king-s-christmas-address-warns-against-l"
+   "last_myt": "2026-12-26T00:06:07+08:00",
+   "secs": 15.1,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-25T09:06:28+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 14.9,
-   "story_id": null
-  },
   {
    "at": "2026-12-25T09:31:53+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram FAILED; not posted (held)",
    "secs": null,
    "story_id": "20261226-0001-king-s-christmas-address-warns-against-l"
+  },
+  {
+   "at": "2026-12-26T00:06:07+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
+   "secs": 15.1,
+   "story_id": null
   }
  ]
 }
