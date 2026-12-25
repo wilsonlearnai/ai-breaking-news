@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-26T02:46+08:00",
+ "generated_myt": "2026-12-26T03:45+08:00",
  "workflow_state": "active",
- "runs_1h": 12,
- "last_run_myt": "2026-12-26T02:45+08:00",
+ "runs_1h": 11,
+ "last_run_myt": "2026-12-26T03:40+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 8,
-  "ready": 2
+  "ready": 2,
+  "held": 7
  },
  "stories": [
-  {
-   "at": "2026-12-25T02:50+08:00",
-   "status": "held",
-   "headline": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
   {
    "at": "2026-12-25T06:01+08:00",
    "status": "ready",
@@ -73,6 +67,15 @@
    "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
   }
  ],
- "failing_feeds": {},
+ "failing_feeds": {
+  "The Star": "HTTP Error 503: Service Unavailable",
+  "Reuters": "HTTP Error 503: Service Unavailable",
+  "The Edge Malaysia": "HTTP Error 503: Service Unavailable",
+  "The Star Tech": "HTTP Error 503: Service Unavailable",
+  "Straits Times Tech": "HTTP Error 503: Service Unavailable",
+  "Outage news": "HTTP Error 503: Service Unavailable",
+  "NST": "HTTP Error 503: Service Unavailable",
+  "BusinessToday": "HTTP Error 503: Service Unavailable"
+ },
  "open_problems": {}
 }
