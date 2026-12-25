@@ -1,14 +1,14 @@
 {
- "generated_myt": "2026-12-25T18:04+08:00",
+ "generated_myt": "2026-12-25T18:46+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-25T18:00+08:00",
+ "last_run_myt": "2026-12-25T18:45+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 5,
+  "held": 6,
   "ready": 2
  },
  "stories": [
@@ -52,6 +52,12 @@
    "at": "2026-12-25T18:01+08:00",
    "status": "held",
    "headline": "CIMB Clicks Web unavailable from 12am to 6am daily, OCTO app remains available with new RM1,000 default transfer limit",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-25T18:25+08:00",
+   "status": "held",
+   "headline": "CIMB Cuts Daily Transfer Limit To RM1,000, Restricts Online Banking Hours Amid Cybersecurity Alert",
    "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
   }
  ],
