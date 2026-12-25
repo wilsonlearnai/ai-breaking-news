@@ -1,11 +1,4 @@
 {
- "brilliant-geniuses-international-rejects-restrictions": {
-  "breaking": true,
-  "type": "policy",
-  "audience_fit": 3,
-  "reason": "Trump rejects AI restrictions as UK pushes voluntary international AI safety pact; new policy clash.",
-  "outlets": 1
- },
  "admitted-affairs-foreign-nationals-sources": {
   "breaking": true,
   "type": "people",
@@ -2098,5 +2091,12 @@
   "audience_fit": 3,
   "reason": "King Charles's Christmas address warns about AI's risks and benefits; a new statement, but not hard news.",
   "outlets": 1
+ },
+ "company-hackers-incident-payment-stole": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "New data breach at major European payments firm Nexi; payment data stolen, reported just now.",
+  "outlets": 2
  }
 }

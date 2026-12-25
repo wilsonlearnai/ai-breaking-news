@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-26T00:06:07+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51811697797",
+ "generated_myt": "2026-12-26T00:46:50+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51816675141",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-26T00:06:07+08:00",
-   "secs": 15.1,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "story_id": null
+   "last_myt": "2026-12-26T00:46:25+08:00",
+   "secs": 24.8,
+   "action": "Picked: Hackers stole payment data in cyber incident at Italy's Nexi, company blog says (2 outlet(s), AI: security 4/5)",
+   "story_id": "20261226-0046-hackers-stole-payment-data-in-cyber-inci"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-26T00:03:00+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261226-0001-king-s-christmas-address-warns-against-l"
+   "last_myt": "2026-12-26T00:46:37+08:00",
+   "secs": 6.5,
+   "action": "Wrote 1 poster + caption (numbers · The single fact is that Nexi confirmed hackers stole card payment data in an incident detected on De · One standalone fact: ",
+   "story_id": "20261226-0046-hackers-stole-payment-data-in-cyber-inci"
   },
   "checker": {
-   "status": "ok",
-   "last_myt": "2026-12-26T00:03:00+08:00",
+   "status": "held",
+   "last_myt": "2026-12-26T00:46:37+08:00",
    "secs": 0.0,
-   "action": "All facts found in sources",
-   "story_id": "20261226-0001-king-s-christmas-address-warns-against-l"
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Our investigations enabled us to contain the incid' (translate it into Chinese)",
+   "story_id": "20261226-0046-hackers-stole-payment-data-in-cyber-inci"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-26T00:03:02+08:00",
-   "secs": 1.4,
-   "action": "no real photo found for the poster",
-   "story_id": "20261226-0001-king-s-christmas-address-warns-against-l"
+   "last_myt": "2026-12-26T00:46:50+08:00",
+   "secs": 1.7,
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "story_id": "20261226-0046-hackers-stole-payment-data-in-cyber-inci"
   },
   "reviewer": {
    "status": "error",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-25T09:31:53+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 30.2,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-25T11:01:21+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 19.2,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-25T12:02:04+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "31/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 60.7,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-25T12:05:59+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 15.4,
-   "story_id": null
-  },
   {
    "at": "2026-12-25T13:21:15+08:00",
    "agent": "scout",
@@ -525,6 +493,38 @@
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
    "secs": 15.1,
    "story_id": null
+  },
+  {
+   "at": "2026-12-26T00:46:25+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Hackers stole payment data in cyber incident at Italy's Nexi, company blog says (2 outlet(s), AI: security 4/5)",
+   "secs": 24.8,
+   "story_id": "20261226-0046-hackers-stole-payment-data-in-cyber-inci"
+  },
+  {
+   "at": "2026-12-26T00:46:37+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single fact is that Nexi confirmed hackers stole card payment data in an incident detected on De · One standalone fact: ",
+   "secs": 6.5,
+   "story_id": "20261226-0046-hackers-stole-payment-data-in-cyber-inci"
+  },
+  {
+   "at": "2026-12-26T00:46:37+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Our investigations enabled us to contain the incid' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261226-0046-hackers-stole-payment-data-in-cyber-inci"
+  },
+  {
+   "at": "2026-12-26T00:46:50+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 1.7,
+   "story_id": "20261226-0046-hackers-stole-payment-data-in-cyber-inci"
   }
  ]
 }

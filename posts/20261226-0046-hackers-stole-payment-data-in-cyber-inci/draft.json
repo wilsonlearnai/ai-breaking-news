@@ -1,0 +1,60 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single fact is that Nexi confirmed hackers stole card payment data in an incident detected on December 10.",
+ "slide_plan_reason": "One standalone fact: Nexi says payment data including card details was stolen.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Nexi 确认\n黑客盗取\n支付卡数据",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Nexi payments headquarters Milan",
+   "bg_query": "Nexi payment terminal",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月25日 —— 意大利支付公司 Nexi 称，黑客盗取了包括卡资料在内的支付交易数据。",
+  "Nexi 在 12月10日 发现这起事件。",
+  "「Our investigations enabled us to contain the incident and establish, with a high degree of certainty, that certain data relating to payment transactions, including card details, had been stolen,」Nexi 在 12月21日 的 blog post 中说。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Hackers stole payment transaction data including card details from Nexi, incident detected December 10",
+   "verbatim": "Hackers stole payment transaction data, including card details, from Italian payments group Nexi in an incident it detected on December 10, according to a company blog post.",
+   "url": "https://www.channelnewsasia.com/business/hackers-stole-payment-data-in-cyber-incident-italys-nexi-company-blog-says-6737161"
+  },
+  {
+   "claim": "Nexi quote from blog post dated December 21",
+   "verbatim": "Our investigations enabled us to contain the incident and establish, with a high degree of certainty, that certain data relating to payment transactions, including card details, had been stolen,",
+   "url": "https://www.channelnewsasia.com/business/hackers-stole-payment-data-in-cyber-incident-italys-nexi-company-blog-says-6737161"
+  },
+  {
+   "claim": "Blog post dated December 21",
+   "verbatim": "Nexi said in the blog post dated December 21.",
+   "url": "https://www.channelnewsasia.com/business/hackers-stole-payment-data-in-cyber-incident-italys-nexi-company-blog-says-6737161"
+  }
+ ]
+}
