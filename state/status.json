@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-25T12:31+08:00",
+ "generated_myt": "2026-12-25T13:26+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-25T12:30+08:00",
+ "last_run_myt": "2026-12-25T13:25+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 7,
-  "ready": 3
+  "ready": 3,
+  "held": 6
  },
  "stories": [
-  {
-   "at": "2026-12-24T12:55+08:00",
-   "status": "held",
-   "headline": "Megaspeed International to be charged with offences linked to alleged criminal proceeds",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
   {
    "at": "2026-12-24T14:01+08:00",
    "status": "ready",
