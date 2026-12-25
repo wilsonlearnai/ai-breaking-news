@@ -1622,5 +1622,12 @@
   "status": "held",
   "headline": "CIMB cuts daily transfer limit to RM1,000",
   "why": "no real photo found for the poster"
+ },
+ {
+  "id": "20261225-2225-china-warns-of-global-economic-chaos-ove",
+  "at": "2026-12-25T22:25+08:00",
+  "status": "held",
+  "headline": "China warns of global economic chaos over US chip law",
+  "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
  }
 ]

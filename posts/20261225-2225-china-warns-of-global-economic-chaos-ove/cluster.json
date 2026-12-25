@@ -1,0 +1,43 @@
+{
+ "key": "chaos-china-economic-global-warns",
+ "score": 18.6,
+ "outlets": 2,
+ "tech": 5,
+ "my": true,
+ "age_h": 0.4,
+ "headline": "China warns of global economic chaos over US chip law",
+ "first_seen": "2026-12-25T14:01:20+00:00",
+ "sources": [
+  {
+   "outlet": "BBC",
+   "title": "China warns of global economic chaos over US chip law",
+   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-25T14:01:20+00:00",
+   "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+   "readable": true,
+   "rel": 0.52
+  },
+  {
+   "outlet": "BusinessToday",
+   "title": "China Warns Of Supply Chain Chaos If US Implements AI Chip Export Curbs",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY2c2UEVtMFIwU2tucTI4WHlMRzJUUHoybWZseEJBN0IxYm1UYm84bngyUWw3RXZoRzBTOHhwZEtPajhHNU1DbWRScUtpMndnNFZveDNMVHd2WmNzSk42T19uVnZuVXBHQzV6Q205NV96aF81cTJJTDVVZmZ0aTlybmVBTlFmLWplLU9JYkZRbGV2UHAxRER3UWFvWVJ5cWZFUHBCcGFwdDJDSjlGTXk0NWpWaVZjVEE?oc=5",
+   "date": "2026-12-25T14:10:22+00:00",
+   "summary": "China Warns Of Supply Chain Chaos If US Implements AI Chip Export Curbs BusinessToday Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.52
+  }
+ ],
+ "lane": "multi",
+ "bar": 8,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 5,
+  "reason": "China warns of supply chain chaos over US AI chip export law; Malaysia relevant.",
+  "outlets": 2
+ }
+}

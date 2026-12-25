@@ -1,11 +1,4 @@
 {
- "acknowledged-affairs-foreigners-nvidia-sources": {
-  "breaking": true,
-  "type": "analysis",
-  "audience_fit": 4,
-  "reason": "Reuters sources on Nvidia CEO's personal affairs and national security scrutiny; personal, not tech product news.",
-  "outlets": 2
- },
  "albanese-another-decision-permission-promote": {
   "breaking": false,
   "type": "analysis",
@@ -2098,5 +2091,12 @@
   "audience_fit": 2,
   "reason": "Explainer-style feature on AI and cyberattacks; no concrete new event reported.",
   "outlets": 1
+ },
+ "chaos-china-economic-global-warns": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 5,
+  "reason": "China warns of supply chain chaos over US AI chip export law; Malaysia relevant.",
+  "outlets": 2
  }
 }

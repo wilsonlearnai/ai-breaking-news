@@ -1,0 +1,76 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "China's Commerce Ministry warning about the US chip export law is the single standalone fact.",
+ "slide_plan_reason": "One poster: China warns US chip law will cause supply chain chaos.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "中国商务部警告\n美国 chip 法案\n将致供应链混乱",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "BBC / BusinessToday",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Chinese Ministry of Commerce building Beijing",
+   "bg_query": "United States Capitol",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月25日 —— 中国商务部警告，美国新的 chip 出口管制若成为法律，将导致国际供应链“massive disruption and chaos”。",
+  "据 BBC，美国国会本周稍早通过该法案，Trump 周四深夜表示「I'll sign it」。新规包括更严格的 chip 出口许可条件、追踪 chip 所在位置的要求，以及对 chipmaking equipment 更多管制。",
+  "中国商务部在网站声明中说，该法案“seriously interferes with the sovereignty of other countries”，并表示「China will definitely take resolute countermeasures」。",
+  "此前，美国自 2022 年起已禁止向中国出口最先进的 chip。",
+  "来源：BBC / BusinessToday"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#芯片"
+ ],
+ "facts": [
+  {
+   "claim": "China warned the US chip export law will cause massive disruption and chaos in supply chains",
+   "verbatim": "China has warned that new US controls on chip exports will lead to \"massive disruption and chaos in international supply chains\" if they become law.",
+   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Trump said he would sign it after Congress passed the legislation",
+   "verbatim": "President Trump said \"I'll sign it\" after Congress passed the legislation earlier in the week.",
+   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Law covers licensing, location tracking and chipmaking equipment controls",
+   "verbatim": "It means chip exports face tighter licensing conditions, requirements to keep track of their locations and more controls on chipmaking equipment.",
+   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Ministry statement said law interferes with sovereignty and China will take countermeasures",
+   "verbatim": "the Chinese Commerce Ministry said the legislation \"seriously interferes with the sovereignty of other countries\"",
+   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "China will take countermeasures",
+   "verbatim": "\"China will definitely take resolute countermeasures\" to protect its own interests.",
+   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "US banned most advanced chips to China since 2022",
+   "verbatim": "Since 2022, the US has banned the most advanced chips from being sent to China over fears they could aid Beijing's military and technological capabilities.",
+   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+  }
+ ]
+}
