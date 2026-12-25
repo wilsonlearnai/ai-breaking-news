@@ -1,14 +1,14 @@
 {
- "generated_myt": "2026-12-26T00:26+08:00",
+ "generated_myt": "2026-12-26T01:21+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-26T00:25+08:00",
+ "last_run_myt": "2026-12-26T01:20+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 7,
+  "held": 8,
   "ready": 2
  },
  "stories": [
@@ -65,6 +65,12 @@
    "status": "held",
    "headline": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
    "why": "no real photo found for the poster"
+  },
+  {
+   "at": "2026-12-26T00:46+08:00",
+   "status": "held",
+   "headline": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
   }
  ],
  "failing_feeds": {},
