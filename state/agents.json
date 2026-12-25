@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-25T22:26:37+08:00",
+ "generated_myt": "2026-12-25T22:26:41+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51799352042",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-25T20:02:43+08:00",
+   "last_myt": "2026-12-25T22:26:41+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261225-2001-cimb-cuts-daily-transfer-limit-to-rm1-00"
+   "story_id": "20261225-2225-china-warns-of-global-economic-chaos-ove"
   }
  },
  "history": [
-  {
-   "at": "2026-12-25T07:16:22+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasure (3 outlet(s), AI: policy 5/5)",
-   "secs": 22.9,
-   "story_id": "20261225-0715-trump-to-sign-bill-restricting-china-s-a"
-  },
   {
    "at": "2026-12-25T07:16:39+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
    "secs": 1.5,
+   "story_id": "20261225-2225-china-warns-of-global-economic-chaos-ove"
+  },
+  {
+   "at": "2026-12-25T22:26:41+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261225-2225-china-warns-of-global-economic-chaos-ove"
   }
  ]
