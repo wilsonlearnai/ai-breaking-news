@@ -1,38 +1,38 @@
 {
- "generated_myt": "2026-12-25T20:15+08:00",
+ "generated_myt": "2026-12-25T20:26+08:00",
  "top": [
   {
-   "key": "arranged-details-reveals-virtual-wedding",
-   "headline": "OpenAI reveals details on virtual wedding arranged by agents",
-   "score": 19,
+   "key": "concerns-glasses-netherlands-privacy-smart",
+   "headline": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
+   "score": 39,
    "bar": 12,
-   "outlets": 3
-  },
-  {
-   "key": "alarm-christmas-pope-sermon-sounds",
-   "headline": "Pope Leo sounds alarm about AI in Christmas sermon",
-   "score": 17.4,
-   "bar": 12,
-   "outlets": 3
+   "outlets": 6
   },
   {
    "key": "altman-artificial-guide-movie-plays",
    "headline": "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More",
-   "score": 16.7,
+   "score": 16.5,
    "bar": 12,
    "outlets": 1
   },
   {
-   "key": "better-controls-experimental-openai-resumes",
-   "headline": "OpenAI resumes use of experimental AI under better controls",
-   "score": 15,
-   "bar": 12,
-   "outlets": 3
-  },
-  {
-   "key": "christmas-cramer-gifts-stocks-these",
+   "key": "christmas-cramer-gifts-great-stocks",
    "headline": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
    "score": 15,
+   "bar": 12,
+   "outlets": 1
+  },
+  {
+   "key": "altman-greater-moment-openai-oversight",
+   "headline": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+   "score": 14,
+   "bar": 12,
+   "outlets": 1
+  },
+  {
+   "key": "affairs-huang-jensen-nvidia-returns",
+   "headline": "Key-Man Risk Returns to Nvidia After Reports of More Jensen Huang Affairs",
+   "score": 13,
    "bar": 12,
    "outlets": 1
   }
