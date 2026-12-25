@@ -1,29 +1,17 @@
 {
- "generated_myt": "2026-12-25T10:01+08:00",
+ "generated_myt": "2026-12-25T10:38+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-25T10:00+08:00",
+ "last_run_myt": "2026-12-25T10:35+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 10,
+  "held": 8,
   "ready": 4
  },
  "stories": [
-  {
-   "at": "2026-12-24T10:25+08:00",
-   "status": "held",
-   "headline": "Australian government services go dark on holiday cyberattack fears",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
-  {
-   "at": "2026-12-24T10:35+08:00",
-   "status": "held",
-   "headline": "OpenAI resumes internal experiment after agent incident",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
   {
    "at": "2026-12-24T11:20+08:00",
    "status": "held",
