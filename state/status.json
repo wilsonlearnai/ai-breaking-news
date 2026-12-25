@@ -1,9 +1,9 @@
 {
- "generated_myt": "2026-12-26T03:45+08:00",
+ "generated_myt": "2026-12-26T04:41+08:00",
  "workflow_state": "active",
- "runs_1h": 11,
- "last_run_myt": "2026-12-26T03:40+08:00",
- "runs_24h": 292,
+ "runs_1h": 13,
+ "last_run_myt": "2026-12-26T04:40+08:00",
+ "runs_24h": 293,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
@@ -67,15 +67,6 @@
    "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
   }
  ],
- "failing_feeds": {
-  "The Star": "HTTP Error 503: Service Unavailable",
-  "Reuters": "HTTP Error 503: Service Unavailable",
-  "The Edge Malaysia": "HTTP Error 503: Service Unavailable",
-  "The Star Tech": "HTTP Error 503: Service Unavailable",
-  "Straits Times Tech": "HTTP Error 503: Service Unavailable",
-  "Outage news": "HTTP Error 503: Service Unavailable",
-  "NST": "HTTP Error 503: Service Unavailable",
-  "BusinessToday": "HTTP Error 503: Service Unavailable"
- },
+ "failing_feeds": {},
  "open_problems": {}
 }
