@@ -1,14 +1,14 @@
 {
- "generated_myt": "2026-12-25T07:11+08:00",
+ "generated_myt": "2026-12-25T08:06+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-25T07:10+08:00",
+ "last_run_myt": "2026-12-25T08:05+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "ready": 4,
+  "ready": 5,
   "held": 10
  },
  "stories": [
@@ -94,6 +94,12 @@
    "at": "2026-12-25T06:01+08:00",
    "status": "ready",
    "headline": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+   "why": ""
+  },
+  {
+   "at": "2026-12-25T07:15+08:00",
+   "status": "ready",
+   "headline": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures",
    "why": ""
   }
  ],
