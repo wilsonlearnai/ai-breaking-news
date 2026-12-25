@@ -1,18 +1,4 @@
 {
- "life-tech": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Vague BBC programme blurb; platform unnamed, no concrete confirmed event or details.",
-  "outlets": 1
- },
- "companies-embedding-evaluators-independent-principles": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Company policy principles paper; no concrete new event, niche audience.",
-  "outlets": 1
- },
  "global-oversight-rejects-totally-trump": {
   "breaking": true,
   "type": "policy",
@@ -2097,6 +2083,20 @@
   "type": "analysis",
   "audience_fit": 2,
   "reason": "Career advice feature on interviews, not a new concrete event.",
+  "outlets": 1
+ },
+ "chatbot-experience-human-myself-turned": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "First-person feature about human chatbot stunt, not breaking news.",
+  "outlets": 1
+ },
+ "civil-former-power-service-transform": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Opinion-style comments from former civil servant on AI in government; no concrete event.",
   "outlets": 1
  }
 }
