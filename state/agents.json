@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-26T03:45:16+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51837334117",
+ "generated_myt": "2026-12-26T03:55:57+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51839085474",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-26T03:45:16+08:00",
-   "secs": 569.1,
-   "action": "24/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-26T03:55:57+08:00",
+   "secs": 14.6,
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-25T18:01:57+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The cut of the default daily transfer limit from RM5,000 to RM1,000 is the single striking number. · One fact stands alone: ",
-   "secs": 11.6,
-   "story_id": "20261225-1801-cimb-clicks-web-unavailable-from-12am-to"
-  },
   {
    "at": "2026-12-25T18:01:57+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "24/32 feeds ok · 1 candidate(s), AI judge: none breaking",
    "secs": 569.1,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-26T03:55:57+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "secs": 14.6,
    "story_id": null
   }
  ]
