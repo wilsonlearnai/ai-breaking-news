@@ -1,11 +1,4 @@
 {
- "albanese-another-decision-permission-promote": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Australian music copyright spat over a PM's video; minor, little tech substance, not relevant to Malaysia.",
-  "outlets": 1
- },
  "brilliant-geniuses-international-rejects-restrictions": {
   "breaking": true,
   "type": "policy",
@@ -2098,5 +2091,12 @@
   "audience_fit": 5,
   "reason": "China warns of supply chain chaos over US AI chip export law; Malaysia relevant.",
   "outlets": 2
+ },
+ "against-christmas-eclipse-humanity-letting": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "King Charles's Christmas address warns about AI's risks and benefits; a new statement, but not hard news.",
+  "outlets": 1
  }
 }
