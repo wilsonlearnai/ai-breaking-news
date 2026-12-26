@@ -1,0 +1,38 @@
+{
+ "run": "serper-prev-1",
+ "stories": [
+  {
+   "dir": "ai-enters-its-voice-era-as-openai-anthro",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  },
+  {
+   "dir": "king-charles-warns-ai-must-not-eclipse-h",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  },
+  {
+   "dir": "the-netherlands-bans-sales-of-meta-s-sma",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  }
+ ]
+}

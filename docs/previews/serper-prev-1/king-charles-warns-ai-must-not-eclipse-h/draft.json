@@ -1,0 +1,70 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is King Charles warning in his Christmas message that technology must not eclipse humanity.",
+ "slide_plan_reason": "One poster states the king's AI warning in his Christmas message, with a clean photo of Highgrove House where it was recorded.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "King Charles\n警告 AI 不应\n盖过人性",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / The Guardian",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Highgrove House",
+   "bg_query": "Sandringham House Norfolk",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月25日 —— 英国 King Charles 在圣诞致辞中再次就 AI 的兴起发出警告。",
+  "他说，科技的「白热」不应被允许盖过人性之光。致辞首次在他的私人住所 Highgrove House 录制。",
+  "「这些技术的潜力几乎无限，既可带来巨大好处，也可能造成巨大伤害。」King Charles 在圣诞致辞中说。",
+  "此前，King Charles 今年召集了两场汇聚领先 AI 公司高层的会议，公司包括 Nvidia、Google DeepMind 和 OpenAI。第二场会议在12月举行，并发布了由科技公司同意的 AI 指导原则。",
+  "来源：CNA / The Guardian"
+ ],
+ "hashtags": [
+  "#AI快讯"
+ ],
+ "facts": [
+  {
+   "claim": "King Charles gave Christmas message on Dec 25 warning about AI",
+   "verbatim": "Britain's King Charles used his annual Christmas message on Friday (Dec 25) to deliver another warning about the rise of artificial intelligence",
+   "url": "https://www.channelnewsasia.com/world/king-charles-ai-warning-christmas-message-6737186"
+  },
+  {
+   "claim": "white heat of technology should not eclipse light of humanity",
+   "verbatim": "Charles warned against allowing the “white heat of technology” to eclipse the “light of humanity”.",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
+  },
+  {
+   "claim": "quote on potential good and harm",
+   "verbatim": "Their potential is almost limitless, both for tremendous good and also for great harm",
+   "url": "https://www.channelnewsasia.com/world/king-charles-ai-warning-christmas-message-6737186"
+  },
+  {
+   "claim": "first speech recorded at Highgrove House",
+   "verbatim": "In his speech, the first to be recorded at Highgrove House",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
+  },
+  {
+   "claim": "king convened two gatherings of AI company bosses; second in December launched principles",
+   "verbatim": "convening two major gatherings of bosses from the world’s leading AI companies including Nvidia, Google DeepMind and OpenAI, with the second meeting in December launching a set of guiding principles on AI agreed by tech firms",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
+  }
+ ]
+}

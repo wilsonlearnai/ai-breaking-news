@@ -1,0 +1,165 @@
+[
+ {
+  "headline": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+  "outlets": [
+   "CNBC"
+  ],
+  "dir": "ai-enters-its-voice-era-as-openai-anthro",
+  "gate": {
+   "score": 16,
+   "bar": 12,
+   "outlets": 1,
+   "tech": 8,
+   "age_h": 65.8,
+   "readable": [
+    "CNBC"
+   ],
+   "unreadable": [],
+   "seen_similar": [],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "OpenAI 称 Skydive 比现有 computer use 功能快 10 倍以上，是最具体的一项事实。",
+  "slide_plan_reason": "单一事实：OpenAI 推出可用语音控制电脑的 Skydive。",
+  "stage_secs": {
+   "write": 11.6,
+   "verify": 0.0,
+   "assemble": 39.4,
+   "review": 4.2
+  },
+  "detect_secs": 14.9,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
+  "outlets": [
+   "Engadget",
+   "The Verge",
+   "The Guardian",
+   "BBC",
+   "Outage news",
+   "TechCrunch"
+  ],
+  "dir": "the-netherlands-bans-sales-of-meta-s-sma",
+  "gate": {
+   "score": 35,
+   "bar": 12,
+   "outlets": 6,
+   "tech": 4,
+   "age_h": 41.3,
+   "readable": [
+    "Engadget",
+    "The Verge",
+    "The Guardian",
+    "BBC",
+    "TechCrunch"
+   ],
+   "unreadable": [
+    "Outage news"
+   ],
+   "seen_similar": [
+    "backlash-dutch-glasses-privacy-smart",
+    "glasses-netherlands-ordered-selling-smart",
+    "banned-concerns-glasses-netherlands-privacy"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single standalone fact is a Dutch court ordering Meta to stop selling its smart glasses immediately.",
+  "slide_plan_reason": "One poster states the court ban on Meta smart glasses sales in the Netherlands.",
+  "stage_secs": {
+   "write": 13.8,
+   "verify": 0.0,
+   "assemble": 83.7,
+   "review": 3.2
+  },
+  "detect_secs": 14.9,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "King Charles warns AI must not eclipse humanity in Christmas message",
+  "outlets": [
+   "CNA Tech",
+   "NST",
+   "The Star",
+   "Reuters",
+   "The Edge Malaysia",
+   "The Guardian"
+  ],
+  "dir": "king-charles-warns-ai-must-not-eclipse-h",
+  "gate": {
+   "score": 35,
+   "bar": 12,
+   "outlets": 6,
+   "tech": 7,
+   "age_h": 19.5,
+   "readable": [
+    "CNA Tech",
+    "The Guardian"
+   ],
+   "unreadable": [
+    "NST",
+    "The Star",
+    "Reuters",
+    "The Edge Malaysia"
+   ],
+   "seen_similar": [
+    "address-against-christmas-eclipse-humanity"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single standalone fact is King Charles warning in his Christmas message that technology must not eclipse humanity.",
+  "slide_plan_reason": "One poster states the king's AI warning in his Christmas message, with a clean photo of Highgrove House where it was recorded.",
+  "stage_secs": {
+   "write": 24.6,
+   "verify": 0.0,
+   "assemble": 63.0,
+   "review": 13.2
+  },
+  "detect_secs": 14.9,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]

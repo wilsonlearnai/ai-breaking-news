@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "26 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "OpenAI 推出\nSkydive\n可语音控电脑",
+   "layout": "poster",
+   "source": "CNBC",
+   "cutout_kind": "place",
+   "photo": "/tmp/dry/ai-enters-its-voice-era-as-openai-anthro/web_4560b45e.jpg",
+   "credit": "图片：openai.com",
+   "_src": "https://openai.com/index/meet-skydive/",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/ai-enters-its-voice-era-as-openai-anthro/web_84c2b6e8.jpg",
+   "bg_credit": "背景：openai.com",
+   "_bg_src": "https://openai.com/index/introducing-apps-in-chatgpt/",
+   "cutout": "/tmp/dry/ai-enters-its-voice-era-as-openai-anthro/cut_main.png"
+  }
+ ]
+}
