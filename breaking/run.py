@@ -63,6 +63,20 @@ def ctx(**kv):
 def last_line(r, default):
     return (r.stderr.strip().splitlines() or r.stdout.strip().splitlines() or [default])[-1]
 
+def skip_posted_today(cands, made, now):
+    """Drop candidates whose story matches a poster already made today (same similarity rule as the seen-list). Returns (kept, dropped headlines)."""
+    import watch
+    day = now.date().isoformat()
+    keys = []
+    for e in made:
+        if e["at"][:10] != day: continue
+        t = watch.toks(e["headline"]); keys.append("-".join(sorted(sorted(t, key=len, reverse=True)[:5])))
+    kept, dropped = [], []
+    for c in cands:
+        if any(watch.similar_key(c["key"], k) for k in keys): dropped.append(c["headline"])
+        else: kept.append(c)
+    return kept, dropped
+
 def scout(force):
     """🔎 Scout: rate limits -> watch.py (feeds, clustering, scores) -> AI judge -> pick one story."""
     import agents
@@ -85,6 +99,12 @@ def scout(force):
         agents.record("scout", "error", "Feed check failed: " + last_line(r, "watch.py error"), time.time() - t0)
         raise SystemExit(r.returncode)
     cands = json.loads(r.stdout) if r.stdout.strip() else []
+    if topup and cands and os.environ.get("TOPUP_SKIP_POSTED", "on") != "off":  # top-up only: never pick another version of a story already posted today (set TOPUP_SKIP_POSTED=off to revert)
+        cands, dropped = skip_posted_today(cands, made, now)
+        if dropped: print("top-up: skipped (already posted today):", "; ".join(d[:60] for d in dropped), file=sys.stderr)
+        if not cands:
+            agents.record("scout", "ok", "Top-up: every candidate repeats a story already posted today", time.time() - t0)
+            return ctx(found=False, reason="none")
     if gap_wait:  # inside the min-gap window only a really big story (score >= GAP_BYPASS_SCORE) goes through: breaking news must not wait
         cands = [c for c in cands if c.get("score", 0) >= GAP_BYPASS_SCORE]
         if not cands:
