@@ -1,11 +1,4 @@
 {
- "amazon-centre-multibillion-stmicroelectronics-strikes": {
-  "breaking": true,
-  "type": "deal",
-  "audience_fit": 4,
-  "reason": "New multibillion-dollar Amazon–STMicro deal for AI data centre laser chips, reported by Reuters.",
-  "outlets": 2
- },
  "agree-china-chips-cooperate": {
   "breaking": true,
   "type": "policy",
@@ -2098,5 +2091,12 @@
   "audience_fit": 2,
   "reason": "Year-end roundup listicle of best and worst tech moments, not a new event.",
   "outlets": 2
+ },
+ "eduardo-good-one-porter-using": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Opinion column on AI adoption and public trust; no new event.",
+  "outlets": 1
  }
 }
