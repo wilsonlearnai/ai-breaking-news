@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-26T19:51+08:00",
+ "generated_myt": "2026-12-26T19:55+08:00",
  "top": [
   {
    "key": "company-hackers-incident-italy-payment",
@@ -16,13 +16,6 @@
    "outlets": 4
   },
   {
-   "key": "artificial-banks-cyberattacks-intelligence-powered",
-   "headline": "Banks face surge in cyberattacks powered by artificial intelligence",
-   "score": 13.1,
-   "bar": 12,
-   "outlets": 2
-  },
-  {
    "key": "altman-artificial-guide-movie-plays",
    "headline": "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More",
    "score": 13,
@@ -30,9 +23,16 @@
    "outlets": 1
   },
   {
-   "key": "buying-cachet-cash-fashion-tech",
+   "key": "artificial-cyberattacks-intelligence-powered-surge",
+   "headline": "Banks face surge in cyberattacks powered by artificial intelligence",
+   "score": 13.0,
+   "bar": 12,
+   "outlets": 2
+  },
+  {
+   "key": "buying-cachet-cash-fashion-film",
    "headline": "Cash for cachet: tech bros are buying their way into fashion and film",
-   "score": 12.2,
+   "score": 12.1,
    "bar": 12,
    "outlets": 1
   }
