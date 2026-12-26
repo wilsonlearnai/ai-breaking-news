@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-26T23:30+08:00",
+ "generated_myt": "2026-12-26T23:35+08:00",
  "top": [
   {
    "key": "charles-christmas-eclipse-humanity-message",
@@ -16,7 +16,14 @@
    "outlets": 4
   },
   {
-   "key": "affected-hack-italy-relating-transactions",
+   "key": "agents-openai-reveals-virtual-wedding",
+   "headline": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+   "score": 14.9,
+   "bar": 12,
+   "outlets": 1
+  },
+  {
+   "key": "affected-card-italy-relating-transactions",
    "headline": "Italy's Nexi says card data relating to 42,000 transactions affected in hack",
    "score": 13.6,
    "bar": 12,
@@ -25,14 +32,7 @@
   {
    "key": "biggest-microsoft-outages-spotify-youtube",
    "headline": "Microsoft, YouTube, Meta and Spotify: The 10 biggest outages of 2026",
-   "score": 13.4,
-   "bar": 12,
-   "outlets": 1
-  },
-  {
-   "key": "altman-artificial-guide-movie-plays",
-   "headline": "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More",
-   "score": 13,
+   "score": 13.3,
    "bar": 12,
    "outlets": 1
   }
