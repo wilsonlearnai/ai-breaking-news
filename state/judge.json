@@ -1,11 +1,4 @@
 {
- "brothers-customers-exposed-investigating-personal": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 3,
-  "reason": "Data breach exposed passport details of 80,000 Chan Brothers customers; regulator investigating.",
-  "outlets": 2
- },
  "available-everyone-first-personal-world": {
   "breaking": false,
   "type": "pr",
@@ -2098,5 +2091,12 @@
   "audience_fit": 2,
   "reason": "Forward-looking explainer on economic risks, no concrete new event.",
   "outlets": 1
+ },
+ "border-immigration-including-malaysia-singapore": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "Nationwide immigration system outage hit 114 Malaysian checkpoints, causing long queues including Johor-Singapore border.",
+  "outlets": 2
  }
 }

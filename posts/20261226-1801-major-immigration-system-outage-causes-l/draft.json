@@ -1,0 +1,66 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "MY",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The 114 checkpoints hit by the outage is the single striking number.",
+ "slide_plan_reason": "One fact: the immigration system outage hit almost all of Malaysia's 114 checkpoints.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "移民系统瘫痪\n影响近全部\n114个关卡",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / The Star",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Bangunan Sultan Iskandar CIQ Complex Johor Bahru",
+   "bg_query": "Kuala Lumpur International Airport immigration",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "吉隆坡，12月26日 —— 马来西亚移民系统发生故障，影响全国近全部 114 个移民关卡。",
+  "据 The Star 引述内政部官员，受影响关卡包括 56 个海路、30 个陆路和 28 个机场关卡，其中包括 Kuala Lumpur International Airport。",
+  "移民官须以人工方式为国人和外国旅客办理通关。据 The Star 报道，系统相信在约 9.30am 瘫痪。",
+  "据 Berita Harian 报道，技术问题在约 11.30am 解决，系统恢复正常运作。",
+  "此前，据 The Star，这是过去三年内新马两地陆路关卡 autogate 第六次重大故障。",
+  "来源：CNA / The Star / Berita Harian"
+ ],
+ "hashtags": [
+  "#AI快讯"
+ ],
+ "facts": [
+  {
+   "claim": "Outage affected almost all of 114 checkpoints, including 56 sea, 30 land, 28 airport",
+   "verbatim": "the disruption affected almost all of the country’s 114 immigration checkpoints – comprising 56 sea, 30 land and 28 airport checkpoints – including Kuala Lumpur International Airport.",
+   "url": "https://www.channelnewsasia.com/asia/malaysia-immigration-down-johor-checkpoint-singapore-6737391"
+  },
+  {
+   "claim": "Manual clearance and systems down about 9.30am",
+   "verbatim": "Immigration officers had to clear both Malaysian and foreign travellers manually after computer-based clearance systems were believed to have gone down at about 9.30am",
+   "url": "https://www.channelnewsasia.com/asia/malaysia-immigration-down-johor-checkpoint-singapore-6737391"
+  },
+  {
+   "claim": "Resolved about 11.30am",
+   "verbatim": "The technical issue was resolved at about 11.30am, with immigration clearance systems resuming normal operations, Berita Harian reported.",
+   "url": "https://www.channelnewsasia.com/asia/malaysia-immigration-down-johor-checkpoint-singapore-6737391"
+  },
+  {
+   "claim": "Sixth major autogate breakdown in three years",
+   "verbatim": "Saturday’s incident marks the sixth major breakdown involving autogates at both Malaysia’s land checkpoints with Singapore in the past three years, according to The Star.",
+   "url": "https://www.channelnewsasia.com/asia/malaysia-immigration-down-johor-checkpoint-singapore-6737391"
+  }
+ ]
+}

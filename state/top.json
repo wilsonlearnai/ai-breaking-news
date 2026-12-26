@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-26T17:55+08:00",
+ "generated_myt": "2026-12-26T18:01+08:00",
  "top": [
   {
    "key": "company-hackers-incident-italy-payment",
@@ -16,6 +16,13 @@
    "outlets": 5
   },
   {
+   "key": "against-centre-developer-project-residents",
+   "headline": "Japan residents sue GLP to halt data centre project, first suit against developer",
+   "score": 20,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
    "key": "altman-artificial-guide-movie-plays",
    "headline": "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More",
    "score": 13,
@@ -23,18 +30,11 @@
    "outlets": 1
   },
   {
-   "key": "digital-nearly-predicts-superintelligence-surpass",
+   "key": "digital-humans-predicts-superintelligence-surpass",
    "headline": "Musk predicts digital superintelligence will surpass nearly all humans in 2027",
    "score": 11,
    "bar": 12,
    "outlets": 2
-  },
-  {
-   "key": "anthropic-clau.n-daily-latest-target",
-   "headline": "T REX 2X Long Anthropic Daily Target ETF (CLAU.N) | Stock Price & Latest News",
-   "score": 11,
-   "bar": 12,
-   "outlets": 1
   }
  ]
 }

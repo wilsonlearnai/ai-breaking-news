@@ -1,0 +1,43 @@
+{
+ "key": "border-immigration-including-malaysia-singapore",
+ "score": 14,
+ "outlets": 2,
+ "tech": 2,
+ "my": true,
+ "age_h": 4.3,
+ "headline": "Major immigration system outage causes long queues across Malaysia, including at Johor-Singapore border",
+ "first_seen": "2026-12-26T05:41:00+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Major immigration system outage causes long queues across Malaysia, including at Johor-Singapore border",
+   "url": "https://www.channelnewsasia.com/asia/malaysia-immigration-down-johor-checkpoint-singapore-6737391",
+   "date": "2026-12-26T05:41:00+00:00",
+   "summary": "Immigration officers had to clear travellers manually after a major system outage affected almost all of Malaysia’s 114 immigration checkpoints on Saturday morning.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--MCq50w08--/c_crop,h_648,w_1152,x_0,y_469/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/26/jb-ciq-long-queue-26-dec.jpg?itok=1qUIN4xx",
+   "readable": true,
+   "rel": 0.68
+  },
+  {
+   "outlet": "BusinessToday",
+   "title": "Malaysia Immigration System Outage Disrupts 114 Checkpoints Nationwide",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUl5N0NCeC1ZUXlnajhwa0lGckxoa05NMUdmdFBtMVJrT1hwcmtXc0pmNXZ6MjYyZXVKUllaTlFzYllfek03cW5Ub0RhTGh0bjhjX29LSzBrbDY3amtCdkFOQWVuei1SQXJITERPWVJkT1dMWWg4QVNKSUJCZVB1cjNyNFBOcnhOTFBVcXU3UjVIQTY5cTI3NS0tQ2M0RTlFQ01WbXN4SHZVZU5leVB1UjJTQTFqdw?oc=5",
+   "date": "2026-12-26T06:58:01+00:00",
+   "summary": "Malaysia Immigration System Outage Disrupts 114 Checkpoints Nationwide BusinessToday Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.68
+  }
+ ],
+ "lane": "multi",
+ "bar": 4.8,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "Nationwide immigration system outage hit 114 Malaysian checkpoints, causing long queues including Johor-Singapore border.",
+  "outlets": 2
+ }
+}

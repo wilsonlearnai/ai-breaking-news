@@ -1643,5 +1643,12 @@
   "status": "held",
   "headline": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+ },
+ {
+  "id": "20261226-1801-major-immigration-system-outage-causes-l",
+  "at": "2026-12-26T18:01+08:00",
+  "status": "ready",
+  "headline": "Major immigration system outage causes long queues across Malaysia, including at Johor-Singapore border",
+  "why": ""
  }
 ]
