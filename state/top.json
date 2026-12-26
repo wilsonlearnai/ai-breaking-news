@@ -1,9 +1,9 @@
 {
- "generated_myt": "2026-12-26T18:35+08:00",
+ "generated_myt": "2026-12-26T18:40+08:00",
  "top": [
   {
-   "key": "cyber-incident-star",
-   "headline": "cyber incident - The Star",
+   "key": "company-hackers-incident-italy-payment",
+   "headline": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
    "score": 35,
    "bar": 12,
    "outlets": 5
@@ -16,9 +16,9 @@
    "outlets": 4
   },
   {
-   "key": "artificial-banks-cyberattacks-intelligence-powered",
+   "key": "artificial-cyberattacks-intelligence-powered-surge",
    "headline": "Banks face surge in cyberattacks powered by artificial intelligence",
-   "score": 14.3,
+   "score": 14.2,
    "bar": 12,
    "outlets": 2
   },
@@ -30,11 +30,11 @@
    "outlets": 1
   },
   {
-   "key": "against-centre-developer-project-residents",
-   "headline": "Japan residents sue GLP to halt data centre project, first suit against developer",
-   "score": 12,
+   "key": "need-often-phone-update",
+   "headline": "You’ll Need to Update Your Phone More Often Now",
+   "score": 11.3,
    "bar": 12,
-   "outlets": 2
+   "outlets": 1
   }
  ]
 }
