@@ -1,9 +1,9 @@
 {
- "generated_myt": "2026-12-27T00:35+08:00",
+ "generated_myt": "2026-12-27T00:40+08:00",
  "top": [
   {
-   "key": "company-hackers-incident-italy-payment",
-   "headline": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
+   "key": "affected-cyber-incident-nexi-transactions",
+   "headline": "Nexi Says Cyber Incident Affected About 42,000 Transactions",
    "score": 27,
    "bar": 12,
    "outlets": 4
@@ -18,14 +18,14 @@
   {
    "key": "became-chinese-nvidia-oldest-smuggling",
    "headline": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
-   "score": 15.0,
+   "score": 14.9,
    "bar": 12,
    "outlets": 1
   },
   {
    "key": "agents-caused-reveals-virtual-wedding",
    "headline": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
-   "score": 13.9,
+   "score": 13.8,
    "bar": 12,
    "outlets": 1
   },
