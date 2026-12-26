@@ -223,7 +223,7 @@ def cut_geometry(cut_path, H=930, face_h=330):
         x, y, fw, fh = max(fs, key=lambda b: b[2] * b[3]); x, y, fw, fh = (v / sc for v in (x, y, fw, fh))
         S = h * face_h / fh                              # image height that makes the face ~face_h tall
         S = max(S, (H - 320) / max(1 - y / h, 0.05))     # ...and tall enough that the face top is <= ~330 px from the top
-        S = min(S, 2.4 * H)
+        S = min(S, 2.4 * H, (H - 60) / max(1 - y / h, 0.05))  # never push the head off the top: face top stays >= 70 px
         top = H + 10 - S                                  # bottom of the image sits just under the band edge
         left = 540 - (x + fw / 2) * S / h
         return [round(S), round(left), round(top)]
