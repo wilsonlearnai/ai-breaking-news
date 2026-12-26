@@ -1,40 +1,40 @@
 {
- "generated_myt": "2026-12-26T12:40+08:00",
+ "generated_myt": "2026-12-26T12:55+08:00",
  "top": [
   {
-   "key": "altman-artificial-guide-movie-plays",
-   "headline": "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More",
-   "score": 13,
+   "key": "charles-christmas-eclipse-humanity-message",
+   "headline": "King Charles warns AI must not eclipse humanity in Christmas message",
+   "score": 35,
    "bar": 12,
-   "outlets": 1
+   "outlets": 6
   },
   {
-   "key": "address-against-christmas-humanity-letting",
-   "headline": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
-   "score": 12,
+   "key": "company-cyber-hackers-incident-payment",
+   "headline": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
+   "score": 29,
+   "bar": 12,
+   "outlets": 5
+  },
+  {
+   "key": "alarm-christmas-pope-sermon-sounds",
+   "headline": "Pope Leo sounds alarm about AI in Christmas sermon",
+   "score": 24,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "call-christmas-global-issues-pope",
+   "headline": "Pope Leo issues Christmas ‘wake-up’ call over AI and global wars",
+   "score": 17,
    "bar": 12,
    "outlets": 2
   },
   {
-   "key": "back-china-rules-speed-training",
-   "headline": "China to Speed Up Data Rules to Back AI Training, CCTV Reports",
-   "score": 11.3,
+   "key": "access-advanced-approve-chinese-crackdown",
+   "headline": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+   "score": 16,
    "bar": 12,
-   "outlets": 1
-  },
-  {
-   "key": "agents-caused-reveals-virtual-wedding",
-   "headline": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
-   "score": 11,
-   "bar": 12,
-   "outlets": 1
-  },
-  {
-   "key": "accelerating-cyberattacks.-familiar-looks-playbook",
-   "headline": "AI is accelerating cyberattacks. The playbook looks familiar",
-   "score": 11,
-   "bar": 12,
-   "outlets": 1
+   "outlets": 2
   }
  ]
 }
