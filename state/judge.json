@@ -1,11 +1,4 @@
 {
- "disclosed-encounters-foreign-nationals-nvidia": {
-  "breaking": true,
-  "type": "analysis",
-  "audience_fit": 4,
-  "reason": "NYT report on Nvidia CEO's personal disclosures; covered widely but is personal conduct, not tech.",
-  "outlets": 5
- },
  "among-deepfake-developed-terms-users": {
   "breaking": false,
   "type": "pr",
@@ -2098,5 +2091,12 @@
   "audience_fit": 5,
   "reason": "Nationwide immigration system outage hit 114 Malaysian checkpoints, forcing manual clearance this morning.",
   "outlets": 3
+ },
+ "buying-cachet-cash-fashion-film": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Feature on tech moguls investing in fashion and film; no concrete new event.",
+  "outlets": 1
  }
 }
