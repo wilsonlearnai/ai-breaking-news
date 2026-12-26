@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and the layout is fine. The one real problem is the photo: it's a odd composite of a floating roof over an aerial city shot, so it needs replacing with a single clean image.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is a clumsy composite. A large blue faceted roof, which looks like the Nvidia building, floats over a dark aerial shot of government buildings. It looks like a ghosted double image with odd walkways. It looks fake and unfinished, and it doesn't read as a clear Nvidia or Commerce Department photo.",
+   "fix": "Use one clean, real photo, such as the Nvidia HQ exterior or the Commerce Department building. Don't overlay or composite two images."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

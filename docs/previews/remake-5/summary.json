@@ -1,0 +1,105 @@
+[
+ {
+  "headline": "Alice Huang to Be Indicted ‘Very Soon,’ Lutnick Tells Senate",
+  "outlets": [
+   "Bloomberg",
+   "CNA Tech",
+   "Straits Times Tech",
+   "The Edge Malaysia"
+  ],
+  "dir": "20261218-0001-alice-huang-to-be-indicted-ver",
+  "gate": {
+   "score": 34.5,
+   "bar": 12,
+   "outlets": 4,
+   "tech": 3,
+   "age_h": 1.5,
+   "readable": [
+    "CNA Tech"
+   ],
+   "unreadable": [
+    "Bloomberg",
+    "Straits Times Tech",
+    "The Edge Malaysia"
+   ],
+   "seen_similar": [
+    "huang-indicted-lutnick-senate-tells"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "held",
+  "checker": "OK",
+  "review": {
+   "pass": false,
+   "major": 1,
+   "minor": 0,
+   "why": "slide 1 bad_photo: The picture is a clumsy composite. A large blue faceted roof, which looks like the Nvidia building, floats over a dark aerial shot of government buildings. It looks like a ghosted double image with odd walkways. It looks fake and unfinished, and it doesn't read as a clear Nvidia o"
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single fact is Lutnick's statement that Alice Huang will soon be indicted.",
+  "slide_plan_reason": "One poster: Lutnick says Nvidia chip probe figure Alice Huang will be indicted very soon, attributed to him.",
+  "stage_secs": {
+   "write": 26.8,
+   "verify": 0.0,
+   "assemble": 46.7,
+   "review": 11.3
+  },
+  "detect_secs": null,
+  "purposes": [
+   "announcement"
+  ],
+  "remake_of": "20261218-0001-alice-huang-to-be-indicted-very-soon-lut"
+ },
+ {
+  "headline": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+  "outlets": [
+   "BBC"
+  ],
+  "dir": "20261218-0505-lutnick-faces-calls-to-quit-as",
+  "gate": {
+   "score": 13.4,
+   "bar": 12,
+   "outlets": 1,
+   "tech": 5,
+   "age_h": 1.6,
+   "readable": [
+    "BBC"
+   ],
+   "unreadable": [],
+   "seen_similar": [
+    "hearing-lutnick-nvidia-rejects-smuggling"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single fact is Lutnick rejecting blame for AI chip smuggling to China at a Senate hearing.",
+  "slide_plan_reason": "One poster states that Lutnick rejected blame for Nvidia chip smuggling at the Senate Banking Committee hearing.",
+  "stage_secs": {
+   "write": 16.1,
+   "verify": 0.0,
+   "assemble": 28.9,
+   "review": 3.3
+  },
+  "detect_secs": null,
+  "purposes": [
+   "announcement"
+  ],
+  "remake_of": "20261218-0505-lutnick-faces-calls-to-quit-as-he-reject"
+ }
+]

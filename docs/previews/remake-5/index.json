@@ -1,0 +1,27 @@
+{
+ "run": "remake-5",
+ "stories": [
+  {
+   "dir": "20261218-0001-alice-huang-to-be-indicted-ver",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  },
+  {
+   "dir": "20261218-0505-lutnick-faces-calls-to-quit-as",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  }
+ ]
+}

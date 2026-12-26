@@ -1,0 +1,28 @@
+{
+ "meta": {
+  "date": "26 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Lutnick 称\nNvidia 案 Huang\n将很快被起诉",
+   "sub": "指控，未证实",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/tmp/dry/20261218-0001-alice-huang-to-be-indicted-ver/web_8fbf4d9e.jpg",
+   "credit": "图片：officesnapshots.com",
+   "_src": "https://officesnapshots.com/2018/10/15/nvidia-headquarters-santa-clara/",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/20261218-0001-alice-huang-to-be-indicted-ver/web_a54bb983.jpg",
+   "bg_credit": "背景：usgs.gov",
+   "_bg_src": "https://www.usgs.gov/media/images/department-commerce-building",
+   "cutout": "/tmp/dry/20261218-0001-alice-huang-to-be-indicted-ver/cut_main.png"
+  }
+ ]
+}
