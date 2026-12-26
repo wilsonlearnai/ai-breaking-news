@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-27T05:26:44+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52010890989",
+ "generated_myt": "2026-12-27T05:31:19+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52011480154",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-27T05:26:44+08:00",
-   "secs": 50.6,
-   "action": "31/32 feeds ok · no story above the bar",
+   "last_myt": "2026-12-27T05:31:19+08:00",
+   "secs": 18.5,
+   "action": "32/32 feeds ok · no story above the bar",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-26T00:46:37+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Our investigations enabled us to contain the incid' (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261226-0046-hackers-stole-payment-data-in-cyber-inci"
-  },
   {
    "at": "2026-12-26T00:46:50+08:00",
    "agent": "designer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "31/32 feeds ok · no story above the bar",
    "secs": 50.6,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-27T05:31:19+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · no story above the bar",
+   "secs": 18.5,
    "story_id": null
   }
  ]
