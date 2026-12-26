@@ -1,0 +1,16 @@
+{
+ "run": "serpercheck-1",
+ "stories": [
+  {
+   "dir": "the-netherlands-bans-sales-of-meta-s-sma",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+[
+ {
+  "headline": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
+  "outlets": [
+   "Engadget",
+   "The Verge",
+   "The Guardian",
+   "BBC",
+   "Outage news",
+   "TechCrunch"
+  ],
+  "dir": "the-netherlands-bans-sales-of-meta-s-sma",
+  "gate": {
+   "score": 35,
+   "bar": 12,
+   "outlets": 6,
+   "tech": 4,
+   "age_h": 41.2,
+   "readable": [
+    "Engadget",
+    "The Verge",
+    "The Guardian",
+    "BBC",
+    "TechCrunch"
+   ],
+   "unreadable": [
+    "Outage news"
+   ],
+   "seen_similar": [
+    "court-glasses-netherlands-orders-sales",
+    "banned-concerns-glasses-netherlands-privacy"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One concrete action: a Dutch court ordered Meta to stop selling its smart glasses in the Netherlands.",
+  "slide_plan_reason": "The court-ordered sales halt is the single fact that stands on its own.",
+  "stage_secs": {
+   "write": 21.6,
+   "verify": 0.0,
+   "assemble": 174.3,
+   "review": 7.0
+  },
+  "detect_secs": 14.8,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]
