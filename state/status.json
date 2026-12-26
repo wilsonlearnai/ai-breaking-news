@@ -1,29 +1,17 @@
 {
- "generated_myt": "2026-12-26T19:11+08:00",
+ "generated_myt": "2026-12-26T20:10+08:00",
  "workflow_state": "active",
- "runs_1h": 12,
- "last_run_myt": "2026-12-26T19:10+08:00",
- "runs_24h": 292,
+ "runs_1h": 13,
+ "last_run_myt": "2026-12-26T20:10+08:00",
+ "runs_24h": 293,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 6,
+  "held": 4,
   "ready": 1
  },
  "stories": [
-  {
-   "at": "2026-12-25T19:55+08:00",
-   "status": "held",
-   "headline": "CIMB cuts default daily transfer limit amid cybersecurity concerns",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
-  {
-   "at": "2026-12-25T20:01+08:00",
-   "status": "held",
-   "headline": "CIMB cuts daily transfer limit to RM1,000",
-   "why": "no real photo found for the poster"
-  },
   {
    "at": "2026-12-25T22:25+08:00",
    "status": "held",
@@ -55,6 +43,15 @@
    "why": "no real photo found for the poster"
   }
  ],
- "failing_feeds": {},
+ "failing_feeds": {
+  "BusinessToday": "HTTP Error 503: Service Unavailable",
+  "NST": "HTTP Error 503: Service Unavailable",
+  "Straits Times Tech": "HTTP Error 503: Service Unavailable",
+  "The Star Tech": "HTTP Error 503: Service Unavailable",
+  "The Star": "HTTP Error 503: Service Unavailable",
+  "Reuters": "HTTP Error 503: Service Unavailable",
+  "Outage news": "HTTP Error 503: Service Unavailable",
+  "The Edge Malaysia": "HTTP Error 503: Service Unavailable"
+ },
  "open_problems": {}
 }
