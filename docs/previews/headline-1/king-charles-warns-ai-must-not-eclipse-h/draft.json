@@ -1,0 +1,81 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One named actor, King Charles, warning on AI in his Christmas message is the single standalone fact.",
+ "slide_plan_reason": "The poster states only that King Charles warned in his Christmas message that AI must not eclipse the light of humanity.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "查尔斯国王警告\nAI 不应盖过\n人性之光",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / The Guardian",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "King Charles Christmas message 2026",
+   "bg_query": "Sandringham House",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "桑德灵厄姆，12月25日 —— 英国国王查尔斯在年度圣诞致辞中再次就 AI 发出警告，称科技的“白热”不应盖过人性之光。",
+  "查尔斯表示，AI 的潜力几乎无限，既能带来巨大好处，也可能造成巨大伤害。",
+  "他说，这种无法写入电脑代码或嵌入 microchip 的“无私的人性”，是人之所以为人的本质。",
+  "这是查尔斯首次在 Highgrove House 录制圣诞致辞。",
+  "此前，查尔斯召集了两场大型聚会，邀请 Nvidia、Google DeepMind 和 OpenAI 等全球领先 AI 公司的高层出席。",
+  "来源：CNA / The Guardian"
+ ],
+ "hashtags": [
+  "#AI快讯"
+ ],
+ "facts": [
+  {
+   "claim": "King Charles used Christmas message on Dec 25 to warn about AI",
+   "verbatim": "Britain's King Charles used his annual Christmas message on Friday (Dec 25) to deliver another warning about the rise of artificial intelligence",
+   "url": "https://www.channelnewsasia.com/world/king-charles-ai-warning-christmas-message-6737186"
+  },
+  {
+   "claim": "Technology should not burn brighter than the light of humanity",
+   "verbatim": "saying the \"white heat of technology\" should never be allowed to burn brighter than the light of humanity",
+   "url": "https://www.channelnewsasia.com/world/king-charles-ai-warning-christmas-message-6737186"
+  },
+  {
+   "claim": "Dateline Sandringham",
+   "verbatim": "SANDRINGHAM, England: Britain's King Charles used his annual Christmas message on Friday (Dec 25)",
+   "url": "https://www.channelnewsasia.com/world/king-charles-ai-warning-christmas-message-6737186"
+  },
+  {
+   "claim": "Potential for good and harm",
+   "verbatim": "“Their potential is almost limitless – both for tremendous good and also for great harm.”",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
+  },
+  {
+   "claim": "Selfless humanity cannot be written in code or embedded in a microchip",
+   "verbatim": "something that cannot be written in computer code or embedded in a microchip",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
+  },
+  {
+   "claim": "First speech recorded at Highgrove House",
+   "verbatim": "In his speech, the first to be recorded at Highgrove House, Charles said compassion and selflessness",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
+  },
+  {
+   "claim": "Convened two gatherings of AI company bosses including Nvidia, Google DeepMind and OpenAI",
+   "verbatim": "convening two major gatherings of bosses from the world’s leading AI companies including Nvidia, Google DeepMind and OpenAI",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
+  }
+ ]
+}

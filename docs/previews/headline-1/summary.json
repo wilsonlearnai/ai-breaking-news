@@ -1,0 +1,198 @@
+[
+ {
+  "headline": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+  "outlets": [
+   "CNBC"
+  ],
+  "dir": "ai-enters-its-voice-era-as-openai-anthro",
+  "gate": {
+   "score": 16,
+   "bar": 12,
+   "outlets": 1,
+   "tech": 8,
+   "age_h": 65.9,
+   "readable": [
+    "CNBC"
+   ],
+   "unreadable": [],
+   "seen_similar": [],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "held",
+  "checker": "OK",
+  "review": {
+   "pass": false,
+   "major": 1,
+   "minor": 0,
+   "why": "slide 1 bad_photo: The main picture is a cut-out office building floating over a dark stage and curtain background. The result looks like a messy collage. A faint ghosted figure and equipment show through at the left of the building. Nothing in the picture shows OpenAI or Skydive, so a reader can't "
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "OpenAI's Skydive launch with the 10 times faster figure is the one concrete, standalone fact.",
+  "slide_plan_reason": "One poster states that OpenAI introduced Skydive, a voice interface to control a computer.",
+  "stage_secs": {
+   "write": 17.7,
+   "verify": 0.0,
+   "assemble": 37.4,
+   "review": 11.2
+  },
+  "detect_secs": 14.5,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
+  "outlets": [
+   "Engadget",
+   "The Verge",
+   "The Guardian",
+   "BBC",
+   "Outage news",
+   "TechCrunch"
+  ],
+  "dir": "the-netherlands-bans-sales-of-meta-s-sma",
+  "gate": {
+   "score": 35,
+   "bar": 12,
+   "outlets": 6,
+   "tech": 4,
+   "age_h": 41.3,
+   "readable": [
+    "Engadget",
+    "The Verge",
+    "The Guardian",
+    "BBC",
+    "TechCrunch"
+   ],
+   "unreadable": [
+    "Outage news"
+   ],
+   "seen_similar": [
+    "backlash-dutch-glasses-privacy-smart",
+    "glasses-netherlands-ordered-selling-smart",
+    "banned-concerns-glasses-netherlands-privacy"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single standalone fact is a Dutch court ordering Meta to stop selling its smart glasses immediately.",
+  "slide_plan_reason": "One poster states the court order against Meta, and the fines and other details go in the caption.",
+  "stage_secs": {
+   "write": 14.4,
+   "verify": 0.0,
+   "assemble": 18.1,
+   "review": 3.8
+  },
+  "detect_secs": 14.5,
+  "purposes": [
+   "announcement"
+  ]
+ },
+ {
+  "headline": "King Charles warns AI must not eclipse humanity in Christmas message",
+  "outlets": [
+   "CNA Tech",
+   "NST",
+   "The Star",
+   "Reuters",
+   "The Edge Malaysia",
+   "The Guardian"
+  ],
+  "dir": "king-charles-warns-ai-must-not-eclipse-h",
+  "gate": {
+   "score": 35,
+   "bar": 12,
+   "outlets": 6,
+   "tech": 7,
+   "age_h": 19.5,
+   "readable": [
+    "CNA Tech",
+    "The Guardian"
+   ],
+   "unreadable": [
+    "NST",
+    "The Star",
+    "Reuters",
+    "The Edge Malaysia"
+   ],
+   "seen_similar": [
+    "address-against-christmas-eclipse-humanity"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "held",
+  "checker": "no real photo found for the poster",
+  "review": {},
+  "slides": 1,
+  "format": "poster",
+  "arc": "",
+  "rewrites": 1
+ },
+ {
+  "headline": "China reportedly considering rare earth export ban after US curbs on AI chips",
+  "outlets": [
+   "The Guardian",
+   "CNBC",
+   "The Edge Malaysia"
+  ],
+  "dir": "china-reportedly-considering-rare-earth",
+  "gate": {
+   "score": 24,
+   "bar": 12,
+   "outlets": 3,
+   "tech": 7,
+   "age_h": 66.8,
+   "readable": [
+    "The Guardian",
+    "CNBC"
+   ],
+   "unreadable": [
+    "The Edge Malaysia"
+   ],
+   "seen_similar": [],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single standalone fact is Reuters' report that China is weighing a rare earth export ban over US AI chip curbs.",
+  "slide_plan_reason": "One poster states the reported rare earth ban consideration with attribution to Reuters.",
+  "stage_secs": {
+   "write": 19.1,
+   "verify": 0.0,
+   "assemble": 20.7,
+   "review": 7.6
+  },
+  "detect_secs": 14.5,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]

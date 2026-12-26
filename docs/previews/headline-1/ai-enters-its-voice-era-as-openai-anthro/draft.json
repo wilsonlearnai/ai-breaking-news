@@ -1,0 +1,66 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "OpenAI's Skydive launch with the 10 times faster figure is the one concrete, standalone fact.",
+ "slide_plan_reason": "One poster states that OpenAI introduced Skydive, a voice interface to control a computer.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "OpenAI 推出\nSkydive\n可语音控制电脑",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "OpenAI logo office building San Francisco",
+   "bg_query": "OpenAI Sam Altman keynote stage",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月26日 —— OpenAI 推出名为 Skydive 的新界面，用户可通过说话来控制电脑。",
+  "据 CNBC 报道，Skydive 可在不同 app 之间点击、输入和导航，用户也可以实时给出反馈并作出更改。",
+  "OpenAI 称，GPT‑6 model family 的进步让 Skydive 得以开发，该界面比现有的 computer use 功能快 10 倍以上。",
+  "OpenAI 在 live demo 中表示，Skydive「a bit compute-intensive to run」。",
+  "来源：CNBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#OpenAI"
+ ],
+ "facts": [
+  {
+   "claim": "OpenAI introduced Skydive to control a computer by talking",
+   "verbatim": "OpenAI last week introduced Skydive , a new interface that allows users to control their computer by talking to it.",
+   "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html"
+  },
+  {
+   "claim": "Skydive can click, type and navigate across apps, with real-time feedback",
+   "verbatim": "Skydive can click, type and navigate across different apps on a desktop, and users can give it feedback and make changes in real time.",
+   "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html"
+  },
+  {
+   "claim": "GPT-6 made Skydive possible; more than 10 times faster",
+   "verbatim": "OpenAI said advancements from its GPT‑6 model family made building Skydive possible, adding that the interface is more than 10 times faster than its existing computer use capabilities",
+   "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html"
+  },
+  {
+   "claim": "OpenAI said Skydive is compute-intensive",
+   "verbatim": "OpenAI said during a live demo that Skydive is \"a bit compute-intensive to run,\"",
+   "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is a Dutch court ordering Meta to stop selling its smart glasses immediately.",
+ "slide_plan_reason": "One poster states the court order against Meta, and the fines and other details go in the caption.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "荷兰法院下令\nMeta 立即停售\n智能眼镜",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Engadget / The Guardian / The Verge",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Meta Ray-Ban smart glasses",
+   "bg_query": "Meta Ray-Ban Display glasses",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "阿姆斯特丹，12月24日 —— 荷兰阿姆斯特丹地方法院下令 Meta 立即停止在荷兰销售其智能眼镜，理由是隐私问题。",
+  "法院同时禁止 Meta 储存荷兰居民的录像，或使用这些录像训练 AI model。",
+  "若 Meta 不遵守裁决，从1月18日起每天将被罚款 €100,000，最高 €1000万。",
+  "此案由荷兰消费者协会 Consumentenbond 以及权利组织 Offlimits 和 The Firewall 提起。",
+  "Meta 表示强烈不同意裁决结果，并将上诉。",
+  "来源：Engadget / The Guardian / The Verge"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Meta"
+ ],
+ "facts": [
+  {
+   "claim": "Dutch court ordered Meta to stop selling smart glasses immediately",
+   "verbatim": "A court in the Netherlands ruled that Meta must immediately stop selling its smart glasses in the country over privacy concerns",
+   "url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/"
+  },
+  {
+   "claim": "Amsterdam court also barred storing recordings and AI training",
+   "verbatim": "The Amsterdam District Court also barred the company from storing recordings of people who live in the country or using that footage to train its AI models.",
+   "url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/"
+  },
+  {
+   "claim": "Fines of €100,000 per day from 18 January up to €10m",
+   "verbatim": "If Meta fails to comply, it faces fines of €100,000 (£84,000) each day, starting on 18 January, up to a maximum of €10m.",
+   "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
+  },
+  {
+   "claim": "Groups that brought the case",
+   "verbatim": "The cases were brought against Meta by Dutch consumer association Consumentenbond and rights groups Offlimits and The ​Firewall.",
+   "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+  },
+  {
+   "claim": "Meta disagrees and will appeal",
+   "verbatim": "Meta said it fundamentally disagreed with the findings and would appeal.",
+   "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
+  }
+ ]
+}

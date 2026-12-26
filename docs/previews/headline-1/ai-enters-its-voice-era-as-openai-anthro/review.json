@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and the hook is clear. The poster has no text cuts, blank areas or raw English. The one problem is the composite picture: a cut-out building over a stage background, with a ghosted figure showing through, and nothing that ties it to the story.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The main picture is a cut-out office building floating over a dark stage and curtain background. The result looks like a messy collage. A faint ghosted figure and equipment show through at the left of the building. Nothing in the picture shows OpenAI or Skydive, so a reader can't link it to the story.",
+   "fix": "Replace it with one clean photo that fits the story, such as an OpenAI-branded visual or a voice-control product shot. Don't composite a building cut-out over a stage photo, and remove the ghosted background."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

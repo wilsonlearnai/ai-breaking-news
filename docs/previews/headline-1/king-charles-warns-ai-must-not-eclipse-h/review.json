@@ -1,0 +1,35 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and the layout is fine. The picture is the problem: it doesn't show King Charles III and doesn't fit the story, so it needs replacing.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: caption has an untranslated English phrase: 'both for tremendous good and also for great harm' (translate it into Chinese)",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 1,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: slide 1: face Charles_III is not named in the sources",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 1,
+   "kind": "wrong_face",
+   "severity": "major",
+   "detail": "The headline names King Charles III, but the picture has no face of him. It shows a painted cut-out of a soldier on a horse in front of a house, so a reader can't see who the story is about.",
+   "fix": "Replace the picture with a clear, recognisable photo of King Charles III."
+  },
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The background is an old painted figure on a horse outside a building. It has nothing to do with AI or the King's warning, and it looks odd and distracting.",
+   "fix": "Use a relevant photo, such as the King giving his speech or an AI-themed image. Don't use this unrelated historical cut-out."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

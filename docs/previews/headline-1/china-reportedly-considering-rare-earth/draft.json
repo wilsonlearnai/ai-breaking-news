@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is Reuters' report that China is weighing a rare earth export ban over US AI chip curbs.",
+ "slide_plan_reason": "One poster states the reported rare earth ban consideration with attribution to Reuters.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "据 Reuters\n中国考虑全面\n禁稀土出口",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / The Guardian / CNBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "China rare earth",
+   "bg_query": "United States Capitol",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月23日 —— 据 Reuters 报道，中国正考虑新的稀土出口限制，包括全面禁令，以报复美国对其获取先进 AI chip 的限制。",
+  "Reuters 称，中国也在考虑是否把管制扩大到含有中国稀土的外国制造芯片设备。Reuters 表示无法确定北京是否已决定实施任何措施。",
+  "美国国会周一通过法案，将向包括荷兰和日本在内的盟友施压，要求收紧对中国的芯片设备销售。",
+  "此前，中国外交部周一表示，将采取坚决措施，坚定维护国家主权、安全和发展利益。",
+  "来源：Reuters / The Guardian / CNBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#稀土"
+ ],
+ "facts": [
+  {
+   "claim": "China reportedly considering rare earth export ban over US AI chip curbs",
+   "verbatim": "China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips.",
+   "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+  },
+  {
+   "claim": "China weighing extending controls to chipmaking equipment",
+   "verbatim": "China is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rare earths",
+   "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+  },
+  {
+   "claim": "Reuters could not determine whether Beijing decided",
+   "verbatim": "Reuters said it could not determine whether Beijing had ‌decided to implement any of the measures",
+   "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+  },
+  {
+   "claim": "US Congress approved legislation pressuring allies",
+   "verbatim": "The US Congress on Monday approved legislation that would pressure allies including the Netherlands and Japan to tighten restrictions on chipmaking equipment sales to China",
+   "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+  },
+  {
+   "claim": "China foreign ministry statement",
+   "verbatim": "China’s foreign ministry said on Monday that it would “take resolute measures to firmly safeguard its sovereignty, security and development interests”",
+   "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+  }
+ ]
+}
