@@ -1,20 +1,6 @@
 {
- "generated_myt": "2026-12-26T19:59+08:00",
+ "generated_myt": "2026-12-26T20:01+08:00",
  "top": [
-  {
-   "key": "company-hackers-incident-payment-stole",
-   "headline": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
-   "score": 35,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
-   "key": "charles-christmas-eclipse-humanity-message",
-   "headline": "King Charles warns AI must not eclipse humanity in Christmas message",
-   "score": 27,
-   "bar": 12,
-   "outlets": 4
-  },
   {
    "key": "altman-artificial-guide-movie-plays",
    "headline": "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More",
@@ -23,16 +9,30 @@
    "outlets": 1
   },
   {
-   "key": "artificial-cyberattacks-intelligence-powered-surge",
-   "headline": "Banks face surge in cyberattacks powered by artificial intelligence",
-   "score": 12.9,
+   "key": "affected-cyber-incident-nexi-transactions",
+   "headline": "Nexi Says Cyber Incident Affected About 42,000 Transactions",
+   "score": 12.1,
    "bar": 12,
-   "outlets": 2
+   "outlets": 1
   },
   {
-   "key": "bros-buying-cachet-fashion-tech",
+   "key": "buying-cachet-cash-fashion-film",
    "headline": "Cash for cachet: tech bros are buying their way into fashion and film",
    "score": 12.0,
+   "bar": 12,
+   "outlets": 1
+  },
+  {
+   "key": "accelerating-cyberattacks.-familiar-looks-playbook",
+   "headline": "AI is accelerating cyberattacks. The playbook looks familiar",
+   "score": 11,
+   "bar": 12,
+   "outlets": 1
+  },
+  {
+   "key": "need-often-phone-update",
+   "headline": "You’ll Need to Update Your Phone More Often Now",
+   "score": 10.0,
    "bar": 12,
    "outlets": 1
   }
