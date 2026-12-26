@@ -28,7 +28,11 @@ SCHEMA = {"type": "object", "additionalProperties": False, "required": ["verdict
 def approve(c, v, topup=False):
     """Fixed rule on top of the judge: multi-outlet stories need fit>=3, single-outlet need fit>=4.
     Daily top-up (fewer than 2 posts by the evening): multi-outlet stories need fit>=2; still must be breaking and not a bad type."""
-    if not v or not v["breaking"] or v["type"] in BAD_TYPES: return False
+    if not v or v["type"] in BAD_TYPES: return False
+    if not v["breaking"]:
+        # Daily top-up only: the judge's "breaking" test is strict (new event, big news). To reach the 2-a-day minimum accept a
+        # fresh multi-outlet tech story the judge rated fit>=4 even if it did not call it breaking. TOPUP_RELAX_BREAKING=off reverts.
+        if not (topup and os.environ.get("TOPUP_RELAX_BREAKING", "on") != "off" and c["outlets"] >= 2 and v["audience_fit"] >= 4 and v.get("tech_angle") is not False): return False
     if v.get("tech_angle") is False: return False  # AI and tech news only (Wilson, 12 Dec); old cached verdicts without the field pass
     if v["type"] == "market": return v["audience_fit"] >= 4 and c["outlets"] >= 2  # only big market news, never a single report
     if topup and c["outlets"] >= 2: return v["audience_fit"] >= 2

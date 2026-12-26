@@ -77,6 +77,25 @@ def skip_posted_today(cands, made, now):
         else: kept.append(c)
     return kept, dropped
 
+def unsee_photo_holds(log, now, max_tries=2):
+    """Top-up only: a story held today because no photo was found (or the photo search failed) was marked 'seen' and never looked at again.
+    Un-mark it so the top-up can try again (the photo sources may work now), at most max_tries times. TOPUP_RETRY_PHOTO_HOLDS=off reverts."""
+    sp = STATE / "seen.json"; rp = STATE / "retry.json"
+    if not sp.exists(): return 0
+    day = now.date().isoformat()
+    heads = {e["headline"] for e in log if e["at"][:10] == day and e["status"] == "held" and re.search(r"no real photo|photo search FAILED|bad_photo", e.get("why", ""))}
+    if not heads: return 0
+    tries = json.loads(rp.read_text()) if rp.exists() else {}
+    seen = json.loads(sp.read_text()); keep, n = [], 0
+    for e in seen:
+        if e["headline"] in heads and tries.get("photo:" + e["key"], 0) < max_tries:
+            tries["photo:" + e["key"]] = tries.get("photo:" + e["key"], 0) + 1; n += 1
+        else: keep.append(e)
+    if n:
+        sp.write_text(json.dumps(keep, ensure_ascii=False, indent=1), "utf-8")
+        rp.write_text(json.dumps(dict(list(tries.items())[-80:]), indent=1), "utf-8")
+    return n
+
 def scout(force):
     """🔎 Scout: rate limits -> watch.py (feeds, clustering, scores) -> AI judge -> pick one story."""
     import agents
@@ -93,6 +112,9 @@ def scout(force):
             return ctx(found=False, reason="daily cap")
         if made and (now - dt.datetime.fromisoformat(made[-1]["at"])).total_seconds() < MIN_GAP_MIN * 60:
             gap_wait = True  # decided after the feed check: a clearly bigger story skips the wait
+    if topup and os.environ.get("TOPUP_RETRY_PHOTO_HOLDS", "on") != "off":
+        n = unsee_photo_holds(log, now)
+        if n: print(f"top-up: {n} story(ies) held earlier today for a photo problem get another chance", file=sys.stderr)
     r = py(ROOT / "breaking/watch.py", *(["--ignore-seen"] if force else []), *(["--topup"] if topup else []))
     print(r.stderr, file=sys.stderr)
     if r.returncode:
@@ -117,7 +139,13 @@ def scout(force):
         return ctx(found=False, reason="none")
     cl = pick(cands, force, topup)
     if not cl:
-        agents.record("scout", "ok", f"{feeds} · {len(cands)} candidate(s), AI judge: none breaking" + (" (daily top-up mode)" if topup else ""), time.time() - t0)
+        why = []
+        try:  # short reason per candidate from the judge's verdicts (for the status page)
+            for x in json.loads((ROOT / ".activity" / "judge.json").read_text("utf-8"))["cands"][:4]:
+                j = x.get("judge") or {}
+                why.append(f"{x['headline'][:35]}: " + ("no verdict" if not j else f"{'breaking' if j.get('breaking') else 'not breaking'}, {j.get('type')}, fit {j.get('audience_fit')}, {x['outlets']} outlet(s)" + (", not tech" if j.get("tech_angle") is False else "")))
+        except Exception: pass
+        agents.record("scout", "ok", f"{feeds} · {len(cands)} candidate(s), AI judge: none approved" + (" (daily top-up mode)" if topup else "") + (" | " + " | ".join(why) if why else ""), time.time() - t0)
         return ctx(found=False, reason="judge: nothing breaking")
     slug = re.sub(r"[^a-z0-9]+", "-", cl["headline"].lower())[:40].strip("-")
     pid = f"{now:%Y%m%d-%H%M}-{slug}"
