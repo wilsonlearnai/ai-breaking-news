@@ -1,6 +1,6 @@
 """Real online photos for posters that have no good article photo (Wilson, 12 Dec: real photos only, never generated).
 find(query, out, who_ok=False) -> {"path","credit","_src"} or None.
-Order: SerpAPI google_images (env SERPAPI_KEY, real Google Images results, credit = source domain), then keyless
+Order: Serper.dev google images (env SERPER_API_KEY, POST google.serper.dev/images), SerpAPI google_images (env SERPAPI_KEY, real Google Images results, credit = source domain), then keyless
 Wikimedia Commons, then Openverse. Every candidate must be >=900px wide, landscape-ish, a real photo (not a flat logo/card),
 not a magazine cover, not from a watermarked stock site, and show no person (unless who_ok). Never raises."""
 import json, io, os, re, sys, urllib.request, urllib.parse, hashlib, pathlib
@@ -20,6 +20,26 @@ def _json(url):
     return json.loads(_get(url, 20))
 
 ERRORS = []  # search failures this run (quota, bad key...), shown in the hold reason
+
+_SERPER_CACHE = {}
+
+def serper(query, key):
+    """One Serper search (1 credit for 10 results) per distinct query per run."""
+    if query not in _SERPER_CACHE: _SERPER_CACHE[query] = _serper(query, key)
+    return _SERPER_CACHE[query]
+
+def _serper(query, key):
+    req = urllib.request.Request("https://google.serper.dev/images", data=json.dumps({"q": query, "num": 10, "gl": "us", "hl": "en"}).encode(),
+                                 headers={**UA, "X-API-KEY": key, "Content-Type": "application/json"})
+    try: r = json.loads(urllib.request.urlopen(req, timeout=25).read())
+    except urllib.error.HTTPError as e:
+        msg = f"Serper HTTP {e.code}: " + e.read().decode("utf-8", "replace")[:150]; ERRORS.append(msg); raise RuntimeError(msg)
+    out = []
+    for i in (r.get("images") or [])[:14]:
+        dom = (i.get("domain") or i.get("source") or urllib.parse.urlparse(i.get("link") or "").netloc or "")
+        out.append({"url": i.get("imageUrl"), "w": i.get("imageWidth") or 0, "h": i.get("imageHeight") or 0,
+                    "text": f'{i.get("title","")} {dom}', "credit": f"图片：{re.sub(r'^www[.]', '', dom)[:30]}", "page": i.get("link") or i.get("imageUrl")})
+    return out
 
 _SERP_CACHE = {}
 
@@ -124,6 +144,7 @@ def find(query, out, who_ok, helpers, exclude=(), reject=None):
     """Best-scoring real photo for the query (name in title, news domain, size, sharpness), or None. helpers = (fetch, flat_card, n_faces)."""
     out = pathlib.Path(out); toks = tokens(query)
     sources = []
+    if os.environ.get("SERPER_API_KEY", "").strip(): sources.append(("serper", lambda: serper(query, os.environ["SERPER_API_KEY"].strip())))
     if os.environ.get("SERPAPI_KEY", "").strip(): sources.append(("serpapi", lambda: serp(query, os.environ["SERPAPI_KEY"].strip())))
     sources += [("commons", lambda: commons(query)), ("openverse", lambda: openverse(query))]
     for name, fn in sources:

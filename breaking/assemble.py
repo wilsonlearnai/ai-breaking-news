@@ -204,6 +204,10 @@ def poster_images(s, pool, out, src_txt):
         if front: cut = cutout.cut(Image.open(front["path"]), out / "cut_main.png", big)
         if not front:  # nothing cuts out cleanly: a plain full-bleed photo of the subject (no overlay)
             front = web_photo(q, out)
+        if not front:  # backup: the article's own photo (no face unless it is the named person; cropped logos are caught by the Reviewer)
+            toks = imgsearch.tokens(q)
+            front = next((p for p in pool if not p.get("who") and p.get("fit") != "contain" and any(t in (p.get("text", "") + p["_src"]).lower() for t in toks)), None)
+            if front: print("front: using the article's own photo", file=sys.stderr)
     back = None
     bq = (s.get("bg_query") or "").strip()
     if front and cut and bq:
