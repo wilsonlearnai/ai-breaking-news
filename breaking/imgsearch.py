@@ -120,11 +120,30 @@ def _has_text(im):
     except Exception:
         return False
 
-def _check(c, who_ok, helpers, toks, reject=None):
+def edge_text(im):
+    """True when a big sign/lettering runs off the photo's edge (a cropped logo such as half a shop sign)."""
+    try:
+        import cv2
+        g = np.asarray(im.convert("L").resize((640, max(1, int(640 * im.height / im.width)))))
+        H, W = g.shape
+        grad = cv2.morphologyEx(g, cv2.MORPH_GRADIENT, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (3, 3)))
+        _, bw = cv2.threshold(grad, 0, 255, cv2.THRESH_BINARY | cv2.THRESH_OTSU)
+        bw = cv2.morphologyEx(bw, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_RECT, (25, 5)))
+        cs, _ = cv2.findContours(bw, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+        for c in cs:
+            x, y, w, h = cv2.boundingRect(c)
+            if (x <= 3 or x + w >= W - 3 or y <= 3) and w > 0.12 * W and 0.04 * H < h < 0.3 * H and w / h > 2.2 and cv2.countNonZero(bw[y:y+h, x:x+w]) / (w * h) > 0.5:
+                return True
+    except Exception:
+        pass
+    return False
+
+def _check(c, who_ok, helpers, toks, reject=None, skip_text=None):
     """Download one candidate, apply the hard photo rules, and score it. Returns (score, image) or None."""
     fetch, flat_card, n_faces = helpers
     u = c.get("url") or ""
     if not u.startswith("http") or STOCK.search(u + " " + c["credit"]) or BAD_WORD.search(c["text"] + " " + u): return None
+    if skip_text and skip_text.search(c["text"] + " " + u + " " + (c.get("page") or "")): return None
     hay = (c["text"] + " " + u + " " + (c.get("page") or "")).lower()
     hits = sum(1 for t in toks if t in hay)
     if not hits: return None  # the name/brand must appear in the title, domain or file name
@@ -134,13 +153,14 @@ def _check(c, who_ok, helpers, toks, reject=None):
         if im.width < 900 or im.width / im.height < 0.9 or flat_card(im): return None
         if not who_ok and n_faces(im) > 0: return None
         if has_text(im): return None
+        if not who_ok and edge_text(im): return None  # logo/sign cut off by the photo edge
         if reject and reject(im): return None
         sc = 3 * min(hits, 3) + (3 if NEWS.search(c["credit"] + " " + (c.get("page") or "")) else 0) + (1 if im.width >= 1600 else 0) + min(sharp(im) / 150, 3)
         return sc, im
     except Exception:
         return None
 
-def find(query, out, who_ok, helpers, exclude=(), reject=None):
+def find(query, out, who_ok, helpers, exclude=(), reject=None, skip_text=None):
     """Best-scoring real photo for the query (name in title, news domain, size, sharpness), or None. helpers = (fetch, flat_card, n_faces)."""
     out = pathlib.Path(out); toks = tokens(query)
     sources = []
@@ -151,7 +171,7 @@ def find(query, out, who_ok, helpers, exclude=(), reject=None):
         try: cands = [c for c in fn() if c.get("url") and c["url"] not in exclude and c.get("page") not in exclude]
         except Exception as e:
             print(f"imgsearch {name} failed: {str(e)[:100]}", file=sys.stderr); continue
-        with ThreadPoolExecutor(6) as ex: res = list(ex.map(lambda c: _check(c, who_ok, helpers, toks, reject), cands))
+        with ThreadPoolExecutor(6) as ex: res = list(ex.map(lambda c: _check(c, who_ok, helpers, toks, reject, skip_text), cands))
         scored = sorted(((r[0], c, r[1]) for c, r in zip(cands, res) if r), key=lambda x: -x[0])
         if scored:
             sc, c, im = scored[0]

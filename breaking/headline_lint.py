@@ -1,7 +1,7 @@
 """Deterministic headline checks (no AI call). lint() returns (hard, soft) lists.
 hard = triggers ONE rewrite attempt; soft = advisory only (never holds a post)."""
 import re
-BANNED = ["重磅","震惊","颠覆","史上最","炸裂","疯了","革命性","你知道吗","揭秘","真相","背后","意味着","或将","可能改变","将如何","为何","为什么"]
+BANNED = ["重磅","震惊","颠覆","史上最","炸裂","疯了","革命性","你知道吗","揭秘","真相","背后","意味着","或将","可能改变","将如何","为何","为什么","告急"]
 WEAK = ["进行","作出","做出","予以","发生","涉及","相关"]
 CJK = r"[\u4e00-\u9fff，。：「」！]"
 def lint(h):

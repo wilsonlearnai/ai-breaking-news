@@ -94,11 +94,23 @@ def recent_hashes(days=7):
                 except Exception: pass
     return _RECENT
 
+PARENT = None  # folder holding this run's other stories (preview batches): their photos count as "recent" too
+
+def sibling_hashes():
+    out = []
+    if PARENT and PARENT.name != "posts":
+        for d in PARENT.glob("*"):
+            if d.is_dir() and d.name != CUR:
+                for f in list(d.glob("web_*.jpg")) + list(d.glob("photo*.jpg")):
+                    try: out.append(ahash(Image.open(f)))
+                    except Exception: pass
+    return out
+
 def recently_used(im):
     """True when this picture (or a near-identical crop/resize) already ran on a post in the last 7 days. Named-person portraits are exempt (callers skip them)."""
     try:
         h = ahash(im)
-        return any(bin(h ^ r).count("1") <= 6 for r in recent_hashes())
+        return any(bin(h ^ r).count("1") <= 6 for r in recent_hashes() + sibling_hashes())
     except Exception:
         return False
 
@@ -185,16 +197,38 @@ def wiki_bg(title, out, src_txt):
     except Exception: return None
     return {"path": ph["path"], "credit": "背景：Wikimedia Commons", "_src": ph["_src"]}
 
-def web_photo(query, out, who_ok=False, exclude=(), reject=None):
+LEGAL = re.compile(r"court|trial|mugshot|mug shot|arrest|indict|defendant|handcuff|jail|verdict|sentenc|lawsuit|legal peril|hush", re.I)
+
+def web_photo(query, out, who_ok=False, exclude=(), reject=None, skip_text=None):
     """Real online photo of the entity (SerpAPI Google Images if SERPAPI_KEY is set, else Wikimedia Commons / Openverse). Never raises."""
     if not query: return None
     try:
         import imgsearch
         if who_ok: rj = reject  # named-person portraits may repeat
         else: rj = (lambda im: recently_used(im) or (reject(im) if reject else False))
-        return imgsearch.find(query, out, who_ok, (fetch, flat_card, n_faces), set(exclude), rj)
+        return imgsearch.find(query, out, who_ok, (fetch, flat_card, n_faces), set(exclude), rj, skip_text)
     except Exception as e:
         print("web photo failed", e, file=sys.stderr); return None
+
+def cut_geometry(cut_path, H=930, face_h=330):
+    """Scale + position (px, in the 1080 x H photo area) for a person's cut-out so the face is BIG and high: [height, left, top], or None.
+    The face is found with the OpenCV cascade on the cut-out over mid-grey; its height becomes ~face_h px, the image keeps its bottom at the band,
+    and the face top must land between 90 and 330 px from the top."""
+    try:
+        im = Image.open(cut_path).convert("RGBA"); w, h = im.size
+        bg = Image.new("RGB", im.size, (128, 128, 128)); bg.paste(im, mask=im.split()[3])
+        sc = 800 / max(w, h); g = np.array(bg.resize((int(w * sc), int(h * sc))).convert("L"))
+        with _FACE_LOCK: fs = _FACES.detectMultiScale(g, 1.1, 5, minSize=(40, 40)) if _FACES is not None else []
+        if not len(fs): return None
+        x, y, fw, fh = max(fs, key=lambda b: b[2] * b[3]); x, y, fw, fh = (v / sc for v in (x, y, fw, fh))
+        S = h * face_h / fh                              # image height that makes the face ~face_h tall
+        S = max(S, (H - 320) / max(1 - y / h, 0.05))     # ...and tall enough that the face top is <= ~330 px from the top
+        S = min(S, 2.4 * H)
+        top = H + 10 - S                                  # bottom of the image sits just under the band edge
+        left = 540 - (x + fw / 2) * S / h
+        return [round(S), round(left), round(top)]
+    except Exception:
+        return None
 
 def entity_of(s):
     """Search query for a slide: the Writer's bg_wiki entity, else the first Latin name in the headline."""
@@ -219,13 +253,14 @@ def poster_images(s, pool, out, src_txt):
         who = s["face"].split("_")[-1]
         ph = None
         mood = (s.get("mood") or "neutral").strip()
-        if mood != "neutral" and os.environ.get("SERPER_API_KEY", "").strip() and not os.environ.get("MOOD_OFF"):
-            # expression that fits the news: one real photo of ONLY this person (single face, cuts out cleanly, not used on a recent post); else the Wikipedia portrait below
-            word = {"happy": "smiling", "angry": "angry", "shocked": "shocked surprised", "worried": "worried concerned", "serious": "serious stern"}.get(mood, "")
-            if word and face_photo(s["face"], out, src_txt):
-                mp = web_photo(f'{s["face"].replace("_", " ")} {word}', out, who_ok=True, reject=lambda im: n_faces(im) != 1 or recently_used(im) or not cutout.usable(im))
-                if mp:
-                    ph = dict(mp, face=True); print("mood photo:", mood, mp.get("_src"), file=sys.stderr)
+        if os.environ.get("SERPER_API_KEY", "").strip() and not os.environ.get("MOOD_OFF") and face_photo(s["face"], out, src_txt):
+            # a fresh photo of ONLY this person whose expression fits the news (single face, cuts out cleanly, not used on a recent post, not from a court/arrest story); else the Wikipedia portrait below
+            word = {"happy": "smiling", "angry": "angry", "shocked": "shocked surprised", "worried": "worried concerned", "serious": "serious determined", "neutral": "speaking press photo"}.get(mood, "speaking press photo")
+            nm = s["face"].replace("_", " ")
+            mp = web_photo(f"{nm} {word} -court -trial -mugshot -arrest -indicted", out, who_ok=True, skip_text=LEGAL,
+                           reject=lambda im: n_faces(im) != 1 or recently_used(im) or not cutout.usable(im))
+            if mp:
+                ph = dict(mp, face=True); print("mood photo:", mood, mp.get("_src"), file=sys.stderr)
         if not ph: ph = face_photo(s["face"], out, src_txt)
         if ph:
             ph = dict(ph, who={who}); front = ph
@@ -269,7 +304,7 @@ def slide_txt(s):
 
 def main():
     out = pathlib.Path(sys.argv[1]).resolve()
-    global CUR; CUR = out.name
+    global CUR, PARENT; CUR = out.name; PARENT = out.parent
     d = json.loads((out / "draft.json").read_text("utf-8"))
     arts = json.loads((out / "sources.json").read_text("utf-8"))
     src_txt = " ".join(a["title"] + " " + a["text"] for a in arts)
@@ -310,6 +345,9 @@ def main():
             sl.update(cutout_kind=s.get("front_kind") or "object", photo=fph["path"], credit=fph["credit"], _src=fph["_src"], crop=[100, 50, 15] if fph.get("face") else [100, 50, 50])
             if bph and cut:  # overlay: related image under the whole, un-faded cut-out subject
                 sl.update(bg=bph["path"], bg_credit=bph["credit"].replace("图片：", "背景：", 1), _bg_src=bph["_src"], cutout=cut)
+                if fph.get("face") and (s.get("front_kind") or "person") == "person":
+                    geo = cut_geometry(cut)
+                    if geo: sl["cut_geo"] = geo
             slides.append(sl); continue
         if s.get("body"): sl["body"] = s["body"][:3]
         ph = None

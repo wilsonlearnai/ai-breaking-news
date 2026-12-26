@@ -268,8 +268,9 @@ def poster(s, i, n, meta):
                f'transform:scale({bz/100});transform-origin:{bx}% {by}%;filter:saturate(.6) brightness(.5) contrast(1.0) blur(2px)"></div>'
                + (f'<img src="{pathlib.Path(cut).resolve().as_uri()}" style="position:absolute;left:50%;bottom:{CUT_BOTTOM}px;transform:translateX(-50%);'
                   f'max-width:960px;max-height:{H-CUT_BOTTOM-CUT_TOP}px;filter:drop-shadow(0 12px 44px rgba(0,0,0,.65))"></div>' if s.get("cutout_kind") in ("object", "place") else
+                  (f'<img src="{pathlib.Path(cut).resolve().as_uri()}" style="position:absolute;left:{s["cut_geo"][1]}px;top:{s["cut_geo"][2]}px;height:{s["cut_geo"][0]}px;max-width:none;filter:drop-shadow(0 12px 44px rgba(0,0,0,.65));-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 72%,rgba(0,0,0,0) 99%);mask-image:linear-gradient(to bottom,#000 0,#000 72%,rgba(0,0,0,0) 99%)"></div>' if s.get("cut_geo") else
                   f'<img src="{pathlib.Path(cut).resolve().as_uri()}" style="position:absolute;left:50%;bottom:-10px;transform:translateX(-50%);'
-                  f'max-width:1020px;max-height:{H-70}px;filter:drop-shadow(0 12px 44px rgba(0,0,0,.65));-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 72%,rgba(0,0,0,0) 99%);mask-image:linear-gradient(to bottom,#000 0,#000 72%,rgba(0,0,0,0) 99%)"></div>'))
+                  f'max-width:1020px;max-height:{H-70}px;filter:drop-shadow(0 12px 44px rgba(0,0,0,.65));-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 72%,rgba(0,0,0,0) 99%);mask-image:linear-gradient(to bottom,#000 0,#000 72%,rgba(0,0,0,0) 99%)"></div>')))
         glow = ('<div style="position:absolute;left:0;right:0;top:0;height:%dpx;mix-blend-mode:multiply;'
                 'background:linear-gradient(to bottom,#f08a2e 0%%,rgba(240,138,46,.35) 38%%,rgba(240,138,46,0) 78%%)"></div>' % H)
     elif p and bgp and (BASE / bgp).exists() or p and bgp and pathlib.Path(bgp).exists():
