@@ -1,0 +1,99 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One fact: Lutnick rejected blame for chip smuggling at a Senate hearing and faced a resignation call.",
+ "slide_plan_reason": "The poster states that Lutnick rejected blame for AI chip smuggling to China while facing calls to quit.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Lutnick 拒担\nchip 走私责任\n遭议员促辞职",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Howard_Lutnick",
+   "source": "BBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Howard Lutnick Commerce Secretary",
+   "bg_query": "Nvidia headquarters Santa Clara",
+   "front_kind": "person",
+   "mood": "serious"
+  }
+ ],
+ "caption_lines": [
+  "12月26日 —— 美国商务部长 Howard Lutnick 在参议院银行委员会听证会上否认须为先进 AI chip 走私到中国负责，并面临辞职呼声。",
+  "听证会历时三个小时。Lutnick 承认 chip「smuggling happens」，但称自己一直努力堵住漏洞。",
+  "民主党参议员 Andy Kim 呼吁 Lutnick 辞职。共和党参议员 John Kennedy 指 Lutnick 因商务部未对 Megaspeed 执行出口限制而损害国家安全。",
+  "Lutnick 称商务部「determined recently」Megaspeed 向中国走私先进 AI chip。他把延误责任推给财政部长 Scott Bessent 和美国贸易代表 Jamieson Greer。",
+  "Lutnick 把有关他为家族相关商业利益而延迟出口管制的报道称为「fake news」。",
+  "此前，Megaspeed 在上个月才被列入美国 entity list。Megaspeed 是一家新加坡公司。",
+  "来源：BBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "Lutnick rejected blame for chip smuggling and faced calls to resign at hearing",
+   "verbatim": "US Commerce Secretary Howard Lutnick has rejected blame for the smuggling of advanced AI chips to China",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Hearing before Senate Banking Committee lasted three hours",
+   "verbatim": "Over three hours before the Senate Banking Committee, Lutnick pushed back on allegations that he was too slow to blacklist Megaspeed",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Lutnick acknowledged smuggling happens",
+   "verbatim": "Lutnick acknowledged that chip \"smuggling happens\", but insisted he had worked to close loopholes.",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Andy Kim called for resignation",
+   "verbatim": "Democratic Senator Andy Kim of New Jersey went further, calling for Lutnick to resign.",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Kennedy accused Lutnick of undermining national security",
+   "verbatim": "Republican Senator John Kennedy accused Lutnick of undermining national security through his department's failure to enforce export restrictions against Megaspeed.",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Lutnick said determined recently and shifted blame",
+   "verbatim": "Lutnick insisted it had only \"determined recently\" that Megaspeed was smuggling advanced AI chips to China.",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Lutnick shifted responsibility to Bessent and Greer",
+   "verbatim": "But he also sought to shift responsibility for the delay to Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Lutnick called reports fake news",
+   "verbatim": "The commerce secretary also dismissed as \"fake news\" reports that he might have delayed export controls in order to benefit business interests linked to his family.",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Megaspeed added to entity list last month; Singaporean company",
+   "verbatim": "Senators from both parties challenged Lutnick over why his agency had waited until last month to add Megaspeed to the so-called US entity list",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Megaspeed is Singaporean",
+   "verbatim": "Megaspeed, a Singaporean company at the heart of the congressional inquiry.",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  }
+ ]
+}

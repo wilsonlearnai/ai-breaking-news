@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The text is fully readable and there are no blank areas. The picture is a floating roof cut-out over a dim Capitol background, which doesn't clearly show the story. The headline also doesn't say who Scott is.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The main picture is a cut-out of a bare steel roof frame floating over a dark aerial shot of the Capitol. It looks like a pasted composite. Nothing in it shows Nvidia or a hearing, so a reader can't tell what it is.",
+   "fix": "Use a clear, recognisable photo of Nvidia's HQ with signage, or a clean Capitol/Senate hearing photo. Don't use a floating cut-out."
+  },
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "'Scott' appears with no surname or title, so the reader doesn't know who is making the demand. The headline has no striking fact to make them stop.",
+   "fix": "Name the person with a title, e.g. '参议员 Scott 要求 Nvidia 律师出席作证'. Add the reason if there's room."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

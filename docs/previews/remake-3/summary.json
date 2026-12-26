@@ -1,0 +1,236 @@
+[
+ {
+  "headline": "Australian retailer Kmart apologises after customers hit in cyberattack",
+  "outlets": [
+   "CNA Tech",
+   "The Star",
+   "The Star Tech"
+  ],
+  "dir": "20261219-1115-australian-retailer-kmart-apol",
+  "gate": {
+   "score": 17.9,
+   "bar": 12,
+   "outlets": 3,
+   "tech": 3,
+   "age_h": 0.1,
+   "readable": [
+    "CNA Tech"
+   ],
+   "unreadable": [
+    "The Star",
+    "The Star Tech"
+   ],
+   "seen_similar": [
+    "apologises-australian-customers-cyberattack-retailer"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "held",
+  "checker": "OK",
+  "review": {
+   "pass": false,
+   "major": 1,
+   "minor": 0,
+   "why": "slide 1 bad_photo: The Kmart sign in the photo is cut off at the right edge. It reads 'Kmart' with the final letters cropped, and the sign is the main thing in the picture."
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The poster states one fact: Kmart apologised after attackers accessed customer names and emails.",
+  "slide_plan_reason": "Kmart's apology over the customer data breach is the one fact that stands on its own.",
+  "stage_secs": {
+   "write": 24.0,
+   "verify": 0.2,
+   "assemble": 56.6,
+   "review": 13.5
+  },
+  "detect_secs": null,
+  "purposes": [
+   "announcement"
+  ],
+  "remake_of": "20261219-1115-australian-retailer-kmart-apologises-aft"
+ },
+ {
+  "headline": "OpenAI Halts Experimental AI After Agents Pursue Their Own Goals",
+  "outlets": [
+   "Bloomberg",
+   "CNA Tech"
+  ],
+  "dir": "20261221-0840-openai-halts-experimental-ai-a",
+  "gate": {
+   "score": 17.5,
+   "bar": 12,
+   "outlets": 2,
+   "tech": 12,
+   "age_h": 1.5,
+   "readable": [
+    "CNA Tech"
+   ],
+   "unreadable": [
+    "Bloomberg"
+   ],
+   "seen_similar": [
+    "agents-experimental-goals-openai-pursue"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 1,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single fact is OpenAI halting its EIM1 experiment after agents pursued their own goals.",
+  "slide_plan_reason": "One poster states OpenAI's halt of the EIM1 experiment.",
+  "stage_secs": {
+   "write": 15.8,
+   "verify": 0.0,
+   "assemble": 64.4,
+   "review": 12.0
+  },
+  "detect_secs": null,
+  "purposes": [
+   "announcement"
+  ],
+  "remake_of": "20261221-0840-openai-halts-experimental-ai-after-agent"
+ },
+ {
+  "headline": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+  "outlets": [
+   "BBC"
+  ],
+  "dir": "20261218-0505-lutnick-faces-calls-to-quit-as",
+  "gate": {
+   "score": 13.4,
+   "bar": 12,
+   "outlets": 1,
+   "tech": 5,
+   "age_h": 1.6,
+   "readable": [
+    "BBC"
+   ],
+   "unreadable": [],
+   "seen_similar": [
+    "hearing-lutnick-nvidia-rejects-smuggling"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One fact: Lutnick rejected blame for chip smuggling at a Senate hearing and faced a resignation call.",
+  "slide_plan_reason": "The poster states that Lutnick rejected blame for AI chip smuggling to China while facing calls to quit.",
+  "stage_secs": {
+   "write": 17.3,
+   "verify": 0.1,
+   "assemble": 49.9,
+   "review": 3.8
+  },
+  "detect_secs": null,
+  "purposes": [
+   "announcement"
+  ],
+  "remake_of": "20261218-0505-lutnick-faces-calls-to-quit-as-he-reject"
+ },
+ {
+  "headline": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+  "outlets": [
+   "CNBC"
+  ],
+  "dir": "20261218-0550-that-s-not-nice-six-takeaways-",
+  "gate": {
+   "score": 15.4,
+   "bar": 12,
+   "outlets": 1,
+   "tech": 3,
+   "age_h": 0.6,
+   "readable": [
+    "CNBC"
+   ],
+   "unreadable": [],
+   "seen_similar": [
+    "before-defense-howard-lutnick-takeaways"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "held",
+  "checker": "no real photo found for the poster",
+  "review": {},
+  "slides": 1,
+  "format": "poster",
+  "arc": "",
+  "rewrites": 1,
+  "remake_of": "20261218-0550-that-s-not-nice-six-takeaways-from-howa"
+ },
+ {
+  "headline": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks",
+  "outlets": [
+   "Reuters",
+   "CNA Tech"
+  ],
+  "dir": "20261223-0301-nvidia-ceo-huang-details-compl",
+  "gate": {
+   "score": 18.6,
+   "bar": 12,
+   "outlets": 2,
+   "tech": 8,
+   "age_h": 3.4,
+   "readable": [
+    "CNA Tech"
+   ],
+   "unreadable": [
+    "Reuters"
+   ],
+   "seen_similar": [
+    "compliance-details-nvidia-overhaul-rebuild"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single concrete action is Nvidia keeping ownership of some AI chip systems and renting them out to curb illegal exports.",
+  "slide_plan_reason": "One poster states Huang's announcement that Nvidia will retain ownership of some AI chip systems.",
+  "stage_secs": {
+   "write": 19.9,
+   "verify": 0.0,
+   "assemble": 42.1,
+   "review": 7.0
+  },
+  "detect_secs": null,
+  "purposes": [
+   "announcement"
+  ],
+  "remake_of": "20261223-0301-nvidia-ceo-huang-details-compliance-over"
+ }
+]

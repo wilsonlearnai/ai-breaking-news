@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable, the layout has no blank areas, and there is no raw English. The one problem is the photo. The Kmart logo is cropped at the right edge, so the photo needs replacing or reframing.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The Kmart sign in the photo is cut off at the right edge. It reads 'Kmart' with the final letters cropped, and the sign is the main thing in the picture.",
+   "fix": "Use a store photo where the whole Kmart logo is visible, or crop or reframe so the sign isn't cut at the edge."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

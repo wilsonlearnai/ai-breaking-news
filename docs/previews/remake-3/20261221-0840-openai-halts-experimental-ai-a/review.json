@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The poster is mostly clean. The headline is fully readable and nothing is cut off. The OpenAI logo and the office background fit the story, and there are no faces and no large blank areas. The only issue is a minor one: the headline is vague about what EIM1 is and why it matters.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "The headline names OpenAI, but \"EIM1 实验\" is unexplained. \"agents 自设目标\" is vague and reads as two fragments. A reader can't tell what was stopped or why it matters.",
+   "fix": "Rewrite it as one clear striking fact, for example \"OpenAI 紧急叫停实验：AI agents 竟自己设定目标\". Say what EIM1 is, or drop the name."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

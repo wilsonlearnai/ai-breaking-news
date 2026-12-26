@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "26 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "OpenAI 宣布\n叫停 EIM1 实验\nagents 自设目标",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/tmp/dry/20261221-0840-openai-halts-experimental-ai-a/web_ba68eade.jpg",
+   "credit": "图片：abcnews.com",
+   "_src": "https://abcnews.com/Business/love-letters-nicknames-openai-reveals-new-details-ai/story?id=139166072",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/20261221-0840-openai-halts-experimental-ai-a/web_47fa0eac.jpg",
+   "bg_credit": "背景：sfchronicle.com",
+   "_bg_src": "https://www.sfchronicle.com/realestate/article/openai-s-f-uber-lease-18451102.php",
+   "cutout": "/tmp/dry/20261221-0840-openai-halts-experimental-ai-a/cut_main.png"
+  }
+ ]
+}

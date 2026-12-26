@@ -1,0 +1,32 @@
+{
+ "meta": {
+  "date": "26 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Huang 称 Nvidia\n将保留部分\nAI chip 所有权",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "person",
+   "photo": "/tmp/dry/20261223-0301-nvidia-ceo-huang-details-compl/web_bed65143.jpg",
+   "credit": "图片：wired.com",
+   "_src": "https://www.wired.com/story/jensen-huangs-troubles-leaves-the-ai-industry-reeling/",
+   "crop": [
+    100,
+    50,
+    15
+   ],
+   "bg": "/tmp/dry/20261223-0301-nvidia-ceo-huang-details-compl/web_e9a4b6f6.jpg",
+   "bg_credit": "背景：news.theregistrysf.com",
+   "_bg_src": "https://news.theregistrysf.com/santa-clara-approves-nvidias-693000-sqft-walsh-avenue-office-building-the-fourth-phase-of-its-headquarters-campus/",
+   "cutout": "/tmp/dry/20261223-0301-nvidia-ceo-huang-details-compl/cut_main.png",
+   "cut_geo": [
+    949,
+    -70,
+    -9
+   ]
+  }
+ ]
+}

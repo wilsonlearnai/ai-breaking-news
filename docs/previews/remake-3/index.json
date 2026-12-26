@@ -1,0 +1,59 @@
+{
+ "run": "remake-3",
+ "stories": [
+  {
+   "dir": "20261218-0505-lutnick-faces-calls-to-quit-as",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  },
+  {
+   "dir": "20261218-0550-that-s-not-nice-six-takeaways-",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg"
+   ]
+  },
+  {
+   "dir": "20261219-1115-australian-retailer-kmart-apol",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  },
+  {
+   "dir": "20261221-0840-openai-halts-experimental-ai-a",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  },
+  {
+   "dir": "20261223-0301-nvidia-ceo-huang-details-compl",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  }
+ ]
+}

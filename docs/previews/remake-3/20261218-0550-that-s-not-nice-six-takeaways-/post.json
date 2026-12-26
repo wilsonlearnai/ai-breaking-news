@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "26 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Scott 要求\nNvidia 律师\n出席作证",
+   "layout": "poster",
+   "source": "CNBC",
+   "cutout_kind": "place",
+   "photo": "/tmp/dry/20261218-0550-that-s-not-nice-six-takeaways-/web_6c309875.jpg",
+   "credit": "图片：en.wikipedia.org",
+   "_src": "https://en.wikipedia.org/wiki/Nvidia",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/20261218-0550-that-s-not-nice-six-takeaways-/web_eccc6443.jpg",
+   "bg_credit": "背景：en.wikipedia.org",
+   "_bg_src": "https://en.wikipedia.org/wiki/United_States_Capitol_Complex",
+   "cutout": "/tmp/dry/20261218-0550-that-s-not-nice-six-takeaways-/cut_main.png"
+  }
+ ]
+}
