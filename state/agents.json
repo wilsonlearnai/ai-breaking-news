@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-26T18:02:49+08:00",
+ "generated_myt": "2026-12-26T18:03:14+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51931662497",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261226-1801-major-immigration-system-outage-causes-l"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-26T00:46:54+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-26T18:03:14+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261226-0046-hackers-stole-payment-data-in-cyber-inci"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhaF81cpSpY/",
+   "story_id": "20261226-1801-major-immigration-system-outage-causes-l"
   }
  },
  "history": [
-  {
-   "at": "2026-12-25T20:02:19+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 4.9,
-   "story_id": "20261225-2001-cimb-cuts-daily-transfer-limit-to-rm1-00"
-  },
   {
    "at": "2026-12-25T20:02:24+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 2.6,
+   "story_id": "20261226-1801-major-immigration-system-outage-causes-l"
+  },
+  {
+   "at": "2026-12-26T18:03:14+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhaF81cpSpY/",
+   "secs": null,
    "story_id": "20261226-1801-major-immigration-system-outage-causes-l"
   }
  ]
