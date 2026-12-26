@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-26T20:10:52+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51944620365",
+ "generated_myt": "2026-12-26T20:21:28+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51946831220",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-26T20:10:52+08:00",
-   "secs": 562.2,
-   "action": "24/32 feeds ok · 3 candidate(s), AI judge: none breaking (daily top-up mode)",
+   "last_myt": "2026-12-26T20:21:28+08:00",
+   "secs": 14.5,
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking (daily top-up mode)",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-25T22:26:25+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · China's Commerce Ministry warning about the US chip export law is the single standalone fact. · One poster: China warns US c",
-   "secs": 12.1,
-   "story_id": "20261225-2225-china-warns-of-global-economic-chaos-ove"
-  },
   {
    "at": "2026-12-25T22:26:26+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "24/32 feeds ok · 3 candidate(s), AI judge: none breaking (daily top-up mode)",
    "secs": 562.2,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-26T20:21:28+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking (daily top-up mode)",
+   "secs": 14.5,
    "story_id": null
   }
  ]
