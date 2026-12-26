@@ -1,40 +1,40 @@
 {
- "generated_myt": "2026-12-26T14:36+08:00",
+ "generated_myt": "2026-12-26T14:50+08:00",
  "top": [
   {
-   "key": "altman-artificial-guide-movie-plays",
-   "headline": "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More",
-   "score": 13,
+   "key": "charles-christmas-eclipse-humanity-message",
+   "headline": "King Charles warns AI must not eclipse humanity in Christmas message",
+   "score": 35,
    "bar": 12,
-   "outlets": 1
+   "outlets": 6
   },
   {
-   "key": "against-christmas-eclipse-humanity-letting",
-   "headline": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
-   "score": 12,
+   "key": "company-hackers-incident-payment-stole",
+   "headline": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
+   "score": 25,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "alarm-christmas-pope-sermon-sounds",
+   "headline": "Pope Leo sounds alarm about AI in Christmas sermon",
+   "score": 24,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "christmas-global-issues-pope-wars",
+   "headline": "Pope Leo issues Christmas ‘wake-up’ call over AI and global wars",
+   "score": 17,
    "bar": 12,
    "outlets": 2
   },
   {
-   "key": "caused-openai-reveals-virtual-wedding",
-   "headline": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
-   "score": 11,
+   "key": "exposes-korea-south-suspected-travellers",
+   "headline": "South Korea says suspected AI hack exposes data of 860,000 travellers",
+   "score": 13,
    "bar": 12,
-   "outlets": 1
-  },
-  {
-   "key": "accelerating-cyberattacks.-familiar-looks-playbook",
-   "headline": "AI is accelerating cyberattacks. The playbook looks familiar",
-   "score": 11,
-   "bar": 12,
-   "outlets": 1
-  },
-  {
-   "key": "china-data-rules-speed-training",
-   "headline": "China to Speed Up Data Rules to Back AI Training, CCTV Reports",
-   "score": 9.4,
-   "bar": 12,
-   "outlets": 1
+   "outlets": 2
   }
  ]
 }
