@@ -1,11 +1,4 @@
 {
- "agree-china-chips-cooperate": {
-  "breaking": true,
-  "type": "policy",
-  "audience_fit": 5,
-  "reason": "New US-China agreement to cooperate on chips, reported by multiple outlets including Malaysian ones.",
-  "outlets": 4
- },
  "accounts-burnham-cyberattacks-freeze-warns": {
   "breaking": true,
   "type": "security",
@@ -2098,5 +2091,12 @@
   "audience_fit": 2,
   "reason": "Opinion column on AI adoption and public trust; no new event.",
   "outlets": 1
+ },
+ "coinbase-corporate-exploited-hackers-steal": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Coinbase reports hackers exploited a bug to steal corporate cash; fresh cyber incident.",
+  "outlets": 2
  }
 }

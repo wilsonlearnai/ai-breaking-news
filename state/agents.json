@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-27T05:31:19+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52011480154",
+ "generated_myt": "2026-12-27T07:17:16+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52023474850",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-27T05:31:19+08:00",
-   "secs": 18.5,
-   "action": "32/32 feeds ok · no story above the bar",
-   "story_id": null
+   "last_myt": "2026-12-27T07:16:19+08:00",
+   "secs": 21.3,
+   "action": "Picked: Coinbase says hackers exploited bug to steal corporate cash (2 outlet(s), AI: security 4/5)",
+   "story_id": "20261227-0715-coinbase-says-hackers-exploited-bug-to-s"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-26T18:47:28+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261226-1846-malaysia-immigration-system-outage-disru"
+   "last_myt": "2026-12-27T07:16:35+08:00",
+   "secs": 10.0,
+   "action": "Wrote 1 poster + caption (numbers · The single fact is Coinbase's own statement that hackers exploited a platform bug to take corporate · One standalone fact: C",
+   "story_id": "20261227-0715-coinbase-says-hackers-exploited-bug-to-s"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-26T18:46:46+08:00",
+   "last_myt": "2026-12-27T07:16:35+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261226-1846-malaysia-immigration-system-outage-disru"
+   "story_id": "20261227-0715-coinbase-says-hackers-exploited-bug-to-s"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-26T18:47:31+08:00",
-   "secs": 2.5,
-   "action": "no real photo found for the poster",
-   "story_id": "20261226-1846-malaysia-immigration-system-outage-disru"
+   "status": "ok",
+   "last_myt": "2026-12-27T07:17:11+08:00",
+   "secs": 19.4,
+   "action": "Rendered 1 slides",
+   "story_id": "20261227-0715-coinbase-says-hackers-exploited-bug-to-s"
   },
   "reviewer": {
-   "status": "error",
-   "last_myt": "2026-12-26T18:47:31+08:00",
-   "secs": 0.0,
-   "action": "Review failed: no slides to review",
-   "story_id": "20261226-1846-malaysia-immigration-system-outage-disru"
+   "status": "ok",
+   "last_myt": "2026-12-27T07:17:16+08:00",
+   "secs": 4.6,
+   "action": "Looks good (2 small notes)",
+   "story_id": "20261227-0715-coinbase-says-hackers-exploited-bug-to-s"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-26T00:46:50+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 1.7,
-   "story_id": "20261226-0046-hackers-stole-payment-data-in-cyber-inci"
-  },
-  {
-   "at": "2026-12-26T00:46:54+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261226-0046-hackers-stole-payment-data-in-cyber-inci"
-  },
-  {
-   "at": "2026-12-26T00:51:10+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 18.3,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-26T02:06:00+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 14.4,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-26T03:45:16+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "24/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 569.1,
-   "story_id": null
-  },
   {
    "at": "2026-12-26T03:55:57+08:00",
    "agent": "scout",
@@ -525,6 +485,46 @@
    "action": "32/32 feeds ok · no story above the bar",
    "secs": 18.5,
    "story_id": null
+  },
+  {
+   "at": "2026-12-27T07:16:19+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Coinbase says hackers exploited bug to steal corporate cash (2 outlet(s), AI: security 4/5)",
+   "secs": 21.3,
+   "story_id": "20261227-0715-coinbase-says-hackers-exploited-bug-to-s"
+  },
+  {
+   "at": "2026-12-27T07:16:35+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single fact is Coinbase's own statement that hackers exploited a platform bug to take corporate · One standalone fact: C",
+   "secs": 10.0,
+   "story_id": "20261227-0715-coinbase-says-hackers-exploited-bug-to-s"
+  },
+  {
+   "at": "2026-12-27T07:16:35+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261227-0715-coinbase-says-hackers-exploited-bug-to-s"
+  },
+  {
+   "at": "2026-12-27T07:17:11+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 19.4,
+   "story_id": "20261227-0715-coinbase-says-hackers-exploited-bug-to-s"
+  },
+  {
+   "at": "2026-12-27T07:17:16+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good (2 small notes)",
+   "secs": 4.6,
+   "story_id": "20261227-0715-coinbase-says-hackers-exploited-bug-to-s"
   }
  ]
 }
