@@ -1,12 +1,19 @@
 {
- "generated_myt": "2026-12-26T08:01+08:00",
+ "generated_myt": "2026-12-26T08:06+08:00",
  "top": [
   {
-   "key": "concerns-glasses-netherlands-privacy-smart",
+   "key": "concerns-glasses-netherlands-privacy-sales",
    "headline": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
    "score": 51,
    "bar": 12,
    "outlets": 9
+  },
+  {
+   "key": "cyber-incident-star",
+   "headline": "cyber incident - The Star",
+   "score": 29,
+   "bar": 12,
+   "outlets": 5
   },
   {
    "key": "charles-christmas-eclipse-humanity-message",
@@ -19,13 +26,6 @@
    "key": "alarm-christmas-pope-sermon-sounds",
    "headline": "Pope Leo sounds alarm about AI in Christmas sermon",
    "score": 24,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "cyber-incident-star",
-   "headline": "cyber incident - The Star",
-   "score": 21,
    "bar": 12,
    "outlets": 4
   },
