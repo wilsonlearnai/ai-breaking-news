@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "MY",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The outage hitting almost all of 114 immigration checkpoints is the single striking fact.",
+ "slide_plan_reason": "One poster states that the system outage hit almost all of Malaysia's 114 checkpoints.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "移民系统瘫痪\n波及近乎全部\n114个关卡",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / The Star",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Kuala Lumpur International Airport terminal",
+   "bg_query": "Malaysia immigration checkpoint Johor Bahru",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月26日 —— 马来西亚移民系统发生故障，影响全国近乎所有 114 个移民关卡。",
+  "据 The Star 引述内政部官员，受影响关卡包括 56 个海路、30 个陆路和 28 个机场关卡，其中包括 Kuala Lumpur International Airport。",
+  "移民官员须以人工方式为大马公民和外国旅客办理通关。电脑通关系统相信在约 9.30am 瘫痪，据 Berita Harian 报道，约 11.30am 恢复正常运作。",
+  "官员表示，受影响的系统包括 MyBorderPass、NIISe 和 myIMMs。",
+  "官员称，故障可能是 Putrajaya 主要移民 data centre 出现故障所致。",
+  "来源：CNA / The Star / Berita Harian"
+ ],
+ "hashtags": [
+  "#AI快讯"
+ ],
+ "facts": [
+  {
+   "claim": "Outage affected almost all of 114 checkpoints incl. KLIA",
+   "verbatim": "the disruption affected almost all of the country’s 114 immigration checkpoints – comprising 56 sea, 30 land and 28 airport checkpoints – including Kuala Lumpur International Airport.",
+   "url": "https://www.channelnewsasia.com/asia/malaysia-immigration-down-johor-checkpoint-singapore-6737391"
+  },
+  {
+   "claim": "Manual clearance and glitch time",
+   "verbatim": "Immigration officers had to clear both Malaysian and foreign travellers manually after computer-based clearance systems were believed to have gone down at about 9.30am",
+   "url": "https://www.channelnewsasia.com/asia/malaysia-immigration-down-johor-checkpoint-singapore-6737391"
+  },
+  {
+   "claim": "Resolved at about 11.30am",
+   "verbatim": "The technical issue was resolved at about 11.30am, with immigration clearance systems resuming normal operations, Berita Harian reported.",
+   "url": "https://www.channelnewsasia.com/asia/malaysia-immigration-down-johor-checkpoint-singapore-6737391"
+  },
+  {
+   "claim": "Systems affected",
+   "verbatim": "Among the systems affected were MyBorderPass, which uses QR codes for immigration clearance, the National Integrated Immigration System (NIISe) and the Malaysian Immigration System (myIMMs)",
+   "url": "https://www.channelnewsasia.com/asia/malaysia-immigration-down-johor-checkpoint-singapore-6737391"
+  },
+  {
+   "claim": "Possible cause",
+   "verbatim": "The outage could have been caused by a breakdown at the main immigration data centre in Putrajaya",
+   "url": "https://www.channelnewsasia.com/asia/malaysia-immigration-down-johor-checkpoint-singapore-6737391"
+  }
+ ]
+}

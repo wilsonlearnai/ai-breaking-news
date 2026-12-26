@@ -1,0 +1,53 @@
+{
+ "key": "checkpoints-disrupts-immigration-malaysia-nationwide",
+ "score": 18,
+ "outlets": 3,
+ "tech": 2,
+ "my": true,
+ "age_h": 5.1,
+ "headline": "Malaysia Immigration System Outage Disrupts 114 Checkpoints Nationwide",
+ "first_seen": "2026-12-26T05:41:00+00:00",
+ "sources": [
+  {
+   "outlet": "BusinessToday",
+   "title": "Malaysia Immigration System Outage Disrupts 114 Checkpoints Nationwide",
+   "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQdEdOcnZ0aDlBaFdnbEhKUlBnOE00U1ZBSmpQRmJ5RUh3WVVfbWxuZWlTTVlZcWxvZFRVWlQ5aWVaQkl3dXpoa3R4VVh0TFRSazBRZTYyM3E2Wk9BRHIxczFWd2I0MEUwYnl1VWFyX3ExUHBXQVBWN3A4amtBWFgxSDRkVXU5ejJPdTI2WDdmc0lZNkdiUlY2S2N0V1FXSDQtaS1DZDRUT0hkeWozUlFsdkl3a0NRbXdES1oydnpyV01tQk9aS3ZTazNoNmU2Ykt2UDV4VjUyOTl4UnEyTmptS2lraHVZdmgxMV9iaUpyb3lrWHVrY0pKdzE0RlhlV1pEc2IzVzgzclV3NzgyXzJVeEdUWWM1SENNUFZqRWljR1lSRzVvX0hWVG5fQ29oQXVpNzNvRjR6cUQ2UU5iU202OWF4cHkycnFWMjVVSEVR?oc=5",
+   "date": "2026-12-26T06:58:01+00:00",
+   "summary": "Malaysia Immigration System Outage Disrupts 114 Checkpoints Nationwide BusinessToday Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.59
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "Major immigration system outage causes long queues across Malaysia, including at Johor-Singapore border",
+   "url": "https://www.channelnewsasia.com/asia/malaysia-immigration-down-johor-checkpoint-singapore-6737391",
+   "date": "2026-12-26T05:41:00+00:00",
+   "summary": "Immigration officers had to clear travellers manually after a major system outage affected almost all of Malaysia’s 114 immigration checkpoints on Saturday morning.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--MCq50w08--/c_crop,h_648,w_1152,x_0,y_469/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/26/jb-ciq-long-queue-26-dec.jpg?itok=1qUIN4xx",
+   "readable": true,
+   "rel": 0.56
+  },
+  {
+   "outlet": "Outage news",
+   "title": "Tens of thousands of travelers stranded at Malaysia's border checkpoints due to immigration system outage",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQVAtbG5DMzNCdmp4T24tek9lUWFRMC1zQmszVDFSd1I3aGxMLUwwQmxuZEJNZW1mWUVzbUhKZnpWLWE2VmFmeFd3d1RzNEczaFZveVdMaDVfT2J0VHhsdTA0QkxzLThpZTRZWDR6QWRNenUySHMyNEdlQnVHb3RXaW9JYjJDX3duaTNtMTZRd0dLVEFLUWJmMFlzSzhablVQVUpVWVlpcEpqcl9UZVlKVDZqWF9nZ20wYVZBdDc2UG92U3NfVi1UYVdxTGVObEJNVTBRTlNfTklTNVpsZEJNSDJKTjBqRTZZdlE?oc=5",
+   "date": "2026-12-26T08:25:45+00:00",
+   "summary": "Tens of thousands of travelers stranded at Malaysia's border checkpoints due to immigration system outage VnExpress International",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.48
+  }
+ ],
+ "lane": "multi",
+ "bar": 4.8,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "Nationwide immigration system outage hit 114 Malaysian checkpoints, forcing manual clearance this morning.",
+  "outlets": 3
+ }
+}

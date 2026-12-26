@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "26 DEC 2026",
+  "kicker": "AI 快讯 · 马来西亚",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "移民系统瘫痪\n波及近乎全部\n114个关卡",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261226-1846-malaysia-immigration-system-outage-disru/web_11df2c3f.jpg",
+   "credit": "图片：penang-traveltips.com",
+   "_src": "https://www.penang-traveltips.com/malaysia/johor/johor-bahru/ciq.htm",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

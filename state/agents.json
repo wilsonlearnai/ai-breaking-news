@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-26T18:06:04+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51932196832",
+ "generated_myt": "2026-12-26T18:47:31+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51936544547",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-26T18:06:04+08:00",
-   "secs": 14.3,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-26T18:46:32+08:00",
+   "secs": 26.2,
+   "action": "Picked: Malaysia Immigration System Outage Disrupts 114 Checkpoints Nationwide (3 outlet(s), AI: security 5/5)",
+   "story_id": "20261226-1846-malaysia-immigration-system-outage-disru"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-26T18:02:08+08:00",
-   "secs": 8.3,
-   "action": "Wrote 1 poster + caption (numbers · The 114 checkpoints hit by the outage is the single striking number. · One fact: the immigration system outage hit almost al",
-   "story_id": "20261226-1801-major-immigration-system-outage-causes-l"
+   "last_myt": "2026-12-26T18:47:28+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261226-1846-malaysia-immigration-system-outage-disru"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-26T18:02:08+08:00",
+   "last_myt": "2026-12-26T18:46:46+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261226-1801-major-immigration-system-outage-causes-l"
+   "story_id": "20261226-1846-malaysia-immigration-system-outage-disru"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-26T18:02:47+08:00",
-   "secs": 20.7,
-   "action": "Rendered 1 slides",
-   "story_id": "20261226-1801-major-immigration-system-outage-causes-l"
+   "status": "held",
+   "last_myt": "2026-12-26T18:47:31+08:00",
+   "secs": 2.5,
+   "action": "no real photo found for the poster",
+   "story_id": "20261226-1846-malaysia-immigration-system-outage-disru"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-26T18:02:49+08:00",
-   "secs": 2.6,
-   "action": "Looks good",
-   "story_id": "20261226-1801-major-immigration-system-outage-causes-l"
+   "status": "error",
+   "last_myt": "2026-12-26T18:47:31+08:00",
+   "secs": 0.0,
+   "action": "Review failed: no slides to review",
+   "story_id": "20261226-1846-malaysia-immigration-system-outage-disru"
   },
   "publisher": {
    "status": "ok",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-25T20:02:36+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261225-2001-cimb-cuts-daily-transfer-limit-to-rm1-00"
-  },
-  {
-   "at": "2026-12-25T20:02:36+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261225-2001-cimb-cuts-daily-transfer-limit-to-rm1-00"
-  },
-  {
-   "at": "2026-12-25T20:02:38+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 1.5,
-   "story_id": "20261225-2001-cimb-cuts-daily-transfer-limit-to-rm1-00"
-  },
-  {
-   "at": "2026-12-25T20:02:38+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.1,
-   "story_id": "20261225-2001-cimb-cuts-daily-transfer-limit-to-rm1-00"
-  },
-  {
-   "at": "2026-12-25T20:02:43+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261225-2001-cimb-cuts-daily-transfer-limit-to-rm1-00"
-  },
-  {
-   "at": "2026-12-25T20:05:59+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
-   "secs": 14.4,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-25T20:35:58+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "24/32 feeds ok · 3 candidate(s), AI judge: none breaking",
-   "secs": 596.3,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-25T20:46:36+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none breaking",
-   "secs": 20.9,
-   "story_id": null
-  },
   {
    "at": "2026-12-25T21:06:13+08:00",
    "agent": "scout",
@@ -525,6 +461,70 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 14.3,
    "story_id": null
+  },
+  {
+   "at": "2026-12-26T18:46:32+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Malaysia Immigration System Outage Disrupts 114 Checkpoints Nationwide (3 outlet(s), AI: security 5/5)",
+   "secs": 26.2,
+   "story_id": "20261226-1846-malaysia-immigration-system-outage-disru"
+  },
+  {
+   "at": "2026-12-26T18:46:46+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The outage hitting almost all of 114 immigration checkpoints is the single striking fact. · One poster states that the syste",
+   "secs": 9.0,
+   "story_id": "20261226-1846-malaysia-immigration-system-outage-disru"
+  },
+  {
+   "at": "2026-12-26T18:46:46+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261226-1846-malaysia-immigration-system-outage-disru"
+  },
+  {
+   "at": "2026-12-26T18:47:17+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 22.2,
+   "story_id": "20261226-1846-malaysia-immigration-system-outage-disru"
+  },
+  {
+   "at": "2026-12-26T18:47:21+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The photo has a visible watermark, 'www.timothytye.com', with a small round avatar. It sits in the mi",
+   "secs": 3.8,
+   "story_id": "20261226-1846-malaysia-immigration-system-outage-disru"
+  },
+  {
+   "at": "2026-12-26T18:47:28+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261226-1846-malaysia-immigration-system-outage-disru"
+  },
+  {
+   "at": "2026-12-26T18:47:31+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 2.5,
+   "story_id": "20261226-1846-malaysia-immigration-system-outage-disru"
+  },
+  {
+   "at": "2026-12-26T18:47:31+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.0,
+   "story_id": "20261226-1846-malaysia-immigration-system-outage-disru"
   }
  ]
 }

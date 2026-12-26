@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The layout is clean and the headline is fully readable. The one problem is a visible 'www.timothytye.com' watermark and avatar in the middle of the photo, which must be fixed before posting.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The photo has a visible watermark, 'www.timothytye.com', with a small round avatar. It sits in the middle of the image and is clearly readable.",
+   "fix": "Use a different photo of the Sultan Iskandar building without the watermark, or crop or retouch it so the watermark and avatar are gone."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

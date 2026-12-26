@@ -1,11 +1,4 @@
 {
- "available-everyone-first-personal-world": {
-  "breaking": false,
-  "type": "pr",
-  "audience_fit": 3,
-  "reason": "Meta's own newsroom post duplicating the India launch; promotional, covered by id 0.",
-  "outlets": 1
- },
  "disclosed-encounters-foreign-nationals-nvidia": {
   "breaking": true,
   "type": "analysis",
@@ -2098,5 +2091,12 @@
   "audience_fit": 5,
   "reason": "Nationwide immigration system outage hit 114 Malaysian checkpoints, causing long queues including Johor-Singapore border.",
   "outlets": 2
+ },
+ "checkpoints-disrupts-immigration-malaysia-nationwide": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "Nationwide immigration system outage hit 114 Malaysian checkpoints, forcing manual clearance this morning.",
+  "outlets": 3
  }
 }
