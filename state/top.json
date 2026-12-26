@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-26T18:01+08:00",
+ "generated_myt": "2026-12-26T18:05+08:00",
  "top": [
   {
-   "key": "company-hackers-incident-italy-payment",
+   "key": "company-cyber-hackers-incident-payment",
    "headline": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
    "score": 35,
    "bar": 12,
@@ -30,11 +30,11 @@
    "outlets": 1
   },
   {
-   "key": "digital-humans-predicts-superintelligence-surpass",
-   "headline": "Musk predicts digital superintelligence will surpass nearly all humans in 2027",
-   "score": 11,
+   "key": "need-often-phone-update",
+   "headline": "You’ll Need to Update Your Phone More Often Now",
+   "score": 11.9,
    "bar": 12,
-   "outlets": 2
+   "outlets": 1
   }
  ]
 }
