@@ -1,0 +1,156 @@
+[
+ {
+  "headline": "Alice Huang to Be Indicted ‘Very Soon,’ Lutnick Tells Senate",
+  "outlets": [
+   "Bloomberg",
+   "CNA Tech",
+   "Straits Times Tech",
+   "The Edge Malaysia"
+  ],
+  "dir": "20261218-0001-alice-huang-to-be-indicted-ver",
+  "gate": {
+   "score": 34.5,
+   "bar": 12,
+   "outlets": 4,
+   "tech": 3,
+   "age_h": 1.5,
+   "readable": [
+    "CNA Tech"
+   ],
+   "unreadable": [
+    "Bloomberg",
+    "Straits Times Tech",
+    "The Edge Malaysia"
+   ],
+   "seen_similar": [
+    "huang-indicted-lutnick-senate-tells"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single standalone fact is Lutnick's statement that Alice Huang will soon be indicted.",
+  "slide_plan_reason": "One poster: Lutnick told the Senate Banking Committee he expects Alice Huang to be indicted very soon.",
+  "stage_secs": {
+   "write": 23.3,
+   "verify": 0.0,
+   "assemble": 50.0,
+   "review": 8.6
+  },
+  "detect_secs": null,
+  "purposes": [
+   "announcement"
+  ],
+  "remake_of": "20261218-0001-alice-huang-to-be-indicted-very-soon-lut"
+ },
+ {
+  "headline": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+  "outlets": [
+   "BBC"
+  ],
+  "dir": "20261218-0505-lutnick-faces-calls-to-quit-as",
+  "gate": {
+   "score": 13.4,
+   "bar": 12,
+   "outlets": 1,
+   "tech": 5,
+   "age_h": 1.6,
+   "readable": [
+    "BBC"
+   ],
+   "unreadable": [],
+   "seen_similar": [
+    "hearing-lutnick-nvidia-rejects-smuggling"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single fact is Lutnick rejecting blame for Nvidia chip smuggling at a Senate hearing.",
+  "slide_plan_reason": "One poster states Lutnick's rejection of blame at the Senate Banking Committee hearing.",
+  "stage_secs": {
+   "write": 14.2,
+   "verify": 0.0,
+   "assemble": 35.2,
+   "review": 3.9
+  },
+  "detect_secs": null,
+  "purposes": [
+   "announcement"
+  ],
+  "remake_of": "20261218-0505-lutnick-faces-calls-to-quit-as-he-reject"
+ },
+ {
+  "headline": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks",
+  "outlets": [
+   "Reuters",
+   "CNA Tech"
+  ],
+  "dir": "20261223-0301-nvidia-ceo-huang-details-compl",
+  "gate": {
+   "score": 18.6,
+   "bar": 12,
+   "outlets": 2,
+   "tech": 8,
+   "age_h": 3.4,
+   "readable": [
+    "CNA Tech"
+   ],
+   "unreadable": [
+    "Reuters"
+   ],
+   "seen_similar": [
+    "compliance-details-nvidia-overhaul-rebuild"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single standalone fact is Huang saying Nvidia will keep ownership of some AI chips and rent them out.",
+  "slide_plan_reason": "One poster states Huang's announced plan to retain chip ownership to track exports.",
+  "stage_secs": {
+   "write": 13.1,
+   "verify": 0.0,
+   "assemble": 36.4,
+   "review": 3.9
+  },
+  "detect_secs": null,
+  "purposes": [
+   "announcement"
+  ],
+  "remake_of": "20261223-0301-nvidia-ceo-huang-details-compliance-over"
+ }
+]

@@ -1,0 +1,87 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single fact is Lutnick rejecting blame for Nvidia chip smuggling at a Senate hearing.",
+ "slide_plan_reason": "One poster states Lutnick's rejection of blame at the Senate Banking Committee hearing.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Lutnick 否认\n应为 Nvidia\n芯片走私负责",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Howard_Lutnick",
+   "source": "BBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Howard Lutnick Commerce Secretary",
+   "bg_query": "Senate Banking Committee hearing room",
+   "front_kind": "person",
+   "mood": "serious"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿，12月26日 —— 美国商务部长 Howard Lutnick 在参议院银行委员会听证会上否认应为先进 AI chip 走私到中国负责。",
+  "听证会历时三小时。Lutnick 承认 chip「smuggling happens」，但称自己一直努力堵塞漏洞。",
+  "参议员 Andy Kim 要求 Lutnick 辞职。Lutnick 也称有关他可能延迟出口管制的报道是「fake news」。",
+  "此前，参议员质疑商务部为何等到上个月才把新加坡公司 Megaspeed 列入 US entity list。Lutnick 称商务部是「determined recently」Megaspeed 在走私先进 AI chip 到中国。",
+  "来源：BBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "Lutnick rejected blame for chip smuggling at Senate hearing",
+   "verbatim": "US Commerce Secretary Howard Lutnick has rejected blame for the smuggling of advanced AI chips to China",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Hearing lasted three hours before Senate Banking Committee",
+   "verbatim": "Over three hours before the Senate Banking Committee, Lutnick pushed back on allegations",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Lutnick acknowledged smuggling happens but worked to close loopholes",
+   "verbatim": "Lutnick acknowledged that chip \"smuggling happens\", but insisted he had worked to close loopholes.",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Lutnick called reports fake news",
+   "verbatim": "The commerce secretary also dismissed as \"fake news\" reports that he might have delayed export controls",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Andy Kim called for resignation",
+   "verbatim": "Democratic Senator Andy Kim of New Jersey went further, calling for Lutnick to resign.",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Megaspeed is Singaporean, added to entity list last month",
+   "verbatim": "why his agency had waited until last month to add Megaspeed to the so-called US entity list",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Lutnick said determined recently",
+   "verbatim": "Lutnick insisted it had only \"determined recently\" that Megaspeed was smuggling advanced AI chips to China.",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Megaspeed is a Singaporean company",
+   "verbatim": "Megaspeed, a Singaporean company at the heart of the congressional inquiry",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  }
+ ]
+}

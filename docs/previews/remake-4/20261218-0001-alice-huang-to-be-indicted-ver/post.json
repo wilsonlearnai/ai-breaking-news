@@ -1,0 +1,32 @@
+{
+ "meta": {
+  "date": "26 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Lutnick 预计\nAlice Huang\n很快被起诉",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "person",
+   "photo": "/tmp/dry/20261218-0001-alice-huang-to-be-indicted-ver/face_HowardLutnick.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/9/93/Howard_Lutnick_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "crop": [
+    100,
+    50,
+    15
+   ],
+   "bg": "/tmp/dry/20261218-0001-alice-huang-to-be-indicted-ver/web_f0cae75a.jpg",
+   "bg_credit": "背景：banking.senate.gov",
+   "_bg_src": "https://www.banking.senate.gov/newsroom/majority/scott-meets-with-consumer-bank-leaders-to-discuss-debanking-regulatory-issues/",
+   "cutout": "/tmp/dry/20261218-0001-alice-huang-to-be-indicted-ver/cut_main.png",
+   "cut_geo": [
+    910,
+    236,
+    30
+   ]
+  }
+ ]
+}
