@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-26T20:10+08:00",
+ "generated_myt": "2026-12-26T21:06+08:00",
  "workflow_state": "active",
- "runs_1h": 13,
- "last_run_myt": "2026-12-26T20:10+08:00",
+ "runs_1h": 12,
+ "last_run_myt": "2026-12-26T21:05+08:00",
  "runs_24h": 293,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
@@ -43,15 +43,6 @@
    "why": "no real photo found for the poster"
   }
  ],
- "failing_feeds": {
-  "BusinessToday": "HTTP Error 503: Service Unavailable",
-  "NST": "HTTP Error 503: Service Unavailable",
-  "Straits Times Tech": "HTTP Error 503: Service Unavailable",
-  "The Star Tech": "HTTP Error 503: Service Unavailable",
-  "The Star": "HTTP Error 503: Service Unavailable",
-  "Reuters": "HTTP Error 503: Service Unavailable",
-  "Outage news": "HTTP Error 503: Service Unavailable",
-  "The Edge Malaysia": "HTTP Error 503: Service Unavailable"
- },
+ "failing_feeds": {},
  "open_problems": {}
 }
