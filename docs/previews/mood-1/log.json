@@ -1,0 +1,58 @@
+[
+ {
+  "person": "Donald Trump",
+  "mood": "angry",
+  "found": true,
+  "src": "https://www.wsj.com/opinion/donald-trump-supreme-court-tariffs-ieepa-john-roberts-brett-kavanaugh-90daf559",
+  "credit": "图片：wsj.com"
+ },
+ {
+  "person": "Donald Trump",
+  "mood": "happy",
+  "found": false,
+  "src": null,
+  "credit": null
+ },
+ {
+  "person": "Donald Trump",
+  "mood": "shocked",
+  "found": true,
+  "src": "https://www.vanityfair.com/news/story/donald-trumps-shock-and-awe-campaign?srsltid=AY6E961cgCkNmK6kSZ6_xiQJsZfRQWPw0HdYqqd58PhiLbDoth-fv6gv",
+  "credit": "图片：vanityfair.com"
+ },
+ {
+  "person": "Donald Trump",
+  "mood": "serious",
+  "found": true,
+  "src": "https://vcresearch.berkeley.edu/news/facing-legal-peril-trump-stokes-racial-gender-resentment-his-base",
+  "credit": "图片：vcresearch.berkeley.edu"
+ },
+ {
+  "person": "Jensen Huang",
+  "mood": "angry",
+  "found": true,
+  "src": "https://www.nbcnews.com/politics/congress/congress-criticism-jensen-huang-nvidia-reinstated-ceo-trump-rcna610926",
+  "credit": "图片：nbcnews.com"
+ },
+ {
+  "person": "Jensen Huang",
+  "mood": "happy",
+  "found": true,
+  "src": "https://nvidianews.nvidia.com/bios/jensen-huang",
+  "credit": "图片：nvidianews.nvidia.com"
+ },
+ {
+  "person": "Jensen Huang",
+  "mood": "shocked",
+  "found": true,
+  "src": "https://www.rev.com/transcripts/nvidia-ceo-jensen-huang-60-minutes-interview",
+  "credit": "图片：rev.com"
+ },
+ {
+  "person": "Jensen Huang",
+  "mood": "serious",
+  "found": true,
+  "src": "https://www.ktalnews.com/news/business/ap-the-latest-nvidia-ceo-jensen-huang-resigns-after-his-affair-raises-us-security-concerns/",
+  "credit": "图片：ktalnews.com"
+ }
+]
