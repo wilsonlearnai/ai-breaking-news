@@ -1,9 +1,9 @@
 {
- "generated_myt": "2026-12-26T18:15+08:00",
+ "generated_myt": "2026-12-26T18:25+08:00",
  "top": [
   {
-   "key": "company-hackers-incident-payment-stole",
-   "headline": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
+   "key": "cyber-incident-star",
+   "headline": "cyber incident - The Star",
    "score": 35,
    "bar": 12,
    "outlets": 5
@@ -11,9 +11,16 @@
   {
    "key": "charles-christmas-eclipse-humanity-message",
    "headline": "King Charles warns AI must not eclipse humanity in Christmas message",
-   "score": 31,
+   "score": 27,
    "bar": 12,
-   "outlets": 5
+   "outlets": 4
+  },
+  {
+   "key": "artificial-banks-cyberattacks-intelligence-powered",
+   "headline": "Banks face surge in cyberattacks powered by artificial intelligence",
+   "score": 14.5,
+   "bar": 12,
+   "outlets": 2
   },
   {
    "key": "altman-artificial-guide-movie-plays",
@@ -28,13 +35,6 @@
    "score": 12,
    "bar": 12,
    "outlets": 2
-  },
-  {
-   "key": "need-often-phone-update",
-   "headline": "You’ll Need to Update Your Phone More Often Now",
-   "score": 11.7,
-   "bar": 12,
-   "outlets": 1
   }
  ]
 }
