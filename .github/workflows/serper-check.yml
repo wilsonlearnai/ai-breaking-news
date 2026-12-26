@@ -1,0 +1,45 @@
+name: serper-check
+# Serper health check (nothing posted): push dryrun-requests/serpercheck-<n>.json. Result: docs/previews/_igcheck/serper-<n>.txt (key never printed)
+on:
+  push:
+    branches: [main]
+    paths: ["dryrun-requests/serpercheck-*.json"]
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q -r requirements.txt
+      - name: Check Serper
+        env:
+          SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
+        run: |
+          mkdir -p docs/previews/_igcheck
+          F=$(git diff --name-only HEAD~1 HEAD -- 'dryrun-requests/serpercheck-*.json' | tail -1)
+          N=$(basename "$F" .json)
+          python - > "docs/previews/_igcheck/$N.txt" 2>&1 <<'PY'
+          import os, json, sys, urllib.request
+          k = os.environ.get("SERPER_API_KEY", "").strip()
+          print("key set:", bool(k))
+          req = urllib.request.Request("https://google.serper.dev/images", data=json.dumps({"q": "Samsung Texas semiconductor fab", "num": 10}).encode(), headers={"X-API-KEY": k, "Content-Type": "application/json"})
+          try:
+              r = json.loads(urllib.request.urlopen(req, timeout=30).read())
+              print("keys:", list(r.keys()), "| credits:", r.get("credits"), "| results:", len(r.get("images") or []))
+              print("first:", json.dumps((r.get("images") or [{}])[0])[:400])
+          except urllib.error.HTTPError as e: print("HTTP", e.code, e.read().decode("utf-8", "replace")[:200])
+          sys.path.insert(0, "breaking")
+          import imgsearch, assemble
+          import pathlib; pathlib.Path("/tmp/o").mkdir(exist_ok=True)
+          for q in ("Samsung Taylor Texas fab", "OpenAI headquarters"):
+              res = imgsearch.find(q, "/tmp/o", False, (assemble.fetch, assemble.flat_card, assemble.n_faces), set(), assemble.recently_used)
+              print(q, "->", res and {x: res[x] for x in ("credit", "_src", "score")})
+          print("errors:", imgsearch.ERRORS)
+          PY
+          git config user.name "breaking-news-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/previews/_igcheck && git commit -qm "serpercheck: $N" && git pull -q --rebase && git push -q
