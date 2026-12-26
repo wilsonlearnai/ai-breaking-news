@@ -94,6 +94,20 @@ def recent_hashes(days=7):
                 except Exception: pass
     return _RECENT
 
+def recent_srcs(days=7):
+    """Source pages/URLs of photos used by recent posts and by this run's other stories (post.json _src / _bg_src)."""
+    out = set()
+    roots = [pathlib.Path(__file__).resolve().parent.parent / "posts"] + ([PARENT] if PARENT and PARENT.name != "posts" else [])
+    cutoff = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)).strftime("%Y%m%d")
+    for r in roots:
+        for d in r.glob("*"):
+            if d.name == CUR or (r.name == "posts" and d.name[:8] < cutoff): continue
+            try:
+                for sl in json.loads((d / "post.json").read_text("utf-8"))["slides"]:
+                    out |= {x for x in (sl.get("_src"), sl.get("_bg_src")) if x}
+            except Exception: pass
+    return out
+
 PARENT = None  # folder holding this run's other stories (preview batches): their photos count as "recent" too
 
 def sibling_hashes():
@@ -257,7 +271,7 @@ def poster_images(s, pool, out, src_txt):
             # a fresh photo of ONLY this person whose expression fits the news (single face, cuts out cleanly, not used on a recent post, not from a court/arrest story); else the Wikipedia portrait below
             word = {"happy": "smiling", "angry": "angry", "shocked": "shocked surprised", "worried": "worried concerned", "serious": "serious determined", "neutral": "speaking press photo"}.get(mood, "speaking press photo")
             nm = s["face"].replace("_", " ")
-            mp = web_photo(f"{nm} {word} -court -trial -mugshot -arrest -indicted", out, who_ok=True, skip_text=LEGAL,
+            mp = web_photo(f"{nm} {word} -court -trial -mugshot -arrest -indicted", out, who_ok=True, skip_text=LEGAL, exclude=recent_srcs(),
                            reject=lambda im: n_faces(im) != 1 or recently_used(im) or not cutout.usable(im))
             if mp:
                 ph = dict(mp, face=True); print("mood photo:", mood, mp.get("_src"), file=sys.stderr)
