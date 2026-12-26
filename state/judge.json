@@ -1,11 +1,4 @@
 {
- "among-deepfake-developed-terms-users": {
-  "breaking": false,
-  "type": "pr",
-  "audience_fit": 1,
-  "reason": "Minor UK sign-language glossary; niche, low relevance to Malaysian audience, not major news.",
-  "outlets": 1
- },
  "amazon-centre-multibillion-stmicroelectronics-strikes": {
   "breaking": true,
   "type": "deal",
@@ -2098,5 +2091,12 @@
   "audience_fit": 2,
   "reason": "Feature on tech moguls investing in fashion and film; no concrete new event.",
   "outlets": 1
+ },
+ "glasses-macbook-moments-pervert-scandal": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Year-end roundup listicle of best and worst tech moments, not a new event.",
+  "outlets": 2
  }
 }
