@@ -1,11 +1,4 @@
 {
- "border-korea-numbers-robots-shrink": {
-  "breaking": true,
-  "type": "policy",
-  "audience_fit": 3,
-  "reason": "South Korea plans AI and robots to cut border troops from 22,000 to 6,000 by 2040.",
-  "outlets": 2
- },
  "agent-agents-booting-launches-whatsapp": {
   "breaking": true,
   "type": "launch",
@@ -2097,6 +2090,13 @@
   "type": "analysis",
   "audience_fit": 2,
   "reason": "Feature on months-long dispute; no concrete new event, niche German story.",
+  "outlets": 1
+ },
+ "defined-distrust-opinion-towards-western": {
+  "breaking": false,
+  "type": "research",
+  "audience_fit": 2,
+  "reason": "Public opinion survey on AI distrust; not a concrete major event, Western-focused.",
   "outlets": 1
  }
 }
