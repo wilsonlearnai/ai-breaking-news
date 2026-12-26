@@ -1,38 +1,38 @@
 {
- "generated_myt": "2026-12-26T16:50+08:00",
+ "generated_myt": "2026-12-26T16:56+08:00",
  "top": [
-  {
-   "key": "charles-christmas-eclipse-humanity-message",
-   "headline": "King Charles warns AI must not eclipse humanity in Christmas message",
-   "score": 31,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
-   "key": "company-hackers-incident-italy-payment",
-   "headline": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
-   "score": 25,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "alarm-christmas-pope-sermon-sounds",
-   "headline": "Pope Leo sounds alarm about AI in Christmas sermon",
-   "score": 24,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "christmas-global-issues-pope-wake",
-   "headline": "Pope Leo issues Christmas ‘wake-up’ call over AI and global wars",
-   "score": 17,
-   "bar": 12,
-   "outlets": 2
-  },
   {
    "key": "altman-artificial-guide-movie-plays",
    "headline": "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More",
    "score": 13,
+   "bar": 12,
+   "outlets": 1
+  },
+  {
+   "key": "defined-distrust-opinion-towards-western",
+   "headline": "Western public opinion towards AI defined by distrust, survey finds",
+   "score": 11.2,
+   "bar": 12,
+   "outlets": 1
+  },
+  {
+   "key": "accelerating-cyberattacks.-familiar-looks-playbook",
+   "headline": "AI is accelerating cyberattacks. The playbook looks familiar",
+   "score": 11,
+   "bar": 12,
+   "outlets": 1
+  },
+  {
+   "key": "caught-explain-interview-mistakes-ready",
+   "headline": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+   "score": 9,
+   "bar": 12,
+   "outlets": 1
+  },
+  {
+   "key": "danny-meyer-restaurant-scale-takes",
+   "headline": "Danny Meyer on What it Takes to Scale a Restaurant",
+   "score": 9,
    "bar": 12,
    "outlets": 1
   }
