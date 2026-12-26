@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-27T00:30+08:00",
+ "generated_myt": "2026-12-27T01:26+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-27T00:25+08:00",
+ "last_run_myt": "2026-12-27T01:25+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 2,
-  "ready": 1
+  "ready": 1,
+  "held": 1
  },
  "stories": [
-  {
-   "at": "2026-12-26T00:46+08:00",
-   "status": "held",
-   "headline": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
   {
    "at": "2026-12-26T18:01+08:00",
    "status": "ready",
