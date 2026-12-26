@@ -1,0 +1,28 @@
+name: mood-demo
+# Preview only (nothing posted): push dryrun-requests/mood-<n>.json {"people":["Donald_Trump"],"moods":["angry","happy"]}. Result: docs/previews/mood-<n>/
+on:
+  push:
+    branches: [main, mood-test]
+    paths: ["dryrun-requests/mood-*.json"]
+permissions:
+  contents: write
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q -r requirements.txt
+      - name: Mood photos
+        env:
+          SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
+        run: |
+          F=$(git diff --name-only HEAD~1 HEAD -- 'dryrun-requests/mood-*.json' | tail -1)
+          N=$(basename "$F" .json)
+          python breaking/mood_demo.py "$F" "docs/previews/$N" > "/tmp/$N.log" 2>&1 || true
+          mkdir -p docs/previews/$N; cp "/tmp/$N.log" docs/previews/$N/run.log
+          git config user.name "breaking-news-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/previews/$N && git commit -qm "mood demo: $N" && git pull -q --rebase && git push -q

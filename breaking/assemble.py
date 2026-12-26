@@ -217,7 +217,16 @@ def poster_images(s, pool, out, src_txt):
     q = (s.get("front_query") or entity_of(s) or "").strip()
     if s.get("face"):
         who = s["face"].split("_")[-1]
-        ph = face_photo(s["face"], out, src_txt)
+        ph = None
+        mood = (s.get("mood") or "neutral").strip()
+        if mood != "neutral" and os.environ.get("SERPER_API_KEY", "").strip() and not os.environ.get("MOOD_OFF"):
+            # expression that fits the news: one real photo of ONLY this person (single face, cuts out cleanly, not used on a recent post); else the Wikipedia portrait below
+            word = {"happy": "smiling", "angry": "angry", "shocked": "shocked surprised", "worried": "worried concerned", "serious": "serious stern"}.get(mood, "")
+            if word and face_photo(s["face"], out, src_txt):
+                mp = web_photo(f'{s["face"].replace("_", " ")} {word}', out, who_ok=True, reject=lambda im: n_faces(im) != 1 or recently_used(im) or not cutout.usable(im))
+                if mp:
+                    ph = dict(mp, face=True); print("mood photo:", mood, mp.get("_src"), file=sys.stderr)
+        if not ph: ph = face_photo(s["face"], out, src_txt)
         if ph:
             ph = dict(ph, who={who}); front = ph
             cut = cutout.cut(Image.open(ph["path"]), out / "cut_main.png")

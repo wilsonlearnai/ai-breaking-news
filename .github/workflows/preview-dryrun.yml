@@ -3,7 +3,7 @@ name: preview-dryrun
 # Start it by pushing dryrun-requests/<name>.json, or by hand in the Actions tab.
 on:
   push:
-    branches: [main]
+    branches: [main, mood-test]
     paths: ["dryrun-requests/*.json", "!dryrun-requests/resend-*.json"]
   workflow_dispatch:
     inputs:
