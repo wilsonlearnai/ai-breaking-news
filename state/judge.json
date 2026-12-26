@@ -1,11 +1,4 @@
 {
- "agent-agents-booting-launches-whatsapp": {
-  "breaking": true,
-  "type": "launch",
-  "audience_fit": 4,
-  "reason": "Meta launches Muse AI agent in India after removing rival agents from WhatsApp.",
-  "outlets": 3
- },
  "brothers-customers-exposed-investigating-personal": {
   "breaking": true,
   "type": "security",
@@ -2097,6 +2090,13 @@
   "type": "research",
   "audience_fit": 2,
   "reason": "Public opinion survey on AI distrust; not a concrete major event, Western-focused.",
+  "outlets": 1
+ },
+ "crash-economy-five-global-threats": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Forward-looking explainer on economic risks, no concrete new event.",
   "outlets": 1
  }
 }
