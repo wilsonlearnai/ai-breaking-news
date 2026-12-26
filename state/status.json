@@ -1,22 +1,17 @@
 {
- "generated_myt": "2026-12-26T17:36+08:00",
+ "generated_myt": "2026-12-26T18:16+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-26T17:35+08:00",
+ "last_run_myt": "2026-12-26T18:15+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 7
+  "held": 6,
+  "ready": 1
  },
  "stories": [
-  {
-   "at": "2026-12-25T18:01+08:00",
-   "status": "held",
-   "headline": "CIMB Clicks Web unavailable from 12am to 6am daily, OCTO app remains available with new RM1,000 default transfer limit",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
   {
    "at": "2026-12-25T18:25+08:00",
    "status": "held",
@@ -52,6 +47,12 @@
    "status": "held",
    "headline": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
    "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-26T18:01+08:00",
+   "status": "ready",
+   "headline": "Major immigration system outage causes long queues across Malaysia, including at Johor-Singapore border",
+   "why": ""
   }
  ],
  "failing_feeds": {},
