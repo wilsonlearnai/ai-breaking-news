@@ -1,38 +1,38 @@
 {
- "generated_myt": "2026-12-26T23:01+08:00",
+ "generated_myt": "2026-12-26T23:15+08:00",
  "top": [
+  {
+   "key": "charles-christmas-eclipse-humanity-message",
+   "headline": "King Charles warns AI must not eclipse humanity in Christmas message",
+   "score": 27,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "company-hackers-incident-italy-payment",
+   "headline": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
+   "score": 27,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "affected-italy-nexi-relating-transactions",
+   "headline": "Italy's Nexi says card data relating to 42,000 transactions affected in hack",
+   "score": 13.9,
+   "bar": 12,
+   "outlets": 2
+  },
+  {
+   "key": "biggest-microsoft-outages-spotify-youtube",
+   "headline": "Microsoft, YouTube, Meta and Spotify: The 10 biggest outages of 2026",
+   "score": 13.7,
+   "bar": 12,
+   "outlets": 1
+  },
   {
    "key": "altman-artificial-guide-movie-plays",
    "headline": "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More",
    "score": 13,
-   "bar": 12,
-   "outlets": 1
-  },
-  {
-   "key": "accelerating-cyberattacks.-familiar-looks-playbook",
-   "headline": "AI is accelerating cyberattacks. The playbook looks familiar",
-   "score": 11,
-   "bar": 12,
-   "outlets": 1
-  },
-  {
-   "key": "affected-cyber-incident-nexi-transactions",
-   "headline": "Nexi Says Cyber Incident Affected About 42,000 Transactions",
-   "score": 11,
-   "bar": 12,
-   "outlets": 1
-  },
-  {
-   "key": "eduardo-good-one-porter-using",
-   "headline": "If AI is so good, why is no one using it? | Eduardo Porter",
-   "score": 10.0,
-   "bar": 12,
-   "outlets": 1
-  },
-  {
-   "key": "dark-founder-huang-jensen-myth",
-   "headline": "Jensen Huang and the dark side of the founder myth",
-   "score": 9,
    "bar": 12,
    "outlets": 1
   }

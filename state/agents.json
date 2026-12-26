@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-26T23:10:59+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51964904096",
+ "generated_myt": "2026-12-26T23:16:44+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51966676291",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-26T23:10:59+08:00",
-   "secs": 577.9,
-   "action": "24/32 feeds ok · 4 candidate(s), AI judge: none breaking (daily top-up mode)",
+   "last_myt": "2026-12-26T23:16:44+08:00",
+   "secs": 56.2,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking (daily top-up mode)",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-26T00:02:12+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · King Charles's Christmas address naming AI's potential for both great good and great harm is the sin · One poster: the king'",
-   "secs": 21.5,
-   "story_id": "20261226-0001-king-s-christmas-address-warns-against-l"
-  },
   {
    "at": "2026-12-26T00:02:13+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "24/32 feeds ok · 4 candidate(s), AI judge: none breaking (daily top-up mode)",
    "secs": 577.9,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-26T23:16:44+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking (daily top-up mode)",
+   "secs": 56.2,
    "story_id": null
   }
  ]
