@@ -1,19 +1,12 @@
 {
- "generated_myt": "2026-12-26T09:55+08:00",
+ "generated_myt": "2026-12-26T10:01+08:00",
  "top": [
   {
-   "key": "charles-christmas-humanity-message-technology",
-   "headline": "King Charles warns technology must not eclipse 'light of humanity' in Christmas message",
+   "key": "charles-christmas-eclipse-humanity-message",
+   "headline": "King Charles warns AI must not eclipse humanity in Christmas message",
    "score": 35,
    "bar": 12,
    "outlets": 6
-  },
-  {
-   "key": "concerns-court-glasses-personal-privacy",
-   "headline": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-   "score": 31,
-   "bar": 12,
-   "outlets": 5
   },
   {
    "key": "cyber-incident-star",
@@ -33,6 +26,13 @@
    "key": "access-beijing-restricting-retaliation-threatens",
    "headline": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
    "score": 20,
+   "bar": 12,
+   "outlets": 3
+  },
+  {
+   "key": "arranged-details-reveals-virtual-wedding",
+   "headline": "OpenAI reveals details on virtual wedding arranged by agents",
+   "score": 19,
    "bar": 12,
    "outlets": 3
   }
