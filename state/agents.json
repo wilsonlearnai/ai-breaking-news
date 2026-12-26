@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-26T12:56:05+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51899546374",
+ "generated_myt": "2026-12-26T14:45:52+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51909993625",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-26T12:56:05+08:00",
-   "secs": 14.1,
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-26T14:45:52+08:00",
+   "secs": 582.1,
+   "action": "24/32 feeds ok · 1 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-25T18:27:01+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 1.6,
-   "story_id": "20261225-1825-cimb-cuts-daily-transfer-limit-to-rm1-00"
-  },
   {
    "at": "2026-12-25T18:27:08+08:00",
    "agent": "publisher",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
    "secs": 14.1,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-26T14:45:52+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "24/32 feeds ok · 1 candidate(s), AI judge: none breaking",
+   "secs": 582.1,
    "story_id": null
   }
  ]
