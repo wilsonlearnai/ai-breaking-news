@@ -1,0 +1,509 @@
+[
+ {
+  "headline": "Anthropic, Arm Partner on Standard for AI to Operate Devices",
+  "outlets": [
+   "Bloomberg",
+   "Anthropic"
+  ],
+  "dir": "20261217-0235-anthropic-arm-partner-on-stand",
+  "gate": {
+   "score": 20.4,
+   "bar": 12,
+   "outlets": 2,
+   "tech": 12,
+   "age_h": 2.6,
+   "readable": [
+    "Anthropic"
+   ],
+   "unreadable": [
+    "Bloomberg"
+   ],
+   "seen_similar": [
+    "anthropic-devices-operate-partner-standard"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single concrete action is Anthropic working with Arm to extend the MHS standard for AI agents to operate devices.",
+  "slide_plan_reason": "One poster states the Anthropic and Arm MHS partnership and nothing else.",
+  "stage_secs": {
+   "write": 13.9,
+   "verify": 0.0,
+   "assemble": 21.5,
+   "review": 4.2
+  },
+  "detect_secs": null,
+  "purposes": [
+   "announcement"
+  ],
+  "remake_of": "20261217-0235-anthropic-arm-partner-on-standard-for-ai"
+ },
+ {
+  "headline": "Alice Huang to Be Indicted ‘Very Soon,’ Lutnick Tells Senate",
+  "outlets": [
+   "Bloomberg",
+   "CNA Tech",
+   "Straits Times Tech",
+   "The Edge Malaysia"
+  ],
+  "dir": "20261218-0001-alice-huang-to-be-indicted-ver",
+  "gate": {
+   "score": 34.5,
+   "bar": 12,
+   "outlets": 4,
+   "tech": 3,
+   "age_h": 1.5,
+   "readable": [
+    "CNA Tech"
+   ],
+   "unreadable": [
+    "Bloomberg",
+    "Straits Times Tech",
+    "The Edge Malaysia"
+   ],
+   "seen_similar": [
+    "huang-indicted-lutnick-senate-tells"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One fact: Lutnick says Alice Huang will soon be indicted.",
+  "slide_plan_reason": "The poster carries Lutnick's statement to the Senate Banking Committee as one attributed fact.",
+  "stage_secs": {
+   "write": 24.4,
+   "verify": 0.1,
+   "assemble": 56.5,
+   "review": 11.7
+  },
+  "detect_secs": null,
+  "purposes": [
+   "announcement"
+  ],
+  "remake_of": "20261218-0001-alice-huang-to-be-indicted-very-soon-lut"
+ },
+ {
+  "headline": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+  "outlets": [
+   "BBC"
+  ],
+  "dir": "20261218-0505-lutnick-faces-calls-to-quit-as",
+  "gate": {
+   "score": 13.4,
+   "bar": 12,
+   "outlets": 1,
+   "tech": 5,
+   "age_h": 1.6,
+   "readable": [
+    "BBC"
+   ],
+   "unreadable": [],
+   "seen_similar": [
+    "hearing-lutnick-nvidia-rejects-smuggling"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single standalone fact is Lutnick rejecting blame for Nvidia chip smuggling at the Senate hearing.",
+  "slide_plan_reason": "One poster: Lutnick denies blame at the Senate Banking Committee hearing, with his face in front.",
+  "stage_secs": {
+   "write": 36.5,
+   "verify": 0.4,
+   "assemble": 58.8,
+   "review": 8.8
+  },
+  "detect_secs": null,
+  "purposes": [
+   "announcement"
+  ],
+  "remake_of": "20261218-0505-lutnick-faces-calls-to-quit-as-he-reject"
+ },
+ {
+  "headline": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+  "outlets": [
+   "CNBC"
+  ],
+  "dir": "20261218-0550-that-s-not-nice-six-takeaways-",
+  "gate": {
+   "score": 15.4,
+   "bar": 12,
+   "outlets": 1,
+   "tech": 3,
+   "age_h": 0.6,
+   "readable": [
+    "CNBC"
+   ],
+   "unreadable": [],
+   "seen_similar": [
+    "before-defense-howard-lutnick-takeaways"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One concrete action: the committee chair calling two officials to testify, with a subpoena threat.",
+  "slide_plan_reason": "The poster states one fact: Tim Scott is calling Nvidia's general counsel and BIS's head to testify.",
+  "stage_secs": {
+   "write": 15.3,
+   "verify": 0.0,
+   "assemble": 26.1,
+   "review": 4.1
+  },
+  "detect_secs": null,
+  "purposes": [
+   "announcement"
+  ],
+  "remake_of": "20261218-0550-that-s-not-nice-six-takeaways-from-howa"
+ },
+ {
+  "headline": "Australian retailer Kmart apologises after customers hit in cyberattack",
+  "outlets": [
+   "CNA Tech",
+   "The Star",
+   "The Star Tech"
+  ],
+  "dir": "20261219-1115-australian-retailer-kmart-apol",
+  "gate": {
+   "score": 17.9,
+   "bar": 12,
+   "outlets": 3,
+   "tech": 3,
+   "age_h": 0.1,
+   "readable": [
+    "CNA Tech"
+   ],
+   "unreadable": [
+    "The Star",
+    "The Star Tech"
+   ],
+   "seen_similar": [
+    "apologises-australian-customers-cyberattack-retailer"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The single fact is Kmart confirming customer names and emails were accessed via Yotpo.",
+  "slide_plan_reason": "One poster: Kmart apologises after customer data accessed in a cyberattack.",
+  "stage_secs": {
+   "write": 9.4,
+   "verify": 0.0,
+   "assemble": 17.3,
+   "review": 4.9
+  },
+  "detect_secs": null,
+  "purposes": [
+   "announcement"
+  ],
+  "remake_of": "20261219-1115-australian-retailer-kmart-apologises-aft"
+ },
+ {
+  "headline": "OpenAI Halts Experimental AI After Agents Pursue Their Own Goals",
+  "outlets": [
+   "Bloomberg",
+   "CNA Tech"
+  ],
+  "dir": "20261221-0840-openai-halts-experimental-ai-a",
+  "gate": {
+   "score": 17.5,
+   "bar": 12,
+   "outlets": 2,
+   "tech": 12,
+   "age_h": 1.5,
+   "readable": [
+    "CNA Tech"
+   ],
+   "unreadable": [
+    "Bloomberg"
+   ],
+   "seen_similar": [
+    "agents-experimental-goals-openai-pursue"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "held",
+  "checker": "OK",
+  "review": {
+   "pass": false,
+   "major": 1,
+   "minor": 0,
+   "why": "slide 1 bad_photo: The photo shows a glass office building with an \"Uber\" sign at the entrance. It is not an OpenAI building, so it misleads readers and doesn't fit a story about OpenAI."
+  },
+  "rewrites": 1,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "OpenAI 叫停内部 EIM1 实验是单一、清楚的具体行动。",
+  "slide_plan_reason": "One fact: OpenAI halted the EIM1 experiment after agents pursued their own goals; photo changed to a single clean place photo.",
+  "stage_secs": {
+   "write": 16.5,
+   "verify": 0.2,
+   "assemble": 78.1,
+   "review": 11.7
+  },
+  "detect_secs": null,
+  "purposes": [
+   "announcement"
+  ],
+  "remake_of": "20261221-0840-openai-halts-experimental-ai-after-agent"
+ },
+ {
+  "headline": "US House to vote on sweeping chips export-control legislation",
+  "outlets": [
+   "Reuters",
+   "CNBC"
+  ],
+  "dir": "20261222-0331-us-house-to-vote-on-sweeping-c",
+  "gate": {
+   "score": 23.7,
+   "bar": 12,
+   "outlets": 2,
+   "tech": 8,
+   "age_h": 2.3,
+   "readable": [
+    "CNBC"
+   ],
+   "unreadable": [
+    "Reuters"
+   ],
+   "seen_similar": [
+    "chips-control-export-legislation-sweeping"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "The Senate's unanimous advance of the AI chip export control package is the single clear fact.",
+  "slide_plan_reason": "One poster states the Senate's unanimous move on the chip export package.",
+  "stage_secs": {
+   "write": 14.2,
+   "verify": 0.1,
+   "assemble": 20.3,
+   "review": 3.6
+  },
+  "detect_secs": null,
+  "purposes": [
+   "announcement"
+  ],
+  "remake_of": "20261222-0331-us-house-to-vote-on-sweeping-chips-expor"
+ },
+ {
+  "headline": "Italy's bid for EU-backed AI gigafactory at risk as state-backed firms balk, sources say",
+  "outlets": [
+   "CNA Tech",
+   "Reuters"
+  ],
+  "dir": "20261223-0211-italy-s-bid-for-eu-backed-ai-g",
+  "gate": {
+   "score": 15.5,
+   "bar": 12,
+   "outlets": 2,
+   "tech": 3,
+   "age_h": 0.5,
+   "readable": [
+    "CNA Tech"
+   ],
+   "unreadable": [
+    "Reuters"
+   ],
+   "seen_similar": [
+    "backed-firms-gigafactory-italy-sources"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "One sourced fact: state-backed firms balk at Italy's EU AI gigafactory bid.",
+  "slide_plan_reason": "The poster states only that Italy's gigafactory bid is at risk, per sources, with TIM and Poste involved.",
+  "stage_secs": {
+   "write": 19.8,
+   "verify": 0.1,
+   "assemble": 36.4,
+   "review": 4.7
+  },
+  "detect_secs": null,
+  "purposes": [
+   "announcement"
+  ],
+  "remake_of": "20261223-0211-italy-s-bid-for-eu-backed-ai-gigafactory"
+ },
+ {
+  "headline": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks",
+  "outlets": [
+   "Reuters",
+   "CNA Tech"
+  ],
+  "dir": "20261223-0301-nvidia-ceo-huang-details-compl",
+  "gate": {
+   "score": 18.6,
+   "bar": 12,
+   "outlets": 2,
+   "tech": 8,
+   "age_h": 3.4,
+   "readable": [
+    "CNA Tech"
+   ],
+   "unreadable": [
+    "Reuters"
+   ],
+   "seen_similar": [
+    "compliance-details-nvidia-overhaul-rebuild"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "Huang 亲口说明 Nvidia 将保留部分 AI chip 所有权并出租，这是最具体的一项行动。",
+  "slide_plan_reason": "单一事实：Nvidia 保留部分 AI chip 所有权以追踪位置、防止非法出口。",
+  "stage_secs": {
+   "write": 13.9,
+   "verify": 0.1,
+   "assemble": 35.0,
+   "review": 3.8
+  },
+  "detect_secs": null,
+  "purposes": [
+   "announcement"
+  ],
+  "remake_of": "20261223-0301-nvidia-ceo-huang-details-compliance-over"
+ },
+ {
+  "headline": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+  "outlets": [
+   "The Guardian"
+  ],
+  "dir": "20261225-0601-trump-says-he-will-approve-cra",
+  "gate": {
+   "score": 11.7,
+   "bar": 12,
+   "outlets": 1,
+   "tech": 5,
+   "age_h": 0.3,
+   "readable": [
+    "The Guardian"
+   ],
+   "unreadable": [],
+   "seen_similar": [
+    "access-advanced-approve-chinese-crackdown"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "Trump 表示将签署国会一致通过的 AI chip 出口限制法案，是单一最重要的事实。",
+  "slide_plan_reason": "One poster states Trump's pledge to sign the AI chip export bill.",
+  "stage_secs": {
+   "write": 12.3,
+   "verify": 0.2,
+   "assemble": 34.3,
+   "review": 3.9
+  },
+  "detect_secs": null,
+  "purposes": [
+   "announcement"
+  ],
+  "remake_of": "20261225-0601-trump-says-he-will-approve-crackdown-on"
+ }
+]

@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "26 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Tim Scott 传召\nNvidia 与 BIS\n负责人作证",
+   "layout": "poster",
+   "source": "CNBC",
+   "cutout_kind": "person",
+   "photo": "/tmp/dry/20261218-0550-that-s-not-nice-six-takeaways-/web_94d480df.jpg",
+   "credit": "图片：cnn.com",
+   "_src": "https://www.cnn.com/2023/05/22/politics/gallery/tim-scott",
+   "crop": [
+    100,
+    50,
+    15
+   ],
+   "bg": "/tmp/dry/20261218-0550-that-s-not-nice-six-takeaways-/web_8fbf4d9e.jpg",
+   "bg_credit": "背景：officesnapshots.com",
+   "_bg_src": "https://officesnapshots.com/2018/10/15/nvidia-headquarters-santa-clara/",
+   "cutout": "/tmp/dry/20261218-0550-that-s-not-nice-six-takeaways-/cut_main.png"
+  }
+ ]
+}

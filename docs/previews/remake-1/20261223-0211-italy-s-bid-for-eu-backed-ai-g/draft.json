@@ -1,0 +1,103 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One sourced fact: state-backed firms balk at Italy's EU AI gigafactory bid.",
+ "slide_plan_reason": "The poster states only that Italy's gigafactory bid is at risk, per sources, with TIM and Poste involved.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "据消息人士\nTIM 等国企犹豫\n意大利 AI 竞标告急",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Telecom Italia TIM headquarters",
+   "bg_query": "Poste Italiane headquarters Rome",
+   "front_kind": "place",
+   "mood": "neutral"
+  }
+ ],
+ "caption_lines": [
+  "米兰，12月22日 —— 据三名知情人士透露,意大利竞标欧盟支持的 AI gigafactory 面临风险,因为参与项目的国有背景公司认为这项投资风险太高。",
+  "Telecom Italia (TIM) 及其大股东 Poste Italiane 原本预计领导财团。消息人士称,这些公司质疑竞标的经济可行性,不愿在回报不明朗下投入大量资源。",
+  "EU 招标文件显示,提交竞标的截止日期是12月30日。TIM 预计在12月29日召开董事会评估情况,但其中两人称,意大利财团提交竞标的机会如今渺茫。",
+  "TIM 担心的其中一点是,EU 招标对预先采购 AI chip 的要求过于僵化。TIM 首席执行官 Pietro Labriola 7月曾说,公司会以财务纪律评估这个机会。",
+  "此前,欧盟委员会7月启动招标,计划在欧盟设立7座 AI gigafactory。Poste、TIM 和意大利政府代表均拒绝置评。",
+  "来源:Reuters / CNA"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#AIgigafactory"
+ ],
+ "facts": [
+  {
+   "claim": "Italy's bid at risk as state-backed firms consider investment too risky",
+   "verbatim": "Italy's bid to host one of Europe's largest artificial intelligence gigafactories is at risk as state-backed firms involved in the project consider the capital-intensive investment too risky",
+   "url": "https://www.channelnewsasia.com/business/exclusive-italys-bid-eu-backed-ai-gigafactory-risk-state-backed-firms-balk-sources-say-6732621"
+  },
+  {
+   "claim": "TIM and Poste expected to lead consortium",
+   "verbatim": "Telecom Italia (TIM) and its main shareholder Poste Italiane - a state-controlled financial conglomerate - have been expected to lead the consortium",
+   "url": "https://www.channelnewsasia.com/business/exclusive-italys-bid-eu-backed-ai-gigafactory-risk-state-backed-firms-balk-sources-say-6732621"
+  },
+  {
+   "claim": "Companies question viability",
+   "verbatim": "the companies are now questioning the economic viability of the bid and are reluctant to commit significant resources without greater clarity on potential returns",
+   "url": "https://www.channelnewsasia.com/business/exclusive-italys-bid-eu-backed-ai-gigafactory-risk-state-backed-firms-balk-sources-say-6732621"
+  },
+  {
+   "claim": "Deadline Dec 30",
+   "verbatim": "The deadline for submitting bids is December 30, according to EU tender documents.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-italys-bid-eu-backed-ai-gigafactory-risk-state-backed-firms-balk-sources-say-6732621"
+  },
+  {
+   "claim": "TIM board meeting Dec 29, chances slim",
+   "verbatim": "TIM is expected to hold a board meeting on December 29 to assess the situation",
+   "url": "https://www.channelnewsasia.com/business/exclusive-italys-bid-eu-backed-ai-gigafactory-risk-state-backed-firms-balk-sources-say-6732621"
+  },
+  {
+   "claim": "Chances slim",
+   "verbatim": "the chances of the Italian consortium submitting an offer are now slim, two of the people said",
+   "url": "https://www.channelnewsasia.com/business/exclusive-italys-bid-eu-backed-ai-gigafactory-risk-state-backed-firms-balk-sources-say-6732621"
+  },
+  {
+   "claim": "Chip procurement concern",
+   "verbatim": "One of the concerns raised by TIM is what it sees as excessive rigidity in the EU tender's requirements for the upfront procurement of AI chips",
+   "url": "https://www.channelnewsasia.com/business/exclusive-italys-bid-eu-backed-ai-gigafactory-risk-state-backed-firms-balk-sources-say-6732621"
+  },
+  {
+   "claim": "Labriola July remark",
+   "verbatim": "TIM Chief Executive Pietro Labriola said in July that the company would assess the gigafactory opportunity with financial discipline.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-italys-bid-eu-backed-ai-gigafactory-risk-state-backed-firms-balk-sources-say-6732621"
+  },
+  {
+   "claim": "Commission tender for seven gigafactories",
+   "verbatim": "The European Commission launched a tender in July to establish seven AI gigafactories across the bloc",
+   "url": "https://www.channelnewsasia.com/business/exclusive-italys-bid-eu-backed-ai-gigafactory-risk-state-backed-firms-balk-sources-say-6732621"
+  },
+  {
+   "claim": "No comment",
+   "verbatim": "Poste, TIM and a representative for the Italian government all declined to comment.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-italys-bid-eu-backed-ai-gigafactory-risk-state-backed-firms-balk-sources-say-6732621"
+  },
+  {
+   "claim": "Three people familiar",
+   "verbatim": "three people familiar with the matter said",
+   "url": "https://www.channelnewsasia.com/business/exclusive-italys-bid-eu-backed-ai-gigafactory-risk-state-backed-firms-balk-sources-say-6732621"
+  }
+ ]
+}

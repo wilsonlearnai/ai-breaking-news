@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and the layout is fine. The one real problem is the photo: the building has an Uber sign, so it isn't OpenAI's and doesn't fit the story. It needs replacing before posting.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The photo shows a glass office building with an \"Uber\" sign at the entrance. It is not an OpenAI building, so it misleads readers and doesn't fit a story about OpenAI.",
+   "fix": "Replace it with a photo that is clearly OpenAI, such as its real HQ, or with a neutral AI or data-centre image. Don't use a building that shows another company's name."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single fact is Kmart confirming customer names and emails were accessed via Yotpo.",
+ "slide_plan_reason": "One poster: Kmart apologises after customer data accessed in a cyberattack.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Kmart 道歉\n顾客姓名与邮箱\n遭黑客入侵",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Kmart Australia store",
+   "bg_query": "Yotpo e-commerce platform",
+   "front_kind": "place",
+   "mood": "neutral"
+  }
+ ],
+ "caption_lines": [
+  "悉尼，12月19日 —— 澳洲零售商 Kmart Australia 周六道歉，称黑客取得了存放在电商营销平台 Yotpo 上的顾客资料。",
+  "Kmart 发言人说，受影响的资料包括姓名、电邮地址、订单编号和所订购的产品。",
+  "Kmart 称，Yotpo 确认没有顾客的电话号码、地址、密码、付款资料或 Kmart 账户资料被取得，事件已受控。",
+  "Yotpo 表示，12月10日得知有「第三方声称」取得其数据；截至12月14日，外部网络安全专家表示已识别的未经授权访问已受控。",
+  "此前，澳洲总理 Anthony Albanese 本周表示，政府正在调查是否有犯罪集团涉及近期针对大企业的网络攻击。",
+  "来源：CNA / The Star"
+ ],
+ "hashtags": [
+  "#AI快讯"
+ ],
+ "facts": [
+  {
+   "claim": "Kmart apologised after cyberattackers accessed customer information held by Yotpo",
+   "verbatim": "Kmart Australia apologised on Saturday after cyberattackers accessed the budget department store's customer information including names and emails held by e-commerce marketing platform Yotpo.",
+   "url": "https://www.channelnewsasia.com/business/australian-retailer-kmart-apologises-after-customers-hit-in-cyberattack-6726686"
+  },
+  {
+   "claim": "Affected data types",
+   "verbatim": "Customer information \"being names, email addresses, order numbers and products ordered\" was affected, a Kmart spokesperson said.",
+   "url": "https://www.channelnewsasia.com/business/australian-retailer-kmart-apologises-after-customers-hit-in-cyberattack-6726686"
+  },
+  {
+   "claim": "No phone numbers, addresses, passwords or payment details accessed; contained",
+   "verbatim": "Yotpo confirmed no Kmart customer phone numbers, addresses, passwords, payment details or Kmart account information were accessed and the incident is contained",
+   "url": "https://www.channelnewsasia.com/business/australian-retailer-kmart-apologises-after-customers-hit-in-cyberattack-6726686"
+  },
+  {
+   "claim": "Yotpo became aware December 10",
+   "verbatim": "Yotpo said in a statement that it became aware of \"third-party claims\" alleging access to its data on December 10.",
+   "url": "https://www.channelnewsasia.com/business/australian-retailer-kmart-apologises-after-customers-hit-in-cyberattack-6726686"
+  },
+  {
+   "claim": "Contained as of December 14",
+   "verbatim": "As of December 14, \"our external cybersecurity experts have advised that the unauthorized access we identified has been contained\"",
+   "url": "https://www.channelnewsasia.com/business/australian-retailer-kmart-apologises-after-customers-hit-in-cyberattack-6726686"
+  },
+  {
+   "claim": "Albanese probe",
+   "verbatim": "Prime Minister Anthony Albanese this week said that the government was probing whether criminal groups were behind the recent wave of cyberattacks targeting major companies.",
+   "url": "https://www.channelnewsasia.com/business/australian-retailer-kmart-apologises-after-customers-hit-in-cyberattack-6726686"
+  }
+ ]
+}

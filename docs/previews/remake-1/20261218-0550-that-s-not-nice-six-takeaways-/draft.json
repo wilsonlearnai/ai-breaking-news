@@ -1,0 +1,67 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One concrete action: the committee chair calling two officials to testify, with a subpoena threat.",
+ "slide_plan_reason": "The poster states one fact: Tim Scott is calling Nvidia's general counsel and BIS's head to testify.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Tim Scott 传召\nNvidia 与 BIS\n负责人作证",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Tim_Scott",
+   "source": "CNBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Tim Scott Senate committee chair",
+   "bg_query": "Nvidia headquarters Santa Clara",
+   "front_kind": "person",
+   "mood": "serious"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿，12月17日 —— 美国参议院委员会主席 Tim Scott 宣布，将传召 Nvidia 总法律顾问 Tim Teter 与 BIS 局长 Jeffrey Kessler 作证。",
+  "Tim Scott 在听证会开始质询前宣布此事，并威胁若两人不自愿出席，将发出传票。",
+  "听证会上，商务部长 Howard Lutnick 就其与 Nvidia CEO Jensen Huang 的关系，以及先进 AI chip 流入中国一事接受议员质询。",
+  "听证结束时，Tim Scott 表示也希望听取财政部长 Scott Bessent 与美国贸易代表 Jamieson Greer 的说法。",
+  "来源：CNBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "Tim Scott announced he was calling Teter and Kessler to testify and threatened subpoenas",
+   "verbatim": "committee Chair Tim Scott , R-S.C., announced he was calling Teter and Jeffrey Kessler, who leads BIS, to testify and threatened subpoenas if they don't agree to show voluntarily",
+   "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
+  },
+  {
+   "claim": "Teter is Nvidia general counsel",
+   "verbatim": "Jensen Huang and Nvidia general counsel Tim Teter",
+   "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
+  },
+  {
+   "claim": "Lutnick questioned on Jensen Huang relationship and chips diverted to China",
+   "verbatim": "as he testified about his relationship to Nvidia CEO Jensen Huang and his department's perceived failure to clamp down on advanced AI chips diverted to China",
+   "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
+  },
+  {
+   "claim": "Scott wants to hear from Bessent and Greer",
+   "verbatim": "At the end of the hearing, Scott said he would also like to hear from Bessent and Greer.",
+   "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
+  }
+ ]
+}

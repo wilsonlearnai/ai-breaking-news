@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "26 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "美国参议院\n一致推进\nAI chip 管制案",
+   "layout": "poster",
+   "source": "CNBC",
+   "cutout_kind": "place",
+   "photo": "/tmp/dry/20261222-0331-us-house-to-vote-on-sweeping-c/web_eccc6443.jpg",
+   "credit": "图片：en.wikipedia.org",
+   "_src": "https://en.wikipedia.org/wiki/United_States_Capitol_Complex",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

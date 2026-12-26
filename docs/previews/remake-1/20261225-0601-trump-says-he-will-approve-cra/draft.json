@@ -1,0 +1,82 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Trump 表示将签署国会一致通过的 AI chip 出口限制法案，是单一最重要的事实。",
+ "slide_plan_reason": "One poster states Trump's pledge to sign the AI chip export bill.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Trump 称会签署\nAI chip 出口\n限制新法案",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Donald_Trump",
+   "source": "The Guardian",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Donald Trump",
+   "bg_query": "United States Capitol",
+   "front_kind": "person",
+   "mood": "serious"
+  }
+ ],
+ "caption_lines": [
+  "12月24日 —— Donald Trump 表示，他将签署美国有关 AI chip 和芯片制造设备出口的新限制法案。",
+  "该法案已获国会一致通过。法案赋予国会对先进 chip 出口的权力，并要求企业追踪 chip 以打击走私。",
+  "「我不会否决。」Trump 在圣诞前夕接受 NBC News 电话采访时说。",
+  "法案也要求美国盟友限制更多芯片制造设备的销售。中国外交部发言人表示，中国将采取坚决措施，维护自身主权、安全和发展利益。",
+  "来源：The Guardian"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#芯片"
+ ],
+ "facts": [
+  {
+   "claim": "Trump will sign the bill; Congress unanimously approved it",
+   "verbatim": "The new US restrictions had been unanimously approved by Congress",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+  },
+  {
+   "claim": "Trump will sign new restrictions on export of AI chips and chipmaking equipment",
+   "verbatim": "sign into law new US restrictions on the export of AI chips and chipmaking equipment",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+  },
+  {
+   "claim": "Bill gives Congress power and requires chip tracking",
+   "verbatim": "gives Congress power over advanced chip exports and imposes new regulations for businesses to track their chips to combat smuggling",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+  },
+  {
+   "claim": "Trump quote to NBC News",
+   "verbatim": "I’m not going to do a veto.",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+  },
+  {
+   "claim": "Christmas Eve phone call with the network",
+   "verbatim": "in a Christmas Eve phone call from his Mar-a-Lago residence with the network TV news channel",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+  },
+  {
+   "claim": "Allies must restrict more sales of equipment",
+   "verbatim": "It also requires US allies to restrict more sales of chipmaking equipment",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+  },
+  {
+   "claim": "China foreign ministry response",
+   "verbatim": "China will take resolute measures to firmly safeguard its sovereignty, security and development interests",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+  }
+ ]
+}
