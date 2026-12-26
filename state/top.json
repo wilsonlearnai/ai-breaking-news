@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-26T18:05+08:00",
+ "generated_myt": "2026-12-26T18:15+08:00",
  "top": [
   {
-   "key": "company-cyber-hackers-incident-payment",
+   "key": "company-hackers-incident-payment-stole",
    "headline": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
    "score": 35,
    "bar": 12,
@@ -16,13 +16,6 @@
    "outlets": 5
   },
   {
-   "key": "against-centre-developer-project-residents",
-   "headline": "Japan residents sue GLP to halt data centre project, first suit against developer",
-   "score": 20,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
    "key": "altman-artificial-guide-movie-plays",
    "headline": "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More",
    "score": 13,
@@ -30,9 +23,16 @@
    "outlets": 1
   },
   {
+   "key": "against-centre-developer-project-residents",
+   "headline": "Japan residents sue GLP to halt data centre project, first suit against developer",
+   "score": 12,
+   "bar": 12,
+   "outlets": 2
+  },
+  {
    "key": "need-often-phone-update",
    "headline": "You’ll Need to Update Your Phone More Often Now",
-   "score": 11.9,
+   "score": 11.7,
    "bar": 12,
    "outlets": 1
   }
