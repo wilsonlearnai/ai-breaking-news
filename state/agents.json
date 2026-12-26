@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-27T00:01:43+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51971986859",
+ "generated_myt": "2026-12-27T00:06:04+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/51972564549",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-27T00:01:43+08:00",
-   "secs": 35.3,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
+   "last_myt": "2026-12-27T00:06:04+08:00",
+   "secs": 15.4,
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-26T00:02:47+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'both for tremendous good and also for great ha",
-   "secs": 4.3,
-   "story_id": "20261226-0001-king-s-christmas-address-warns-against-l"
-  },
   {
    "at": "2026-12-26T00:03:00+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none breaking",
    "secs": 35.3,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-27T00:06:04+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none breaking",
+   "secs": 15.4,
    "story_id": null
   }
  ]
