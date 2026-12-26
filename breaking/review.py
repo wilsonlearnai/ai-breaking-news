@@ -77,7 +77,7 @@ SCHEMA = {"type": "object", "additionalProperties": False, "required": ["issues"
         "required": ["slide", "kind", "severity", "detail", "fix"], "properties": {
             "slide": {"type": "integer"},
             "kind": {"type": "string", "enum": ["blank_area", "text_cut", "raw_english", "repeated_text", "wrong_face",
-                     "bad_photo", "weak_hook", "no_purpose", "no_payoff", "other"]},
+                     "bad_photo", "wrong_mood", "weak_hook", "no_purpose", "no_payoff", "other"]},
             "severity": {"type": "string", "enum": ["major", "minor"]},
             "detail": {"type": "string"}, "fix": {"type": "string"}}}}}}
 
@@ -88,10 +88,11 @@ Read the image file sheet.jpg in this folder: the poster. The poster JSON it was
 - raw_english: an English sentence that should have been translated (names, product terms, short labels and common tech terms such as data centre, chip, cloud, server, app, AI, GPU or cyberattack are fine: Malaysian Mandarin keeps them in English; only flag a full English sentence or a run of 4+ plain English words)
 - wrong_face: a face that is not the person named in the headline, or a face that has nothing to do with the story; also a person's face on a poster about something else
 - bad_photo: a magazine cover, logo or wordmark (especially cut off or cropped), screenshot of text, watermark, stock-photo watermark, ghosted double image, or a photo unrelated to the story used as the picture. Always severity "major" when a word/logo is cut off or the photo does not fit the story.
+- wrong_mood: the person's facial expression clearly clashes with the headline (smiling or laughing on an indictment, accusation, death, outage, loss or condemnation; scowling or shouting on a celebration or good news). Always severity "major". A neutral or serious face is fine on almost any story.
 - weak_hook: the headline does not make a reader stop (no clear who + striking fact)
 Do not report repeated_text, no_purpose or no_payoff: there is only one slide.
 Do NOT judge facts, opinions or wording style (another agent checks facts), and do not ask for analysis or opinion.
-severity "major" = must be fixed before posting (always: wrong_face, bad_photo, text_cut, blank_area, raw_english); "minor" = small polish. Each fix is one short instruction to the writer/designer.
+severity "major" = must be fixed before posting (always: wrong_face, bad_photo, wrong_mood, text_cut, blank_area, raw_english); "minor" = small polish. Each fix is one short instruction to the writer/designer.
 An empty issues list means the poster is good.
 
 Automatic measurements already found (confirm or ignore, don't repeat them as new issues): {auto}
@@ -165,7 +166,7 @@ def main():
         bf = post / "bad_photos.json"
         bad = set(json.loads(bf.read_text()) if bf.exists() else [])
         for i in issues:
-            if i["kind"] == "bad_photo" and 1 <= i["slide"] <= len(rendered) and rendered[i["slide"] - 1].get("_src"):
+            if i["kind"] in ("bad_photo", "wrong_mood") and 1 <= i["slide"] <= len(rendered) and rendered[i["slide"] - 1].get("_src"):
                 bad.add(rendered[i["slide"] - 1]["_src"])
         if bad: bf.write_text(json.dumps(sorted(bad)))
     (post / "review.json").write_text(json.dumps({"pass": ok, "summary": ai.get("summary", ""), "issues": issues, "by": by},

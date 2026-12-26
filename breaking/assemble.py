@@ -267,18 +267,23 @@ def poster_images(s, pool, out, src_txt):
         who = s["face"].split("_")[-1]
         ph = None
         mood = (s.get("mood") or "neutral").strip()
+        bf = out / "bad_photos.json"  # photos the Reviewer rejected on an earlier render (cropped logo, wrong expression...)
+        banned = set(json.loads(bf.read_text())) if bf.exists() else set()
         if os.environ.get("SERPER_API_KEY", "").strip() and not os.environ.get("MOOD_OFF") and face_photo(s["face"], out, src_txt):
             # a fresh photo of ONLY this person whose expression fits the news (single face, cuts out cleanly, not used on a recent post, not from a court/arrest story); else the Wikipedia portrait below
             word = {"happy": "smiling", "angry": "angry", "shocked": "shocked surprised", "worried": "worried concerned", "serious": "serious determined", "neutral": "speaking press photo"}.get(mood, "speaking press photo")
             nm = s["face"].replace("_", " ")
-            mp = web_photo(f"{nm} {word} -court -trial -mugshot -arrest -indicted", out, who_ok=True, skip_text=LEGAL, exclude=recent_srcs(),
-                           reject=lambda im: n_faces(im) != 1 or recently_used(im) or not cutout.usable(im))
-            if not mp:  # no photo from a fresh source page: accept the same page again, but never an image already used recently, before settling for the Wikipedia portrait (which may be smiling)
-                mp = web_photo(f"{nm} {word} -court -trial -mugshot -arrest -indicted", out, who_ok=True, skip_text=LEGAL,
-                               reject=lambda im: n_faces(im) != 1 or recently_used(im) or not cutout.usable(im))
+            alt = {"serious": "testifies hearing", "angry": "criticizes speech", "worried": "warns press conference", "shocked": "reacts press conference", "happy": "celebrates"}.get(mood, "press conference")
+            rj = lambda im: n_faces(im) != 1 or recently_used(im) or not cutout.usable(im)
+            mp = None
+            for w_, ex in ((word, recent_srcs() | banned), (alt, recent_srcs() | banned), (word, banned), (alt, banned)):  # fresh page first, then a used page but a new image
+                mp = web_photo(f"{nm} {w_} -court -trial -mugshot -arrest -indicted", out, who_ok=True, skip_text=LEGAL, exclude=ex, reject=rj)
+                if mp: break
             if mp:
                 ph = dict(mp, face=True); print("mood photo:", mood, mp.get("_src"), file=sys.stderr)
-        if not ph: ph = face_photo(s["face"], out, src_txt)
+        if not ph:
+            ph = face_photo(s["face"], out, src_txt)
+            if ph and ph.get("_src") in banned: ph = None  # the Reviewer already rejected this portrait for this story
         if ph:
             ph = dict(ph, who={who}); front = ph
             cut = cutout.cut(Image.open(ph["path"]), out / "cut_main.png")
