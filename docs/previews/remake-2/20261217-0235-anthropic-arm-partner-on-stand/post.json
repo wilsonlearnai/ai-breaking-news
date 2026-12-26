@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "26 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Anthropic 联手\nArm 推进 MHS\nAI 操作设备标准",
+   "layout": "poster",
+   "source": "Anthropic",
+   "cutout_kind": "object",
+   "photo": "/tmp/dry/20261217-0235-anthropic-arm-partner-on-stand/web_8465c0dc.jpg",
+   "credit": "图片：theverge.com",
+   "_src": "https://www.theverge.com/news/693342/anthropic-claude-ai-apps-artifact",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/20261217-0235-anthropic-arm-partner-on-stand/web_763acd4c.jpg",
+   "bg_credit": "背景：en.wikipedia.org",
+   "_bg_src": "https://en.wikipedia.org/wiki/Arm_Holdings",
+   "cutout": "/tmp/dry/20261217-0235-anthropic-arm-partner-on-stand/cut_main.png"
+  }
+ ]
+}

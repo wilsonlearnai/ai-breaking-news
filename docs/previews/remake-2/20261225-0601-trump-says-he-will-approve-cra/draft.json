@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is Trump saying he will sign the AI chip export restriction bill.",
+ "slide_plan_reason": "One poster: Trump says he will sign the bill restricting China's access to AI chips.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Trump 称将签署\n限制中国获取\nAI chip 法案",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Donald_Trump",
+   "source": "The Guardian",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Donald Trump",
+   "bg_query": "United States Capitol",
+   "front_kind": "person",
+   "mood": "serious"
+  }
+ ],
+ "caption_lines": [
+  "12月24日 —— Donald Trump 表示，他将批准限制中国获取敏感美国芯片技术的法案，并签署新的 AI chip 及芯片制造设备出口限制。",
+  "该法案已获国会一致通过。法案赋予国会对先进 chip 出口的权力，并要求企业追踪其 chip 以打击走私。",
+  "Trump 在接受 NBC News 电话采访时说，这项法案可能引发许多问题，但他会签署，不会否决。",
+  "中国警告将对该法案作出回应，并指美国“滥用”出口管制。",
+  "来源：The Guardian"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#芯片"
+ ],
+ "facts": [
+  {
+   "claim": "Trump said he would approve crackdown and sign new restrictions on AI chip and chipmaking equipment exports",
+   "verbatim": "Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chips and chipmaking equipment.",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+  },
+  {
+   "claim": "Congress approved unanimously",
+   "verbatim": "The new US restrictions had been unanimously approved by Congress",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+  },
+  {
+   "claim": "Trump quote to NBC News",
+   "verbatim": "“I think it’s a bill that can cause lots of problems but I’m going to sign it,” Trump told NBC News in a phone interview.",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+  },
+  {
+   "claim": "Trump will not veto",
+   "verbatim": "“I’m not going to do a veto.”",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+  },
+  {
+   "claim": "Bill gives Congress power and requires chip tracking",
+   "verbatim": "the latest US legislation over chip technology gives Congress power over advanced chip exports and imposes new regulations for businesses to track their chips to combat smuggling.",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+  },
+  {
+   "claim": "China warned it would respond",
+   "verbatim": "China warned that it would respond to the new bill after accusing the US of an “abuse” of export controls",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+  }
+ ]
+}

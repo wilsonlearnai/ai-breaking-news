@@ -1,0 +1,28 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and there are no blank areas or raw English. The main problem is the portrait crop, which cuts off Lutnick's eyes and forehead. The map background also shows a Confederate flag, a minor issue.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: number 36 not in sources",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 0,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The portrait is cropped at the top of the poster. The eyes and forehead are cut off, and only the nose, mouth and beard show. The body and crossed arms take up most of the picture. The face is hard to recognise and looks awkward.",
+   "fix": "Use a tighter head-and-shoulders crop, or shift the photo down, so the whole face including the eyes is visible."
+  },
+  {
+   "slide": 0,
+   "kind": "bad_photo",
+   "severity": "minor",
+   "detail": "The background is a busy old US map. A Confederate flag is visible at the right edge. It distracts from the story and could cause offence.",
+   "fix": "Use a cleaner background, such as the Capitol or Commerce Department building, or crop or blur out the flag."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

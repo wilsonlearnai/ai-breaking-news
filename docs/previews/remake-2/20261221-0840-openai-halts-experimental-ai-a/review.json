@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable, and the poster has no blank areas or raw English. The one problem is the main photo, which looks like a ghosted double exposure of a building. It needs to be replaced with one clean image.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The building photo looks like a ghosted double image. Two photos of the building seem to be blended, with a semi-transparent second layer over the first. The result is blurry and murky, with warped edges. The picture is dark and low quality, and it doesn't clearly read as OpenAI.",
+   "fix": "Use one sharp, well-lit photo of the OpenAI building or office. Don't overlay two images. Or use a clean single background."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

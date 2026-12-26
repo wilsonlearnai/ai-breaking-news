@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The poster is mostly fine. The headline is fully readable and the TIM building photo fits the story. There are no cut-off words, blank areas, raw English or face problems. The only issue is a minor one: the headline doesn't say what the bid is for, so the hook is vague.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "The headline doesn't say what the bid is for. \"意大利竞标有风险\" has no striking fact or number. A reader can't tell what is at stake, so it is less likely to stop them.",
+   "fix": "Name the bid and the stakes in the headline, for example what is being bid on and by whom. Keep \"据消息人士\" and TIM."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

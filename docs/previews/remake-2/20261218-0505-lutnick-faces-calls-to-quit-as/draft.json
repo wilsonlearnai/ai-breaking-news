@@ -1,0 +1,78 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One fact: Lutnick rejected blame for AI chip smuggling at a Senate hearing where he faced resignation calls.",
+ "slide_plan_reason": "The poster states only Lutnick's rejection of blame at the Senate Banking Committee hearing, with a place photo to avoid the bad portrait crop.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Lutnick 否认\n须为 chip 走私\n承担责任",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "BBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "United States Department of Commerce building",
+   "bg_query": "Nvidia headquarters Santa Clara",
+   "front_kind": "place",
+   "mood": "neutral"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿，12月26日 —— 美国商务部长 Howard Lutnick 在参议院银行委员会听证会上否认须为先进 AI chip 走私到中国负责，并面对辞职呼声。",
+  "听证会历时三个多小时。Lutnick 反驳外界指他太迟将新加坡公司 Megaspeed 列入黑名单的指控。",
+  "Lutnick 承认 chip「smuggling happens」，但称自己一直努力堵塞漏洞。",
+  "两党参议员质疑，商务部为何等到上个月才把 Megaspeed 加入美国 entity list。新泽西州民主党参议员 Andy Kim 呼吁 Lutnick 辞职。",
+  "参议院银行委员会主席 Tim Scott 称，Nvidia 董事会应是下一个出席作证的对象。",
+  "来源：BBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "Lutnick rejected blame for chip smuggling and faced calls to resign at hearing",
+   "verbatim": "US Commerce Secretary Howard Lutnick has rejected blame for the smuggling of advanced AI chips to China and denied being weak on national security during a fiery congressional hearing in which he faced calls to resign.",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Three-hour hearing, Megaspeed Singaporean company, allegations too slow to blacklist",
+   "verbatim": "Over three hours before the Senate Banking Committee, Lutnick pushed back on allegations that he was too slow to blacklist Megaspeed, a Singaporean company at the heart of the congressional inquiry.",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Lutnick said smuggling happens but he worked to close loopholes",
+   "verbatim": "Lutnick acknowledged that chip \"smuggling happens\", but insisted he had worked to close loopholes.",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Senators challenged why Megaspeed was added to entity list only last month",
+   "verbatim": "Senators from both parties challenged Lutnick over why his agency had waited until last month to add Megaspeed to the so-called US entity list",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Andy Kim called for Lutnick to resign",
+   "verbatim": "Democratic Senator Andy Kim of New Jersey went further, calling for Lutnick to resign.",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Tim Scott said Nvidia's board should testify next",
+   "verbatim": "Senate Banking Committee Chairman Tim Scott, a South Carolina Republican, said Nvidia's board should be next to testify.",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  }
+ ]
+}

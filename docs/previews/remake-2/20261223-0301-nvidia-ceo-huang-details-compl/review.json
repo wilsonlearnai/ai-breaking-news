@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and there is no raw English or blank area. One major problem: the portrait crop cuts off Jensen Huang's face, leaving only the mouth and a large jacket. This needs fixing before posting.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The portrait is cropped so the face is almost entirely cut off. Only the mouth and chin show at the top edge, and the jacket fills the frame. A reader can't tell this is Jensen Huang, so the photo doesn't support the headline.",
+   "fix": "Re-crop or reposition the photo so Jensen Huang's full face is visible in the upper half. Or use a different portrait that shows his head and shoulders."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

@@ -1,0 +1,78 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One concrete action: Huang says Nvidia will keep ownership of some AI chip systems.",
+ "slide_plan_reason": "The poster states only Huang's remark that Nvidia will retain ownership of some chip systems to curb illegal exports.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "黄仁勋称\nNvidia 将保留\n部分芯片所有权",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Jensen_Huang",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Jensen Huang face portrait Nvidia CEO",
+   "bg_query": "Nvidia headquarters Santa Clara",
+   "front_kind": "person",
+   "mood": "serious"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿，12月22日 —— Nvidia CEO Jensen Huang 称，公司将保留部分 AI chip 系统的所有权，并出租给客户，以便追踪其位置、防止非法出口。",
+  "Huang 在 No Priors podcast 上表示，公司正设立一名 chief compliance officer，该职位属管理团队并向董事会汇报。",
+  "Huang 说，Nvidia 将在供应链出现疑问之处保留系统所有权，从而能以实体和数码方式追踪芯片，直至报废。",
+  "「由于我们打造的技术很有价值，所以会出现漏洞（leakages）。」Huang 在 podcast 上说。",
+  "此前，Nvidia 已在11月下旬宣布计划增设 chief compliance officer 和国家安全主管。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "Nvidia will keep ownership of some AI chip systems and rent them to customers to track location and prevent illegal exports",
+   "verbatim": "Nvidia will keep ownership of some AI chip systems and rent them to customers so it can track their location and prevent illegal exports.",
+   "url": "https://www.channelnewsasia.com/world/nvidia-ceo-huang-details-compliance-overhaul-rebuild-trust-curb-export-leaks-6732626"
+  },
+  {
+   "claim": "Chief compliance officer reports to the board",
+   "verbatim": "Huang said the company is installing a chief compliance officer who sits on the management team and reports to the board.",
+   "url": "https://www.channelnewsasia.com/world/nvidia-ceo-huang-details-compliance-overhaul-rebuild-trust-curb-export-leaks-6732626"
+  },
+  {
+   "claim": "Ownership kept where supply-chain questions arise; physical and digital tracking",
+   "verbatim": "The company will keep ownership of systems wherever supply-chain questions arise, which lets it track the chips physically and digitally through disposal, Huang said on the podcast",
+   "url": "https://www.channelnewsasia.com/world/nvidia-ceo-huang-details-compliance-overhaul-rebuild-trust-curb-export-leaks-6732626"
+  },
+  {
+   "claim": "Huang quote on leakages",
+   "verbatim": "\"There's leakages as the technology that we build is valuable,\" Huang said.",
+   "url": "https://www.channelnewsasia.com/world/nvidia-ceo-huang-details-compliance-overhaul-rebuild-trust-curb-export-leaks-6732626"
+  },
+  {
+   "claim": "Earlier announcement in late November",
+   "verbatim": "Nvidia had already announced plans in late November to add a chief compliance officer and national security executives",
+   "url": "https://www.channelnewsasia.com/world/nvidia-ceo-huang-details-compliance-overhaul-rebuild-trust-curb-export-leaks-6732626"
+  },
+  {
+   "claim": "Podcast posted Tuesday Dec 22 on No Priors",
+   "verbatim": "Speaking on the No Priors podcast, posted on Tuesday (Dec 22), Huang said",
+   "url": "https://www.channelnewsasia.com/world/nvidia-ceo-huang-details-compliance-overhaul-rebuild-trust-curb-export-leaks-6732626"
+  }
+ ]
+}

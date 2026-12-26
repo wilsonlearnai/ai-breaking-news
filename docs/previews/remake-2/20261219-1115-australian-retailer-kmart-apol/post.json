@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "26 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Kmart 道歉\n客户姓名电邮\n遭网络攻击",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/tmp/dry/20261219-1115-australian-retailer-kmart-apol/web_961234c0.jpg",
+   "credit": "图片：theguardian.com",
+   "_src": "https://www.theguardian.com/australia-news/2024/oct/27/kmart-discount-store-profits-australia-big-w",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

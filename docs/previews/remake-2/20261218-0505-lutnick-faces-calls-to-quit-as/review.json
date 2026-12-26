@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The poster is mostly clean. The headline is fully readable, nothing is cut off, and there are no blank areas or stray English sentences. The Commerce Department building photo fits the story, and there is no face or watermark. The one small issue is that Lutnick's title is missing from the headline.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "The headline names only \"Lutnick\", with no first name or title. Readers outside the US may not know who this is, so the \"who\" is unclear.",
+   "fix": "Add the title, for example \"美国商务部长 Lutnick 否认须为 chip 走私负责\"."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

@@ -1,0 +1,74 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One concrete action: Lutnick told the Senate panel the \"trade team\" was responsible for the Megaspeed blacklist decision.",
+ "slide_plan_reason": "The poster states only Lutnick's attribution of responsibility for the Megaspeed blacklist decision, now naming Megaspeed.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Lutnick 称\nMegaspeed 黑名单\n归贸易团队决定",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Howard_Lutnick",
+   "source": "CNBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Howard Lutnick Commerce Secretary",
+   "bg_query": "United States Capitol",
+   "front_kind": "person",
+   "mood": "serious"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿，12月17日 —— 美国商务部长 Howard Lutnick 在参议院听证会上称，Megaspeed 列入贸易黑名单的决定应由“trade team”负责。",
+  "据 CNBC，Lutnick 反复把 Treasury Secretary Scott Bessent 和 U.S. Trade Representative Jamieson Greer 称为“trade team”，并表示他们负责该决定。CNBC 分析显示，他在证词中使用该词超过 36 次。",
+  "议员追问商务部为何直到 Nvidia 丑闻曝光后才把 Megaspeed 列入贸易黑名单。",
+  "Lutnick 还称，Bessent 在 11月13日接受 CNBC 访问时犯了“mistake”。",
+  "「他在电视上那样说是错的。」Lutnick 在听证会上对 Elizabeth Warren 说。",
+  "此前，Bessent 在该次访问中实际上指商务部未能把 Megaspeed 列入黑名单。",
+  "来源：CNBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "Lutnick blamed Bessent and Greer as the trade team responsible for the blacklist decision",
+   "verbatim": "Lutnick repeatedly referred to Bessent and U.S. Trade Representative Jamieson Greer as the \"trade team\" and said they were responsible for the decision.",
+   "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
+  },
+  {
+   "claim": "Lutnick used the term more than three dozen times",
+   "verbatim": "Lutnick used the term \"trade team\" more than three dozen times over the course of his testimony, according to a CNBC analysis.",
+   "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
+  },
+  {
+   "claim": "Lawmakers asked why Commerce didn't blacklist Megaspeed until after scandal",
+   "verbatim": "As lawmakers sought answers on why Commerce didn't put Megaspeed on a trade blacklist until after the Nvidia scandal broke",
+   "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
+  },
+  {
+   "claim": "Lutnick said Bessent was wrong in Nov. 13 interview",
+   "verbatim": "Lutnick also said Bessent made a \"mistake\" in a Nov. 13 interview with CNBC when he effectively blamed the Commerce Department for failing to blacklist Megaspeed.",
+   "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
+  },
+  {
+   "claim": "Quote to Warren",
+   "verbatim": "\"He was wrong when he said that on television,\" Lutnick told ranking member Sen. Elizabeth Warren",
+   "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
+  }
+ ]
+}

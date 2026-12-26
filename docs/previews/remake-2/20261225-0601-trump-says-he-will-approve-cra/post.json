@@ -1,0 +1,32 @@
+{
+ "meta": {
+  "date": "26 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Trump 称将签署\n限制中国获取\nAI chip 法案",
+   "layout": "poster",
+   "source": "The Guardian",
+   "cutout_kind": "person",
+   "photo": "/tmp/dry/20261225-0601-trump-says-he-will-approve-cra/web_9e9c7811.jpg",
+   "credit": "图片：abcnews.com",
+   "_src": "https://abcnews.com/Politics/vance-live-stream-hasans-execution-watching/story?id=137132178",
+   "crop": [
+    100,
+    50,
+    15
+   ],
+   "bg": "/tmp/dry/20261225-0601-trump-says-he-will-approve-cra/web_eccc6443.jpg",
+   "bg_credit": "背景：en.wikipedia.org",
+   "_bg_src": "https://en.wikipedia.org/wiki/United_States_Capitol_Complex",
+   "cutout": "/tmp/dry/20261225-0601-trump-says-he-will-approve-cra/cut_main.png",
+   "cut_geo": [
+    906,
+    14,
+    34
+   ]
+  }
+ ]
+}

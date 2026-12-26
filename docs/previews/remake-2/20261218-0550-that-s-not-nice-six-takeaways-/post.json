@@ -1,0 +1,32 @@
+{
+ "meta": {
+  "date": "26 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Lutnick 称\nMegaspeed 黑名单\n归贸易团队决定",
+   "layout": "poster",
+   "source": "CNBC",
+   "cutout_kind": "person",
+   "photo": "/tmp/dry/20261218-0550-that-s-not-nice-six-takeaways-/face_HowardLutnick.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/9/93/Howard_Lutnick_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "crop": [
+    100,
+    50,
+    15
+   ],
+   "bg": "/tmp/dry/20261218-0550-that-s-not-nice-six-takeaways-/web_9e4b054a.jpg",
+   "bg_credit": "背景：legendsofamerica.com",
+   "_bg_src": "https://www.legendsofamerica.com/state-capitols/",
+   "cutout": "/tmp/dry/20261218-0550-that-s-not-nice-six-takeaways-/cut_main.png",
+   "cut_geo": [
+    1138,
+    160,
+    -198
+   ]
+  }
+ ]
+}

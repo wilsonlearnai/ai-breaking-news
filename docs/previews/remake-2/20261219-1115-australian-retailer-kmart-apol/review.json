@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and fits, and the layout has no blank area. The photo fits the story. One problem: the Kmart logo is cropped at the top-left of the photo, so a cut-off wordmark must be fixed before posting.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The photo is a Kmart storefront. The red Kmart \"K\" logo is cropped at the top-left edge and the sign wordmark runs off the frame. A cut-off logo looks sloppy.",
+   "fix": "Use a photo where the Kmart sign is fully in frame, or re-crop so the logo isn't cut. Alternatively, pick a shot of the store interior or exterior without a cropped wordmark."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
