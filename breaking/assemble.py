@@ -273,6 +273,9 @@ def poster_images(s, pool, out, src_txt):
             nm = s["face"].replace("_", " ")
             mp = web_photo(f"{nm} {word} -court -trial -mugshot -arrest -indicted", out, who_ok=True, skip_text=LEGAL, exclude=recent_srcs(),
                            reject=lambda im: n_faces(im) != 1 or recently_used(im) or not cutout.usable(im))
+            if not mp:  # no photo from a fresh source page: accept the same page again, but never an image already used recently, before settling for the Wikipedia portrait (which may be smiling)
+                mp = web_photo(f"{nm} {word} -court -trial -mugshot -arrest -indicted", out, who_ok=True, skip_text=LEGAL,
+                               reject=lambda im: n_faces(im) != 1 or recently_used(im) or not cutout.usable(im))
             if mp:
                 ph = dict(mp, face=True); print("mood photo:", mood, mp.get("_src"), file=sys.stderr)
         if not ph: ph = face_photo(s["face"], out, src_txt)
