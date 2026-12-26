@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-26T12:05+08:00",
+ "generated_myt": "2026-12-26T12:10+08:00",
  "top": [
   {
    "key": "charles-christmas-eclipse-humanity-message",
@@ -11,7 +11,14 @@
   {
    "key": "cyber-incident-star",
    "headline": "cyber incident - The Star",
-   "score": 25,
+   "score": 29,
+   "bar": 12,
+   "outlets": 5
+  },
+  {
+   "key": "alarm-christmas-pope-sermon-sounds",
+   "headline": "Pope Leo sounds alarm about AI in Christmas sermon",
+   "score": 24,
    "bar": 12,
    "outlets": 4
   },
@@ -23,14 +30,7 @@
    "outlets": 3
   },
   {
-   "key": "alarm-christmas-pope-sermon-sounds",
-   "headline": "Pope Leo sounds alarm about AI in Christmas sermon",
-   "score": 20,
-   "bar": 12,
-   "outlets": 3
-  },
-  {
-   "key": "call-christmas-global-issues-wake",
+   "key": "call-christmas-global-issues-pope",
    "headline": "Pope Leo issues Christmas ‘wake-up’ call over AI and global wars",
    "score": 17,
    "bar": 12,
