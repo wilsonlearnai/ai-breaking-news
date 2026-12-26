@@ -1,0 +1,8 @@
+imgsearch serper: 'Samsung Taylor Texas fab' -> https://image.semiconductor.samsung.com/image/samsung/p6/semiconductor/sas/company/taylor/ (score 13.0, 7 passed)
+imgsearch serper: 'OpenAI headquarters' -> https://upload.wikimedia.org/wikipedia/commons/a/a7/1515_Third_Street.jpg?utm_source=en.wi (score 10.0, 4 passed)
+key set: True
+keys: ['searchParameters', 'images', 'credits'] | credits: 1 | results: 10
+first: {"title": "Austin | US Fab | Samsung Semiconductor Global", "imageUrl": "https://image.semiconductor.samsung.com/image/samsung/p6/semiconductor-us/sas/foundry_sas_austin_us_ogimage.png", "imageWidth": 1200, "imageHeight": 630, "thumbnailUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxIQhlxCFCJsWzDhu6nQf_qVK1GR9FJ854bLMds17UrQ&s=10", "thumbnailWidth": 617, "thumbnailHeight": 324, "so
+Samsung Taylor Texas fab -> {'credit': '图片：semiconductor.samsung.com', '_src': 'https://semiconductor.samsung.com/sas/company/taylor/', 'score': 13}
+OpenAI headquarters -> {'credit': '图片：en.wikipedia.org', '_src': 'https://en.wikipedia.org/wiki/OpenAI', 'score': 10}
+errors: []
