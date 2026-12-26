@@ -77,6 +77,31 @@ def ahash(im):
     g = im.convert("RGB").resize((8, 8)).convert("L"); px = list(g.tobytes()); m = sum(px) / 64
     return sum(1 << i for i, p in enumerate(px) if p > m)
 
+_RECENT = None
+CUR = ""  # this story's own post dir (its earlier render does not count as a reuse)
+
+def recent_hashes(days=7):
+    """Perceptual hashes of the non-face photos used by posts rendered in the last `days` days (posts/*/web_*.jpg, photo*.jpg)."""
+    global _RECENT
+    if _RECENT is None:
+        _RECENT = []
+        root = pathlib.Path(__file__).resolve().parent.parent / "posts"
+        cutoff = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)).strftime("%Y%m%d")
+        for d in sorted(root.glob("2*")) if root.exists() else []:
+            if d.name == CUR or d.name[:8] < cutoff or not (d / "post.json").exists(): continue
+            for f in list(d.glob("web_*.jpg")) + list(d.glob("photo*.jpg")):
+                try: _RECENT.append(ahash(Image.open(f)))
+                except Exception: pass
+    return _RECENT
+
+def recently_used(im):
+    """True when this picture (or a near-identical crop/resize) already ran on a post in the last 7 days. Named-person portraits are exempt (callers skip them)."""
+    try:
+        h = ahash(im)
+        return any(bin(h ^ r).count("1") <= 6 for r in recent_hashes())
+    except Exception:
+        return False
+
 def article_photos(out, names):
     cands = []
     bf = out / "bad_photos.json"  # photos the Reviewer rejected on an earlier render of this story
@@ -99,6 +124,8 @@ def article_photos(out, names):
             if isinstance(pre, Exception): raise pre
             im = pre
             if im.width < 800 or flat_card(im): continue
+            if recently_used(im) and not re.search(r"\b[A-Z][a-z]+ [A-Z][a-z]+\b", o.get('alt', '')):  # not captioned with a person's name (portraits may repeat)
+                print('photo skipped (already used on a recent post):', url[:80], file=sys.stderr); continue
             if im.width / im.height < 0.9: continue  # portrait article images are mostly magazine covers / posters / infographics
             h = ahash(im)
             dup = next((c for c in cands if bin(h ^ c["h"]).count("1") <= 6), None)
@@ -163,7 +190,9 @@ def web_photo(query, out, who_ok=False, exclude=(), reject=None):
     if not query: return None
     try:
         import imgsearch
-        return imgsearch.find(query, out, who_ok, (fetch, flat_card, n_faces), set(exclude), reject)
+        if who_ok: rj = reject  # named-person portraits may repeat
+        else: rj = (lambda im: recently_used(im) or (reject(im) if reject else False))
+        return imgsearch.find(query, out, who_ok, (fetch, flat_card, n_faces), set(exclude), rj)
     except Exception as e:
         print("web photo failed", e, file=sys.stderr); return None
 
@@ -231,6 +260,7 @@ def slide_txt(s):
 
 def main():
     out = pathlib.Path(sys.argv[1]).resolve()
+    global CUR; CUR = out.name
     d = json.loads((out / "draft.json").read_text("utf-8"))
     arts = json.loads((out / "sources.json").read_text("utf-8"))
     src_txt = " ".join(a["title"] + " " + a["text"] for a in arts)
