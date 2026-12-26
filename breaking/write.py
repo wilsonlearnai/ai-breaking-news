@@ -83,7 +83,7 @@ HARD RULES (never break):
 
 THE POSTER (one image: a photo fills the top, the headline sits in a black band below)
 - Pick the single most newsworthy fact that stands on its own: WHO + one striking number or concrete action. Write the headline as a news sentence (who did or suffered what), not a label: never a bare company name alone on the first line followed by a noun phrase (e.g. "Altman 护照资料\n因边境漏洞曝光"). Leave out background, other numbers, both sides and timelines. A reader must grasp the news in two seconds.
-- headline: 2 to 3 lines separated by \n, each at most 8 Chinese characters or 12 Latin characters. Declarative, never a question. Do NOT use [[ ]]. Keep numbers glued to their unit (US$2.5B, 2.9Wh). Specificity test: remove the names; if the headline would still fit another story, make it more specific.
+- headline: 2 to 3 lines separated by \n, each at most 8 Chinese characters or 12 Latin characters. Declarative, never a question. Line 1 = the actor + a strong, specific verb (宣布, 起诉, 削减, 收购, 下调, 停用), never 是/进行/发生. Keep a person's name when it identifies them (查尔斯国王, not 国王). When the fact is someone's own claim or account, keep the attribution in the headline ("OpenAI 称…", "据彭博", "指控"), never state it as plain fact. If a source gives a number worth a headline, use it in line 1 or 2; if not, do not force one. Do NOT use [[ ]]. Keep numbers glued to their unit (US$2.5B, 2.9Wh). Specificity test: remove the names; if the headline would still fit another story, make it more specific.
 - Allowed hook shapes (all must be in the sources): a specific number; a named actor + action; first / only / record only if a source says so; a contrast of two sourced facts.
 - Never: questions, opinion or "hot take", predictions, "你知道吗", scenes not in the sources, superlatives the source does not use, clickbait words (重磅, 震惊, 颠覆, 史上最, 炸裂, 疯了, 革命性). No call-to-action. No raw English sentences (only names and terms like AI, chip, CEO stay English).
 - kicker: "" ; body: [] (empty); teaser: ""; rows/cols/events: []; purpose: "announcement"; size 100.
@@ -150,6 +150,11 @@ def main():
     review = sys.argv[sys.argv.index("--review") + 1] if "--review" in sys.argv else ""
     if review:  # 👀 Reviewer sent it back: same sources, previous draft + the problems to fix
         return rewrite(out, json.loads(pathlib.Path(review).read_text("utf-8")))
+    if "--reuse-sources" in sys.argv and (out / "sources.json").exists():  # remake of an old post: same saved articles, no new fetch
+        arts = json.loads((out / "sources.json").read_text("utf-8"))
+        today = dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).strftime("%d %b %Y").upper()
+        data, usage = ask(f"Today in Malaysia: {today}.\n\nSOURCE ARTICLES:\n\n{src_text(arts)}\n\nWrite the poster JSON (one slide).")
+        return save(out, data, usage)
     MIN_REL = 0.4  # only articles that clearly match the story's main headline give facts and photos
     for s in sorted(cluster["sources"], key=lambda s: (not s["readable"], -s.get("rel", 1))):
         if s.get("rel", 1) < MIN_REL and s["outlet"] not in ("Reuters", "Bloomberg", "NYT"):
@@ -203,6 +208,18 @@ def ask(prompt):
         d2, u2 = (ask_api if os.environ.get("ANTHROPIC_API_KEY") else ask_subscription)(
             prompt + "\n\nYOUR LAST ANSWER WAS NOT A SINGLE POSTER. Answer again with format \"poster\" and exactly ONE slide: pick the single most newsworthy fact and drop the rest.")
         if ok(d2): data, usage = d2, u2
+    # headline lint (code, free): hard flags get ONE rewrite attempt, kept only if it has fewer flags; never holds a post
+    try:
+        from headline_lint import lint
+        hl = lambda d: lint(d["slides"][0]["headline"])[0] if d.get("verdict") == "post" and d.get("slides") else []
+        flags = hl(data)
+        if flags:
+            print("headline flags:", flags, file=sys.stderr)
+            d3, u3 = (ask_api if os.environ.get("ANTHROPIC_API_KEY") else ask_subscription)(
+                prompt + "\n\nYOUR HEADLINE BROKE THESE RULES: " + "; ".join(flags) + ". Answer again, same story and facts, with a corrected headline.")
+            if ok(d3) and len(hl(d3)) < len(flags): data, usage = d3, u3
+    except ImportError:
+        pass
     return data, usage
 
 def save(out, data, usage):

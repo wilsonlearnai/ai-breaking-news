@@ -2,7 +2,7 @@ name: mood-demo
 # Preview only (nothing posted): push dryrun-requests/mood-<n>.json {"people":["Donald_Trump"],"moods":["angry","happy"]}. Result: docs/previews/mood-<n>/
 on:
   push:
-    branches: [main, mood-test]
+    branches: [main, remake-test]
     paths: ["dryrun-requests/mood-*.json"]
 permissions:
   contents: write

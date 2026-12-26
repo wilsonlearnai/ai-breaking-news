@@ -44,7 +44,7 @@ def _py(*a):
 
 def last(r): return json.loads(r.stdout.strip().splitlines()[-1]) if r.stdout.strip() else {}
 
-def one(cl, out):
+def one(cl, out, reuse=False):
     _TL.t = {}
     out.mkdir(parents=True, exist_ok=True)
     (out / "cluster.json").write_text(json.dumps(cl, ensure_ascii=False, indent=1), "utf-8")
@@ -56,7 +56,7 @@ def one(cl, out):
                        "age_h": cl.get("age_h"), "readable": [s["outlet"] for s in cl["sources"] if s.get("readable")], "unreadable": [s["outlet"] for s in cl["sources"] if not s.get("readable")],
                        "seen_similar": [k for k in sk if watch.similar_key(cl["key"], k)], "live_candidate": bool(live), "lane": live[0]["lane"] if live else None}
     except Exception as e: res["gate"] = {"error": str(e)[:150]}
-    w = py(ROOT / "breaking/write.py", out / "cluster.json", out)
+    w = py(ROOT / "breaking/write.py", out / "cluster.json", out, *(["--reuse-sources"] if reuse else []))
     if w.returncode: return {**res, "result": "writer error", "why": (w.stderr or w.stdout).strip()[-300:]}
     wr = last(w)
     if wr.get("verdict") == "skip": return {**res, "result": "skipped", "why": wr.get("skip_reason")}
@@ -97,6 +97,21 @@ def main():
     done = {q.name for d in skip for q in pathlib.Path(d).glob("*") if q.is_dir()}
     T0 = time.time()
     now = dt.datetime.now(dt.timezone.utc)
+    fp = a[a.index("--from-posts") + 1].split(",") if "--from-posts" in a else []
+    if fp:  # remake old posts from their saved sources (nothing fetched, nothing posted)
+        a = [x for i, x in enumerate(a) if x != "--from-posts" and (i == 0 or a[i - 1] != "--from-posts")]
+        import shutil
+        from concurrent.futures import ThreadPoolExecutor as TPE
+        def rm(d):
+            src = ROOT / "posts" / d; out = outdir / d[:44]; out.mkdir(parents=True, exist_ok=True)
+            for f in ("sources.json", "og_images.json", "cluster.json"): shutil.copy(src / f, out / f)
+            cl = json.loads((out / "cluster.json").read_text("utf-8")); res = one(cl, out, reuse=True); res["dir"] = out.name; res["remake_of"] = d
+            tg_preview(res, out); return res
+        summary = []
+        with TPE(int(os.environ.get("DRY_WORKERS", "4"))) as ex:
+            for r in ex.map(rm, fp):
+                summary.append(r); (outdir / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1), "utf-8")
+        return
     items = [i for i in watch.fetch_all() if (now - dt.datetime.fromisoformat(i["date"])).total_seconds() < hours * 3600]
     cl = [watch.score(c, now) for c in watch.cluster(items)]
     cl = [c for c in cl if c["tech"] >= 3 and any(s["readable"] for s in c["sources"])]
