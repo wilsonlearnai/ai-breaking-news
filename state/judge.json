@@ -1,11 +1,4 @@
 {
- "additional-exclusive-openai-resistance-sources": {
-  "breaking": true,
-  "type": "funding",
-  "audience_fit": 4,
-  "reason": "Exclusive: banks resist OpenAI's request for more credit, per sources.",
-  "outlets": 4
- },
  "billion-exclusive-google-schools-settlement": {
   "breaking": true,
   "type": "legal",
@@ -2098,5 +2091,12 @@
   "audience_fit": 3,
   "reason": "Police and CSA say recent data breaches used AI tools by overseas threat actors.",
   "outlets": 2
+ },
+ "chinese-firms-hack-payment-powered": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "AI-assisted hack hit 50+ Chinese payment firms, reported by Caixin hours ago.",
+  "outlets": 4
  }
 }

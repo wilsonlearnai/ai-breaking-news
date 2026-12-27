@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-27T16:11+08:00",
+ "generated_myt": "2026-12-27T16:15+08:00",
  "top": [
   {
    "key": "coinbase-corporate-exploited-hackers-steal",
@@ -9,9 +9,16 @@
    "outlets": 7
   },
   {
-   "key": "caixin-chinese-firms-payment-powered",
-   "headline": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
-   "score": 22.4,
+   "key": "chinese-firms-hack-payment-powered",
+   "headline": "AI-powered hack hits over 50 Chinese payment firms: Report",
+   "score": 26.3,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "australian-customers-cyberattack-electrolux-online",
+   "headline": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
+   "score": 23.9,
    "bar": 12,
    "outlets": 3
   },
@@ -19,13 +26,6 @@
    "key": "accounts-caixin-christmas-cyberattacks-payment",
    "headline": "China Payment Accounts Hit in Christmas Eve Cyberattacks: Caixin",
    "score": 18,
-   "bar": 12,
-   "outlets": 2
-  },
-  {
-   "key": "australian-customers-cyberattack-electrolux-online",
-   "headline": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
-   "score": 16.0,
    "bar": 12,
    "outlets": 2
   },

@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and has a strong hook. The background photo is a Caixin Media storefront with a visible, cropped logo, and it does not match the payment-company hack story. Replace the photo.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The photo is a Caixin Media office storefront with the Caixin sign and logo prominent. It is a media company's building, not the hacked payment companies. It makes the story look like it is about Caixin, and the 'Caixin' sign is cropped at the right edge. The photo also carries a bloomberg.com credit.",
+   "fix": "Replace it with a photo that fits the story, such as a generic payment, fintech, cyber-security or data-centre image. Avoid photos with readable brand signs or logos."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
