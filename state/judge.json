@@ -1,11 +1,4 @@
 {
- "agents-brands-launches-personal-shopping": {
-  "breaking": false,
-  "type": "launch",
-  "audience_fit": 2,
-  "reason": "Adobe enterprise AI agent launch is a niche, minor product update.",
-  "outlets": 2
- },
  "apple-capping-gives-reasons-users": {
   "breaking": false,
   "type": "analysis",
@@ -2097,6 +2090,13 @@
   "type": "analysis",
   "audience_fit": 1,
   "reason": "Opinion manifesto about AI inevitability; no new concrete event.",
+  "outlets": 1
+ },
+ "collide-concerns.-export-portfolio-positioning": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Portfolio positioning commentary on year-end rally; opinion, no concrete new event.",
   "outlets": 1
  }
 }
