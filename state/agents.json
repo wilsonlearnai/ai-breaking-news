@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-27T22:51:32+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52125505486",
+ "generated_myt": "2026-12-27T23:28:22+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52129857027",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-27T22:51:32+08:00",
-   "secs": 28.1,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Dedicated cryptanalysis safeguards : not breaking, research, fit 2, 1 outlet(s) | Some Claude Code on",
-   "story_id": null
+   "last_myt": "2026-12-27T23:26:26+08:00",
+   "secs": 21.5,
+   "action": "Picked: Maybank Singapore hit by cyberattack; unauthorised fund transfers total $227,000 (2 outlet(s), AI: security 5/5)",
+   "story_id": "20261227-2326-maybank-singapore-hit-by-cyberattack-una"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-27T18:21:41+08:00",
-   "secs": 21.2,
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is that SPF and CSA say recent Singapore data breaches used AI-enabled to · One authority-confirm",
-   "story_id": "20261227-1821-recent-data-breaches-involved-use-of-ai"
+   "last_myt": "2026-12-27T23:28:12+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261227-2326-maybank-singapore-hit-by-cyberattack-una"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-27T18:21:41+08:00",
+   "last_myt": "2026-12-27T23:28:12+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261227-1821-recent-data-breaches-involved-use-of-ai"
+   "story_id": "20261227-2326-maybank-singapore-hit-by-cyberattack-una"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-27T18:22:11+08:00",
-   "secs": 18.1,
+   "last_myt": "2026-12-27T23:27:58+08:00",
+   "secs": 65.7,
    "action": "Rendered 1 slides",
-   "story_id": "20261227-1821-recent-data-breaches-involved-use-of-ai"
+   "story_id": "20261227-2326-maybank-singapore-hit-by-cyberattack-una"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-27T18:22:14+08:00",
-   "secs": 2.9,
-   "action": "Looks good",
-   "story_id": "20261227-1821-recent-data-breaches-involved-use-of-ai"
+   "status": "held",
+   "last_myt": "2026-12-27T23:28:22+08:00",
+   "secs": 5.7,
+   "action": "Held: slide 1 bad_photo: The large Maybank wordmark at the top of the photo is cropped at the top edge. The BREAKING NEWS badge also covers its la",
+   "story_id": "20261227-2326-maybank-singapore-hit-by-cyberattack-una"
   },
   "publisher": {
    "status": "ok",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-27T13:16:05+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · no story above the bar",
-   "secs": 14.2,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-27T15:10:42+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "24/32 feeds ok · no story above the bar",
-   "secs": 564.2,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-27T15:16:02+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · no story above the bar",
-   "secs": 14.1,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-27T16:16:23+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: AI-powered hack hits over 50 Chinese payment firms: Report (4 outlet(s), AI: security 4/5)",
-   "secs": 25.4,
-   "story_id": "20261227-1615-ai-powered-hack-hits-over-50-chinese-pay"
-  },
-  {
-   "at": "2026-12-27T16:16:43+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single striking number is more than 50 payment firms breached by AI-powered hackers. · One poster states the hack on ove",
-   "secs": 14.9,
-   "story_id": "20261227-1615-ai-powered-hack-hits-over-50-chinese-pay"
-  },
-  {
-   "at": "2026-12-27T16:16:43+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261227-1615-ai-powered-hack-hits-over-50-chinese-pay"
-  },
-  {
-   "at": "2026-12-27T16:17:10+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 17.0,
-   "story_id": "20261227-1615-ai-powered-hack-hits-over-50-chinese-pay"
-  },
-  {
-   "at": "2026-12-27T16:17:15+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The photo is a Caixin Media office storefront with the Caixin sign and logo prominent. It is a media",
-   "secs": 4.9,
-   "story_id": "20261227-1615-ai-powered-hack-hits-over-50-chinese-pay"
-  },
   {
    "at": "2026-12-27T16:17:23+08:00",
    "agent": "writer",
@@ -525,6 +461,70 @@
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Dedicated cryptanalysis safeguards : not breaking, research, fit 2, 1 outlet(s) | Some Claude Code on",
    "secs": 28.1,
    "story_id": null
+  },
+  {
+   "at": "2026-12-27T23:26:26+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Maybank Singapore hit by cyberattack; unauthorised fund transfers total $227,000 (2 outlet(s), AI: security 5/5)",
+   "secs": 21.5,
+   "story_id": "20261227-2326-maybank-singapore-hit-by-cyberattack-una"
+  },
+  {
+   "at": "2026-12-27T23:26:41+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The 138 customers and S$227,000 in unauthorised transfers are the concrete figures of the breach. · One poster states the br",
+   "secs": 9.8,
+   "story_id": "20261227-2326-maybank-singapore-hit-by-cyberattack-una"
+  },
+  {
+   "at": "2026-12-27T23:26:41+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Our investigations are ongoing in consultation wit' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261227-2326-maybank-singapore-hit-by-cyberattack-una"
+  },
+  {
+   "at": "2026-12-27T23:27:58+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 65.7,
+   "story_id": "20261227-2326-maybank-singapore-hit-by-cyberattack-una"
+  },
+  {
+   "at": "2026-12-27T23:28:04+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'Our investigations are ongoing in consultation",
+   "secs": 5.6,
+   "story_id": "20261227-2326-maybank-singapore-hit-by-cyberattack-una"
+  },
+  {
+   "at": "2026-12-27T23:28:12+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261227-2326-maybank-singapore-hit-by-cyberattack-una"
+  },
+  {
+   "at": "2026-12-27T23:28:12+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261227-2326-maybank-singapore-hit-by-cyberattack-una"
+  },
+  {
+   "at": "2026-12-27T23:28:22+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Held: slide 1 bad_photo: The large Maybank wordmark at the top of the photo is cropped at the top edge. The BREAKING NEWS badge also covers its la",
+   "secs": 5.7,
+   "story_id": "20261227-2326-maybank-singapore-hit-by-cyberattack-una"
   }
  ]
 }

@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and has a clear who and striking fact. The photo has a cut-off, badge-covered Maybank wordmark, which must be fixed.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The large Maybank wordmark at the top of the photo is cropped at the top edge. The BREAKING NEWS badge also covers its last letters, so the logo reads as cut off ('Mayb...'). The photo also looks like a Malaysian ATM bank-branch shot (Malay signage), not a Singapore one.",
+   "fix": "Use a photo without a large cropped logo or wordmark, for example a Singapore branch or a generic cyber-theft image. Otherwise recrop so the wordmark is fully visible and not covered by the badge."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

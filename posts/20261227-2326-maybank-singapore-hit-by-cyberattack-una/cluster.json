@@ -1,0 +1,43 @@
+{
+ "key": "cyberattack-maybank-singapore-transfers-unauthorised",
+ "score": 18.8,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.2,
+ "headline": "Maybank Singapore hit by cyberattack; unauthorised fund transfers total $227,000",
+ "first_seen": "2026-12-27T15:13:00+00:00",
+ "sources": [
+  {
+   "outlet": "Straits Times Tech",
+   "title": "Maybank Singapore hit by cyberattack; unauthorised fund transfers total $227,000",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWk5jT1ZvNVB0RURNQjJaX2sxUFJsS0VaZ0Y4eGJRaXNLRW1xcHcxb1ByNHV0TC1ZWjhrRHRiclFFM3RvM3YtdVRLVF9GbXowQVBOaktibkxNdDFrLVk3dUw3M3lmdEgzdTJiUGRPS1J6c0FtLV9BVzVvS3Q5YlVybkVjcmozN2lGcFp4SUVXTW5za19aaXlWREJDQVgzdW1ROWtUc0s0MGxCQUF0QS1IM0c0T2VobFU?oc=5",
+   "date": "2026-12-27T15:13:00+00:00",
+   "summary": "Maybank Singapore hit by cyberattack; unauthorised fund transfers total $227,000 The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.67
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "Maybank Singapore hit by cyber breach; S$227,000 in unauthorised fund transfers detected",
+   "url": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401",
+   "date": "2026-12-27T15:17:32+00:00",
+   "summary": "Maybank said it has reached out to customers whose accounts were affected and will reimburse those who incurred unauthorised fund transfers due to the incident.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--f9vz1CQ2--/c_crop,h_449,w_799,x_1,y_1/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-08-03T055020Z_1_LYNXMPEM720E0_RTROPTP_3_MAYBANK-STAKE-MAYBANK-AGEAS.JPG?itok=pJ4Gmx-N",
+   "readable": true,
+   "rel": 0.67
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "Maybank Singapore cyberattack caused unauthorised transfers; Maybank is Malaysian-linked, affects customers' money.",
+  "outlets": 2
+ }
+}

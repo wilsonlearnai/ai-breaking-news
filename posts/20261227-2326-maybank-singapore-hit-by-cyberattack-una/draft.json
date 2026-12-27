@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "138 名客户被未经授权转走 S$227,000 是这起事件最具体的数字。",
+ "slide_plan_reason": "一张海报只讲一个事实：Maybank Singapore 138 名客户被转走 S$227,000。",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Maybank 新加坡\n遭网络入侵\n被转走S$227,000",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / The Straits Times",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Maybank Singapore branch",
+   "bg_query": "Maybank2u SG web banking",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "新加坡，12月27日 —— Maybank 星期日（12月27日）表示，Maybank Singapore 遭遇网络安全事件，138 名客户的账户出现未经授权转账，总额 S$227,000。",
+  "约 1,160 名 Maybank Singapore 客户受到影响。事件涉及 Maybank2u SG 网络银行平台，该平台的网络银行服务自星期五起受到限制。",
+  "Maybank 表示，银行在 12月24日 发现部分客户账户出现异常活动和交易。Mobile banking、card 和 ATM 服务仍可使用。",
+  "Maybank 已联系受影响的客户，并将赔偿因事件遭到未经授权转账的客户。",
+  "Maybank 表示，调查仍在进行，并正与 Monetary Authority of Singapore、Cyber Security Agency of Singapore 和 Singapore Police Force 协商，同时检讨安全保障措施。",
+  "来源：CNA / The Straits Times"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Maybank"
+ ],
+ "facts": [
+  {
+   "claim": "About 1,160 customers affected, 138 with unauthorised transfers totalling S$227,000, announced Dec 27",
+   "verbatim": "Around 1,160 Maybank Singapore customers were affected by a cybersecurity incident, with 138 experiencing unauthorised fund transfers totalling S$227,000, the bank said on Sunday (Dec 27).",
+   "url": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401"
+  },
+  {
+   "claim": "Maybank2u SG affected and access restricted since Friday",
+   "verbatim": "the cybersecurity incident affected its Maybank2u SG web banking platform, with web banking access having been restricted since Friday.",
+   "url": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401"
+  },
+  {
+   "claim": "Unusual activity detected Dec 24",
+   "verbatim": "it had detected unusual activities and transactions on the accounts of some individual customers on Dec 24.",
+   "url": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401"
+  },
+  {
+   "claim": "Other services remain available",
+   "verbatim": "Mobile banking, card and ATM services remain available, it added.",
+   "url": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401"
+  },
+  {
+   "claim": "Reimbursement",
+   "verbatim": "will reimburse those who incurred unauthorised fund transfers due to the incident.",
+   "url": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401"
+  },
+  {
+   "claim": "Investigations ongoing with regulators",
+   "verbatim": "Our investigations are ongoing in consultation with the Monetary Authority of Singapore, Cyber Security Agency of Singapore and the Singapore Police Force as we review our security safeguards,",
+   "url": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401"
+  }
+ ]
+}

@@ -1,11 +1,4 @@
 {
- "commerce-lutnick-questions-scandal-secretary": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 3,
-  "reason": "Preview of upcoming Senate testimony; questions list, not a concrete new event.",
-  "outlets": 1
- },
  "billion-chipmaking-expand-operations-samsung": {
   "breaking": true,
   "type": "deal",
@@ -2098,5 +2091,12 @@
   "audience_fit": 2,
   "reason": "Niche technical safeguards post from DeepMind; no major concrete event described.",
   "outlets": 1
+ },
+ "cyberattack-maybank-singapore-transfers-unauthorised": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "Maybank Singapore cyberattack caused unauthorised transfers; Maybank is Malaysian-linked, affects customers' money.",
+  "outlets": 2
  }
 }

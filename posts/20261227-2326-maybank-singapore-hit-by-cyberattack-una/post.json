@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "27 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Maybank 新加坡\n遭网络入侵\n被转走S$227,000",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261227-2326-maybank-singapore-hit-by-cyberattack-una/photo1.jpg",
+   "credit": "图片：CNA Tech",
+   "_src": "https://dam.mediacorp.sg/image/upload/s--2uy9dCnm--/c_crop,h_449,w_799,x_1,y_1/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-08-03T055020Z_1_LYNXMPEM720E0_RTROPTP_3_MAYBANK-STAKE-MAYBANK-AGEAS.JPG?itok=6oF0H8it",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}
