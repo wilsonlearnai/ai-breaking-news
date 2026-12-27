@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-28T01:26:22+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52144748716",
+ "generated_myt": "2026-12-28T01:51:09+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52147783517",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-28T01:26:22+08:00",
-   "secs": 14.0,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Dedicated cryptanalysis safeguards : not breaking, research, fit 2, 1 outlet(s) | Some Claude Code on",
+   "last_myt": "2026-12-28T01:51:09+08:00",
+   "secs": 19.0,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Some Claude Code on the web and Cla: breaking, security, fit 3, 1 outlet(s) | Dedicated cryptanalysis",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-27T18:06:54+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 11.2,
-   "story_id": "20261227-1805-ai-powered-hack-hits-over-50-chinese-pay"
-  },
   {
    "at": "2026-12-27T18:06:58+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Dedicated cryptanalysis safeguards : not breaking, research, fit 2, 1 outlet(s) | Some Claude Code on",
    "secs": 14.0,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-28T01:51:09+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Some Claude Code on the web and Cla: breaking, security, fit 3, 1 outlet(s) | Dedicated cryptanalysis",
+   "secs": 19.0,
    "story_id": null
   }
  ]
