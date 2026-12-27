@@ -1,0 +1,43 @@
+{
+ "key": "business-cellphone-cyberattack-digital-vodafone",
+ "score": 13.5,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.5,
+ "headline": "UK's biggest cellphone company Vodafone says digital business hit by a cyberattack",
+ "first_seen": "2026-12-27T15:29:00+00:00",
+ "sources": [
+  {
+   "outlet": "Outage news",
+   "title": "UK's biggest cellphone company Vodafone says digital business hit by a cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPb0gwNFd2T3B2YUk1NVpFVThKbE5YYlppamh6elU0YTRERXVVN2RnUlZQYkRyRGtpNXJ6bXdEekJMajRoVXd3ZmhvUjlDRmlDMlh2MTFFeWYzQ0tKcGQxQ2NHRG5RLWhkN1MwcG91X1FZQ2pTVjFuenNHX2JKUUZCaDFyM3lndlZ0LU40TjdqSE1yTHRMeEc1bzJ2enEwX2hkYzZHbldhRG9TUzlURnpMaVphODBYRFZMSzZwSG1kMkJrV0FmaEZkOU14WkxxVThvbmdGajk2cnhkczIyb0tJN2RqSzNVcHlSSzdrek9XS1dzX2kxMVBUeWt6MkpOZ9IB_gFBVV95cUxPb0gwNFd2T3B2YUk1NVpFVThKbE5YYlppamh6elU0YTRERXVVN2RnUlZQYkRyRGtpNXJ6bXdEekJMajRoVXd3ZmhvUjlDRmlDMlh2MTFFeWYzQ0tKcGQxQ2NHRG5RLWhkN1MwcG91X1FZQ2pTVjFuenNHX2JKUUZCaDFyM3lndlZ0LU40TjdqSE1yTHRMeEc1bzJ2enEwX2hkYzZHbldhRG9TUzlURnpMaVphODBYRFZMSzZwSG1kMkJrV0FmaEZkOU14WkxxVThvbmdGajk2cnhkczIyb0tJN2RqSzNVcHlSSzdrek9XS1dzX2kxMVBUeWt6MkpOZw?oc=5",
+   "date": "2026-12-27T15:29:00+00:00",
+   "summary": "UK's biggest cellphone company Vodafone says digital business hit by a cyberattack The Economic Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.66
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "Vodafone hit by cyberattack before Christmas, Times reports",
+   "url": "https://www.channelnewsasia.com/business/vodafone-hit-cyberattack-christmas-times-reports-6738431",
+   "date": "2026-12-27T15:38:30+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--Kp-9ar_i--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-27T154430Z_2_LYNXMPEMBQ099_RTROPTP_3_VODAFONE-M-A-HUTCHISON.JPG?itok=s266bdhK",
+   "readable": true,
+   "rel": 0.66
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Vodafone reports cyberattack on its digital business, just 30 minutes ago; telecom security incident.",
+  "outlets": 2
+ }
+}

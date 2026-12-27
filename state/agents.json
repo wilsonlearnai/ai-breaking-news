@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-27T23:31:22+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52130491179",
+ "generated_myt": "2026-12-27T23:57:23+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52133552242",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-27T23:31:22+08:00",
-   "secs": 27.5,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Dedicated cryptanalysis safeguards : not breaking, research, fit 2, 1 outlet(s) | Some Claude Code on",
-   "story_id": null
+   "last_myt": "2026-12-27T23:56:26+08:00",
+   "secs": 25.4,
+   "action": "Picked: UK's biggest cellphone company Vodafone says digital business hit by a cyberattack (2 outlet(s), AI: security 4/5)",
+   "story_id": "20261227-2356-uk-s-biggest-cellphone-company-vodafone"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-27T23:28:12+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261227-2326-maybank-singapore-hit-by-cyberattack-una"
+   "last_myt": "2026-12-27T23:56:42+08:00",
+   "secs": 11.1,
+   "action": "Wrote 1 poster + caption (numbers · The single fact is Vodafone being hit by a cyberattack before Christmas. · One poster states the attack and the limited cust",
+   "story_id": "20261227-2356-uk-s-biggest-cellphone-company-vodafone"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-27T23:28:12+08:00",
+   "last_myt": "2026-12-27T23:56:42+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261227-2326-maybank-singapore-hit-by-cyberattack-una"
+   "story_id": "20261227-2356-uk-s-biggest-cellphone-company-vodafone"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-27T23:27:58+08:00",
-   "secs": 65.7,
+   "last_myt": "2026-12-27T23:57:20+08:00",
+   "secs": 22.7,
    "action": "Rendered 1 slides",
-   "story_id": "20261227-2326-maybank-singapore-hit-by-cyberattack-una"
+   "story_id": "20261227-2356-uk-s-biggest-cellphone-company-vodafone"
   },
   "reviewer": {
-   "status": "held",
-   "last_myt": "2026-12-27T23:28:22+08:00",
-   "secs": 5.7,
-   "action": "Held: slide 1 bad_photo: The large Maybank wordmark at the top of the photo is cropped at the top edge. The BREAKING NEWS badge also covers its la",
-   "story_id": "20261227-2326-maybank-singapore-hit-by-cyberattack-una"
+   "status": "ok",
+   "last_myt": "2026-12-27T23:57:23+08:00",
+   "secs": 3.1,
+   "action": "Looks good",
+   "story_id": "20261227-2356-uk-s-biggest-cellphone-company-vodafone"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-27T16:17:25+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.0,
-   "story_id": "20261227-1615-ai-powered-hack-hits-over-50-chinese-pay"
-  },
-  {
-   "at": "2026-12-27T16:17:31+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261227-1615-ai-powered-hack-hits-over-50-chinese-pay"
-  },
-  {
-   "at": "2026-12-27T16:21:25+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · no story above the bar",
-   "secs": 18.1,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-27T18:02:09+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: AI-powered hack hits over 50 Chinese payment firms: Report (4 outlet(s), AI: security 4/5)",
-   "secs": 57.3,
-   "story_id": "20261227-1801-ai-powered-hack-hits-over-50-chinese-pay"
-  },
-  {
-   "at": "2026-12-27T18:02:28+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single striking number is more than 50 Chinese payment firms hit by an AI-powered hack. · One poster states the 50+ paym",
-   "secs": 13.9,
-   "story_id": "20261227-1801-ai-powered-hack-hits-over-50-chinese-pay"
-  },
   {
    "at": "2026-12-27T18:02:28+08:00",
    "agent": "checker",
@@ -525,6 +485,46 @@
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Dedicated cryptanalysis safeguards : not breaking, research, fit 2, 1 outlet(s) | Some Claude Code on",
    "secs": 27.5,
    "story_id": null
+  },
+  {
+   "at": "2026-12-27T23:56:26+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: UK's biggest cellphone company Vodafone says digital business hit by a cyberattack (2 outlet(s), AI: security 4/5)",
+   "secs": 25.4,
+   "story_id": "20261227-2356-uk-s-biggest-cellphone-company-vodafone"
+  },
+  {
+   "at": "2026-12-27T23:56:42+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single fact is Vodafone being hit by a cyberattack before Christmas. · One poster states the attack and the limited cust",
+   "secs": 11.1,
+   "story_id": "20261227-2356-uk-s-biggest-cellphone-company-vodafone"
+  },
+  {
+   "at": "2026-12-27T23:56:42+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261227-2356-uk-s-biggest-cellphone-company-vodafone"
+  },
+  {
+   "at": "2026-12-27T23:57:20+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 22.7,
+   "story_id": "20261227-2356-uk-s-biggest-cellphone-company-vodafone"
+  },
+  {
+   "at": "2026-12-27T23:57:23+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.1,
+   "story_id": "20261227-2356-uk-s-biggest-cellphone-company-vodafone"
   }
  ]
 }

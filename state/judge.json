@@ -1,11 +1,4 @@
 {
- "billion-chipmaking-expand-operations-samsung": {
-  "breaking": true,
-  "type": "deal",
-  "audience_fit": 5,
-  "reason": "Samsung boosts US chip investment to $133B for three new plants.",
-  "outlets": 2
- },
  "anthropic-devices-operate-partner-standard": {
   "breaking": true,
   "type": "deal",
@@ -2097,6 +2090,13 @@
   "type": "security",
   "audience_fit": 5,
   "reason": "Maybank Singapore cyberattack caused unauthorised transfers; Maybank is Malaysian-linked, affects customers' money.",
+  "outlets": 2
+ },
+ "business-cellphone-cyberattack-digital-vodafone": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Vodafone reports cyberattack on its digital business, just 30 minutes ago; telecom security incident.",
   "outlets": 2
  }
 }

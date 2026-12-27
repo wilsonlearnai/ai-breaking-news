@@ -1,0 +1,55 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single fact is Vodafone being hit by a cyberattack before Christmas.",
+ "slide_plan_reason": "One poster states the attack and the limited customer information affected, as reported by the Times.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Vodafone 圣诞前\n遭网络攻击\n客户资料受影响",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / CNA / The Times",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Vodafone store",
+   "bg_query": "Vodafone headquarters Newbury",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月27日 —— 据 Times 周日报道，Vodafone 在圣诞节前遭到网络攻击。",
+  "报道称，Vodafone 表示部分客户的有限信息受到影响。",
+  "Reuters 表示暂时无法核实这份报道。Vodafone 未立即回应 Reuters 在非办公时间提出的置评请求。",
+  "来源：Reuters / CNA / The Times"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Vodafone hit by cyberattack before Christmas; limited information about some customers compromised, per Times",
+   "verbatim": "Vodafone was hit by a cyberattack before Christmas that it said compromised limited information about some customers, the Times reported on Sunday.",
+   "url": "https://www.channelnewsasia.com/business/vodafone-hit-cyberattack-christmas-times-reports-6738431"
+  },
+  {
+   "claim": "Reuters could not verify; Vodafone did not respond",
+   "verbatim": "Reuters could not immediately verify the report. Vodafone did not immediately respond to Reuters request for comment outside regular business hours.",
+   "url": "https://www.channelnewsasia.com/business/vodafone-hit-cyberattack-christmas-times-reports-6738431"
+  }
+ ]
+}
