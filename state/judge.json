@@ -1,11 +1,4 @@
 {
- "billion-exclusive-google-schools-settlement": {
-  "breaking": true,
-  "type": "legal",
-  "audience_fit": 5,
-  "reason": "Google to pay $1B in FTC settlement and let schools opt out of AI mode.",
-  "outlets": 4
- },
  "anxiety-existential-layoff-moves-worries": {
   "breaking": false,
   "type": "analysis",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "SK Hynix begins HBM4E production, key AI chip memory; widely covered including Malaysian outlets.",
   "outlets": 9
+ },
+ "claude-code-cowork-sessions-unresponsive": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Fresh Claude Code/Cowork outage affecting some sessions; limited scope, still under investigation.",
+  "outlets": 1
  }
 }
