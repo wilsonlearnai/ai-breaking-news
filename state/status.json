@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-27T18:12+08:00",
+ "generated_myt": "2026-12-27T19:11+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-27T18:10+08:00",
+ "last_run_myt": "2026-12-27T19:10+08:00",
  "runs_24h": 293,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 8,
-  "ready": 1
+  "ready": 2,
+  "held": 8
  },
  "stories": [
-  {
-   "at": "2026-12-26T18:46+08:00",
-   "status": "held",
-   "headline": "Malaysia Immigration System Outage Disrupts 114 Checkpoints Nationwide",
-   "why": "no real photo found for the poster"
-  },
   {
    "at": "2026-12-27T07:15+08:00",
    "status": "ready",
@@ -65,6 +59,18 @@
    "status": "held",
    "headline": "AI-powered hack hits over 50 Chinese payment firms: Report",
    "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-27T18:15+08:00",
+   "status": "held",
+   "headline": "AI-powered hack hits over 50 Chinese payment firms: Report",
+   "why": "no real photo found for the poster"
+  },
+  {
+   "at": "2026-12-27T18:21+08:00",
+   "status": "ready",
+   "headline": "Recent data breaches involved use of AI agentic offensive frameworks such as Artex: Police, CSA",
+   "why": ""
   }
  ],
  "failing_feeds": {},
