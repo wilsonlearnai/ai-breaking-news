@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "27 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "AI 黑客攻破\n逾50家中国\n支付公司",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261227-1815-ai-powered-hack-hits-over-50-chinese-pay/web_06e6fac8.jpg",
+   "credit": "图片：kingdee.com",
+   "_src": "https://www.kingdee.com/global/careers/",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

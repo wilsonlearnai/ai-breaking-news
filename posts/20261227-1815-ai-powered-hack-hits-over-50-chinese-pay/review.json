@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and has a clear hook. The layout is fine. The problem is the photo: it is a generic office-meeting shot from a software firm's site, and it does not match a story about AI hackers attacking payment companies.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is a generic meeting-room photo of people at laptops, apparently from a software company's own site (kingdee.com). It shows nothing about hackers, a cyberattack or payment companies, and it implies the named company was involved. It does not fit the story.",
+   "fix": "Replace it with a photo that fits the story, such as a cyberattack or hacking visual, a payment/fintech scene or a Chinese payment app. Avoid photos of unrelated company staff."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
