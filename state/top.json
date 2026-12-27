@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-27T15:15+08:00",
+ "generated_myt": "2026-12-27T15:35+08:00",
  "top": [
   {
    "key": "coinbase-corporate-exploited-hackers-steal",
@@ -11,7 +11,7 @@
   {
    "key": "caixin-chinese-firms-payment-powered",
    "headline": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
-   "score": 23.3,
+   "score": 23.0,
    "bar": 12,
    "outlets": 3
   },
@@ -23,15 +23,15 @@
    "outlets": 2
   },
   {
-   "key": "affected-cyber-incident-nexi-transactions",
-   "headline": "Nexi Says Cyber Incident Affected About 42,000 Transactions",
-   "score": 15,
+   "key": "australian-customers-cyberattack-electrolux-stores",
+   "headline": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
+   "score": 16.6,
    "bar": 12,
    "outlets": 2
   },
   {
-   "key": "agentic-breaches-frameworks-involved-offensive",
-   "headline": "Recent data breaches involved use of AI agentic offensive frameworks such as Artex: Police, CSA",
+   "key": "affected-cyber-incident-nexi-transactions",
+   "headline": "Nexi Says Cyber Incident Affected About 42,000 Transactions",
    "score": 15,
    "bar": 12,
    "outlets": 2
