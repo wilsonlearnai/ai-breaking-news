@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-27T18:17:21+08:00",
+ "generated_myt": "2026-12-27T18:17:27+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52093464760",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-27T18:12:12+08:00",
+   "last_myt": "2026-12-27T18:17:27+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261227-1811-ai-powered-hack-hits-over-50-chinese-pay"
+   "story_id": "20261227-1815-ai-powered-hack-hits-over-50-chinese-pay"
   }
  },
  "history": [
-  {
-   "at": "2026-12-27T12:56:42+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'As investigations are ongoing, no further deta",
-   "secs": 4.2,
-   "story_id": "20261227-1255-recent-data-breaches-involved-use-of-ai"
-  },
   {
    "at": "2026-12-27T12:56:52+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "error",
    "action": "Review failed: no slides to review",
    "secs": 0.1,
+   "story_id": "20261227-1815-ai-powered-hack-hits-over-50-chinese-pay"
+  },
+  {
+   "at": "2026-12-27T18:17:27+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261227-1815-ai-powered-hack-hits-over-50-chinese-pay"
   }
  ]
