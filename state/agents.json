@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-27T23:28:31+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52129857027",
+ "generated_myt": "2026-12-27T23:31:22+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52130491179",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-27T23:26:26+08:00",
-   "secs": 21.5,
-   "action": "Picked: Maybank Singapore hit by cyberattack; unauthorised fund transfers total $227,000 (2 outlet(s), AI: security 5/5)",
-   "story_id": "20261227-2326-maybank-singapore-hit-by-cyberattack-una"
+   "last_myt": "2026-12-27T23:31:22+08:00",
+   "secs": 27.5,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Dedicated cryptanalysis safeguards : not breaking, research, fit 2, 1 outlet(s) | Some Claude Code on",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-27T16:17:25+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 2.6,
-   "story_id": "20261227-1615-ai-powered-hack-hits-over-50-chinese-pay"
-  },
   {
    "at": "2026-12-27T16:17:25+08:00",
    "agent": "reviewer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261227-2326-maybank-singapore-hit-by-cyberattack-una"
+  },
+  {
+   "at": "2026-12-27T23:31:22+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Dedicated cryptanalysis safeguards : not breaking, research, fit 2, 1 outlet(s) | Some Claude Code on",
+   "secs": 27.5,
+   "story_id": null
   }
  ]
 }
