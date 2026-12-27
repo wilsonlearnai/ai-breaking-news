@@ -1,0 +1,92 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is that SPF and CSA say recent Singapore data breaches used AI-enabled tools, mainly ARTEX.",
+ "slide_plan_reason": "One authority-confirmed fact: AI agentic offensive frameworks were used in the recent Singapore breaches.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "新加坡数据外泄\nSPF 与 CSA 称\n黑客用 ARTEX",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / The Straits Times",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Singapore Police Force headquarters",
+   "bg_query": "Cyber Security Agency of Singapore",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "新加坡，12月27日 —— 新加坡警察部队（SPF）与网络安全局（CSA）表示，近期影响新加坡多家机构的数据外泄事件，涉及使用 AI-enabled tools，包括 agentic offensive frameworks（AOFs）。",
+  "SPF 与 CSA 在联合通告中说，这些工具相信由海外的 threat actors 部署。警方已查明可能与部分攻击有关的个人身份。",
+  "调查显示，网络罪犯使用了 AOFs，尤其是 ARTEX。当局点出 ARTEX、CyberStrikeAI 和 Cairn 为 AOFs 的例子。",
+  "此前，CSA 在星期三表示已把 National Cyber Threat Alert Level 提升至更高戒备状态。CSA 早前指，9月至11月中旬每月通报的网络事件平均数量，是1月至8月平均数的三倍。",
+  "SPF 说已向相关外国执法机构寻求协助。调查仍在进行，暂不披露更多细节。",
+  "来源：CNA / The Straits Times"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Recent breaches involved AI-enabled tools including AOFs, said by SPF and CSA on Dec 27",
+   "verbatim": "involved the use of artificial intelligence-enabled tools, including agentic offensive frameworks (AOFs), the Singapore Police Force (SPF) and Cyber Security Agency of Singapore (CSA) said on Sunday (Dec 27)",
+   "url": "https://www.channelnewsasia.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081"
+  },
+  {
+   "claim": "Tools believed deployed by overseas threat actors",
+   "verbatim": "The tools are believed to have been deployed by threat actors based overseas, SPF and CSA said in a joint advisory.",
+   "url": "https://www.channelnewsasia.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081"
+  },
+  {
+   "claim": "Police established identities of individuals",
+   "verbatim": "the police have established the identities of individuals who may have been linked to certain attacks",
+   "url": "https://www.channelnewsasia.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081"
+  },
+  {
+   "claim": "Cybercriminals used AOFs, particularly ARTEX",
+   "verbatim": "SPF and CSA investigations revealed that cybercriminals used AOFs, particularly ARTEX, in the recent spate of cyber incidents.",
+   "url": "https://www.channelnewsasia.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081"
+  },
+  {
+   "claim": "Examples of AOFs",
+   "verbatim": "pointing to ARTEX, CyberStrikeAI and Cairn as examples of AOFs",
+   "url": "https://www.channelnewsasia.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081"
+  },
+  {
+   "claim": "CSA raised alert level on Wednesday",
+   "verbatim": "On Wednesday, CSA said it had raised the National Cyber Threat Alert Level to a heightened state of alert amid intensifying cyber threats.",
+   "url": "https://www.channelnewsasia.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081"
+  },
+  {
+   "claim": "Incident numbers tripled",
+   "verbatim": "the average monthly number of reported cyber incidents from September to mid-November was triple the January to August average",
+   "url": "https://www.channelnewsasia.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081"
+  },
+  {
+   "claim": "SPF sought foreign help; investigations ongoing",
+   "verbatim": "the SPF has sought assistance from the relevant foreign law enforcement counterparts",
+   "url": "https://www.channelnewsasia.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081"
+  },
+  {
+   "claim": "No further details disclosed",
+   "verbatim": "As investigations are ongoing, no further details can be disclosed at this juncture.",
+   "url": "https://www.channelnewsasia.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081"
+  }
+ ]
+}

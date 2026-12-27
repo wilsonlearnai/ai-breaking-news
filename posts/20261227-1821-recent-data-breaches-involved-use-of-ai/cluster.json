@@ -1,0 +1,43 @@
+{
+ "key": "agentic-breaches-frameworks-involved-offensive",
+ "score": 15,
+ "outlets": 2,
+ "tech": 6,
+ "my": false,
+ "age_h": 7.5,
+ "headline": "Recent data breaches involved use of AI agentic offensive frameworks such as Artex: Police, CSA",
+ "first_seen": "2026-12-27T02:54:00+00:00",
+ "sources": [
+  {
+   "outlet": "Straits Times Tech",
+   "title": "Recent data breaches involved use of AI agentic offensive frameworks such as Artex: Police, CSA",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMVhnN0VQcWNDSEVIVTFPcTVPMFNvSUp2bUY3d0xnVjhod0lSMVNQX3FDOUhBSmNmdnJkSW9Xbjg5X0FnZWRVSHQ0MDlkM3RvaWVObVNuSUFHSVNWVUNPd1AwaFlHTXZySDhhc0Z2SThRdFlBNHJsSElLX3J0X2lDRl9tX1JGaUMzdkhRMUtnVFFSaFM1TnotX0xBcVY4ZFdiRExNWTBzYnBHV0tCLUtpU2VTTm5EcmNiOFBTOHJQRGV6OFYxU3BZOXdxZmE1ekpQMGdzcDdYaTY1S1k?oc=5",
+   "date": "2026-12-27T02:54:00+00:00",
+   "summary": "Recent data breaches involved use of AI agentic offensive frameworks such as Artex: Police, CSA The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.74
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "Recent data breaches in Singapore involved use of AI-enabled tools including agentic offensive frameworks: SPF, CSA",
+   "url": "https://www.channelnewsasia.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081",
+   "date": "2026-12-27T04:48:00+00:00",
+   "summary": "The tools are believed to have been deployed by threat actors based overseas, SPF and CSA said.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--yRYS4WhV--/c_crop,h_1124,w_1998,x_0,y_208/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/24/2026-12-21t181344z_273372000_rc2b8oa48zds_rtrmadp_3_netherlands-cybersecurity-court.JPG?itok=e83iZJz3",
+   "readable": true,
+   "rel": 0.71
+  }
+ ],
+ "lane": "multi",
+ "bar": 7.199999999999999,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Singapore police and CSA say recent data breaches used AI agentic offensive hacking frameworks.",
+  "outlets": 2
+ }
+}

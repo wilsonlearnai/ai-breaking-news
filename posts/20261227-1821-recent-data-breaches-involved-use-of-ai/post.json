@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "27 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "新加坡数据外泄\nSPF 与 CSA 称\n黑客用 ARTEX",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261227-1821-recent-data-breaches-involved-use-of-ai/web_81241063.jpg",
+   "credit": "图片：flickr.com",
+   "_src": "https://www.flickr.com/photos/shebalso/45959199194",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}
