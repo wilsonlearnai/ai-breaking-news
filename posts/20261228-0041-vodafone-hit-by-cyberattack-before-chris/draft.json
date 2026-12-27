@@ -1,0 +1,76 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is Vodafone confirming a 22 December cyberattack that exposed some customer information.",
+ "slide_plan_reason": "One confirmed fact: Vodafone was hit by a cyberattack on 22 December and customer information was accessed.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Vodafone 确认\n12月22日遭\ncyberattack",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Vodafone store",
+   "bg_query": "Vodafone headquarters Newbury",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月27日 —— 英国电信运营商 Vodafone 表示，公司在 12月22日遭到 cyberattack。",
+  "Vodafone 在电邮声明中说，发现有人未经授权进入其部分数字系统，并立即将受影响的系统下线。",
+  "Vodafone 确认，有未经授权的第三方取得了部分客户的有限信息。公司已直接通知受影响的客户。",
+  "Vodafone 表示，事件没有影响通讯服务，自最初事件后也没有再出现可疑活动。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Vodafone said it was hit by a cyberattack on 22 December",
+   "verbatim": "Vodafone said on Sunday thay it was hit by a cyberattack on 22 December.",
+   "url": "https://www.channelnewsasia.com/business/vodafone-says-it-was-hit-cyberattack-christmas-6738431"
+  },
+  {
+   "claim": "Unauthorised access to limited parts of digital environment; systems taken offline",
+   "verbatim": "We identified unauthorised access to limited parts of our digital environment and immediately took the affected systems offline to restrict that access,",
+   "url": "https://www.channelnewsasia.com/business/vodafone-says-it-was-hit-cyberattack-christmas-6738431"
+  },
+  {
+   "claim": "Third party accessed limited information about some customers",
+   "verbatim": "The company confirmed that an unauthorised third party accessed limited information about some customers.",
+   "url": "https://www.channelnewsasia.com/business/vodafone-says-it-was-hit-cyberattack-christmas-6738431"
+  },
+  {
+   "claim": "Affected customers notified directly",
+   "verbatim": "We notified affected customers directly about the incident",
+   "url": "https://www.channelnewsasia.com/business/vodafone-says-it-was-hit-cyberattack-christmas-6738431"
+  },
+  {
+   "claim": "Communication services not affected, no further suspicious activity",
+   "verbatim": "The incident has not affected communication services, and there was no further suspicious activity since the original incident, Vodafone said.",
+   "url": "https://www.channelnewsasia.com/business/vodafone-says-it-was-hit-cyberattack-christmas-6738431"
+  },
+  {
+   "claim": "Vodafone is a British telecoms operator",
+   "verbatim": "the British telecoms operator said in an emailed statement.",
+   "url": "https://www.channelnewsasia.com/business/vodafone-says-it-was-hit-cyberattack-christmas-6738431"
+  }
+ ]
+}

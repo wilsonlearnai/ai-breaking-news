@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "28 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Vodafone 确认\n12月22日遭\ncyberattack",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261228-0041-vodafone-hit-by-cyberattack-before-chris/web_d0e788e7.jpg",
+   "credit": "图片：vodafone.com",
+   "_src": "https://www.vodafone.com/news/newsroom/services/vodafone-romania-delivers-new-retail-customer-experience-with-easy-tech-stores",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

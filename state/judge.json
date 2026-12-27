@@ -1,11 +1,4 @@
 {
- "anthropic-devices-operate-partner-standard": {
-  "breaking": true,
-  "type": "deal",
-  "audience_fit": 4,
-  "reason": "Anthropic and Arm partner on standard letting Claude operate hardware and robotics.",
-  "outlets": 2
- },
  "billion-build-investment-samsung-texas": {
   "breaking": true,
   "type": "deal",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "Vodafone reports cyberattack on its digital business, just 30 minutes ago; telecom security incident.",
   "outlets": 2
+ },
+ "before-christmas-cyberattack-times-vodafone": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Vodafone telecom giant reportedly hit by cyberattack, newly reported by Times/Reuters.",
+  "outlets": 3
  }
 }
