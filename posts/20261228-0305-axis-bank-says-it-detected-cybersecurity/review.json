@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The poster is mostly fine. The headline is fully readable, there are no blank areas, and there is no raw English. The photo is a relevant Axis Bank branch with no face. The one small issue is that the Axis sign is cropped and partly covered by the badge.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "minor",
+   "detail": "The storefront sign is cropped at the edges. The 'AXIS' wordmark is cut off on the right and partly covered by the BREAKING NEWS badge. The Hindi text is also cut off on the left.",
+   "fix": "Reframe or shift the photo so the Axis logo is fully visible and not covered by the badge, or use a crop that avoids the sign."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

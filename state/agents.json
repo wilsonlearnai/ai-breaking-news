@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-28T01:51:09+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52147783517",
+ "generated_myt": "2026-12-28T03:07:13+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52156956207",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-28T01:51:09+08:00",
-   "secs": 19.0,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Some Claude Code on the web and Cla: breaking, security, fit 3, 1 outlet(s) | Dedicated cryptanalysis",
-   "story_id": null
+   "last_myt": "2026-12-28T03:06:08+08:00",
+   "secs": 20.4,
+   "action": "Picked: Axis Bank says it detected cybersecurity incident but no impact on operations (2 outlet(s), AI: security 3/5)",
+   "story_id": "20261228-0305-axis-bank-says-it-detected-cybersecurity"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-28T00:41:46+08:00",
-   "secs": 8.3,
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Vodafone confirming a 22 December cyberattack that exposed some custom · One confirmed fact: V",
-   "story_id": "20261228-0041-vodafone-hit-by-cyberattack-before-chris"
+   "last_myt": "2026-12-28T03:07:03+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261228-0305-axis-bank-says-it-detected-cybersecurity"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-28T00:41:46+08:00",
+   "last_myt": "2026-12-28T03:07:03+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261228-0041-vodafone-hit-by-cyberattack-before-chris"
+   "story_id": "20261228-0305-axis-bank-says-it-detected-cybersecurity"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-28T00:42:28+08:00",
-   "secs": 24.0,
+   "last_myt": "2026-12-28T03:06:54+08:00",
+   "secs": 19.9,
    "action": "Rendered 1 slides",
-   "story_id": "20261228-0041-vodafone-hit-by-cyberattack-before-chris"
+   "story_id": "20261228-0305-axis-bank-says-it-detected-cybersecurity"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-28T00:42:32+08:00",
-   "secs": 3.9,
-   "action": "Looks good",
-   "story_id": "20261228-0041-vodafone-hit-by-cyberattack-before-chris"
+   "last_myt": "2026-12-28T03:07:13+08:00",
+   "secs": 6.7,
+   "action": "Fixed after 1 rewrite (1 small notes)",
+   "story_id": "20261228-0305-axis-bank-says-it-detected-cybersecurity"
   },
   "publisher": {
    "status": "ok",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-27T18:06:58+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The photo is a Chin Hin / Kingdee partnership signing ceremony. It has company logos, a Chinese banne",
-   "secs": 4.1,
-   "story_id": "20261227-1805-ai-powered-hack-hits-over-50-chinese-pay"
-  },
-  {
-   "at": "2026-12-27T18:07:09+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261227-1805-ai-powered-hack-hits-over-50-chinese-pay"
-  },
-  {
-   "at": "2026-12-27T18:07:12+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 2.9,
-   "story_id": "20261227-1805-ai-powered-hack-hits-over-50-chinese-pay"
-  },
-  {
-   "at": "2026-12-27T18:07:12+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.1,
-   "story_id": "20261227-1805-ai-powered-hack-hits-over-50-chinese-pay"
-  },
-  {
-   "at": "2026-12-27T18:07:18+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261227-1805-ai-powered-hack-hits-over-50-chinese-pay"
-  },
-  {
-   "at": "2026-12-27T18:11:21+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: AI-powered hack hits over 50 Chinese payment firms: Report (4 outlet(s), AI: security 4/5)",
-   "secs": 18.4,
-   "story_id": "20261227-1811-ai-powered-hack-hits-over-50-chinese-pay"
-  },
-  {
-   "at": "2026-12-27T18:11:48+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single striking number is more than 50 Chinese payment firms hit by AI-powered hackers. · One poster states the breach o",
-   "secs": 21.1,
-   "story_id": "20261227-1811-ai-powered-hack-hits-over-50-chinese-pay"
-  },
-  {
-   "at": "2026-12-27T18:11:48+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261227-1811-ai-powered-hack-hits-over-50-chinese-pay"
-  },
   {
    "at": "2026-12-27T18:12:06+08:00",
    "agent": "designer",
@@ -525,6 +461,70 @@
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Some Claude Code on the web and Cla: breaking, security, fit 3, 1 outlet(s) | Dedicated cryptanalysis",
    "secs": 19.0,
    "story_id": null
+  },
+  {
+   "at": "2026-12-28T03:06:08+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Axis Bank says it detected cybersecurity incident but no impact on operations (2 outlet(s), AI: security 3/5)",
+   "secs": 20.4,
+   "story_id": "20261228-0305-axis-bank-says-it-detected-cybersecurity"
+  },
+  {
+   "at": "2026-12-28T03:06:22+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single fact is Axis Bank disclosing a cybersecurity incident with no operational impact. · One poster states that Axis B",
+   "secs": 9.3,
+   "story_id": "20261228-0305-axis-bank-says-it-detected-cybersecurity"
+  },
+  {
+   "at": "2026-12-28T03:06:22+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'promptly initiated necessary precautionary and rem' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261228-0305-axis-bank-says-it-detected-cybersecurity"
+  },
+  {
+   "at": "2026-12-28T03:06:54+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 19.9,
+   "story_id": "20261228-0305-axis-bank-says-it-detected-cybersecurity"
+  },
+  {
+   "at": "2026-12-28T03:06:57+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'promptly initiated necessary precautionary and",
+   "secs": 3.7,
+   "story_id": "20261228-0305-axis-bank-says-it-detected-cybersecurity"
+  },
+  {
+   "at": "2026-12-28T03:07:03+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261228-0305-axis-bank-says-it-detected-cybersecurity"
+  },
+  {
+   "at": "2026-12-28T03:07:03+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261228-0305-axis-bank-says-it-detected-cybersecurity"
+  },
+  {
+   "at": "2026-12-28T03:07:13+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Fixed after 1 rewrite (1 small notes)",
+   "secs": 6.7,
+   "story_id": "20261228-0305-axis-bank-says-it-detected-cybersecurity"
   }
  ]
 }

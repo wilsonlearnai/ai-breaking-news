@@ -1,0 +1,60 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single fact is Axis Bank disclosing a cybersecurity incident with no operational impact.",
+ "slide_plan_reason": "One poster states that Axis Bank said it detected a cybersecurity incident.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Axis Bank 称\n检测到网络\n安全事件",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Axis Bank branch India",
+   "bg_query": "Axis Bank headquarters Mumbai",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月27日 —— 印度 Axis Bank 在周日向交易所提交的文件中表示，已检测到一起网络安全事件。",
+  "Axis Bank 称，该事件对银行的运营和业务连续性没有影响。",
+  "文件指出，银行在检测到事件后，已迅速启动必要的预防和补救措施。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Axis Bank detected a cybersecurity incident, said in an exchange filing",
+   "verbatim": "India's Axis Bank detected a cybersecurity incident, the bank said in an exchange filing on Sunday.",
+   "url": "https://www.channelnewsasia.com/business/axis-bank-says-it-detected-cybersecurity-incident-no-impact-operations-6738541"
+  },
+  {
+   "claim": "No impact on operations or business continuity",
+   "verbatim": "The incident had no impact on the bank's operations or business continuity, the filing said.",
+   "url": "https://www.channelnewsasia.com/business/axis-bank-says-it-detected-cybersecurity-incident-no-impact-operations-6738541"
+  },
+  {
+   "claim": "Bank initiated precautionary and remedial measures",
+   "verbatim": "promptly initiated necessary precautionary and remedial measures",
+   "url": "https://www.channelnewsasia.com/business/axis-bank-says-it-detected-cybersecurity-incident-no-impact-operations-6738541"
+  }
+ ]
+}

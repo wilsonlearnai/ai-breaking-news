@@ -1748,5 +1748,12 @@
   "status": "ready",
   "headline": "Vodafone hit by cyberattack before Christmas, Times reports",
   "why": ""
+ },
+ {
+  "id": "20261228-0305-axis-bank-says-it-detected-cybersecurity",
+  "at": "2026-12-28T03:05+08:00",
+  "status": "ready",
+  "headline": "Axis Bank says it detected cybersecurity incident but no impact on operations",
+  "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'promptly initiated necessary precautionary and rem' (translate it into Chinese))"
  }
 ]

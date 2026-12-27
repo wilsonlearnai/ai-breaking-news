@@ -1,0 +1,43 @@
+{
+ "key": "cybersecurity-detected-impact-incident-operations",
+ "score": 16.5,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.5,
+ "headline": "Axis Bank says it detected cybersecurity incident but no impact on operations",
+ "first_seen": "2026-12-27T18:37:02+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Axis Bank says it detected cybersecurity incident but no impact on operations",
+   "url": "https://www.channelnewsasia.com/business/axis-bank-says-it-detected-cybersecurity-incident-no-impact-operations-6738541",
+   "date": "2026-12-27T18:37:02+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--pcGq7K74--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-27T183702Z_1_LYNXMPEMBQ0BO_RTROPTP_3_INDIA-BANKS.JPG?itok=QYyNFi-B",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Axis Bank says it detected cybersecurity incident but no impact on operations",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN29Tc2ZMN0cxSkU5VC1WYWg1MlUyeHdDOW52UGVCMGg4ZFhTclV5eTc4WVBNNmNQbDhDOWFzeE9oUk9LSjZoMktLdkJjMzF6c2FFZi1JZFdIb2xkSUxybk5QakYyLUFiLWN2aXZTUm1DLTJPcW5JbjNKdFRlQUVXSkVQemZCUktfSkpTWTVHSWRqUzFfenVCUnprOElFdjVRTlRjY2Jqbm4xYndQOFdFczZjb3poVVRiV0E?oc=5",
+   "date": "2026-12-27T18:37:29+00:00",
+   "summary": "Axis Bank says it detected cybersecurity incident but no impact on operations Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Major Indian bank reports new cybersecurity incident; no operational impact yet, details limited.",
+  "outlets": 2
+ }
+}

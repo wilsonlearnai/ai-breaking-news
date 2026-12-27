@@ -1,11 +1,4 @@
 {
- "billion-build-investment-samsung-texas": {
-  "breaking": true,
-  "type": "deal",
-  "audience_fit": 5,
-  "reason": "Samsung raises Texas chip investment to $133B with three more fabs, reported by major outlets.",
-  "outlets": 3
- },
  "google-hacking-launches-powerful-weigh": {
   "breaking": true,
   "type": "launch",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "Vodafone telecom giant reportedly hit by cyberattack, newly reported by Times/Reuters.",
   "outlets": 3
+ },
+ "cybersecurity-detected-impact-incident-operations": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Major Indian bank reports new cybersecurity incident; no operational impact yet, details limited.",
+  "outlets": 2
  }
 }
