@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-27T18:25+08:00",
+ "generated_myt": "2026-12-27T18:31+08:00",
  "top": [
   {
    "key": "coinbase-corporate-exploited-hackers-steal",
@@ -9,9 +9,9 @@
    "outlets": 7
   },
   {
-   "key": "australian-customers-cyberattack-electrolux-impact",
+   "key": "australian-customers-cyberattack-electrolux-online",
    "headline": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
-   "score": 29.8,
+   "score": 29.7,
    "bar": 12,
    "outlets": 5
   },
@@ -23,18 +23,18 @@
    "outlets": 4
   },
   {
-   "key": "agentic-breaches-frameworks-involved-offensive",
-   "headline": "Recent data breaches involved use of AI agentic offensive frameworks such as Artex: Police, CSA",
+   "key": "attacks-expand-hackers-nations-targets",
+   "headline": "Asia Nations Face New Cyber Attacks as Hackers Expand Targets",
    "score": 15,
    "bar": 12,
    "outlets": 2
   },
   {
-   "key": "became-chinese-nvidia-oldest-smuggling",
-   "headline": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
-   "score": 12,
+   "key": "agentic-breaches-frameworks-involved-offensive",
+   "headline": "Recent data breaches involved use of AI agentic offensive frameworks such as Artex: Police, CSA",
+   "score": 15,
    "bar": 12,
-   "outlets": 1
+   "outlets": 2
   }
  ]
 }
