@@ -1,22 +1,22 @@
 {
- "generated_myt": "2026-12-27T10:01+08:00",
+ "generated_myt": "2026-12-27T10:05+08:00",
  "top": [
   {
    "key": "coinbase-corporate-exploited-hackers-steal",
    "headline": "Coinbase says hackers exploited bug to steal corporate cash",
-   "score": 41.1,
+   "score": 41.0,
    "bar": 12,
    "outlets": 7
   },
   {
    "key": "intensifies-production-rivalry-samsung-starts",
    "headline": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-   "score": 35.2,
+   "score": 35.1,
    "bar": 12,
    "outlets": 5
   },
   {
-   "key": "address-against-christmas-humanity-letting",
+   "key": "against-christmas-eclipse-humanity-letting",
    "headline": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
    "score": 16,
    "bar": 12,
@@ -30,11 +30,11 @@
    "outlets": 2
   },
   {
-   "key": "became-chinese-nvidia-oldest-smuggling",
-   "headline": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
-   "score": 12,
+   "key": "claude-forcing-future-iphone-widgets",
+   "headline": "Claude’s new widgets are forcing the future of the iPhone",
+   "score": 14.9,
    "bar": 12,
-   "outlets": 1
+   "outlets": 2
   }
  ]
 }
