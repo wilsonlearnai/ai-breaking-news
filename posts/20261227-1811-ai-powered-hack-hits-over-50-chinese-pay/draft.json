@@ -1,0 +1,72 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single striking number is more than 50 Chinese payment firms hit by AI-powered hackers.",
+ "slide_plan_reason": "One poster states the breach of more than 50 payment firms as reported by Caixin.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Caixin 报道\nAI黑客攻破\n50多家支付商",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters / Caixin",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Kingdee International Software Group",
+   "bg_query": "Yonyou Network Technology",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "北京，12月26日 —— 据 Caixin 报道，使用 AI 的黑客入侵了中国 50 多家第三方支付公司的结算账户。",
+  "其中一家公司损失数百万元人民币。Caixin 引述业内消息人士称，黑客利用公司内部管理系统的漏洞，更改代码并向银行发送转账指令。",
+  "Caixin 称，这是自 9 月下旬全球针对金融系统的 AI 辅助攻击激增以来，中国大陆首宗此类案件。",
+  "金融监管机构周五发出警告，要求各机构加强防御网络安全威胁，报道引述另一名业内消息人士说。",
+  "Reuters 表示，在非办公时间无法联系到相关公司置评。",
+  "来源：CNA / Reuters / Caixin"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "AI hackers breached settlement accounts at more than 50 payment firms; one lost millions of yuan; Caixin report on Dec 26",
+   "verbatim": "Hackers using artificial intelligence (AI) breached settlement accounts at more than 50 third-party payment firms in China, with one company losing millions of yuan, financial news outlet Caixin reported on Saturday (Dec 26).",
+   "url": "https://www.channelnewsasia.com/east-asia/ai-hack-50-chinese-payment-firms-6738096"
+  },
+  {
+   "claim": "Attackers exploited internal management systems, changed codes, sent transfer orders to banks",
+   "verbatim": "The attackers exploited weaknesses in companies' internal management systems, changed the codes and sent transfer orders to banks, the outlet said.",
+   "url": "https://www.channelnewsasia.com/east-asia/ai-hack-50-chinese-payment-firms-6738096"
+  },
+  {
+   "claim": "First such case in mainland China since late September surge",
+   "verbatim": "It is the first such case in mainland China since a global surge in AI-assisted attacks on financial systems began in late September, it said.",
+   "url": "https://www.channelnewsasia.com/east-asia/ai-hack-50-chinese-payment-firms-6738096"
+  },
+  {
+   "claim": "Regulators warned institutions on Friday",
+   "verbatim": "Financial regulators issued a warning on Friday, telling institutions to strengthen their defences against growing cybersecurity threats, the report said, citing another industry source.",
+   "url": "https://www.channelnewsasia.com/east-asia/ai-hack-50-chinese-payment-firms-6738096"
+  },
+  {
+   "claim": "Reuters could not reach the companies",
+   "verbatim": "Reuters could not reach officials at the companies who could comment on the report outside business hours.",
+   "url": "https://www.channelnewsasia.com/east-asia/ai-hack-50-chinese-payment-firms-6738096"
+  }
+ ]
+}
