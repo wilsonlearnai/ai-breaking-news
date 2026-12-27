@@ -1,10 +1,10 @@
 {
- "generated_myt": "2026-12-27T11:05+08:00",
+ "generated_myt": "2026-12-27T11:10+08:00",
  "top": [
   {
    "key": "intensifies-production-rivalry-samsung-starts",
    "headline": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-   "score": 43.1,
+   "score": 43.0,
    "bar": 12,
    "outlets": 6
   },
@@ -16,13 +16,6 @@
    "outlets": 7
   },
   {
-   "key": "address-against-christmas-eclipse-humanity",
-   "headline": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
-   "score": 16,
-   "bar": 12,
-   "outlets": 2
-  },
-  {
    "key": "affected-cyber-incident-nexi-transactions",
    "headline": "Nexi Says Cyber Incident Affected About 42,000 Transactions",
    "score": 15,
@@ -32,9 +25,16 @@
   {
    "key": "agentic-breaches-frameworks-involved-offensive",
    "headline": "Recent data breaches involved use of AI agentic offensive frameworks such as Artex: Police, CSA",
-   "score": 14.8,
+   "score": 14.7,
    "bar": 12,
    "outlets": 1
+  },
+  {
+   "key": "claude-forcing-future-iphone-widgets",
+   "headline": "Claude’s new widgets are forcing the future of the iPhone",
+   "score": 13.8,
+   "bar": 12,
+   "outlets": 2
   }
  ]
 }
