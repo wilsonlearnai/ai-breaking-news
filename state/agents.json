@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-28T00:42:58+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52139176021",
+ "generated_myt": "2026-12-28T00:46:05+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52139786297",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-28T00:41:32+08:00",
-   "secs": 23.4,
-   "action": "Picked: Vodafone hit by cyberattack before Christmas, Times reports (3 outlet(s), AI: security 4/5)",
-   "story_id": "20261228-0041-vodafone-hit-by-cyberattack-before-chris"
+   "status": "skipped",
+   "last_myt": "2026-12-28T00:46:05+08:00",
+   "secs": 13.8,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-27T18:06:32+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single striking number is more than 50 payment firms hit by an AI-powered hack. · One poster states that Caixin reported",
-   "secs": 19.7,
-   "story_id": "20261227-1805-ai-powered-hack-hits-over-50-chinese-pay"
-  },
   {
    "at": "2026-12-27T18:06:33+08:00",
    "agent": "checker",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhdYfFsD-Go/",
    "secs": null,
    "story_id": "20261228-0041-vodafone-hit-by-cyberattack-before-chris"
+  },
+  {
+   "at": "2026-12-28T00:46:05+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 13.8,
+   "story_id": null
   }
  ]
 }
