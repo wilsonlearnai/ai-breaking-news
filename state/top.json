@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-27T13:15+08:00",
+ "generated_myt": "2026-12-27T14:10+08:00",
  "top": [
   {
    "key": "coinbase-corporate-exploited-hackers-steal",
@@ -9,16 +9,23 @@
    "outlets": 7
   },
   {
+   "key": "caixin-chinese-firms-payment-powered",
+   "headline": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+   "score": 20.4,
+   "bar": 12,
+   "outlets": 2
+  },
+  {
    "key": "accounts-caixin-christmas-cyberattacks-payment",
    "headline": "China Payment Accounts Hit in Christmas Eve Cyberattacks: Caixin",
-   "score": 19.6,
+   "score": 18.7,
    "bar": 12,
    "outlets": 2
   },
   {
    "key": "agentic-breaches-frameworks-involved-offensive",
    "headline": "Recent data breaches involved use of AI agentic offensive frameworks such as Artex: Police, CSA",
-   "score": 16.6,
+   "score": 15.7,
    "bar": 12,
    "outlets": 2
   },
@@ -26,13 +33,6 @@
    "key": "affected-cyber-incident-nexi-transactions",
    "headline": "Nexi Says Cyber Incident Affected About 42,000 Transactions",
    "score": 15,
-   "bar": 12,
-   "outlets": 2
-  },
-  {
-   "key": "bigger-doughnut.-gadget-openai-surprise",
-   "headline": "OpenAI’s first gadget may look like a doughnut. The bigger surprise is who it’s being built for",
-   "score": 13.7,
    "bar": 12,
    "outlets": 2
   }
