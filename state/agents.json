@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-28T05:51:05+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52176719752",
+ "generated_myt": "2026-12-28T06:31:25+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52181469680",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-28T05:51:05+08:00",
-   "secs": 14.4,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "status": "ok",
+   "last_myt": "2026-12-28T06:31:25+08:00",
+   "secs": 18.6,
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Dedicated cryptanalysis safeguards : not breaking, research, fit 2, 1 outlet(s)",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-27T18:22:14+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 2.9,
-   "story_id": "20261227-1821-recent-data-breaches-involved-use-of-ai"
-  },
   {
    "at": "2026-12-27T18:22:35+08:00",
    "agent": "publisher",
@@ -524,6 +516,14 @@
    "status": "skipped",
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 14.4,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-28T06:31:25+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Dedicated cryptanalysis safeguards : not breaking, research, fit 2, 1 outlet(s)",
+   "secs": 18.6,
    "story_id": null
   }
  ]
