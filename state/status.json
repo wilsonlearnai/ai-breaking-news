@@ -1,14 +1,14 @@
 {
- "generated_myt": "2026-12-28T02:11+08:00",
+ "generated_myt": "2026-12-28T03:07+08:00",
  "workflow_state": "active",
- "runs_1h": 12,
- "last_run_myt": "2026-12-28T02:10+08:00",
- "runs_24h": 292,
+ "runs_1h": 13,
+ "last_run_myt": "2026-12-28T03:05+08:00",
+ "runs_24h": 293,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "ready": 4,
+  "ready": 5,
   "held": 9
  },
  "stories": [
@@ -89,6 +89,12 @@
    "status": "ready",
    "headline": "Vodafone hit by cyberattack before Christmas, Times reports",
    "why": ""
+  },
+  {
+   "at": "2026-12-28T03:05+08:00",
+   "status": "ready",
+   "headline": "Axis Bank says it detected cybersecurity incident but no impact on operations",
+   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'promptly initiated necessary precautionary and rem' (translate it into Chinese))"
   }
  ],
  "failing_feeds": {},
