@@ -1,0 +1,65 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is SK Hynix starting mass production of 8-layer HBM4E chips.",
+ "slide_plan_reason": "One poster states that SK Hynix began mass production of 8-layer HBM4E chips.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "SK Hynix 宣布\n开始量产\n8层 HBM4E",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "SK Hynix HBM chip",
+   "bg_query": "SK Hynix headquarters Icheon",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "首尔，12月27日 —— SK Hynix 宣布已开始量产下一代 8-layer HBM4E chip。",
+  "SK Hynix 是 Nvidia 的供应商，正设法应对 Samsung Electronics 在 AI data centre 关键组件供应上的竞争。",
+  "「By starting mass production early, we can supply production-grade units for qualification to multiple global customers」SK Hynix 总裁兼首席营销官 Justin Kim 说。他没有说明公司何时开始向主要客户供货。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#SKHynix"
+ ],
+ "facts": [
+  {
+   "claim": "SK Hynix started mass production of 8-layer HBM4E chips, announced on Sunday Dec 27 from Seoul",
+   "verbatim": "South Korea's SK Hynix said on Sunday it had started mass production of its next-generation 8-layer HBM4E chips",
+   "url": "https://www.channelnewsasia.com/business/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-6737946"
+  },
+  {
+   "claim": "SK Hynix is an Nvidia supplier facing competition from Samsung Electronics for AI data centre components",
+   "verbatim": "as the Nvidia supplier seeks to fend off growing competition from rival Samsung Electronics in supplying critical components for AI data centres",
+   "url": "https://www.channelnewsasia.com/business/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-6737946"
+  },
+  {
+   "claim": "Justin Kim quote and title",
+   "verbatim": "By starting mass production early, we can supply production-grade units for qualification to multiple global customers,\" said Justin Kim, president and chief marketing officer at SK Hynix",
+   "url": "https://www.channelnewsasia.com/business/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-6737946"
+  },
+  {
+   "claim": "No date given for supply to major customers",
+   "verbatim": "without specifying when the company would begin supplying the chips to major customers",
+   "url": "https://www.channelnewsasia.com/business/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-6737946"
+  }
+ ]
+}

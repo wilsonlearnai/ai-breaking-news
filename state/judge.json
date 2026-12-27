@@ -1,11 +1,4 @@
 {
- "accounts-burnham-cyberattacks-freeze-warns": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 4,
-  "reason": "UK PM warns AI-enabled cyberattacks could freeze bank accounts within weeks.",
-  "outlets": 2
- },
  "chinese-demand-giants-oversight-safety": {
   "breaking": true,
   "type": "legal",
@@ -2097,6 +2090,13 @@
   "type": "security",
   "audience_fit": 4,
   "reason": "Coinbase reports hackers exploited a bug to steal corporate cash; fresh cyber incident.",
+  "outlets": 2
+ },
+ "intensifies-production-rivalry-samsung-starts": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "SK Hynix begins HBM4E AI memory chip production, intensifying rivalry with Samsung, reported by Reuters.",
   "outlets": 2
  }
 }

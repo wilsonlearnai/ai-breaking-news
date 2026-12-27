@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-27T08:30:38+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52030690252",
+ "generated_myt": "2026-12-27T08:37:05+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52032313828",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-27T08:30:38+08:00",
-   "secs": 570.2,
-   "action": "24/32 feeds ok · no story above the bar",
-   "story_id": null
+   "last_myt": "2026-12-27T08:36:07+08:00",
+   "secs": 20.5,
+   "action": "Picked: SK Hynix starts HBM4E chip production as Samsung rivalry intensifies (2 outlet(s), AI: launch 4/5)",
+   "story_id": "20261227-0835-sk-hynix-starts-hbm4e-chip-production-as"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-27T07:16:35+08:00",
-   "secs": 10.0,
-   "action": "Wrote 1 poster + caption (numbers · The single fact is Coinbase's own statement that hackers exploited a platform bug to take corporate · One standalone fact: C",
-   "story_id": "20261227-0715-coinbase-says-hackers-exploited-bug-to-s"
+   "last_myt": "2026-12-27T08:36:58+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261227-0835-sk-hynix-starts-hbm4e-chip-production-as"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-27T07:16:35+08:00",
+   "last_myt": "2026-12-27T08:36:58+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261227-0715-coinbase-says-hackers-exploited-bug-to-s"
+   "story_id": "20261227-0835-sk-hynix-starts-hbm4e-chip-production-as"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-27T07:17:11+08:00",
-   "secs": 19.4,
+   "last_myt": "2026-12-27T08:36:47+08:00",
+   "secs": 15.5,
    "action": "Rendered 1 slides",
-   "story_id": "20261227-0715-coinbase-says-hackers-exploited-bug-to-s"
+   "story_id": "20261227-0835-sk-hynix-starts-hbm4e-chip-production-as"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-27T07:17:16+08:00",
-   "secs": 4.6,
-   "action": "Looks good (2 small notes)",
-   "story_id": "20261227-0715-coinbase-says-hackers-exploited-bug-to-s"
+   "status": "held",
+   "last_myt": "2026-12-27T08:37:05+08:00",
+   "secs": 3.9,
+   "action": "Held: slide 1 bad_photo: The main picture is the SK hynix logo and its wordmark is cut off at the right edge, showing 'hyni'.",
+   "story_id": "20261227-0835-sk-hynix-starts-hbm4e-chip-production-as"
   },
   "publisher": {
    "status": "ok",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-26T06:35:46+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "24/32 feeds ok · no story above the bar",
-   "secs": 582.3,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-26T06:46:31+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · no story above the bar",
-   "secs": 31.4,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-26T08:16:20+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 27.0,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-26T12:50:23+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "24/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 569.3,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-26T12:56:05+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 14.1,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-26T14:45:52+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "24/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 582.1,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-26T14:51:13+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 18.6,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-26T16:11:13+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "31/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 21.4,
-   "story_id": null
-  },
   {
    "at": "2026-12-26T16:16:09+08:00",
    "agent": "scout",
@@ -525,6 +461,70 @@
    "action": "24/32 feeds ok · no story above the bar",
    "secs": 570.2,
    "story_id": null
+  },
+  {
+   "at": "2026-12-27T08:36:07+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: SK Hynix starts HBM4E chip production as Samsung rivalry intensifies (2 outlet(s), AI: launch 4/5)",
+   "secs": 20.5,
+   "story_id": "20261227-0835-sk-hynix-starts-hbm4e-chip-production-as"
+  },
+  {
+   "at": "2026-12-27T08:36:20+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is SK Hynix starting mass production of 8-layer HBM4E chips. · One poster states that SK Hynix be",
+   "secs": 7.7,
+   "story_id": "20261227-0835-sk-hynix-starts-hbm4e-chip-production-as"
+  },
+  {
+   "at": "2026-12-27T08:36:20+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'By starting mass production early, we can supply p' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261227-0835-sk-hynix-starts-hbm4e-chip-production-as"
+  },
+  {
+   "at": "2026-12-27T08:36:47+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 15.5,
+   "story_id": "20261227-0835-sk-hynix-starts-hbm4e-chip-production-as"
+  },
+  {
+   "at": "2026-12-27T08:36:51+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'By starting mass production early, we can supp",
+   "secs": 3.9,
+   "story_id": "20261227-0835-sk-hynix-starts-hbm4e-chip-production-as"
+  },
+  {
+   "at": "2026-12-27T08:36:58+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261227-0835-sk-hynix-starts-hbm4e-chip-production-as"
+  },
+  {
+   "at": "2026-12-27T08:36:58+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261227-0835-sk-hynix-starts-hbm4e-chip-production-as"
+  },
+  {
+   "at": "2026-12-27T08:37:05+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Held: slide 1 bad_photo: The main picture is the SK hynix logo and its wordmark is cut off at the right edge, showing 'hyni'.",
+   "secs": 3.9,
+   "story_id": "20261227-0835-sk-hynix-starts-hbm4e-chip-production-as"
   }
  ]
 }

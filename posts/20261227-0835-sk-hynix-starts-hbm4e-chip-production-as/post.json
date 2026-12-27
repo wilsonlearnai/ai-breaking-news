@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "27 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "SK Hynix 宣布\n开始量产\n8层 HBM4E",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261227-0835-sk-hynix-starts-hbm4e-chip-production-as/photo1.jpg",
+   "credit": "图片：CNA Tech",
+   "_src": "https://dam.mediacorp.sg/image/upload/s--rskcXXcu--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-27T001214Z_1_LYNXMPEMBQ002_RTROPTP_3_SK-HYNIX-JAPAN.JPG?itok=fvqc6dSX",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

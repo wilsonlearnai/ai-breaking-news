@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and there are no layout problems. The poster has one blocking issue: the SK hynix wordmark in the photo is cut off at the right edge.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The main picture is the SK hynix logo and its wordmark is cut off at the right edge, showing 'hyni'.",
+   "fix": "Use a photo with no cropped logo, such as the Icheon campus or an HBM chip or factory shot. Or show the full logo uncropped."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
