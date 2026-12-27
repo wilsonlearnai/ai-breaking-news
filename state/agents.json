@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-27T12:56:59+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52059496338",
+ "generated_myt": "2026-12-27T13:01:43+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52059999547",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-27T12:56:01+08:00",
-   "secs": 19.3,
-   "action": "Picked: Recent data breaches involved use of AI agentic offensive frameworks such as Artex: Police (2 outlet(s), AI: security 4/5)",
-   "story_id": "20261227-1255-recent-data-breaches-involved-use-of-ai"
+   "last_myt": "2026-12-27T13:01:43+08:00",
+   "secs": 30.8,
+   "action": "32/32 feeds ok · no story above the bar",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-26T18:46:46+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The outage hitting almost all of 114 immigration checkpoints is the single striking fact. · One poster states that the syste",
-   "secs": 9.0,
-   "story_id": "20261226-1846-malaysia-immigration-system-outage-disru"
-  },
   {
    "at": "2026-12-26T18:46:46+08:00",
    "agent": "checker",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261227-1255-recent-data-breaches-involved-use-of-ai"
+  },
+  {
+   "at": "2026-12-27T13:01:43+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · no story above the bar",
+   "secs": 30.8,
+   "story_id": null
   }
  ]
 }
