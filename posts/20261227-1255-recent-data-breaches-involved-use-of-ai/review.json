@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and has a clear hook. The main problem is the cropped CSA logo on the left, which is cut off and reads 'SA...APORE'. The caption's untranslated English phrase was already flagged by the automatic check, so I did not repeat it.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: caption has an untranslated English phrase: 'As investigations are ongoing, no further details ' (translate it into Chinese)",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The CSA logo is cropped at the left edge, so it reads 'SA ... APORE' with the 'C' and 'SINGAPORE' cut off. A cut-off logo is used as the front picture. The photo credit also shows a third-party site (industrialcyber.co).",
+   "fix": "Replace the cropped logo panel with a clean full-frame photo, such as the Singapore skyline or police/cyber imagery. If the logo is kept, show it whole and uncropped."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "27 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "新加坡警方称\n多宗数据泄露\n用AI攻击工具",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261227-1255-recent-data-breaches-involved-use-of-ai/web_085bb2d1.jpg",
+   "credit": "图片：industrialcyber.co",
+   "_src": "https://industrialcyber.co/risk-management/singapores-csa-and-google-identify-safeguards-and-access-controls-to-address-autonomous-ai-agent-risks/",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

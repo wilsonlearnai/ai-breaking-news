@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-27T08:41:23+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52032865955",
+ "generated_myt": "2026-12-27T12:56:54+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52059496338",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-27T08:41:23+08:00",
-   "secs": 21.1,
-   "action": "32/32 feeds ok · no story above the bar",
-   "story_id": null
+   "last_myt": "2026-12-27T12:56:01+08:00",
+   "secs": 19.3,
+   "action": "Picked: Recent data breaches involved use of AI agentic offensive frameworks such as Artex: Police (2 outlet(s), AI: security 4/5)",
+   "story_id": "20261227-1255-recent-data-breaches-involved-use-of-ai"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-27T08:36:58+08:00",
+   "last_myt": "2026-12-27T12:56:52+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261227-0835-sk-hynix-starts-hbm4e-chip-production-as"
+   "story_id": "20261227-1255-recent-data-breaches-involved-use-of-ai"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-27T08:36:58+08:00",
+   "last_myt": "2026-12-27T12:56:52+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261227-0835-sk-hynix-starts-hbm4e-chip-production-as"
+   "story_id": "20261227-1255-recent-data-breaches-involved-use-of-ai"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-27T08:36:47+08:00",
-   "secs": 15.5,
-   "action": "Rendered 1 slides",
-   "story_id": "20261227-0835-sk-hynix-starts-hbm4e-chip-production-as"
+   "status": "held",
+   "last_myt": "2026-12-27T12:56:54+08:00",
+   "secs": 2.0,
+   "action": "no real photo found for the poster",
+   "story_id": "20261227-1255-recent-data-breaches-involved-use-of-ai"
   },
   "reviewer": {
-   "status": "held",
-   "last_myt": "2026-12-27T08:37:05+08:00",
-   "secs": 3.9,
-   "action": "Held: slide 1 bad_photo: The main picture is the SK hynix logo and its wordmark is cut off at the right edge, showing 'hyni'.",
-   "story_id": "20261227-0835-sk-hynix-starts-hbm4e-chip-production-as"
+   "status": "error",
+   "last_myt": "2026-12-27T12:56:54+08:00",
+   "secs": 0.0,
+   "action": "Review failed: no slides to review",
+   "story_id": "20261227-1255-recent-data-breaches-involved-use-of-ai"
   },
   "publisher": {
    "status": "held",
@@ -46,78 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-26T17:05:28+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "24/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 563.1,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-26T17:11:19+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 25.3,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-26T18:01:54+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Major immigration system outage causes long queues across Malaysia, including at Johor-Sin (2 outlet(s), AI: security 5/5)",
-   "secs": 42.4,
-   "story_id": "20261226-1801-major-immigration-system-outage-causes-l"
-  },
-  {
-   "at": "2026-12-26T18:02:08+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The 114 checkpoints hit by the outage is the single striking number. · One fact: the immigration system outage hit almost al",
-   "secs": 8.3,
-   "story_id": "20261226-1801-major-immigration-system-outage-causes-l"
-  },
-  {
-   "at": "2026-12-26T18:02:08+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261226-1801-major-immigration-system-outage-causes-l"
-  },
-  {
-   "at": "2026-12-26T18:02:47+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 20.7,
-   "story_id": "20261226-1801-major-immigration-system-outage-causes-l"
-  },
-  {
-   "at": "2026-12-26T18:02:49+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 2.6,
-   "story_id": "20261226-1801-major-immigration-system-outage-causes-l"
-  },
-  {
-   "at": "2026-12-26T18:03:14+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhaF81cpSpY/",
-   "secs": null,
-   "story_id": "20261226-1801-major-immigration-system-outage-causes-l"
-  },
-  {
-   "at": "2026-12-26T18:06:04+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 14.3,
-   "story_id": null
-  },
   {
    "at": "2026-12-26T18:46:32+08:00",
    "agent": "scout",
@@ -525,6 +453,78 @@
    "action": "32/32 feeds ok · no story above the bar",
    "secs": 21.1,
    "story_id": null
+  },
+  {
+   "at": "2026-12-27T12:56:01+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Recent data breaches involved use of AI agentic offensive frameworks such as Artex: Police (2 outlet(s), AI: security 4/5)",
+   "secs": 19.3,
+   "story_id": "20261227-1255-recent-data-breaches-involved-use-of-ai"
+  },
+  {
+   "at": "2026-12-27T12:56:20+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is that SPF and CSA say the recent Singapore data breaches involved AI-en · One poster states the",
+   "secs": 13.8,
+   "story_id": "20261227-1255-recent-data-breaches-involved-use-of-ai"
+  },
+  {
+   "at": "2026-12-27T12:56:20+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'As investigations are ongoing, no further details ' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261227-1255-recent-data-breaches-involved-use-of-ai"
+  },
+  {
+   "at": "2026-12-27T12:56:38+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 7.8,
+   "story_id": "20261227-1255-recent-data-breaches-involved-use-of-ai"
+  },
+  {
+   "at": "2026-12-27T12:56:42+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'As investigations are ongoing, no further deta",
+   "secs": 4.2,
+   "story_id": "20261227-1255-recent-data-breaches-involved-use-of-ai"
+  },
+  {
+   "at": "2026-12-27T12:56:52+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261227-1255-recent-data-breaches-involved-use-of-ai"
+  },
+  {
+   "at": "2026-12-27T12:56:52+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261227-1255-recent-data-breaches-involved-use-of-ai"
+  },
+  {
+   "at": "2026-12-27T12:56:54+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 2.0,
+   "story_id": "20261227-1255-recent-data-breaches-involved-use-of-ai"
+  },
+  {
+   "at": "2026-12-27T12:56:54+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.0,
+   "story_id": "20261227-1255-recent-data-breaches-involved-use-of-ai"
   }
  ]
 }

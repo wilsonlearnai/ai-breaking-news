@@ -1,11 +1,4 @@
 {
- "chinese-demand-giants-oversight-safety": {
-  "breaking": true,
-  "type": "legal",
-  "audience_fit": 5,
-  "reason": "Four US states sue OpenAI, Anthropic, Meta, Google and Chinese AI firms over safety.",
-  "outlets": 8
- },
  "billion-expand-memory-micron-partnership": {
   "breaking": true,
   "type": "deal",
@@ -2097,6 +2090,13 @@
   "type": "launch",
   "audience_fit": 4,
   "reason": "SK Hynix begins HBM4E AI memory chip production, intensifying rivalry with Samsung, reported by Reuters.",
+  "outlets": 2
+ },
+ "agentic-breaches-frameworks-involved-offensive": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Singapore police and CSA say recent data breaches used AI agentic offensive hacking frameworks.",
   "outlets": 2
  }
 }
