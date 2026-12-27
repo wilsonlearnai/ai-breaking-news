@@ -1,11 +1,4 @@
 {
- "anxiety-existential-layoff-moves-worries": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Feature on public AI anxiety, not a concrete new event.",
-  "outlets": 4
- },
  "agents-brands-launches-personal-shopping": {
   "breaking": false,
   "type": "launch",
@@ -2097,6 +2090,13 @@
   "type": "security",
   "audience_fit": 3,
   "reason": "Fresh Claude Code/Cowork outage affecting some sessions; limited scope, still under investigation.",
+  "outlets": 1
+ },
+ "apocalypse-defeating-laziness-manifesto": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 1,
+  "reason": "Opinion manifesto about AI inevitability; no new concrete event.",
   "outlets": 1
  }
 }
