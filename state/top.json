@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-27T17:10+08:00",
+ "generated_myt": "2026-12-27T17:16+08:00",
  "top": [
   {
    "key": "coinbase-corporate-exploited-hackers-steal",
@@ -11,23 +11,16 @@
   {
    "key": "chinese-firms-hits-payment-powered",
    "headline": "AI-powered hack hits over 50 Chinese payment firms: Report",
-   "score": 25.4,
+   "score": 25.3,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "australian-customers-cyberattack-electrolux-online",
+   "key": "australian-customers-cyberattack-electrolux-stores",
    "headline": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
-   "score": 23.0,
+   "score": 22.9,
    "bar": 12,
    "outlets": 3
-  },
-  {
-   "key": "affected-cyber-incident-nexi-transactions",
-   "headline": "Nexi Says Cyber Incident Affected About 42,000 Transactions",
-   "score": 15,
-   "bar": 12,
-   "outlets": 2
   },
   {
    "key": "agentic-breaches-frameworks-involved-offensive",
@@ -35,6 +28,13 @@
    "score": 15,
    "bar": 12,
    "outlets": 2
+  },
+  {
+   "key": "became-chinese-nvidia-oldest-smuggling",
+   "headline": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+   "score": 12,
+   "bar": 12,
+   "outlets": 1
   }
  ]
 }
