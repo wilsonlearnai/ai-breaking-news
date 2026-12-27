@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-27T16:17:31+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52080042450",
+ "generated_myt": "2026-12-27T16:21:25+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52080599281",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-27T16:16:23+08:00",
-   "secs": 25.4,
-   "action": "Picked: AI-powered hack hits over 50 Chinese payment firms: Report (4 outlet(s), AI: security 4/5)",
-   "story_id": "20261227-1615-ai-powered-hack-hits-over-50-chinese-pay"
+   "last_myt": "2026-12-27T16:21:25+08:00",
+   "secs": 18.1,
+   "action": "32/32 feeds ok · no story above the bar",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-27T00:16:11+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking",
-   "secs": 18.8,
-   "story_id": null
-  },
   {
    "at": "2026-12-27T03:06:00+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261227-1615-ai-powered-hack-hits-over-50-chinese-pay"
+  },
+  {
+   "at": "2026-12-27T16:21:25+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · no story above the bar",
+   "secs": 18.1,
+   "story_id": null
   }
  ]
 }
