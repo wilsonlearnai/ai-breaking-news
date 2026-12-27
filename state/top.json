@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-28T07:40+08:00",
+ "generated_myt": "2026-12-28T07:45+08:00",
  "top": [
   {
    "key": "intensifies-production-rivalry-samsung-starts",
@@ -11,21 +11,21 @@
   {
    "key": "allow-become-control-export-trump",
    "headline": "Trump says he won't sign chip export control bill, but will allow it to become law",
-   "score": 42.6,
+   "score": 42.5,
    "bar": 12,
    "outlets": 6
+  },
+  {
+   "key": "cryptography-gemini-google-risks-safeguards",
+   "headline": "Google rolls out Gemini safeguards to curb cryptography risks",
+   "score": 31.8,
+   "bar": 12,
+   "outlets": 5
   },
   {
    "key": "australian-customers-cyberattack-electrolux-online",
    "headline": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
    "score": 25,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "cryptography-gemini-google-rolls-safeguards",
-   "headline": "Google rolls out Gemini safeguards to curb cryptography risks",
-   "score": 23.9,
    "bar": 12,
    "outlets": 4
   },
