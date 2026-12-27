@@ -2071,13 +2071,6 @@
   "reason": "Coinbase reports hackers exploited a bug to steal corporate cash; fresh cyber incident.",
   "outlets": 2
  },
- "intensifies-production-rivalry-samsung-starts": {
-  "breaking": true,
-  "type": "launch",
-  "audience_fit": 4,
-  "reason": "SK Hynix begins HBM4E AI memory chip production, intensifying rivalry with Samsung, reported by Reuters.",
-  "outlets": 2
- },
  "agentic-breaches-frameworks-involved-offensive": {
   "breaking": true,
   "type": "security",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "AI-assisted hack hit 50+ Chinese payment firms, reported by Caixin hours ago.",
   "outlets": 4
+ },
+ "intensifies-production-rivalry-samsung-starts": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 4,
+  "reason": "SK Hynix begins HBM4E production, key AI chip memory; widely covered including Malaysian outlets.",
+  "outlets": 9
  }
 }

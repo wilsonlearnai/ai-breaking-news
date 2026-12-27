@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and has a clear hook. The only real problem is the background photo: the Alipay and WeChat logos are cropped, with \\\"WeCh\\\" and \\\"IPAY\\\" cut off, so it needs replacing.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The photo is a close-up of the Alipay and WeChat Pay logos. Both are cropped: \"WeCh\" is cut off, and the Alipay wordmark and \"IPAY\" are cropped. The story is about AI hackers breaching 50+ payment firms, so logo screenshots are a weak fit.",
+   "fix": "Replace it with a photo where no logo or wordmark is cut off, such as a hacker, cyberattack or payment-terminal image. If the logos are kept, show them fully uncropped."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
