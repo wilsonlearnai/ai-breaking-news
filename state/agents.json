@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-28T03:07:13+08:00",
+ "generated_myt": "2026-12-28T03:07:32+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52156956207",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "ok",
-   "last_myt": "2026-12-28T00:42:58+08:00",
+   "last_myt": "2026-12-28T03:07:32+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhdYfFsD-Go/",
-   "story_id": "20261228-0041-vodafone-hit-by-cyberattack-before-chris"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhdpCyvD62E/",
+   "story_id": "20261228-0305-axis-bank-says-it-detected-cybersecurity"
   }
  },
  "history": [
-  {
-   "at": "2026-12-27T18:12:06+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "secs": 8.7,
-   "story_id": "20261227-1811-ai-powered-hack-hits-over-50-chinese-pay"
-  },
   {
    "at": "2026-12-27T18:12:12+08:00",
    "agent": "publisher",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Fixed after 1 rewrite (1 small notes)",
    "secs": 6.7,
+   "story_id": "20261228-0305-axis-bank-says-it-detected-cybersecurity"
+  },
+  {
+   "at": "2026-12-28T03:07:32+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhdpCyvD62E/",
+   "secs": null,
    "story_id": "20261228-0305-axis-bank-says-it-detected-cybersecurity"
   }
  ]
