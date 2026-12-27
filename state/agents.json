@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-27T18:22:35+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52094031003",
+ "generated_myt": "2026-12-27T18:26:10+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52094607649",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-27T18:21:14+08:00",
-   "secs": 13.9,
-   "action": "Picked: Recent data breaches involved use of AI agentic offensive frameworks such as Artex: Police (2 outlet(s), AI: security 4/5)",
-   "story_id": "20261227-1821-recent-data-breaches-involved-use-of-ai"
+   "status": "skipped",
+   "last_myt": "2026-12-27T18:26:10+08:00",
+   "secs": 14.1,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-27T13:11:17+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Recent data breaches involved use of AI tools such as Artex by suspects overseas: Police, (2 outlet(s), AI: security 3/5)",
-   "secs": 20.7,
-   "story_id": "20261227-1310-recent-data-breaches-involved-use-of-ai"
-  },
   {
    "at": "2026-12-27T13:11:36+08:00",
    "agent": "writer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/Dhcs93SjdZI/",
    "secs": null,
    "story_id": "20261227-1821-recent-data-breaches-involved-use-of-ai"
+  },
+  {
+   "at": "2026-12-27T18:26:10+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 14.1,
+   "story_id": null
   }
  ]
 }
