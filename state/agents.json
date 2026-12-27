@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-27T18:22:14+08:00",
+ "generated_myt": "2026-12-27T18:22:35+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52094031003",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261227-1821-recent-data-breaches-involved-use-of-ai"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-27T18:17:27+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-27T18:22:35+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261227-1815-ai-powered-hack-hits-over-50-chinese-pay"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/Dhcs93SjdZI/",
+   "story_id": "20261227-1821-recent-data-breaches-involved-use-of-ai"
   }
  },
  "history": [
-  {
-   "at": "2026-12-27T13:01:43+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · no story above the bar",
-   "secs": 30.8,
-   "story_id": null
-  },
   {
    "at": "2026-12-27T13:11:17+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 2.9,
+   "story_id": "20261227-1821-recent-data-breaches-involved-use-of-ai"
+  },
+  {
+   "at": "2026-12-27T18:22:35+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/Dhcs93SjdZI/",
+   "secs": null,
    "story_id": "20261227-1821-recent-data-breaches-involved-use-of-ai"
   }
  ]
