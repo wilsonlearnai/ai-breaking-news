@@ -1,40 +1,40 @@
 {
- "generated_myt": "2026-12-27T14:55+08:00",
+ "generated_myt": "2026-12-27T15:01+08:00",
  "top": [
   {
-   "key": "coinbase-corporate-exploited-hackers-steal",
-   "headline": "Coinbase says hackers exploited bug to steal corporate cash",
-   "score": 40,
-   "bar": 12,
-   "outlets": 7
-  },
-  {
-   "key": "caixin-chinese-firms-payment-powered",
-   "headline": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
-   "score": 23.7,
-   "bar": 12,
-   "outlets": 3
-  },
-  {
-   "key": "accounts-caixin-christmas-cyberattacks-payment",
-   "headline": "China Payment Accounts Hit in Christmas Eve Cyberattacks: Caixin",
-   "score": 18,
+   "key": "hynix-output-rivalry-samsung-starts",
+   "headline": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry",
+   "score": 15,
    "bar": 12,
    "outlets": 2
+  },
+  {
+   "key": "became-chinese-nvidia-oldest-smuggling",
+   "headline": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+   "score": 12,
+   "bar": 12,
+   "outlets": 1
+  },
+  {
+   "key": "details-exposed-south-university-yonsei",
+   "headline": "South Korea’s Yonsei University Says Hack Exposed Bank Details",
+   "score": 11.5,
+   "bar": 12,
+   "outlets": 1
   },
   {
    "key": "affected-cyber-incident-nexi-transactions",
    "headline": "Nexi Says Cyber Incident Affected About 42,000 Transactions",
-   "score": 15,
+   "score": 11,
    "bar": 12,
-   "outlets": 2
+   "outlets": 1
   },
   {
-   "key": "agentic-breaches-frameworks-involved-offensive",
-   "headline": "Recent data breaches involved use of AI agentic offensive frameworks such as Artex: Police, CSA",
-   "score": 15,
+   "key": "agents-caused-reveals-virtual-wedding",
+   "headline": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+   "score": 11,
    "bar": 12,
-   "outlets": 2
+   "outlets": 1
   }
  ]
 }
