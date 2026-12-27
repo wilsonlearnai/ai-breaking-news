@@ -1,11 +1,4 @@
 {
- "apple-capping-gives-reasons-users": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 3,
-  "reason": "CNBC analysis of Apple tying advanced Siri AI to paid iCloud+ tiers.",
-  "outlets": 1
- },
  "commerce-lutnick-questions-scandal-secretary": {
   "breaking": false,
   "type": "analysis",
@@ -2097,6 +2090,13 @@
   "type": "analysis",
   "audience_fit": 2,
   "reason": "Portfolio positioning commentary on year-end rally; opinion, no concrete new event.",
+  "outlets": 1
+ },
+ "cryptanalysis-dedicated-gemini-safeguards": {
+  "breaking": false,
+  "type": "research",
+  "audience_fit": 2,
+  "reason": "Niche technical safeguards post from DeepMind; no major concrete event described.",
   "outlets": 1
  }
 }
