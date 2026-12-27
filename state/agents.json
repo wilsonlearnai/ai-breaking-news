@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-27T08:37:11+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52032313828",
+ "generated_myt": "2026-12-27T08:41:23+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52032865955",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-27T08:36:07+08:00",
-   "secs": 20.5,
-   "action": "Picked: SK Hynix starts HBM4E chip production as Samsung rivalry intensifies (2 outlet(s), AI: launch 4/5)",
-   "story_id": "20261227-0835-sk-hynix-starts-hbm4e-chip-production-as"
+   "last_myt": "2026-12-27T08:41:23+08:00",
+   "secs": 21.1,
+   "action": "32/32 feeds ok · no story above the bar",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-26T16:21:03+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none breaking",
-   "secs": 14.0,
-   "story_id": null
-  },
   {
    "at": "2026-12-26T17:05:28+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261227-0835-sk-hynix-starts-hbm4e-chip-production-as"
+  },
+  {
+   "at": "2026-12-27T08:41:23+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · no story above the bar",
+   "secs": 21.1,
+   "story_id": null
   }
  ]
 }
