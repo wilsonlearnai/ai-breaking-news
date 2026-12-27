@@ -1,0 +1,14 @@
+[
+ {
+  "outlet": "CNA Tech",
+  "url": "https://www.channelnewsasia.com/business/google-rolls-out-gemini-safeguards-curb-cryptography-risks-6738661",
+  "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+  "text": "Dec 27 : Alphabet-owned Google DeepMind said on Sunday that it has begun rolling out safeguards on its latest Gemini models, Carbon and Neon, in order to to prevent usage of Gemini to break widely used cryptographic schemes.\nGoogle DeepMind, an AI lab under Google, also said in a blog post that it will be updating its Generative AI Prohibited Use Policy to make it even more explicit that using their models to reduce the security of widely used encyrption software is prohibited. It did not specify any action against users who violated this policy.\nGoogle added that defenders engaging in cybersecurity work could still use Gemini to port their code to post-quantum cryptography and to secure their software with cryptographic libraries.\nEarlier this month, Google and other major US technology companies urged organizations to move to post-quantum cryptography \"as soon as possible,\" after the US National Security Agency said undisclosed discoveries by leading AI companies posed \"a significant threat\" to systems that protect sensitive information.\nOur chief editor shares analysis and picks of the week's biggest news every Saturday.\nWe know it's a hassle to switch browsers but we want your experience with CNA to be fast, secure and the best it can possibly be.\nTo continue, upgrade to a supported browser or, for the finest experience, download the mobile app."
+ },
+ {
+  "outlet": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdjF2RVdsdlg0TVhHUHo1cmt3aWZzQzkzOEl5U2NEd0V6MXhZdFd0bFk4akVBUElNOUhRaFJVUGQ5ajBwUHVFcGFMNEFRbmhPZ1U5UDl1dXFRUGQ4ZGxOaGRMMXdjOUNaVjNGRzhpdThES0dvdERWOEtnX1pFX09IVmlnRE83di1PMGNQNmFGcXNwQU9hVnJGbmJPSGRTQTJ4ZGxXb20tV21HWDBYZEFucg?oc=5",
+  "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+  "text": "(headline only) Google rolls out Gemini safeguards to curb cryptography risks Reuters"
+ }
+]

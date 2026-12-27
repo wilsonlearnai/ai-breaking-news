@@ -1,0 +1,43 @@
+{
+ "key": "cryptography-gemini-google-rolls-safeguards",
+ "score": 17.8,
+ "outlets": 2,
+ "tech": 5,
+ "my": false,
+ "age_h": 0.2,
+ "headline": "Google rolls out Gemini safeguards to curb cryptography risks",
+ "first_seen": "2026-12-27T21:36:37+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+   "url": "https://www.channelnewsasia.com/business/google-rolls-out-gemini-safeguards-curb-cryptography-risks-6738661",
+   "date": "2026-12-27T21:36:37+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--9ej58VKk--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-27T213637Z_1_LYNXMPEMBQ0DX_RTROPTP_3_GOOGLE-RESULTS.JPG?itok=nKwpxumC",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdjF2RVdsdlg0TVhHUHo1cmt3aWZzQzkzOEl5U2NEd0V6MXhZdFd0bFk4akVBUElNOUhRaFJVUGQ5ajBwUHVFcGFMNEFRbmhPZ1U5UDl1dXFRUGQ4ZGxOaGRMMXdjOUNaVjNGRzhpdThES0dvdERWOEtnX1pFX09IVmlnRE83di1PMGNQNmFGcXNwQU9hVnJGbmJPSGRTQTJ4ZGxXb20tV21HWDBYZEFucg?oc=5",
+   "date": "2026-12-27T21:37:46+00:00",
+   "summary": "Google rolls out Gemini safeguards to curb cryptography risks Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 3,
+  "reason": "Google new Gemini safeguards against cryptography misuse risks, reported by Reuters just now.",
+  "outlets": 2
+ }
+}

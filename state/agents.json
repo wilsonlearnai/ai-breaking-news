@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-28T05:21:21+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52173182502",
+ "generated_myt": "2026-12-28T05:47:36+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52176140570",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-28T05:21:21+08:00",
-   "secs": 31.6,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Dedicated cryptanalysis safeguards : not breaking, research, fit 2, 1 outlet(s) | Can we just not? A ",
-   "story_id": null
+   "last_myt": "2026-12-28T05:46:18+08:00",
+   "secs": 25.0,
+   "action": "Picked: Google rolls out Gemini safeguards to curb cryptography risks (2 outlet(s), AI: launch 3/5)",
+   "story_id": "20261228-0545-google-rolls-out-gemini-safeguards-to-cu"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-28T03:07:03+08:00",
+   "last_myt": "2026-12-28T05:47:29+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261228-0305-axis-bank-says-it-detected-cybersecurity"
+   "story_id": "20261228-0545-google-rolls-out-gemini-safeguards-to-cu"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-28T03:07:03+08:00",
+   "last_myt": "2026-12-28T05:46:37+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261228-0305-axis-bank-says-it-detected-cybersecurity"
+   "story_id": "20261228-0545-google-rolls-out-gemini-safeguards-to-cu"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-28T03:06:54+08:00",
-   "secs": 19.9,
+   "last_myt": "2026-12-28T05:47:15+08:00",
+   "secs": 29.0,
    "action": "Rendered 1 slides",
-   "story_id": "20261228-0305-axis-bank-says-it-detected-cybersecurity"
+   "story_id": "20261228-0545-google-rolls-out-gemini-safeguards-to-cu"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-28T03:07:13+08:00",
-   "secs": 6.7,
-   "action": "Fixed after 1 rewrite (1 small notes)",
-   "story_id": "20261228-0305-axis-bank-says-it-detected-cybersecurity"
+   "last_myt": "2026-12-28T05:47:36+08:00",
+   "secs": 3.1,
+   "action": "Fixed after 1 rewrite",
+   "story_id": "20261228-0545-google-rolls-out-gemini-safeguards-to-cu"
   },
   "publisher": {
    "status": "ok",
@@ -46,62 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-27T18:17:07+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The picture is a generic meeting-room photo of people at laptops, apparently from a software company'",
-   "secs": 4.2,
-   "story_id": "20261227-1815-ai-powered-hack-hits-over-50-chinese-pay"
-  },
-  {
-   "at": "2026-12-27T18:17:17+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261227-1815-ai-powered-hack-hits-over-50-chinese-pay"
-  },
-  {
-   "at": "2026-12-27T18:17:21+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 3.9,
-   "story_id": "20261227-1815-ai-powered-hack-hits-over-50-chinese-pay"
-  },
-  {
-   "at": "2026-12-27T18:17:21+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.1,
-   "story_id": "20261227-1815-ai-powered-hack-hits-over-50-chinese-pay"
-  },
-  {
-   "at": "2026-12-27T18:17:27+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261227-1815-ai-powered-hack-hits-over-50-chinese-pay"
-  },
-  {
-   "at": "2026-12-27T18:21:14+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Recent data breaches involved use of AI agentic offensive frameworks such as Artex: Police (2 outlet(s), AI: security 4/5)",
-   "secs": 13.9,
-   "story_id": "20261227-1821-recent-data-breaches-involved-use-of-ai"
-  },
-  {
-   "at": "2026-12-27T18:21:41+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is that SPF and CSA say recent Singapore data breaches used AI-enabled to · One authority-confirm",
-   "secs": 21.2,
-   "story_id": "20261227-1821-recent-data-breaches-involved-use-of-ai"
-  },
   {
    "at": "2026-12-27T18:21:41+08:00",
    "agent": "checker",
@@ -525,6 +469,62 @@
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Dedicated cryptanalysis safeguards : not breaking, research, fit 2, 1 outlet(s) | Can we just not? A ",
    "secs": 31.6,
    "story_id": null
+  },
+  {
+   "at": "2026-12-28T05:46:18+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Google rolls out Gemini safeguards to curb cryptography risks (2 outlet(s), AI: launch 3/5)",
+   "secs": 25.0,
+   "story_id": "20261228-0545-google-rolls-out-gemini-safeguards-to-cu"
+  },
+  {
+   "at": "2026-12-28T05:46:37+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single fact is that Google DeepMind began rolling out safeguards on Gemini models Carbon and Neo · One standalone fact: ",
+   "secs": 14.1,
+   "story_id": "20261228-0545-google-rolls-out-gemini-safeguards-to-cu"
+  },
+  {
+   "at": "2026-12-28T05:46:37+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261228-0545-google-rolls-out-gemini-safeguards-to-cu"
+  },
+  {
+   "at": "2026-12-28T05:47:15+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 29.0,
+   "story_id": "20261228-0545-google-rolls-out-gemini-safeguards-to-cu"
+  },
+  {
+   "at": "2026-12-28T05:47:21+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The front cutout is a messy collage of people sitting on armchairs and sofas, pasted over the phone.",
+   "secs": 5.2,
+   "story_id": "20261228-0545-google-rolls-out-gemini-safeguards-to-cu"
+  },
+  {
+   "at": "2026-12-28T05:47:29+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261228-0545-google-rolls-out-gemini-safeguards-to-cu"
+  },
+  {
+   "at": "2026-12-28T05:47:36+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Fixed after 1 rewrite",
+   "secs": 3.1,
+   "story_id": "20261228-0545-google-rolls-out-gemini-safeguards-to-cu"
   }
  ]
 }

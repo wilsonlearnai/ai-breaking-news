@@ -1,11 +1,4 @@
 {
- "google-hacking-launches-powerful-weigh": {
-  "breaking": true,
-  "type": "launch",
-  "audience_fit": 4,
-  "reason": "Google launches Titanium, its most powerful cyber AI model, with restricted partner access.",
-  "outlets": 1
- },
  "behind-centers-connectivity-disrupting-myanmar": {
   "breaking": true,
   "type": "security",
@@ -2097,6 +2090,13 @@
   "type": "security",
   "audience_fit": 3,
   "reason": "Major Indian bank reports new cybersecurity incident; no operational impact yet, details limited.",
+  "outlets": 2
+ },
+ "cryptography-gemini-google-rolls-safeguards": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 3,
+  "reason": "Google new Gemini safeguards against cryptography misuse risks, reported by Reuters just now.",
   "outlets": 2
  }
 }

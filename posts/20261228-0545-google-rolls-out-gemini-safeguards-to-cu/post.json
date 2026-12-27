@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "28 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Google DeepMind\n为 Gemini 加防护\n防被用来破解加密",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261228-0545-google-rolls-out-gemini-safeguards-to-cu/photo1.jpg",
+   "credit": "图片：CNA Tech",
+   "_src": "https://dam.mediacorp.sg/image/upload/s--8Kgbj88I--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-27T213637Z_1_LYNXMPEMBQ0DX_RTROPTP_3_GOOGLE-RESULTS.JPG?itok=nT7jqBoE",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

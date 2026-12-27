@@ -1755,5 +1755,12 @@
   "status": "ready",
   "headline": "Axis Bank says it detected cybersecurity incident but no impact on operations",
   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'promptly initiated necessary precautionary and rem' (translate it into Chinese))"
+ },
+ {
+  "id": "20261228-0545-google-rolls-out-gemini-safeguards-to-cu",
+  "at": "2026-12-28T05:45+08:00",
+  "status": "ready",
+  "headline": "Google rolls out Gemini safeguards to curb cryptography risks",
+  "why": ""
  }
 ]

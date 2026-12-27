@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single fact is that Google DeepMind began rolling out safeguards on Gemini models Carbon and Neon against breaking cryptography.",
+ "slide_plan_reason": "One standalone fact: DeepMind safeguards on Gemini Carbon and Neon, with a clean DeepMind photo.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Google DeepMind\n为 Gemini 加防护\n防被用来破解加密",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Google DeepMind logo headquarters King's Cross London",
+   "bg_query": "Google Gemini logo",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月27日 —— Google DeepMind 宣布，已开始在最新的 Gemini 模型 Carbon 和 Neon 上推出安全防护，防止 Gemini 被用来破解广泛使用的 cryptographic schemes。",
+  "Google DeepMind 在 blog post 中表示，将更新 Generative AI Prohibited Use Policy，更明确禁止使用其模型削弱广泛使用的加密软件的安全性。该公司没有说明会对违反政策的用户采取什么行动。",
+  "Google 补充，从事 cybersecurity 工作的防御者仍可使用 Gemini，把代码移植到 post-quantum cryptography，并用 cryptographic libraries 保护软件。",
+  "此前，Google 和其他主要美国科技公司本月早些时候呼吁各机构“尽快”转用 post-quantum cryptography。这是在美国 National Security Agency 表示，领先 AI 公司未公开的发现对保护敏感信息的系统构成“重大威胁”之后。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Gemini"
+ ],
+ "facts": [
+  {
+   "claim": "Google DeepMind began rolling out safeguards on Gemini models Carbon and Neon to prevent breaking cryptographic schemes",
+   "verbatim": "it has begun rolling out safeguards on its latest Gemini models, Carbon and Neon, in order to to prevent usage of Gemini to break widely used cryptographic schemes",
+   "url": "https://www.channelnewsasia.com/business/google-rolls-out-gemini-safeguards-curb-cryptography-risks-6738661"
+  },
+  {
+   "claim": "Policy update making prohibition explicit",
+   "verbatim": "it will be updating its Generative AI Prohibited Use Policy to make it even more explicit that using their models to reduce the security of widely used encyrption software is prohibited",
+   "url": "https://www.channelnewsasia.com/business/google-rolls-out-gemini-safeguards-curb-cryptography-risks-6738661"
+  },
+  {
+   "claim": "No action against violators specified",
+   "verbatim": "It did not specify any action against users who violated this policy.",
+   "url": "https://www.channelnewsasia.com/business/google-rolls-out-gemini-safeguards-curb-cryptography-risks-6738661"
+  },
+  {
+   "claim": "Defenders can still use Gemini",
+   "verbatim": "defenders engaging in cybersecurity work could still use Gemini to port their code to post-quantum cryptography and to secure their software with cryptographic libraries",
+   "url": "https://www.channelnewsasia.com/business/google-rolls-out-gemini-safeguards-curb-cryptography-risks-6738661"
+  },
+  {
+   "claim": "Earlier call to move to post-quantum cryptography after NSA statement",
+   "verbatim": "Google and other major US technology companies urged organizations to move to post-quantum cryptography \"as soon as possible,\" after the US National Security Agency said undisclosed discoveries by leading AI companies posed \"a significant threat\" to systems that protect sensitive information.",
+   "url": "https://www.channelnewsasia.com/business/google-rolls-out-gemini-safeguards-curb-cryptography-risks-6738661"
+  }
+ ]
+}
