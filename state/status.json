@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-28T06:36+08:00",
+ "generated_myt": "2026-12-28T07:31+08:00",
  "workflow_state": "active",
- "runs_1h": 12,
- "last_run_myt": "2026-12-28T06:35+08:00",
- "runs_24h": 292,
+ "runs_1h": 13,
+ "last_run_myt": "2026-12-28T07:30+08:00",
+ "runs_24h": 293,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "ready": 6,
-  "held": 9
+  "held": 9,
+  "ready": 5
  },
  "stories": [
-  {
-   "at": "2026-12-27T07:15+08:00",
-   "status": "ready",
-   "headline": "Coinbase says hackers exploited bug to steal corporate cash",
-   "why": ""
-  },
   {
    "at": "2026-12-27T08:35+08:00",
    "status": "held",
