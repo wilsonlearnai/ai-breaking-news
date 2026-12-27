@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-27T22:31:44+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52123077579",
+ "generated_myt": "2026-12-27T22:45:37+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52123676707",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-27T22:31:44+08:00",
-   "secs": 44.0,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Some Claude Code on the web and Cla: breaking, security, fit 3, 1 outlet(s) | Santa Claus rally hopes",
+   "last_myt": "2026-12-27T22:45:37+08:00",
+   "secs": 567.1,
+   "action": "24/32 feeds ok · 3 candidate(s), AI judge: none approved | Some Claude Code on the web and Cla: breaking, security, fit 3, 1 outlet(s) | Santa Claus rally hopes",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-27T13:12:26+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.0,
-   "story_id": "20261227-1310-recent-data-breaches-involved-use-of-ai"
-  },
   {
    "at": "2026-12-27T13:12:34+08:00",
    "agent": "publisher",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Some Claude Code on the web and Cla: breaking, security, fit 3, 1 outlet(s) | Santa Claus rally hopes",
    "secs": 44.0,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-27T22:45:37+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "24/32 feeds ok · 3 candidate(s), AI judge: none approved | Some Claude Code on the web and Cla: breaking, security, fit 3, 1 outlet(s) | Santa Claus rally hopes",
+   "secs": 567.1,
    "story_id": null
   }
  ]
