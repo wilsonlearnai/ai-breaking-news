@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-28T00:42:32+08:00",
+ "generated_myt": "2026-12-28T00:42:58+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52139176021",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "ok",
-   "last_myt": "2026-12-27T23:57:48+08:00",
+   "last_myt": "2026-12-28T00:42:58+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhdTUqEl9JS/",
-   "story_id": "20261227-2356-uk-s-biggest-cellphone-company-vodafone"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhdYfFsD-Go/",
+   "story_id": "20261228-0041-vodafone-hit-by-cyberattack-before-chris"
   }
  },
  "history": [
-  {
-   "at": "2026-12-27T18:06:08+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: AI-powered hack hits over 50 Chinese payment firms: Report (4 outlet(s), AI: security 4/5)",
-   "secs": 18.4,
-   "story_id": "20261227-1805-ai-powered-hack-hits-over-50-chinese-pay"
-  },
   {
    "at": "2026-12-27T18:06:32+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 3.9,
+   "story_id": "20261228-0041-vodafone-hit-by-cyberattack-before-chris"
+  },
+  {
+   "at": "2026-12-28T00:42:58+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhdYfFsD-Go/",
+   "secs": null,
    "story_id": "20261228-0041-vodafone-hit-by-cyberattack-before-chris"
   }
  ]
