@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-27T13:01:43+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52059999547",
+ "generated_myt": "2026-12-27T13:12:26+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52061009048",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-27T13:01:43+08:00",
-   "secs": 30.8,
-   "action": "32/32 feeds ok · no story above the bar",
-   "story_id": null
+   "last_myt": "2026-12-27T13:11:17+08:00",
+   "secs": 20.7,
+   "action": "Picked: Recent data breaches involved use of AI tools such as Artex by suspects overseas: Police, (2 outlet(s), AI: security 3/5)",
+   "story_id": "20261227-1310-recent-data-breaches-involved-use-of-ai"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-27T12:56:52+08:00",
+   "last_myt": "2026-12-27T13:12:23+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261227-1255-recent-data-breaches-involved-use-of-ai"
+   "story_id": "20261227-1310-recent-data-breaches-involved-use-of-ai"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-27T12:56:52+08:00",
+   "last_myt": "2026-12-27T13:11:36+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261227-1255-recent-data-breaches-involved-use-of-ai"
+   "story_id": "20261227-1310-recent-data-breaches-involved-use-of-ai"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-27T12:56:54+08:00",
-   "secs": 2.0,
+   "last_myt": "2026-12-27T13:12:26+08:00",
+   "secs": 2.3,
    "action": "no real photo found for the poster",
-   "story_id": "20261227-1255-recent-data-breaches-involved-use-of-ai"
+   "story_id": "20261227-1310-recent-data-breaches-involved-use-of-ai"
   },
   "reviewer": {
    "status": "error",
-   "last_myt": "2026-12-27T12:56:54+08:00",
+   "last_myt": "2026-12-27T13:12:26+08:00",
    "secs": 0.0,
    "action": "Review failed: no slides to review",
-   "story_id": "20261227-1255-recent-data-breaches-involved-use-of-ai"
+   "story_id": "20261227-1310-recent-data-breaches-involved-use-of-ai"
   },
   "publisher": {
    "status": "held",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-26T18:46:46+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261226-1846-malaysia-immigration-system-outage-disru"
-  },
-  {
-   "at": "2026-12-26T18:47:17+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 22.2,
-   "story_id": "20261226-1846-malaysia-immigration-system-outage-disru"
-  },
-  {
-   "at": "2026-12-26T18:47:21+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The photo has a visible watermark, 'www.timothytye.com', with a small round avatar. It sits in the mi",
-   "secs": 3.8,
-   "story_id": "20261226-1846-malaysia-immigration-system-outage-disru"
-  },
-  {
-   "at": "2026-12-26T18:47:28+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261226-1846-malaysia-immigration-system-outage-disru"
-  },
-  {
-   "at": "2026-12-26T18:47:31+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 2.5,
-   "story_id": "20261226-1846-malaysia-immigration-system-outage-disru"
-  },
-  {
-   "at": "2026-12-26T18:47:31+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.0,
-   "story_id": "20261226-1846-malaysia-immigration-system-outage-disru"
-  },
-  {
-   "at": "2026-12-26T18:47:38+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261226-1846-malaysia-immigration-system-outage-disru"
-  },
-  {
-   "at": "2026-12-26T18:51:06+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none breaking (daily top-up mode)",
-   "secs": 15.2,
-   "story_id": null
-  },
   {
    "at": "2026-12-26T19:16:27+08:00",
    "agent": "scout",
@@ -525,6 +461,70 @@
    "action": "32/32 feeds ok · no story above the bar",
    "secs": 30.8,
    "story_id": null
+  },
+  {
+   "at": "2026-12-27T13:11:17+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Recent data breaches involved use of AI tools such as Artex by suspects overseas: Police, (2 outlet(s), AI: security 3/5)",
+   "secs": 20.7,
+   "story_id": "20261227-1310-recent-data-breaches-involved-use-of-ai"
+  },
+  {
+   "at": "2026-12-27T13:11:36+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is that SPF and CSA say the recent Singapore data breaches involved AI-en · One fact: police and ",
+   "secs": 13.2,
+   "story_id": "20261227-1310-recent-data-breaches-involved-use-of-ai"
+  },
+  {
+   "at": "2026-12-27T13:11:36+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261227-1310-recent-data-breaches-involved-use-of-ai"
+  },
+  {
+   "at": "2026-12-27T13:12:11+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 20.3,
+   "story_id": "20261227-1310-recent-data-breaches-involved-use-of-ai"
+  },
+  {
+   "at": "2026-12-27T13:12:15+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The photo is a Royal Hong Kong Police memorial monument with the Chinese text 皇家香港警隊 and poppy wreath",
+   "secs": 4.1,
+   "story_id": "20261227-1310-recent-data-breaches-involved-use-of-ai"
+  },
+  {
+   "at": "2026-12-27T13:12:23+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261227-1310-recent-data-breaches-involved-use-of-ai"
+  },
+  {
+   "at": "2026-12-27T13:12:26+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 2.3,
+   "story_id": "20261227-1310-recent-data-breaches-involved-use-of-ai"
+  },
+  {
+   "at": "2026-12-27T13:12:26+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.0,
+   "story_id": "20261227-1310-recent-data-breaches-involved-use-of-ai"
   }
  ]
 }

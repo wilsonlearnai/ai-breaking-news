@@ -1,11 +1,4 @@
 {
- "billion-expand-memory-micron-partnership": {
-  "breaking": true,
-  "type": "deal",
-  "audience_fit": 4,
-  "reason": "Micron and Apple sign $8.5B deal for US-made memory chips.",
-  "outlets": 7
- },
  "additional-exclusive-openai-resistance-sources": {
   "breaking": true,
   "type": "funding",
@@ -2097,6 +2090,13 @@
   "type": "security",
   "audience_fit": 4,
   "reason": "Singapore police and CSA say recent data breaches used AI agentic offensive hacking frameworks.",
+  "outlets": 2
+ },
+ "breaches-involved-overseas-recent-suspects": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Police and CSA say recent data breaches used AI tools by overseas threat actors.",
   "outlets": 2
  }
 }

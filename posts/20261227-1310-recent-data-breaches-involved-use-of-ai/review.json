@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and the hook is acceptable. The photo is a Hong Kong police memorial, which doesn't fit a Singapore data-breach story, so it must be replaced.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The photo is a Royal Hong Kong Police memorial monument with the Chinese text 皇家香港警隊 and poppy wreaths. It is not Singapore Police or any data-breach/AI story, so it is misleading and unrelated.",
+   "fix": "Replace it with a relevant image, such as the Singapore Police Force HQ or a Singapore cybersecurity/data-breach visual, with no foreign text or memorial."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "27 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "新加坡警方称\n多宗数据泄露\n涉 AI 工具",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261227-1310-recent-data-breaches-involved-use-of-ai/web_1a12bb55.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Royal_Hong_Kong_Police_Memorial_%2842039746540%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}
