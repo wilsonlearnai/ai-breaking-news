@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-27T07:21:09+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52024045810",
+ "generated_myt": "2026-12-27T08:01:25+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52028508200",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-27T07:21:09+08:00",
-   "secs": 19.0,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "status": "ok",
+   "last_myt": "2026-12-27T08:01:25+08:00",
+   "secs": 18.4,
+   "action": "32/32 feeds ok · no story above the bar",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-26T04:30:42+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "24/32 feeds ok · no story above the bar",
-   "secs": 578.0,
-   "story_id": null
-  },
   {
    "at": "2026-12-26T04:36:16+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "skipped",
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 19.0,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-27T08:01:25+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · no story above the bar",
+   "secs": 18.4,
    "story_id": null
   }
  ]
