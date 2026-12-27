@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-27T23:57:48+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52133552242",
+ "generated_myt": "2026-12-28T00:01:17+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52134194209",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-27T23:56:26+08:00",
-   "secs": 25.4,
-   "action": "Picked: UK's biggest cellphone company Vodafone says digital business hit by a cyberattack (2 outlet(s), AI: security 4/5)",
-   "story_id": "20261227-2356-uk-s-biggest-cellphone-company-vodafone"
+   "status": "skipped",
+   "last_myt": "2026-12-28T00:01:17+08:00",
+   "secs": 14.0,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-27T18:03:02+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 22.2,
-   "story_id": "20261227-1801-ai-powered-hack-hits-over-50-chinese-pay"
-  },
   {
    "at": "2026-12-27T18:03:06+08:00",
    "agent": "reviewer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhdTUqEl9JS/",
    "secs": null,
    "story_id": "20261227-2356-uk-s-biggest-cellphone-company-vodafone"
+  },
+  {
+   "at": "2026-12-28T00:01:17+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 14.0,
+   "story_id": null
   }
  ]
 }
