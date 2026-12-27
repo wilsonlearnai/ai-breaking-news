@@ -1,0 +1,63 @@
+{
+ "key": "chinese-firms-hits-payment-powered",
+ "score": 25,
+ "outlets": 4,
+ "tech": 6,
+ "my": false,
+ "age_h": 4.5,
+ "headline": "AI-powered hack hits over 50 Chinese payment firms: Report",
+ "first_seen": "2026-12-27T05:35:44+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "AI-powered hack hits over 50 Chinese payment firms: Report",
+   "url": "https://www.channelnewsasia.com/east-asia/ai-hack-50-chinese-payment-firms-6738096",
+   "date": "2026-12-27T08:06:00+00:00",
+   "summary": "It is the first such case in mainland China since a global surge in AI-assisted attacks on financial systems began in late September, financial news outlet Caixin reported.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--EZzc0NBS--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-27T053313Z_1_LYNXMPEMBQ02M_RTROPTP_3_AI-HEALTH-ANXIETY.JPG?itok=dX3u0EBr",
+   "readable": true,
+   "rel": 1.1
+  },
+  {
+   "outlet": "The Star",
+   "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNE1zWGRLdE1VMVc4RXR4Z1FoaW9wYzhMTGlqb2tudm9kT3FUNzh1amQ3RTVfMnl4Zl9YRml2UWZPYWNKWGJ4ckJBRFF3U2dUU2lsZjNUd2ZWVF9mYzlxay1WeGFVMUIyLWRmTzRKdlhvdmZ5cGtwVEo0M2twLWNhVEtwVDBoMlo2UzJBX1VUS2hRQUtmRnVkSGFLXzN5TUdzLXpFb3RBVzN2ZzVNUTk4cWxXOVAtODNGVnNUV2xtZlJFTUdlMXVN?oc=5",
+   "date": "2026-12-27T06:20:00+00:00",
+   "summary": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.05
+  },
+  {
+   "outlet": "Reuters",
+   "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5",
+   "date": "2026-12-27T05:35:44+00:00",
+   "summary": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Straits Times Tech",
+   "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRVhPN2lMMHJianMtWC1KUnpMTjhoWldGMW5yY3NOaHUxaDBhMG9PZ0oxcHJtUjJZN2xSOUo1bzRJbGpHWDl4djRSTmdBbnhoSXpZR3JSYkpfeHpqckEteEFDaVVTeWVMcXNiZXVQYzEzQTBYcUltdlkxTDdubG9uaW5ORUtMTUVMRWxveFJSYnNOX1owUkdBUkI5QUdMWFZjRE1ISVFmandtZGJkenc?oc=5",
+   "date": "2026-12-27T06:05:00+00:00",
+   "summary": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 7.199999999999999,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "AI-assisted hack hit 50+ Chinese payment firms, reported by Caixin hours ago.",
+  "outlets": 4
+ }
+}

@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-27T18:03:24+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52091730314",
+ "generated_myt": "2026-12-27T18:07:12+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52092287768",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-27T18:02:09+08:00",
-   "secs": 57.3,
+   "last_myt": "2026-12-27T18:06:08+08:00",
+   "secs": 18.4,
    "action": "Picked: AI-powered hack hits over 50 Chinese payment firms: Report (4 outlet(s), AI: security 4/5)",
-   "story_id": "20261227-1801-ai-powered-hack-hits-over-50-chinese-pay"
+   "story_id": "20261227-1805-ai-powered-hack-hits-over-50-chinese-pay"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-27T18:03:15+08:00",
+   "last_myt": "2026-12-27T18:07:09+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261227-1801-ai-powered-hack-hits-over-50-chinese-pay"
+   "story_id": "20261227-1805-ai-powered-hack-hits-over-50-chinese-pay"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-27T18:02:28+08:00",
+   "last_myt": "2026-12-27T18:06:33+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261227-1801-ai-powered-hack-hits-over-50-chinese-pay"
+   "story_id": "20261227-1805-ai-powered-hack-hits-over-50-chinese-pay"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-27T18:03:18+08:00",
-   "secs": 2.7,
+   "last_myt": "2026-12-27T18:07:12+08:00",
+   "secs": 2.9,
    "action": "no real photo found for the poster",
-   "story_id": "20261227-1801-ai-powered-hack-hits-over-50-chinese-pay"
+   "story_id": "20261227-1805-ai-powered-hack-hits-over-50-chinese-pay"
   },
   "reviewer": {
    "status": "error",
-   "last_myt": "2026-12-27T18:03:18+08:00",
-   "secs": 0.0,
+   "last_myt": "2026-12-27T18:07:12+08:00",
+   "secs": 0.1,
    "action": "Review failed: no slides to review",
-   "story_id": "20261227-1801-ai-powered-hack-hits-over-50-chinese-pay"
+   "story_id": "20261227-1805-ai-powered-hack-hits-over-50-chinese-pay"
   },
   "publisher": {
    "status": "held",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-27T07:16:35+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single fact is Coinbase's own statement that hackers exploited a platform bug to take corporate · One standalone fact: C",
-   "secs": 10.0,
-   "story_id": "20261227-0715-coinbase-says-hackers-exploited-bug-to-s"
-  },
-  {
-   "at": "2026-12-27T07:16:35+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261227-0715-coinbase-says-hackers-exploited-bug-to-s"
-  },
-  {
-   "at": "2026-12-27T07:17:11+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 19.4,
-   "story_id": "20261227-0715-coinbase-says-hackers-exploited-bug-to-s"
-  },
-  {
-   "at": "2026-12-27T07:17:16+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good (2 small notes)",
-   "secs": 4.6,
-   "story_id": "20261227-0715-coinbase-says-hackers-exploited-bug-to-s"
-  },
-  {
-   "at": "2026-12-27T07:17:37+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/Dhbg3PdDXhv/",
-   "secs": null,
-   "story_id": "20261227-0715-coinbase-says-hackers-exploited-bug-to-s"
-  },
-  {
-   "at": "2026-12-27T07:21:09+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 19.0,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-27T08:01:25+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · no story above the bar",
-   "secs": 18.4,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-27T08:30:38+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "24/32 feeds ok · no story above the bar",
-   "secs": 570.2,
-   "story_id": null
-  },
   {
    "at": "2026-12-27T08:36:07+08:00",
    "agent": "scout",
@@ -525,6 +461,70 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261227-1801-ai-powered-hack-hits-over-50-chinese-pay"
+  },
+  {
+   "at": "2026-12-27T18:06:08+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: AI-powered hack hits over 50 Chinese payment firms: Report (4 outlet(s), AI: security 4/5)",
+   "secs": 18.4,
+   "story_id": "20261227-1805-ai-powered-hack-hits-over-50-chinese-pay"
+  },
+  {
+   "at": "2026-12-27T18:06:32+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single striking number is more than 50 payment firms hit by an AI-powered hack. · One poster states that Caixin reported",
+   "secs": 19.7,
+   "story_id": "20261227-1805-ai-powered-hack-hits-over-50-chinese-pay"
+  },
+  {
+   "at": "2026-12-27T18:06:33+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261227-1805-ai-powered-hack-hits-over-50-chinese-pay"
+  },
+  {
+   "at": "2026-12-27T18:06:54+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 11.2,
+   "story_id": "20261227-1805-ai-powered-hack-hits-over-50-chinese-pay"
+  },
+  {
+   "at": "2026-12-27T18:06:58+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The photo is a Chin Hin / Kingdee partnership signing ceremony. It has company logos, a Chinese banne",
+   "secs": 4.1,
+   "story_id": "20261227-1805-ai-powered-hack-hits-over-50-chinese-pay"
+  },
+  {
+   "at": "2026-12-27T18:07:09+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261227-1805-ai-powered-hack-hits-over-50-chinese-pay"
+  },
+  {
+   "at": "2026-12-27T18:07:12+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 2.9,
+   "story_id": "20261227-1805-ai-powered-hack-hits-over-50-chinese-pay"
+  },
+  {
+   "at": "2026-12-27T18:07:12+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.1,
+   "story_id": "20261227-1805-ai-powered-hack-hits-over-50-chinese-pay"
   }
  ]
 }

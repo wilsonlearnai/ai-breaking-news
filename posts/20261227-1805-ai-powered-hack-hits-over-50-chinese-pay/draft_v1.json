@@ -1,0 +1,88 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single striking number is more than 50 payment firms hit by an AI-powered hack.",
+ "slide_plan_reason": "One poster states that Caixin reported AI hackers breached settlement accounts at over 50 Chinese payment firms.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "AI 黑客入侵\n50多家中国\n支付公司",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters / Caixin",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Kingdee International Software Group",
+   "bg_query": "Yonyou Network Technology",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "北京，12月26日 —— 据 Caixin 报道，黑客利用 AI 入侵中国 50 多家第三方支付公司的结算账户。",
+  "其中一家公司损失数百万元人民币。最新一波攻击发生在周四晚上，Caixin 引述业内消息人士说。",
+  "Caixin 报道，攻击者利用公司内部管理系统的漏洞，更改代码并向银行发送转账指令。",
+  "Caixin 称，这是自 9 月下旬全球 AI 辅助金融系统攻击激增以来，中国大陆首宗此类案件。",
+  "此前，Caixin 报道，大多数企业与网银系统的连接使用 Kingdee International Software Group 和 Yonyou Network Technology 等供应商的企业管理软件。",
+  "一名支付业消息人士告诉 Caixin，内部团队预计周末会有另一波攻击。金融监管机构周五已发出警告，要求机构加强防御。Reuters 在非办公时间无法联系到相关公司置评。",
+  "来源：CNA / Reuters / The Star / The Straits Times"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Hackers using AI breached settlement accounts at more than 50 payment firms, one lost millions of yuan, Caixin reported Dec 26",
+   "verbatim": "Hackers using artificial intelligence (AI) breached settlement accounts at more than 50 third-party payment firms in China, with one company losing millions of yuan",
+   "url": "https://www.channelnewsasia.com/east-asia/ai-hack-50-chinese-payment-firms-6738096"
+  },
+  {
+   "claim": "Attack took place Thursday night per industry sources",
+   "verbatim": "The latest wave of attacks took place on Thursday night, Caixin said, citing industry sources.",
+   "url": "https://www.channelnewsasia.com/east-asia/ai-hack-50-chinese-payment-firms-6738096"
+  },
+  {
+   "claim": "Attackers exploited weaknesses, changed codes, sent transfer orders",
+   "verbatim": "The attackers exploited weaknesses in companies' internal management systems, changed the codes and sent transfer orders to banks",
+   "url": "https://www.channelnewsasia.com/east-asia/ai-hack-50-chinese-payment-firms-6738096"
+  },
+  {
+   "claim": "First such case in mainland China since late September surge",
+   "verbatim": "It is the first such case in mainland China since a global surge in AI-assisted attacks on financial systems began in late September",
+   "url": "https://www.channelnewsasia.com/east-asia/ai-hack-50-chinese-payment-firms-6738096"
+  },
+  {
+   "claim": "Software providers Kingdee and Yonyou",
+   "verbatim": "use business management software from providers such as Kingdee International Software Group and Yonyou Network Technology, Caixin reported.",
+   "url": "https://www.channelnewsasia.com/east-asia/ai-hack-50-chinese-payment-firms-6738096"
+  },
+  {
+   "claim": "Source expects another attack on weekend",
+   "verbatim": "One payment industry source told Caixin an internal team expected another attack on the weekend.",
+   "url": "https://www.channelnewsasia.com/east-asia/ai-hack-50-chinese-payment-firms-6738096"
+  },
+  {
+   "claim": "Regulators warned Friday",
+   "verbatim": "Financial regulators issued a warning on Friday, telling institutions to strengthen their defences against growing cybersecurity threats",
+   "url": "https://www.channelnewsasia.com/east-asia/ai-hack-50-chinese-payment-firms-6738096"
+  },
+  {
+   "claim": "Reuters could not reach companies",
+   "verbatim": "Reuters could not reach officials at the companies who could comment on the report outside business hours.",
+   "url": "https://www.channelnewsasia.com/east-asia/ai-hack-50-chinese-payment-firms-6738096"
+  }
+ ]
+}

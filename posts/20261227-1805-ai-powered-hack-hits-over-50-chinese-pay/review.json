@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and has a clear hook. The photo is the problem: it shows an unrelated business signing ceremony with company logos, and it must be replaced.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The photo is a Chin Hin / Kingdee partnership signing ceremony. It has company logos, a Chinese banner and a group of businesspeople. It has nothing to do with hackers or payment companies, so it misleads readers. The Kingdee and Chin Hin logos read as endorsements.",
+   "fix": "Replace it with a photo that fits a cyberattack on payment firms, such as a generic hacking, security or payment-terminal image. Use no logos, banners or unrelated people."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
