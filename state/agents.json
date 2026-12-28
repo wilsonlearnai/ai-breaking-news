@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-28T10:20:32+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52207463908",
+ "generated_myt": "2026-12-28T10:33:03+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52209967043",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-28T10:20:32+08:00",
-   "secs": 562.5,
-   "action": "24/32 feeds ok · 1 candidate(s), AI judge: none approved | Indian courts have more than 50 mil: not breaking, analysis, fit 2, 1 outlet(s)",
-   "story_id": null
+   "last_myt": "2026-12-28T10:32:00+08:00",
+   "secs": 24.9,
+   "action": "Picked: Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says (4 outlet(s), AI: security 5/5)",
+   "story_id": "20261228-1031-hackers-breached-samsung-electronics-sys"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-28T08:07:18+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261228-0805-france-s-mistral-ai-says-it-was-hit-by-c"
+   "last_myt": "2026-12-28T10:32:17+08:00",
+   "secs": 11.7,
+   "action": "Wrote 1 poster + caption (numbers · One concrete fact: a vendor hack led to a breach of Samsung's cloud systems and employee data leak. · The poster states only",
+   "story_id": "20261228-1031-hackers-breached-samsung-electronics-sys"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-28T08:06:35+08:00",
+   "last_myt": "2026-12-28T10:32:17+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261228-0805-france-s-mistral-ai-says-it-was-hit-by-c"
+   "story_id": "20261228-1031-hackers-breached-samsung-electronics-sys"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-28T08:07:20+08:00",
-   "secs": 2.6,
-   "action": "no real photo found for the poster",
-   "story_id": "20261228-0805-france-s-mistral-ai-says-it-was-hit-by-c"
+   "status": "ok",
+   "last_myt": "2026-12-28T10:32:59+08:00",
+   "secs": 30.8,
+   "action": "Rendered 1 slides",
+   "story_id": "20261228-1031-hackers-breached-samsung-electronics-sys"
   },
   "reviewer": {
-   "status": "error",
-   "last_myt": "2026-12-28T08:07:20+08:00",
-   "secs": 0.0,
-   "action": "Review failed: no slides to review",
-   "story_id": "20261228-0805-france-s-mistral-ai-says-it-was-hit-by-c"
+   "status": "ok",
+   "last_myt": "2026-12-28T10:33:03+08:00",
+   "secs": 3.7,
+   "action": "Looks good",
+   "story_id": "20261228-1031-hackers-breached-samsung-electronics-sys"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-27T23:28:12+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261227-2326-maybank-singapore-hit-by-cyberattack-una"
-  },
-  {
-   "at": "2026-12-27T23:28:12+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261227-2326-maybank-singapore-hit-by-cyberattack-una"
-  },
-  {
-   "at": "2026-12-27T23:28:22+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Held: slide 1 bad_photo: The large Maybank wordmark at the top of the photo is cropped at the top edge. The BREAKING NEWS badge also covers its la",
-   "secs": 5.7,
-   "story_id": "20261227-2326-maybank-singapore-hit-by-cyberattack-una"
-  },
-  {
-   "at": "2026-12-27T23:28:31+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261227-2326-maybank-singapore-hit-by-cyberattack-una"
-  },
-  {
-   "at": "2026-12-27T23:31:22+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Dedicated cryptanalysis safeguards : not breaking, research, fit 2, 1 outlet(s) | Some Claude Code on",
-   "secs": 27.5,
-   "story_id": null
-  },
   {
    "at": "2026-12-27T23:56:26+08:00",
    "agent": "scout",
@@ -525,6 +485,46 @@
    "action": "24/32 feeds ok · 1 candidate(s), AI judge: none approved | Indian courts have more than 50 mil: not breaking, analysis, fit 2, 1 outlet(s)",
    "secs": 562.5,
    "story_id": null
+  },
+  {
+   "at": "2026-12-28T10:32:00+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says (4 outlet(s), AI: security 5/5)",
+   "secs": 24.9,
+   "story_id": "20261228-1031-hackers-breached-samsung-electronics-sys"
+  },
+  {
+   "at": "2026-12-28T10:32:17+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · One concrete fact: a vendor hack led to a breach of Samsung's cloud systems and employee data leak. · The poster states only",
+   "secs": 11.7,
+   "story_id": "20261228-1031-hackers-breached-samsung-electronics-sys"
+  },
+  {
+   "at": "2026-12-28T10:32:17+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261228-1031-hackers-breached-samsung-electronics-sys"
+  },
+  {
+   "at": "2026-12-28T10:32:59+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 30.8,
+   "story_id": "20261228-1031-hackers-breached-samsung-electronics-sys"
+  },
+  {
+   "at": "2026-12-28T10:33:03+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.7,
+   "story_id": "20261228-1031-hackers-breached-samsung-electronics-sys"
   }
  ]
 }

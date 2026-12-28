@@ -1,11 +1,4 @@
 {
- "anthropic-google-openai-states-ultrahazardous": {
-  "breaking": true,
-  "type": "legal",
-  "audience_fit": 5,
-  "reason": "US states sue OpenAI, Anthropic, Google demanding AI safety mandates and liability.",
-  "outlets": 2
- },
  "anthropic-billion-bloomberg-financing-nvidia": {
   "breaking": true,
   "type": "funding",
@@ -2098,5 +2091,12 @@
   "audience_fit": 2,
   "reason": "Feature/explainer on AI in Indian courts; no concrete new event.",
   "outlets": 1
+ },
+ "breached-electronics-infiltrating-samsung-systems": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "Samsung systems reportedly breached via vendor, per an MP; fresh major data breach story.",
+  "outlets": 4
  }
 }

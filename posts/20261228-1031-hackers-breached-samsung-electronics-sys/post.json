@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "28 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Samsung 云系统\n经供应商遭入侵\n员工资料外泄",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261228-1031-hackers-breached-samsung-electronics-sys/web_0a403c9c.jpg",
+   "credit": "图片：swagroup.com",
+   "_src": "https://www.swagroup.com/projects/samsung_headquarters/",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261228-1031-hackers-breached-samsung-electronics-sys/web_c445b43e.jpg",
+   "bg_credit": "背景：semiconductor.samsung.com",
+   "_bg_src": "https://semiconductor.samsung.com/news-events/tech-blog/samsung-electronics-begins-mass-production-at-new-euv-manufacturing-line/",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261228-1031-hackers-breached-samsung-electronics-sys/cut_main.png"
+  }
+ ]
+}

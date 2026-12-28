@@ -1,0 +1,63 @@
+{
+ "key": "breached-electronics-infiltrating-samsung-systems",
+ "score": 26.6,
+ "outlets": 4,
+ "tech": 5,
+ "my": false,
+ "age_h": 0.4,
+ "headline": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
+ "first_seen": "2026-12-28T02:06:12+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
+   "url": "https://www.channelnewsasia.com/business/hackers-breached-samsung-electronics-systems-infiltrating-vendor-mp-says-6738921",
+   "date": "2026-12-28T02:06:12+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--GDeXlO1W--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-28T020545Z_1_LYNXMPEMBR043_RTROPTP_3_CHINA-TRADE-EXPO.JPG?itok=CMPxkSd3",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZC10RXJ3TWtUNjg3MG5SSnh4NFBidVM0QWNhSHJGWDFhRm04QmtpQmVoVXZzcTF3MUZMQjc5WU5VcHZkdEJocUc2a2VveGF4eEdMcWNmS1ZWVzBpeW1yY0FOU3pQVUxFVmQwcDNFel9NRmE2bU85a0lSNXYtWk1hLW1ZS3NuX3lJcVczM3pXaHRKU2duc2lvcncwVWxyTTVUcWhkQnEwaDU4NlBPZjItSEFmRWpaVGNOMjVUOEptR3JINVV5NVlF?oc=5",
+   "date": "2026-12-28T02:10:23+00:00",
+   "summary": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcF81YU1YU1FjNmE3bFMzVi1xTjlxc0tvdVBJbFJOVFdPaWtPd2FSVTgzMlJYOFlrYjhvcmhtaUxIODExRDFpUmNzd0lVdlh0WEdLQllSblNMYm5rRE9sdWl5eXNRYnI1Z0g0emYxcjlwdVYtSi1ZSFI1bDdwckZlZzkwU0ZCOFlrX3g4Rlkxdk42ZmhiNmJBbVpxVHVKY2ZjZmpIMnN6TDZxNVlOVWNSWEZlUWpTdmljLV9RaHZYVzEydzRhaWZ1ZENrNA?oc=5",
+   "date": "2026-12-28T02:11:00+00:00",
+   "summary": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star",
+   "title": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcF81YU1YU1FjNmE3bFMzVi1xTjlxc0tvdVBJbFJOVFdPaWtPd2FSVTgzMlJYOFlrYjhvcmhtaUxIODExRDFpUmNzd0lVdlh0WEdLQllSblNMYm5rRE9sdWl5eXNRYnI1Z0g0emYxcjlwdVYtSi1ZSFI1bDdwckZlZzkwU0ZCOFlrX3g4Rlkxdk42ZmhiNmJBbVpxVHVKY2ZjZmpIMnN6TDZxNVlOVWNSWEZlUWpTdmljLV9RaHZYVzEydzRhaWZ1ZENrNA?oc=5",
+   "date": "2026-12-28T02:11:00+00:00",
+   "summary": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "Samsung systems reportedly breached via vendor, per an MP; fresh major data breach story.",
+  "outlets": 4
+ }
+}

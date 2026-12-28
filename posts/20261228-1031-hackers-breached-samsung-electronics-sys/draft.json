@@ -1,0 +1,60 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One concrete fact: a vendor hack led to a breach of Samsung's cloud systems and employee data leak.",
+ "slide_plan_reason": "The poster states only the vendor-hack breach of Samsung's cloud systems, as said by a lawmaker.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Samsung 云系统\n经供应商遭入侵\n员工资料外泄",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters / The Star",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Samsung Electronics headquarters",
+   "bg_query": "Samsung Electronics semiconductor plant",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "首尔，12月28日 —— 韩国一名议员表示，Samsung Electronics 的一家供应商遭黑客入侵，导致这家 chipmaker 的 cloud 系统被攻破，员工个人资料外泄。",
+  "该议员周一引述韩国政府网络安全机构的说法。",
+  "韩国 Personal Information Protection Commission 在 Samsung 通报后，已就此事展开调查。",
+  "来源：CNA / Reuters / The Star"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Samsung"
+ ],
+ "facts": [
+  {
+   "claim": "Vendor hack led to breach of Samsung cloud systems and leak of employee personal information, per South Korean lawmaker citing cybersecurity agency",
+   "verbatim": "The hacking of a vendor to Samsung Electronics led to a breach of the chipmaker's cloud systems and the leak of employees' personal information, a South Korean lawmaker said on Monday, citing the government cybersecurity agency.",
+   "url": "https://www.channelnewsasia.com/business/hackers-breached-samsung-electronics-systems-infiltrating-vendor-mp-says-6738921"
+  },
+  {
+   "claim": "Personal Information Protection Commission launched investigation after Samsung's report",
+   "verbatim": "The Personal Information Protection Commission has launched an investigation into the incident after Samsung's report.",
+   "url": "https://www.channelnewsasia.com/business/hackers-breached-samsung-electronics-systems-infiltrating-vendor-mp-says-6738921"
+  },
+  {
+   "claim": "Dateline Seoul, Dec 28",
+   "verbatim": "SEOUL, Dec 28 : The hacking of a vendor to Samsung Electronics led to a breach",
+   "url": "https://www.channelnewsasia.com/business/hackers-breached-samsung-electronics-systems-infiltrating-vendor-mp-says-6738921"
+  }
+ ]
+}
