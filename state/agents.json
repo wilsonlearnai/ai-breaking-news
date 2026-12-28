@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-29T06:35:37+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52398708801",
+ "generated_myt": "2026-12-29T06:41:45+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52401091268",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-29T06:35:37+08:00",
-   "secs": 577.4,
-   "action": "24/32 feeds ok · 2 candidate(s), AI judge: none approved | Stocks are hit with a double-whammy: not breaking, analysis, fit 2, 1 outlet(s) | 6 ways to stick to ",
+   "last_myt": "2026-12-29T06:41:45+08:00",
+   "secs": 15.1,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Stocks are hit with a double-whammy: not breaking, analysis, fit 2, 1 outlet(s) | 6 ways to stick to ",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-28T12:51:37+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · Megaspeed 被控涉及 576 台服务器是最清楚的单一事实。 · 一张海报只报道新加坡起诉 Megaspeed 及 576 台服务器。)",
-   "secs": 15.1,
-   "story_id": "20261228-1250-megaspeed-charged-in-singapore-probe-of"
-  },
   {
    "at": "2026-12-28T12:51:37+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "24/32 feeds ok · 2 candidate(s), AI judge: none approved | Stocks are hit with a double-whammy: not breaking, analysis, fit 2, 1 outlet(s) | 6 ways to stick to ",
    "secs": 577.4,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-29T06:41:45+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Stocks are hit with a double-whammy: not breaking, analysis, fit 2, 1 outlet(s) | 6 ways to stick to ",
+   "secs": 15.1,
    "story_id": null
   }
  ]
