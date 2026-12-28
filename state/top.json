@@ -1,38 +1,38 @@
 {
- "generated_myt": "2026-12-28T08:31+08:00",
+ "generated_myt": "2026-12-28T08:40+08:00",
  "top": [
   {
    "key": "intensifies-production-rivalry-samsung-starts",
    "headline": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-   "score": 46,
+   "score": 39,
    "bar": 12,
-   "outlets": 7
+   "outlets": 6
   },
   {
-   "key": "allow-become-control-export-trump",
-   "headline": "Trump says he won't sign chip export control bill, but will allow it to become law",
-   "score": 41.7,
+   "key": "cyberattack-france-hit-mistral-november",
+   "headline": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
+   "score": 38,
    "bar": 12,
    "outlets": 6
   },
   {
    "key": "cryptography-gemini-google-risks-safeguards",
    "headline": "Google rolls out Gemini safeguards to curb cryptography risks",
-   "score": 31.1,
+   "score": 30.9,
    "bar": 12,
    "outlets": 5
   },
   {
-   "key": "australian-customers-cyberattack-electrolux-online",
+   "key": "australian-customers-cyberattack-electrolux-impact",
    "headline": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
    "score": 25,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "cyberattack-france-hit-mistral-november",
-   "headline": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
-   "score": 22,
+   "key": "caixin-chinese-firms-payment-powered",
+   "headline": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+   "score": 21,
    "bar": 12,
    "outlets": 3
   }
