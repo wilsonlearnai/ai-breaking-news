@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-29T00:26+08:00",
+ "generated_myt": "2026-12-29T01:21+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-29T00:25+08:00",
+ "last_run_myt": "2026-12-29T01:20+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "ready": 7,
-  "held": 2
+  "ready": 6,
+  "held": 3
  },
  "stories": [
-  {
-   "at": "2026-12-28T00:41+08:00",
-   "status": "ready",
-   "headline": "Vodafone hit by cyberattack before Christmas, Times reports",
-   "why": ""
-  },
   {
    "at": "2026-12-28T03:05+08:00",
    "status": "ready",
@@ -65,6 +59,12 @@
    "status": "ready",
    "headline": "Belgium's French speaking region's government hit by major cybersecurity incident",
    "why": ""
+  },
+  {
+   "at": "2026-12-29T01:15+08:00",
+   "status": "held",
+   "headline": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+   "why": "no real photo found for the poster"
   }
  ],
  "failing_feeds": {},
