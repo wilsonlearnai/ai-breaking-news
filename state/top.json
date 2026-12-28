@@ -1,13 +1,6 @@
 {
- "generated_myt": "2026-12-28T08:40+08:00",
+ "generated_myt": "2026-12-28T08:45+08:00",
  "top": [
-  {
-   "key": "intensifies-production-rivalry-samsung-starts",
-   "headline": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-   "score": 39,
-   "bar": 12,
-   "outlets": 6
-  },
   {
    "key": "cyberattack-france-hit-mistral-november",
    "headline": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
@@ -16,9 +9,16 @@
    "outlets": 6
   },
   {
+   "key": "intensifies-production-rivalry-samsung-starts",
+   "headline": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+   "score": 31,
+   "bar": 12,
+   "outlets": 5
+  },
+  {
    "key": "cryptography-gemini-google-risks-safeguards",
    "headline": "Google rolls out Gemini safeguards to curb cryptography risks",
-   "score": 30.9,
+   "score": 30.8,
    "bar": 12,
    "outlets": 5
   },
