@@ -1,11 +1,4 @@
 {
- "incoming-jeffries-mandatory-safety-speaker": {
-  "breaking": true,
-  "type": "policy",
-  "audience_fit": 4,
-  "reason": "Incoming House Speaker Jeffries backs mandatory AI safety tests, a notable US policy signal.",
-  "outlets": 2
- },
  "democrats-jeffries-regulate-releases-technology": {
   "breaking": true,
   "type": "policy",
@@ -2097,6 +2090,13 @@
   "type": "analysis",
   "audience_fit": 2,
   "reason": "Feature-style piece on Hollywood attitudes to AI; no concrete new event.",
+  "outlets": 2
+ },
+ "cyberattacks-september-since-surged-swisscom": {
+  "breaking": false,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "CEO comment on surge in attacks since September; no concrete new incident reported.",
   "outlets": 2
  }
 }
