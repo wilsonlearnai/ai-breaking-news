@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-28T21:21:04+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52303558390",
+ "generated_myt": "2026-12-28T22:02:31+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52310351472",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-28T21:21:04+08:00",
-   "secs": 14.5,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Global banks focusing tech resource: not breaking, analysis, fit 3, 4 outlet(s) | As AI raises cyber ",
+   "last_myt": "2026-12-28T22:02:31+08:00",
+   "secs": 73.8,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Global banks focusing tech resource: not breaking, analysis, fit 3, 4 outlet(s) | As AI raises cyber ",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-28T10:20:32+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "24/32 feeds ok · 1 candidate(s), AI judge: none approved | Indian courts have more than 50 mil: not breaking, analysis, fit 2, 1 outlet(s)",
-   "secs": 562.5,
-   "story_id": null
-  },
   {
    "at": "2026-12-28T10:32:00+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Global banks focusing tech resource: not breaking, analysis, fit 3, 4 outlet(s) | As AI raises cyber ",
    "secs": 14.5,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-28T22:02:31+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Global banks focusing tech resource: not breaking, analysis, fit 3, 4 outlet(s) | As AI raises cyber ",
+   "secs": 73.8,
    "story_id": null
   }
  ]

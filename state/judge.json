@@ -1,11 +1,4 @@
 {
- "healthcare-kelleher-nvidia-shifts-source": {
-  "breaking": false,
-  "type": "people",
-  "audience_fit": 2,
-  "reason": "Minor internal duty reshuffle at Nvidia during a VP's leave; limited public impact.",
-  "outlets": 4
- },
  "conversations-duplex-frontier-natural-pushing": {
   "breaking": true,
   "type": "launch",
@@ -2097,6 +2090,13 @@
   "type": "analysis",
   "audience_fit": 2,
   "reason": "Light feature about bakers and AI-inspired cake requests; not a concrete news event.",
+  "outlets": 1
+ },
+ "apocalypse-creates-labour-people-stockpile": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 1,
+  "reason": "UK politician's personal AI-built stockpile app; minor feature, not relevant to Malaysian audience.",
   "outlets": 1
  }
 }
