@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-29T00:50+08:00",
+ "generated_myt": "2026-12-29T00:56+08:00",
  "top": [
   {
    "key": "cyberattack-france-hit-mistral-november",
@@ -9,14 +9,14 @@
    "outlets": 6
   },
   {
-   "key": "linked-megaspeed-nvidia-prosecutors-singapore",
+   "key": "charge-megaspeed-nvidia-prosecutors-singapore",
    "headline": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
    "score": 28,
    "bar": 12,
    "outlets": 3
   },
   {
-   "key": "breached-electronics-infiltrating-samsung-systems",
+   "key": "breached-electronics-hackers-infiltrating-samsung",
    "headline": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
    "score": 27,
    "bar": 12,
@@ -32,7 +32,7 @@
   {
    "key": "cyberattack-economic-october-publication-rosstat",
    "headline": "Rosstat delays key economic data publication again after October cyberattack",
-   "score": 23.3,
+   "score": 23.2,
    "bar": 12,
    "outlets": 4
   }
