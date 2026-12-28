@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-28T10:33:03+08:00",
+ "generated_myt": "2026-12-28T10:33:33+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52209967043",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261228-1031-hackers-breached-samsung-electronics-sys"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-28T08:07:27+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-28T10:33:33+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261228-0805-france-s-mistral-ai-says-it-was-hit-by-c"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhecEVKjlqF/",
+   "story_id": "20261228-1031-hackers-breached-samsung-electronics-sys"
   }
  },
  "history": [
-  {
-   "at": "2026-12-27T23:56:26+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: UK's biggest cellphone company Vodafone says digital business hit by a cyberattack (2 outlet(s), AI: security 4/5)",
-   "secs": 25.4,
-   "story_id": "20261227-2356-uk-s-biggest-cellphone-company-vodafone"
-  },
   {
    "at": "2026-12-27T23:56:42+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 3.7,
+   "story_id": "20261228-1031-hackers-breached-samsung-electronics-sys"
+  },
+  {
+   "at": "2026-12-28T10:33:33+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhecEVKjlqF/",
+   "secs": null,
    "story_id": "20261228-1031-hackers-breached-samsung-electronics-sys"
   }
  ]
