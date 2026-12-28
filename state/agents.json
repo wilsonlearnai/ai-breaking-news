@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-28T15:47:35+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52250490292",
+ "generated_myt": "2026-12-28T15:51:25+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52251201071",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-28T15:46:29+08:00",
-   "secs": 23.4,
-   "action": "Picked: Belgium's French speaking region's government hit by major cybersecurity incident (2 outlet(s), AI: security 3/5)",
-   "story_id": "20261228-1546-belgium-s-french-speaking-region-s-gover"
+   "status": "skipped",
+   "last_myt": "2026-12-28T15:51:25+08:00",
+   "secs": 14.6,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-28T06:56:03+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · no story above the bar",
-   "secs": 14.8,
-   "story_id": null
-  },
   {
    "at": "2026-12-28T07:15:41+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhfABYpJOp-/",
    "secs": null,
    "story_id": "20261228-1546-belgium-s-french-speaking-region-s-gover"
+  },
+  {
+   "at": "2026-12-28T15:51:25+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 14.6,
+   "story_id": null
   }
  ]
 }
