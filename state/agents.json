@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-28T16:31:26+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52257173950",
+ "generated_myt": "2026-12-28T16:51:28+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52260185337",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-28T16:31:26+08:00",
-   "secs": 23.5,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Swisscom CEO says cyberattacks have: not breaking, security, fit 2, 4 outlet(s) | Hollywood inches to",
+   "last_myt": "2026-12-28T16:51:28+08:00",
+   "secs": 15.1,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Swisscom CEO says cyberattacks have: not breaking, security, fit 2, 4 outlet(s) | From a Kospi boom t",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-28T07:21:22+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · no story above the bar",
-   "secs": 23.0,
-   "story_id": null
-  },
   {
    "at": "2026-12-28T08:06:19+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Swisscom CEO says cyberattacks have: not breaking, security, fit 2, 4 outlet(s) | Hollywood inches to",
    "secs": 23.5,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-28T16:51:28+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Swisscom CEO says cyberattacks have: not breaking, security, fit 2, 4 outlet(s) | From a Kospi boom t",
+   "secs": 15.1,
    "story_id": null
   }
  ]
