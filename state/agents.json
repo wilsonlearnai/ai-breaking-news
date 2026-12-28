@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-28T12:52:36+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52227053023",
+ "generated_myt": "2026-12-28T12:55:58+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52227631944",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-28T12:51:16+08:00",
-   "secs": 21.3,
-   "action": "Picked: Megaspeed Charged in Singapore Probe of Nvidia Diversion (4 outlet(s), AI: legal 5/5)",
-   "story_id": "20261228-1250-megaspeed-charged-in-singapore-probe-of"
+   "status": "skipped",
+   "last_myt": "2026-12-28T12:55:58+08:00",
+   "secs": 13.9,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-28T05:21:21+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Dedicated cryptanalysis safeguards : not breaking, research, fit 2, 1 outlet(s) | Can we just not? A ",
-   "secs": 31.6,
-   "story_id": null
-  },
   {
    "at": "2026-12-28T05:46:18+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/Dher_2Ejl0I/",
    "secs": null,
    "story_id": "20261228-1250-megaspeed-charged-in-singapore-probe-of"
+  },
+  {
+   "at": "2026-12-28T12:55:58+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 13.9,
+   "story_id": null
   }
  ]
 }
