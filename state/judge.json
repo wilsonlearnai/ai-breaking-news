@@ -2089,14 +2089,14 @@
   "breaking": false,
   "type": "analysis",
   "audience_fit": 3,
-  "reason": "Focus feature on banks' cyber defenses; no concrete new event.",
-  "outlets": 2
+  "reason": "Reuters focus feature on banks' cyber defense trend; no concrete new event.",
+  "outlets": 4
  },
  "consumers-explainer-financial-raises-risks": {
   "breaking": false,
   "type": "analysis",
   "audience_fit": 2,
   "reason": "Explainer on AI cyber risks for consumers; not a new event.",
-  "outlets": 2
+  "outlets": 4
  }
 }
