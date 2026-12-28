@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-28T10:33:33+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52209967043",
+ "generated_myt": "2026-12-28T10:36:16+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52210569882",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-28T10:32:00+08:00",
-   "secs": 24.9,
-   "action": "Picked: Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says (4 outlet(s), AI: security 5/5)",
-   "story_id": "20261228-1031-hackers-breached-samsung-electronics-sys"
+   "status": "skipped",
+   "last_myt": "2026-12-28T10:36:16+08:00",
+   "secs": 14.2,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-27T23:56:42+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single fact is Vodafone being hit by a cyberattack before Christmas. · One poster states the attack and the limited cust",
-   "secs": 11.1,
-   "story_id": "20261227-2356-uk-s-biggest-cellphone-company-vodafone"
-  },
   {
    "at": "2026-12-27T23:56:42+08:00",
    "agent": "checker",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhecEVKjlqF/",
    "secs": null,
    "story_id": "20261228-1031-hackers-breached-samsung-electronics-sys"
+  },
+  {
+   "at": "2026-12-28T10:36:16+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 14.2,
+   "story_id": null
   }
  ]
 }
