@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-28T19:31:36+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52285815418",
+ "generated_myt": "2026-12-28T19:50:47+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52287355615",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-28T19:31:36+08:00",
-   "secs": 30.8,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Focus: Global banks focusing tech r: not breaking, analysis, fit 3, 4 outlet(s) | Explainer: As AI ra",
+   "last_myt": "2026-12-28T19:50:47+08:00",
+   "secs": 579.0,
+   "action": "24/32 feeds ok · 1 candidate(s), AI judge: none approved | From a Kospi boom to K-pop AI: How : not breaking, analysis, fit 2, 1 outlet(s)",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-28T08:07:11+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The background is a screenshot of app UI with English text ('Get verified answers', 'Upload and ask')",
-   "secs": 3.9,
-   "story_id": "20261228-0805-france-s-mistral-ai-says-it-was-hit-by-c"
-  },
   {
    "at": "2026-12-28T08:07:18+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Focus: Global banks focusing tech r: not breaking, analysis, fit 3, 4 outlet(s) | Explainer: As AI ra",
    "secs": 30.8,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-28T19:50:47+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "24/32 feeds ok · 1 candidate(s), AI judge: none approved | From a Kospi boom to K-pop AI: How : not breaking, analysis, fit 2, 1 outlet(s)",
+   "secs": 579.0,
    "story_id": null
   }
  ]

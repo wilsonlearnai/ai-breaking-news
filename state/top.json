@@ -1,40 +1,40 @@
 {
- "generated_myt": "2026-12-28T19:36+08:00",
+ "generated_myt": "2026-12-28T19:41+08:00",
  "top": [
   {
-   "key": "cyberattack-france-mistral-november-was",
-   "headline": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
-   "score": 41,
+   "key": "charged-megaspeed-nvidia-singapore-smuggling",
+   "headline": "Megaspeed Charged by Singapore for Smuggling Nvidia Chips",
+   "score": 38,
    "bar": 12,
-   "outlets": 6
+   "outlets": 4
   },
   {
-   "key": "charge-megaspeed-nvidia-prosecutors-singapore",
-   "headline": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
-   "score": 28,
+   "key": "bill-controls-exports-toughen-trump",
+   "headline": "Trump says he will not veto bill to toughen controls on AI chip exports",
+   "score": 21,
    "bar": 12,
    "outlets": 3
   },
   {
-   "key": "breached-electronics-infiltrating-samsung-systems",
-   "headline": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
-   "score": 27,
+   "key": "accessed-customers-information-limited-vodafone",
+   "headline": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
+   "score": 15,
    "bar": 12,
-   "outlets": 4
+   "outlets": 2
   },
   {
-   "key": "cryptography-gemini-google-risks-safeguards",
-   "headline": "Google rolls out Gemini safeguards to curb cryptography risks",
-   "score": 26,
+   "key": "cyberattack-france-hit-mistral-november",
+   "headline": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
+   "score": 15,
    "bar": 12,
-   "outlets": 4
+   "outlets": 2
   },
   {
-   "key": "defenses-focusing-hacking-resources-threats",
-   "headline": "Focus: Global banks focusing tech resources on cyber defenses as AI fuels hacking threats",
-   "score": 24.5,
+   "key": "claude-cowork-sessions-some-unresponsive",
+   "headline": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
+   "score": 11,
    "bar": 12,
-   "outlets": 4
+   "outlets": 1
   }
  ]
 }
