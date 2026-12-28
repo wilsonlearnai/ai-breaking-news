@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-28T22:36+08:00",
+ "generated_myt": "2026-12-28T23:31+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-28T22:35+08:00",
+ "last_run_myt": "2026-12-28T23:30+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 3,
-  "ready": 8
+  "ready": 8,
+  "held": 2
  },
  "stories": [
-  {
-   "at": "2026-12-27T23:26+08:00",
-   "status": "held",
-   "headline": "Maybank Singapore hit by cyberattack; unauthorised fund transfers total $227,000",
-   "why": "Reviewer: slide 1 bad_photo: The large Maybank wordmark at the top of the photo is cropped at the top edge. The BREAKING NEWS badge also covers its last letters, so the logo reads as cut off ('Mayb...'). The photo also looks like a Malaysian ATM bank-branch shot (Malay signage), not a Singapore one."
-  },
   {
    "at": "2026-12-27T23:56+08:00",
    "status": "ready",
