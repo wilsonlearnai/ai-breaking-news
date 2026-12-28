@@ -1,0 +1,43 @@
+{
+ "key": "belgium-cybersecurity-government-incident-speaking",
+ "score": 15.8,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.2,
+ "headline": "Belgium's French speaking region's government hit by major cybersecurity incident",
+ "first_seen": "2026-12-28T07:35:51+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Belgium's French speaking region's government hit by major cybersecurity incident",
+   "url": "https://www.channelnewsasia.com/business/belgiums-french-speaking-regions-government-hit-major-cybersecurity-incident-6739291",
+   "date": "2026-12-28T07:35:51+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--DzDaNwVB--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-28T073551Z_1_LYNXMPEMBR0DV_RTROPTP_3_CYBERSECURITY-PHP.JPG?itok=c5wFU42D",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Belgium's French speaking region's government hit by major cybersecurity incident",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOXzM1ZFNWTzNWMEdHa2pqZTBiR1dDcWZtRkoyN2M5RHNvNFFGU2hOQ1l4VENORXJpTE9BMWItRVlZSEJibjhFbzFQMVNsNHVnVmY3UFYxYmZXbE1DT1hodWpUYkFCWHItZFVqX2p2UTlUdUdlOXRsX29tYVZlRFJZZ2hoUFdLcTdWaU4tVFdtQVNZWHJXamEtaFM0X2xXNS1JOE4wNGZGX0QtaS1YTWtxckxJZWliT1NOckNmMHY0bmRQUEVuNDA5MHVTUTg?oc=5",
+   "date": "2026-12-28T07:36:18+00:00",
+   "summary": "Belgium's French speaking region's government hit by major cybersecurity incident Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Major cyber incident hits Wallonia regional government, reported by Reuters just now.",
+  "outlets": 2
+ }
+}

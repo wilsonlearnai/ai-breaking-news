@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-28T15:31:33+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52248376821",
+ "generated_myt": "2026-12-28T15:47:15+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52250490292",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-28T15:31:33+08:00",
-   "secs": 29.7,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Swisscom CEO says cyberattacks have: not breaking, security, fit 2, 4 outlet(s) | Hollywood inches to",
-   "story_id": null
+   "last_myt": "2026-12-28T15:46:29+08:00",
+   "secs": 23.4,
+   "action": "Picked: Belgium's French speaking region's government hit by major cybersecurity incident (2 outlet(s), AI: security 3/5)",
+   "story_id": "20261228-1546-belgium-s-french-speaking-region-s-gover"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-28T12:51:37+08:00",
-   "secs": 15.1,
-   "action": "Wrote 1 poster + caption (numbers · Megaspeed 被控涉及 576 台服务器是最清楚的单一事实。 · 一张海报只报道新加坡起诉 Megaspeed 及 576 台服务器。)",
-   "story_id": "20261228-1250-megaspeed-charged-in-singapore-probe-of"
+   "last_myt": "2026-12-28T15:46:42+08:00",
+   "secs": 7.8,
+   "action": "Wrote 1 poster + caption (numbers · The single fact is a major cybersecurity incident hitting the government of Belgium's French-speakin · One standalone fact: ",
+   "story_id": "20261228-1546-belgium-s-french-speaking-region-s-gover"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-28T12:51:37+08:00",
+   "last_myt": "2026-12-28T15:46:42+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261228-1250-megaspeed-charged-in-singapore-probe-of"
+   "story_id": "20261228-1546-belgium-s-french-speaking-region-s-gover"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-28T12:52:10+08:00",
-   "secs": 22.5,
+   "last_myt": "2026-12-28T15:47:12+08:00",
+   "secs": 12.9,
    "action": "Rendered 1 slides",
-   "story_id": "20261228-1250-megaspeed-charged-in-singapore-probe-of"
+   "story_id": "20261228-1546-belgium-s-french-speaking-region-s-gover"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-28T12:52:16+08:00",
-   "secs": 5.8,
-   "action": "Looks good (1 small notes)",
-   "story_id": "20261228-1250-megaspeed-charged-in-singapore-probe-of"
+   "last_myt": "2026-12-28T15:47:15+08:00",
+   "secs": 2.8,
+   "action": "Looks good",
+   "story_id": "20261228-1546-belgium-s-french-speaking-region-s-gover"
   },
   "publisher": {
    "status": "ok",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-28T05:47:21+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The front cutout is a messy collage of people sitting on armchairs and sofas, pasted over the phone.",
-   "secs": 5.2,
-   "story_id": "20261228-0545-google-rolls-out-gemini-safeguards-to-cu"
-  },
-  {
-   "at": "2026-12-28T05:47:29+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261228-0545-google-rolls-out-gemini-safeguards-to-cu"
-  },
-  {
-   "at": "2026-12-28T05:47:36+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Fixed after 1 rewrite",
-   "secs": 3.1,
-   "story_id": "20261228-0545-google-rolls-out-gemini-safeguards-to-cu"
-  },
-  {
-   "at": "2026-12-28T05:47:59+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/Dhd7ZgmlJeD/",
-   "secs": null,
-   "story_id": "20261228-0545-google-rolls-out-gemini-safeguards-to-cu"
-  },
-  {
-   "at": "2026-12-28T05:51:05+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 14.4,
-   "story_id": null
-  },
   {
    "at": "2026-12-28T06:31:25+08:00",
    "agent": "scout",
@@ -525,6 +485,46 @@
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Swisscom CEO says cyberattacks have: not breaking, security, fit 2, 4 outlet(s) | Hollywood inches to",
    "secs": 29.7,
    "story_id": null
+  },
+  {
+   "at": "2026-12-28T15:46:29+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Belgium's French speaking region's government hit by major cybersecurity incident (2 outlet(s), AI: security 3/5)",
+   "secs": 23.4,
+   "story_id": "20261228-1546-belgium-s-french-speaking-region-s-gover"
+  },
+  {
+   "at": "2026-12-28T15:46:42+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single fact is a major cybersecurity incident hitting the government of Belgium's French-speakin · One standalone fact: ",
+   "secs": 7.8,
+   "story_id": "20261228-1546-belgium-s-french-speaking-region-s-gover"
+  },
+  {
+   "at": "2026-12-28T15:46:42+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261228-1546-belgium-s-french-speaking-region-s-gover"
+  },
+  {
+   "at": "2026-12-28T15:47:12+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 12.9,
+   "story_id": "20261228-1546-belgium-s-french-speaking-region-s-gover"
+  },
+  {
+   "at": "2026-12-28T15:47:15+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 2.8,
+   "story_id": "20261228-1546-belgium-s-french-speaking-region-s-gover"
   }
  ]
 }

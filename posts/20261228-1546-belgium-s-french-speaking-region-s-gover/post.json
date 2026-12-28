@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "28 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "比利时法语区\n政府遭遇\n重大网络安全事件",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261228-1546-belgium-s-french-speaking-region-s-gover/web_60c29407.jpg",
+   "credit": "图片：en.wikipedia.org",
+   "_src": "https://en.wikipedia.org/wiki/Brussels_Parliament_building",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

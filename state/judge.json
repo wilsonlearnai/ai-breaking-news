@@ -1,11 +1,4 @@
 {
- "democrats-jeffries-regulate-releases-technology": {
-  "breaking": true,
-  "type": "policy",
-  "audience_fit": 3,
-  "reason": "House Democratic leader unveils AI 'bill of rights' regulation plan; US policy, new today.",
-  "outlets": 1
- },
  "cyberattacks-department-justice-powered-targeted": {
   "breaking": true,
   "type": "security",
@@ -2098,5 +2091,12 @@
   "audience_fit": 2,
   "reason": "CEO comment on rising attacks; no concrete new incident, Swiss telecom, not Malaysia.",
   "outlets": 4
+ },
+ "belgium-cybersecurity-government-incident-speaking": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Major cyber incident hits Wallonia regional government, reported by Reuters just now.",
+  "outlets": 2
  }
 }

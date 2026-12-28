@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single fact is a major cybersecurity incident hitting the government of Belgium's French-speaking region.",
+ "slide_plan_reason": "One standalone fact: Belgium's French-speaking region government was hit by a major cybersecurity incident, per Minister-President Degryse.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "比利时法语区\n政府遭遇\n重大网络安全事件",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Wallonia-Brussels Federation government building Brussels",
+   "bg_query": "Brussels Belgium government district",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "布鲁塞尔，12月28日 —— 比利时法语区政府遭遇“重大网络安全事件”。",
+  "该政府负责管理学校，以及国有文化和体育基础设施与服务。Minister-President Elisabeth Degryse 周日晚在声明中表示，部分服务无法使用或难以连接。",
+  "她说，调查正在进行，以找出事件原因，并已采取措施加强系统安全。",
+  "早前，Mistral AI、Samsung Electronics 和 Axis Bank 在过去几天也遭遇网络安全事件。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Belgium French-speaking region government hit by major cybersecurity incident, said Degryse",
+   "verbatim": "was hit by a \"major cybersecurity incident,\" Minister-President Elisabeth Degryse said in a statement on Sunday evening",
+   "url": "https://www.channelnewsasia.com/business/belgiums-french-speaking-regions-government-hit-major-cybersecurity-incident-6739291"
+  },
+  {
+   "claim": "Government runs schools and state-owned culture and sports infrastructure",
+   "verbatim": "which runs schools, state-owned culture and sports infrastructure and services",
+   "url": "https://www.channelnewsasia.com/business/belgiums-french-speaking-regions-government-hit-major-cybersecurity-incident-6739291"
+  },
+  {
+   "claim": "Some services unavailable",
+   "verbatim": "some services were unavailable or hard to reach",
+   "url": "https://www.channelnewsasia.com/business/belgiums-french-speaking-regions-government-hit-major-cybersecurity-incident-6739291"
+  },
+  {
+   "claim": "Investigation and security measures",
+   "verbatim": "An investigation is underway to find the causes of the incident and measures were taken to boost the systems' security",
+   "url": "https://www.channelnewsasia.com/business/belgiums-french-speaking-regions-government-hit-major-cybersecurity-incident-6739291"
+  },
+  {
+   "claim": "Other companies hit",
+   "verbatim": "Companies including French artificial intelligence startup Mistral AI, South Korea's Samsung Electronics and India's Axis Bank have been victims of cybersecurity incidents",
+   "url": "https://www.channelnewsasia.com/business/belgiums-french-speaking-regions-government-hit-major-cybersecurity-incident-6739291"
+  }
+ ]
+}
