@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-28T15:05+08:00",
+ "generated_myt": "2026-12-28T15:10+08:00",
  "top": [
   {
    "key": "cyberattack-france-mistral-november-was",
@@ -9,14 +9,14 @@
    "outlets": 6
   },
   {
-   "key": "australian-customers-cyberattack-electrolux-stores",
+   "key": "australian-customers-cyberattack-electrolux-online",
    "headline": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
    "score": 33,
    "bar": 12,
    "outlets": 5
   },
   {
-   "key": "breached-electronics-hackers-infiltrating-systems",
+   "key": "breached-electronics-hackers-infiltrating-samsung",
    "headline": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
    "score": 31,
    "bar": 12,
@@ -30,9 +30,9 @@
    "outlets": 4
   },
   {
-   "key": "charge-megaspeed-nvidia-prosecutors-singapore",
-   "headline": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
-   "score": 18,
+   "key": "arrest-couple-cyberattacks-india-police",
+   "headline": "India Police Arrest Couple After Banks Face Rash of Cyberattacks",
+   "score": 21.1,
    "bar": 12,
    "outlets": 2
   }
