@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-28T11:23:26+08:00",
+ "generated_myt": "2026-12-28T11:23:33+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52216099767",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261228-1121-cna-now-mas-alerts-financial-institution"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-28T10:33:33+08:00",
+   "status": "held",
+   "last_myt": "2026-12-28T11:23:33+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhecEVKjlqF/",
-   "story_id": "20261228-1031-hackers-breached-samsung-electronics-sys"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261228-1121-cna-now-mas-alerts-financial-institution"
   }
  },
  "history": [
-  {
-   "at": "2026-12-28T00:42:28+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 24.0,
-   "story_id": "20261228-0041-vodafone-hit-by-cyberattack-before-chris"
-  },
   {
    "at": "2026-12-28T00:42:32+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "error",
    "action": "Review failed: no slides to review",
    "secs": 0.0,
+   "story_id": "20261228-1121-cna-now-mas-alerts-financial-institution"
+  },
+  {
+   "at": "2026-12-28T11:23:33+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261228-1121-cna-now-mas-alerts-financial-institution"
   }
  ]
