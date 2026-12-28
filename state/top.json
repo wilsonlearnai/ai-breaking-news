@@ -1,22 +1,15 @@
 {
- "generated_myt": "2026-12-28T19:21+08:00",
+ "generated_myt": "2026-12-28T19:25+08:00",
  "top": [
   {
-   "key": "cyberattack-france-mistral-november-was",
+   "key": "cyberattack-france-hit-mistral-november",
    "headline": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
    "score": 41,
    "bar": 12,
    "outlets": 6
   },
   {
-   "key": "charge-megaspeed-nvidia-prosecutors-singapore",
-   "headline": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
-   "score": 28,
-   "bar": 12,
-   "outlets": 3
-  },
-  {
-   "key": "breached-electronics-hackers-infiltrating-systems",
+   "key": "breached-electronics-hackers-infiltrating-samsung",
    "headline": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
    "score": 27,
    "bar": 12,
@@ -32,6 +25,13 @@
   {
    "key": "cyberattacks-september-since-surged-swisscom",
    "headline": "Swisscom CEO says cyberattacks have surged since late September",
+   "score": 23,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "efforts-errors-homegrown-mounts-service",
+   "headline": "South Korea mounts 'all-out efforts' to fix errors in homegrown AI service",
    "score": 23,
    "bar": 12,
    "outlets": 4
