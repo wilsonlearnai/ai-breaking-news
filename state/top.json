@@ -1,19 +1,12 @@
 {
- "generated_myt": "2026-12-28T09:40+08:00",
+ "generated_myt": "2026-12-28T09:45+08:00",
  "top": [
   {
-   "key": "cyberattack-france-mistral-november-was",
+   "key": "cyberattack-france-hit-mistral-november",
    "headline": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
    "score": 38,
    "bar": 12,
    "outlets": 6
-  },
-  {
-   "key": "intensifies-production-rivalry-samsung-starts",
-   "headline": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-   "score": 31,
-   "bar": 12,
-   "outlets": 5
   },
   {
    "key": "cryptography-gemini-google-rolls-safeguards",
@@ -21,6 +14,13 @@
    "score": 30,
    "bar": 12,
    "outlets": 5
+  },
+  {
+   "key": "intensifies-production-rivalry-samsung-starts",
+   "headline": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+   "score": 27,
+   "bar": 12,
+   "outlets": 4
   },
   {
    "key": "australian-customers-cyberattack-electrolux-impact",
