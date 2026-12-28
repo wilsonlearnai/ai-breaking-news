@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-29T00:41:28+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52339106448",
+ "generated_myt": "2026-12-29T00:46:11+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52339993631",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-29T00:41:28+08:00",
-   "secs": 23.7,
-   "action": "31/32 feeds ok · 5 candidate(s), AI judge: none approved | Rosstat delays key economic data pu: not breaking, security, fit 2, 4 outlet(s) | Global banks focusi",
+   "last_myt": "2026-12-29T00:46:11+08:00",
+   "secs": 19.6,
+   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none approved | Rosstat delays key economic data pu: not breaking, security, fit 2, 4 outlet(s) | Global banks focusi",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-28T11:21:50+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261228-1121-cna-now-mas-alerts-financial-institution"
-  },
   {
    "at": "2026-12-28T11:23:12+08:00",
    "agent": "designer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "31/32 feeds ok · 5 candidate(s), AI judge: none approved | Rosstat delays key economic data pu: not breaking, security, fit 2, 4 outlet(s) | Global banks focusi",
    "secs": 23.7,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-29T00:46:11+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none approved | Rosstat delays key economic data pu: not breaking, security, fit 2, 4 outlet(s) | Global banks focusi",
+   "secs": 19.6,
    "story_id": null
   }
  ]
