@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-28T08:07:20+08:00",
+ "generated_myt": "2026-12-28T08:07:27+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52192297351",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261228-0805-france-s-mistral-ai-says-it-was-hit-by-c"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-28T05:47:59+08:00",
+   "status": "held",
+   "last_myt": "2026-12-28T08:07:27+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/Dhd7ZgmlJeD/",
-   "story_id": "20261228-0545-google-rolls-out-gemini-safeguards-to-cu"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261228-0805-france-s-mistral-ai-says-it-was-hit-by-c"
   }
  },
  "history": [
-  {
-   "at": "2026-12-27T23:26:41+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The 138 customers and S$227,000 in unauthorised transfers are the concrete figures of the breach. · One poster states the br",
-   "secs": 9.8,
-   "story_id": "20261227-2326-maybank-singapore-hit-by-cyberattack-una"
-  },
   {
    "at": "2026-12-27T23:26:41+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "error",
    "action": "Review failed: no slides to review",
    "secs": 0.0,
+   "story_id": "20261228-0805-france-s-mistral-ai-says-it-was-hit-by-c"
+  },
+  {
+   "at": "2026-12-28T08:07:27+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261228-0805-france-s-mistral-ai-says-it-was-hit-by-c"
   }
  ]
