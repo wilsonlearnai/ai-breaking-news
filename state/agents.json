@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-29T02:01:55+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52353300507",
+ "generated_myt": "2026-12-29T03:06:14+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52364695462",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-29T02:01:55+08:00",
-   "secs": 53.8,
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none approved | Rosstat delays key economic data pu: not breaking, security, fit 2, 4 outlet(s) | Was 2026 the year t",
+   "last_myt": "2026-12-29T03:06:14+08:00",
+   "secs": 15.1,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Rosstat delays key economic data pu: not breaking, security, fit 2, 4 outlet(s) | 6 ways to stick to ",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-28T11:57:04+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261228-1155-trump-will-not-sign-china-ai-chip-bill-b"
-  },
   {
    "at": "2026-12-28T11:57:04+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 5 candidate(s), AI judge: none approved | Rosstat delays key economic data pu: not breaking, security, fit 2, 4 outlet(s) | Was 2026 the year t",
    "secs": 53.8,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-29T03:06:14+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Rosstat delays key economic data pu: not breaking, security, fit 2, 4 outlet(s) | 6 ways to stick to ",
+   "secs": 15.1,
    "story_id": null
   }
  ]
