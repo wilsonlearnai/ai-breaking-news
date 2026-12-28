@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-29T00:21:29+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52335495104",
+ "generated_myt": "2026-12-29T00:31:30+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52337336593",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-29T00:21:29+08:00",
-   "secs": 15.4,
-   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none approved | Rosstat delays key economic data pu: not breaking, security, fit 2, 4 outlet(s) | Global banks focusi",
+   "last_myt": "2026-12-29T00:31:30+08:00",
+   "secs": 27.6,
+   "action": "32/32 feeds ok · 7 candidate(s), AI judge: none approved | Rosstat delays key economic data pu: not breaking, security, fit 2, 4 outlet(s) | Global banks focusi",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-28T11:21:38+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: CNA Now: MAS alerts financial institutions after Maybank cyber breach, plus other news as (2 outlet(s), AI: security 5/5)",
-   "secs": 22.8,
-   "story_id": "20261228-1121-cna-now-mas-alerts-financial-institution"
-  },
   {
    "at": "2026-12-28T11:21:50+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 6 candidate(s), AI judge: none approved | Rosstat delays key economic data pu: not breaking, security, fit 2, 4 outlet(s) | Global banks focusi",
    "secs": 15.4,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-29T00:31:30+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 7 candidate(s), AI judge: none approved | Rosstat delays key economic data pu: not breaking, security, fit 2, 4 outlet(s) | Global banks focusi",
+   "secs": 27.6,
    "story_id": null
   }
  ]
