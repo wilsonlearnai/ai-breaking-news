@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-28T11:26:24+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52216712177",
+ "generated_myt": "2026-12-28T11:57:15+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52220322446",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-28T11:26:24+08:00",
-   "secs": 14.5,
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Indian courts have more than 50 mil: not breaking, analysis, fit 2, 1 outlet(s)",
-   "story_id": null
+   "last_myt": "2026-12-28T11:56:07+08:00",
+   "secs": 21.9,
+   "action": "Picked: Trump will not sign China AI chip bill but will let it become law (6 outlet(s), AI: policy 5/5)",
+   "story_id": "20261228-1155-trump-will-not-sign-china-ai-chip-bill-b"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-28T11:23:23+08:00",
+   "last_myt": "2026-12-28T11:57:04+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261228-1121-cna-now-mas-alerts-financial-institution"
+   "story_id": "20261228-1155-trump-will-not-sign-china-ai-chip-bill-b"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-28T11:21:50+08:00",
+   "last_myt": "2026-12-28T11:57:04+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261228-1121-cna-now-mas-alerts-financial-institution"
+   "story_id": "20261228-1155-trump-will-not-sign-china-ai-chip-bill-b"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-28T11:23:26+08:00",
-   "secs": 2.6,
-   "action": "no real photo found for the poster",
-   "story_id": "20261228-1121-cna-now-mas-alerts-financial-institution"
+   "status": "ok",
+   "last_myt": "2026-12-28T11:56:48+08:00",
+   "secs": 14.9,
+   "action": "Rendered 1 slides",
+   "story_id": "20261228-1155-trump-will-not-sign-china-ai-chip-bill-b"
   },
   "reviewer": {
-   "status": "error",
-   "last_myt": "2026-12-28T11:23:26+08:00",
-   "secs": 0.0,
-   "action": "Review failed: no slides to review",
-   "story_id": "20261228-1121-cna-now-mas-alerts-financial-institution"
+   "status": "ok",
+   "last_myt": "2026-12-28T11:57:15+08:00",
+   "secs": 3.0,
+   "action": "Fixed after 1 rewrite",
+   "story_id": "20261228-1155-trump-will-not-sign-china-ai-chip-bill-b"
   },
   "publisher": {
    "status": "held",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-28T00:42:58+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhdYfFsD-Go/",
-   "secs": null,
-   "story_id": "20261228-0041-vodafone-hit-by-cyberattack-before-chris"
-  },
-  {
-   "at": "2026-12-28T00:46:05+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 13.8,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-28T01:26:22+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Dedicated cryptanalysis safeguards : not breaking, research, fit 2, 1 outlet(s) | Some Claude Code on",
-   "secs": 14.0,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-28T01:51:09+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Some Claude Code on the web and Cla: breaking, security, fit 3, 1 outlet(s) | Dedicated cryptanalysis",
-   "secs": 19.0,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-28T03:06:08+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Axis Bank says it detected cybersecurity incident but no impact on operations (2 outlet(s), AI: security 3/5)",
-   "secs": 20.4,
-   "story_id": "20261228-0305-axis-bank-says-it-detected-cybersecurity"
-  },
-  {
-   "at": "2026-12-28T03:06:22+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single fact is Axis Bank disclosing a cybersecurity incident with no operational impact. · One poster states that Axis B",
-   "secs": 9.3,
-   "story_id": "20261228-0305-axis-bank-says-it-detected-cybersecurity"
-  },
-  {
-   "at": "2026-12-28T03:06:22+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'promptly initiated necessary precautionary and rem' (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261228-0305-axis-bank-says-it-detected-cybersecurity"
-  },
-  {
-   "at": "2026-12-28T03:06:54+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 19.9,
-   "story_id": "20261228-0305-axis-bank-says-it-detected-cybersecurity"
-  },
   {
    "at": "2026-12-28T03:06:57+08:00",
    "agent": "reviewer",
@@ -525,6 +461,70 @@
    "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Indian courts have more than 50 mil: not breaking, analysis, fit 2, 1 outlet(s)",
    "secs": 14.5,
    "story_id": null
+  },
+  {
+   "at": "2026-12-28T11:56:07+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Trump will not sign China AI chip bill but will let it become law (6 outlet(s), AI: policy 5/5)",
+   "secs": 21.9,
+   "story_id": "20261228-1155-trump-will-not-sign-china-ai-chip-bill-b"
+  },
+  {
+   "at": "2026-12-28T11:56:23+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single fact is Trump refusing to sign the AI chip export bill but letting it become law. · One standalone fact: Trump wo",
+   "secs": 10.0,
+   "story_id": "20261228-1155-trump-will-not-sign-china-ai-chip-bill-b"
+  },
+  {
+   "at": "2026-12-28T11:56:23+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'it is not necessary, and does serious damage to ou' (translate it into Chinese) - fact",
+   "secs": 0.0,
+   "story_id": "20261228-1155-trump-will-not-sign-china-ai-chip-bill-b"
+  },
+  {
+   "at": "2026-12-28T11:56:48+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 14.9,
+   "story_id": "20261228-1155-trump-will-not-sign-china-ai-chip-bill-b"
+  },
+  {
+   "at": "2026-12-28T11:56:51+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'it is not necessary, and does serious damage t",
+   "secs": 3.2,
+   "story_id": "20261228-1155-trump-will-not-sign-china-ai-chip-bill-b"
+  },
+  {
+   "at": "2026-12-28T11:57:04+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261228-1155-trump-will-not-sign-china-ai-chip-bill-b"
+  },
+  {
+   "at": "2026-12-28T11:57:04+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261228-1155-trump-will-not-sign-china-ai-chip-bill-b"
+  },
+  {
+   "at": "2026-12-28T11:57:15+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Fixed after 1 rewrite",
+   "secs": 3.0,
+   "story_id": "20261228-1155-trump-will-not-sign-china-ai-chip-bill-b"
   }
  ]
 }

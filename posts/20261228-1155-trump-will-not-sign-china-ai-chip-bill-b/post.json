@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "28 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Trump 拒签\nAI chip 出口法案\n但任其成为法律",
+   "layout": "poster",
+   "source": "CNBC",
+   "cutout_kind": "person",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261228-1155-trump-will-not-sign-china-ai-chip-bill-b/face_DonaldTrump.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "crop": [
+    100,
+    50,
+    15
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261228-1155-trump-will-not-sign-china-ai-chip-bill-b/web_8898bf7a.jpg",
+   "bg_credit": "背景：rawpixel",
+   "_bg_src": "https://www.rawpixel.com/image/8847837/united-states-capitol",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261228-1155-trump-will-not-sign-china-ai-chip-bill-b/cut_main.png"
+  }
+ ]
+}

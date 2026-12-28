@@ -1,18 +1,4 @@
 {
- "california-million-nvidia-tractor-trailers": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 4,
-  "reason": "$200M of Nvidia chips found in stolen trucks; Congress scrutiny of chip distribution.",
-  "outlets": 2
- },
- "amazon-delivery-disrupt-model-safety": {
-  "breaking": false,
-  "type": "policy",
-  "audience_fit": 2,
-  "reason": "NYC delivery safety bill affecting Amazon logistics; mostly operations, little tech angle.",
-  "outlets": 2
- },
  "a.i.-activity-companies-states-ultrahazardous": {
   "breaking": true,
   "type": "legal",
@@ -2097,6 +2083,20 @@
   "type": "security",
   "audience_fit": 5,
   "reason": "Maybank cyber breach prompts Singapore MAS alert to financial institutions; major Malaysian bank.",
+  "outlets": 2
+ },
+ "become-china-chip-sign-trump": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 5,
+  "reason": "Trump lets China AI chip bill become law without signing; affects chips, Malaysia.",
+  "outlets": 6
+ },
+ "conspiracy-containing-megaspeed-transfer-us$161.8": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 4,
+  "reason": "Megaspeed charged in Singapore over Nvidia chip servers allegedly diverted to China.",
   "outlets": 2
  }
 }

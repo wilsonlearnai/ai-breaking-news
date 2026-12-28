@@ -1783,5 +1783,12 @@
   "status": "held",
   "headline": "CNA Now: MAS alerts financial institutions after Maybank cyber breach, plus other news as it happens",
   "why": "no real photo found for the poster"
+ },
+ {
+  "id": "20261228-1155-trump-will-not-sign-china-ai-chip-bill-b",
+  "at": "2026-12-28T11:55+08:00",
+  "status": "ready",
+  "headline": "Trump will not sign China AI chip bill but will let it become law",
+  "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'it is not necessary, and does serious damage to ou' (translate it into Chinese) - fact not found verbatim: he would allow the Export Controls Moder)"
  }
 ]
