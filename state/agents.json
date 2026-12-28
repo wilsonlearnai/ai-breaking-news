@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-28T12:55:58+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52227631944",
+ "generated_myt": "2026-12-28T13:36:25+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52232708986",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-28T12:55:58+08:00",
-   "secs": 13.9,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "status": "ok",
+   "last_myt": "2026-12-28T13:36:25+08:00",
+   "secs": 14.0,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | From a Kospi boom to K-pop AI: How : not breaking, analysis, fit 2, 1 outlet(s) | Indian courts have ",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-28T05:46:18+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Google rolls out Gemini safeguards to curb cryptography risks (2 outlet(s), AI: launch 3/5)",
-   "secs": 25.0,
-   "story_id": "20261228-0545-google-rolls-out-gemini-safeguards-to-cu"
-  },
   {
    "at": "2026-12-28T05:46:37+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "skipped",
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 13.9,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-28T13:36:25+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | From a Kospi boom to K-pop AI: How : not breaking, analysis, fit 2, 1 outlet(s) | Indian courts have ",
+   "secs": 14.0,
    "story_id": null
   }
  ]
