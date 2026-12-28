@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-28T12:41:34+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52225844464",
+ "generated_myt": "2026-12-28T12:52:16+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52227053023",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-28T12:41:34+08:00",
-   "secs": 14.9,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | From a Kospi boom to K-pop AI: How : not breaking, analysis, fit 2, 1 outlet(s) | Indian courts have ",
-   "story_id": null
+   "last_myt": "2026-12-28T12:51:16+08:00",
+   "secs": 21.3,
+   "action": "Picked: Megaspeed Charged in Singapore Probe of Nvidia Diversion (4 outlet(s), AI: legal 5/5)",
+   "story_id": "20261228-1250-megaspeed-charged-in-singapore-probe-of"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-28T11:57:04+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261228-1155-trump-will-not-sign-china-ai-chip-bill-b"
+   "last_myt": "2026-12-28T12:51:37+08:00",
+   "secs": 15.1,
+   "action": "Wrote 1 poster + caption (numbers · Megaspeed 被控涉及 576 台服务器是最清楚的单一事实。 · 一张海报只报道新加坡起诉 Megaspeed 及 576 台服务器。)",
+   "story_id": "20261228-1250-megaspeed-charged-in-singapore-probe-of"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-28T11:57:04+08:00",
+   "last_myt": "2026-12-28T12:51:37+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261228-1155-trump-will-not-sign-china-ai-chip-bill-b"
+   "story_id": "20261228-1250-megaspeed-charged-in-singapore-probe-of"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-28T11:56:48+08:00",
-   "secs": 14.9,
+   "last_myt": "2026-12-28T12:52:10+08:00",
+   "secs": 22.5,
    "action": "Rendered 1 slides",
-   "story_id": "20261228-1155-trump-will-not-sign-china-ai-chip-bill-b"
+   "story_id": "20261228-1250-megaspeed-charged-in-singapore-probe-of"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-28T11:57:15+08:00",
-   "secs": 3.0,
-   "action": "Fixed after 1 rewrite",
-   "story_id": "20261228-1155-trump-will-not-sign-china-ai-chip-bill-b"
+   "last_myt": "2026-12-28T12:52:16+08:00",
+   "secs": 5.8,
+   "action": "Looks good (1 small notes)",
+   "story_id": "20261228-1250-megaspeed-charged-in-singapore-probe-of"
   },
   "publisher": {
    "status": "ok",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-28T03:07:13+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Fixed after 1 rewrite (1 small notes)",
-   "secs": 6.7,
-   "story_id": "20261228-0305-axis-bank-says-it-detected-cybersecurity"
-  },
-  {
-   "at": "2026-12-28T03:07:32+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhdpCyvD62E/",
-   "secs": null,
-   "story_id": "20261228-0305-axis-bank-says-it-detected-cybersecurity"
-  },
-  {
-   "at": "2026-12-28T03:11:13+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 14.2,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-28T03:51:10+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Some Claude Code on the web and Cla: breaking, security, fit 3, 1 outlet(s) | Dedicated cryptanalysis",
-   "secs": 14.5,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-28T04:15:23+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "24/32 feeds ok · 4 candidate(s), AI judge: none approved | Some Claude Code on the web and Cla: breaking, security, fit 3, 1 outlet(s) | Dedicated cryptanalysis",
-   "secs": 575.6,
-   "story_id": null
-  },
   {
    "at": "2026-12-28T04:26:05+08:00",
    "agent": "scout",
@@ -525,6 +485,46 @@
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | From a Kospi boom to K-pop AI: How : not breaking, analysis, fit 2, 1 outlet(s) | Indian courts have ",
    "secs": 14.9,
    "story_id": null
+  },
+  {
+   "at": "2026-12-28T12:51:16+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Megaspeed Charged in Singapore Probe of Nvidia Diversion (4 outlet(s), AI: legal 5/5)",
+   "secs": 21.3,
+   "story_id": "20261228-1250-megaspeed-charged-in-singapore-probe-of"
+  },
+  {
+   "at": "2026-12-28T12:51:37+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · Megaspeed 被控涉及 576 台服务器是最清楚的单一事实。 · 一张海报只报道新加坡起诉 Megaspeed 及 576 台服务器。)",
+   "secs": 15.1,
+   "story_id": "20261228-1250-megaspeed-charged-in-singapore-probe-of"
+  },
+  {
+   "at": "2026-12-28T12:51:37+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261228-1250-megaspeed-charged-in-singapore-probe-of"
+  },
+  {
+   "at": "2026-12-28T12:52:10+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 22.5,
+   "story_id": "20261228-1250-megaspeed-charged-in-singapore-probe-of"
+  },
+  {
+   "at": "2026-12-28T12:52:16+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good (1 small notes)",
+   "secs": 5.8,
+   "story_id": "20261228-1250-megaspeed-charged-in-singapore-probe-of"
   }
  ]
 }

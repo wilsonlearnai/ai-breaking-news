@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The headline is fully readable and has a clear who and a striking fact. There is no blank area, raw English or face problem. The only issue is that the server image is see-through, so the background building shows through it and looks ghosted.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "minor",
+   "detail": "The server cut-out is see-through in the fan and vent openings, so the shophouse background shows through it. This looks like a ghosted double image and makes the picture messy.",
+   "fix": "Use a server cut-out with a solid background, or put the server on a plain or darkened backdrop so the building doesn't show through it."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

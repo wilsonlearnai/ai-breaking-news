@@ -1,0 +1,63 @@
+{
+ "key": "charged-diversion-megaspeed-nvidia-singapore",
+ "score": 33.2,
+ "outlets": 4,
+ "tech": 8,
+ "my": true,
+ "age_h": 2.8,
+ "headline": "Megaspeed Charged in Singapore Probe of Nvidia Diversion",
+ "first_seen": "2026-12-28T02:02:00+00:00",
+ "sources": [
+  {
+   "outlet": "Bloomberg",
+   "title": "Megaspeed Charged in Singapore Probe of Nvidia Diversion",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges",
+   "date": "2026-12-28T02:29:38+00:00",
+   "summary": "Singapore on Monday became the first country to bring criminal charges against Megaspeed International Pte, signaling the city-state’s resolve to clamp down on the smuggling of Nvidia Corp.’s AI chips to China.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.83
+  },
+  {
+   "outlet": "CNBC",
+   "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+   "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+   "date": "2026-12-28T04:04:59+00:00",
+   "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.83
+  },
+  {
+   "outlet": "BusinessToday",
+   "title": "Former Nvidia Customer Megaspeed International Charged In Singapore Over Alleged Criminal Proceeds",
+   "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxOYU0wbDZjSFRDdkE3cFhkSVQ2SXE2ZGpYQUEtMmlxRkJ1QXZrN2cxLXE1cFFSb2lNNENENS1IN3hnVC10R19KeXhkMl9ZZW5wTHR2czdnWEFPN1otdklYMDZickJreFRRaU96Ri1leW5RTmZXMHhPNlFSOU1BaWJzdENOZUZOVjNCd2dWenVWbnRWdl9NS3ppRVhHVVg1WkpYQ1NMeWROQVB2ZjZTVXYyRWg4aC1tcjJ6ODJuNVdyYmhzV0tGSGRfTlU1RUtBa1NxN0FRNkxaTHdtdTRsVjZzOHZmQzV6cDgxVzZXa2ZfYkNEX3pUVkRnR2ItVTE3cDdfVDg2QjVwWTU0SDR4LTk1WWNYcFd4aWhTT3NTSy0wdUlWZDdmYlpuZnRsWG51OTFSN0c1dlhDbU9xT2hxUnpMNG9tcEdkQUN4WHpIeUgwQzBOc0d5a2pzWFFXVHFXakoyVTFFdHZ0MkNnVWx2VmgzOUpGTXZCYzlscnhzOFZ0QXUycVBYM1F0YVVrOW1vNXJkd3VOYXZteFM?oc=5",
+   "date": "2026-12-28T02:16:50+00:00",
+   "summary": "Former Nvidia Customer Megaspeed International Charged In Singapore Over Alleged Criminal Proceeds BusinessToday Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.65
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "Megaspeed charged over alleged conspiracy to transfer US$161.8 million worth of servers containing Nvidia chips",
+   "url": "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441",
+   "date": "2026-12-28T02:02:00+00:00",
+   "summary": "Megaspeed, whose former chief executive officer was Chinese businesswoman Alice Huang, has been at the centre of allegations that advanced Nvidia chips were diverted to China in circumvention of US export controls.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--dftpsKUu--/c_crop,h_575,w_1022,x_1,y_1/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/11/10/000_d6zd2ke.jpg?itok=C0CRe_gh",
+   "readable": true,
+   "rel": 0.62
+  }
+ ],
+ "lane": "multi",
+ "bar": 8,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 5,
+  "reason": "Singapore criminally charges Megaspeed over $161.8M Nvidia AI server diversion to China; Malaysia-relevant.",
+  "outlets": 4
+ }
+}

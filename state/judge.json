@@ -1,11 +1,4 @@
 {
- "a.i.-activity-companies-states-ultrahazardous": {
-  "breaking": true,
-  "type": "legal",
-  "audience_fit": 5,
-  "reason": "Multiple states sue OpenAI, Anthropic and others seeking mandated AI safety measures and liability.",
-  "outlets": 2
- },
  "fallout-healthcare-huang-moves-nvidia": {
   "breaking": true,
   "type": "people",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "Megaspeed charged in Singapore over Nvidia chip servers allegedly diverted to China.",
   "outlets": 2
+ },
+ "charged-diversion-megaspeed-nvidia-singapore": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 5,
+  "reason": "Singapore criminally charges Megaspeed over $161.8M Nvidia AI server diversion to China; Malaysia-relevant.",
+  "outlets": 4
  }
 }

@@ -1,0 +1,28 @@
+{
+ "meta": {
+  "date": "28 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "新加坡起诉\nMegaspeed\n涉576台服务器",
+   "sub": "指控，未证实",
+   "layout": "poster",
+   "source": "CNBC",
+   "cutout_kind": "object",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261228-1250-megaspeed-charged-in-singapore-probe-of/web_d648b1ec.jpg",
+   "credit": "图片：wccftech.com",
+   "_src": "https://wccftech.com/zte-unveils-high-end-server-featuring-cut-down-nvidia-h800-ai-gpus-for-china/",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261228-1250-megaspeed-charged-in-singapore-probe-of/web_df6d3f46.jpg",
+   "bg_credit": "背景：mddi.gov.sg",
+   "_bg_src": "https://www.mddi.gov.sg/who-we-are/ohsps/",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261228-1250-megaspeed-charged-in-singapore-probe-of/cut_main.png"
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": true,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Megaspeed 被控涉及 576 台服务器是最清楚的单一事实。",
+ "slide_plan_reason": "一张海报只报道新加坡起诉 Megaspeed 及 576 台服务器。",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "新加坡起诉\nMegaspeed\n涉576台服务器",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / CNBC",
+   "hero": "",
+   "sub": "指控，未证实",
+   "bg_wiki": "",
+   "front_query": "Nvidia H800 server",
+   "bg_query": "Singapore Police Force headquarters",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "新加坡，12月28日 —— 新加坡警察部队（SPF）指，云计算公司 Megaspeed International 今日被控涉嫌串谋转移价值 US$161.8M 的服务器。",
+  "控状指控 Megaspeed 与 Aperia International 串谋转移 576 台服务器，这些服务器随后被卖给 Superphi。",
+  "第一项控状涉及 512 台 Dell H800 服务器，价值 US$142.8M。第二项涉及 64 台 Asus H800 服务器，价值 US$19.04M。",
+  "Megaspeed 面对两项控状，若罪成，每项最高罚款 S$1M，或涉案犯罪所得价值的两倍，以较高者为准。",
+  "SPF 表示，Megaspeed 是与 Nvidia chip 相关调查中第七间被起诉的公司。案件押后至 2027 年 2月22日。",
+  "此前，新加坡当局自 2025年2月起调查 Megaspeed。Megaspeed 否认涉及转运 chip 到中国的指控。",
+  "来源：CNA / CNBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "Megaspeed charged Dec 28 over US$161.8M servers",
+   "verbatim": "was charged on Monday (Dec 28) over an alleged conspiracy to transfer US$161.8 million (S$210.3 million) worth of servers containing Nvidia chips",
+   "url": "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441"
+  },
+  {
+   "claim": "seventh company charged",
+   "verbatim": "The Singapore Police Force (SPF) said Megaspeed is the seventh company to be charged as part of investigations in Singapore involving Nvidia chips.",
+   "url": "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441"
+  },
+  {
+   "claim": "576 servers conspiracy with Aperia to Superphi",
+   "verbatim": "is accused of conspiring with another company, Aperia International, to illegally transfer 576 servers to a third company, Superphi.",
+   "url": "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441"
+  },
+  {
+   "claim": "512 Dell H800 servers worth US$142.8M",
+   "verbatim": "Aperia International allegedly sold 512 Dell H800 servers worth US$142.8 million to Superphi.",
+   "url": "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441"
+  },
+  {
+   "claim": "64 Asus H800 servers US$19.04M",
+   "verbatim": "resulting in the latter selling 64 Asus H800 servers worth US$19.04 million to Superphi.",
+   "url": "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441"
+  },
+  {
+   "claim": "max fine",
+   "verbatim": "Corporate bodies convicted of either offence face a maximum fine of S$1 million or twice the value of the criminal proceeds involved, whichever is higher, for each charge.",
+   "url": "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441"
+  },
+  {
+   "claim": "adjourned to Feb 22, 2027",
+   "verbatim": "Mr Koh did not object, and the case was adjourned to Feb 22, 2027.",
+   "url": "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441"
+  },
+  {
+   "claim": "investigating since Feb 2025",
+   "verbatim": "Singapore authorities have been investigating Megaspeed since February 2025 over suspected false declarations involving server purchases.",
+   "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+  },
+  {
+   "claim": "Megaspeed denies diversion",
+   "verbatim": "Megaspeed has denied the diversion allegations and said it never authorized Shao to act on its behalf.",
+   "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+  }
+ ]
+}
