@@ -1,18 +1,4 @@
 {
- "conversations-duplex-frontier-natural-pushing": {
-  "breaking": true,
-  "type": "launch",
-  "audience_fit": 4,
-  "reason": "Google DeepMind launches new Gemini Live models for natural voice conversations.",
-  "outlets": 1
- },
- "betting-boom.-laid-still-were": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Feature story on laid-off tech workers, not a new event.",
-  "outlets": 1
- },
  "agency-industry-oversight-proposes-regulatory": {
   "breaking": true,
   "type": "policy",
@@ -2098,5 +2084,19 @@
   "audience_fit": 1,
   "reason": "UK politician's personal AI-built stockpile app; minor feature, not relevant to Malaysian audience.",
   "outlets": 1
+ },
+ "cyberattack-economic-october-publication-rosstat": {
+  "breaking": false,
+  "type": "security",
+  "audience_fit": 2,
+  "reason": "Follow-up delay from October cyberattack; Russian data, little Malaysian relevance.",
+  "outlets": 2
+ },
+ "2026-bitcoin-hype-pratley-year": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Opinion column on bitcoin's 2026 performance; not a new event.",
+  "outlets": 2
  }
 }

@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-28T22:02:31+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52310351472",
+ "generated_myt": "2026-12-28T22:31:58+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52315721078",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-28T22:02:31+08:00",
-   "secs": 73.8,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Global banks focusing tech resource: not breaking, analysis, fit 3, 4 outlet(s) | As AI raises cyber ",
+   "last_myt": "2026-12-28T22:31:58+08:00",
+   "secs": 49.9,
+   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none approved | Global banks focusing tech resource: not breaking, analysis, fit 3, 4 outlet(s) | As AI raises cyber ",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-28T10:32:00+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says (4 outlet(s), AI: security 5/5)",
-   "secs": 24.9,
-   "story_id": "20261228-1031-hackers-breached-samsung-electronics-sys"
-  },
   {
    "at": "2026-12-28T10:32:17+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Global banks focusing tech resource: not breaking, analysis, fit 3, 4 outlet(s) | As AI raises cyber ",
    "secs": 73.8,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-28T22:31:58+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none approved | Global banks focusing tech resource: not breaking, analysis, fit 3, 4 outlet(s) | As AI raises cyber ",
+   "secs": 49.9,
    "story_id": null
   }
  ]
