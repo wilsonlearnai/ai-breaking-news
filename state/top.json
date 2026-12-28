@@ -1,22 +1,22 @@
 {
- "generated_myt": "2026-12-28T18:25+08:00",
+ "generated_myt": "2026-12-28T18:31+08:00",
  "top": [
   {
-   "key": "cyberattack-france-mistral-november-was",
+   "key": "cyberattack-france-hit-mistral-november",
    "headline": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
    "score": 41,
    "bar": 12,
    "outlets": 6
   },
   {
-   "key": "breached-electronics-hackers-infiltrating-systems",
+   "key": "breached-electronics-infiltrating-samsung-systems",
    "headline": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
    "score": 27,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "cryptography-gemini-google-rolls-safeguards",
+   "key": "cryptography-gemini-google-risks-safeguards",
    "headline": "Google rolls out Gemini safeguards to curb cryptography risks",
    "score": 26,
    "bar": 12,
@@ -25,14 +25,14 @@
   {
    "key": "cyberattacks-september-since-surged-swisscom",
    "headline": "Swisscom CEO says cyberattacks have surged since late September",
-   "score": 23.9,
+   "score": 23.8,
    "bar": 12,
    "outlets": 4
   },
   {
    "key": "efforts-errors-homegrown-mounts-service",
    "headline": "South Korea mounts 'all-out efforts' to fix errors in homegrown AI service",
-   "score": 23.9,
+   "score": 23.8,
    "bar": 12,
    "outlets": 4
   }
