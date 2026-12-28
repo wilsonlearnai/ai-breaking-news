@@ -2085,18 +2085,18 @@
   "reason": "UK politician's personal AI-built stockpile app; minor feature, not relevant to Malaysian audience.",
   "outlets": 1
  },
- "cyberattack-economic-october-publication-rosstat": {
-  "breaking": false,
-  "type": "security",
-  "audience_fit": 2,
-  "reason": "Follow-up delay from October cyberattack; Russian data, little Malaysian relevance.",
-  "outlets": 2
- },
  "2026-bitcoin-hype-pratley-year": {
   "breaking": false,
   "type": "analysis",
   "audience_fit": 2,
   "reason": "Opinion column on bitcoin's 2026 performance; not a new event.",
   "outlets": 2
+ },
+ "cyberattack-economic-october-publication-rosstat": {
+  "breaking": false,
+  "type": "security",
+  "audience_fit": 2,
+  "reason": "Follow-up delay tied to October cyberattack; not a new major event, Russia-focused.",
+  "outlets": 4
  }
 }

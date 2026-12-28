@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-28T22:31:58+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52315721078",
+ "generated_myt": "2026-12-28T22:36:17+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52316581110",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-28T22:31:58+08:00",
-   "secs": 49.9,
-   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none approved | Global banks focusing tech resource: not breaking, analysis, fit 3, 4 outlet(s) | As AI raises cyber ",
+   "last_myt": "2026-12-28T22:36:17+08:00",
+   "secs": 21.3,
+   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none approved | Rosstat delays key economic data pu: not breaking, security, fit 2, 4 outlet(s) | Global banks focusi",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-28T10:32:17+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · One concrete fact: a vendor hack led to a breach of Samsung's cloud systems and employee data leak. · The poster states only",
-   "secs": 11.7,
-   "story_id": "20261228-1031-hackers-breached-samsung-electronics-sys"
-  },
   {
    "at": "2026-12-28T10:32:17+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 6 candidate(s), AI judge: none approved | Global banks focusing tech resource: not breaking, analysis, fit 3, 4 outlet(s) | As AI raises cyber ",
    "secs": 49.9,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-28T22:36:17+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none approved | Rosstat delays key economic data pu: not breaking, security, fit 2, 4 outlet(s) | Global banks focusi",
+   "secs": 21.3,
    "story_id": null
   }
  ]
