@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-28T16:51:28+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52260185337",
+ "generated_myt": "2026-12-28T18:15:33+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52272182981",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-28T16:51:28+08:00",
-   "secs": 15.1,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Swisscom CEO says cyberattacks have: not breaking, security, fit 2, 4 outlet(s) | From a Kospi boom t",
+   "last_myt": "2026-12-28T18:15:33+08:00",
+   "secs": 571.4,
+   "action": "24/32 feeds ok · 1 candidate(s), AI judge: none approved | From a Kospi boom to K-pop AI: How : not breaking, analysis, fit 2, 1 outlet(s)",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-28T08:06:19+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: France’s Mistral AI Says It Was Hit by Cyberattack in November (3 outlet(s), AI: security 4/5)",
-   "secs": 24.1,
-   "story_id": "20261228-0805-france-s-mistral-ai-says-it-was-hit-by-c"
-  },
   {
    "at": "2026-12-28T08:06:35+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Swisscom CEO says cyberattacks have: not breaking, security, fit 2, 4 outlet(s) | From a Kospi boom t",
    "secs": 15.1,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-28T18:15:33+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "24/32 feeds ok · 1 candidate(s), AI judge: none approved | From a Kospi boom to K-pop AI: How : not breaking, analysis, fit 2, 1 outlet(s)",
+   "secs": 571.4,
    "story_id": null
   }
  ]
