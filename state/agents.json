@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-28T10:36:16+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52210569882",
+ "generated_myt": "2026-12-28T11:23:26+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52216099767",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-28T10:36:16+08:00",
-   "secs": 14.2,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-28T11:21:38+08:00",
+   "secs": 22.8,
+   "action": "Picked: CNA Now: MAS alerts financial institutions after Maybank cyber breach, plus other news as (2 outlet(s), AI: security 5/5)",
+   "story_id": "20261228-1121-cna-now-mas-alerts-financial-institution"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-28T10:32:17+08:00",
-   "secs": 11.7,
-   "action": "Wrote 1 poster + caption (numbers · One concrete fact: a vendor hack led to a breach of Samsung's cloud systems and employee data leak. · The poster states only",
-   "story_id": "20261228-1031-hackers-breached-samsung-electronics-sys"
+   "last_myt": "2026-12-28T11:23:23+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261228-1121-cna-now-mas-alerts-financial-institution"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-28T10:32:17+08:00",
+   "last_myt": "2026-12-28T11:21:50+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261228-1031-hackers-breached-samsung-electronics-sys"
+   "story_id": "20261228-1121-cna-now-mas-alerts-financial-institution"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-28T10:32:59+08:00",
-   "secs": 30.8,
-   "action": "Rendered 1 slides",
-   "story_id": "20261228-1031-hackers-breached-samsung-electronics-sys"
+   "status": "held",
+   "last_myt": "2026-12-28T11:23:26+08:00",
+   "secs": 2.6,
+   "action": "no real photo found for the poster",
+   "story_id": "20261228-1121-cna-now-mas-alerts-financial-institution"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-28T10:33:03+08:00",
-   "secs": 3.7,
-   "action": "Looks good",
-   "story_id": "20261228-1031-hackers-breached-samsung-electronics-sys"
+   "status": "error",
+   "last_myt": "2026-12-28T11:23:26+08:00",
+   "secs": 0.0,
+   "action": "Review failed: no slides to review",
+   "story_id": "20261228-1121-cna-now-mas-alerts-financial-institution"
   },
   "publisher": {
    "status": "ok",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-27T23:56:42+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261227-2356-uk-s-biggest-cellphone-company-vodafone"
-  },
-  {
-   "at": "2026-12-27T23:57:20+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 22.7,
-   "story_id": "20261227-2356-uk-s-biggest-cellphone-company-vodafone"
-  },
-  {
-   "at": "2026-12-27T23:57:23+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 3.1,
-   "story_id": "20261227-2356-uk-s-biggest-cellphone-company-vodafone"
-  },
-  {
-   "at": "2026-12-27T23:57:48+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhdTUqEl9JS/",
-   "secs": null,
-   "story_id": "20261227-2356-uk-s-biggest-cellphone-company-vodafone"
-  },
-  {
-   "at": "2026-12-28T00:01:17+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 14.0,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-28T00:41:32+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Vodafone hit by cyberattack before Christmas, Times reports (3 outlet(s), AI: security 4/5)",
-   "secs": 23.4,
-   "story_id": "20261228-0041-vodafone-hit-by-cyberattack-before-chris"
-  },
-  {
-   "at": "2026-12-28T00:41:46+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Vodafone confirming a 22 December cyberattack that exposed some custom · One confirmed fact: V",
-   "secs": 8.3,
-   "story_id": "20261228-0041-vodafone-hit-by-cyberattack-before-chris"
-  },
-  {
-   "at": "2026-12-28T00:41:46+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261228-0041-vodafone-hit-by-cyberattack-before-chris"
-  },
   {
    "at": "2026-12-28T00:42:28+08:00",
    "agent": "designer",
@@ -525,6 +461,70 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 14.2,
    "story_id": null
+  },
+  {
+   "at": "2026-12-28T11:21:38+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: CNA Now: MAS alerts financial institutions after Maybank cyber breach, plus other news as (2 outlet(s), AI: security 5/5)",
+   "secs": 22.8,
+   "story_id": "20261228-1121-cna-now-mas-alerts-financial-institution"
+  },
+  {
+   "at": "2026-12-28T11:21:50+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · 138 customers lost S$227,000 in the Maybank Singapore incident is the single striking fact. · One poster states the Maybank ",
+   "secs": 7.3,
+   "story_id": "20261228-1121-cna-now-mas-alerts-financial-institution"
+  },
+  {
+   "at": "2026-12-28T11:21:50+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261228-1121-cna-now-mas-alerts-financial-institution"
+  },
+  {
+   "at": "2026-12-28T11:23:12+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 64.6,
+   "story_id": "20261228-1121-cna-now-mas-alerts-financial-institution"
+  },
+  {
+   "at": "2026-12-28T11:23:17+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The Maybank sign in the photo is cut off by the BREAKING NEWS badge and reads 'Maybal'. The wordmark",
+   "secs": 4.3,
+   "story_id": "20261228-1121-cna-now-mas-alerts-financial-institution"
+  },
+  {
+   "at": "2026-12-28T11:23:23+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261228-1121-cna-now-mas-alerts-financial-institution"
+  },
+  {
+   "at": "2026-12-28T11:23:26+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 2.6,
+   "story_id": "20261228-1121-cna-now-mas-alerts-financial-institution"
+  },
+  {
+   "at": "2026-12-28T11:23:26+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.0,
+   "story_id": "20261228-1121-cna-now-mas-alerts-financial-institution"
   }
  ]
 }

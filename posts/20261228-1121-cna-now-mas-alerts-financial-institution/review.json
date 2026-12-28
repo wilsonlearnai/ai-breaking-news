@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and there is no raw English or blank area. One major problem: the BREAKING NEWS badge covers the end of the Maybank sign, so it reads 'Maybal'.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The Maybank sign in the photo is cut off by the BREAKING NEWS badge and reads 'Maybal'. The wordmark is visibly truncated.",
+   "fix": "Use a photo where the Maybank logo is fully visible, or move or crop the badge so it doesn't cover the wordmark."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

@@ -1,11 +1,4 @@
 {
- "anthropic-billion-bloomberg-financing-nvidia": {
-  "breaking": true,
-  "type": "funding",
-  "audience_fit": 4,
-  "reason": "Anthropic reportedly in talks for $17B financing to buy Nvidia chips.",
-  "outlets": 2
- },
  "california-million-nvidia-tractor-trailers": {
   "breaking": true,
   "type": "security",
@@ -2098,5 +2091,12 @@
   "audience_fit": 5,
   "reason": "Samsung systems reportedly breached via vendor, per an MP; fresh major data breach story.",
   "outlets": 4
+ },
+ "alerts-financial-happens-institutions-maybank": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "Maybank cyber breach prompts Singapore MAS alert to financial institutions; major Malaysian bank.",
+  "outlets": 2
  }
 }

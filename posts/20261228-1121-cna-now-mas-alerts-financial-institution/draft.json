@@ -1,0 +1,66 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "MY",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "138 customers lost S$227,000 in the Maybank Singapore incident is the single striking fact.",
+ "slide_plan_reason": "One poster states the Maybank Singapore breach with its concrete numbers; photo changed to avoid a cropped wordmark.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Maybank 新加坡\n138客户遭转账\n共损S$227,000",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Maybank Singapore Tower Sheares Avenue",
+   "bg_query": "Maybank Tower Kuala Lumpur",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "新加坡，12月28日 —— Maybank Singapore 发生网络安全事故，约 1,160 名客户受影响。",
+  "其中 138 名客户出现未经授权的转账，总额 S$227,000，银行在 12月27日（周日）表示。",
+  "Maybank 的 web banking 服务自 12月25日起受到限制，mobile banking、card 和 ATM 服务仍可使用。",
+  "Monetary Authority of Singapore (MAS) 已通知所有金融机构，针对类似网络攻击采取预防措施。",
+  "来源：CNA / BusinessToday"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Maybank"
+ ],
+ "facts": [
+  {
+   "claim": "About 1,160 customers affected",
+   "verbatim": "a cybersecurity incident at Maybank Singapore affected about 1,160 customers",
+   "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-28-live-blog-6736331"
+  },
+  {
+   "claim": "138 had unauthorised transfers totalling S$227,000",
+   "verbatim": "138 experienced unauthorised fund transfers totalling S$227,000, the bank said on Sunday (Dec 27)",
+   "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-28-live-blog-6736331"
+  },
+  {
+   "claim": "Web banking restricted since Dec 25",
+   "verbatim": "Maybank's web banking service has been restricted since Dec 25, although its mobile banking, card and ATM services remain available.",
+   "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-28-live-blog-6736331"
+  },
+  {
+   "claim": "MAS alerted all financial institutions",
+   "verbatim": "The Monetary Authority of Singapore (MAS) has alerted all financial institutions to take precautions against similar cyberattacks",
+   "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-28-live-blog-6736331"
+  }
+ ]
+}

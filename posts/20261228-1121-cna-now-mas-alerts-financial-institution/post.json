@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "28 DEC 2026",
+  "kicker": "AI 快讯 · 马来西亚",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Maybank 新加坡\n138客户遭转账\n共损S$227,000",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261228-1121-cna-now-mas-alerts-financial-institution/web_ce74db15.jpg",
+   "credit": "图片：asianbankingandfinance.net",
+   "_src": "https://asianbankingandfinance.net/news/maybank-singapore-unveils-second-lifestyle-banking-space",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}
