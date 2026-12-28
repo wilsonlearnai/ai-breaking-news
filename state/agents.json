@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-28T12:52:16+08:00",
+ "generated_myt": "2026-12-28T12:52:36+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52227053023",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "ok",
-   "last_myt": "2026-12-28T11:57:35+08:00",
+   "last_myt": "2026-12-28T12:52:36+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/Dhels_cmpyS/",
-   "story_id": "20261228-1155-trump-will-not-sign-china-ai-chip-bill-b"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/Dher_2Ejl0I/",
+   "story_id": "20261228-1250-megaspeed-charged-in-singapore-probe-of"
   }
  },
  "history": [
-  {
-   "at": "2026-12-28T04:26:05+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Some Claude Code on the web and Cla: breaking, security, fit 3, 1 outlet(s) | Dedicated cryptanalysis",
-   "secs": 14.6,
-   "story_id": null
-  },
   {
    "at": "2026-12-28T05:21:21+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good (1 small notes)",
    "secs": 5.8,
+   "story_id": "20261228-1250-megaspeed-charged-in-singapore-probe-of"
+  },
+  {
+   "at": "2026-12-28T12:52:36+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/Dher_2Ejl0I/",
+   "secs": null,
    "story_id": "20261228-1250-megaspeed-charged-in-singapore-probe-of"
   }
  ]
