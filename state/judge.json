@@ -1,11 +1,4 @@
 {
- "advancing-defense-frontier-gemini-titanium": {
-  "breaking": true,
-  "type": "launch",
-  "audience_fit": 4,
-  "reason": "Google unveils Gemini Titanium, a frontier cybersecurity model, announced today.",
-  "outlets": 3
- },
  "broadcom-developing-exclusive-sources-spacex": {
   "breaking": true,
   "type": "deal",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "New court documents reveal ex-OpenAI, Anthropic researchers describing efforts to lower AI safety standards.",
   "outlets": 2
+ },
+ "anthropic-double-investment-stocks-whammy": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Investing Club daily market newsletter; vague, no concrete new event, mostly commentary.",
+  "outlets": 1
  }
 }
