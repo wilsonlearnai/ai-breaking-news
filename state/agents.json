@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-29T04:31:13+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52379528675",
+ "generated_myt": "2026-12-29T05:46:15+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52392171766",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-29T04:31:13+08:00",
-   "secs": 19.2,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Stocks are hit with a double-whammy: not breaking, analysis, fit 2, 1 outlet(s) | 6 ways to stick to ",
+   "last_myt": "2026-12-29T05:46:15+08:00",
+   "secs": 15.8,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Stocks are hit with a double-whammy: not breaking, analysis, fit 2, 1 outlet(s) | 6 ways to stick to ",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-28T12:41:34+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | From a Kospi boom to K-pop AI: How : not breaking, analysis, fit 2, 1 outlet(s) | Indian courts have ",
-   "secs": 14.9,
-   "story_id": null
-  },
   {
    "at": "2026-12-28T12:51:16+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Stocks are hit with a double-whammy: not breaking, analysis, fit 2, 1 outlet(s) | 6 ways to stick to ",
    "secs": 19.2,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-29T05:46:15+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Stocks are hit with a double-whammy: not breaking, analysis, fit 2, 1 outlet(s) | 6 ways to stick to ",
+   "secs": 15.8,
    "story_id": null
   }
  ]
