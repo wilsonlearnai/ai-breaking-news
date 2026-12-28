@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and the layout has no blank areas. The picture is the problem: it is a screenshot background with a ghosted kiosk image on top, and it does not fit the story, so it needs replacing.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The background is a screenshot of app UI with English text ('Get verified answers', 'Upload and ask'). It is blurry and busy. The centre picture is a ghosted, AI-looking kiosk screen that floats over the background. It looks like a double image and has nothing to do with a security incident.",
+   "fix": "Replace both images with one clean photo, such as the Mistral office or a clear Mistral logo. Do not use app screenshots or the floating kiosk image."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

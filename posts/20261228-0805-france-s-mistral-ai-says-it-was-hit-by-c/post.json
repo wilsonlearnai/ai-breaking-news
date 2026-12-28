@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "28 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Mistral 称\n安全事件\n波及 sandbox",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261228-0805-france-s-mistral-ai-says-it-was-hit-by-c/web_e0a7cfb2.jpg",
+   "credit": "图片：aivancity.ai",
+   "_src": "https://aivancity.ai/blog/en/mistral-joins-the-ranks-of-the-giants-e1-7-billion-raised-for-sovereign-ai/",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261228-0805-france-s-mistral-ai-says-it-was-hit-by-c/web_83930b2a.jpg",
+   "bg_credit": "背景：maginative.com",
+   "_bg_src": "https://www.maginative.com/article/mistral-ai-launches-mobile-apps-for-le-chat-assistant-introduces-pro-tier-at-14-99/",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261228-0805-france-s-mistral-ai-says-it-was-hit-by-c/cut_main.png"
+  }
+ ]
+}

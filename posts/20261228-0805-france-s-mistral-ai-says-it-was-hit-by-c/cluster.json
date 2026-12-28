@@ -1,0 +1,53 @@
+{
+ "key": "cyberattack-france-mistral-november-was",
+ "score": 22,
+ "outlets": 3,
+ "tech": 12,
+ "my": false,
+ "age_h": 4.3,
+ "headline": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
+ "first_seen": "2026-12-27T19:46:03+00:00",
+ "sources": [
+  {
+   "outlet": "Bloomberg",
+   "title": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
+   "date": "2026-12-27T19:46:03+00:00",
+   "summary": "Mistral AI suffered a “security incident” in November that affected some of the French artificial intelligence startup’s so-called sandboxes, the company said.",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "France's Mistral says security incident hit sandboxes",
+   "url": "https://www.channelnewsasia.com/business/frances-mistral-says-security-incident-hit-sandboxes-6738766",
+   "date": "2026-12-27T23:57:53+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--jS53xEpM--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-27T235753Z_1_LYNXMPEMBQ0G3_RTROPTP_3_BUSINESS-AI.JPG?itok=Fjgaqc23",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "France's Mistral says security incident hit sandboxes",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFI0RHpqbEw2WUNwM2FlbTdGQkhsME8xaU8wekFhRU10N2RmZ2prMlozSmd3ZWVQWVM0RjU4RUJGeE1IT1lIU21MZDhtRTZlMTdlSVR4c29QYk45VmhFakxiVnZxYXl1NnNoMVg0czJWZWY1c3BxUUdNeUNlUlN2eHhxWmdGMW5YbTR6NjUySVNVRU1CX1A4N3IwSjhKNU1JZklld2NWSnY?oc=5",
+   "date": "2026-12-27T23:59:44+00:00",
+   "summary": "France's Mistral says security incident hit sandboxes Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Mistral AI disclosed a security incident affecting sandboxes; reported by multiple major outlets today.",
+  "outlets": 3
+ }
+}

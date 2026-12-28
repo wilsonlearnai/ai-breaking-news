@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-28T07:21:22+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52187264144",
+ "generated_myt": "2026-12-28T08:07:20+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52192297351",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-28T07:21:22+08:00",
-   "secs": 23.0,
-   "action": "32/32 feeds ok · no story above the bar",
-   "story_id": null
+   "last_myt": "2026-12-28T08:06:19+08:00",
+   "secs": 24.1,
+   "action": "Picked: France’s Mistral AI Says It Was Hit by Cyberattack in November (3 outlet(s), AI: security 4/5)",
+   "story_id": "20261228-0805-france-s-mistral-ai-says-it-was-hit-by-c"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-28T05:47:29+08:00",
+   "last_myt": "2026-12-28T08:07:18+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261228-0545-google-rolls-out-gemini-safeguards-to-cu"
+   "story_id": "20261228-0805-france-s-mistral-ai-says-it-was-hit-by-c"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-28T05:46:37+08:00",
+   "last_myt": "2026-12-28T08:06:35+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261228-0545-google-rolls-out-gemini-safeguards-to-cu"
+   "story_id": "20261228-0805-france-s-mistral-ai-says-it-was-hit-by-c"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-28T05:47:15+08:00",
-   "secs": 29.0,
-   "action": "Rendered 1 slides",
-   "story_id": "20261228-0545-google-rolls-out-gemini-safeguards-to-cu"
+   "status": "held",
+   "last_myt": "2026-12-28T08:07:20+08:00",
+   "secs": 2.6,
+   "action": "no real photo found for the poster",
+   "story_id": "20261228-0805-france-s-mistral-ai-says-it-was-hit-by-c"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-28T05:47:36+08:00",
-   "secs": 3.1,
-   "action": "Fixed after 1 rewrite",
-   "story_id": "20261228-0545-google-rolls-out-gemini-safeguards-to-cu"
+   "status": "error",
+   "last_myt": "2026-12-28T08:07:20+08:00",
+   "secs": 0.0,
+   "action": "Review failed: no slides to review",
+   "story_id": "20261228-0805-france-s-mistral-ai-says-it-was-hit-by-c"
   },
   "publisher": {
    "status": "ok",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-27T19:26:09+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Some Claude Code on the web and Cla: breaking, security, fit 3, 1 outlet(s)",
-   "secs": 22.8,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-27T22:11:15+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Some Claude Code on the web and Cla: breaking, security, fit 3, 1 outlet(s) | Can we just not? A mani",
-   "secs": 20.1,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-27T22:16:03+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Some Claude Code on the web and Cla: breaking, security, fit 3, 1 outlet(s)",
-   "secs": 14.4,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-27T22:21:33+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Some Claude Code on the web and Cla: breaking, security, fit 3, 1 outlet(s) | Can we just not? A mani",
-   "secs": 18.1,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-27T22:31:44+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Some Claude Code on the web and Cla: breaking, security, fit 3, 1 outlet(s) | Santa Claus rally hopes",
-   "secs": 44.0,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-27T22:45:37+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "24/32 feeds ok · 3 candidate(s), AI judge: none approved | Some Claude Code on the web and Cla: breaking, security, fit 3, 1 outlet(s) | Santa Claus rally hopes",
-   "secs": 567.1,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-27T22:51:32+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Dedicated cryptanalysis safeguards : not breaking, research, fit 2, 1 outlet(s) | Some Claude Code on",
-   "secs": 28.1,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-27T23:26:26+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Maybank Singapore hit by cyberattack; unauthorised fund transfers total $227,000 (2 outlet(s), AI: security 5/5)",
-   "secs": 21.5,
-   "story_id": "20261227-2326-maybank-singapore-hit-by-cyberattack-una"
-  },
   {
    "at": "2026-12-27T23:26:41+08:00",
    "agent": "writer",
@@ -525,6 +461,70 @@
    "action": "32/32 feeds ok · no story above the bar",
    "secs": 23.0,
    "story_id": null
+  },
+  {
+   "at": "2026-12-28T08:06:19+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: France’s Mistral AI Says It Was Hit by Cyberattack in November (3 outlet(s), AI: security 4/5)",
+   "secs": 24.1,
+   "story_id": "20261228-0805-france-s-mistral-ai-says-it-was-hit-by-c"
+  },
+  {
+   "at": "2026-12-28T08:06:35+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Mistral's own disclosure of a security incident hitting its sandboxes. · One poster states Mis",
+   "secs": 10.9,
+   "story_id": "20261228-0805-france-s-mistral-ai-says-it-was-hit-by-c"
+  },
+  {
+   "at": "2026-12-28T08:06:35+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261228-0805-france-s-mistral-ai-says-it-was-hit-by-c"
+  },
+  {
+   "at": "2026-12-28T08:07:07+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 18.8,
+   "story_id": "20261228-0805-france-s-mistral-ai-says-it-was-hit-by-c"
+  },
+  {
+   "at": "2026-12-28T08:07:11+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The background is a screenshot of app UI with English text ('Get verified answers', 'Upload and ask')",
+   "secs": 3.9,
+   "story_id": "20261228-0805-france-s-mistral-ai-says-it-was-hit-by-c"
+  },
+  {
+   "at": "2026-12-28T08:07:18+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261228-0805-france-s-mistral-ai-says-it-was-hit-by-c"
+  },
+  {
+   "at": "2026-12-28T08:07:20+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 2.6,
+   "story_id": "20261228-0805-france-s-mistral-ai-says-it-was-hit-by-c"
+  },
+  {
+   "at": "2026-12-28T08:07:20+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.0,
+   "story_id": "20261228-0805-france-s-mistral-ai-says-it-was-hit-by-c"
   }
  ]
 }

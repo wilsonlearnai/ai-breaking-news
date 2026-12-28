@@ -1,11 +1,4 @@
 {
- "behind-centers-connectivity-disrupting-myanmar": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 4,
-  "reason": "Meta and partners disrupt Myanmar scam centre connectivity; relevant to Southeast Asia scam concerns.",
-  "outlets": 1
- },
  "bloomberg-duties-kimberly-nvidia-powell": {
   "breaking": false,
   "type": "people",
@@ -2098,5 +2091,12 @@
   "audience_fit": 3,
   "reason": "Google new Gemini safeguards against cryptography misuse risks, reported by Reuters just now.",
   "outlets": 2
+ },
+ "cyberattack-france-mistral-november-was": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Mistral AI disclosed a security incident affecting sandboxes; reported by multiple major outlets today.",
+  "outlets": 3
  }
 }

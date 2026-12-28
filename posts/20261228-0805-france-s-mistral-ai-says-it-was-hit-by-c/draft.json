@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is Mistral's own disclosure of a security incident hitting its sandboxes.",
+ "slide_plan_reason": "One poster states Mistral's statement that a security incident affected some sandboxes.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Mistral 称\n安全事件\n波及 sandbox",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Mistral AI headquarters Paris",
+   "bg_query": "Mistral AI office Paris",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月27日 —— 法国 AI 初创公司 Mistral 表示，公司发生“security incident”，部分 sandbox 受到影响。",
+  "Mistral 在声明中说，事件在几个小时内已被控制，公司已采取措施保护并加强其平台。受影响的 sandbox 数量有限。",
+  "Mistral 表示，被盗的 credentials 已被撤销，所有受影响的 sandbox 环境已停用，受影响的客户也已直接收到通知。",
+  "Sandbox 是研究人员对新 model 进行压力测试的受控环境。Mistral 没有说明事件发生的时间。",
+  "来源：CNA / Reuters / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Mistral"
+ ],
+ "facts": [
+  {
+   "claim": "Mistral said a security incident affected some sandboxes",
+   "verbatim": "French AI startup Mistral said on Sunday that it suffered a “security incident” that affected some of its sandboxes.",
+   "url": "https://www.channelnewsasia.com/business/frances-mistral-says-security-incident-hit-sandboxes-6738766"
+  },
+  {
+   "claim": "Contained in a few hours, measures to secure platform",
+   "verbatim": "The incident was contained in a few hours and the company took measures to secure and strengthen its platform, Mistral said in a statement.",
+   "url": "https://www.channelnewsasia.com/business/frances-mistral-says-security-incident-hit-sandboxes-6738766"
+  },
+  {
+   "claim": "Limited number of sandboxes; definition",
+   "verbatim": "The incident affected a limited number of the so-called sandboxes, controlled environments where researchers stress-test new models, it said.",
+   "url": "https://www.channelnewsasia.com/business/frances-mistral-says-security-incident-hit-sandboxes-6738766"
+  },
+  {
+   "claim": "Credentials revoked, sandboxes decommissioned, customers notified",
+   "verbatim": "The company said that credentials that were stolen were revoked and all affected sandbox environments were decommissioned. Affected customers were also notified directly.",
+   "url": "https://www.channelnewsasia.com/business/frances-mistral-says-security-incident-hit-sandboxes-6738766"
+  },
+  {
+   "claim": "Mistral did not say when the incident occurred",
+   "verbatim": "Mistral did not say when the incident occurred.",
+   "url": "https://www.channelnewsasia.com/business/frances-mistral-says-security-incident-hit-sandboxes-6738766"
+  }
+ ]
+}
