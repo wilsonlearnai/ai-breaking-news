@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-28T20:16:36+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52292846967",
+ "generated_myt": "2026-12-28T20:31:43+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52295339547",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-28T20:16:36+08:00",
-   "secs": 25.0,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Focus: Global banks focusing tech r: not breaking, analysis, fit 3, 4 outlet(s) | Swisscom CEO says c",
+   "last_myt": "2026-12-28T20:31:43+08:00",
+   "secs": 31.2,
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Focus: Global banks focusing tech r: not breaking, analysis, fit 3, 4 outlet(s) | Explainer: As AI ra",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-28T08:07:27+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261228-0805-france-s-mistral-ai-says-it-was-hit-by-c"
-  },
   {
    "at": "2026-12-28T08:11:38+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Focus: Global banks focusing tech r: not breaking, analysis, fit 3, 4 outlet(s) | Swisscom CEO says c",
    "secs": 25.0,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-28T20:31:43+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Focus: Global banks focusing tech r: not breaking, analysis, fit 3, 4 outlet(s) | Explainer: As AI ra",
+   "secs": 31.2,
    "story_id": null
   }
  ]
