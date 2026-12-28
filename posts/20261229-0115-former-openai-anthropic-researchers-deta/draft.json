@@ -1,0 +1,76 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": true,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is that 4 US states' attorneys general sued AI companies including OpenAI, Anthropic and Meta.",
+ "slide_plan_reason": "One poster: 4 state attorneys general filed a lawsuit seeking to halt more advanced AI models, labelled as an unproven allegation.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "4州检察长\n起诉 OpenAI\nAnthropic 等",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / CNA",
+   "hero": "",
+   "sub": "指控，未证实",
+   "bg_wiki": "",
+   "front_query": "OpenAI headquarters San Francisco",
+   "bg_query": "Rhode Island State House",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月28日 —— Rhode Island、Kentucky、New Hampshire 和 New Mexico 4个州的总检察长，12月起诉 OpenAI、Anthropic、Meta 等 AI 公司。",
+  "诉状指这些公司违反 public nuisance 法律，并从事“ultrahazardous”活动。4个州要求法院下令，在独立程序确认安全之前，禁止开发或发布更先进的 AI model。以上均为指控，未证实。",
+  "检察长同时提交了7名 AI 研究员的宣誓声明，这些研究员目前或今年曾任职于大型 AI 公司。声明指这些公司放弃安全审查，或悄悄收回难以兑现的承诺。",
+  "OpenAI 和 Anthropic 大致否认了指控，包括匆忙发布 model 及未回应内部批评。Meta 拒绝置评。",
+  "来源：Reuters / CNA"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#AI安全"
+ ],
+ "facts": [
+  {
+   "claim": "4 states' lawsuit seeks injunction against advanced AI models",
+   "verbatim": "the lawsuit filed by Rhode Island, Kentucky, New Hampshire and New Mexico seeks an injunction against the development or release of more advanced AI models until an independent process has established the safety of those activities",
+   "url": "https://www.channelnewsasia.com/business/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-documents-show-6740106"
+  },
+  {
+   "claim": "lawsuit alleges public nuisance and ultrahazardous activity",
+   "verbatim": "Alleging the companies are violating public nuisance laws and engaging in “ultrahazardous” activity",
+   "url": "https://www.channelnewsasia.com/business/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-documents-show-6740106"
+  },
+  {
+   "claim": "lawsuit against OpenAI, Anthropic, Meta and others",
+   "verbatim": "The declarations were filed alongside a December lawsuit against those and other AI companies.",
+   "url": "https://www.channelnewsasia.com/business/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-documents-show-6740106"
+  },
+  {
+   "claim": "researchers allege waived reviews and backtracked commitments",
+   "verbatim": "They allege the AI companies waived safety reviews, failed to establish meaningful safeguards against espionage or quietly backtracked on commitments they were unlikely to meet.",
+   "url": "https://www.channelnewsasia.com/business/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-documents-show-6740106"
+  },
+  {
+   "claim": "seven AI researchers",
+   "verbatim": "the statements from seven AI researchers, who work at or have left one of the big AI companies this year",
+   "url": "https://www.channelnewsasia.com/business/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-documents-show-6740106"
+  },
+  {
+   "claim": "OpenAI and Anthropic disputed; Meta declined",
+   "verbatim": "OpenAI and Anthropic broadly disputed that they had either rushed the release of models despite safety concerns or failed to respond to valid internal criticism. Meta declined to comment.",
+   "url": "https://www.channelnewsasia.com/business/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-documents-show-6740106"
+  }
+ ]
+}

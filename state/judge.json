@@ -1,11 +1,4 @@
 {
- "glasses-meta-muse-smart-talk": {
-  "breaking": true,
-  "type": "launch",
-  "audience_fit": 3,
-  "reason": "Meta rolling out Muse AI assistant beta on smart glasses in the US.",
-  "outlets": 3
- },
  "advancing-defense-frontier-gemini-titanium": {
   "breaking": true,
   "type": "launch",
@@ -2098,5 +2091,12 @@
   "audience_fit": 1,
   "reason": "Google marketing tips post about Search features for resolutions; not news.",
   "outlets": 1
+ },
+ "anthropic-detail-documents-researchers-standards": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 4,
+  "reason": "New court documents reveal ex-OpenAI, Anthropic researchers describing efforts to lower AI safety standards.",
+  "outlets": 2
  }
 }

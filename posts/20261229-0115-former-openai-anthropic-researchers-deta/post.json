@@ -1,0 +1,28 @@
+{
+ "meta": {
+  "date": "29 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "4州检察长\n起诉 OpenAI\nAnthropic 等",
+   "sub": "指控，未证实",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261229-0115-former-openai-anthropic-researchers-deta/web_71b74320.jpg",
+   "credit": "图片：bizjournals.com",
+   "_src": "https://www.bizjournals.com/sanfrancisco/news/2023/08/24/open-a-i-expansion-mission-bay-uber-sublease-s-f.html",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261229-0115-former-openai-anthropic-researchers-deta/web_b5242cbf.jpg",
+   "bg_credit": "背景：en.wikipedia.org",
+   "_bg_src": "https://en.wikipedia.org/wiki/Anthropic",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261229-0115-former-openai-anthropic-researchers-deta/cut_main.png"
+  }
+ ]
+}

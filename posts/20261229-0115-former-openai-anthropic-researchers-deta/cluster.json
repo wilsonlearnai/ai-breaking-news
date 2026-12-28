@@ -1,0 +1,43 @@
+{
+ "key": "anthropic-detail-documents-researchers-standards",
+ "score": 21.9,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.1,
+ "headline": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+ "first_seen": "2026-12-28T17:07:31+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+   "url": "https://www.channelnewsasia.com/business/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-documents-show-6740106",
+   "date": "2026-12-28T17:07:31+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--Cr2IahfK--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-28T170731Z_2_LYNXMPEMBR1F8_RTROPTP_3_AI-SAFETY.JPG?itok=Xp2D7Wvx",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5",
+   "date": "2026-12-28T17:07:49+00:00",
+   "summary": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 4,
+  "reason": "New court documents reveal ex-OpenAI, Anthropic researchers describing efforts to lower AI safety standards.",
+  "outlets": 2
+ }
+}

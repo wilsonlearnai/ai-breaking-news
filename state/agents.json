@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-29T01:11:39+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52344460597",
+ "generated_myt": "2026-12-29T01:17:55+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52345371223",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-29T01:11:39+08:00",
-   "secs": 36.8,
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none approved | Rosstat delays key economic data pu: not breaking, security, fit 2, 4 outlet(s) | 6 ways to stick to ",
-   "story_id": null
+   "last_myt": "2026-12-29T01:16:25+08:00",
+   "secs": 28.9,
+   "action": "Picked: Former OpenAI, Anthropic researchers detail effort to lower safety standards, court docume (2 outlet(s), AI: legal 4/5)",
+   "story_id": "20261229-0115-former-openai-anthropic-researchers-deta"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-28T15:46:42+08:00",
-   "secs": 7.8,
-   "action": "Wrote 1 poster + caption (numbers · The single fact is a major cybersecurity incident hitting the government of Belgium's French-speakin · One standalone fact: ",
-   "story_id": "20261228-1546-belgium-s-french-speaking-region-s-gover"
+   "last_myt": "2026-12-29T01:17:51+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261229-0115-former-openai-anthropic-researchers-deta"
   },
   "checker": {
-   "status": "ok",
-   "last_myt": "2026-12-28T15:46:42+08:00",
+   "status": "held",
+   "last_myt": "2026-12-29T01:16:47+08:00",
    "secs": 0.0,
-   "action": "All facts found in sources",
-   "story_id": "20261228-1546-belgium-s-french-speaking-region-s-gover"
+   "action": "Held: HOLD: - allegation story with fewer than 2 readable outlets",
+   "story_id": "20261229-0115-former-openai-anthropic-researchers-deta"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-28T15:47:12+08:00",
-   "secs": 12.9,
-   "action": "Rendered 1 slides",
-   "story_id": "20261228-1546-belgium-s-french-speaking-region-s-gover"
+   "status": "held",
+   "last_myt": "2026-12-29T01:17:55+08:00",
+   "secs": 4.1,
+   "action": "no real photo found for the poster",
+   "story_id": "20261229-0115-former-openai-anthropic-researchers-deta"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-28T15:47:15+08:00",
-   "secs": 2.8,
-   "action": "Looks good",
-   "story_id": "20261228-1546-belgium-s-french-speaking-region-s-gover"
+   "status": "error",
+   "last_myt": "2026-12-29T01:17:55+08:00",
+   "secs": 0.0,
+   "action": "Review failed: no slides to review",
+   "story_id": "20261229-0115-former-openai-anthropic-researchers-deta"
   },
   "publisher": {
    "status": "ok",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-28T11:23:17+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The Maybank sign in the photo is cut off by the BREAKING NEWS badge and reads 'Maybal'. The wordmark",
-   "secs": 4.3,
-   "story_id": "20261228-1121-cna-now-mas-alerts-financial-institution"
-  },
-  {
-   "at": "2026-12-28T11:23:23+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261228-1121-cna-now-mas-alerts-financial-institution"
-  },
-  {
-   "at": "2026-12-28T11:23:26+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 2.6,
-   "story_id": "20261228-1121-cna-now-mas-alerts-financial-institution"
-  },
-  {
-   "at": "2026-12-28T11:23:26+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.0,
-   "story_id": "20261228-1121-cna-now-mas-alerts-financial-institution"
-  },
-  {
-   "at": "2026-12-28T11:23:33+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261228-1121-cna-now-mas-alerts-financial-institution"
-  },
-  {
-   "at": "2026-12-28T11:26:24+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Indian courts have more than 50 mil: not breaking, analysis, fit 2, 1 outlet(s)",
-   "secs": 14.5,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-28T11:56:07+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Trump will not sign China AI chip bill but will let it become law (6 outlet(s), AI: policy 5/5)",
-   "secs": 21.9,
-   "story_id": "20261228-1155-trump-will-not-sign-china-ai-chip-bill-b"
-  },
-  {
-   "at": "2026-12-28T11:56:23+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single fact is Trump refusing to sign the AI chip export bill but letting it become law. · One standalone fact: Trump wo",
-   "secs": 10.0,
-   "story_id": "20261228-1155-trump-will-not-sign-china-ai-chip-bill-b"
-  },
   {
    "at": "2026-12-28T11:56:23+08:00",
    "agent": "checker",
@@ -525,6 +461,70 @@
    "action": "32/32 feeds ok · 5 candidate(s), AI judge: none approved | Rosstat delays key economic data pu: not breaking, security, fit 2, 4 outlet(s) | 6 ways to stick to ",
    "secs": 36.8,
    "story_id": null
+  },
+  {
+   "at": "2026-12-29T01:16:25+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Former OpenAI, Anthropic researchers detail effort to lower safety standards, court docume (2 outlet(s), AI: legal 4/5)",
+   "secs": 28.9,
+   "story_id": "20261229-0115-former-openai-anthropic-researchers-deta"
+  },
+  {
+   "at": "2026-12-29T01:16:47+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is that 4 US states' attorneys general sued AI companies including OpenAI · One poster: 4 state a",
+   "secs": 16.6,
+   "story_id": "20261229-0115-former-openai-anthropic-researchers-deta"
+  },
+  {
+   "at": "2026-12-29T01:16:47+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - allegation story with fewer than 2 readable outlets",
+   "secs": 0.0,
+   "story_id": "20261229-0115-former-openai-anthropic-researchers-deta"
+  },
+  {
+   "at": "2026-12-29T01:17:35+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 20.8,
+   "story_id": "20261229-0115-former-openai-anthropic-researchers-deta"
+  },
+  {
+   "at": "2026-12-29T01:17:40+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The picture is a ghosted double image. The OpenAI and Anthropic building photos are blended into one",
+   "secs": 5.3,
+   "story_id": "20261229-0115-former-openai-anthropic-researchers-deta"
+  },
+  {
+   "at": "2026-12-29T01:17:51+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261229-0115-former-openai-anthropic-researchers-deta"
+  },
+  {
+   "at": "2026-12-29T01:17:55+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 4.1,
+   "story_id": "20261229-0115-former-openai-anthropic-researchers-deta"
+  },
+  {
+   "at": "2026-12-29T01:17:55+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.0,
+   "story_id": "20261229-0115-former-openai-anthropic-researchers-deta"
   }
  ]
 }

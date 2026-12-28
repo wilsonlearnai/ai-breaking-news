@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and there is no raw English or blank area. The picture is a blended, ghosted double image of two buildings, and that must be fixed before posting.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is a ghosted double image. The OpenAI and Anthropic building photos are blended into one blurry, semi-transparent building with scaffolding-like overlay lines. It looks like a rendering glitch. It also doesn't clearly show either company.",
+   "fix": "Use one clean, sharp photo of a single building, such as the OpenAI HQ. Don't overlay the second photo. Or use a clear, unrelated-to-faces graphic like a courthouse or legal-themed image."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
