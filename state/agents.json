@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-28T20:31:43+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52295339547",
+ "generated_myt": "2026-12-28T20:41:04+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52296946672",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-28T20:31:43+08:00",
-   "secs": 31.2,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Focus: Global banks focusing tech r: not breaking, analysis, fit 3, 4 outlet(s) | Explainer: As AI ra",
+   "last_myt": "2026-12-28T20:41:04+08:00",
+   "secs": 14.6,
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Focus: Global banks focusing tech r: not breaking, analysis, fit 3, 4 outlet(s) | As AI raises cyber ",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-28T08:11:38+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · no story above the bar",
-   "secs": 39.5,
-   "story_id": null
-  },
   {
    "at": "2026-12-28T08:21:28+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Focus: Global banks focusing tech r: not breaking, analysis, fit 3, 4 outlet(s) | Explainer: As AI ra",
    "secs": 31.2,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-28T20:41:04+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Focus: Global banks focusing tech r: not breaking, analysis, fit 3, 4 outlet(s) | As AI raises cyber ",
+   "secs": 14.6,
    "story_id": null
   }
  ]
