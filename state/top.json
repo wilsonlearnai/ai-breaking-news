@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-29T05:35+08:00",
+ "generated_myt": "2026-12-29T05:41+08:00",
  "top": [
   {
    "key": "cyberattack-france-hit-mistral-november",
@@ -16,13 +16,6 @@
    "outlets": 4
   },
   {
-   "key": "cryptography-gemini-google-rolls-safeguards",
-   "headline": "Google rolls out Gemini safeguards to curb cryptography risks",
-   "score": 26,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
    "key": "efforts-errors-homegrown-mounts-service",
    "headline": "South Korea mounts 'all-out efforts' to fix errors in homegrown AI service",
    "score": 23,
@@ -35,6 +28,13 @@
    "score": 22,
    "bar": 12,
    "outlets": 4
+  },
+  {
+   "key": "deficit-imports-record-surge-trade",
+   "headline": "US goods trade deficit hits a record on AI-led imports surge",
+   "score": 20,
+   "bar": 12,
+   "outlets": 3
   }
  ]
 }
