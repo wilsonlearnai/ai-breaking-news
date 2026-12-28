@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-28T09:31+08:00",
+ "generated_myt": "2026-12-28T09:35+08:00",
  "top": [
   {
-   "key": "cyberattack-france-hit-mistral-november",
+   "key": "cyberattack-france-mistral-november-was",
    "headline": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
    "score": 38,
    "bar": 12,
@@ -16,9 +16,9 @@
    "outlets": 5
   },
   {
-   "key": "cryptography-gemini-google-risks-safeguards",
+   "key": "cryptography-gemini-google-rolls-safeguards",
    "headline": "Google rolls out Gemini safeguards to curb cryptography risks",
-   "score": 30.1,
+   "score": 30.0,
    "bar": 12,
    "outlets": 5
   },
