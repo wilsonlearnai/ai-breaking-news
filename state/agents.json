@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-28T08:07:27+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52192297351",
+ "generated_myt": "2026-12-28T08:11:38+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52192909295",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-28T08:06:19+08:00",
-   "secs": 24.1,
-   "action": "Picked: France’s Mistral AI Says It Was Hit by Cyberattack in November (3 outlet(s), AI: security 4/5)",
-   "story_id": "20261228-0805-france-s-mistral-ai-says-it-was-hit-by-c"
+   "last_myt": "2026-12-28T08:11:38+08:00",
+   "secs": 39.5,
+   "action": "32/32 feeds ok · no story above the bar",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-27T23:26:41+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Our investigations are ongoing in consultation wit' (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261227-2326-maybank-singapore-hit-by-cyberattack-una"
-  },
   {
    "at": "2026-12-27T23:27:58+08:00",
    "agent": "designer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261228-0805-france-s-mistral-ai-says-it-was-hit-by-c"
+  },
+  {
+   "at": "2026-12-28T08:11:38+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · no story above the bar",
+   "secs": 39.5,
+   "story_id": null
   }
  ]
 }
