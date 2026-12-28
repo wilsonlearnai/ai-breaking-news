@@ -1,11 +1,4 @@
 {
- "destroy-documents-planned-systems-train": {
-  "breaking": true,
-  "type": "legal",
-  "audience_fit": 4,
-  "reason": "Documents reveal Meta planned destructive scanning of up to 20m books for AI training.",
-  "outlets": 1
- },
  "healthcare-kelleher-nvidia-shifts-source": {
   "breaking": false,
   "type": "people",
@@ -2098,5 +2091,12 @@
   "audience_fit": 2,
   "reason": "Explainer on AI cyber risks for consumers; not a new event.",
   "outlets": 4
+ },
+ "bakers-bemoan-designs-impossible-inspired": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Light feature about bakers and AI-inspired cake requests; not a concrete news event.",
+  "outlets": 1
  }
 }
