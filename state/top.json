@@ -1,40 +1,40 @@
 {
- "generated_myt": "2026-12-29T07:06+08:00",
+ "generated_myt": "2026-12-29T07:11+08:00",
  "top": [
   {
-   "key": "cyberattack-france-mistral-november-was",
+   "key": "charges-criminal-faces-megaspeed-singapore",
+   "headline": "Megaspeed now faces criminal charges in Singapore",
+   "score": 42,
+   "bar": 12,
+   "outlets": 5
+  },
+  {
+   "key": "accessed-customers-information-limited-vodafone",
+   "headline": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
+   "score": 15,
+   "bar": 12,
+   "outlets": 2
+  },
+  {
+   "key": "cyberattack-france-hit-mistral-november",
    "headline": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
-   "score": 41,
+   "score": 15,
    "bar": 12,
-   "outlets": 6
+   "outlets": 2
   },
   {
-   "key": "breached-electronics-hackers-infiltrating-systems",
-   "headline": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
-   "score": 27,
+   "key": "anthropic-double-investment-stocks-whammy",
+   "headline": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+   "score": 12.9,
    "bar": 12,
-   "outlets": 4
+   "outlets": 1
   },
   {
-   "key": "efforts-errors-homegrown-mounts-service",
-   "headline": "South Korea mounts 'all-out efforts' to fix errors in homegrown AI service",
-   "score": 23,
+   "key": "anthropic-faces-greater-safety-scrutiny",
+   "headline": "Anthropic Faces Greater Scrutiny in 2027 on Sales and AI Safety",
+   "score": 12,
    "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "cyberattack-economic-october-publication-rosstat",
-   "headline": "Rosstat delays key economic data publication again after October cyberattack",
-   "score": 22,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "deficit-goods-imports-record-surge",
-   "headline": "US goods trade deficit hits a record on AI-led imports surge",
-   "score": 20,
-   "bar": 12,
-   "outlets": 3
+   "outlets": 1
   }
  ]
 }

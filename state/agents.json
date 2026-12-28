@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-29T06:41:45+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52401091268",
+ "generated_myt": "2026-12-29T07:20:39+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52405736751",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-29T06:41:45+08:00",
-   "secs": 15.1,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Stocks are hit with a double-whammy: not breaking, analysis, fit 2, 1 outlet(s) | 6 ways to stick to ",
+   "last_myt": "2026-12-29T07:20:39+08:00",
+   "secs": 562.5,
+   "action": "24/32 feeds ok · 2 candidate(s), AI judge: none approved | Stocks are hit with a double-whammy: not breaking, analysis, fit 2, 1 outlet(s) | 6 ways to stick to ",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-28T12:51:37+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261228-1250-megaspeed-charged-in-singapore-probe-of"
-  },
   {
    "at": "2026-12-28T12:52:10+08:00",
    "agent": "designer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Stocks are hit with a double-whammy: not breaking, analysis, fit 2, 1 outlet(s) | 6 ways to stick to ",
    "secs": 15.1,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-29T07:20:39+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "24/32 feeds ok · 2 candidate(s), AI judge: none approved | Stocks are hit with a double-whammy: not breaking, analysis, fit 2, 1 outlet(s) | 6 ways to stick to ",
+   "secs": 562.5,
    "story_id": null
   }
  ]
