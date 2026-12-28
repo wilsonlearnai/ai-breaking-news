@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-29T01:17:55+08:00",
+ "generated_myt": "2026-12-29T01:18:01+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52345371223",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261229-0115-former-openai-anthropic-researchers-deta"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-28T15:47:35+08:00",
+   "status": "held",
+   "last_myt": "2026-12-29T01:18:01+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhfABYpJOp-/",
-   "story_id": "20261228-1546-belgium-s-french-speaking-region-s-gover"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20261229-0115-former-openai-anthropic-researchers-deta"
   }
  },
  "history": [
-  {
-   "at": "2026-12-28T11:56:23+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'it is not necessary, and does serious damage to ou' (translate it into Chinese) - fact",
-   "secs": 0.0,
-   "story_id": "20261228-1155-trump-will-not-sign-china-ai-chip-bill-b"
-  },
   {
    "at": "2026-12-28T11:56:48+08:00",
    "agent": "designer",
@@ -524,6 +516,14 @@
    "status": "error",
    "action": "Review failed: no slides to review",
    "secs": 0.0,
+   "story_id": "20261229-0115-former-openai-anthropic-researchers-deta"
+  },
+  {
+   "at": "2026-12-29T01:18:01+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261229-0115-former-openai-anthropic-researchers-deta"
   }
  ]
