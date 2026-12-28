@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-29T07:35+08:00",
+ "generated_myt": "2026-12-29T07:41+08:00",
  "top": [
   {
-   "key": "cyberattack-france-hit-mistral-november",
-   "headline": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
-   "score": 41,
+   "key": "france-incident-mistral-sandboxes-security",
+   "headline": "France's Mistral says security incident hit sandboxes",
+   "score": 33,
    "bar": 12,
-   "outlets": 6
+   "outlets": 5
   },
   {
    "key": "breached-electronics-infiltrating-samsung-systems",
@@ -16,7 +16,7 @@
    "outlets": 4
   },
   {
-   "key": "anthropic-detail-documents-researchers-standards",
+   "key": "anthropic-documents-researchers-safety-standards",
    "headline": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
    "score": 26,
    "bar": 12,
@@ -30,7 +30,7 @@
    "outlets": 4
   },
   {
-   "key": "deficit-imports-record-surge-trade",
+   "key": "deficit-goods-imports-record-surge",
    "headline": "US goods trade deficit hits a record on AI-led imports surge",
    "score": 20,
    "bar": 12,
