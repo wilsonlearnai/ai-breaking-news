@@ -1,40 +1,40 @@
 {
- "generated_myt": "2026-12-29T07:11+08:00",
+ "generated_myt": "2026-12-29T07:25+08:00",
  "top": [
-  {
-   "key": "charges-criminal-faces-megaspeed-singapore",
-   "headline": "Megaspeed now faces criminal charges in Singapore",
-   "score": 42,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
-   "key": "accessed-customers-information-limited-vodafone",
-   "headline": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
-   "score": 15,
-   "bar": 12,
-   "outlets": 2
-  },
   {
    "key": "cyberattack-france-hit-mistral-november",
    "headline": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
-   "score": 15,
+   "score": 41,
    "bar": 12,
-   "outlets": 2
+   "outlets": 6
   },
   {
-   "key": "anthropic-double-investment-stocks-whammy",
-   "headline": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
-   "score": 12.9,
+   "key": "breached-electronics-hackers-infiltrating-samsung",
+   "headline": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
+   "score": 27,
    "bar": 12,
-   "outlets": 1
+   "outlets": 4
   },
   {
-   "key": "anthropic-faces-greater-safety-scrutiny",
-   "headline": "Anthropic Faces Greater Scrutiny in 2027 on Sales and AI Safety",
-   "score": 12,
+   "key": "anthropic-documents-researchers-safety-standards",
+   "headline": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+   "score": 26,
    "bar": 12,
-   "outlets": 1
+   "outlets": 4
+  },
+  {
+   "key": "efforts-errors-homegrown-mounts-service",
+   "headline": "South Korea mounts 'all-out efforts' to fix errors in homegrown AI service",
+   "score": 23,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "deficit-goods-imports-record-trade",
+   "headline": "US goods trade deficit hits a record on AI-led imports surge",
+   "score": 20,
+   "bar": 12,
+   "outlets": 3
   }
  ]
 }
