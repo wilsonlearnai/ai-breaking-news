@@ -1,18 +1,4 @@
 {
- "cyberattacks-department-justice-powered-targeted": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 4,
-  "reason": "AI-powered cyberattacks reportedly targeted US Justice Department, per Forbes via Reuters.",
-  "outlets": 2
- },
- "billion-fintech-investors-soars-valuation": {
-  "breaking": true,
-  "type": "funding",
-  "audience_fit": 4,
-  "reason": "Ramp valuation jumps to $78 billion on AI fintech investor demand.",
-  "outlets": 2
- },
  "destroy-documents-planned-systems-train": {
   "breaking": true,
   "type": "legal",
@@ -2097,6 +2083,20 @@
   "type": "security",
   "audience_fit": 3,
   "reason": "Major cyber incident hits Wallonia regional government, reported by Reuters just now.",
+  "outlets": 2
+ },
+ "defenses-focusing-hacking-resources-threats": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Focus feature on banks' cyber defenses; no concrete new event.",
+  "outlets": 2
+ },
+ "consumers-explainer-financial-raises-risks": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Explainer on AI cyber risks for consumers; not a new event.",
   "outlets": 2
  }
 }
