@@ -1,40 +1,40 @@
 {
- "generated_myt": "2026-12-28T19:41+08:00",
+ "generated_myt": "2026-12-28T20:01+08:00",
  "top": [
   {
-   "key": "charged-megaspeed-nvidia-singapore-smuggling",
-   "headline": "Megaspeed Charged by Singapore for Smuggling Nvidia Chips",
-   "score": 38,
+   "key": "cyberattack-france-hit-mistral-november",
+   "headline": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
+   "score": 33,
    "bar": 12,
-   "outlets": 4
+   "outlets": 5
   },
   {
-   "key": "bill-controls-exports-toughen-trump",
-   "headline": "Trump says he will not veto bill to toughen controls on AI chip exports",
-   "score": 21,
+   "key": "linked-megaspeed-nvidia-prosecutors-singapore",
+   "headline": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+   "score": 20,
+   "bar": 12,
+   "outlets": 2
+  },
+  {
+   "key": "breached-electronics-hackers-infiltrating-samsung",
+   "headline": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
+   "score": 19,
    "bar": 12,
    "outlets": 3
   },
   {
-   "key": "accessed-customers-information-limited-vodafone",
-   "headline": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
-   "score": 15,
+   "key": "cryptography-gemini-google-risks-safeguards",
+   "headline": "Google rolls out Gemini safeguards to curb cryptography risks",
+   "score": 18,
    "bar": 12,
-   "outlets": 2
+   "outlets": 3
   },
   {
-   "key": "cyberattack-france-hit-mistral-november",
-   "headline": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
-   "score": 15,
+   "key": "arrest-couple-cyberattacks-india-police",
+   "headline": "India Police Arrest Couple After Banks Face Rash of Cyberattacks",
+   "score": 18,
    "bar": 12,
    "outlets": 2
-  },
-  {
-   "key": "claude-cowork-sessions-some-unresponsive",
-   "headline": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
-   "score": 11,
-   "bar": 12,
-   "outlets": 1
   }
  ]
 }
