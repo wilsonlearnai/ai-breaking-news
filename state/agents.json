@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-28T08:11:38+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52192909295",
+ "generated_myt": "2026-12-28T08:21:28+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52194134968",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-28T08:11:38+08:00",
-   "secs": 39.5,
-   "action": "32/32 feeds ok · no story above the bar",
+   "last_myt": "2026-12-28T08:21:28+08:00",
+   "secs": 32.6,
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Indian courts have more than 50 mil: not breaking, analysis, fit 2, 1 outlet(s)",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-27T23:27:58+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 65.7,
-   "story_id": "20261227-2326-maybank-singapore-hit-by-cyberattack-una"
-  },
   {
    "at": "2026-12-27T23:28:04+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · no story above the bar",
    "secs": 39.5,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-28T08:21:28+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Indian courts have more than 50 mil: not breaking, analysis, fit 2, 1 outlet(s)",
+   "secs": 32.6,
    "story_id": null
   }
  ]

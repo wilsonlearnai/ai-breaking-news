@@ -1,11 +1,4 @@
 {
- "bloomberg-duties-kimberly-nvidia-powell": {
-  "breaking": false,
-  "type": "people",
-  "audience_fit": 3,
-  "reason": "Nvidia executive on leave, duties shifted; minor personnel reshuffle, limited public impact.",
-  "outlets": 4
- },
  "anthropic-google-openai-states-ultrahazardous": {
   "breaking": true,
   "type": "legal",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "Mistral AI disclosed a security incident affecting sandboxes; reported by multiple major outlets today.",
   "outlets": 3
+ },
+ "cases-courts-indian-million-pending": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Feature/explainer on AI in Indian courts; no concrete new event.",
+  "outlets": 1
  }
 }
