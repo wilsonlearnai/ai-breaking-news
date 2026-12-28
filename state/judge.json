@@ -2095,8 +2095,8 @@
  "cyberattacks-september-since-surged-swisscom": {
   "breaking": false,
   "type": "security",
-  "audience_fit": 3,
-  "reason": "CEO comment on surge in attacks since September; no concrete new incident reported.",
-  "outlets": 2
+  "audience_fit": 2,
+  "reason": "CEO comment on rising attacks; no concrete new incident, Swiss telecom, not Malaysia.",
+  "outlets": 4
  }
 }

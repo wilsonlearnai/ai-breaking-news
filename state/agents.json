@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-28T15:26:03+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52247613864",
+ "generated_myt": "2026-12-28T15:31:33+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52248376821",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-28T15:26:03+08:00",
-   "secs": 19.4,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Swisscom CEO says cyberattacks have: not breaking, security, fit 3, 2 outlet(s) | Hollywood inches to",
+   "last_myt": "2026-12-28T15:31:33+08:00",
+   "secs": 29.7,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Swisscom CEO says cyberattacks have: not breaking, security, fit 2, 4 outlet(s) | Hollywood inches to",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-28T05:47:15+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 29.0,
-   "story_id": "20261228-0545-google-rolls-out-gemini-safeguards-to-cu"
-  },
   {
    "at": "2026-12-28T05:47:21+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Swisscom CEO says cyberattacks have: not breaking, security, fit 3, 2 outlet(s) | Hollywood inches to",
    "secs": 19.4,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-28T15:31:33+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Swisscom CEO says cyberattacks have: not breaking, security, fit 2, 4 outlet(s) | Hollywood inches to",
+   "secs": 29.7,
    "story_id": null
   }
  ]
