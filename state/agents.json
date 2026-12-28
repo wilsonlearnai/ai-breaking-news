@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-28T23:56:06+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52330937547",
+ "generated_myt": "2026-12-29T00:11:47+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52333670362",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-28T23:56:06+08:00",
-   "secs": 15.4,
-   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none approved | Rosstat delays key economic data pu: not breaking, security, fit 2, 4 outlet(s) | Global banks focusi",
+   "last_myt": "2026-12-29T00:11:47+08:00",
+   "secs": 16.9,
+   "action": "32/32 feeds ok · 7 candidate(s), AI judge: none approved | Rosstat delays key economic data pu: not breaking, security, fit 2, 4 outlet(s) | Global banks focusi",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-28T10:33:03+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 3.7,
-   "story_id": "20261228-1031-hackers-breached-samsung-electronics-sys"
-  },
   {
    "at": "2026-12-28T10:33:33+08:00",
    "agent": "publisher",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 6 candidate(s), AI judge: none approved | Rosstat delays key economic data pu: not breaking, security, fit 2, 4 outlet(s) | Global banks focusi",
    "secs": 15.4,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-29T00:11:47+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 7 candidate(s), AI judge: none approved | Rosstat delays key economic data pu: not breaking, security, fit 2, 4 outlet(s) | Global banks focusi",
+   "secs": 16.9,
    "story_id": null
   }
  ]
