@@ -1,40 +1,40 @@
 {
- "generated_myt": "2026-12-28T10:05+08:00",
+ "generated_myt": "2026-12-28T10:11+08:00",
  "top": [
   {
    "key": "cyberattack-france-hit-mistral-november",
    "headline": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
-   "score": 38,
+   "score": 14,
    "bar": 12,
-   "outlets": 6
+   "outlets": 2
   },
   {
-   "key": "cryptography-gemini-google-risks-safeguards",
-   "headline": "Google rolls out Gemini safeguards to curb cryptography risks",
-   "score": 30,
+   "key": "criminal-customer-international-megaspeed-proceeds",
+   "headline": "Former Nvidia customer Megaspeed International charged over alleged criminal proceeds",
+   "score": 12.9,
    "bar": 12,
-   "outlets": 5
+   "outlets": 1
   },
   {
-   "key": "hynix-output-rivalry-samsung-starts",
-   "headline": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry",
-   "score": 27,
+   "key": "cyberattack-singapore-transfers-triggers-unauthorized",
+   "headline": "Maybank Singapore Cyberattack Triggers Unauthorized Transfers",
+   "score": 12.7,
    "bar": 12,
-   "outlets": 4
+   "outlets": 1
   },
   {
-   "key": "australian-customers-cyberattack-electrolux-stores",
-   "headline": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
-   "score": 25,
+   "key": "became-chinese-nvidia-oldest-smuggling",
+   "headline": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+   "score": 12,
    "bar": 12,
-   "outlets": 4
+   "outlets": 1
   },
   {
-   "key": "caixin-chinese-firms-payment-powered",
-   "headline": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
-   "score": 21,
+   "key": "agents-caused-reveals-virtual-wedding",
+   "headline": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+   "score": 11,
    "bar": 12,
-   "outlets": 3
+   "outlets": 1
   }
  ]
 }
