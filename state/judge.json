@@ -1,11 +1,4 @@
 {
- "agency-industry-oversight-proposes-regulatory": {
-  "breaking": true,
-  "type": "policy",
-  "audience_fit": 3,
-  "reason": "New US bill proposes FDA-like AI regulatory agency.",
-  "outlets": 1
- },
  "glasses-meta-muse-smart-talk": {
   "breaking": true,
   "type": "launch",
@@ -2098,5 +2091,12 @@
   "audience_fit": 2,
   "reason": "Follow-up delay tied to October cyberattack; not a new major event, Russia-focused.",
   "outlets": 4
+ },
+ "2027-resolutions-search-stick-ways": {
+  "breaking": false,
+  "type": "pr",
+  "audience_fit": 1,
+  "reason": "Google marketing tips post about Search features for resolutions; not news.",
+  "outlets": 1
  }
 }
