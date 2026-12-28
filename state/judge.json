@@ -1,11 +1,4 @@
 {
- "fallout-healthcare-huang-moves-nvidia": {
-  "breaking": true,
-  "type": "people",
-  "audience_fit": 4,
-  "reason": "Nvidia executive on leave after CEO affair revelations; responsibilities reassigned.",
-  "outlets": 2
- },
  "incoming-jeffries-mandatory-safety-speaker": {
   "breaking": true,
   "type": "policy",
@@ -2098,5 +2091,12 @@
   "audience_fit": 5,
   "reason": "Singapore criminally charges Megaspeed over $161.8M Nvidia AI server diversion to China; Malaysia-relevant.",
   "outlets": 4
+ },
+ "acceptance-hollywood-inches-towards": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Feature-style piece on Hollywood attitudes to AI; no concrete new event.",
+  "outlets": 2
  }
 }
