@@ -1,38 +1,38 @@
 {
- "generated_myt": "2026-12-28T15:31+08:00",
+ "generated_myt": "2026-12-28T15:35+08:00",
  "top": [
   {
-   "key": "cyberattack-france-mistral-november-was",
+   "key": "cyberattack-france-hit-mistral-november",
    "headline": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
    "score": 41,
    "bar": 12,
    "outlets": 6
   },
   {
-   "key": "australian-customers-cyberattack-electrolux-online",
-   "headline": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
-   "score": 33,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
    "key": "breached-electronics-infiltrating-samsung-systems",
    "headline": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
-   "score": 31,
+   "score": 27,
    "bar": 12,
-   "outlets": 5
+   "outlets": 4
   },
   {
    "key": "efforts-errors-homegrown-mounts-service",
    "headline": "South Korea mounts 'all-out efforts' to fix errors in homegrown AI service",
-   "score": 26.8,
+   "score": 26.7,
    "bar": 12,
    "outlets": 4
   },
   {
    "key": "cyberattacks-september-since-surged-swisscom",
    "headline": "Swisscom CEO says cyberattacks have surged since late September",
-   "score": 26.8,
+   "score": 26.7,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "australian-customers-cyberattack-electrolux-online",
+   "headline": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
+   "score": 26,
    "bar": 12,
    "outlets": 4
   }
