@@ -1881,5 +1881,12 @@
   "status": "held",
   "headline": "Anthropic ends Claude data collection test from desktops after privacy backlash",
   "why": "HOLD: - caption has an untranslated English phrase: 'We will find ways to be more transparent with user' (translate it into Chinese) | Reviewer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'We will find ways to be more transparent with user' (translate it into Chinese); slide 1 bad_photo: The picture is a photo of a typed physics paper (cosmological constant and anthropic principle). It has nothing to do with Ant"
+ },
+ {
+  "id": "20261229-2356-google-reports-cyber-attack-on-two-of-it",
+  "at": "2026-12-29T23:56+08:00",
+  "status": "ready",
+  "headline": "Google reports cyber-attack on two of its AI Gemini models",
+  "why": ""
  }
 ]

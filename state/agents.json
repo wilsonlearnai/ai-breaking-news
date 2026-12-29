@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-29T23:26:14+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52551998178",
+ "generated_myt": "2026-12-29T23:57:22+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52557627403",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-29T23:26:14+08:00",
-   "secs": 24.4,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Misinformation quickly circulates o: breaking, analysis, fit 3, 1 outlet(s) | UK jobs being ‘devoured",
-   "story_id": null
+   "last_myt": "2026-12-29T23:56:25+08:00",
+   "secs": 24.5,
+   "action": "Picked: Google reports cyber-attack on two of its AI Gemini models (8 outlet(s), AI: security 5/5)",
+   "story_id": "20261229-2356-google-reports-cyber-attack-on-two-of-it"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-29T23:12:55+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261229-2310-anthropic-ends-claude-data-collection-te"
+   "last_myt": "2026-12-29T23:56:46+08:00",
+   "secs": 15.6,
+   "action": "Wrote 1 poster + caption (numbers · Google confirmed a hacker stole code of two Gemini models, a concrete and striking fact. · One poster states the single fact",
+   "story_id": "20261229-2356-google-reports-cyber-attack-on-two-of-it"
   },
   "checker": {
-   "status": "held",
-   "last_myt": "2026-12-29T23:12:55+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-29T23:56:46+08:00",
    "secs": 0.0,
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'We will find ways to be more transparent with user' (translate it into Chinese)",
-   "story_id": "20261229-2310-anthropic-ends-claude-data-collection-te"
+   "action": "All facts found in sources",
+   "story_id": "20261229-2356-google-reports-cyber-attack-on-two-of-it"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-29T23:12:42+08:00",
-   "secs": 51.7,
+   "last_myt": "2026-12-29T23:57:19+08:00",
+   "secs": 23.6,
    "action": "Rendered 1 slides",
-   "story_id": "20261229-2310-anthropic-ends-claude-data-collection-te"
+   "story_id": "20261229-2356-google-reports-cyber-attack-on-two-of-it"
   },
   "reviewer": {
-   "status": "held",
-   "last_myt": "2026-12-29T23:13:08+08:00",
-   "secs": 3.8,
-   "action": "Held: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'We will find ways to be more transparent with user' (translate it",
-   "story_id": "20261229-2310-anthropic-ends-claude-data-collection-te"
+   "status": "ok",
+   "last_myt": "2026-12-29T23:57:22+08:00",
+   "secs": 3.6,
+   "action": "Looks good",
+   "story_id": "20261229-2356-google-reports-cyber-attack-on-two-of-it"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-29T16:02:34+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 32.3,
-   "story_id": "20261229-1601-ihh-healthcare-operator-of-gleneagles-an"
-  },
-  {
-   "at": "2026-12-29T16:02:39+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The main picture is a rough cut-out of the Gleneagles building with jagged, ragged edges. It sits on",
-   "secs": 4.9,
-   "story_id": "20261229-1601-ihh-healthcare-operator-of-gleneagles-an"
-  },
-  {
-   "at": "2026-12-29T16:02:49+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261229-1601-ihh-healthcare-operator-of-gleneagles-an"
-  },
-  {
-   "at": "2026-12-29T16:02:52+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 3.6,
-   "story_id": "20261229-1601-ihh-healthcare-operator-of-gleneagles-an"
-  },
-  {
-   "at": "2026-12-29T16:02:52+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.1,
-   "story_id": "20261229-1601-ihh-healthcare-operator-of-gleneagles-an"
-  },
   {
    "at": "2026-12-29T16:02:58+08:00",
    "agent": "publisher",
@@ -525,6 +485,46 @@
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Misinformation quickly circulates o: breaking, analysis, fit 3, 1 outlet(s) | UK jobs being ‘devoured",
    "secs": 24.4,
    "story_id": null
+  },
+  {
+   "at": "2026-12-29T23:56:25+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Google reports cyber-attack on two of its AI Gemini models (8 outlet(s), AI: security 5/5)",
+   "secs": 24.5,
+   "story_id": "20261229-2356-google-reports-cyber-attack-on-two-of-it"
+  },
+  {
+   "at": "2026-12-29T23:56:46+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · Google confirmed a hacker stole code of two Gemini models, a concrete and striking fact. · One poster states the single fact",
+   "secs": 15.6,
+   "story_id": "20261229-2356-google-reports-cyber-attack-on-two-of-it"
+  },
+  {
+   "at": "2026-12-29T23:56:46+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261229-2356-google-reports-cyber-attack-on-two-of-it"
+  },
+  {
+   "at": "2026-12-29T23:57:19+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 23.6,
+   "story_id": "20261229-2356-google-reports-cyber-attack-on-two-of-it"
+  },
+  {
+   "at": "2026-12-29T23:57:22+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.6,
+   "story_id": "20261229-2356-google-reports-cyber-attack-on-two-of-it"
   }
  ]
 }

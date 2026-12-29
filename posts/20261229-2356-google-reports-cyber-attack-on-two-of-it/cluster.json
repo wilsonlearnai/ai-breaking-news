@@ -1,0 +1,103 @@
+{
+ "key": "attack-cyber-gemini-google-models",
+ "score": 58.4,
+ "outlets": 8,
+ "tech": 18,
+ "my": false,
+ "age_h": 1.6,
+ "headline": "Google reports cyber-attack on two of its AI Gemini models",
+ "first_seen": "2026-12-29T14:21:31+00:00",
+ "sources": [
+  {
+   "outlet": "The Guardian",
+   "title": "Google reports cyber-attack on two of its AI Gemini models",
+   "url": "https://www.theguardian.com/technology/2026/dec/29/google-cyberattack-ai-gemini-models",
+   "date": "2026-12-29T15:44:53+00:00",
+   "summary": "Tech company says an ‘attacker exploited a vulnerability involving an employee credential to obtain copies of code’ Google has reported a cyber-attack on two of its AI Gemini models and the tech company said in a filing to US regulators that the “attacker exploited a vulnerability involving an employee credential to obtain copies of code”. The company said in a filing to the US Securities and Exchange Commission (SEC) on Tuesday that the “cyber intrusion” occurred on Christmas Eve and Christmas ",
+   "image_url": "https://i.guim.co.uk/img/media/784f98f44336972e68c7c2a2dc5f2dbc0eb6bb19/335_0_3331_2666/master/3331.jpg?width=140&quality=85&auto=format&fit=max&s=ce61c60a34b217e0cf7f3b1be815a351",
+   "readable": true,
+   "rel": 1.01
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "Google says attacker stole code of two Gemini AI models in data breach",
+   "url": "https://www.channelnewsasia.com/business/google-says-attacker-stole-code-two-gemini-ai-models-in-data-breach-6741601",
+   "date": "2026-12-29T14:21:31+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--tATedI0e--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-29T155046Z_2_LYNXMPEMBS11J_RTROPTP_3_TECH-USA-GERMANY-GOOGLE.JPG?itok=UjyCDmms",
+   "readable": true,
+   "rel": 0.93
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "Google says attacker stole code of two Gemini AI models in testing environment breach",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaVllWmdFVi1CN2syVV9UeHduV0pOT3VMTjlTelVwQ2pncUF2X2psU05TbDVLTEVmZzlYR2dYYzkxNi04a3dreVhkUEs4M0I0clpTcnpmNndLVC1EOURseVY1U2VZZmRYNGdGaU52UlZpbXllOGttNko2b2t1QkY1MEVFZlRVX19CNV9TbFhMQ1MwUDVKY2I5Y1FOYWRKOHBiOUU0TE04VXhHU3AydGt5dlpXM0lVX0tZMTlDTGVQTXJFSmp4OWxrTzZCSHpUend5MDBTSA?oc=5",
+   "date": "2026-12-29T14:40:00+00:00",
+   "summary": "Google says attacker stole code of two Gemini AI models in testing environment breach The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.93
+  },
+  {
+   "outlet": "The Star",
+   "title": "Google says attacker stole code of two Gemini AI models in testing environment breach",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaVllWmdFVi1CN2syVV9UeHduV0pOT3VMTjlTelVwQ2pncUF2X2psU05TbDVLTEVmZzlYR2dYYzkxNi04a3dreVhkUEs4M0I0clpTcnpmNndLVC1EOURseVY1U2VZZmRYNGdGaU52UlZpbXllOGttNko2b2t1QkY1MEVFZlRVX19CNV9TbFhMQ1MwUDVKY2I5Y1FOYWRKOHBiOUU0TE04VXhHU3AydGt5dlpXM0lVX0tZMTlDTGVQTXJFSmp4OWxrTzZCSHpUend5MDBTSA?oc=5",
+   "date": "2026-12-29T14:40:00+00:00",
+   "summary": "Google says attacker stole code of two Gemini AI models in testing environment breach The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.93
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Google says attacker stole code of two Gemini AI models in data breach",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+   "date": "2026-12-29T14:46:16+00:00",
+   "summary": "Google says attacker stole code of two Gemini AI models in data breach Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.93
+  },
+  {
+   "outlet": "The Edge Malaysia",
+   "title": "Google says attacker stole code of two Gemini AI models in data breach",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9aSFVXMU5kbjF3OWxQSG1NdEhPVzd1MHlDdHYyalpEYkktSkI5QXFjZDV4WXlxUFN5TGNjMHdteElIaGlGQVYyLVZ2TVJqQlpk?oc=5",
+   "date": "2026-12-29T14:53:28+00:00",
+   "summary": "Google says attacker stole code of two Gemini AI models in data breach The Edge Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.93
+  },
+  {
+   "outlet": "Straits Times Tech",
+   "title": "Google says attacker stole code of two Gemini AI models in data breach",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZUh5akFaX2JjblBhcHFBQnpWMFVnTVJZcXpKS0hkQzJyXzNNc2NrUnRNcmFnNWJEY2FSenVLd21wOW5ic1FEWFF6RUYxLUxnUXdaRzQtTWFjVlZNZmdOMzg0MFQwMl8wdlNUOFRYZldzbFU4T2ZPazN2bHJBcXhwbTFsWW1YeHo5VmZxR1JmVi0yZGwxeEt6SlBaM0NqVnA0SmRMeF9DMVA3amdLUml2ZXZ0cXYzUkx4amx3?oc=5",
+   "date": "2026-12-29T15:07:00+00:00",
+   "summary": "Google says attacker stole code of two Gemini AI models in data breach The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.93
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "Google System Breached by Hacker Who Stole Gemini AI Model Code",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
+   "date": "2026-12-29T15:15:16+00:00",
+   "summary": "Alphabet Inc.’s Google said a hacker breached a cloud-testing environment that hosted its Gemini artificial intelligence models over the Christmas holiday.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.67
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "Google disclosed in a filing a cyber-attack that copied code from two Gemini models, via a stolen employee credential.",
+  "outlets": 8
+ }
+}

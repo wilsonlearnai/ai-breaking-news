@@ -1,0 +1,87 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Google confirmed a hacker stole code of two Gemini models, a concrete and striking fact.",
+ "slide_plan_reason": "One poster states the single fact: code of two Gemini models stolen, per Google.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Google 称黑客\n盗取两款\nGemini 代码",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / CNA / The Guardian",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Google Gemini AI app",
+   "bg_query": "Google Cloud data centre",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月29日 —— Google 表示，黑客从其两款 AI 模型 Gemini 4 Hydrogen 和 Gemini 4 Carbon 盗取了代码副本。",
+  "Google 称，攻击者利用涉及员工凭证的漏洞，闯入托管 Gemini 模型的 cloud 测试环境。入侵发生在圣诞节期间。",
+  "Google 向美国证券交易委员会（SEC）提交的文件称，其安全团队已阻止攻击者进入测试环境，目前没有模型被篡改、内部人员参与，或客户、用户及训练数据被未经授权访问的迹象。",
+  "Google 说正与执法部门合作调查，并设法找出攻击者。Google 没有详述被盗范围。",
+  "早前，法国 AI 公司 Mistral 表示其测试环境发生“security incident”。Reuters 无法确定两起事件是否相关。",
+  "来源：Reuters / CNA / The Guardian"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Google"
+ ],
+ "facts": [
+  {
+   "claim": "Hacker stole code of two Gemini models",
+   "verbatim": "a hacker stole copies of code from two of its widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon",
+   "url": "https://www.channelnewsasia.com/business/google-says-attacker-stole-code-two-gemini-ai-models-in-data-breach-6741601"
+  },
+  {
+   "claim": "Employee credential vulnerability, cloud testing environment, Christmas holiday",
+   "verbatim": "the rogue actor exploited a vulnerability \"involving an employee credential\" to break into a cloud testing environment hosting its Gemini models over the Christmas holiday",
+   "url": "https://www.channelnewsasia.com/business/google-says-attacker-stole-code-two-gemini-ai-models-in-data-breach-6741601"
+  },
+  {
+   "claim": "Scope not detailed",
+   "verbatim": "The company did not detail the scope of the theft",
+   "url": "https://www.channelnewsasia.com/business/google-says-attacker-stole-code-two-gemini-ai-models-in-data-breach-6741601"
+  },
+  {
+   "claim": "Working with law enforcement",
+   "verbatim": "Google said that it was working with law enforcement to investigate the incident and identify the attacker.",
+   "url": "https://www.channelnewsasia.com/business/google-says-attacker-stole-code-two-gemini-ai-models-in-data-breach-6741601"
+  },
+  {
+   "claim": "SEC filing and no signs of tampering",
+   "verbatim": "there are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data.",
+   "url": "https://www.theguardian.com/technology/2026/dec/29/google-cyberattack-ai-gemini-models"
+  },
+  {
+   "claim": "Security teams blocked access; SEC filing",
+   "verbatim": "said in a filing to the US Securities and Exchange Commission (SEC) on Tuesday",
+   "url": "https://www.theguardian.com/technology/2026/dec/29/google-cyberattack-ai-gemini-models"
+  },
+  {
+   "claim": "Mistral incident, Reuters unsure if related",
+   "verbatim": "French AI company Mistral said it suffered a “security incident” that affected its testing environments.",
+   "url": "https://www.channelnewsasia.com/business/google-says-attacker-stole-code-two-gemini-ai-models-in-data-breach-6741601"
+  },
+  {
+   "claim": "Reuters could not determine relation",
+   "verbatim": "Reuters could not determine whether the incidents were related.",
+   "url": "https://www.channelnewsasia.com/business/google-says-attacker-stole-code-two-gemini-ai-models-in-data-breach-6741601"
+  }
+ ]
+}

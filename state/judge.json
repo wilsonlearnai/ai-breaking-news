@@ -1,11 +1,4 @@
 {
- "across-devices-spotify-stream-upload": {
-  "breaking": true,
-  "type": "launch",
-  "audience_fit": 3,
-  "reason": "Spotify rolls out uploading personal audio files for cross-device streaming.",
-  "outlets": 2
- },
  "businesswoman-chinese-indicted-lutnick-scandal": {
   "breaking": true,
   "type": "legal",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "Anthropic halts Claude Desktop device-data collection test after privacy backlash; affects users' privacy.",
   "outlets": 1
+ },
+ "attack-cyber-gemini-google-models": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "Google disclosed in a filing a cyber-attack that copied code from two Gemini models, via a stolen employee credential.",
+  "outlets": 8
  }
 }

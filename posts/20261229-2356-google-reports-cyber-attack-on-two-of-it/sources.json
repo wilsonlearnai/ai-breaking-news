@@ -1,0 +1,50 @@
+[
+ {
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/technology/2026/dec/29/google-cyberattack-ai-gemini-models",
+  "title": "Google reports cyber-attack on two of its AI Gemini models",
+  "text": "Tech company says an ‘attacker exploited a vulnerability involving an employee credential to obtain copies of code’\nGoogle has reported a cyber-attack on two of its AI Gemini models and the tech company said in a filing to US regulators that the “attacker exploited a vulnerability involving an employee credential to obtain copies of code”.\nThe company said in a filing to the US Securities and Exchange Commission (SEC) on Tuesday that the “cyber intrusion” occurred on Christmas Eve and Christmas Day into versions of two widely available AI models – Gemini 4 Hydrogen and Gemini 4 Carbon.\nGoogle said its security teams blocked the attacker’s access to the testing environment and “there are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data.”\nThe company also said it had seen “no indication that the perpetrator accessed its other models – including its unreleased, next-generation offerings, and its products and operations continue to operate normally”.\n“Google is working with law enforcement to investigate the incident and to identify the attacker,” the SEC filing added.\nIn a statement on its website, Google said it has seen “a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies”.\nTo counter the attack campaigns, the company pointed to an array of automated detection, anti-distillation sampling and rapid account enforcement with the layered controls of Google’s Secure AI Framework (SAIF).\n“Countering fast-moving adversaries targeting leading AI companies requires collective defense,” it said, adding: “We’ll keep doing our part by sharing threat intelligence, coordinating with partners, restricting misuse, strengthening our defenses, and helping to raise the bar across the industry.”\nThe announcement comes amid a surge in cyber-attacks, many fueled by AI tools, into government agencies, corporations and infrastructure. Hackers are known to use modified AI tools, known as “forking”, to improve their utility for cyber-intrusions.\nLast month, the FBI warned that an AI tool called Artex was being used by hackers “with minimal technical expertise” to launch attacks against numerous targets at once."
+ },
+ {
+  "outlet": "CNA Tech",
+  "url": "https://www.channelnewsasia.com/business/google-says-attacker-stole-code-two-gemini-ai-models-in-data-breach-6741601",
+  "title": "Google says attacker stole code of two Gemini AI models in data breach",
+  "text": "Dec 29 : Alphabet-owned Google said on Tuesday that a hacker stole copies of code from two of its widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, one of the first disclosed thefts of AI technology from a major Silicon Valley firm.\nIn a blog post, the company said the rogue actor exploited a vulnerability \"involving an employee credential\" to break into a cloud testing environment hosting its Gemini models over the Christmas holiday and obtain the code. The company did not detail the scope of the theft and it did not immediately return a message seeking comment about the breach.\nIn the post, Google said the breach came amid \"a number of attempts\" to access or exfiltrate or otherwise infer the code used by AI models belonging to Google \"and other AI companies.\"\nGoogle said that it was working with law enforcement to investigate the incident and identify the attacker. The disclosure comes two days after French AI company Mistral said it suffered a “security incident” that affected its testing environments. Mistral did not disclose when the incident took place or provide details of what was compromised.\nReuters could not determine whether the incidents were related. The world-changing technologies being developed by AI companies have long been the focus of espionage, including from hackers.\nOur chief editor shares analysis and picks of the week's biggest news every Saturday.\nWe know it's a hassle to switch browsers but we want your experience with CNA to be fast, secure and the best it can possibly be.\nTo continue, upgrade to a supported browser or, for the finest experience, download the mobile app."
+ },
+ {
+  "outlet": "The Star Tech",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaVllWmdFVi1CN2syVV9UeHduV0pOT3VMTjlTelVwQ2pncUF2X2psU05TbDVLTEVmZzlYR2dYYzkxNi04a3dreVhkUEs4M0I0clpTcnpmNndLVC1EOURseVY1U2VZZmRYNGdGaU52UlZpbXllOGttNko2b2t1QkY1MEVFZlRVX19CNV9TbFhMQ1MwUDVKY2I5Y1FOYWRKOHBiOUU0TE04VXhHU3AydGt5dlpXM0lVX0tZMTlDTGVQTXJFSmp4OWxrTzZCSHpUend5MDBTSA?oc=5",
+  "title": "Google says attacker stole code of two Gemini AI models in testing environment breach",
+  "text": "(headline only) Google says attacker stole code of two Gemini AI models in testing environment breach The Star"
+ },
+ {
+  "outlet": "The Star",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaVllWmdFVi1CN2syVV9UeHduV0pOT3VMTjlTelVwQ2pncUF2X2psU05TbDVLTEVmZzlYR2dYYzkxNi04a3dreVhkUEs4M0I0clpTcnpmNndLVC1EOURseVY1U2VZZmRYNGdGaU52UlZpbXllOGttNko2b2t1QkY1MEVFZlRVX19CNV9TbFhMQ1MwUDVKY2I5Y1FOYWRKOHBiOUU0TE04VXhHU3AydGt5dlpXM0lVX0tZMTlDTGVQTXJFSmp4OWxrTzZCSHpUend5MDBTSA?oc=5",
+  "title": "Google says attacker stole code of two Gemini AI models in testing environment breach",
+  "text": "(headline only) Google says attacker stole code of two Gemini AI models in testing environment breach The Star"
+ },
+ {
+  "outlet": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+  "title": "Google says attacker stole code of two Gemini AI models in data breach",
+  "text": "(headline only) Google says attacker stole code of two Gemini AI models in data breach Reuters"
+ },
+ {
+  "outlet": "The Edge Malaysia",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9aSFVXMU5kbjF3OWxQSG1NdEhPVzd1MHlDdHYyalpEYkktSkI5QXFjZDV4WXlxUFN5TGNjMHdteElIaGlGQVYyLVZ2TVJqQlpk?oc=5",
+  "title": "Google says attacker stole code of two Gemini AI models in data breach",
+  "text": "(headline only) Google says attacker stole code of two Gemini AI models in data breach The Edge Malaysia"
+ },
+ {
+  "outlet": "Straits Times Tech",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZUh5akFaX2JjblBhcHFBQnpWMFVnTVJZcXpKS0hkQzJyXzNNc2NrUnRNcmFnNWJEY2FSenVLd21wOW5ic1FEWFF6RUYxLUxnUXdaRzQtTWFjVlZNZmdOMzg0MFQwMl8wdlNUOFRYZldzbFU4T2ZPazN2bHJBcXhwbTFsWW1YeHo5VmZxR1JmVi0yZGwxeEt6SlBaM0NqVnA0SmRMeF9DMVA3amdLUml2ZXZ0cXYzUkx4amx3?oc=5",
+  "title": "Google says attacker stole code of two Gemini AI models in data breach",
+  "text": "(headline only) Google says attacker stole code of two Gemini AI models in data breach The Straits Times"
+ },
+ {
+  "outlet": "Bloomberg",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
+  "title": "Google System Breached by Hacker Who Stole Gemini AI Model Code",
+  "text": "(headline only) Alphabet Inc.’s Google said a hacker breached a cloud-testing environment that hosted its Gemini artificial intelligence models over the Christmas holiday."
+ }
+]
