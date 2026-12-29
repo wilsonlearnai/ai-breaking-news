@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-29T11:05+08:00",
+ "generated_myt": "2026-12-29T11:10+08:00",
  "top": [
   {
    "key": "blacklist-chinese-linchpin-pentagon-removes",
@@ -11,14 +11,14 @@
   {
    "key": "arrest-couple-cyberattacks-india-police",
    "headline": "India Police Arrest Couple After Banks Face Rash of Cyberattacks",
-   "score": 34,
+   "score": 26,
    "bar": 12,
-   "outlets": 5
+   "outlets": 4
   },
   {
    "key": "founded-funding-million-raises-robbyant",
    "headline": "Ant Group-founded AI firm RobbyAnt raises $840 million in funding round",
-   "score": 23.9,
+   "score": 23.8,
    "bar": 12,
    "outlets": 3
   },
@@ -30,11 +30,11 @@
    "outlets": 4
   },
   {
-   "key": "cyberattack-hit-maybank-singapore",
-   "headline": "Maybank Singapore Hit By Cyberattack",
+   "key": "anthropic-detail-documents-researchers-standards",
+   "headline": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
    "score": 22,
    "bar": 12,
-   "outlets": 4
+   "outlets": 3
   }
  ]
 }
