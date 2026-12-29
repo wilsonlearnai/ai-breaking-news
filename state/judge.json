@@ -1,11 +1,4 @@
 {
- "government-involvement-opposition-overwhelming-picking": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Survey on government role in picking CEOs; opinion-style, little tech.",
-  "outlets": 1
- },
  "finnish-government-intelligence-russia-service": {
   "breaking": true,
   "type": "security",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "Three Dutch banks limit services due to cybersecurity threats, happening now.",
   "outlets": 2
+ },
+ "attack-circulates-misinformation-online-quickly": {
+  "breaking": true,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "AI-generated fake videos spreading on social media after reported US strike on Cuba; misinformation angle.",
+  "outlets": 1
  }
 }
