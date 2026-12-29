@@ -1,0 +1,22 @@
+imgsearch: nothing usable for 'Singapore Pools branch'
+imgsearch: nothing usable for 'Singapore Pools branch'
+imgsearch serper: 'Singapore Pools' -> https://cassette.sphdigital.com.sg/image/straitstimes/250241de0c85086cd3f1cbdd74d455051602 (score 12.0, 4 passed)
+[0;93m2026-12-29 12:34:17.495284549 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+imgsearch openverse failed: HTTP Error 429: Too Many Requests
+imgsearch: nothing usable for 'Singapore Pools'
+imgsearch serper: 'Singapore Pools building' -> https://upload.wikimedia.org/wikipedia/commons/6/6f/Sede_de_Singapore_Pools%2C_Middle_Road (score 13.0, 2 passed)
+imgsearch serper: 'Singapore Pools building' -> https://upload.wikimedia.org/wikipedia/commons/6/6f/Sede_de_Singapore_Pools%2C_Middle_Road (score 13.0, 2 passed)
+imgsearch serper: 'Singapore Pools headquarters' -> https://upload.wikimedia.org/wikipedia/commons/3/3d/Singapore_Pools_Head_Office_20210503_1 (score 13.0, 2 passed)
+imgsearch serper: 'Singapore Pools headquarters' -> https://static1.straitstimes.com.sg/s3fs-public/articles/2017/09/04/34a-ns-sg_pools-040917 (score 12.0, 1 passed)
+key set: True
+keys: ['searchParameters', 'images', 'credits'] | credits: 1 | results: 10
+first: {"title": "Austin | US Fab | Samsung Semiconductor Global", "imageUrl": "https://image.semiconductor.samsung.com/image/samsung/p6/semiconductor-us/sas/foundry_sas_austin_us_ogimage.png", "imageWidth": 1200, "imageHeight": 630, "thumbnailUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxIQhlxCFCJsWzDhu6nQf_qVK1GR9FJ854bLMds17UrQ&s=10", "thumbnailWidth": 617, "thumbnailHeight": 324, "so
+Singapore Pools branch plain -> None
+Singapore Pools branch cutout -> None
+Singapore Pools plain -> {'credit': '图片：straitstimes.com', '_src': 'https://www.straitstimes.com/singapore/courts-crime/gambling-regulator-fines-singapore-pools-mbs-and-rws-total-of-275000-for-non-compliance', 'score': 12}
+Singapore Pools cutout -> None
+Singapore Pools building plain -> {'credit': '图片：commons.wikimedia.org', '_src': 'https://commons.wikimedia.org/wiki/File:Sede_de_Singapore_Pools,_Middle_Road,_Singapur,_2023-08-16,_DD_02.jpg', 'score': 13}
+Singapore Pools building cutout -> {'credit': '图片：commons.wikimedia.org', '_src': 'https://commons.wikimedia.org/wiki/File:Sede_de_Singapore_Pools,_Middle_Road,_Singapur,_2023-08-16,_DD_02.jpg', 'score': 13}
+Singapore Pools headquarters plain -> {'credit': '图片：commons.wikimedia.org', '_src': 'https://commons.wikimedia.org/wiki/File:Singapore_Pools_Head_Office_20210503_125649.jpg', 'score': 13}
+Singapore Pools headquarters cutout -> {'credit': '图片：straitstimes.com', '_src': 'https://www.straitstimes.com/singapore/housing/spore-pools-building-has-cladding-that-breaches-fire-safety-rules-16-now-on-the', 'score': 12}
+errors: []
