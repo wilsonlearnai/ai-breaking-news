@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-29T23:13:19+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52549151558",
+ "generated_myt": "2026-12-29T23:16:31+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52550104724",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-29T23:11:20+08:00",
-   "secs": 25.3,
-   "action": "Picked: Anthropic ends Claude data collection test from desktops after privacy backlash (1 outlet(s), AI: policy 4/5)",
-   "story_id": "20261229-2310-anthropic-ends-claude-data-collection-te"
+   "last_myt": "2026-12-29T23:16:31+08:00",
+   "secs": 32.1,
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | UK jobs being ‘devoured’ by AI, say: not breaking, analysis, fit 3, 1 outlet(s)",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-29T16:01:47+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · IHH Healthcare 自己确认旗下网站遭未经授权访问，是最直接的单一事实。 · 一张海报只讲 IHH 确认网站遭未经授权访问这一件事。)",
-   "secs": 14.0,
-   "story_id": "20261229-1601-ihh-healthcare-operator-of-gleneagles-an"
-  },
   {
    "at": "2026-12-29T16:01:47+08:00",
    "agent": "checker",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261229-2310-anthropic-ends-claude-data-collection-te"
+  },
+  {
+   "at": "2026-12-29T23:16:31+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | UK jobs being ‘devoured’ by AI, say: not breaking, analysis, fit 3, 1 outlet(s)",
+   "secs": 32.1,
+   "story_id": null
   }
  ]
 }
