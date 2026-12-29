@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-29T12:06+08:00",
+ "generated_myt": "2026-12-29T12:16+08:00",
  "top": [
   {
    "key": "charges-criminal-faces-megaspeed-singapore",
@@ -9,18 +9,18 @@
    "outlets": 7
   },
   {
-   "key": "chinese-companies-military-pentagon-removes",
-   "headline": "US removes CXMT from Pentagon’s list of Chinese military companies",
+   "key": "blacklist-chinese-memory-pentagon-removes",
+   "headline": "US Removes Chinese Memory Firm CXMT from Pentagon Blacklist",
    "score": 37,
    "bar": 12,
    "outlets": 5
   },
   {
-   "key": "arrest-couple-cyberattacks-india-police",
+   "key": "arrest-banks-couple-cyberattacks-police",
    "headline": "India Police Arrest Couple After Banks Face Rash of Cyberattacks",
-   "score": 34,
+   "score": 26,
    "bar": 12,
-   "outlets": 5
+   "outlets": 4
   },
   {
    "key": "efforts-errors-homegrown-mounts-service",
@@ -32,7 +32,7 @@
   {
    "key": "founded-funding-million-raises-robbyant",
    "headline": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
-   "score": 22.9,
+   "score": 22.7,
    "bar": 12,
    "outlets": 3
   }
