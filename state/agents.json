@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-29T10:06:05+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52430269436",
+ "generated_myt": "2026-12-29T10:17:25+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52431596735",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-29T10:06:05+08:00",
-   "secs": 15.8,
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Stocks are hit with a double-whammy: not breaking, analysis, fit 2, 1 outlet(s)",
-   "story_id": null
+   "last_myt": "2026-12-29T10:16:23+08:00",
+   "secs": 24.3,
+   "action": "Picked: Ant Group-founded AI firm RobbyAnt raises $840 million in funding round (3 outlet(s), AI: funding 4/5)",
+   "story_id": "20261229-1015-ant-group-founded-ai-firm-robbyant-raise"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-29T08:32:23+08:00",
-   "secs": 10.9,
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is the US removing CXMT from the Pentagon list. · One fact: the Pentagon removed CXMT from its li",
-   "story_id": "20261229-0831-us-removes-cxmt-from-pentagon-s-list-of"
+   "last_myt": "2026-12-29T10:17:22+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261229-1015-ant-group-founded-ai-firm-robbyant-raise"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-29T08:32:24+08:00",
+   "last_myt": "2026-12-29T10:16:40+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261229-0831-us-removes-cxmt-from-pentagon-s-list-of"
+   "story_id": "20261229-1015-ant-group-founded-ai-firm-robbyant-raise"
   },
   "designer": {
-   "status": "ok",
-   "last_myt": "2026-12-29T08:33:01+08:00",
-   "secs": 26.4,
-   "action": "Rendered 1 slides",
-   "story_id": "20261229-0831-us-removes-cxmt-from-pentagon-s-list-of"
+   "status": "held",
+   "last_myt": "2026-12-29T10:17:25+08:00",
+   "secs": 3.2,
+   "action": "no real photo found for the poster",
+   "story_id": "20261229-1015-ant-group-founded-ai-firm-robbyant-raise"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-29T08:33:05+08:00",
-   "secs": 3.6,
-   "action": "Looks good",
-   "story_id": "20261229-0831-us-removes-cxmt-from-pentagon-s-list-of"
+   "status": "error",
+   "last_myt": "2026-12-29T10:17:25+08:00",
+   "secs": 0.1,
+   "action": "Review failed: no slides to review",
+   "story_id": "20261229-1015-ant-group-founded-ai-firm-robbyant-raise"
   },
   "publisher": {
    "status": "ok",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-28T20:16:36+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Focus: Global banks focusing tech r: not breaking, analysis, fit 3, 4 outlet(s) | Swisscom CEO says c",
-   "secs": 25.0,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-28T20:31:43+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Focus: Global banks focusing tech r: not breaking, analysis, fit 3, 4 outlet(s) | Explainer: As AI ra",
-   "secs": 31.2,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-28T20:41:04+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Focus: Global banks focusing tech r: not breaking, analysis, fit 3, 4 outlet(s) | As AI raises cyber ",
-   "secs": 14.6,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-28T21:21:04+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Global banks focusing tech resource: not breaking, analysis, fit 3, 4 outlet(s) | As AI raises cyber ",
-   "secs": 14.5,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-28T22:02:31+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Global banks focusing tech resource: not breaking, analysis, fit 3, 4 outlet(s) | As AI raises cyber ",
-   "secs": 73.8,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-28T22:31:58+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none approved | Global banks focusing tech resource: not breaking, analysis, fit 3, 4 outlet(s) | As AI raises cyber ",
-   "secs": 49.9,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-28T22:36:17+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none approved | Rosstat delays key economic data pu: not breaking, security, fit 2, 4 outlet(s) | Global banks focusi",
-   "secs": 21.3,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-28T23:51:16+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none approved | Rosstat delays key economic data pu: not breaking, security, fit 2, 4 outlet(s) | Global banks focusi",
-   "secs": 21.0,
-   "story_id": null
-  },
   {
    "at": "2026-12-28T23:56:06+08:00",
    "agent": "scout",
@@ -525,6 +461,70 @@
    "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Stocks are hit with a double-whammy: not breaking, analysis, fit 2, 1 outlet(s)",
    "secs": 15.8,
    "story_id": null
+  },
+  {
+   "at": "2026-12-29T10:16:23+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Ant Group-founded AI firm RobbyAnt raises $840 million in funding round (3 outlet(s), AI: funding 4/5)",
+   "secs": 24.3,
+   "story_id": "20261229-1015-ant-group-founded-ai-firm-robbyant-raise"
+  },
+  {
+   "at": "2026-12-29T10:16:40+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The 6 billion yuan Series A is the single striking number. · One poster: RobbyAnt raised 60亿元 in a Series A.)",
+   "secs": 11.9,
+   "story_id": "20261229-1015-ant-group-founded-ai-firm-robbyant-raise"
+  },
+  {
+   "at": "2026-12-29T10:16:40+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261229-1015-ant-group-founded-ai-firm-robbyant-raise"
+  },
+  {
+   "at": "2026-12-29T10:17:10+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 20.1,
+   "story_id": "20261229-1015-ant-group-founded-ai-firm-robbyant-raise"
+  },
+  {
+   "at": "2026-12-29T10:17:15+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The robot cutout is messy. Its right arm (the viewer's right) is semi-transparent and ghosted into th",
+   "secs": 5.1,
+   "story_id": "20261229-1015-ant-group-founded-ai-firm-robbyant-raise"
+  },
+  {
+   "at": "2026-12-29T10:17:22+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261229-1015-ant-group-founded-ai-firm-robbyant-raise"
+  },
+  {
+   "at": "2026-12-29T10:17:25+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 3.2,
+   "story_id": "20261229-1015-ant-group-founded-ai-firm-robbyant-raise"
+  },
+  {
+   "at": "2026-12-29T10:17:25+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.1,
+   "story_id": "20261229-1015-ant-group-founded-ai-firm-robbyant-raise"
   }
  ]
 }

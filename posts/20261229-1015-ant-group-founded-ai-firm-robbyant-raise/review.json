@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and there are no blank areas or raw English. The one problem is the robot cutout: a ghosted arm and a stray fragment make the picture look sloppy.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The robot cutout is messy. Its right arm (the viewer's right) is semi-transparent and ghosted into the background. There is also a stray leftover fragment (a small yellow, white and grey patch) floating below the basket at the lower left, and the cutout edges are rough.",
+   "fix": "Re-cut the robot cleanly with a full, opaque arm and remove the stray fragment, or use a different clean RobbyAnt robot photo."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

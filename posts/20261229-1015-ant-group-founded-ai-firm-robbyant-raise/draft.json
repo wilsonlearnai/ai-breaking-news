@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The 6 billion yuan Series A is the single striking number.",
+ "slide_plan_reason": "One poster: RobbyAnt raised 60亿元 in a Series A.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "RobbyAnt\n完成A轮融资\n60亿元",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Ant Group headquarters Hangzhou",
+   "bg_query": "RobbyAnt humanoid robot",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "香港，12月29日 —— Ant Group 创办的中国 AI 公司 RobbyAnt 宣布完成 A 轮融资，筹得 60亿元（人民币）。",
+  "RobbyAnt 在声明中说，超过 20 家战略和财务投资者参与这轮融资。",
+  "据 RobbyAnt，所筹资金将主要用于进一步开发 embodied-native foundation models，并加快其商业化部署。公司没有披露这轮融资的估值。",
+  "早前，据 RobbyAnt，公司成立于 2024年12月，专注为机器人打造通用智能。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#机器人"
+ ],
+ "facts": [
+  {
+   "claim": "RobbyAnt raised 6 billion yuan in Series A, announced Tuesday",
+   "verbatim": "said on Tuesday it raised 6 billion yuan ($840 million) in a Series A financing",
+   "url": "https://www.channelnewsasia.com/business/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round-6740536"
+  },
+  {
+   "claim": "Over 20 investors",
+   "verbatim": "Over 20 strategic and financial investors backed the fundraising, RobbyAnt said in a statement.",
+   "url": "https://www.channelnewsasia.com/business/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round-6740536"
+  },
+  {
+   "claim": "Use of funds",
+   "verbatim": "The capital raised will be used primarily to further develop its embodied-native foundation models and accelerate their commercial deployment",
+   "url": "https://www.channelnewsasia.com/business/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round-6740536"
+  },
+  {
+   "claim": "Valuation not disclosed",
+   "verbatim": "The company did not disclose its valuation in the funding round.",
+   "url": "https://www.channelnewsasia.com/business/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round-6740536"
+  },
+  {
+   "claim": "Founded December 2024, focus",
+   "verbatim": "Founded in December 2024, RobbyAnt is focused on building general-purpose intelligence for robots",
+   "url": "https://www.channelnewsasia.com/business/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round-6740536"
+  }
+ ]
+}

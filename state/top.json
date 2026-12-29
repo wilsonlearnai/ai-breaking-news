@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-29T10:05+08:00",
+ "generated_myt": "2026-12-29T10:15+08:00",
  "top": [
   {
    "key": "blacklist-chinese-linchpin-pentagon-removes",
@@ -9,18 +9,18 @@
    "outlets": 4
   },
   {
-   "key": "breached-electronics-hackers-infiltrating-systems",
-   "headline": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
-   "score": 27,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "arrest-couple-cyberattacks-india-police",
+   "key": "arrest-banks-couple-cyberattacks-police",
    "headline": "India Police Arrest Couple After Banks Face Rash of Cyberattacks",
    "score": 26,
    "bar": 12,
    "outlets": 4
+  },
+  {
+   "key": "founded-funding-million-raises-robbyant",
+   "headline": "Ant Group-founded AI firm RobbyAnt raises $840 million in funding round",
+   "score": 24.7,
+   "bar": 12,
+   "outlets": 3
   },
   {
    "key": "efforts-errors-homegrown-mounts-service",
@@ -32,7 +32,7 @@
   {
    "key": "agents-consumers-details-share-watchdog",
    "headline": "UK watchdog tells consumers not to share bank details with AI agents",
-   "score": 23.0,
+   "score": 22.8,
    "bar": 12,
    "outlets": 4
   }

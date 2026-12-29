@@ -1,11 +1,4 @@
 {
- "losing-pressure-record-robotaxi-streak": {
-  "breaking": true,
-  "type": "market",
-  "audience_fit": 3,
-  "reason": "Uber shares hit record losing streak amid analyst downgrades over robotaxi competition.",
-  "outlets": 1
- },
  "bringing-budgets-costs-information-january": {
   "breaking": true,
   "type": "market",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "US delists chip maker CXMT from Pentagon Chinese military list amid chip curbs debate.",
   "outlets": 4
+ },
+ "founded-funding-million-raises-robbyant": {
+  "breaking": true,
+  "type": "funding",
+  "audience_fit": 4,
+  "reason": "New $840M funding round for Ant Group-founded AI firm, reported by Reuters and Bloomberg.",
+  "outlets": 3
  }
 }
