@@ -1,24 +1,24 @@
 {
- "generated_myt": "2026-12-29T10:50+08:00",
+ "generated_myt": "2026-12-29T11:01+08:00",
  "top": [
   {
-   "key": "arrest-couple-cyberattacks-india-police",
+   "key": "blacklist-chinese-linchpin-pentagon-removes",
+   "headline": "US Removes Chinese Memory Linchpin CXMT from Pentagon Blacklist",
+   "score": 37,
+   "bar": 12,
+   "outlets": 5
+  },
+  {
+   "key": "arrest-banks-couple-cyberattacks-police",
    "headline": "India Police Arrest Couple After Banks Face Rash of Cyberattacks",
    "score": 34,
    "bar": 12,
    "outlets": 5
   },
   {
-   "key": "blacklist-chinese-linchpin-pentagon-removes",
-   "headline": "US Removes Chinese Memory Linchpin CXMT from Pentagon Blacklist",
-   "score": 31,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
    "key": "founded-funding-million-raises-robbyant",
    "headline": "Ant Group-founded AI firm RobbyAnt raises $840 million in funding round",
-   "score": 24.2,
+   "score": 24.0,
    "bar": 12,
    "outlets": 3
   },
@@ -32,7 +32,7 @@
   {
    "key": "agents-consumers-details-share-watchdog",
    "headline": "UK watchdog tells consumers not to share bank details with AI agents",
-   "score": 22.3,
+   "score": 22.1,
    "bar": 12,
    "outlets": 4
   }
