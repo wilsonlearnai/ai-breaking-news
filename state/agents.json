@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-29T20:21:16+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52519267917",
+ "generated_myt": "2026-12-29T21:01:51+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52525961000",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-29T20:21:16+08:00",
-   "secs": 15.6,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "status": "ok",
+   "last_myt": "2026-12-29T21:01:51+08:00",
+   "secs": 39.9,
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | UK jobs being ‘devoured’ by AI, say: not breaking, analysis, fit 3, 1 outlet(s)",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-29T10:02:12+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "31/32 feeds ok · 1 candidate(s), AI judge: none approved | Stocks are hit with a double-whammy: not breaking, analysis, fit 2, 1 outlet(s)",
-   "secs": 61.9,
-   "story_id": null
-  },
   {
    "at": "2026-12-29T10:06:05+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "skipped",
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 15.6,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-29T21:01:51+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | UK jobs being ‘devoured’ by AI, say: not breaking, analysis, fit 3, 1 outlet(s)",
+   "secs": 39.9,
    "story_id": null
   }
  ]
