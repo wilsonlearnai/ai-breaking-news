@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "29 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Google 称遭黑客\n盗走 2 款\nGemini 代码",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261229-2231-google-says-attacker-stole-code-of-two-g/web_1454d847.jpg",
+   "credit": "图片：rawpixel",
+   "_src": "https://www.rawpixel.com/image/6111699/photo-image-public-domain-logo-alphabet",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

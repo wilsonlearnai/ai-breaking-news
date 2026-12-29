@@ -1,0 +1,43 @@
+{
+ "key": "attacker-breach-environment-gemini-testing",
+ "score": 18.8,
+ "outlets": 2,
+ "tech": 8,
+ "my": false,
+ "age_h": 0.2,
+ "headline": "Google says attacker stole code of two Gemini AI models in testing environment breach",
+ "first_seen": "2026-12-29T14:21:31+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Google says attacker stole code of two Gemini AI models in testing environment breach",
+   "url": "https://www.channelnewsasia.com/business/google-says-attacker-stole-code-two-gemini-ai-models-in-testing-environment-breach-6741601",
+   "date": "2026-12-29T14:21:31+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--RqovNQzq--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-29T142131Z_1_LYNXMPEMBS0X7_RTROPTP_3_MICROSOFT-AI.JPG?itok=eydhsuAl",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Google says attacker stole code of two Gemini AI models in testing environment breach",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+   "date": "2026-12-29T14:21:43+00:00",
+   "summary": "Google says attacker stole code of two Gemini AI models in testing environment breach Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "Google confirms breach where attacker stole code of two Gemini AI models, reported just now.",
+  "outlets": 2
+ }
+}

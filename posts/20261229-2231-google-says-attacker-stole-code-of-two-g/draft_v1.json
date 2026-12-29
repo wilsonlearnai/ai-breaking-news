@@ -1,0 +1,55 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single concrete fact is Google saying a hacker stole code of 2 Gemini models.",
+ "slide_plan_reason": "One poster states Google's confirmed breach and the 2 models whose code was stolen.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Google 称遭黑客\n盗走 2 款\nGemini 代码",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Google Gemini AI",
+   "bg_query": "Google Cloud data center",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月29日 —— Google 表示，黑客入侵其托管 Gemini 模型的 cloud 测试环境，并窃取两款 AI 模型的代码副本。",
+  "Google 称，入侵发生在圣诞假期期间。被窃取代码的两款模型是 Gemini 4 Hydrogen 和 Gemini 4 Carbon。",
+  "Google 说，这两款模型均为广泛提供使用的 AI 模型。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Google"
+ ],
+ "facts": [
+  {
+   "claim": "Google said a hacker broke into a cloud testing environment hosting Gemini models over Christmas holiday",
+   "verbatim": "said on Tuesday that a hacker broke into a cloud testing environment hosting its Gemini models over the Christmas holiday",
+   "url": "https://www.channelnewsasia.com/business/google-says-attacker-stole-code-two-gemini-ai-models-in-testing-environment-breach-6741601"
+  },
+  {
+   "claim": "Stole copies of code from two widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon",
+   "verbatim": "stole copies of code from two of its widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon",
+   "url": "https://www.channelnewsasia.com/business/google-says-attacker-stole-code-two-gemini-ai-models-in-testing-environment-breach-6741601"
+  }
+ ]
+}

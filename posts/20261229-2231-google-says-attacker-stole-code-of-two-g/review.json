@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and the hook is fine. The one problem is the background photo: the Google wordmark is cropped at both edges, with the last 'e' cut off, so the photo needs replacing.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The photo is a close-up of the Google wordmark sign. The final 'e' is cut off at the right edge, and the sign is cropped at the left too. A cropped logo as the main picture looks unfinished.",
+   "fix": "Use a photo where the full Google logo or building is visible, or an uncropped Googleplex or data-centre image. Don't use a tightly cropped wordmark."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

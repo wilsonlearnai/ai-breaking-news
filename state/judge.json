@@ -1,11 +1,4 @@
 {
- "finnish-government-intelligence-russia-service": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 3,
-  "reason": "Finnish intelligence says Russia targeted government Signal users with hacking.",
-  "outlets": 2
- },
  "firm-israeli-spyware-users-wechat": {
   "breaking": true,
   "type": "security",
@@ -2098,5 +2091,12 @@
   "audience_fit": 3,
   "reason": "AI-generated fake videos spreading on social media after reported US strike on Cuba; misinformation angle.",
   "outlets": 1
+ },
+ "attacker-breach-environment-gemini-testing": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "Google confirms breach where attacker stole code of two Gemini AI models, reported just now.",
+  "outlets": 2
  }
 }
