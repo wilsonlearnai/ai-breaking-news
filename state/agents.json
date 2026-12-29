@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-29T23:57:43+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52557627403",
+ "generated_myt": "2026-12-30T00:01:48+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52558619234",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-29T23:56:25+08:00",
-   "secs": 24.5,
-   "action": "Picked: Google reports cyber-attack on two of its AI Gemini models (8 outlet(s), AI: security 5/5)",
-   "story_id": "20261229-2356-google-reports-cyber-attack-on-two-of-it"
+   "status": "skipped",
+   "last_myt": "2026-12-30T00:01:48+08:00",
+   "secs": 28.1,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-29T16:06:01+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · no story above the bar",
-   "secs": 15.0,
-   "story_id": null
-  },
   {
    "at": "2026-12-29T16:11:42+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/Dhic6AhDAlr/",
    "secs": null,
    "story_id": "20261229-2356-google-reports-cyber-attack-on-two-of-it"
+  },
+  {
+   "at": "2026-12-30T00:01:48+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 28.1,
+   "story_id": null
   }
  ]
 }
