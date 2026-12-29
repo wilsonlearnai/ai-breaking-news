@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-29T15:21+08:00",
+ "generated_myt": "2026-12-29T15:25+08:00",
  "top": [
   {
    "key": "charges-criminal-faces-megaspeed-singapore",
@@ -16,14 +16,7 @@
    "outlets": 5
   },
   {
-   "key": "efforts-errors-homegrown-mounts-service",
-   "headline": "South Korea mounts 'all-out efforts' to fix errors in homegrown AI service",
-   "score": 23,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "anthropic-documents-openai-researchers-standards",
+   "key": "anthropic-documents-effort-researchers-standards",
    "headline": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
    "score": 22,
    "bar": 12,
@@ -33,6 +26,13 @@
    "key": "founded-funding-million-raises-robbyant",
    "headline": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
    "score": 21,
+   "bar": 12,
+   "outlets": 3
+  },
+  {
+   "key": "chinese-cybersecurity-exclusive-hacking-spending",
+   "headline": "EXCLUSIVE: Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say",
+   "score": 20,
    "bar": 12,
    "outlets": 3
   }
