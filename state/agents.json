@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-29T08:18:02+08:00",
+ "generated_myt": "2026-12-29T08:18:08+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52415281103",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-29T01:18:01+08:00",
+   "last_myt": "2026-12-29T08:18:08+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261229-0115-former-openai-anthropic-researchers-deta"
+   "story_id": "20261229-0816-uk-watchdog-tells-consumers-not-to-share"
   }
  },
  "history": [
-  {
-   "at": "2026-12-28T15:47:12+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 12.9,
-   "story_id": "20261228-1546-belgium-s-french-speaking-region-s-gover"
-  },
   {
    "at": "2026-12-28T15:47:15+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "error",
    "action": "Review failed: no slides to review",
    "secs": 0.1,
+   "story_id": "20261229-0816-uk-watchdog-tells-consumers-not-to-share"
+  },
+  {
+   "at": "2026-12-29T08:18:08+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261229-0816-uk-watchdog-tells-consumers-not-to-share"
   }
  ]
