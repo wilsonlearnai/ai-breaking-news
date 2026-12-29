@@ -1,0 +1,63 @@
+{
+ "key": "executives-february-hearing-house-leading",
+ "score": 23.6,
+ "outlets": 4,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.4,
+ "headline": "US House panel sets February hearing with leading AI executives",
+ "first_seen": "2026-12-29T16:16:44+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "US House panel sets February hearing with leading AI executives",
+   "url": "https://www.channelnewsasia.com/business/us-house-panel-sets-february-hearing-leading-ai-executives-6741771",
+   "date": "2026-12-29T16:16:44+00:00",
+   "summary": "",
+   "image_url": "",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "US House panel sets February hearing with leading AI executives",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5",
+   "date": "2026-12-29T16:17:00+00:00",
+   "summary": "US House panel sets February hearing with leading AI executives Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star",
+   "title": "US House panel sets February hearing with leading AI executives",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM0JaVjc3SlZVNUFqLUhDVmxCbGlpdVcxc0w0UWs2S24xbzdpeE4tUUw0dXVpYzV2WnkxTi1kSFdGVmQyZFlUaVlJZXRONGllSmNvX01USTVkTlVvdkJ6WXdQNmVKMHhkckE2VnpUSHV5QVhkY0tNRzB6YmJXM0dNbHlWOGh3V1ppVUpUa0huUV9wU094MHZYc0EzYk5lSUdKQ0tudkJrSUF2STRqclVZSW14Zk55Um8?oc=5",
+   "date": "2026-12-29T16:19:00+00:00",
+   "summary": "US House panel sets February hearing with leading AI executives The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "US House panel sets February hearing with leading AI executives",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM0JaVjc3SlZVNUFqLUhDVmxCbGlpdVcxc0w0UWs2S24xbzdpeE4tUUw0dXVpYzV2WnkxTi1kSFdGVmQyZFlUaVlJZXRONGllSmNvX01USTVkTlVvdkJ6WXdQNmVKMHhkckE2VnpUSHV5QVhkY0tNRzB6YmJXM0dNbHlWOGh3V1ppVUpUa0huUV9wU094MHZYc0EzYk5lSUdKQ0tudkJrSUF2STRqclVZSW14Zk55Um8?oc=5",
+   "date": "2026-12-29T16:19:00+00:00",
+   "summary": "US House panel sets February hearing with leading AI executives The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "US House panel schedules February hearing with leading AI executives, announced just now.",
+  "outlets": 4
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single fact is the February 9 House hearing with 5 named AI CEOs including Altman and Musk.",
+ "slide_plan_reason": "One standalone fact: House panel sets a February 9 hearing with Altman, Musk and 3 other AI CEOs.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Altman、Musk\n2月9日出席\n国会AI听证",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "United States Capitol building",
+   "bg_query": "Rayburn House Office Building",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月29日 —— 美国众议院 Energy and Commerce Committee 将于2月9日与领先 AI 公司的 CEO 举行听证会，候任主席 Frank Pallone Jr. 周二表示。",
+  "出席者包括 Anthropic CEO Dario Amodei、Alphabet CEO Sundar Pichai、Meta CEO Mark Zuckerberg、OpenAI CEO Sam Altman 和 SpaceX CEO Elon Musk。",
+  "「美国人民希望国会为 AI 制定规则，我们已准备好提出强有力、可执行的防护措施。」Pallone 说。",
+  "此前，民主党正准备在1月掌控众议院。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯"
+ ],
+ "facts": [
+  {
+   "claim": "Hearing on February 9 with AI CEOs, announced by Pallone",
+   "verbatim": "The US House Energy and Commerce Committee will hold a hearing with CEOs of leading AI companies on February 9, incoming chairman Frank Pallone Jr. said on Tuesday.",
+   "url": "https://www.channelnewsasia.com/business/us-house-panel-sets-february-hearing-leading-ai-executives-6741771"
+  },
+  {
+   "claim": "Five named CEOs",
+   "verbatim": "The hearing will feature Anthropic CEO Dario Amodei, Alphabet CEO Sundar Pichai, Meta CEO Mark Zuckerberg, OpenAI CEO Sam Altman and SpaceX CEO Elon Musk.",
+   "url": "https://www.channelnewsasia.com/business/us-house-panel-sets-february-hearing-leading-ai-executives-6741771"
+  },
+  {
+   "claim": "Pallone quote",
+   "verbatim": "The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails,",
+   "url": "https://www.channelnewsasia.com/business/us-house-panel-sets-february-hearing-leading-ai-executives-6741771"
+  },
+  {
+   "claim": "Democrats taking control of House in January",
+   "verbatim": "The hearing comes as Democrats prepare to take control of the House in January",
+   "url": "https://www.channelnewsasia.com/business/us-house-panel-sets-february-hearing-leading-ai-executives-6741771"
+  }
+ ]
+}

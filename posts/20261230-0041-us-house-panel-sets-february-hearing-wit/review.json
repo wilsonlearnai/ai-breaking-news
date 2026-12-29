@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable, the layout has no blank areas, and there is no raw English. The one real problem is the background photo, a generic Gothic building that does not look like the US Congress.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is a Gothic-style building with a green arched door and stone lions. It is not the US Capitol or a recognisable congressional building, so it does not show a US congressional AI hearing. It reads as a random building and gives no sign of the story.",
+   "fix": "Replace it with a clear photo of the US Capitol or a congressional hearing room, or a photo of Altman and Musk. Check that the building is recognisable."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

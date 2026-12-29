@@ -1,18 +1,4 @@
 {
- "anywhere-podcast-spotify-stream-uploaded": {
-  "breaking": true,
-  "type": "launch",
-  "audience_fit": 4,
-  "reason": "Spotify rolls out cloud upload of local files for all users, catching up to rivals.",
-  "outlets": 3
- },
- "company-data-hacked-should-stolen": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Explainer advice piece on data breaches, not a new event.",
-  "outlets": 1
- },
  "company-employees-genius-rival-worker": {
   "breaking": false,
   "type": "analysis",
@@ -2098,5 +2084,19 @@
   "audience_fit": 5,
   "reason": "Musk, Altman, Zuckerberg to testify before House committee on AI safety in February, announced Tuesday.",
   "outlets": 3
+ },
+ "executives-february-hearing-house-leading": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "US House panel schedules February hearing with leading AI executives, announced just now.",
+  "outlets": 4
+ },
+ "alphabet-anthropic-breach-spacex-stocks": {
+  "breaking": false,
+  "type": "market",
+  "audience_fit": 2,
+  "reason": "Investing Club morning meeting commentary; vague reference to Alphabet AI breach, not a concrete report.",
+  "outlets": 1
  }
 }

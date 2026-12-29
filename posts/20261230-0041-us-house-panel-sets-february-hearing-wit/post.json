@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "30 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Altman、Musk\n2月9日出席\n国会AI听证",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261230-0041-us-house-panel-sets-february-hearing-wit/web_a6b8b9ee.jpg",
+   "credit": "图片：rawpixel",
+   "_src": "https://www.rawpixel.com/image/8065971/photo-image-public-domain-united-states-building",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}
