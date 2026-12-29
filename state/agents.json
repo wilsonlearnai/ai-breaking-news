@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-30T04:11:21+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52603960730",
+ "generated_myt": "2026-12-30T05:06:10+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52613612567",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-30T04:11:21+08:00",
-   "secs": 21.5,
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none approved | Cyber stocks are up on Alphabet's A: not breaking, market, fit 2, 1 outlet(s) | 60 of our biggest ann",
+   "last_myt": "2026-12-30T05:06:10+08:00",
+   "secs": 15.5,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Cyber stocks are up on Alphabet's A: not breaking, market, fit 2, 1 outlet(s) | 60 of our biggest ann",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-29T21:01:51+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | UK jobs being ‘devoured’ by AI, say: not breaking, analysis, fit 3, 1 outlet(s)",
-   "secs": 39.9,
-   "story_id": null
-  },
   {
    "at": "2026-12-29T21:11:09+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 5 candidate(s), AI judge: none approved | Cyber stocks are up on Alphabet's A: not breaking, market, fit 2, 1 outlet(s) | 60 of our biggest ann",
    "secs": 21.5,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-30T05:06:10+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Cyber stocks are up on Alphabet's A: not breaking, market, fit 2, 1 outlet(s) | 60 of our biggest ann",
+   "secs": 15.5,
    "story_id": null
   }
  ]
