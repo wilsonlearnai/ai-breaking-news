@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is five AI CEOs set to testify before a House committee on Feb. 9.",
+ "slide_plan_reason": "One poster: five AI CEOs called to testify at the House hearing on Feb. 9.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "5位AI公司CEO\n2月9日须出席\n美国众议院听证",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Sam_Altman",
+   "source": "CNBC / Bloomberg / NYT",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Sam Altman OpenAI CEO",
+   "bg_query": "United States Capitol",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿，12月30日 —— 美国众议院能源与商业委员会宣布，5位 AI 与科技公司 CEO 将于2月9日出席听证会。",
+  "出席者包括 Anthropic CEO Dario Amodei、Alphabet CEO Sundar Pichai、Meta CEO Mark Zuckerberg、OpenAI CEO Sam Altman 以及 SpaceX CEO Elon Musk。",
+  "委员会候任主席 Frank Pallone 周二宣布此事。",
+  "「On February 9, the Energy and Commerce Committee will hear directly from the leaders of America's frontier AI companies.」Pallone 在声明中说。",
+  "此前，民主党在2026年中期选举中赢得众议院和参议院的多数席位，并表示将监管 AI。House Speaker 人选 Hakeem Jeffries 在12月发布了 AI “bill of rights”。",
+  "来源：CNBC / Bloomberg / NYT"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#美国国会"
+ ],
+ "facts": [
+  {
+   "claim": "Five CEOs will appear Feb. 9 before House committee",
+   "verbatim": "Anthropic CEO Dario Amodei , Alphabet CEO Sundar Pichai , Meta CEO Mark Zuckerberg , OpenAI CEO Sam Altman and SpaceX CEO Elon Musk will appear on Feb. 9.",
+   "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+  },
+  {
+   "claim": "Pallone is incoming chair and announced on Tuesday",
+   "verbatim": "the incoming chair of the House Energy and Commerce Committee, announced on Tuesday",
+   "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+  },
+  {
+   "claim": "Pallone quote",
+   "verbatim": "On February 9, the Energy and Commerce Committee will hear directly from the leaders of America's frontier AI companies.",
+   "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+  },
+  {
+   "claim": "Democrats won majorities in 2026 midterms and vowed to regulate AI",
+   "verbatim": "Since winning decisive majorities in both the House and Senate in the 2026 midterms, Democrats have vowed to check AI leaders and regulate the quickly evolving technology.",
+   "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+  },
+  {
+   "claim": "Jeffries released AI bill of rights in December",
+   "verbatim": "Presumptive House Speaker Hakeem Jeffries released an AI \"bill of rights\" in December",
+   "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+  },
+  {
+   "claim": "Five CEOs, hearing on Feb. 9",
+   "verbatim": "Five chief executive officers of tech and artificial intelligence firms, including OpenAI, Anthropic, Alphabet Inc., Meta Platforms Inc. and SpaceX, will sit for a US House committee hearing on Feb. 9",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing"
+  }
+ ]
+}

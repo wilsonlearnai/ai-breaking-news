@@ -1,11 +1,4 @@
 {
- "businesswoman-chinese-indicted-lutnick-scandal": {
-  "breaking": true,
-  "type": "legal",
-  "audience_fit": 4,
-  "reason": "Lutnick says Megaspeed executive in Nvidia chip scandal will be indicted soon; new statement today.",
-  "outlets": 5
- },
  "anywhere-podcast-spotify-stream-uploaded": {
   "breaking": true,
   "type": "launch",
@@ -2098,5 +2091,12 @@
   "audience_fit": 5,
   "reason": "Google disclosed in a filing a cyber-attack that copied code from two Gemini models, via a stolen employee credential.",
   "outlets": 8
+ },
+ "altman-congress-safety-testify-zuckerberg": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 5,
+  "reason": "Musk, Altman, Zuckerberg to testify before House committee on AI safety in February, announced Tuesday.",
+  "outlets": 3
  }
 }

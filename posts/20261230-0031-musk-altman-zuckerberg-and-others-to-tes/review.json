@@ -1,0 +1,28 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and fully inside the poster. The main problem is the unrelated building photo overlaid on the Capitol background. The hook is also vague because it names no CEO or company.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: caption has an untranslated English phrase: 'the Energy and Commerce Committee will hear direct' (translate it into Chinese)",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The front picture is an unrelated modern building (archdaily architecture photo) pasted over the Capitol background, with a visible hard edge. It looks like a ghosted double image and doesn't fit the story. The JSON asked for a Sam Altman face, but none appears.",
+   "fix": "Remove the architecture photo. Use a clean Capitol or hearing-room photo, or a correct, relevant photo of the CEOs, with no overlay."
+  },
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "The headline says '5位AI公司CEO' but names no one and no company, so there is no clear who. The reader can't tell which CEOs are involved.",
+   "fix": "Name the most recognisable CEO or company in the headline, e.g. 'Sam Altman等5位AI CEO…'."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

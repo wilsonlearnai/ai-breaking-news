@@ -1,0 +1,53 @@
+{
+ "key": "altman-congress-safety-testify-zuckerberg",
+ "score": 35.5,
+ "outlets": 3,
+ "tech": 12,
+ "my": false,
+ "age_h": 0.5,
+ "headline": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+ "first_seen": "2026-12-29T16:03:02+00:00",
+ "sources": [
+  {
+   "outlet": "NYT",
+   "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+   "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+   "date": "2026-12-29T16:27:25+00:00",
+   "summary": "In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.69
+  },
+  {
+   "outlet": "CNBC",
+   "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+   "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+   "date": "2026-12-29T16:12:58+00:00",
+   "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.64
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "Tech CEOs Including Musk, Altman, Pichai to Testify at US House AI Hearing",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing",
+   "date": "2026-12-29T16:03:02+00:00",
+   "summary": "Five chief executive officers of tech and artificial intelligence firms, including OpenAI, Anthropic, Alphabet Inc., Meta Platforms Inc. and SpaceX, will sit for a US House committee hearing on Feb. 9 over the safety of their technology.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.61
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 5,
+  "reason": "Musk, Altman, Zuckerberg to testify before House committee on AI safety in February, announced Tuesday.",
+  "outlets": 3
+ }
+}
