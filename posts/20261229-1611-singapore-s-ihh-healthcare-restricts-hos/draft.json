@@ -1,0 +1,72 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The standalone fact is IHH Healthcare confirming unauthorised access to websites, with contact and feedback form data involved.",
+ "slide_plan_reason": "One poster states that IHH Healthcare found unauthorised access to its websites, involving form submissions.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "IHH 网站被入侵\n表格提交资料\n遭未经授权访问",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Gleneagles Hospital Singapore building",
+   "bg_query": "IHH Healthcare Singapore",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "新加坡，12月29日 —— IHH Healthcare 表示，在安全检查中发现集团及旗下实体拥有的部分网站遭未经授权访问。",
+  "首席信息官 Linus Tham 在回应 CNA 询问时表示，涉及的包括通过网站联络表格和反馈表格提交的部分信息，以及公开的企业和医生信息。",
+  "IHH Healthcare 已通知可能受影响的个人和相关当局。",
+  "Linus Tham 表示，临床运作和服务继续正常进行。",
+  "「IHH 绝不会索取密码、一次性密码 (OTP) 或银行账户登录资料。」Linus Tham 在回应 CNA 询问时说。",
+  "来源：CNA / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "IHH Healthcare identified unauthorised access to certain websites on Dec 29",
+   "verbatim": "said on Tuesday (Dec 29) that it has identified \"unauthorised access to certain websites\" owned by the group and its entities as part of a security review",
+   "url": "https://www.channelnewsasia.com/singapore/gleneagles-mount-elizabeth-parkway-east-hospital-data-breach-ihh-healthcare-6740831"
+  },
+  {
+   "claim": "Information involved contact and feedback forms and public corporate and doctor info; CIO Linus Tham",
+   "verbatim": "The unauthorised access involved some information submitted via the website contact and feedback forms, as well as publicly available corporate and doctor information, chief information officer Linus Tham said in response to CNA queries.",
+   "url": "https://www.channelnewsasia.com/singapore/gleneagles-mount-elizabeth-parkway-east-hospital-data-breach-ihh-healthcare-6740831"
+  },
+  {
+   "claim": "Notified individuals and authorities",
+   "verbatim": "IHH Healthcare said it has notified potentially affected individuals and the relevant authorities.",
+   "url": "https://www.channelnewsasia.com/singapore/gleneagles-mount-elizabeth-parkway-east-hospital-data-breach-ihh-healthcare-6740831"
+  },
+  {
+   "claim": "Clinical operations continue normally",
+   "verbatim": "He added that clinical operations and services are continuing normally, with patients receiving care at its hospitals and clinics.",
+   "url": "https://www.channelnewsasia.com/singapore/gleneagles-mount-elizabeth-parkway-east-hospital-data-breach-ihh-healthcare-6740831"
+  },
+  {
+   "claim": "Quote on passwords",
+   "verbatim": "IHH will never ask for passwords, one-time password (OTP) or bank account login details.",
+   "url": "https://www.channelnewsasia.com/singapore/gleneagles-mount-elizabeth-parkway-east-hospital-data-breach-ihh-healthcare-6740831"
+  }
+ ]
+}

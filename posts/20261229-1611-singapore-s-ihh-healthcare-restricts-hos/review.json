@@ -1,0 +1,28 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and there is no blank area. The background photo shows a cropped \"Elizabeth\" sign at the top left, and the cutout over a second building looks like a double image, so the photo needs fixing before posting. The hook is also generic. I did not repeat the automatic fact-check flag about the English phrase in the caption.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: caption has an untranslated English phrase: 'IHH will never ask for passwords, one-time passwor' (translate it into Chinese)",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 0,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The background photo has cropped signage text at the top left. It reads \"...Elizabeth\" and is cut off. The building cutout in front also has rough, jagged edges and sits over a second, different building. This looks like a ghosted double image.",
+   "fix": "Use a background without cropped signage, or crop or blur out the top-left text. Use a cleaner cutout, or a single clean hospital photo."
+  },
+  {
+   "slide": 0,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "The headline names IHH Healthcare but gives no striking fact, such as what was exposed or how many people were affected. It reads like a routine notice.",
+   "fix": "Add the concrete hook from the sources, for example what data was accessed or how many patients were affected."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

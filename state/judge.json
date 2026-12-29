@@ -1,11 +1,4 @@
 {
- "huang-indicted-lutnick-senate-tells": {
-  "breaking": true,
-  "type": "legal",
-  "audience_fit": 4,
-  "reason": "Lutnick says Megaspeed exec tied to Nvidia chip scandal will be indicted soon.",
-  "outlets": 4
- },
  "cyberattack-czech-lithuanian-operations-trading": {
   "breaking": true,
   "type": "security",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "IHH hospital websites down after cyberbreach; affects Gleneagles patients, regional privacy and security concern.",
   "outlets": 3
+ },
+ "cybersecurity-healthcare-hospital-restricts-singapore": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "IHH's Singapore hospitals restrict websites after cyber breach; regional relevance, Malaysia-linked group.",
+  "outlets": 2
  }
 }

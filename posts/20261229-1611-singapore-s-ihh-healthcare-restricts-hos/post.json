@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "29 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "IHH Healthcare\n网站遭未经\n授权访问",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261229-1611-singapore-s-ihh-healthcare-restricts-hos/web_a86a8c5c.jpg",
+   "credit": "图片：gleneagles.com.sg",
+   "_src": "https://www.gleneagles.com.sg/why-choose-us",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261229-1611-singapore-s-ihh-healthcare-restricts-hos/web_f1174bda.jpg",
+   "bg_credit": "背景：parkwayshenton.com.sg",
+   "_bg_src": "https://www.parkwayshenton.com.sg/find-a-clinic/detail/mount-elizabeth-novena-hospital",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261229-1611-singapore-s-ihh-healthcare-restricts-hos/cut_main.png"
+  }
+ ]
+}
