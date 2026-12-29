@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-30T00:43:28+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52566119752",
+ "generated_myt": "2026-12-30T00:46:13+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52567039940",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-30T00:41:42+08:00",
-   "secs": 23.7,
-   "action": "Picked: US House panel sets February hearing with leading AI executives (4 outlet(s), AI: policy 4/5)",
-   "story_id": "20261230-0041-us-house-panel-sets-february-hearing-wit"
+   "last_myt": "2026-12-30T00:46:13+08:00",
+   "secs": 19.5,
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Cyber stocks are up on Alphabet's A: not breaking, market, fit 2, 1 outlet(s) | Misinformation quickl",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-29T20:16:32+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single fact is that three Dutch banks closed off online services due to cybersecurity threats. · One poster states that ",
-   "secs": 13.4,
-   "story_id": "20261229-2015-three-dutch-banks-limit-service-due-to-c"
-  },
   {
    "at": "2026-12-29T20:16:32+08:00",
    "agent": "checker",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261230-0041-us-house-panel-sets-february-hearing-wit"
+  },
+  {
+   "at": "2026-12-30T00:46:13+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Cyber stocks are up on Alphabet's A: not breaking, market, fit 2, 1 outlet(s) | Misinformation quickl",
+   "secs": 19.5,
+   "story_id": null
   }
  ]
 }
