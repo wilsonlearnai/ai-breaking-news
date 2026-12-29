@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-29T08:20+08:00",
+ "generated_myt": "2026-12-29T08:25+08:00",
  "top": [
   {
    "key": "france-incident-mistral-sandboxes-security",
@@ -9,7 +9,7 @@
    "outlets": 5
   },
   {
-   "key": "breached-electronics-infiltrating-samsung-systems",
+   "key": "breached-electronics-hackers-infiltrating-samsung",
    "headline": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
    "score": 27,
    "bar": 12,
@@ -23,9 +23,9 @@
    "outlets": 4
   },
   {
-   "key": "anthropic-documents-effort-researchers-standards",
+   "key": "anthropic-documents-former-researchers-standards",
    "headline": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
-   "score": 22.5,
+   "score": 22.4,
    "bar": 12,
    "outlets": 3
   },
