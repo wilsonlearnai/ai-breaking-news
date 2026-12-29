@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-30T00:43:11+08:00",
+ "generated_myt": "2026-12-30T00:43:28+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52566119752",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-30T00:33:17+08:00",
+   "last_myt": "2026-12-30T00:43:28+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261230-0031-musk-altman-zuckerberg-and-others-to-tes"
+   "story_id": "20261230-0041-us-house-panel-sets-february-hearing-wit"
   }
  },
  "history": [
-  {
-   "at": "2026-12-29T20:16:13+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Three Dutch banks limit service due to cybersecurity threats (2 outlet(s), AI: security 4/5)",
-   "secs": 15.1,
-   "story_id": "20261229-2015-three-dutch-banks-limit-service-due-to-c"
-  },
   {
    "at": "2026-12-29T20:16:32+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "Held: slide 1 bad_photo: The picture is a Gothic-style building with a green arched door and stone lions. It is not the US Capitol or a recognisab",
    "secs": 4.8,
+   "story_id": "20261230-0041-us-house-panel-sets-february-hearing-wit"
+  },
+  {
+   "at": "2026-12-30T00:43:28+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261230-0041-us-house-panel-sets-february-hearing-wit"
   }
  ]
