@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-29T16:46:11+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52484431385",
+ "generated_myt": "2026-12-29T18:21:25+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52499789270",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-29T16:46:11+08:00",
-   "secs": 15.1,
-   "action": "32/32 feeds ok · no story above the bar",
+   "last_myt": "2026-12-29T18:21:25+08:00",
+   "secs": 29.5,
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | UK jobs being ‘devoured’ by AI, say: not breaking, analysis, fit 3, 1 outlet(s)",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-29T08:18:02+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 3.7,
-   "story_id": "20261229-0816-uk-watchdog-tells-consumers-not-to-share"
-  },
   {
    "at": "2026-12-29T08:18:02+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · no story above the bar",
    "secs": 15.1,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-29T18:21:25+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | UK jobs being ‘devoured’ by AI, say: not breaking, analysis, fit 3, 1 outlet(s)",
+   "secs": 29.5,
    "story_id": null
   }
  ]

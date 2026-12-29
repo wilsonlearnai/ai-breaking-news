@@ -1,11 +1,4 @@
 {
- "cyberattack-czech-lithuanian-operations-trading": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 3,
-  "reason": "Cyberattack hits Orlen gas trading and Czech, Lithuanian operations.",
-  "outlets": 4
- },
  "achievable-andy-britain-burnham-year": {
   "breaking": false,
   "type": "analysis",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "IHH's Singapore hospitals restrict websites after cyber breach; regional relevance, Malaysia-linked group.",
   "outlets": 2
+ },
+ "being-boss-devoured-recruitment-reed": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Reed boss says AI devouring UK jobs; graduate ads down near 80%.",
+  "outlets": 1
  }
 }
