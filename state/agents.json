@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-30T06:55:42+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52630240667",
+ "generated_myt": "2026-12-30T07:01:52+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52632592989",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-30T06:55:42+08:00",
-   "secs": 571.4,
-   "action": "24/32 feeds ok · 4 candidate(s), AI judge: none approved | Cyber stocks are up on Alphabet's A: not breaking, market, fit 2, 1 outlet(s) | Australian writer who",
+   "last_myt": "2026-12-30T07:01:52+08:00",
+   "secs": 39.7,
+   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none approved | Australian writer who won multiple : not breaking, analysis, fit 2, 2 outlet(s) | Cyber stocks are up",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-29T22:32:46+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261229-2231-google-says-attacker-stole-code-of-two-g"
-  },
   {
    "at": "2026-12-29T22:33:05+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "24/32 feeds ok · 4 candidate(s), AI judge: none approved | Cyber stocks are up on Alphabet's A: not breaking, market, fit 2, 1 outlet(s) | Australian writer who",
    "secs": 571.4,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-30T07:01:52+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none approved | Australian writer who won multiple : not breaking, analysis, fit 2, 2 outlet(s) | Cyber stocks are up",
+   "secs": 39.7,
    "story_id": null
   }
  ]

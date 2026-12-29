@@ -1,11 +1,4 @@
 {
- "anthropic-dictation-expands-language-support": {
-  "breaking": false,
-  "type": "launch",
-  "audience_fit": 3,
-  "reason": "Minor product feature update (dictation, more languages), not major news; solid industry interest only.",
-  "outlets": 2
- },
  "anthropic-biology-conjectures-million-scientists": {
   "breaking": true,
   "type": "funding",
@@ -2097,6 +2090,13 @@
   "type": "analysis",
   "audience_fit": 2,
   "reason": "Literary prize accusation of AI use; cultural story, denied, limited tech relevance.",
+  "outlets": 2
+ },
+ "called-humans-predicted-society-stupid": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Report on private remarks by Meta AI chief; commentary, not a concrete new event.",
   "outlets": 2
  }
 }
