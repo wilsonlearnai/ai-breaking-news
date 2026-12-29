@@ -1,11 +1,4 @@
 {
- "broadcom-developing-exclusive-sources-spacex": {
-  "breaking": true,
-  "type": "deal",
-  "audience_fit": 4,
-  "reason": "Reuters exclusive: SpaceX building in-house AI chip with Broadcom.",
-  "outlets": 2
- },
  "children-google-pushing-record-schools": {
   "breaking": true,
   "type": "legal",
@@ -2098,5 +2091,12 @@
   "audience_fit": 2,
   "reason": "Investing Club daily market newsletter; vague, no concrete new event, mostly commentary.",
   "outlets": 1
+ },
+ "agents-consumers-details-share-watchdog": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "UK regulator warns consumers against giving AI agents bank details; fresh, affects AI users' money safety.",
+  "outlets": 2
  }
 }

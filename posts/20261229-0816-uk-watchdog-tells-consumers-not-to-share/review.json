@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "Headline is readable and the hook is fine. The picture is messy: a cut-out building is layered over a ghosted ChatGPT screenshot.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: caption has an untranslated English phrase: 'AI agents could make managing your money easier, b' (translate it into Chinese)",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 0,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The background is a blurred ChatGPT app screenshot showing unrelated hotel listings (Paris, La Meurice, prices). It is a screenshot of text and sits behind the building cut-out, so it looks like a ghosted double image. The jagged, badly cut-out FCA building makes the picture look messy.",
+   "fix": "Use one clean photo, such as the FCA building or a plain bank/phone-security image. Drop the ChatGPT screenshot and use a cleanly cropped building image."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

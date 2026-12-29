@@ -1,0 +1,43 @@
+{
+ "key": "agents-consumers-details-share-watchdog",
+ "score": 16.8,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.2,
+ "headline": "UK watchdog tells consumers not to share bank details with AI agents",
+ "first_seen": "2026-12-29T00:06:48+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "UK watchdog tells consumers not to share bank details with AI agents",
+   "url": "https://www.channelnewsasia.com/business/uk-watchdog-tells-consumers-not-share-bank-details-ai-agents-6740431",
+   "date": "2026-12-29T00:06:48+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--ZK8OMjaN--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-29T000648Z_2_LYNXMPEMBS00E_RTROPTP_3_BRITAIN-BANKS-MOTOR-FINANCE.JPG?itok=4Lg6PP5e",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "UK watchdog tells consumers not to share bank details with AI agents",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVUxuSlJnS1lQNkg1X2FFNUJNVUVlUi1NbktOMUZvR3U2blFrRW5BZ1JkSVhRdk01cGhDUUdMYlgtSEZqbzVybC1TZjJxZWsyQXNWbHo1cEFhd1hzQ3VRVGJIQzFpRE5RR0lCVWZtWjRhNTI3dDYwTFZPQzFDemlKaUJ5Mk1oS21NZFUtRDlFM3dlbGNzekl6eDFJc1UxcHhZdlB6RGkyY1VXdjJrbFlGQkN3Z2xkNm9NUFE?oc=5",
+   "date": "2026-12-29T00:07:02+00:00",
+   "summary": "UK watchdog tells consumers not to share bank details with AI agents Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "UK regulator warns consumers against giving AI agents bank details; fresh, affects AI users' money safety.",
+  "outlets": 2
+ }
+}

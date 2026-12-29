@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "29 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "英国 FCA 警告\n勿向 AI agent\n提供银行密码",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261229-0816-uk-watchdog-tells-consumers-not-to-share/web_8a6d301e.jpg",
+   "credit": "图片：fnlondon.com",
+   "_src": "https://www.fnlondon.com/articles/fca-spent-630-000-on-extra-furniture-after-its-return-to-office-push-93c09958",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261229-0816-uk-watchdog-tells-consumers-not-to-share/web_84c2b6e8.jpg",
+   "bg_credit": "背景：openai.com",
+   "_bg_src": "https://openai.com/index/introducing-apps-in-chatgpt/",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261229-0816-uk-watchdog-tells-consumers-not-to-share/cut_main.png"
+  }
+ ]
+}
