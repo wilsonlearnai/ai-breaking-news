@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-29T16:12:58+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52479068557",
+ "generated_myt": "2026-12-29T16:16:09+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52479821942",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-29T16:11:42+08:00",
-   "secs": 20.8,
-   "action": "Picked: Singapore’s IHH Healthcare Restricts Hospital Websites Post Cybersecurity Breach (2 outlet(s), AI: security 4/5)",
-   "story_id": "20261229-1611-singapore-s-ihh-healthcare-restricts-hos"
+   "last_myt": "2026-12-29T16:16:09+08:00",
+   "secs": 15.3,
+   "action": "32/32 feeds ok · no story above the bar",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-29T08:17:49+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'AI agents could make managing your money easie",
-   "secs": 4.5,
-   "story_id": "20261229-0816-uk-watchdog-tells-consumers-not-to-share"
-  },
   {
    "at": "2026-12-29T08:17:58+08:00",
    "agent": "writer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261229-1611-singapore-s-ihh-healthcare-restricts-hos"
+  },
+  {
+   "at": "2026-12-29T16:16:09+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · no story above the bar",
+   "secs": 15.3,
+   "story_id": null
   }
  ]
 }
