@@ -1,24 +1,24 @@
 {
- "generated_myt": "2026-12-30T01:31+08:00",
+ "generated_myt": "2026-12-30T01:41+08:00",
  "top": [
   {
    "key": "gemini-google-hacker-models-stole",
    "headline": "Google says a hacker stole code from two of its Gemini AI models",
-   "score": 68.8,
+   "score": 76.7,
    "bar": 12,
-   "outlets": 10
+   "outlets": 11
   },
   {
    "key": "blacklist-chinese-memory-pentagon-removes",
    "headline": "US Removes Chinese Memory Firm CXMT From Pentagon Blacklist",
-   "score": 41,
+   "score": 37,
    "bar": 12,
-   "outlets": 6
+   "outlets": 5
   },
   {
-   "key": "congress-others-safety-testify-zuckerberg",
+   "key": "altman-congress-safety-testify-zuckerberg",
    "headline": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
-   "score": 34.5,
+   "score": 34.4,
    "bar": 12,
    "outlets": 3
   },
