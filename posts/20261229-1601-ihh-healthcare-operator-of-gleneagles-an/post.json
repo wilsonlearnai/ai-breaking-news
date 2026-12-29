@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "29 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "IHH 确认\n旗下网站\n遭未经授权访问",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261229-1601-ihh-healthcare-operator-of-gleneagles-an/web_13eab6bb.jpg",
+   "credit": "图片：gleneagles.com.sg",
+   "_src": "https://www.gleneagles.com.sg/why-choose-us/gleneagles-hospital",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261229-1601-ihh-healthcare-operator-of-gleneagles-an/web_266a4dd7.jpg",
+   "bg_credit": "背景：en.wikipedia.org",
+   "_bg_src": "https://en.wikipedia.org/wiki/Mount_Elizabeth_Hospital",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261229-1601-ihh-healthcare-operator-of-gleneagles-an/cut_main.png"
+  }
+ ]
+}

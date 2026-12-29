@@ -1,0 +1,53 @@
+{
+ "key": "elizabeth-gleneagles-healthcare-hospitals-unauthorised",
+ "score": 22.1,
+ "outlets": 3,
+ "tech": 3,
+ "my": false,
+ "age_h": 2.9,
+ "headline": "IHH Healthcare, operator of Gleneagles and Mount Elizabeth hospitals, reports unauthorised website access",
+ "first_seen": "2026-12-29T05:06:00+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "IHH Healthcare, operator of Gleneagles and Mount Elizabeth hospitals, reports unauthorised website access",
+   "url": "https://www.channelnewsasia.com/singapore/gleneagles-mount-elizabeth-parkway-east-hospital-data-breach-ihh-healthcare-6740831",
+   "date": "2026-12-29T07:54:00+00:00",
+   "summary": "The websites of hospitals in the healthcare group - Gleneagles Hospital, Mount Elizabeth Hospital, Mount Elizabeth Novena Hospital and Parkway East Hospital - show a notice about temporary online service maintenance.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s---Hwb1q47--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-05-15T074112Z_1_LYNXMPEM4E0IA_RTROPTP_3_IHH-FORTIS-HLTHCR-INDIA.JPG?itok=OrWeMQeL",
+   "readable": true,
+   "rel": 0.68
+  },
+  {
+   "outlet": "Straits Times Tech",
+   "title": "Gleneagles, Mount Elizabeth and Parkway East hospital websites down after cyberbreach discovered",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQY0g1eko3bEROQ0M5Q3cwSFBKUzJtNDN0OERiNWRzdmJtYmg2Nm9ja0o5aC1lb1ZVamZWbWN4SWRvdm9OZkZJdnpjSkQ5bWNIck5oNVBsZ2psdGVPdnB0SEZtbzNycGpOUDlobzE2M0puZTZOMF9zMlZzUUliaUwyV2U4VmNoTkZ4UUpYZ2FVT2JEVVhrbVpacnNxQ3JyT1NoSWdtNWVpLWxvaUxYOXFhMHBKN2QwWWFYRUVHaWVZYWNwQzhOWk1ia1ZzNnZlMmlSVENZNzdR?oc=5",
+   "date": "2026-12-29T05:06:00+00:00",
+   "summary": "Gleneagles, Mount Elizabeth and Parkway East hospital websites down after cyberbreach discovered The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.45
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "Singapore’s IHH Healthcare Restricts Hospital Websites Post Cybersecurity Breach",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/singapore-s-ihh-healthcare-restricts-hospital-websites-post-cybersecurity-breach",
+   "date": "2026-12-29T07:13:31+00:00",
+   "summary": "Several of Singapore’s top private hospitals have temporarily restricted access to websites and certain interactive features after a cyber breach, The Straits Times reported.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.45
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "IHH hospital websites down after cyberbreach; affects Gleneagles patients, regional privacy and security concern.",
+  "outlets": 3
+ }
+}

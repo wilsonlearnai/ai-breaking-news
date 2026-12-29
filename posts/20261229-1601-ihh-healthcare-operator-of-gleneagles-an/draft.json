@@ -1,0 +1,88 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "IHH Healthcare 自己确认旗下网站遭未经授权访问，是最直接的单一事实。",
+ "slide_plan_reason": "一张海报只讲 IHH 确认网站遭未经授权访问这一件事，改用整幅地点照片避免拼贴感。",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "IHH 确认\n旗下网站\n遭未经授权访问",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / The Straits Times / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Gleneagles Hospital Singapore building",
+   "bg_query": "IHH Healthcare headquarters",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "新加坡，12月29日 —— IHH Healthcare 表示，在安全审查中发现集团及旗下实体拥有的部分网站遭未经授权访问。",
+  "涉及的资料包括通过网站联系表格和反馈表格提交的部分信息，以及公开的企业和医生资料。IHH Healthcare 表示已通知可能受影响的人士和相关当局。",
+  "IHH Healthcare 首席信息官 Linus Tham 表示，集团已暂时限制部分网站和互动功能的访问，并称临床运营和服务继续正常进行。",
+  "「这项限制属预防措施，不应被解读为这些网站或平台已被入侵。」Linus Tham 在回应 CNA 询问时说。",
+  "Gleneagles Hospital、Mount Elizabeth Hospital、Mount Elizabeth Novena Hospital 和 Parkway East Hospital 的网站目前显示在线服务暂时维护的通知。",
+  "此前，12月27日，SPF 和 CSA 联合表示，近期的数据泄露事件涉及使用具备人工智能功能的工具。",
+  "来源：CNA / The Straits Times / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "IHH Healthcare said it identified unauthorised access to certain websites on Dec 29",
+   "verbatim": "said on Tuesday (Dec 29) that it has identified \"unauthorised access to certain websites\" owned by the group and its entities as part of a security review.",
+   "url": "https://www.channelnewsasia.com/singapore/gleneagles-mount-elizabeth-parkway-east-hospital-data-breach-ihh-healthcare-6740831"
+  },
+  {
+   "claim": "Information involved",
+   "verbatim": "The unauthorised access involved some information submitted via the website contact and feedback forms, as well as publicly available corporate and doctor information",
+   "url": "https://www.channelnewsasia.com/singapore/gleneagles-mount-elizabeth-parkway-east-hospital-data-breach-ihh-healthcare-6740831"
+  },
+  {
+   "claim": "Notified individuals and authorities",
+   "verbatim": "IHH Healthcare said it has notified potentially affected individuals and the relevant authorities.",
+   "url": "https://www.channelnewsasia.com/singapore/gleneagles-mount-elizabeth-parkway-east-hospital-data-breach-ihh-healthcare-6740831"
+  },
+  {
+   "claim": "Temporary restriction and CIO quote",
+   "verbatim": "we have temporarily restricted access to certain websites and interactive features while we undertake further security enhancements,\" said Mr Tham.",
+   "url": "https://www.channelnewsasia.com/singapore/gleneagles-mount-elizabeth-parkway-east-hospital-data-breach-ihh-healthcare-6740831"
+  },
+  {
+   "claim": "Precautionary quote",
+   "verbatim": "This restriction is precautionary and should not be interpreted as an indication that these websites or platforms have been compromised.",
+   "url": "https://www.channelnewsasia.com/singapore/gleneagles-mount-elizabeth-parkway-east-hospital-data-breach-ihh-healthcare-6740831"
+  },
+  {
+   "claim": "Clinical operations continue",
+   "verbatim": "clinical operations and services are continuing normally, with patients receiving care at its hospitals and clinics.",
+   "url": "https://www.channelnewsasia.com/singapore/gleneagles-mount-elizabeth-parkway-east-hospital-data-breach-ihh-healthcare-6740831"
+  },
+  {
+   "claim": "Hospital websites show maintenance notice",
+   "verbatim": "show a notice about temporary online service maintenance.",
+   "url": "https://www.channelnewsasia.com/singapore/gleneagles-mount-elizabeth-parkway-east-hospital-data-breach-ihh-healthcare-6740831"
+  },
+  {
+   "claim": "SPF and CSA statement on Dec 27",
+   "verbatim": "Earlier on Dec 27, SPF and CSA jointly said that recent data breaches involved the use of artificial intelligence-enabled tools",
+   "url": "https://www.channelnewsasia.com/singapore/gleneagles-mount-elizabeth-parkway-east-hospital-data-breach-ihh-healthcare-6740831"
+  }
+ ]
+}

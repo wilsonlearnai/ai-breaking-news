@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and has a clear subject. The main problem is the picture: a crude cut-out building pasted over a lobby photo, which looks unfinished and double-imaged.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The main picture is a rough cut-out of the Gleneagles building with jagged, ragged edges. It sits on a dark background photo of a hospital lobby. The result looks like a crude collage, and the cut-out has a ghosted, double-image feel. The background also shows a readable \"Mount Elizabeth Medical Centre\" sign.",
+   "fix": "Use one clean, uncut photo of the hospital building or the IHH name, with no pasted cut-out. Or redo the cut-out with clean edges. Avoid a background with readable signage."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

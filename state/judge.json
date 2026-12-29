@@ -1,11 +1,4 @@
 {
- "admitted-encounters-foreigners-hearing-nvidia": {
-  "breaking": true,
-  "type": "people",
-  "audience_fit": 4,
-  "reason": "New report on Nvidia CEO Huang's closed hearing admissions, weeks after reinstatement; scrutiny rising.",
-  "outlets": 1
- },
  "huang-indicted-lutnick-senate-tells": {
   "breaking": true,
   "type": "legal",
@@ -2098,5 +2091,12 @@
   "audience_fit": 3,
   "reason": "New data breach at Endowus via third-party vendor exposed customer names, emails, account numbers.",
   "outlets": 2
+ },
+ "elizabeth-gleneagles-healthcare-hospitals-unauthorised": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "IHH hospital websites down after cyberbreach; affects Gleneagles patients, regional privacy and security concern.",
+  "outlets": 3
  }
 }
