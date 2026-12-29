@@ -1,0 +1,76 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single fact is that three Dutch banks closed off online services due to cybersecurity threats.",
+ "slide_plan_reason": "One poster states that three Dutch banks closed access to online services.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "3家荷兰银行\n因网络威胁\n关闭线上服务",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "NIBC Bank headquarters The Hague",
+   "bg_query": "Ayvens Bank Netherlands",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "阿姆斯特丹，12月29日 —— 3家荷兰中型银行表示，因网络安全威胁，已关闭部分线上服务的访问。",
+  "NIBC 和 Ayvens Bank 关闭了储蓄账户平台，以防止安全问题，两家银行都形容当前网络活动升高。两家银行在荷兰各有约 300,000 名储蓄账户客户。",
+  "BNG 表示正在处理安全问题，并已关闭平台，以防止客户数据和资金损失。BNG 为市政府、学校和医院等政府机构提供服务。",
+  "此前，荷兰央行上个月指出，在 AI 快速进步的推动下，网络攻击威胁上升，是荷兰及其他地区金融稳定的主要风险之一。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Three Dutch banks closed off some online services due to cybersecurity threats",
+   "verbatim": "Three medium-sized Dutch banks said on Tuesday that they had closed off access to some of their online services due to cybersecurity threats.",
+   "url": "https://www.channelnewsasia.com/business/three-dutch-banks-limit-service-due-cybersecurity-threats-6741391"
+  },
+  {
+   "claim": "NIBC and Ayvens closed savings platforms amid heightened cyber activity",
+   "verbatim": "Lenders NIBC and Ayvens Bank said they had closed off access to their savings account platforms in an effort to prevent a security issue amid what they both described as heightened cyber activity.",
+   "url": "https://www.channelnewsasia.com/business/three-dutch-banks-limit-service-due-cybersecurity-threats-6741391"
+  },
+  {
+   "claim": "Each bank has about 300,000 savings clients",
+   "verbatim": "The banks each have around 300,000 clients with a savings account in the Netherlands.",
+   "url": "https://www.channelnewsasia.com/business/three-dutch-banks-limit-service-due-cybersecurity-threats-6741391"
+  },
+  {
+   "claim": "BNG closed platforms to prevent loss of data and money",
+   "verbatim": "said it was dealing with a security issue and had closed off its platforms to prevent the loss of clients' data and money.",
+   "url": "https://www.channelnewsasia.com/business/three-dutch-banks-limit-service-due-cybersecurity-threats-6741391"
+  },
+  {
+   "claim": "BNG services government institutions",
+   "verbatim": "BNG, a bank that services government institutions such as municipalities, schools and hospitals",
+   "url": "https://www.channelnewsasia.com/business/three-dutch-banks-limit-service-due-cybersecurity-threats-6741391"
+  },
+  {
+   "claim": "Dutch central bank flagged cyberattack threat last month",
+   "verbatim": "The Dutch central bank last month flagged the rising threat of cyberattacks, aided by rapid advances in AI, as one of the main risks to financial stability in the Netherlands and beyond.",
+   "url": "https://www.channelnewsasia.com/business/three-dutch-banks-limit-service-due-cybersecurity-threats-6741391"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "29 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "3家荷兰银行\n因网络威胁\n关闭线上服务",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261229-2015-three-dutch-banks-limit-service-due-to-c/web_a28537df.jpg",
+   "credit": "图片：en.wikipedia.org",
+   "_src": "https://en.wikipedia.org/wiki/NIBC_Bank",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

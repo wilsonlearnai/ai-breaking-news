@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-29T20:11:47+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52517606579",
+ "generated_myt": "2026-12-29T20:17:18+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52518438144",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-29T20:11:11+08:00",
-   "secs": 25.5,
-   "action": "Picked: Singapore Pools becomes latest victim of data breach; almost 500,000 customers’ data compr (3 outlet(s), AI: security 4/5)",
-   "story_id": "20261229-2010-singapore-pools-becomes-latest-victim-of"
+   "last_myt": "2026-12-29T20:16:13+08:00",
+   "secs": 15.1,
+   "action": "Picked: Three Dutch banks limit service due to cybersecurity threats (2 outlet(s), AI: security 4/5)",
+   "story_id": "20261229-2015-three-dutch-banks-limit-service-due-to-c"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-29T20:11:28+08:00",
-   "secs": 10.8,
-   "action": "Wrote 1 poster + caption (numbers · 约 494,000 名用户数据外泄是最具体的单一事实。 · 一张海报只讲 Singapore Pools 约 494,000 用户数据外泄。)",
-   "story_id": "20261229-2010-singapore-pools-becomes-latest-victim-of"
+   "last_myt": "2026-12-29T20:16:32+08:00",
+   "secs": 13.4,
+   "action": "Wrote 1 poster + caption (numbers · The single fact is that three Dutch banks closed off online services due to cybersecurity threats. · One poster states that ",
+   "story_id": "20261229-2015-three-dutch-banks-limit-service-due-to-c"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-29T20:11:28+08:00",
+   "last_myt": "2026-12-29T20:16:32+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261229-2010-singapore-pools-becomes-latest-victim-of"
+   "story_id": "20261229-2015-three-dutch-banks-limit-service-due-to-c"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-29T20:11:42+08:00",
-   "secs": 3.7,
-   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
-   "story_id": "20261229-2010-singapore-pools-becomes-latest-victim-of"
+   "status": "ok",
+   "last_myt": "2026-12-29T20:17:14+08:00",
+   "secs": 24.5,
+   "action": "Rendered 1 slides",
+   "story_id": "20261229-2015-three-dutch-banks-limit-service-due-to-c"
   },
   "reviewer": {
-   "status": "error",
-   "last_myt": "2026-12-29T16:12:51+08:00",
-   "secs": 0.0,
-   "action": "Review failed: no slides to review",
-   "story_id": "20261229-1611-singapore-s-ihh-healthcare-restricts-hos"
+   "status": "ok",
+   "last_myt": "2026-12-29T20:17:18+08:00",
+   "secs": 3.3,
+   "action": "Looks good",
+   "story_id": "20261229-2015-three-dutch-banks-limit-service-due-to-c"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-29T08:32:24+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261229-0831-us-removes-cxmt-from-pentagon-s-list-of"
-  },
-  {
-   "at": "2026-12-29T08:33:01+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 26.4,
-   "story_id": "20261229-0831-us-removes-cxmt-from-pentagon-s-list-of"
-  },
-  {
-   "at": "2026-12-29T08:33:05+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 3.6,
-   "story_id": "20261229-0831-us-removes-cxmt-from-pentagon-s-list-of"
-  },
-  {
-   "at": "2026-12-29T08:33:24+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhgzIbCjTG5/",
-   "secs": null,
-   "story_id": "20261229-0831-us-removes-cxmt-from-pentagon-s-list-of"
-  },
-  {
-   "at": "2026-12-29T08:36:08+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 19.8,
-   "story_id": null
-  },
   {
    "at": "2026-12-29T09:16:28+08:00",
    "agent": "scout",
@@ -525,6 +485,46 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261229-2010-singapore-pools-becomes-latest-victim-of"
+  },
+  {
+   "at": "2026-12-29T20:16:13+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Three Dutch banks limit service due to cybersecurity threats (2 outlet(s), AI: security 4/5)",
+   "secs": 15.1,
+   "story_id": "20261229-2015-three-dutch-banks-limit-service-due-to-c"
+  },
+  {
+   "at": "2026-12-29T20:16:32+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single fact is that three Dutch banks closed off online services due to cybersecurity threats. · One poster states that ",
+   "secs": 13.4,
+   "story_id": "20261229-2015-three-dutch-banks-limit-service-due-to-c"
+  },
+  {
+   "at": "2026-12-29T20:16:32+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261229-2015-three-dutch-banks-limit-service-due-to-c"
+  },
+  {
+   "at": "2026-12-29T20:17:14+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 24.5,
+   "story_id": "20261229-2015-three-dutch-banks-limit-service-due-to-c"
+  },
+  {
+   "at": "2026-12-29T20:17:18+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.3,
+   "story_id": "20261229-2015-three-dutch-banks-limit-service-due-to-c"
   }
  ]
 }

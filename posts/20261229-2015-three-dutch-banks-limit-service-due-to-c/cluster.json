@@ -1,0 +1,43 @@
+{
+ "key": "banks-cybersecurity-limit-service-threats",
+ "score": 16.7,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.3,
+ "headline": "Three Dutch banks limit service due to cybersecurity threats",
+ "first_seen": "2026-12-29T12:00:22+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Three Dutch banks limit service due to cybersecurity threats",
+   "url": "https://www.channelnewsasia.com/business/three-dutch-banks-limit-service-due-cybersecurity-threats-6741391",
+   "date": "2026-12-29T12:00:22+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--uIE1WtMV--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-29T120022Z_1_LYNXMPEMBS0R3_RTROPTP_3_NETHERLANDS-CYBER-BANKS.JPG?itok=MC3oH4OU",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Three Dutch banks limit service due to cybersecurity threats",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRFBmM05xS1BpVklPdDktcTNTc1NhQWQyVktGZDNVOG8zVWcwazlSVGVUQ1h6QXM0dmhqYzk5MG81T1BJbGt2bXNNWmlfRG45NXdRVWNFUzAtTmJsdnV4UjBrRnBtTGRuSUEydVA5UUlCUDNVZWdqMnpfVWh5YzNaTzh3OUZwTkljZnZoOGJfYllxVXNoRW02aG9HTEJITmlOempUT2o2Z0JmbzB3VFo0?oc=5",
+   "date": "2026-12-29T12:01:53+00:00",
+   "summary": "Three Dutch banks limit service due to cybersecurity threats Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Three Dutch banks limit services due to cybersecurity threats, happening now.",
+  "outlets": 2
+ }
+}
