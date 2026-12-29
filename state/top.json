@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-29T10:01+08:00",
+ "generated_myt": "2026-12-29T10:05+08:00",
  "top": [
   {
    "key": "blacklist-chinese-linchpin-pentagon-removes",
@@ -9,32 +9,32 @@
    "outlets": 4
   },
   {
-   "key": "breached-electronics-infiltrating-samsung-systems",
+   "key": "breached-electronics-hackers-infiltrating-systems",
    "headline": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
-   "score": 23,
+   "score": 27,
    "bar": 12,
-   "outlets": 3
+   "outlets": 4
   },
   {
    "key": "arrest-couple-cyberattacks-india-police",
    "headline": "India Police Arrest Couple After Banks Face Rash of Cyberattacks",
-   "score": 22,
+   "score": 26,
    "bar": 12,
-   "outlets": 3
+   "outlets": 4
   },
   {
-   "key": "cyberattack-france-hit-mistral-november",
-   "headline": "France’s Mistral AI says it was hit by cyberattack in November",
-   "score": 21,
+   "key": "efforts-errors-homegrown-mounts-service",
+   "headline": "South Korea mounts 'all-out efforts' to fix errors in homegrown AI service",
+   "score": 23,
    "bar": 12,
-   "outlets": 3
+   "outlets": 4
   },
   {
    "key": "agents-consumers-details-share-watchdog",
    "headline": "UK watchdog tells consumers not to share bank details with AI agents",
-   "score": 19.1,
+   "score": 23.0,
    "bar": 12,
-   "outlets": 3
+   "outlets": 4
   }
  ]
 }
