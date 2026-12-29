@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-29T23:57:22+08:00",
+ "generated_myt": "2026-12-29T23:57:43+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52557627403",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261229-2356-google-reports-cyber-attack-on-two-of-it"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-29T23:13:19+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-29T23:57:43+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261229-2310-anthropic-ends-claude-data-collection-te"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/Dhic6AhDAlr/",
+   "story_id": "20261229-2356-google-reports-cyber-attack-on-two-of-it"
   }
  },
  "history": [
-  {
-   "at": "2026-12-29T16:02:58+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261229-1601-ihh-healthcare-operator-of-gleneagles-an"
-  },
   {
    "at": "2026-12-29T16:06:01+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 3.6,
+   "story_id": "20261229-2356-google-reports-cyber-attack-on-two-of-it"
+  },
+  {
+   "at": "2026-12-29T23:57:43+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/Dhic6AhDAlr/",
+   "secs": null,
    "story_id": "20261229-2356-google-reports-cyber-attack-on-two-of-it"
   }
  ]
