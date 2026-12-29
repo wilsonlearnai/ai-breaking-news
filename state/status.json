@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-29T11:21+08:00",
+ "generated_myt": "2026-12-29T11:46+08:00",
  "workflow_state": "active",
  "runs_1h": 13,
- "last_run_myt": "2026-12-29T11:20+08:00",
+ "last_run_myt": "2026-12-29T11:45+08:00",
  "runs_24h": 291,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 4,
-  "ready": 4
+  "ready": 5,
+  "held": 3
  },
  "stories": [
-  {
-   "at": "2026-12-28T11:21+08:00",
-   "status": "held",
-   "headline": "CNA Now: MAS alerts financial institutions after Maybank cyber breach, plus other news as it happens",
-   "why": "no real photo found for the poster"
-  },
   {
    "at": "2026-12-28T11:55+08:00",
    "status": "ready",
@@ -59,6 +53,12 @@
    "status": "held",
    "headline": "Ant Group-founded AI firm RobbyAnt raises $840 million in funding round",
    "why": "no real photo found for the poster"
+  },
+  {
+   "at": "2026-12-29T11:41+08:00",
+   "status": "ready",
+   "headline": "Endowus hit by data breach after security incident involving third-party vendor",
+   "why": ""
   }
  ],
  "failing_feeds": {},
