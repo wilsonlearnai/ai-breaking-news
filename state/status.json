@@ -1,14 +1,14 @@
 {
- "generated_myt": "2026-12-30T05:46+08:00",
+ "generated_myt": "2026-12-30T06:41+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-30T05:45+08:00",
+ "last_run_myt": "2026-12-30T06:40+08:00",
  "runs_24h": 291,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 9,
+  "held": 10,
   "ready": 4
  },
  "stories": [
@@ -89,6 +89,12 @@
    "status": "held",
    "headline": "US House panel sets February hearing with leading AI executives",
    "why": "Reviewer: slide 1 bad_photo: The picture is a Gothic-style building with a green arched door and stone lions. It is not the US Capitol or a recognisable congressional building, so it does not show a US congressional AI hearing. It reads as a random building and gives no sign of the story."
+  },
+  {
+   "at": "2026-12-30T06:26+08:00",
+   "status": "held",
+   "headline": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+   "why": "Reviewer: slide 1 bad_photo: The picture is an archaeological bone fragment with a scale bar ('5 cm') and an arrow, next to a close-up of a rock or bone surface. It has nothing to do with Anthropic, Claude Desktop or data collection, and it looks like a scientific figure from Wikimedia Commons."
   }
  ],
  "failing_feeds": {},
