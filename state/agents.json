@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-29T08:18:08+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52415281103",
+ "generated_myt": "2026-12-29T08:20:59+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52415975259",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-29T08:16:42+08:00",
-   "secs": 25.9,
-   "action": "Picked: UK watchdog tells consumers not to share bank details with AI agents (2 outlet(s), AI: policy 3/5)",
-   "story_id": "20261229-0816-uk-watchdog-tells-consumers-not-to-share"
+   "last_myt": "2026-12-29T08:20:59+08:00",
+   "secs": 14.7,
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Stocks are hit with a double-whammy: not breaking, analysis, fit 2, 1 outlet(s)",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-28T15:47:15+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 2.8,
-   "story_id": "20261228-1546-belgium-s-french-speaking-region-s-gover"
-  },
   {
    "at": "2026-12-28T15:47:35+08:00",
    "agent": "publisher",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261229-0816-uk-watchdog-tells-consumers-not-to-share"
+  },
+  {
+   "at": "2026-12-29T08:20:59+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Stocks are hit with a double-whammy: not breaking, analysis, fit 2, 1 outlet(s)",
+   "secs": 14.7,
+   "story_id": null
   }
  ]
 }
