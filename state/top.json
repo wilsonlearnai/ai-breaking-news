@@ -1,19 +1,19 @@
 {
- "generated_myt": "2026-12-30T05:10+08:00",
+ "generated_myt": "2026-12-30T05:16+08:00",
  "top": [
   {
    "key": "gemini-google-hacker-models-stole",
    "headline": "Google says a hacker stole code from two of its Gemini AI models",
-   "score": 64,
+   "score": 72,
    "bar": 12,
-   "outlets": 9
+   "outlets": 10
   },
   {
-   "key": "congress-others-safety-testify-zuckerberg",
+   "key": "altman-congress-others-testify-zuckerberg",
    "headline": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
-   "score": 36,
+   "score": 44,
    "bar": 12,
-   "outlets": 4
+   "outlets": 5
   },
   {
    "key": "founded-funding-million-raises-robbyant",
@@ -23,18 +23,18 @@
    "outlets": 5
   },
   {
+   "key": "blacklist-chinese-memory-pentagon-removes",
+   "headline": "US Removes Chinese Memory Firm CXMT From Pentagon Blacklist",
+   "score": 31,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
    "key": "charges-criminal-faces-megaspeed-singapore",
    "headline": "Megaspeed now faces criminal charges in Singapore",
    "score": 26,
    "bar": 12,
    "outlets": 3
-  },
-  {
-   "key": "expands-handle-million-probe-vehicles",
-   "headline": "US expands Tesla door handle probe to 3.7 million vehicles",
-   "score": 25,
-   "bar": 12,
-   "outlets": 4
   }
  ]
 }
