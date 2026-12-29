@@ -2,7 +2,7 @@ name: serper-check
 # Serper health check (nothing posted): push dryrun-requests/serpercheck-<n>.json. Result: docs/previews/_igcheck/serper-<n>.txt (key never printed)
 on:
   push:
-    branches: [main, serper-fix]
+    branches: [main]
     paths: ["dryrun-requests/serpercheck-*.json"]
 permissions:
   contents: write
