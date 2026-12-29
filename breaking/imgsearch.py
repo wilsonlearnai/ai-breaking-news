@@ -1,6 +1,6 @@
 """Real online photos for posters that have no good article photo (Wilson, 12 Dec: real photos only, never generated).
 find(query, out, who_ok=False) -> {"path","credit","_src"} or None.
-Order: Serper.dev google images (env SERPER_API_KEY, POST google.serper.dev/images), SerpAPI google_images (env SERPAPI_KEY, real Google Images results, credit = source domain), then keyless
+Order: Serper.dev google images (env SERPER_API_KEY, POST google.serper.dev/images; SerpAPI google_images is used ONLY when no Serper key is set) (env SERPAPI_KEY, real Google Images results, credit = source domain), then keyless
 Wikimedia Commons, then Openverse. Every candidate must be >=900px wide, landscape-ish, a real photo (not a flat logo/card),
 not a magazine cover, not from a watermarked stock site, and show no person (unless who_ok). Never raises."""
 import json, io, os, re, sys, urllib.request, urllib.parse, hashlib, pathlib
@@ -145,7 +145,7 @@ def find(query, out, who_ok, helpers, exclude=(), reject=None):
     out = pathlib.Path(out); toks = tokens(query)
     sources = []
     if os.environ.get("SERPER_API_KEY", "").strip(): sources.append(("serper", lambda: serper(query, os.environ["SERPER_API_KEY"].strip())))
-    if os.environ.get("SERPAPI_KEY", "").strip(): sources.append(("serpapi", lambda: serp(query, os.environ["SERPAPI_KEY"].strip())))
+    if os.environ.get("SERPAPI_KEY", "").strip() and not os.environ.get("SERPER_API_KEY", "").strip(): sources.append(("serpapi", lambda: serp(query, os.environ["SERPAPI_KEY"].strip())))
     sources += [("commons", lambda: commons(query)), ("openverse", lambda: openverse(query))]
     for name, fn in sources:
         try: cands = [c for c in fn() if c.get("url") and c["url"] not in exclude and c.get("page") not in exclude]

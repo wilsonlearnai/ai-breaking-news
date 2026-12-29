@@ -229,10 +229,15 @@ def poster_images(s, pool, out, src_txt):
     kind = s.get("front_kind") or "object"
     if not front and q:
         big = None if kind == "place" else (kind != "person")  # object: one big blob; place: any; person: usual rules
-        front = web_photo(q, out, reject=lambda im: not cutout.usable(im, big))  # one big whole subject, so it can be cut out
-        if front: cut = cutout.cut(Image.open(front["path"]), out / "cut_main.png", big)
+        ent = entity_of(s)
+        qs = list(dict.fromkeys(x for x in (q, ent, f"{ent} building" if ent and kind == "place" else "", f"{ent} headquarters" if ent else "") if x))  # the Writer's query first, then simpler wordings of the same subject
+        for qq in qs:
+            front = web_photo(qq, out, reject=lambda im: not cutout.usable(im, big))  # one big whole subject, so it can be cut out
+            if front: cut = cutout.cut(Image.open(front["path"]), out / "cut_main.png", big); break
         if not front:  # nothing cuts out cleanly: a plain full-bleed photo of the subject (no overlay)
-            front = web_photo(q, out)
+            for qq in qs:
+                front = web_photo(qq, out)
+                if front: break
         if not front:  # backup: the article's own photo (no face unless it is the named person; cropped logos are caught by the Reviewer)
             toks = imgsearch.tokens(q)
             front = next((p for p in pool if not p.get("who") and p.get("fit") != "contain" and any(t in (p.get("text", "") + p["_src"]).lower() for t in toks)), None)

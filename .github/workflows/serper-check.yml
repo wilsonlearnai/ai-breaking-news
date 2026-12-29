@@ -2,7 +2,7 @@ name: serper-check
 # Serper health check (nothing posted): push dryrun-requests/serpercheck-<n>.json. Result: docs/previews/_igcheck/serper-<n>.txt (key never printed)
 on:
   push:
-    branches: [main]
+    branches: [main, serper-fix]
     paths: ["dryrun-requests/serpercheck-*.json"]
 permissions:
   contents: write
@@ -21,7 +21,7 @@ jobs:
           SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
         run: |
           mkdir -p docs/previews/_igcheck
-          F=$(git diff --name-only HEAD~1 HEAD -- 'dryrun-requests/serpercheck-*.json' | tail -1)
+          F=$(git diff --name-only HEAD~1 HEAD -- 'dryrun-requests/serpercheck-*.json' | tail -1); export REQ="$F"
           N=$(basename "$F" .json)
           python - > "docs/previews/_igcheck/$N.txt" 2>&1 <<'PY'
           import os, json, sys, urllib.request
@@ -36,9 +36,12 @@ jobs:
           sys.path.insert(0, "breaking")
           import imgsearch, assemble
           import pathlib; pathlib.Path("/tmp/o").mkdir(exist_ok=True)
-          for q in ("Samsung Taylor Texas fab", "OpenAI headquarters"):
-              res = imgsearch.find(q, "/tmp/o", False, (assemble.fetch, assemble.flat_card, assemble.n_faces), set(), assemble.recently_used)
-              print(q, "->", res and {x: res[x] for x in ("credit", "_src", "score")})
+          qs = json.load(open(os.environ.get("REQ", "dryrun-requests/serpercheck-1.json"))).get("queries") or ["Samsung Taylor Texas fab"]
+          for q in qs:
+              for mode in ("plain", "cutout"):
+                  rj = assemble.recently_used if mode == "plain" else (lambda im: assemble.recently_used(im) or not __import__("cutout").usable(im, None))
+                  res = imgsearch.find(q, "/tmp/o", False, (assemble.fetch, assemble.flat_card, assemble.n_faces), set(), rj)
+                  print(q, mode, "->", res and {x: res[x] for x in ("credit", "_src", "score")})
           print("errors:", imgsearch.ERRORS)
           PY
           git config user.name "breaking-news-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
