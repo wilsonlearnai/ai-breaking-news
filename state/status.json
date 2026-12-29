@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-29T10:26+08:00",
+ "generated_myt": "2026-12-29T11:21+08:00",
  "workflow_state": "active",
- "runs_1h": 12,
- "last_run_myt": "2026-12-29T10:25+08:00",
- "runs_24h": 290,
+ "runs_1h": 13,
+ "last_run_myt": "2026-12-29T11:20+08:00",
+ "runs_24h": 291,
  "failed_runs_24h": 0,
- "avg_gap_min": 5.0,
+ "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "ready": 5,
-  "held": 4
+  "held": 4,
+  "ready": 4
  },
  "stories": [
-  {
-   "at": "2026-12-28T10:31+08:00",
-   "status": "ready",
-   "headline": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
-   "why": ""
-  },
   {
    "at": "2026-12-28T11:21+08:00",
    "status": "held",
