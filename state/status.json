@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-29T20:01+08:00",
+ "generated_myt": "2026-12-29T20:45+08:00",
  "workflow_state": "active",
- "runs_1h": 13,
- "last_run_myt": "2026-12-29T20:00+08:00",
+ "runs_1h": 12,
+ "last_run_myt": "2026-12-29T20:45+08:00",
  "runs_24h": 291,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 5,
-  "ready": 2
+  "held": 6,
+  "ready": 3
  },
  "stories": [
   {
@@ -53,6 +53,18 @@
    "status": "held",
    "headline": "Singapore’s IHH Healthcare Restricts Hospital Websites Post Cybersecurity Breach",
    "why": "no real photo found for the poster"
+  },
+  {
+   "at": "2026-12-29T20:10+08:00",
+   "status": "held",
+   "headline": "Singapore Pools becomes latest victim of data breach; almost 500,000 customers’ data compromised",
+   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
+  },
+  {
+   "at": "2026-12-29T20:15+08:00",
+   "status": "ready",
+   "headline": "Three Dutch banks limit service due to cybersecurity threats",
+   "why": ""
   }
  ],
  "failing_feeds": {},
