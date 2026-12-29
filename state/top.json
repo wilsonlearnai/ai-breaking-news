@@ -1,6 +1,13 @@
 {
- "generated_myt": "2026-12-29T11:21+08:00",
+ "generated_myt": "2026-12-29T11:25+08:00",
  "top": [
+  {
+   "key": "charges-criminal-faces-megaspeed-singapore",
+   "headline": "Megaspeed now faces criminal charges in Singapore",
+   "score": 54,
+   "bar": 12,
+   "outlets": 7
+  },
   {
    "key": "blacklist-chinese-linchpin-pentagon-removes",
    "headline": "US Removes Chinese Memory Linchpin CXMT from Pentagon Blacklist",
@@ -11,9 +18,9 @@
   {
    "key": "arrest-couple-cyberattacks-india-police",
    "headline": "India Police Arrest Couple After Banks Face Rash of Cyberattacks",
-   "score": 34,
+   "score": 26,
    "bar": 12,
-   "outlets": 5
+   "outlets": 4
   },
   {
    "key": "founded-funding-million-raises-robbyant",
@@ -26,13 +33,6 @@
    "key": "efforts-errors-homegrown-mounts-service",
    "headline": "South Korea mounts 'all-out efforts' to fix errors in homegrown AI service",
    "score": 23,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "cyberattack-hit-maybank-singapore",
-   "headline": "Maybank Singapore Hit By Cyberattack",
-   "score": 22,
    "bar": 12,
    "outlets": 4
   }
