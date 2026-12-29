@@ -1,11 +1,4 @@
 {
- "company-employees-genius-rival-worker": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 3,
-  "reason": "Feature on fired Apple workers forming a co-op; no concrete major new event.",
-  "outlets": 1
- },
  "expected-investors-openai-posting-retail": {
   "breaking": true,
   "type": "analysis",
@@ -2097,6 +2090,13 @@
   "type": "market",
   "audience_fit": 2,
   "reason": "Investing Club morning meeting commentary; vague reference to Alphabet AI breach, not a concrete report.",
+  "outlets": 1
+ },
+ "attack-before-heart-inflammation-spots": {
+  "breaking": true,
+  "type": "research",
+  "audience_fit": 3,
+  "reason": "New AI tool detects hidden heart inflammation in routine CT scans; exclusive, fresh research result.",
   "outlets": 1
  }
 }
