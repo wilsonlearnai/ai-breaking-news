@@ -1,18 +1,4 @@
 {
- "expected-investors-openai-posting-retail": {
-  "breaking": true,
-  "type": "analysis",
-  "audience_fit": 3,
-  "reason": "Job posting hints OpenAI courting retail investors before expected IPO; signal, not confirmed filing.",
-  "outlets": 1
- },
- "chatgpt-conversations-elevated-errors": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 4,
-  "reason": "Ongoing ChatGPT degraded performance affecting conversations; users seeing responses cut off.",
-  "outlets": 1
- },
  "election-global-post": {
   "breaking": false,
   "type": "pr",
@@ -2097,6 +2083,20 @@
   "type": "research",
   "audience_fit": 3,
   "reason": "New AI tool detects hidden heart inflammation in routine CT scans; exclusive, fresh research result.",
+  "outlets": 1
+ },
+ "2026-announced-december-latest-news": {
+  "breaking": false,
+  "type": "pr",
+  "audience_fit": 2,
+  "reason": "Monthly recap of Google AI updates, not a new event; marketing roundup.",
+  "outlets": 2
+ },
+ "2026-announcements-biggest-our": {
+  "breaking": false,
+  "type": "pr",
+  "audience_fit": 2,
+  "reason": "Year-in-review timeline of past Google announcements; recap, not new.",
   "outlets": 1
  }
 }
