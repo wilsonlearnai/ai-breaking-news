@@ -1,0 +1,43 @@
+{
+ "key": "anthropic-cybersecurity-desktops-scanned-turns",
+ "score": 22.5,
+ "outlets": 2,
+ "tech": 10,
+ "my": false,
+ "age_h": 0.5,
+ "headline": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+ "first_seen": "2026-12-29T21:57:03+00:00",
+ "sources": [
+  {
+   "outlet": "The Guardian",
+   "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+   "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+   "date": "2026-12-29T21:57:03+00:00",
+   "summary": "Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud prevention test from its Claude Desktop product that had scanned data on some users’ computers, the AI company stated this week. The tool, called Umber Finch, had caused controversy on social media after independent researchers found it was quietly collecting information from some Claude accounts. Anthropic also disclosed that it was deleting the data accu",
+   "image_url": "https://i.guim.co.uk/img/media/5a0726c71af19332d1a3095553ff3acc6e341a62/1043_0_5270_4216/master/5270.jpg?width=140&quality=85&auto=format&fit=max&s=2b419687828b47c2c71fe56585a333c1",
+   "readable": true,
+   "rel": 0.59
+  },
+  {
+   "outlet": "CNBC",
+   "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+   "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+   "date": "2026-12-29T22:24:58+00:00",
+   "summary": "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.59
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "Anthropic disabled Claude Desktop test that scanned users' device data, a privacy issue.",
+  "outlets": 2
+ }
+}

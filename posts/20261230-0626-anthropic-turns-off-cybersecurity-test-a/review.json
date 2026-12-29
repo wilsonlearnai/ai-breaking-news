@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and not cut off, and the hook is acceptable. The poster fails on the photo: it shows an unrelated archaeological bone figure with a scale bar instead of anything about Anthropic or Claude Desktop. Replace it before posting.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is an archaeological bone fragment with a scale bar ('5 cm') and an arrow, next to a close-up of a rock or bone surface. It has nothing to do with Anthropic, Claude Desktop or data collection, and it looks like a scientific figure from Wikimedia Commons.",
+   "fix": "Replace it with a relevant image, such as the Claude Desktop app or Anthropic's office or logo, shown in full and not cropped. Do not use unrelated science figures."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

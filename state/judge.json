@@ -1,18 +1,4 @@
 {
- "election-global-post": {
-  "breaking": false,
-  "type": "pr",
-  "audience_fit": 2,
-  "reason": "OpenAI self-published election report; retrospective, company messaging.",
-  "outlets": 1
- },
- "ardian-cybersecurity-incident-investment-manager": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 3,
-  "reason": "Major cybersecurity incident at Ardian, a large French investment firm, reported today.",
-  "outlets": 2
- },
  "anthropic-dictation-expands-language-support": {
   "breaking": false,
   "type": "launch",
@@ -2098,5 +2084,19 @@
   "audience_fit": 2,
   "reason": "Year-in-review timeline of past Google announcements; recap, not new.",
   "outlets": 1
+ },
+ "anthropic-cybersecurity-desktops-scanned-turns": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "Anthropic disabled Claude Desktop test that scanned users' device data, a privacy issue.",
+  "outlets": 2
+ },
+ "australian-generative-literary-multiple-wholesale": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Literary prize accusation of AI use; cultural story, denied, limited tech relevance.",
+  "outlets": 2
  }
 }

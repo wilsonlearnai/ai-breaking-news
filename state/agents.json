@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-30T05:06:10+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52613612567",
+ "generated_myt": "2026-12-30T06:27:51+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52627063386",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-30T05:06:10+08:00",
-   "secs": 15.5,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Cyber stocks are up on Alphabet's A: not breaking, market, fit 2, 1 outlet(s) | 60 of our biggest ann",
-   "story_id": null
+   "last_myt": "2026-12-30T06:26:28+08:00",
+   "secs": 23.8,
+   "action": "Picked: Anthropic turns off cybersecurity test after AI scanned users’ desktops (2 outlet(s), AI: security 5/5)",
+   "story_id": "20261230-0626-anthropic-turns-off-cybersecurity-test-a"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-30T00:42:50+08:00",
+   "last_myt": "2026-12-30T06:27:37+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261230-0041-us-house-panel-sets-february-hearing-wit"
+   "story_id": "20261230-0626-anthropic-turns-off-cybersecurity-test-a"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-30T00:42:50+08:00",
+   "last_myt": "2026-12-30T06:27:37+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261230-0041-us-house-panel-sets-february-hearing-wit"
+   "story_id": "20261230-0626-anthropic-turns-off-cybersecurity-test-a"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-30T00:42:37+08:00",
-   "secs": 23.7,
+   "last_myt": "2026-12-30T06:27:24+08:00",
+   "secs": 32.3,
    "action": "Rendered 1 slides",
-   "story_id": "20261230-0041-us-house-panel-sets-february-hearing-wit"
+   "story_id": "20261230-0626-anthropic-turns-off-cybersecurity-test-a"
   },
   "reviewer": {
    "status": "held",
-   "last_myt": "2026-12-30T00:43:11+08:00",
-   "secs": 4.8,
-   "action": "Held: slide 1 bad_photo: The picture is a Gothic-style building with a green arched door and stone lions. It is not the US Capitol or a recognisab",
-   "story_id": "20261230-0041-us-house-panel-sets-february-hearing-wit"
+   "last_myt": "2026-12-30T06:27:51+08:00",
+   "secs": 4.4,
+   "action": "Held: slide 1 bad_photo: The picture is an archaeological bone fragment with a scale bar ('5 cm') and an arrow, next to a close-up of a rock or bo",
+   "story_id": "20261230-0626-anthropic-turns-off-cybersecurity-test-a"
   },
   "publisher": {
    "status": "held",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-29T21:11:09+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Misinformation quickly circulates o: breaking, analysis, fit 3, 1 outlet(s) | UK jobs being ‘devoured",
-   "secs": 19.4,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-29T21:16:30+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "31/32 feeds ok · 1 candidate(s), AI judge: none approved | UK jobs being ‘devoured’ by AI, say: not breaking, analysis, fit 3, 1 outlet(s)",
-   "secs": 21.1,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-29T21:21:21+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Misinformation quickly circulates o: breaking, analysis, fit 3, 1 outlet(s) | UK jobs being ‘devoured",
-   "secs": 18.8,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-29T21:41:22+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | UK jobs being ‘devoured’ by AI, say: not breaking, analysis, fit 3, 1 outlet(s)",
-   "secs": 23.4,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-29T21:46:02+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Misinformation quickly circulates o: breaking, analysis, fit 3, 1 outlet(s) | UK jobs being ‘devoured",
-   "secs": 14.6,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-29T21:51:08+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | UK jobs being ‘devoured’ by AI, say: not breaking, analysis, fit 3, 1 outlet(s)",
-   "secs": 15.3,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-29T22:31:52+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Google says attacker stole code of two Gemini AI models in testing environment breach (2 outlet(s), AI: security 5/5)",
-   "secs": 51.3,
-   "story_id": "20261229-2231-google-says-attacker-stole-code-of-two-g"
-  },
-  {
-   "at": "2026-12-29T22:32:07+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single concrete fact is Google saying a hacker stole code of 2 Gemini models. · One poster states Google's confirmed bre",
-   "secs": 9.9,
-   "story_id": "20261229-2231-google-says-attacker-stole-code-of-two-g"
-  },
   {
    "at": "2026-12-29T22:32:07+08:00",
    "agent": "checker",
@@ -525,6 +461,70 @@
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Cyber stocks are up on Alphabet's A: not breaking, market, fit 2, 1 outlet(s) | 60 of our biggest ann",
    "secs": 15.5,
    "story_id": null
+  },
+  {
+   "at": "2026-12-30T06:26:28+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Anthropic turns off cybersecurity test after AI scanned users’ desktops (2 outlet(s), AI: security 5/5)",
+   "secs": 23.8,
+   "story_id": "20261230-0626-anthropic-turns-off-cybersecurity-test-a"
+  },
+  {
+   "at": "2026-12-30T06:26:43+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single fact is Anthropic ending the Claude Desktop test that ran on under 10% of accounts after · One standalone fact: A",
+   "secs": 10.0,
+   "story_id": "20261230-0626-anthropic-turns-off-cybersecurity-test-a"
+  },
+  {
+   "at": "2026-12-30T06:26:43+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'The test did not read your chats, documents, or an' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261230-0626-anthropic-turns-off-cybersecurity-test-a"
+  },
+  {
+   "at": "2026-12-30T06:27:24+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 32.3,
+   "story_id": "20261230-0626-anthropic-turns-off-cybersecurity-test-a"
+  },
+  {
+   "at": "2026-12-30T06:27:29+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'The test did not read your chats, documents, o",
+   "secs": 4.4,
+   "story_id": "20261230-0626-anthropic-turns-off-cybersecurity-test-a"
+  },
+  {
+   "at": "2026-12-30T06:27:37+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261230-0626-anthropic-turns-off-cybersecurity-test-a"
+  },
+  {
+   "at": "2026-12-30T06:27:37+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261230-0626-anthropic-turns-off-cybersecurity-test-a"
+  },
+  {
+   "at": "2026-12-30T06:27:51+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Held: slide 1 bad_photo: The picture is an archaeological bone fragment with a scale bar ('5 cm') and an arrow, next to a close-up of a rock or bo",
+   "secs": 4.4,
+   "story_id": "20261230-0626-anthropic-turns-off-cybersecurity-test-a"
   }
  ]
 }

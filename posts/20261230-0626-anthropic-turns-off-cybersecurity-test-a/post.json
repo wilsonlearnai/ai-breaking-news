@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "30 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Anthropic 关闭\nClaude Desktop\n数据收集测试",
+   "layout": "poster",
+   "source": "The Guardian / CNBC",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261230-0626-anthropic-turns-off-cybersecurity-test-a/web_231888e1.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/4/49/Anthropic_cut_marks_in_extinct_megafauna_bones_from_the_Pampean_region_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

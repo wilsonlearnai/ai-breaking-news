@@ -1,0 +1,82 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single fact is Anthropic ending the Claude Desktop test that ran on under 10% of accounts after privacy backlash.",
+ "slide_plan_reason": "One standalone fact: Anthropic switched off the fraud test and is deleting the data.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Anthropic 关闭\nClaude Desktop\n数据收集测试",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Guardian / CNBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Claude Desktop app Anthropic",
+   "bg_query": "Anthropic headquarters San Francisco",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月29日 —— Anthropic 宣布关闭 Claude Desktop 的一项防欺诈测试，并删除测试期间收集的数据。",
+  "Anthropic 表示，该测试在 12月15日至12月27日期间，运行于不到 10% 的 Free、Pro、Max 和 Ultra 账户。Team 和 Enterprise 账户没有运行这项测试。",
+  "Anthropic 在声明中说：「The test did not read your chats, documents, or anything you typed.」",
+  "Anthropic 也承认，该代码「broader than the test required」，并表示未来进行类似测试时会对用户更透明。",
+  "此前，CrowdStrike CEO George Kurtz 在 X 上发文批评，称「Trust. Earned in drips. Lost in buckets.」",
+  "来源：The Guardian / CNBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Anthropic"
+ ],
+ "facts": [
+  {
+   "claim": "Anthropic disabled the fraud prevention test on Claude Desktop",
+   "verbatim": "Anthropic disabled a fraud prevention test that collected information from some Claude Desktop users.",
+   "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
+  },
+  {
+   "claim": "Test ran on under 10% of accounts between Dec. 15 and Dec. 27 on Free, Pro, Max, Ultra",
+   "verbatim": "the tool ran on less than 10% of Free, Pro, Max and Ultra accounts between Dec. 15 and Dec. 27",
+   "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
+  },
+  {
+   "claim": "Not run on Team and Enterprise; data deleted",
+   "verbatim": "Anthropic said it will delete the data collected and noted that the test did not run on Team and Enterprise accounts.",
+   "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
+  },
+  {
+   "claim": "Quote on chats and documents",
+   "verbatim": "The test did not read your chats, documents, or anything you typed.",
+   "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
+  },
+  {
+   "claim": "Code broader than required; more transparency",
+   "verbatim": "this code was broader than the test required, and could have allowed for access to data that we did not collect",
+   "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
+  },
+  {
+   "claim": "Kurtz quote",
+   "verbatim": "Trust. Earned in drips. Lost in buckets.",
+   "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
+  },
+  {
+   "claim": "Kurtz is CrowdStrike CEO and posted on X Monday",
+   "verbatim": "CrowdStrike CEO George Kurtz offered an even starker warning in a post on X on Monday",
+   "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
+  }
+ ]
+}
