@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-29T11:51:10+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52444033012",
+ "generated_myt": "2026-12-29T12:31:32+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52449198487",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-29T11:51:10+08:00",
-   "secs": 19.4,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "status": "ok",
+   "last_myt": "2026-12-29T12:31:32+08:00",
+   "secs": 32.3,
+   "action": "32/32 feeds ok · no story above the bar",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-29T01:16:47+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is that 4 US states' attorneys general sued AI companies including OpenAI · One poster: 4 state a",
-   "secs": 16.6,
-   "story_id": "20261229-0115-former-openai-anthropic-researchers-deta"
-  },
   {
    "at": "2026-12-29T01:16:47+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "skipped",
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 19.4,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-29T12:31:32+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · no story above the bar",
+   "secs": 32.3,
    "story_id": null
   }
  ]
