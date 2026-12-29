@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-29T08:45+08:00",
+ "generated_myt": "2026-12-29T08:50+08:00",
  "top": [
   {
    "key": "chinese-companies-military-pentagon-removes",
@@ -16,9 +16,16 @@
    "outlets": 4
   },
   {
-   "key": "cyberattack-france-mistral-november-was",
+   "key": "cyberattack-france-hit-mistral-november",
    "headline": "France’s Mistral AI says it was hit by cyberattack in November",
    "score": 25,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "agents-consumers-details-tells-watchdog",
+   "headline": "UK watchdog tells consumers not to share bank details with AI agents",
+   "score": 24.3,
    "bar": 12,
    "outlets": 4
   },
@@ -28,13 +35,6 @@
    "score": 23,
    "bar": 12,
    "outlets": 4
-  },
-  {
-   "key": "anthropic-documents-openai-researchers-standards",
-   "headline": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
-   "score": 22.1,
-   "bar": 12,
-   "outlets": 3
   }
  ]
 }
