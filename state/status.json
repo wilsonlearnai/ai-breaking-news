@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-29T15:26+08:00",
+ "generated_myt": "2026-12-29T16:21+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-29T15:25+08:00",
+ "last_run_myt": "2026-12-29T16:20+08:00",
  "runs_24h": 291,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "ready": 3,
-  "held": 3
+  "held": 5,
+  "ready": 2
  },
  "stories": [
-  {
-   "at": "2026-12-28T15:46+08:00",
-   "status": "ready",
-   "headline": "Belgium's French speaking region's government hit by major cybersecurity incident",
-   "why": ""
-  },
   {
    "at": "2026-12-29T01:15+08:00",
    "status": "held",
@@ -47,6 +41,18 @@
    "status": "ready",
    "headline": "Endowus hit by data breach after security incident involving third-party vendor",
    "why": ""
+  },
+  {
+   "at": "2026-12-29T16:01+08:00",
+   "status": "held",
+   "headline": "IHH Healthcare, operator of Gleneagles and Mount Elizabeth hospitals, reports unauthorised website access",
+   "why": "no real photo found for the poster"
+  },
+  {
+   "at": "2026-12-29T16:11+08:00",
+   "status": "held",
+   "headline": "Singapore’s IHH Healthcare Restricts Hospital Websites Post Cybersecurity Breach",
+   "why": "no real photo found for the poster"
   }
  ],
  "failing_feeds": {},
