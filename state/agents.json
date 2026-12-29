@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-29T20:17:18+08:00",
+ "generated_myt": "2026-12-29T20:17:38+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52518438144",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261229-2015-three-dutch-banks-limit-service-due-to-c"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-29T20:11:47+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-29T20:17:38+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261229-2010-singapore-pools-becomes-latest-victim-of"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhiDuNJmOsB/",
+   "story_id": "20261229-2015-three-dutch-banks-limit-service-due-to-c"
   }
  },
  "history": [
-  {
-   "at": "2026-12-29T09:16:28+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "31/32 feeds ok · 1 candidate(s), AI judge: none approved | Stocks are hit with a double-whammy: not breaking, analysis, fit 2, 1 outlet(s)",
-   "secs": 21.1,
-   "story_id": null
-  },
   {
    "at": "2026-12-29T09:21:06+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 3.3,
+   "story_id": "20261229-2015-three-dutch-banks-limit-service-due-to-c"
+  },
+  {
+   "at": "2026-12-29T20:17:38+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhiDuNJmOsB/",
+   "secs": null,
    "story_id": "20261229-2015-three-dutch-banks-limit-service-due-to-c"
   }
  ]
