@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-29T14:06:03+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52461449811",
+ "generated_myt": "2026-12-29T14:50:42+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52466248539",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-29T14:06:03+08:00",
-   "secs": 15.5,
-   "action": "32/32 feeds ok · no story above the bar",
+   "last_myt": "2026-12-29T14:50:42+08:00",
+   "secs": 563.9,
+   "action": "24/32 feeds ok · no story above the bar",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-29T01:17:40+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The picture is a ghosted double image. The OpenAI and Anthropic building photos are blended into one",
-   "secs": 5.3,
-   "story_id": "20261229-0115-former-openai-anthropic-researchers-deta"
-  },
   {
    "at": "2026-12-29T01:17:51+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · no story above the bar",
    "secs": 15.5,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-29T14:50:42+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "24/32 feeds ok · no story above the bar",
+   "secs": 563.9,
    "story_id": null
   }
  ]
