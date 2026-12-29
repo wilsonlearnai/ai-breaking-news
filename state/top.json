@@ -1,6 +1,13 @@
 {
- "generated_myt": "2026-12-29T10:20+08:00",
+ "generated_myt": "2026-12-29T10:25+08:00",
  "top": [
+  {
+   "key": "breach-maybank-singapore-transfers-unauthorised",
+   "headline": "Singapore cyber breach led to unauthorised transfers, says Maybank",
+   "score": 34,
+   "bar": 12,
+   "outlets": 5
+  },
   {
    "key": "blacklist-chinese-linchpin-pentagon-removes",
    "headline": "US Removes Chinese Memory Linchpin CXMT from Pentagon Blacklist",
@@ -9,14 +16,7 @@
    "outlets": 4
   },
   {
-   "key": "breach-maybank-singapore-transfers-unauthorised",
-   "headline": "Singapore cyber breach led to unauthorised transfers, says Maybank",
-   "score": 27,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "arrest-banks-couple-cyberattacks-police",
+   "key": "arrest-couple-cyberattacks-india-police",
    "headline": "India Police Arrest Couple After Banks Face Rash of Cyberattacks",
    "score": 26,
    "bar": 12,
@@ -25,7 +25,7 @@
   {
    "key": "founded-funding-million-raises-robbyant",
    "headline": "Ant Group-founded AI firm RobbyAnt raises $840 million in funding round",
-   "score": 24.7,
+   "score": 24.6,
    "bar": 12,
    "outlets": 3
   },
