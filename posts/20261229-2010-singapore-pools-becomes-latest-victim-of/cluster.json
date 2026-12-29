@@ -1,0 +1,53 @@
+{
+ "key": "becomes-compromised-customers-latest-singapore",
+ "score": 21.3,
+ "outlets": 3,
+ "tech": 3,
+ "my": false,
+ "age_h": 1.7,
+ "headline": "Singapore Pools becomes latest victim of data breach; almost 500,000 customers’ data compromised",
+ "first_seen": "2026-12-29T10:30:00+00:00",
+ "sources": [
+  {
+   "outlet": "Straits Times Tech",
+   "title": "Singapore Pools becomes latest victim of data breach; almost 500,000 customers’ data compromised",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNN0xEMGg4bjhKNnliTVJlZ3FlOHh2SGd4ckk2YnExR19obVUwTFBFTXFVb1hRTjNlSXFGYld4ZmRONlhkalIzZlhzSVk3UDlpSk4xQjM2NnUwTnBfTnMtQ0ZUaklDWWpMTVNoRTM0U29jd1BqMlo4TEpubDRGTUVSV1QwWFJ5U2UtMkQ3VVRPMUlSNGk1THYzdHpfSjBzQWpvTFQ5VXc4SXFmZkhRUEVqVEt5NU43eFFVc2phckdrSUMyOVFPa2w3SjZB?oc=5",
+   "date": "2026-12-29T10:30:00+00:00",
+   "summary": "Singapore Pools becomes latest victim of data breach; almost 500,000 customers’ data compromised The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.84
+  },
+  {
+   "outlet": "The Star",
+   "title": "Singapore Pools becomes latest victim of data breach; almost 500,000 customers’ data compromised",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOU2lQeUt0MmItNzFWNDFzakswU1E1eDdiNTMtM01CcW8zOWYyR2s2R3NIQUozeWtaaUpjU1FSZzV1QTc3eUhDTmdhQzlzUUlPY1RmaVh0Qy10TUdBZXRqT2FOQm5DRG1takY2aE1DZm5zUE5LRUI5YXUxMHNIb3NNZ3hodXJ4SEpNTXJocWl3RHBDUURKb2NHUDBsZG92bHFYQzdESDRqUTVMaTNzcG04MjBxRWQ3ck82MWI1blBsQnhtc3VJcHBhLTVaNXpHTDlPZWprUk05cVNNelA5N00ybGpycTR5Q3ljbGpNRA?oc=5",
+   "date": "2026-12-29T11:47:00+00:00",
+   "summary": "Singapore Pools becomes latest victim of data breach; almost 500,000 customers’ data compromised The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.84
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "About 494,000 Singapore Pools users’ data compromised in cybersecurity incident",
+   "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356",
+   "date": "2026-12-29T12:08:56+00:00",
+   "summary": "Names, identification numbers, residential addresses, dates of birth and nationalities were among the information accessed without authorisation.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--o3zCwP41--/c_crop,h_1125,w_2000,x_0,y_1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/02/12/istock-472044935_mod.jpg?itok=HCy5_JTK",
+   "readable": true,
+   "rel": 0.51
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Data breach exposing nearly 500,000 Singapore Pools customers, regional relevance, very recent.",
+  "outlets": 3
+ }
+}

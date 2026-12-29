@@ -1,34 +1,34 @@
 {
- "generated_myt": "2026-12-29T18:21:25+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52499789270",
+ "generated_myt": "2026-12-29T20:11:42+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52517606579",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-29T18:21:25+08:00",
-   "secs": 29.5,
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | UK jobs being ‘devoured’ by AI, say: not breaking, analysis, fit 3, 1 outlet(s)",
-   "story_id": null
+   "last_myt": "2026-12-29T20:11:11+08:00",
+   "secs": 25.5,
+   "action": "Picked: Singapore Pools becomes latest victim of data breach; almost 500,000 customers’ data compr (3 outlet(s), AI: security 4/5)",
+   "story_id": "20261229-2010-singapore-pools-becomes-latest-victim-of"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-29T16:12:49+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261229-1611-singapore-s-ihh-healthcare-restricts-hos"
+   "last_myt": "2026-12-29T20:11:28+08:00",
+   "secs": 10.8,
+   "action": "Wrote 1 poster + caption (numbers · 约 494,000 名用户数据外泄是最具体的单一事实。 · 一张海报只讲 Singapore Pools 约 494,000 用户数据外泄。)",
+   "story_id": "20261229-2010-singapore-pools-becomes-latest-victim-of"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-29T16:12:49+08:00",
+   "last_myt": "2026-12-29T20:11:28+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261229-1611-singapore-s-ihh-healthcare-restricts-hos"
+   "story_id": "20261229-2010-singapore-pools-becomes-latest-victim-of"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-29T16:12:51+08:00",
-   "secs": 2.7,
-   "action": "no real photo found for the poster",
-   "story_id": "20261229-1611-singapore-s-ihh-healthcare-restricts-hos"
+   "last_myt": "2026-12-29T20:11:42+08:00",
+   "secs": 3.7,
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "story_id": "20261229-2010-singapore-pools-becomes-latest-victim-of"
   },
   "reviewer": {
    "status": "error",
@@ -46,38 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-29T08:18:02+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.1,
-   "story_id": "20261229-0816-uk-watchdog-tells-consumers-not-to-share"
-  },
-  {
-   "at": "2026-12-29T08:18:08+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261229-0816-uk-watchdog-tells-consumers-not-to-share"
-  },
-  {
-   "at": "2026-12-29T08:20:59+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Stocks are hit with a double-whammy: not breaking, analysis, fit 2, 1 outlet(s)",
-   "secs": 14.7,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-29T08:32:08+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: US removes CXMT from Pentagon’s list of Chinese military companies (4 outlet(s), AI: policy 4/5)",
-   "secs": 32.9,
-   "story_id": "20261229-0831-us-removes-cxmt-from-pentagon-s-list-of"
-  },
   {
    "at": "2026-12-29T08:32:23+08:00",
    "agent": "writer",
@@ -525,6 +493,38 @@
    "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | UK jobs being ‘devoured’ by AI, say: not breaking, analysis, fit 3, 1 outlet(s)",
    "secs": 29.5,
    "story_id": null
+  },
+  {
+   "at": "2026-12-29T20:11:11+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Singapore Pools becomes latest victim of data breach; almost 500,000 customers’ data compr (3 outlet(s), AI: security 4/5)",
+   "secs": 25.5,
+   "story_id": "20261229-2010-singapore-pools-becomes-latest-victim-of"
+  },
+  {
+   "at": "2026-12-29T20:11:28+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · 约 494,000 名用户数据外泄是最具体的单一事实。 · 一张海报只讲 Singapore Pools 约 494,000 用户数据外泄。)",
+   "secs": 10.8,
+   "story_id": "20261229-2010-singapore-pools-becomes-latest-victim-of"
+  },
+  {
+   "at": "2026-12-29T20:11:28+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261229-2010-singapore-pools-becomes-latest-victim-of"
+  },
+  {
+   "at": "2026-12-29T20:11:42+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo",
+   "secs": 3.7,
+   "story_id": "20261229-2010-singapore-pools-becomes-latest-victim-of"
   }
  ]
 }

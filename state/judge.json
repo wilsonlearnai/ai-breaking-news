@@ -1,18 +1,4 @@
 {
- "achievable-andy-britain-burnham-year": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 1,
-  "reason": "UK political plan explainer, no tech angle.",
-  "outlets": 3
- },
- "activity-charles-cybersecurity-suspicious-thinkorswim": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 3,
-  "reason": "Schwab Thinkorswim outage tied to suspicious activity found in cybersecurity review.",
-  "outlets": 2
- },
  "government-involvement-opposition-overwhelming-picking": {
   "breaking": false,
   "type": "analysis",
@@ -2098,5 +2084,19 @@
   "audience_fit": 3,
   "reason": "Reed boss says AI devouring UK jobs; graduate ads down near 80%.",
   "outlets": 1
+ },
+ "becomes-compromised-customers-latest-singapore": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Data breach exposing nearly 500,000 Singapore Pools customers, regional relevance, very recent.",
+  "outlets": 3
+ },
+ "banks-cybersecurity-service-threats-three": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Three Dutch banks limit services due to cybersecurity threats, happening now.",
+  "outlets": 2
  }
 }

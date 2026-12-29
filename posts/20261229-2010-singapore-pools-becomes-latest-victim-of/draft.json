@@ -1,0 +1,97 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "约 494,000 名用户数据外泄是最具体的单一事实。",
+ "slide_plan_reason": "一张海报只讲 Singapore Pools 约 494,000 用户数据外泄。",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Singapore Pools\n49.4万用户\n数据外泄",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Singapore Pools branch",
+   "bg_query": "Singapore Pools website",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "新加坡，12月29日 —— Singapore Pools 宣布，约 494,000 名用户的个人数据在一起网络安全事件中外泄。",
+  "事件涉及用于开设或重新启用账户时验证身份的系统。被访问的资料包括姓名、身份证号码、住址、出生日期和国籍，另有约 500 份客户提交的证明文件被访问。",
+  "Singapore Pools 表示，没有发现客户的投注账户、密码或账户余额外泄的证据，也没有未经授权投注或金融交易的证据。",
+  "Singapore Pools 说，事件于 12月26日 被发现，威胁在当天晚上 11.45pm 被控制。受影响的 Customer Onboarding Module 系统已暂停，调查仍在进行。",
+  "通过 Singpass 验证的用户不受影响。Singapore Pools 将在周三以电邮通知受影响客户。",
+  "来源：CNA"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#数据外泄"
+ ],
+ "facts": [
+  {
+   "claim": "约 494,000 名用户数据外泄",
+   "verbatim": "About 494,000 Singapore Pools users’ data compromised in cybersecurity incident",
+   "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356"
+  },
+  {
+   "claim": "Singapore Pools 于 12月29日 表示，事件涉及身份验证系统",
+   "verbatim": "involving a system used to verify their identities when opening or reactivating accounts, the betting operator said on Tuesday (Dec 29).",
+   "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356"
+  },
+  {
+   "claim": "被访问的资料类型",
+   "verbatim": "the information accessed including names, identification numbers, residential addresses, dates of birth and nationalities.",
+   "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356"
+  },
+  {
+   "claim": "约 500 份证明文件被访问",
+   "verbatim": "About 500 supporting documents submitted by customers during their account applications were also accessed.",
+   "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356"
+  },
+  {
+   "claim": "使用 Singpass 的用户不受影响",
+   "verbatim": "Those who used Singpass for verification are not affected, it said.",
+   "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356"
+  },
+  {
+   "claim": "没有发现投注账户等外泄证据",
+   "verbatim": "We have found no evidence that customers’ betting accounts, passwords or account balances were compromised.",
+   "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356"
+  },
+  {
+   "claim": "威胁在 12月26日 11.45pm 被控制",
+   "verbatim": "The operator said the threat was contained at 11.45pm on Dec 26.",
+   "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356"
+  },
+  {
+   "claim": "系统已暂停，调查继续",
+   "verbatim": "Singapore Pools said it had suspended the affected system, known as the Customer Onboarding Module, and investigations continue.",
+   "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356"
+  },
+  {
+   "claim": "周三以电邮通知客户",
+   "verbatim": "Singapore Pools will notify affected customers by email on Wednesday to explain the situation and offer assistance.",
+   "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356"
+  },
+  {
+   "claim": "事件于 12月26日 被发现",
+   "verbatim": "it detected the incident on Dec 26, with the information accessed",
+   "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356"
+  }
+ ]
+}
