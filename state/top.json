@@ -1,13 +1,6 @@
 {
- "generated_myt": "2026-12-29T08:31+08:00",
+ "generated_myt": "2026-12-29T08:35+08:00",
  "top": [
-  {
-   "key": "france-incident-mistral-sandboxes-security",
-   "headline": "France's Mistral says security incident hit sandboxes",
-   "score": 33,
-   "bar": 12,
-   "outlets": 5
-  },
   {
    "key": "chinese-companies-military-pentagon-removes",
    "headline": "US removes CXMT from Pentagon’s list of Chinese military companies",
@@ -16,9 +9,16 @@
    "outlets": 4
   },
   {
-   "key": "breached-electronics-infiltrating-samsung-systems",
+   "key": "breached-electronics-hackers-infiltrating-systems",
    "headline": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
    "score": 27,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "cyberattack-france-mistral-november-was",
+   "headline": "France’s Mistral AI says it was hit by cyberattack in November",
+   "score": 25,
    "bar": 12,
    "outlets": 4
   },
@@ -30,9 +30,9 @@
    "outlets": 4
   },
   {
-   "key": "anthropic-documents-effort-researchers-standards",
+   "key": "anthropic-detail-documents-researchers-standards",
    "headline": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
-   "score": 22.3,
+   "score": 22.2,
    "bar": 12,
    "outlets": 3
   }

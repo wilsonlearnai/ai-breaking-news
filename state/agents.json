@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-29T08:33:24+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52417397761",
+ "generated_myt": "2026-12-29T08:36:08+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52418080198",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-29T08:32:08+08:00",
-   "secs": 32.9,
-   "action": "Picked: US removes CXMT from Pentagon’s list of Chinese military companies (4 outlet(s), AI: policy 4/5)",
-   "story_id": "20261229-0831-us-removes-cxmt-from-pentagon-s-list-of"
+   "status": "skipped",
+   "last_myt": "2026-12-29T08:36:08+08:00",
+   "secs": 19.8,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-28T19:11:53+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Swisscom CEO says cyberattacks have: not breaking, security, fit 2, 4 outlet(s) | Focus: Global banks",
-   "secs": 41.2,
-   "story_id": null
-  },
   {
    "at": "2026-12-28T19:31:36+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhgzIbCjTG5/",
    "secs": null,
    "story_id": "20261229-0831-us-removes-cxmt-from-pentagon-s-list-of"
+  },
+  {
+   "at": "2026-12-29T08:36:08+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 19.8,
+   "story_id": null
   }
  ]
 }
