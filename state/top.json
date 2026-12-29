@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-29T23:31+08:00",
+ "generated_myt": "2026-12-29T23:35+08:00",
  "top": [
   {
-   "key": "attacker-breach-gemini-google-models",
-   "headline": "Google says attacker stole code of two Gemini AI models in data breach",
-   "score": 42.8,
+   "key": "attacker-environment-gemini-models-testing",
+   "headline": "Google says attacker stole code of two Gemini AI models in testing environment breach",
+   "score": 50.8,
    "bar": 12,
-   "outlets": 6
+   "outlets": 7
   },
   {
    "key": "blacklist-chinese-memory-pentagon-removes",
@@ -30,7 +30,7 @@
    "outlets": 5
   },
   {
-   "key": "expands-handle-million-tesla-vehicles",
+   "key": "expands-handle-million-probe-vehicles",
    "headline": "US expands Tesla door handle probe to 3.7 million vehicles",
    "score": 25,
    "bar": 12,
