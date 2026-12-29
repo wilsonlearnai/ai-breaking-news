@@ -1874,5 +1874,12 @@
   "status": "held",
   "headline": "Google says attacker stole code of two Gemini AI models in testing environment breach",
   "why": "Reviewer: slide 1 bad_photo: The photo is a close-up of the Google wordmark sign. The final 'e' is cut off at the right edge, and the sign is cropped at the left too. A cropped logo as the main picture looks unfinished."
+ },
+ {
+  "id": "20261229-2310-anthropic-ends-claude-data-collection-te",
+  "at": "2026-12-29T23:10+08:00",
+  "status": "held",
+  "headline": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+  "why": "HOLD: - caption has an untranslated English phrase: 'We will find ways to be more transparent with user' (translate it into Chinese) | Reviewer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'We will find ways to be more transparent with user' (translate it into Chinese); slide 1 bad_photo: The picture is a photo of a typed physics paper (cosmological constant and anthropic principle). It has nothing to do with Ant"
  }
 ]

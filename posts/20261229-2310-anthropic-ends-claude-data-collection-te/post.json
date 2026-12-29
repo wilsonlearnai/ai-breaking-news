@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "29 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Anthropic 删除\nClaude 测试数据\n涉不到 10% 账户",
+   "layout": "poster",
+   "source": "CNBC",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261229-2310-anthropic-ends-claude-data-collection-te/web_bbb8983a.jpg",
+   "credit": "图片：sciencemuseum",
+   "_src": "https://collection.sciencemuseumgroup.org.uk/objects/co8796012/scientific-publication-the-cosmological-constant-and-the-weak-anthropic-principle",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

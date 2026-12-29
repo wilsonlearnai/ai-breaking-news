@@ -1,11 +1,4 @@
 {
- "firm-israeli-spyware-users-wechat": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 4,
-  "reason": "Spyware firm Candiru used AI to exploit WeChat vulnerability, researchers say.",
-  "outlets": 2
- },
  "across-devices-spotify-stream-upload": {
   "breaking": true,
   "type": "launch",
@@ -2098,5 +2091,12 @@
   "audience_fit": 5,
   "reason": "Google confirms breach where attacker stole code of two Gemini AI models, reported just now.",
   "outlets": 2
+ },
+ "anthropic-backlash-collection-desktops-privacy": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Anthropic halts Claude Desktop device-data collection test after privacy backlash; affects users' privacy.",
+  "outlets": 1
  }
 }

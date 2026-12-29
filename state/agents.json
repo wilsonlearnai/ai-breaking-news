@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-29T22:36:03+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52542709054",
+ "generated_myt": "2026-12-29T23:13:08+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52549151558",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-29T22:36:03+08:00",
-   "secs": 14.5,
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | UK jobs being ‘devoured’ by AI, say: not breaking, analysis, fit 3, 1 outlet(s)",
-   "story_id": null
+   "last_myt": "2026-12-29T23:11:20+08:00",
+   "secs": 25.3,
+   "action": "Picked: Anthropic ends Claude data collection test from desktops after privacy backlash (1 outlet(s), AI: policy 4/5)",
+   "story_id": "20261229-2310-anthropic-ends-claude-data-collection-te"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-29T22:32:46+08:00",
+   "last_myt": "2026-12-29T23:12:55+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261229-2231-google-says-attacker-stole-code-of-two-g"
+   "story_id": "20261229-2310-anthropic-ends-claude-data-collection-te"
   },
   "checker": {
-   "status": "ok",
-   "last_myt": "2026-12-29T22:32:07+08:00",
+   "status": "held",
+   "last_myt": "2026-12-29T23:12:55+08:00",
    "secs": 0.0,
-   "action": "All facts found in sources",
-   "story_id": "20261229-2231-google-says-attacker-stole-code-of-two-g"
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'We will find ways to be more transparent with user' (translate it into Chinese)",
+   "story_id": "20261229-2310-anthropic-ends-claude-data-collection-te"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-29T22:32:36+08:00",
-   "secs": 17.3,
+   "last_myt": "2026-12-29T23:12:42+08:00",
+   "secs": 51.7,
    "action": "Rendered 1 slides",
-   "story_id": "20261229-2231-google-says-attacker-stole-code-of-two-g"
+   "story_id": "20261229-2310-anthropic-ends-claude-data-collection-te"
   },
   "reviewer": {
    "status": "held",
-   "last_myt": "2026-12-29T22:33:05+08:00",
-   "secs": 4.5,
-   "action": "Held: slide 1 bad_photo: The photo is a close-up of the Google wordmark sign. The final 'e' is cut off at the right edge, and the sign is cropped",
-   "story_id": "20261229-2231-google-says-attacker-stole-code-of-two-g"
+   "last_myt": "2026-12-29T23:13:08+08:00",
+   "secs": 3.8,
+   "action": "Held: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'We will find ways to be more transparent with user' (translate it",
+   "story_id": "20261229-2310-anthropic-ends-claude-data-collection-te"
   },
   "publisher": {
    "status": "held",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-29T11:42:32+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 2.6,
-   "story_id": "20261229-1141-endowus-hit-by-data-breach-after-securit"
-  },
-  {
-   "at": "2026-12-29T11:42:51+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhhIzx8DQ_E/",
-   "secs": null,
-   "story_id": "20261229-1141-endowus-hit-by-data-breach-after-securit"
-  },
-  {
-   "at": "2026-12-29T11:51:10+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 19.4,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-29T12:31:32+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · no story above the bar",
-   "secs": 32.3,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-29T14:00:49+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "24/32 feeds ok · no story above the bar",
-   "secs": 562.3,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-29T14:06:03+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · no story above the bar",
-   "secs": 15.5,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-29T14:50:42+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "24/32 feeds ok · no story above the bar",
-   "secs": 563.9,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-29T14:56:01+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · no story above the bar",
-   "secs": 15.0,
-   "story_id": null
-  },
   {
    "at": "2026-12-29T16:01:27+08:00",
    "agent": "scout",
@@ -525,6 +461,70 @@
    "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | UK jobs being ‘devoured’ by AI, say: not breaking, analysis, fit 3, 1 outlet(s)",
    "secs": 14.5,
    "story_id": null
+  },
+  {
+   "at": "2026-12-29T23:11:20+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Anthropic ends Claude data collection test from desktops after privacy backlash (1 outlet(s), AI: policy 4/5)",
+   "secs": 25.3,
+   "story_id": "20261229-2310-anthropic-ends-claude-data-collection-te"
+  },
+  {
+   "at": "2026-12-29T23:11:40+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · Anthropic stopping the Claude Desktop test and deleting data after privacy criticism is the single s · One poster: Anthropic",
+   "secs": 14.3,
+   "story_id": "20261229-2310-anthropic-ends-claude-data-collection-te"
+  },
+  {
+   "at": "2026-12-29T23:11:40+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'did not read your chats, documents, or anything yo' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261229-2310-anthropic-ends-claude-data-collection-te"
+  },
+  {
+   "at": "2026-12-29T23:12:42+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 51.7,
+   "story_id": "20261229-2310-anthropic-ends-claude-data-collection-te"
+  },
+  {
+   "at": "2026-12-29T23:12:46+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'did not read your chats, documents, or anythin",
+   "secs": 3.9,
+   "story_id": "20261229-2310-anthropic-ends-claude-data-collection-te"
+  },
+  {
+   "at": "2026-12-29T23:12:55+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261229-2310-anthropic-ends-claude-data-collection-te"
+  },
+  {
+   "at": "2026-12-29T23:12:55+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'We will find ways to be more transparent with user' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261229-2310-anthropic-ends-claude-data-collection-te"
+  },
+  {
+   "at": "2026-12-29T23:13:08+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Held: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'We will find ways to be more transparent with user' (translate it",
+   "secs": 3.8,
+   "story_id": "20261229-2310-anthropic-ends-claude-data-collection-te"
   }
  ]
 }

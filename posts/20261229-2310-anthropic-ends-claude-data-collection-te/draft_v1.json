@@ -1,0 +1,83 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Anthropic stopping the Claude Desktop test and deleting data after privacy criticism is the single standalone fact.",
+ "slide_plan_reason": "One poster: Anthropic disabled the test and is deleting the data it collected.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Anthropic 停用\nClaude 桌面版\n数据收集测试",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Claude Desktop app Anthropic",
+   "bg_query": "Anthropic headquarters",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月29日 —— Anthropic 宣布停用一项从 Claude Desktop 用户收集信息的防欺诈测试，并会删除所收集的数据。",
+  "Anthropic 表示，该测试在 12月15日至12月27日期间，于不到 10% 的 Free、Pro、Max 和 Ultra 账户上运行，Team 和 Enterprise 账户不受影响。",
+  "Anthropic 称，该工具「did not read your chats, documents, or anything you typed」。",
+  "Anthropic 说，推出这项测试是因为转售给被禁用户和不受支持地区的账户数量增加。",
+  "Anthropic 表示：「We will find ways to be more transparent with users when conducting similar tests in the future」。",
+  "此前，Pragmatic Engineer 通讯作者 Gergely Orosz 把该工具形容为「spyware」。CrowdStrike CEO George Kurtz 也在 X 上发文警告。",
+  "来源：CNBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Anthropic"
+ ],
+ "facts": [
+  {
+   "claim": "Anthropic disabled the fraud prevention test that collected information from some Claude Desktop users",
+   "verbatim": "Anthropic disabled a fraud prevention test that collected information from some Claude Desktop users.",
+   "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
+  },
+  {
+   "claim": "Test scope and dates, and no chat reading",
+   "verbatim": "the tool ran on less than 10% of Free, Pro, Max and Ultra accounts between Dec. 15 and Dec. 27, and \"did not read your chats, documents, or anything you typed.\"",
+   "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
+  },
+  {
+   "claim": "Deleting data; not on Team and Enterprise",
+   "verbatim": "Anthropic said it will delete the data collected and noted that the test did not run on Team and Enterprise accounts.",
+   "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
+  },
+  {
+   "claim": "Reason for the test",
+   "verbatim": "as it reckoned with an increase in the number of accounts that were reselling access to banned users and unsupported regions.",
+   "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
+  },
+  {
+   "claim": "Anthropic quote on transparency",
+   "verbatim": "\"We will find ways to be more transparent with users when conducting similar tests in the future,\" the company wrote.",
+   "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
+  },
+  {
+   "claim": "Orosz likened the tool to spyware",
+   "verbatim": "Gergely Orosz, author of The Pragmatic Engineer newsletter, likened the tool to \"spyware\"",
+   "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
+  },
+  {
+   "claim": "Kurtz posted warning on X",
+   "verbatim": "CrowdStrike CEO George Kurtz offered an even starker warning in a post on X on Monday",
+   "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
+  }
+ ]
+}

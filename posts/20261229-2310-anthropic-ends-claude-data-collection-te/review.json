@@ -1,0 +1,21 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and the hook is acceptable. The poster fails on the picture, which is an unrelated physics paper. Replace it before posting.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: caption has an untranslated English phrase: 'We will find ways to be more transparent with user' (translate it into Chinese)",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is a photo of a typed physics paper (cosmological constant and anthropic principle). It has nothing to do with Anthropic, Claude or the data deletion story. It is a screenshot-style page of text.",
+   "fix": "Replace it with a photo of the Anthropic office, the Claude app or a relevant news image. Do not use a document page."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
