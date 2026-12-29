@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is Endowus customer data downloaded on Dec 24 via vendor Nightfall.",
+ "slide_plan_reason": "One poster: Endowus confirmed customer data was accessed through third-party vendor Nightfall.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Endowus 客户\n资料经第三方\nNightfall 外泄",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / The Straits Times",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Endowus app",
+   "bg_query": "Endowus Singapore wealth platform",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "新加坡，12月29日 —— 财富管理平台 Endowus 表示，部分客户的个人资料因第三方供应商 Nightfall 发生安全事故而外泄。",
+  "Endowus 在12月29日发给受影响客户的电邮中说，未经授权方利用 Nightfall 的访问权限，在12月24日从其内部文件储存系统下载文件。",
+  "Endowus 表示，被访问的资料包括电邮地址、姓名和 broker account 号码。",
+  "Endowus 表示，没有迹象显示事件导致客户的 Endowus 户口被访问，文件中也没有客户密码或一次性密码。",
+  "Endowus 已通知 Monetary Authority of Singapore (MAS) 和 Personal Data Protection Commission (PDPC)。",
+  "来源：CNA / The Straits Times"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#数据外泄"
+ ],
+ "facts": [
+  {
+   "claim": "Endowus customer data exposed via third-party vendor breach",
+   "verbatim": "Some customers of wealth management platform Endowus have had their personal information exposed in a security breach involving a third-party vendor.",
+   "url": "https://www.channelnewsasia.com/singapore/endowus-data-breach-personal-information-funds-6740586"
+  },
+  {
+   "claim": "Vendor Nightfall and Dec 29 emails",
+   "verbatim": "The breach occurred after Nightfall, a third-party vendor that helps Endowus detect and protect sensitive information in its internal systems, suffered a security incident",
+   "url": "https://www.channelnewsasia.com/singapore/endowus-data-breach-personal-information-funds-6740586"
+  },
+  {
+   "claim": "Files downloaded Dec 24",
+   "verbatim": "Investigations showed that an unauthorised party used Nightfall's access to download files from Endowus' internal document storage on Dec 24.",
+   "url": "https://www.channelnewsasia.com/singapore/endowus-data-breach-personal-information-funds-6740586"
+  },
+  {
+   "claim": "Data types accessed",
+   "verbatim": "Information such as email addresses, names, broker account numbers was accessed without authorisation, said Endowus.",
+   "url": "https://www.channelnewsasia.com/singapore/endowus-data-breach-personal-information-funds-6740586"
+  },
+  {
+   "claim": "No passwords in files",
+   "verbatim": "There were also no client passwords or one-time passwords in the files reviewed.",
+   "url": "https://www.channelnewsasia.com/singapore/endowus-data-breach-personal-information-funds-6740586"
+  },
+  {
+   "claim": "Regulators notified",
+   "verbatim": "The platform said it has notified the Monetary Authority of Singapore (MAS) and the Personal Data Protection Commission (PDPC).",
+   "url": "https://www.channelnewsasia.com/singapore/endowus-data-breach-personal-information-funds-6740586"
+  }
+ ]
+}

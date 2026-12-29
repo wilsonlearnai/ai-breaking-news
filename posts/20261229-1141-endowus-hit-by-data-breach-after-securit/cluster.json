@@ -1,0 +1,43 @@
+{
+ "key": "endowus-incident-involving-security-vendor",
+ "score": 18.4,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.6,
+ "headline": "Endowus hit by data breach after security incident involving third-party vendor",
+ "first_seen": "2026-12-29T03:05:00+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Endowus customer data downloaded without authorisation in third-party security breach",
+   "url": "https://www.channelnewsasia.com/singapore/endowus-data-breach-personal-information-funds-6740586",
+   "date": "2026-12-29T03:05:00+00:00",
+   "summary": "In emails to affected customers, Endowus said information such as email addresses, names and broker account numbers was accessed without authorisation.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--K-D3-qam--/c_crop,h_1125,w_2000,x_0,y_39/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/29/endowus.jpg?itok=23quTwDE",
+   "readable": true,
+   "rel": 0.58
+  },
+  {
+   "outlet": "Straits Times Tech",
+   "title": "Endowus hit by data breach after security incident involving third-party vendor",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQS1FaSjZZdU8waHhlRnNycVdDU2hkUF91NXJteV9WOUFhd0RqTkwweXROOWNMNERBMm10NVdES1UxeU9DV0h6S3M5VlhocHJMamRDdTBVRWhOeGxsZWlJLVV3UzZKVWcxWkNiSGJabEVBWkRCbVdwaDE5a2FFM01MbDNSRW9Ca2dGMmZpYkxLM0lRbUpnMC1ZTUYtRktGMVI5T3doZTVlYkVRc3FzelBjTmlHVW1KZ2tIUHc?oc=5",
+   "date": "2026-12-29T03:34:00+00:00",
+   "summary": "Endowus hit by data breach after security incident involving third-party vendor The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.58
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "New data breach at Endowus via third-party vendor exposed customer names, emails, account numbers.",
+  "outlets": 2
+ }
+}

@@ -1,11 +1,4 @@
 {
- "bringing-budgets-costs-information-january": {
-  "breaking": true,
-  "type": "market",
-  "audience_fit": 3,
-  "reason": "Meta reportedly introducing AI token budgets in January to control costs, per The Information.",
-  "outlets": 2
- },
  "admitted-encounters-foreigners-hearing-nvidia": {
   "breaking": true,
   "type": "people",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "New $840M funding round for Ant Group-founded AI firm, reported by Reuters and Bloomberg.",
   "outlets": 3
+ },
+ "endowus-incident-involving-security-vendor": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "New data breach at Endowus via third-party vendor exposed customer names, emails, account numbers.",
+  "outlets": 2
  }
 }

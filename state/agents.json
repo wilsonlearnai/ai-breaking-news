@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-29T10:21:07+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52432251825",
+ "generated_myt": "2026-12-29T11:42:32+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52442754090",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-29T10:21:07+08:00",
-   "secs": 20.0,
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Stocks are hit with a double-whammy: not breaking, analysis, fit 2, 1 outlet(s)",
-   "story_id": null
+   "last_myt": "2026-12-29T11:41:35+08:00",
+   "secs": 22.3,
+   "action": "Picked: Endowus hit by data breach after security incident involving third-party vendor (2 outlet(s), AI: security 3/5)",
+   "story_id": "20261229-1141-endowus-hit-by-data-breach-after-securit"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-29T10:17:22+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261229-1015-ant-group-founded-ai-firm-robbyant-raise"
+   "last_myt": "2026-12-29T11:41:48+08:00",
+   "secs": 8.4,
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Endowus customer data downloaded on Dec 24 via vendor Nightfall. · One poster: Endowus confirm",
+   "story_id": "20261229-1141-endowus-hit-by-data-breach-after-securit"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-29T10:16:40+08:00",
+   "last_myt": "2026-12-29T11:41:48+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261229-1015-ant-group-founded-ai-firm-robbyant-raise"
+   "story_id": "20261229-1141-endowus-hit-by-data-breach-after-securit"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-29T10:17:25+08:00",
-   "secs": 3.2,
-   "action": "no real photo found for the poster",
-   "story_id": "20261229-1015-ant-group-founded-ai-firm-robbyant-raise"
+   "status": "ok",
+   "last_myt": "2026-12-29T11:42:30+08:00",
+   "secs": 24.0,
+   "action": "Rendered 1 slides",
+   "story_id": "20261229-1141-endowus-hit-by-data-breach-after-securit"
   },
   "reviewer": {
-   "status": "error",
-   "last_myt": "2026-12-29T10:17:25+08:00",
-   "secs": 0.1,
-   "action": "Review failed: no slides to review",
-   "story_id": "20261229-1015-ant-group-founded-ai-firm-robbyant-raise"
+   "status": "ok",
+   "last_myt": "2026-12-29T11:42:32+08:00",
+   "secs": 2.6,
+   "action": "Looks good",
+   "story_id": "20261229-1141-endowus-hit-by-data-breach-after-securit"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-29T00:16:17+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "31/32 feeds ok · 6 candidate(s), AI judge: none approved | Rosstat delays key economic data pu: not breaking, security, fit 2, 4 outlet(s) | Global banks focusi",
-   "secs": 22.5,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-29T00:21:29+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none approved | Rosstat delays key economic data pu: not breaking, security, fit 2, 4 outlet(s) | Global banks focusi",
-   "secs": 15.4,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-29T00:31:30+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 7 candidate(s), AI judge: none approved | Rosstat delays key economic data pu: not breaking, security, fit 2, 4 outlet(s) | Global banks focusi",
-   "secs": 27.6,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-29T00:41:28+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "31/32 feeds ok · 5 candidate(s), AI judge: none approved | Rosstat delays key economic data pu: not breaking, security, fit 2, 4 outlet(s) | Global banks focusi",
-   "secs": 23.7,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-29T00:46:11+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none approved | Rosstat delays key economic data pu: not breaking, security, fit 2, 4 outlet(s) | Global banks focusi",
-   "secs": 19.6,
-   "story_id": null
-  },
   {
    "at": "2026-12-29T01:11:39+08:00",
    "agent": "scout",
@@ -525,6 +485,46 @@
    "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Stocks are hit with a double-whammy: not breaking, analysis, fit 2, 1 outlet(s)",
    "secs": 20.0,
    "story_id": null
+  },
+  {
+   "at": "2026-12-29T11:41:35+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Endowus hit by data breach after security incident involving third-party vendor (2 outlet(s), AI: security 3/5)",
+   "secs": 22.3,
+   "story_id": "20261229-1141-endowus-hit-by-data-breach-after-securit"
+  },
+  {
+   "at": "2026-12-29T11:41:48+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Endowus customer data downloaded on Dec 24 via vendor Nightfall. · One poster: Endowus confirm",
+   "secs": 8.4,
+   "story_id": "20261229-1141-endowus-hit-by-data-breach-after-securit"
+  },
+  {
+   "at": "2026-12-29T11:41:48+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261229-1141-endowus-hit-by-data-breach-after-securit"
+  },
+  {
+   "at": "2026-12-29T11:42:30+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 24.0,
+   "story_id": "20261229-1141-endowus-hit-by-data-breach-after-securit"
+  },
+  {
+   "at": "2026-12-29T11:42:32+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 2.6,
+   "story_id": "20261229-1141-endowus-hit-by-data-breach-after-securit"
   }
  ]
 }
