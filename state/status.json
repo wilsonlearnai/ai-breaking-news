@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-29T11:46+08:00",
+ "generated_myt": "2026-12-29T12:41+08:00",
  "workflow_state": "active",
- "runs_1h": 13,
- "last_run_myt": "2026-12-29T11:45+08:00",
+ "runs_1h": 12,
+ "last_run_myt": "2026-12-29T12:40+08:00",
  "runs_24h": 291,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "ready": 5,
+  "ready": 4,
   "held": 3
  },
  "stories": [
-  {
-   "at": "2026-12-28T11:55+08:00",
-   "status": "ready",
-   "headline": "Trump will not sign China AI chip bill but will let it become law",
-   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'it is not necessary, and does serious damage to ou' (translate it into Chinese) - fact not found verbatim: he would allow the Export Controls Moder)"
-  },
   {
    "at": "2026-12-28T12:50+08:00",
    "status": "ready",
