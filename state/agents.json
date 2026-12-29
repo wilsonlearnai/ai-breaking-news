@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-29T08:36:08+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52418080198",
+ "generated_myt": "2026-12-29T09:16:28+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52423587649",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-29T08:36:08+08:00",
-   "secs": 19.8,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "status": "ok",
+   "last_myt": "2026-12-29T09:16:28+08:00",
+   "secs": 21.1,
+   "action": "31/32 feeds ok · 1 candidate(s), AI judge: none approved | Stocks are hit with a double-whammy: not breaking, analysis, fit 2, 1 outlet(s)",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-28T19:31:36+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Focus: Global banks focusing tech r: not breaking, analysis, fit 3, 4 outlet(s) | Explainer: As AI ra",
-   "secs": 30.8,
-   "story_id": null
-  },
   {
    "at": "2026-12-28T19:50:47+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "skipped",
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 19.8,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-29T09:16:28+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "31/32 feeds ok · 1 candidate(s), AI judge: none approved | Stocks are hit with a double-whammy: not breaking, analysis, fit 2, 1 outlet(s)",
+   "secs": 21.1,
    "story_id": null
   }
  ]
