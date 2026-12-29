@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-29T11:42:51+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52442754090",
+ "generated_myt": "2026-12-29T11:51:10+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52444033012",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-29T11:41:35+08:00",
-   "secs": 22.3,
-   "action": "Picked: Endowus hit by data breach after security incident involving third-party vendor (2 outlet(s), AI: security 3/5)",
-   "story_id": "20261229-1141-endowus-hit-by-data-breach-after-securit"
+   "status": "skipped",
+   "last_myt": "2026-12-29T11:51:10+08:00",
+   "secs": 19.4,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-29T01:16:25+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Former OpenAI, Anthropic researchers detail effort to lower safety standards, court docume (2 outlet(s), AI: legal 4/5)",
-   "secs": 28.9,
-   "story_id": "20261229-0115-former-openai-anthropic-researchers-deta"
-  },
   {
    "at": "2026-12-29T01:16:47+08:00",
    "agent": "writer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhhIzx8DQ_E/",
    "secs": null,
    "story_id": "20261229-1141-endowus-hit-by-data-breach-after-securit"
+  },
+  {
+   "at": "2026-12-29T11:51:10+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 19.4,
+   "story_id": null
   }
  ]
 }
