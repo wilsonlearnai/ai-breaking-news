@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-29T09:31+08:00",
+ "generated_myt": "2026-12-29T10:26+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-29T09:30+08:00",
- "runs_24h": 291,
+ "last_run_myt": "2026-12-29T10:25+08:00",
+ "runs_24h": 290,
  "failed_runs_24h": 0,
- "avg_gap_min": 4.9,
+ "avg_gap_min": 5.0,
  "max_gap_min": 5.4,
  "stories_24h": {
   "ready": 5,
-  "held": 3
+  "held": 4
  },
  "stories": [
   {
@@ -59,6 +59,12 @@
    "status": "ready",
    "headline": "US removes CXMT from Pentagon’s list of Chinese military companies",
    "why": ""
+  },
+  {
+   "at": "2026-12-29T10:15+08:00",
+   "status": "held",
+   "headline": "Ant Group-founded AI firm RobbyAnt raises $840 million in funding round",
+   "why": "no real photo found for the poster"
   }
  ],
  "failing_feeds": {},
