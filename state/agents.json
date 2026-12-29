@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-29T21:46:02+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52533719251",
+ "generated_myt": "2026-12-29T21:51:08+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52534582131",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-29T21:46:02+08:00",
-   "secs": 14.6,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Misinformation quickly circulates o: breaking, analysis, fit 3, 1 outlet(s) | UK jobs being ‘devoured",
+   "last_myt": "2026-12-29T21:51:08+08:00",
+   "secs": 15.3,
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | UK jobs being ‘devoured’ by AI, say: not breaking, analysis, fit 3, 1 outlet(s)",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-29T10:17:15+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The robot cutout is messy. Its right arm (the viewer's right) is semi-transparent and ghosted into th",
-   "secs": 5.1,
-   "story_id": "20261229-1015-ant-group-founded-ai-firm-robbyant-raise"
-  },
   {
    "at": "2026-12-29T10:17:22+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Misinformation quickly circulates o: breaking, analysis, fit 3, 1 outlet(s) | UK jobs being ‘devoured",
    "secs": 14.6,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-29T21:51:08+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | UK jobs being ‘devoured’ by AI, say: not breaking, analysis, fit 3, 1 outlet(s)",
+   "secs": 15.3,
    "story_id": null
   }
  ]
