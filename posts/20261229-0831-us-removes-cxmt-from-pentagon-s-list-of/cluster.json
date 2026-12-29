@@ -1,0 +1,63 @@
+{
+ "key": "chinese-companies-military-pentagon-removes",
+ "score": 28,
+ "outlets": 4,
+ "tech": 4,
+ "my": false,
+ "age_h": 5.7,
+ "headline": "US removes CXMT from Pentagon’s list of Chinese military companies",
+ "first_seen": "2026-12-28T18:48:00+00:00",
+ "sources": [
+  {
+   "outlet": "Straits Times Tech",
+   "title": "US removes CXMT from Pentagon’s list of Chinese military companies",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNkx3VWhvQ1BXRFVzVEV3YURtcmxUVThTREw4ZmtuVnE3S1BvaGR5NGV4WDVTUUZtTDhLNFdGTXFSVVZQdlBKZTNUVHJGTTE2VWVWSk05d3hNb2VJNlhXTExaU1hOYVZmc2lUeDBUZTZtMVYzeUNuc0t5VmY3VnJ2NWpqclVmNkhUTHY2bTAyRk1ZSG52Ml9HdEphNU16RXBVNWZhSkVn?oc=5",
+   "date": "2026-12-28T22:18:00+00:00",
+   "summary": "US removes CXMT from Pentagon’s list of Chinese military companies The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.96
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
+   "url": "https://www.channelnewsasia.com/world/united-states-cxmt-pentagon-list-6739981",
+   "date": "2026-12-28T18:48:00+00:00",
+   "summary": "Monday's decision comes as Washington weighs further restrictions on China's access to advanced technology.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--ZTk5VfgH--/c_crop,h_449,w_799,x_1,y_1/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-11-12T142529Z_2_LYNXNPEMAB1JV_RTROPTP_3_CXMT-RESULTS.JPG?itok=HiPWAjZC",
+   "readable": true,
+   "rel": 0.9
+  },
+  {
+   "outlet": "Reuters",
+   "title": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFnSzlNNDFHM3p1WWEzd28tNlFRQndXX1ItT0YyRHlvTWk2dzhFWTRLN0RnaGRESk9QX0NQbUxwUU0xem83VE52R2JXQkNieWpiQk1CdEVjY0VibVhtbl9pMURVS1NaYXYzT2tESlNnQm92dDJuSGEyUFI2aWFpSmx4b1NqRkVDMHhTMUk0S3lDTkZYRnMyV1F2ajZpUkVfT2hQazVnMFZrd2E3aHZxVjBlSnJmbUF2?oc=5",
+   "date": "2026-12-28T20:17:35+00:00",
+   "summary": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.9
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "US Removes Chinese Memory Linchpin CXMT from Pentagon Blacklist",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-removes-chinese-memory-linchpin-cxmt-from-pentagon-blacklist",
+   "date": "2026-12-29T00:23:31+00:00",
+   "summary": "The Pentagon has removed CXMT Corp. from a blacklist of companies accused of aiding the Chinese military, a surprise decision after Beijing clashed with Washington over impending restrictions on AI chips.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.76
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "US delists chip maker CXMT from Pentagon Chinese military list amid chip curbs debate.",
+  "outlets": 4
+ }
+}

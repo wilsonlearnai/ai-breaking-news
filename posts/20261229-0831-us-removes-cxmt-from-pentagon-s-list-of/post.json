@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "29 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "美国国防部\n将 CXMT 移出\n中国军方名单",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261229-0831-us-removes-cxmt-from-pentagon-s-list-of/web_d066e3f7.jpg",
+   "credit": "图片：tomshardware.com",
+   "_src": "https://www.tomshardware.com/pc-components/dram/chinese-memory-maker-cxmt-prepares-to-file-for-ipo-aiming-to-raise-usd4-2-billion-usd-to-take-advantage-of-tight-memory-market-company-lays-out-path-to-profitability-as-dram-demand-skyrockets-worldwide",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

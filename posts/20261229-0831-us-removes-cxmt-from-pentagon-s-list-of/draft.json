@@ -1,0 +1,87 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is the US removing CXMT from the Pentagon list.",
+ "slide_plan_reason": "One fact: the Pentagon removed CXMT from its list of Chinese military companies.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "美国国防部\n将 CXMT 移出\n中国军方名单",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "CXMT ChangXin Memory Technologies",
+   "bg_query": "Pentagon building Arlington",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月28日 —— 美国国防部在 Federal Register 通告中披露，已将中国内存芯片制造商 CXMT 从列有协助中国军方公司的名单中移除。",
+  "通告于周一（12月28日）公布。国防部称，移除属于「without prejudice」，保留日后根据「additional or supplementary grounds」再次列入的权利。",
+  "通告引述美国上诉法院 8月18日 的裁决。该裁决认定，国防部在未让激光雷达制造商 Hesai 有机会对证据提出异议的情况下将其列入黑名单，侵犯了其权利。",
+  "CXMT 是中国最大的 DRAM 内存芯片制造商（以营收计）。今年7月，CXMT 募资 US$8.6B，为亚洲年内最大 IPO。",
+  "此前，CXMT 今年稍早曾起诉国防部，原因是被列入该名单。CXMT 未回应 Reuters 的置评请求。",
+  "来源：CNA / Reuters / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#芯片"
+ ],
+ "facts": [
+  {
+   "claim": "US removing CXMT from Pentagon list of companies accused of aiding China's military",
+   "verbatim": "The US is removing Chinese memory chipmaker CXMT from a Pentagon list of companies accused of aiding China's military",
+   "url": "https://www.channelnewsasia.com/world/united-states-cxmt-pentagon-list-6739981"
+  },
+  {
+   "claim": "Federal Register notice on Monday Dec 28, citing Aug 18 ruling",
+   "verbatim": "The Department of Defense disclosed the move in a Federal Register notice on Monday (Dec 28). It cited an Aug 18 ruling by a US appeals court",
+   "url": "https://www.channelnewsasia.com/world/united-states-cxmt-pentagon-list-6739981"
+  },
+  {
+   "claim": "Ruling about Hesai's rights",
+   "verbatim": "found that the Pentagon had violated Chinese lidar maker Hesai's rights by blacklisting it without giving it a chance to contest the evidence",
+   "url": "https://www.channelnewsasia.com/world/united-states-cxmt-pentagon-list-6739981"
+  },
+  {
+   "claim": "Without prejudice, may relist",
+   "verbatim": "the removal of CXMT is \"without prejudice\", meaning it reserves the right to relist the company in the future based on \"additional or supplementary grounds\"",
+   "url": "https://www.channelnewsasia.com/world/united-states-cxmt-pentagon-list-6739981"
+  },
+  {
+   "claim": "China's biggest DRAM maker by revenue",
+   "verbatim": "It is China's biggest maker of DRAM memory chips by revenue and a growing challenger to global leaders Samsung, SK Hynix and US-based Micron Technology.",
+   "url": "https://www.channelnewsasia.com/world/united-states-cxmt-pentagon-list-6739981"
+  },
+  {
+   "claim": "US$8.6B IPO in July",
+   "verbatim": "CXMT raised US$8.6 billion in Asia's biggest IPO of the year in July",
+   "url": "https://www.channelnewsasia.com/world/united-states-cxmt-pentagon-list-6739981"
+  },
+  {
+   "claim": "CXMT sued Pentagon earlier; no response",
+   "verbatim": "Earlier this year, CXMT sued the Pentagon over being placed on a list of companies the US says are aiding Beijing's military.",
+   "url": "https://www.channelnewsasia.com/world/united-states-cxmt-pentagon-list-6739981"
+  },
+  {
+   "claim": "CXMT did not respond",
+   "verbatim": "CXMT did not respond to a Reuters request for comment outside regular business hours",
+   "url": "https://www.channelnewsasia.com/world/united-states-cxmt-pentagon-list-6739981"
+  }
+ ]
+}

@@ -1,11 +1,4 @@
 {
- "children-google-pushing-record-schools": {
-  "breaking": true,
-  "type": "legal",
-  "audience_fit": 5,
-  "reason": "Google to pay record $1bn over AI tools pushed on children and schools.",
-  "outlets": 1
- },
  "losing-pressure-record-robotaxi-streak": {
   "breaking": true,
   "type": "market",
@@ -2098,5 +2091,12 @@
   "audience_fit": 3,
   "reason": "UK regulator warns consumers against giving AI agents bank details; fresh, affects AI users' money safety.",
   "outlets": 2
+ },
+ "chinese-companies-military-pentagon-removes": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "US delists chip maker CXMT from Pentagon Chinese military list amid chip curbs debate.",
+  "outlets": 4
  }
 }
