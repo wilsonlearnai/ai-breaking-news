@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-29T10:17:33+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52431596735",
+ "generated_myt": "2026-12-29T10:21:07+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52432251825",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-29T10:16:23+08:00",
-   "secs": 24.3,
-   "action": "Picked: Ant Group-founded AI firm RobbyAnt raises $840 million in funding round (3 outlet(s), AI: funding 4/5)",
-   "story_id": "20261229-1015-ant-group-founded-ai-firm-robbyant-raise"
+   "last_myt": "2026-12-29T10:21:07+08:00",
+   "secs": 20.0,
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Stocks are hit with a double-whammy: not breaking, analysis, fit 2, 1 outlet(s)",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-29T00:11:47+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 7 candidate(s), AI judge: none approved | Rosstat delays key economic data pu: not breaking, security, fit 2, 4 outlet(s) | Global banks focusi",
-   "secs": 16.9,
-   "story_id": null
-  },
   {
    "at": "2026-12-29T00:16:17+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261229-1015-ant-group-founded-ai-firm-robbyant-raise"
+  },
+  {
+   "at": "2026-12-29T10:21:07+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Stocks are hit with a double-whammy: not breaking, analysis, fit 2, 1 outlet(s)",
+   "secs": 20.0,
+   "story_id": null
   }
  ]
 }

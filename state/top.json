@@ -1,10 +1,17 @@
 {
- "generated_myt": "2026-12-29T10:15+08:00",
+ "generated_myt": "2026-12-29T10:20+08:00",
  "top": [
   {
    "key": "blacklist-chinese-linchpin-pentagon-removes",
    "headline": "US Removes Chinese Memory Linchpin CXMT from Pentagon Blacklist",
    "score": 31,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "breach-maybank-singapore-transfers-unauthorised",
+   "headline": "Singapore cyber breach led to unauthorised transfers, says Maybank",
+   "score": 27,
    "bar": 12,
    "outlets": 4
   },
@@ -26,13 +33,6 @@
    "key": "efforts-errors-homegrown-mounts-service",
    "headline": "South Korea mounts 'all-out efforts' to fix errors in homegrown AI service",
    "score": 23,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "agents-consumers-details-share-watchdog",
-   "headline": "UK watchdog tells consumers not to share bank details with AI agents",
-   "score": 22.8,
    "bar": 12,
    "outlets": 4
   }
