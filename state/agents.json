@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-29T16:02:58+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52477594769",
+ "generated_myt": "2026-12-29T16:06:01+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52478294268",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-29T16:01:27+08:00",
-   "secs": 22.6,
-   "action": "Picked: IHH Healthcare, operator of Gleneagles and Mount Elizabeth hospitals, reports unauthorised (3 outlet(s), AI: security 4/5)",
-   "story_id": "20261229-1601-ihh-healthcare-operator-of-gleneagles-an"
+   "last_myt": "2026-12-29T16:06:01+08:00",
+   "secs": 15.0,
+   "action": "32/32 feeds ok · no story above the bar",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-29T04:31:13+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Stocks are hit with a double-whammy: not breaking, analysis, fit 2, 1 outlet(s) | 6 ways to stick to ",
-   "secs": 19.2,
-   "story_id": null
-  },
   {
    "at": "2026-12-29T05:46:15+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261229-1601-ihh-healthcare-operator-of-gleneagles-an"
+  },
+  {
+   "at": "2026-12-29T16:06:01+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · no story above the bar",
+   "secs": 15.0,
+   "story_id": null
   }
  ]
 }
