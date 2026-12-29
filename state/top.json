@@ -1,27 +1,6 @@
 {
- "generated_myt": "2026-12-30T00:11+08:00",
+ "generated_myt": "2026-12-30T00:16+08:00",
  "top": [
-  {
-   "key": "attacker-breach-environment-google-testing",
-   "headline": "Google says attacker stole code of two Gemini AI models in testing environment breach",
-   "score": 50.2,
-   "bar": 12,
-   "outlets": 7
-  },
-  {
-   "key": "blacklist-chinese-memory-pentagon-removes",
-   "headline": "US Removes Chinese Memory Firm CXMT From Pentagon Blacklist",
-   "score": 41,
-   "bar": 12,
-   "outlets": 6
-  },
-  {
-   "key": "founded-funding-million-raises-robbyant",
-   "headline": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
-   "score": 32,
-   "bar": 12,
-   "outlets": 5
-  },
   {
    "key": "charges-criminal-faces-megaspeed-singapore",
    "headline": "Megaspeed now faces criminal charges in Singapore",
@@ -30,11 +9,32 @@
    "outlets": 3
   },
   {
-   "key": "expands-handle-million-probe-vehicles",
-   "headline": "US expands Tesla door handle probe to 3.7 million vehicles",
-   "score": 25,
+   "key": "breached-gemini-google-hacker-system",
+   "headline": "Google System Breached by Hacker Who Stole Gemini AI Model Code",
+   "score": 19.1,
    "bar": 12,
-   "outlets": 4
+   "outlets": 2
+  },
+  {
+   "key": "concerns-cyberattack-index-midcap-movers",
+   "headline": "IonQ to Join S&P MidCap 400 Index; Xerox Up on Cyberattack Concerns | Stock Movers",
+   "score": 15.2,
+   "bar": 12,
+   "outlets": 1
+  },
+  {
+   "key": "anthropic-backlash-collection-desktops-privacy",
+   "headline": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+   "score": 14.7,
+   "bar": 12,
+   "outlets": 1
+  },
+  {
+   "key": "blacklist-chinese-memory-pentagon-removes",
+   "headline": "US Removes Chinese Memory Firm CXMT From Pentagon Blacklist",
+   "score": 14,
+   "bar": 12,
+   "outlets": 2
   }
  ]
 }
