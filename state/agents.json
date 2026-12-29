@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-30T02:16:09+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52583526384",
+ "generated_myt": "2026-12-30T03:06:12+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52592500195",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-30T02:16:09+08:00",
-   "secs": 15.2,
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none approved | Cyber stocks are up on Alphabet's A: not breaking, market, fit 2, 1 outlet(s) | The latest AI news we",
+   "last_myt": "2026-12-30T03:06:12+08:00",
+   "secs": 15.7,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Cyber stocks are up on Alphabet's A: not breaking, market, fit 2, 1 outlet(s) | 60 of our biggest ann",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-29T20:17:38+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhiDuNJmOsB/",
-   "secs": null,
-   "story_id": "20261229-2015-three-dutch-banks-limit-service-due-to-c"
-  },
   {
    "at": "2026-12-29T20:21:16+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 5 candidate(s), AI judge: none approved | Cyber stocks are up on Alphabet's A: not breaking, market, fit 2, 1 outlet(s) | The latest AI news we",
    "secs": 15.2,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-30T03:06:12+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Cyber stocks are up on Alphabet's A: not breaking, market, fit 2, 1 outlet(s) | 60 of our biggest ann",
+   "secs": 15.7,
    "story_id": null
   }
  ]
