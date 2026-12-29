@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-29T20:15+08:00",
+ "generated_myt": "2026-12-29T20:21+08:00",
  "top": [
   {
    "key": "blacklist-chinese-memory-pentagon-removes",
@@ -23,16 +23,16 @@
    "outlets": 5
   },
   {
-   "key": "anthropic-documents-openai-researchers-standards",
-   "headline": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
-   "score": 22,
+   "key": "cybersecurity-dutch-limit-service-threats",
+   "headline": "Three Dutch banks limit service due to cybersecurity threats",
+   "score": 24.7,
    "bar": 12,
-   "outlets": 3
+   "outlets": 4
   },
   {
-   "key": "almost-becomes-compromised-customers-singapore",
-   "headline": "Singapore Pools becomes latest victim of data breach; almost 500,000 customers’ data compromised",
-   "score": 21.2,
+   "key": "anthropic-documents-effort-researchers-standards",
+   "headline": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+   "score": 22,
    "bar": 12,
    "outlets": 3
   }
