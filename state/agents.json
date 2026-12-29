@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-29T08:33:05+08:00",
+ "generated_myt": "2026-12-29T08:33:24+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52417397761",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261229-0831-us-removes-cxmt-from-pentagon-s-list-of"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-29T08:18:08+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-29T08:33:24+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261229-0816-uk-watchdog-tells-consumers-not-to-share"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhgzIbCjTG5/",
+   "story_id": "20261229-0831-us-removes-cxmt-from-pentagon-s-list-of"
   }
  },
  "history": [
-  {
-   "at": "2026-12-28T18:21:08+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Swisscom CEO says cyberattacks have: not breaking, security, fit 2, 4 outlet(s) | From a Kospi boom t",
-   "secs": 15.0,
-   "story_id": null
-  },
   {
    "at": "2026-12-28T19:11:53+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 3.6,
+   "story_id": "20261229-0831-us-removes-cxmt-from-pentagon-s-list-of"
+  },
+  {
+   "at": "2026-12-29T08:33:24+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhgzIbCjTG5/",
+   "secs": null,
    "story_id": "20261229-0831-us-removes-cxmt-from-pentagon-s-list-of"
   }
  ]
