@@ -1,0 +1,92 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single striking fact is that around 30 Italian financial firms were hit by one IT provider breach.",
+ "slide_plan_reason": "One number (约30家) plus the actor Xchanging Italy makes the news clear in two seconds.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "意大利约30家\n金融公司数据\n因IT商被窃",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "DXC Technology office",
+   "bg_query": "Intesa Sanpaolo headquarters",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "米兰,12月30日 —— 据 Reuters 引述知情人士报道,意大利约30家金融公司受到共用 IT 服务供应商 Xchanging Italy 遭网络攻击的影响。",
+  "消息人士称,攻击发生在9月底至10月初。其中一人说,受影响的金融公司约30家,包括 Deutsche Bank 的意大利业务和 Intesa Sanpaolo 旗下的 Eurizon。",
+  "Saxo SIM 在12月21日发布的通知中表示,Xchanging Italy 发生个人数据泄露,被盗数据包括地址和 social security numbers。Saxo SIM 称,客户账户和登录凭证未直接受影响。",
+  "Intesa Sanpaolo 发言人称,Intesa 自身系统没有被入侵。意大利数据保护机构表示已收到通知并正在调查。",
+  "Xchanging Italy 的美国母公司 DXC Technology 没有回应置评请求。",
+  "来源:Reuters / CNA"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Dozens of Italian financial firms hit by cyberattack on shared IT provider",
+   "verbatim": "Dozens of Italian financial firms were hit by a cyberattack on a shared IT services provider months ago",
+   "url": "https://www.channelnewsasia.com/business/exclusive-cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-6743606"
+  },
+  {
+   "claim": "Around 30 firms affected, attack late September and early October",
+   "verbatim": "The attack on Xchanging Italy took place around late September and early October, the people said, and affected around 30 financial firms, according to one of them.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-6743606"
+  },
+  {
+   "claim": "Deutsche Bank and Eurizon affected",
+   "verbatim": "Those affected include the Italian operations of Deutsche Bank and Intesa Sanpaolo's Eurizon, one of Italy's largest asset managers, two people said.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-6743606"
+  },
+  {
+   "claim": "DXC did not respond",
+   "verbatim": "DXC Technology, the US owner of Xchanging Italy, did not respond to requests for comment.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-6743606"
+  },
+  {
+   "claim": "Saxo SIM notice December 21",
+   "verbatim": "Saxo SIM is informing clients and former clients that a personal data breach occurred at Xchanging Italy,\" the broker said in a notice posted on its website on December 21.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-6743606"
+  },
+  {
+   "claim": "Stolen data included addresses and social security numbers",
+   "verbatim": "adding that stolen data included addresses and social security numbers.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-6743606"
+  },
+  {
+   "claim": "Accounts and logins not directly affected",
+   "verbatim": "The incident did not directly affect customer accounts or login credentials, Saxo SIM said.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-6743606"
+  },
+  {
+   "claim": "Intesa systems not breached",
+   "verbatim": "adding that Intesa's own systems had not been breached.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-6743606"
+  },
+  {
+   "claim": "Regulator investigating",
+   "verbatim": "it had been notified of the breach and was investigating.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-6743606"
+  }
+ ]
+}

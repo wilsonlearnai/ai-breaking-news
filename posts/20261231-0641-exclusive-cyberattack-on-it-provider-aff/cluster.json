@@ -1,0 +1,43 @@
+{
+ "key": "affects-cyberattack-exclusive-financial-provider",
+ "score": 14,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 4.3,
+ "headline": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say",
+ "first_seen": "2026-12-30T18:21:47+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Exclusive-Cyberattack on IT provider affects dozens of Italian financial firms, sources say",
+   "url": "https://www.channelnewsasia.com/business/exclusive-cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-6743606",
+   "date": "2026-12-30T18:21:47+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--QGcJ54mn--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-30T183256Z_1_LYNXMPEMBT169_RTROPTP_3_ITALY-CYBERSECURITY-XCHANGING.JPG?itok=0o24CmIn",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbWRHd0hjWlFKMHJtMVVlVl9QSUZtd29iX3BDSFZDYk9DWWt3TXNFZ1JKODA2NmdhQ0hxb21ITWhWYlktcW1LdjM5T19PQ2V5SmI5aGJ0Y2FOUlV5c2pOOW8yYVRxV0lEc2hDakJ2QnA0VVpuV1FyMjMzTU1welAtdXJGTWNwTWNuWGZwc2RSbEY1MmY0MkY1cnBJcDhfd3UtWHlZUUhYRkU0Znd0S3NjcVhmMjF6Vm8?oc=5",
+   "date": "2026-12-30T18:35:23+00:00",
+   "summary": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "New cyberattack on IT provider hit dozens of Italian financial firms, reported 4 hours ago.",
+  "outlets": 2
+ }
+}

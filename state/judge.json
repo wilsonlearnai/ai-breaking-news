@@ -1,11 +1,4 @@
 {
- "coding-gemini-google-helium-launches": {
-  "breaking": true,
-  "type": "launch",
-  "audience_fit": 4,
-  "reason": "Google launched new Gemini model claiming up to 30% lower coding costs, just now.",
-  "outlets": 1
- },
  "earnings-micron-mixed-stocks": {
   "breaking": true,
   "type": "market",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "Musk says he cut Anthropic's access at SpaceX and Tesla over a data dispute.",
   "outlets": 4
+ },
+ "affects-cyberattack-exclusive-financial-provider": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "New cyberattack on IT provider hit dozens of Italian financial firms, reported 4 hours ago.",
+  "outlets": 2
  }
 }

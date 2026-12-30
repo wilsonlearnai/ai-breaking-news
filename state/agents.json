@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-31T06:06:15+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52849436825",
+ "generated_myt": "2026-12-31T06:42:49+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52854952690",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-31T06:06:15+08:00",
-   "secs": 20.1,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | SpaceX covertly used Anthropic AI t: breaking, analysis, fit 4, 2 outlet(s) | Domyn leads Italy's bid",
-   "story_id": null
+   "last_myt": "2026-12-31T06:41:27+08:00",
+   "secs": 26.7,
+   "action": "Picked: EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources s (2 outlet(s), AI: security 3/5)",
+   "story_id": "20261231-0641-exclusive-cyberattack-on-it-provider-aff"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-31T04:52:39+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261231-0451-musk-says-he-cut-off-anthropic-at-spacex"
+   "last_myt": "2026-12-31T06:41:48+08:00",
+   "secs": 16.3,
+   "action": "Wrote 1 poster + caption (numbers · The single striking fact is that around 30 Italian financial firms were hit by one IT provider breac · One number (约30家) plu",
+   "story_id": "20261231-0641-exclusive-cyberattack-on-it-provider-aff"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-31T04:52:39+08:00",
+   "last_myt": "2026-12-31T06:41:48+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261231-0451-musk-says-he-cut-off-anthropic-at-spacex"
+   "story_id": "20261231-0641-exclusive-cyberattack-on-it-provider-aff"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-31T04:52:28+08:00",
-   "secs": 17.5,
+   "last_myt": "2026-12-31T06:42:45+08:00",
+   "secs": 46.6,
    "action": "Rendered 1 slides",
-   "story_id": "20261231-0451-musk-says-he-cut-off-anthropic-at-spacex"
+   "story_id": "20261231-0641-exclusive-cyberattack-on-it-provider-aff"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-31T04:52:51+08:00",
-   "secs": 3.2,
-   "action": "Fixed after 1 rewrite",
-   "story_id": "20261231-0451-musk-says-he-cut-off-anthropic-at-spacex"
+   "last_myt": "2026-12-31T06:42:49+08:00",
+   "secs": 4.2,
+   "action": "Looks good",
+   "story_id": "20261231-0641-exclusive-cyberattack-on-it-provider-aff"
   },
   "publisher": {
    "status": "ok",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-31T00:56:49+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Personal data of more than 200 people compromised in police e-services breach (2 outlet(s), AI: security 3/5)",
-   "secs": 23.5,
-   "story_id": "20261231-0056-personal-data-of-more-than-200-people-co"
-  },
-  {
-   "at": "2026-12-31T00:57:05+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single striking fact is that more than 200 people's data was accessed in two SPF e-services. · One poster states that SP",
-   "secs": 10.6,
-   "story_id": "20261231-0056-personal-data-of-more-than-200-people-co"
-  },
-  {
-   "at": "2026-12-31T00:57:05+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261231-0056-personal-data-of-more-than-200-people-co"
-  },
-  {
-   "at": "2026-12-31T00:57:48+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 23.9,
-   "story_id": "20261231-0056-personal-data-of-more-than-200-people-co"
-  },
-  {
-   "at": "2026-12-31T00:57:54+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The blurred background is a screenshot of the SPF e-services website. The 'SINGAPORE POLICE FORCE' wo",
-   "secs": 5.3,
-   "story_id": "20261231-0056-personal-data-of-more-than-200-people-co"
-  },
   {
    "at": "2026-12-31T00:58:02+08:00",
    "agent": "writer",
@@ -525,6 +485,46 @@
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | SpaceX covertly used Anthropic AI t: breaking, analysis, fit 4, 2 outlet(s) | Domyn leads Italy's bid",
    "secs": 20.1,
    "story_id": null
+  },
+  {
+   "at": "2026-12-31T06:41:27+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources s (2 outlet(s), AI: security 3/5)",
+   "secs": 26.7,
+   "story_id": "20261231-0641-exclusive-cyberattack-on-it-provider-aff"
+  },
+  {
+   "at": "2026-12-31T06:41:48+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single striking fact is that around 30 Italian financial firms were hit by one IT provider breac · One number (约30家) plu",
+   "secs": 16.3,
+   "story_id": "20261231-0641-exclusive-cyberattack-on-it-provider-aff"
+  },
+  {
+   "at": "2026-12-31T06:41:48+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261231-0641-exclusive-cyberattack-on-it-provider-aff"
+  },
+  {
+   "at": "2026-12-31T06:42:45+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 46.6,
+   "story_id": "20261231-0641-exclusive-cyberattack-on-it-provider-aff"
+  },
+  {
+   "at": "2026-12-31T06:42:49+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 4.2,
+   "story_id": "20261231-0641-exclusive-cyberattack-on-it-provider-aff"
   }
  ]
 }

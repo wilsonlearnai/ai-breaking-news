@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "31 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "意大利约30家\n金融公司数据\n因IT商被窃",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261231-0641-exclusive-cyberattack-on-it-provider-aff/web_7befdb55.jpg",
+   "credit": "图片：ideasjaipur.com",
+   "_src": "https://www.ideasjaipur.com/project/it-building",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261231-0641-exclusive-cyberattack-on-it-provider-aff/web_4416d7b8.jpg",
+   "bg_credit": "背景：en.wikipedia.org",
+   "_bg_src": "https://en.wikipedia.org/wiki/Intesa_Sanpaolo",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261231-0641-exclusive-cyberattack-on-it-provider-aff/cut_main.png"
+  }
+ ]
+}
