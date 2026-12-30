@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-30T17:16:27+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52719205347",
+ "generated_myt": "2026-12-30T17:57:30+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52725590084",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-30T17:16:27+08:00",
-   "secs": 31.3,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-30T17:56:22+08:00",
+   "secs": 20.6,
+   "action": "Picked: Tesla Full Self-Driving (Supervised) V14 is coming soon to Malaysia (2 outlet(s), AI: launch 5/5)",
+   "story_id": "20261230-1756-tesla-full-self-driving-supervised-v14-i"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-30T17:12:06+08:00",
-   "secs": 14.0,
-   "action": "Wrote 1 poster + caption (numbers · One concrete action: China's biggest banks resume manual checks on corporate payments after hacks. · The poster states one s",
-   "story_id": "20261230-1711-chinese-banks-tighten-payment-controls-a"
+   "last_myt": "2026-12-30T17:56:50+08:00",
+   "secs": 23.0,
+   "action": "Wrote 1 poster + caption (numbers · Tesla Malaysia's own announcement that FSD (Supervised) V14 is coming soon is the single standalone · One poster stating Tes",
+   "story_id": "20261230-1756-tesla-full-self-driving-supervised-v14-i"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-30T17:12:06+08:00",
+   "last_myt": "2026-12-30T17:56:50+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261230-1711-chinese-banks-tighten-payment-controls-a"
+   "story_id": "20261230-1756-tesla-full-self-driving-supervised-v14-i"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-30T17:12:46+08:00",
-   "secs": 31.7,
+   "last_myt": "2026-12-30T17:57:27+08:00",
+   "secs": 25.7,
    "action": "Rendered 1 slides",
-   "story_id": "20261230-1711-chinese-banks-tighten-payment-controls-a"
+   "story_id": "20261230-1756-tesla-full-self-driving-supervised-v14-i"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-30T17:12:50+08:00",
-   "secs": 4.2,
-   "action": "Looks good (1 small notes)",
-   "story_id": "20261230-1711-chinese-banks-tighten-payment-controls-a"
+   "last_myt": "2026-12-30T17:57:30+08:00",
+   "secs": 3.3,
+   "action": "Looks good",
+   "story_id": "20261230-1756-tesla-full-self-driving-supervised-v14-i"
   },
   "publisher": {
    "status": "ok",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T15:41:36+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The ABS pledge to compensate customers for breach losses is the one standalone fact. · One poster states the ABS compensatio",
-   "secs": 10.6,
-   "story_id": "20261230-1540-singapore-banks-to-compensate-customers"
-  },
-  {
-   "at": "2026-12-30T15:41:36+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Banks will compensate customers for any account lo' (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261230-1540-singapore-banks-to-compensate-customers"
-  },
-  {
-   "at": "2026-12-30T15:42:40+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 54.9,
-   "story_id": "20261230-1540-singapore-banks-to-compensate-customers"
-  },
-  {
-   "at": "2026-12-30T15:42:45+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261230-1540-singapore-banks-to-compensate-customers"
-  },
-  {
-   "at": "2026-12-30T15:46:14+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | AI growth, rising i",
-   "secs": 15.5,
-   "story_id": null
-  },
   {
    "at": "2026-12-30T16:00:43+08:00",
    "agent": "scout",
@@ -525,6 +485,46 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 31.3,
    "story_id": null
+  },
+  {
+   "at": "2026-12-30T17:56:22+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Tesla Full Self-Driving (Supervised) V14 is coming soon to Malaysia (2 outlet(s), AI: launch 5/5)",
+   "secs": 20.6,
+   "story_id": "20261230-1756-tesla-full-self-driving-supervised-v14-i"
+  },
+  {
+   "at": "2026-12-30T17:56:50+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · Tesla Malaysia's own announcement that FSD (Supervised) V14 is coming soon is the single standalone · One poster stating Tes",
+   "secs": 23.0,
+   "story_id": "20261230-1756-tesla-full-self-driving-supervised-v14-i"
+  },
+  {
+   "at": "2026-12-30T17:56:50+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261230-1756-tesla-full-self-driving-supervised-v14-i"
+  },
+  {
+   "at": "2026-12-30T17:57:27+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 25.7,
+   "story_id": "20261230-1756-tesla-full-self-driving-supervised-v14-i"
+  },
+  {
+   "at": "2026-12-30T17:57:30+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.3,
+   "story_id": "20261230-1756-tesla-full-self-driving-supervised-v14-i"
   }
  ]
 }

@@ -1,11 +1,4 @@
 {
- "creating-issue-requests-support": {
-  "breaking": false,
-  "type": "pr",
-  "audience_fit": 1,
-  "reason": "Minor OpenAI status notice about support case creation, not a major outage.",
-  "outlets": 1
- },
  "announces-anthropic-features-launch-skydive": {
   "breaking": true,
   "type": "launch",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "Chinese banks tighten payment controls after AI-powered cyberattacks, reported by Reuters 30 minutes ago.",
   "outlets": 3
+ },
+ "coming-driving-malaysia-supervised-tesla": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 5,
+  "reason": "Tesla Malaysia announced FSD Supervised V14 coming locally; big for Malaysian EV owners.",
+  "outlets": 2
  }
 }

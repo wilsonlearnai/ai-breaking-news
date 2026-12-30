@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "30 DEC 2026",
+  "kicker": "AI 快讯 · 马来西亚",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Tesla 宣布\nFSD V14\n即将登陆马来西亚",
+   "layout": "poster",
+   "source": "SoyaCincau / Lowyat.NET",
+   "cutout_kind": "object",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261230-1756-tesla-full-self-driving-supervised-v14-i/web_72dcfd8e.jpg",
+   "credit": "图片：en.wikipedia.org",
+   "_src": "https://en.wikipedia.org/wiki/Tesla_Model_Y",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261230-1756-tesla-full-self-driving-supervised-v14-i/web_a4427b75.jpg",
+   "bg_credit": "背景：carsifu.my",
+   "_bg_src": "https://www.carsifu.my/news/tesla-malaysia-opens-first-showroom-in-cyberjaya",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261230-1756-tesla-full-self-driving-supervised-v14-i/cut_main.png"
+  }
+ ]
+}

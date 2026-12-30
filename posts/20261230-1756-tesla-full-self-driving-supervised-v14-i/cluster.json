@@ -1,0 +1,43 @@
+{
+ "key": "coming-driving-malaysia-supervised-tesla",
+ "score": 14,
+ "outlets": 2,
+ "tech": 4,
+ "my": true,
+ "age_h": 5.2,
+ "headline": "Tesla Full Self-Driving (Supervised) V14 is coming soon to Malaysia",
+ "first_seen": "2026-12-30T04:46:05+00:00",
+ "sources": [
+  {
+   "outlet": "SoyaCincau",
+   "title": "Tesla Full Self-Driving (Supervised) V14 is coming soon to Malaysia",
+   "url": "https://soyacincau.com/2026/12/30/tesla-fsd-full-self-driving-supervised-v14-is-coming-soon-to-malaysia/",
+   "date": "2026-12-30T04:46:05+00:00",
+   "summary": "It looks like Tesla owners in Malaysia are in for a New Year surprise as the long-awaited Full Self-Driving (FSD) feature is finally making its way to our shores. Tesla Malaysia has announced on X that FSD (Supervised) V14 is coming soon to Malaysia. This appears to indicate that Tesla may have gotten the green […]",
+   "image_url": "https://soyacincau.com/wp-content/uploads/2026/12/261230-tesla-FSD-supervised-malaysia-01.jpg",
+   "readable": true,
+   "rel": 0.97
+  },
+  {
+   "outlet": "Lowyat.NET",
+   "title": "Tesla Teases Upcoming FSD (Supervised) V14 Launch In Malaysia",
+   "url": "https://www.lowyat.net/2026/412371/tesla-tease-fsd-supervised-v14-malaysia/",
+   "date": "2026-12-30T09:55:13+00:00",
+   "summary": "Buyers of Tesla electric cars will no doubt note that there is the option to add Full Self-Driving (FSD) capabilities to their car, even if the feature is not actually available locally. Then, back in June, the ability to buy it as an add-on was removed entirely, leaving the feature available only as a subscription. […] The post Tesla Teases Upcoming FSD (Supervised) V14 Launch In Malaysia appeared first on Lowyat.NET .",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.97
+  }
+ ],
+ "lane": "multi",
+ "bar": 8,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "launch",
+  "audience_fit": 5,
+  "reason": "Tesla Malaysia announced FSD Supervised V14 coming locally; big for Malaysian EV owners.",
+  "outlets": 2
+ }
+}

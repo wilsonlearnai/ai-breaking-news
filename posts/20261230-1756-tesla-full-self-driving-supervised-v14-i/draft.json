@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "MY",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Tesla Malaysia's own announcement that FSD (Supervised) V14 is coming soon is the single standalone fact.",
+ "slide_plan_reason": "One poster stating Tesla Malaysia's announcement of FSD V14 for Malaysia.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Tesla 宣布\nFSD V14\n即将登陆马来西亚",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "SoyaCincau / Lowyat.NET",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Tesla Model Y",
+   "bg_query": "Tesla Malaysia showroom",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月30日 —— Tesla Malaysia 在 X 宣布，FSD (Supervised) V14 即将登陆马来西亚。",
+  "Tesla Malaysia 尚未公布 FSD (Supervised) 开始推出给客户的确切时间。",
+  "FSD (Supervised) 仍属于 Level 2 的驾驶辅助系统，驾驶者必须随时保持监督。",
+  "此前，Tesla Malaysia 在 2026年6月30日 后停止一次性购买 FSD 的选项，之后只能以月费订阅。Tesla Malaysia 也尚未公布月费。",
+  "来源：SoyaCincau / Lowyat.NET"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Tesla"
+ ],
+ "facts": [
+  {
+   "claim": "Tesla Malaysia announced on X that FSD (Supervised) V14 is coming soon to Malaysia",
+   "verbatim": "Tesla Malaysia has announced on X that FSD (Supervised) V14 is coming soon to Malaysia.",
+   "url": "https://soyacincau.com/2026/12/30/tesla-fsd-full-self-driving-supervised-v14-is-coming-soon-to-malaysia/"
+  },
+  {
+   "claim": "No rollout date revealed",
+   "verbatim": "However, Tesla Malaysia has yet to reveal exactly when it will start rolling out FSD (Supervised) to customers.",
+   "url": "https://soyacincau.com/2026/12/30/tesla-fsd-full-self-driving-supervised-v14-is-coming-soon-to-malaysia/"
+  },
+  {
+   "claim": "Level 2 ADAS requiring supervision",
+   "verbatim": "FSD (Supervised) is still a Level 2 advanced driver assistance system (ADAS) which requires active driver supervision at all times.",
+   "url": "https://soyacincau.com/2026/12/30/tesla-fsd-full-self-driving-supervised-v14-is-coming-soon-to-malaysia/"
+  },
+  {
+   "claim": "One-time purchase discontinued after 30 June 2026",
+   "verbatim": "Tesla Malaysia discontinued the one-time purchase option for FSD after 30th June 2026",
+   "url": "https://soyacincau.com/2026/12/30/tesla-fsd-full-self-driving-supervised-v14-is-coming-soon-to-malaysia/"
+  },
+  {
+   "claim": "Monthly fee not revealed",
+   "verbatim": "At the time of writing, Tesla Malaysia has yet to reveal its monthly FSD subscription fee.",
+   "url": "https://soyacincau.com/2026/12/30/tesla-fsd-full-self-driving-supervised-v14-is-coming-soon-to-malaysia/"
+  }
+ ]
+}
