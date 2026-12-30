@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-30T15:42:45+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52704906209",
+ "generated_myt": "2026-12-30T15:46:14+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52705615368",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-30T15:41:20+08:00",
-   "secs": 26.4,
-   "action": "Picked: Singapore banks to compensate customers for losses arising from cybersecurity breaches: AB (2 outlet(s), AI: policy 4/5)",
-   "story_id": "20261230-1540-singapore-banks-to-compensate-customers"
+   "last_myt": "2026-12-30T15:46:14+08:00",
+   "secs": 15.5,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | AI growth, rising i",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T07:01:52+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none approved | Australian writer who won multiple : not breaking, analysis, fit 2, 2 outlet(s) | Cyber stocks are up",
-   "secs": 39.7,
-   "story_id": null
-  },
   {
    "at": "2026-12-30T07:06:02+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261230-1540-singapore-banks-to-compensate-customers"
+  },
+  {
+   "at": "2026-12-30T15:46:14+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | AI growth, rising i",
+   "secs": 15.5,
+   "story_id": null
   }
  ]
 }
