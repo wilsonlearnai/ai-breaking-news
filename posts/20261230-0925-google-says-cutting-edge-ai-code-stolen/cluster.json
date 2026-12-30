@@ -1,0 +1,33 @@
+{
+ "key": "christmas-code-cutting-google-stolen",
+ "score": 14.9,
+ "outlets": 1,
+ "tech": 8,
+ "my": false,
+ "age_h": 0.1,
+ "headline": "Google says cutting-edge AI code stolen in Christmas hack",
+ "first_seen": "2026-12-30T01:21:01+00:00",
+ "sources": [
+  {
+   "outlet": "BBC",
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T01:21:01+00:00",
+   "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03a3/live/b2378730-03ee-11f2-a4df-bd3d9194950a.jpg",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "Google confirms cutting-edge AI code stolen in a hack; fresh, major breach.",
+  "outlets": 1
+ }
+}

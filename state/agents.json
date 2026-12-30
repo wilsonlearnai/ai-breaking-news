@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-30T09:06:09+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52651446656",
+ "generated_myt": "2026-12-30T09:28:02+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52654339563",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-30T09:06:09+08:00",
-   "secs": 19.7,
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Australian writer who won multiple : not breaking, analysis, fit 2, 2 outlet(s)",
-   "story_id": null
+   "last_myt": "2026-12-30T09:26:12+08:00",
+   "secs": 21.7,
+   "action": "Picked: Google says cutting-edge AI code stolen in Christmas hack (1 outlet(s), AI: security 5/5)",
+   "story_id": "20261230-0925-google-says-cutting-edge-ai-code-stolen"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-30T06:27:37+08:00",
+   "last_myt": "2026-12-30T09:27:45+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261230-0626-anthropic-turns-off-cybersecurity-test-a"
+   "story_id": "20261230-0925-google-says-cutting-edge-ai-code-stolen"
   },
   "checker": {
-   "status": "ok",
-   "last_myt": "2026-12-30T06:27:37+08:00",
+   "status": "held",
+   "last_myt": "2026-12-30T09:27:45+08:00",
    "secs": 0.0,
-   "action": "All facts found in sources",
-   "story_id": "20261230-0626-anthropic-turns-off-cybersecurity-test-a"
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Our products and operations continue to operate no' (translate it into Chinese)",
+   "story_id": "20261230-0925-google-says-cutting-edge-ai-code-stolen"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-30T06:27:24+08:00",
-   "secs": 32.3,
+   "last_myt": "2026-12-30T09:27:30+08:00",
+   "secs": 42.4,
    "action": "Rendered 1 slides",
-   "story_id": "20261230-0626-anthropic-turns-off-cybersecurity-test-a"
+   "story_id": "20261230-0925-google-says-cutting-edge-ai-code-stolen"
   },
   "reviewer": {
    "status": "held",
-   "last_myt": "2026-12-30T06:27:51+08:00",
-   "secs": 4.4,
-   "action": "Held: slide 1 bad_photo: The picture is an archaeological bone fragment with a scale bar ('5 cm') and an arrow, next to a close-up of a rock or bo",
-   "story_id": "20261230-0626-anthropic-turns-off-cybersecurity-test-a"
+   "last_myt": "2026-12-30T09:28:02+08:00",
+   "secs": 5.0,
+   "action": "Held: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'Our products and operations continue to operate no' (translate it",
+   "story_id": "20261230-0925-google-says-cutting-edge-ai-code-stolen"
   },
   "publisher": {
    "status": "held",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-29T23:13:19+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261229-2310-anthropic-ends-claude-data-collection-te"
-  },
-  {
-   "at": "2026-12-29T23:16:31+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | UK jobs being ‘devoured’ by AI, say: not breaking, analysis, fit 3, 1 outlet(s)",
-   "secs": 32.1,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-29T23:26:14+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Misinformation quickly circulates o: breaking, analysis, fit 3, 1 outlet(s) | UK jobs being ‘devoured",
-   "secs": 24.4,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-29T23:56:25+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Google reports cyber-attack on two of its AI Gemini models (8 outlet(s), AI: security 5/5)",
-   "secs": 24.5,
-   "story_id": "20261229-2356-google-reports-cyber-attack-on-two-of-it"
-  },
-  {
-   "at": "2026-12-29T23:56:46+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · Google confirmed a hacker stole code of two Gemini models, a concrete and striking fact. · One poster states the single fact",
-   "secs": 15.6,
-   "story_id": "20261229-2356-google-reports-cyber-attack-on-two-of-it"
-  },
-  {
-   "at": "2026-12-29T23:56:46+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261229-2356-google-reports-cyber-attack-on-two-of-it"
-  },
-  {
-   "at": "2026-12-29T23:57:19+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 23.6,
-   "story_id": "20261229-2356-google-reports-cyber-attack-on-two-of-it"
-  },
-  {
-   "at": "2026-12-29T23:57:22+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 3.6,
-   "story_id": "20261229-2356-google-reports-cyber-attack-on-two-of-it"
-  },
   {
    "at": "2026-12-29T23:57:43+08:00",
    "agent": "publisher",
@@ -525,6 +461,70 @@
    "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Australian writer who won multiple : not breaking, analysis, fit 2, 2 outlet(s)",
    "secs": 19.7,
    "story_id": null
+  },
+  {
+   "at": "2026-12-30T09:26:12+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Google says cutting-edge AI code stolen in Christmas hack (1 outlet(s), AI: security 5/5)",
+   "secs": 21.7,
+   "story_id": "20261230-0925-google-says-cutting-edge-ai-code-stolen"
+  },
+  {
+   "at": "2026-12-30T09:26:32+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · Google confirmed hackers stole the code of two Gemini 4 models, a concrete and striking fact. · One standalone fact: Google ",
+   "secs": 14.5,
+   "story_id": "20261230-0925-google-says-cutting-edge-ai-code-stolen"
+  },
+  {
+   "at": "2026-12-30T09:26:32+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Vice President of Security Engineering Heather Adk' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261230-0925-google-says-cutting-edge-ai-code-stolen"
+  },
+  {
+   "at": "2026-12-30T09:27:30+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 42.4,
+   "story_id": "20261230-0925-google-says-cutting-edge-ai-code-stolen"
+  },
+  {
+   "at": "2026-12-30T09:27:35+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'Vice President of Security Engineering Heather",
+   "secs": 5.0,
+   "story_id": "20261230-0925-google-says-cutting-edge-ai-code-stolen"
+  },
+  {
+   "at": "2026-12-30T09:27:45+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261230-0925-google-says-cutting-edge-ai-code-stolen"
+  },
+  {
+   "at": "2026-12-30T09:27:45+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Our products and operations continue to operate no' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261230-0925-google-says-cutting-edge-ai-code-stolen"
+  },
+  {
+   "at": "2026-12-30T09:28:02+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Held: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'Our products and operations continue to operate no' (translate it",
+   "secs": 5.0,
+   "story_id": "20261230-0925-google-says-cutting-edge-ai-code-stolen"
   }
  ]
 }

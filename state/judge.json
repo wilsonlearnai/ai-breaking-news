@@ -1,11 +1,4 @@
 {
- "anthropic-biology-conjectures-million-scientists": {
-  "breaking": true,
-  "type": "funding",
-  "audience_fit": 4,
-  "reason": "Anthropic announces up to $100 million science grants for biology research.",
-  "outlets": 3
- },
  "information-microsoft-quarterly-sharply-subscriber": {
   "breaking": true,
   "type": "market",
@@ -2098,5 +2091,12 @@
   "audience_fit": 3,
   "reason": "Report on private remarks by Meta AI chief; commentary, not a concrete new event.",
   "outlets": 2
+ },
+ "christmas-code-cutting-google-stolen": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "Google confirms cutting-edge AI code stolen in a hack; fresh, major breach.",
+  "outlets": 1
  }
 }

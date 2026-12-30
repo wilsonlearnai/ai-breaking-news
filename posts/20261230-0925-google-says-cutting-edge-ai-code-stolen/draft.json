@@ -1,0 +1,88 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Google confirmed hackers stole the code of two Gemini 4 models during a Christmas breach.",
+ "slide_plan_reason": "One standalone fact: Google says hackers stole code behind two AI models over Christmas.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "黑客圣诞入侵\nGoogle 窃走\n2款AI代码",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "BBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Google headquarters Mountain View",
+   "bg_query": "Google Cloud data centre",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月30日 —— Google 表示，黑客在圣诞期间入侵后，窃取了两款 AI 模型背后的代码。",
+  "被窃代码属于 Gemini 4 Hydrogen 和 Gemini 4 Carbon，Carbon 是 Google 最先进的模型。黑客闯入了一个测试平台。",
+  "Google 向 BBC 确认，已就此事联络 FBI。FBI 拒绝置评。",
+  "Google 的安全工程副总裁 Heather Adkins 和 Google Cloud 的信息安全主管 Chris Betz 在博客文章中说，入侵发生在12月24日和25日。Google 的安全团队已阻止攻击者进入测试环境，没有迹象显示任何模型被篡改，或客户数据被未经授权访问。",
+  "「Our products and operations continue to operate normally. We are working with law enforcement to investigate the incident and identify the attacker.」Adkins 和 Betz 在博客文章中写道。",
+  "此前，这两款模型于11月发布，但代码一直由 Google 保密。",
+  "来源：BBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Google"
+ ],
+ "facts": [
+  {
+   "claim": "Google says hackers stole code behind two AI models after Christmas breach",
+   "verbatim": "hackers have stolen copies of the code behind two of its cutting-edge artificial intelligence (AI) models after a cyber-security breach over Christmas",
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Models are Gemini 4 Hydrogen and Gemini 4 Carbon, testing platform",
+   "verbatim": "The hacker broke into a testing platform to obtain the codes of one of its latest AI systems called Gemini 4 Hydrogen and the technology giant's most advanced model Gemini 4 Carbon.",
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Google engaged FBI; FBI declined comment",
+   "verbatim": "Google confirmed to the BBC that it is engaging with the Federal Bureau of Investigation (FBI) over the matter. The FBI declined to comment.",
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Intrusion dates",
+   "verbatim": "The firm experienced a \"cyber intrusion\" on 24 and 25 December into a digital testing environment hosting its Gemini models",
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Authors' titles",
+   "verbatim": "Google's Vice President of Security Engineering Heather Adkins and Google Cloud's information security chief Chris Betz said in a blog post.",
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Models released in November, code kept secret",
+   "verbatim": "The two models that had their codes stolen were released in November, though the codes were kept secret by Google.",
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Access blocked, no tampering or customer data access",
+   "verbatim": "Google's security teams managed to block the attacker's access to the testing environment and there are no signs of tampering with any model or unauthorised access to customer data",
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Quote",
+   "verbatim": "Our products and operations continue to operate normally. We are working with law enforcement to investigate the incident and identify the attacker.",
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+  }
+ ]
+}

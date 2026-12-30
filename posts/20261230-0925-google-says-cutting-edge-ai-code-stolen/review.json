@@ -1,0 +1,28 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and has a strong hook. The background photo is a Pride parade float with Google/YouTube banners, which doesn't fit a hacking story, so it must be replaced. The untranslated English caption phrase found by the automatic check is confirmed and needs translating.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: caption has an untranslated English phrase: 'Our products and operations continue to operate no' (translate it into Chinese)",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 0,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The photo shows a Pride parade float with Google/YouTube banners, rainbow flags and shirtless people. It has nothing to do with a hacker breach of AI code. It is a misleading, off-topic image and could be read as mocking LGBT people.",
+   "fix": "Replace it with a neutral image that fits the story, such as a Google office or data centre exterior, a server room, or a generic cyberattack graphic. Do not use event or crowd photos."
+  },
+  {
+   "slide": 0,
+   "kind": "raw_english",
+   "severity": "major",
+   "detail": "The checker flagged an untranslated English sentence in the caption: 'Our products and operations continue to operate no...'.",
+   "fix": "Translate the caption sentence into Malaysian Mandarin, for example 我们的产品和运营照常运作. Keep names in English."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
