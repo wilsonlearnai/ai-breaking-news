@@ -1,11 +1,4 @@
 {
- "customers-documents-making-nvidia-providers": {
-  "breaking": true,
-  "type": "policy",
-  "audience_fit": 4,
-  "reason": "Nvidia now requires cloud providers to report suspected export control violations.",
-  "outlets": 1
- },
  "doctors-fear-patients-still-training": {
   "breaking": false,
   "type": "analysis",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "Authorities say Maybank Singapore authentication flaws let attacker make unauthorised transactions; relevant to Malaysian bank.",
   "outlets": 2
+ },
+ "anthropic-covertly-spacex-times-train": {
+  "breaking": true,
+  "type": "analysis",
+  "audience_fit": 4,
+  "reason": "NYT report: SpaceX secretly used Anthropic AI to train Grok; major AI industry revelation.",
+  "outlets": 3
  }
 }

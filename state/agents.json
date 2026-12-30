@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-31T00:58:45+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52796617507",
+ "generated_myt": "2026-12-31T01:02:13+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52797568697",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-31T00:56:49+08:00",
-   "secs": 23.5,
-   "action": "Picked: Personal data of more than 200 people compromised in police e-services breach (2 outlet(s), AI: security 3/5)",
-   "story_id": "20261231-0056-personal-data-of-more-than-200-people-co"
+   "last_myt": "2026-12-31T01:02:13+08:00",
+   "secs": 43.5,
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | SpaceX covertly used Anthropic AI t: breaking, analysis, fit 4, 3 outlet(s)",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T18:07:08+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 16.6,
-   "story_id": "20261230-1805-indonesia-says-it-does-not-re-export-nvi"
-  },
   {
    "at": "2026-12-30T18:07:11+08:00",
    "agent": "reviewer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhlIrrND3LH/",
    "secs": null,
    "story_id": "20261231-0056-personal-data-of-more-than-200-people-co"
+  },
+  {
+   "at": "2026-12-31T01:02:13+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | SpaceX covertly used Anthropic AI t: breaking, analysis, fit 4, 3 outlet(s)",
+   "secs": 43.5,
+   "story_id": null
   }
  ]
 }
