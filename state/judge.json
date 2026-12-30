@@ -1,11 +1,4 @@
 {
- "business-consumer-including-instarem-services": {
-  "breaking": true,
-  "type": "deal",
-  "audience_fit": 4,
-  "reason": "Fintech Instarem shuts consumer business and Amaze card after cyber incident; Malaysia users affected.",
-  "outlets": 2
- },
  "anwar-cyberattacks-launched-malaysia-ukraine": {
   "breaking": true,
   "type": "security",
@@ -2098,5 +2091,12 @@
   "audience_fit": 2,
   "reason": "Australian arts sector reacts to AI copyright plans; regional, no concrete new decision.",
   "outlets": 1
+ },
+ "explainer-google-hack-know-models": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 4,
+  "reason": "Explainer on a hack of Google's AI models; explainer format, not a new report.",
+  "outlets": 2
  }
 }
