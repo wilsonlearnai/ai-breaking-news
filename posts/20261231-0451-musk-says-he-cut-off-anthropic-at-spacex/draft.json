@@ -1,0 +1,72 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is Musk saying he briefly cut off Anthropic access at SpaceX and Tesla.",
+ "slide_plan_reason": "One poster states Musk's own account of the cut-off and restoration, leaving out the NYT claims and deal figures.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Musk 称曾暂停\nSpaceX、Tesla\n访问 Anthropic",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Elon_Musk",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Elon Musk",
+   "bg_query": "SpaceX headquarters Starbase",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "12月30日 —— Elon Musk 表示，他曾在 SpaceX 和 Tesla 暂停使用 Anthropic 的 AI model，起因是涉及「tainted data」的争议。",
+  "Musk 在 X 上说，他在几天内已恢复访问权限。他也表示，Tesla 上周已签署长期协议使用 Anthropic 的技术。",
+  "「与 Anthropic 的争议以合乎常理的方式迅速解决，我在几天内恢复了访问权限。」Musk 在 X 的帖文中说。",
+  "据 New York Times 报道，SpaceX 工程师使用 Anthropic 的 model 训练自家竞争 AI 系统，Anthropic 提出投诉后，SpaceX 暂停员工访问 Claude。",
+  "Anthropic 未回应 Reuters 的置评请求。",
+  "来源：CNA / Reuters / Bloomberg / NYT"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Anthropic"
+ ],
+ "facts": [
+  {
+   "claim": "Musk said he briefly cut off Anthropic access at SpaceX and Tesla over tainted data dispute",
+   "verbatim": "Elon Musk said he had briefly cut off access to Anthropic's AI models at SpaceX and Tesla over a dispute involving \"tainted data\"",
+   "url": "https://www.channelnewsasia.com/business/musk-says-he-cut-anthropic-spacex-tesla-over-tainted-data-dispute-6743541"
+  },
+  {
+   "claim": "Musk quote on restoring access",
+   "verbatim": "The dispute with Anthropic was resolved rapidly in a common sense way and I restored access within a few days,",
+   "url": "https://www.channelnewsasia.com/business/musk-says-he-cut-anthropic-spacex-tesla-over-tainted-data-dispute-6743541"
+  },
+  {
+   "claim": "Tesla signed long-term agreement last week",
+   "verbatim": "Tesla had signed a long-term agreement to use Anthropic's technology last week",
+   "url": "https://www.channelnewsasia.com/business/musk-says-he-cut-anthropic-spacex-tesla-over-tainted-data-dispute-6743541"
+  },
+  {
+   "claim": "NYT report that SpaceX engineers used Anthropic models, access suspended",
+   "verbatim": "SpaceX engineers had used Anthropic's models to train their own competing AI system, prompting complaints from the startup and leading SpaceX to suspend employee access to Claude.",
+   "url": "https://www.channelnewsasia.com/business/musk-says-he-cut-anthropic-spacex-tesla-over-tainted-data-dispute-6743541"
+  },
+  {
+   "claim": "Anthropic did not respond",
+   "verbatim": "Anthropic did not respond to a Reuters request for comment.",
+   "url": "https://www.channelnewsasia.com/business/musk-says-he-cut-anthropic-spacex-tesla-over-tainted-data-dispute-6743541"
+  }
+ ]
+}

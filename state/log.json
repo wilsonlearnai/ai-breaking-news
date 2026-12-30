@@ -2077,5 +2077,12 @@
   "status": "held",
   "headline": "Spain's football federation says it suffered a cyberattack",
   "why": "Reviewer: slide 1 bad_photo: The picture looks like a video screenshot. A play-button icon shows in the middle of the street, and a small red figure runs in front of the building. The front photo is also pasted over a background image with a visible offset, so the building looks doubled and ghosted, with a fl"
+ },
+ {
+  "id": "20261231-0451-musk-says-he-cut-off-anthropic-at-spacex",
+  "at": "2026-12-31T04:51+08:00",
+  "status": "ready",
+  "headline": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
+  "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'The dispute with Anthropic was resolved rapidly in' (translate it into Chinese))"
  }
 ]

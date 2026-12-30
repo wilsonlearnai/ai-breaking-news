@@ -1,11 +1,4 @@
 {
- "centres-former-mongolian-pacific-powering": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 3,
-  "reason": "Commentary by a former PM on data centre water stress; no concrete new event.",
-  "outlets": 2
- },
  "coding-gemini-google-helium-launches": {
   "breaking": true,
   "type": "launch",
@@ -2098,5 +2091,12 @@
   "audience_fit": 2,
   "reason": "Italian bid for EU AI gigafactory; regional bid, not a decision.",
   "outlets": 2
+ },
+ "anthropic-dispute-spacex-tainted-tesla": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "Musk says he cut Anthropic's access at SpaceX and Tesla over a data dispute.",
+  "outlets": 4
  }
 }

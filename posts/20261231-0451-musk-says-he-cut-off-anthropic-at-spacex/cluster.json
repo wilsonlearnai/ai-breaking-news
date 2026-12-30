@@ -1,0 +1,63 @@
+{
+ "key": "anthropic-dispute-spacex-tainted-tesla",
+ "score": 35,
+ "outlets": 4,
+ "tech": 10,
+ "my": false,
+ "age_h": 4.9,
+ "headline": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
+ "first_seen": "2026-12-30T15:58:50+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
+   "url": "https://www.channelnewsasia.com/business/musk-says-he-cut-anthropic-spacex-tesla-over-tainted-data-dispute-6743541",
+   "date": "2026-12-30T16:54:00+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--Fk2XvYoT--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-30T194823Z_1_LYNXMPEMBT18C_RTROPTP_3_TESLA-PRIVACY-CAMERAS.JPG?itok=_wh3fW7D",
+   "readable": true,
+   "rel": 0.7
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
+   "date": "2026-12-30T19:48:36+00:00",
+   "summary": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.7
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "Musk Says SpaceX’s Anthropic Access Restored After Dispute",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+   "date": "2026-12-30T15:58:50+00:00",
+   "summary": "Elon Musk said SpaceX and Anthropic PBC had resolved their differences over access to Anthropic’s artificial intelligence models, taking issue with a New York Times report that Musk’s company had been cut off from the technology after using it improperly.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.68
+  },
+  {
+   "outlet": "NYT",
+   "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "date": "2026-12-30T18:35:08+00:00",
+   "summary": "Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off.",
+   "image_url": "https://static01.nyt.com/images/2026/01/11/multimedia/11biz-anthropic-xai-01-jwzq/11biz-anthropic-xai-01-jwzq-mediumSquareAt3X.jpg",
+   "readable": false,
+   "rel": 0.58
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "Musk says he cut Anthropic's access at SpaceX and Tesla over a data dispute.",
+  "outlets": 4
+ }
+}
