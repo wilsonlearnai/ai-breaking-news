@@ -1,0 +1,21 @@
+imgsearch serper: 'Oracle Cloud data center servers' -> https://imageio.forbes.com/specials-images/imageserve/62e7ce93eb756e63ea9932e6/0x0.jpg?for (score 15.0, 3 passed)
+[0;93m2026-12-30 03:33:40.599278980 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+imgsearch: nothing usable for 'Oracle Cloud data center servers'
+imgsearch serper: 'Claude Desktop app Anthropic' -> https://gizmodo.com/app/uploads/2026/08/Claude2.jpg (score 13.0, 3 passed)
+imgsearch: nothing usable for 'Claude Desktop app Anthropic'
+imgsearch serper: 'Anthropic headquarters San Francisco' -> https://costar.brightspotcdn.com/dims4/default/39ab2e5/2147483647/strip/true/crop/2100x139 (score 13.0, 4 passed)
+imgsearch: nothing usable for 'Anthropic headquarters San Francisco'
+imgsearch serper: 'OpenAI headquarters San Francisco' -> https://s.hdnux.com/photos/01/35/01/14/24384289/3/rawImage.jpg (score 13.0, 3 passed)
+imgsearch: nothing usable for 'OpenAI headquarters San Francisco'
+key set: True
+keys: ['searchParameters', 'images', 'credits'] | credits: 1 | results: 10
+first: {"title": "Austin | US Fab | Samsung Semiconductor Global", "imageUrl": "https://image.semiconductor.samsung.com/image/samsung/p6/semiconductor-us/sas/foundry_sas_austin_us_ogimage.png", "imageWidth": 1200, "imageHeight": 630, "thumbnailUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxIQhlxCFCJsWzDhu6nQf_qVK1GR9FJ854bLMds17UrQ&s=10", "thumbnailWidth": 617, "thumbnailHeight": 324, "so
+Oracle Cloud data center servers plain -> {'credit': '图片：forbes.com', '_src': 'https://www.forbes.com/sites/moorinsights/2022/08/01/new-oracle-database-platforms-and-services-deliver-outstanding-cloud-benefits/', 'score': 15}
+Oracle Cloud data center servers cutout -> None
+Claude Desktop app Anthropic plain -> {'credit': '图片：gizmodo.com', '_src': 'https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174', 'score': 13}
+Claude Desktop app Anthropic cutout -> None
+Anthropic headquarters San Francisco plain -> {'credit': '图片：costar.com', '_src': 'https://www.costar.com/article/390354131/how-anthropic-is-growing-its-office-empire-in-downtown-san-francisco', 'score': 13}
+Anthropic headquarters San Francisco cutout -> None
+OpenAI headquarters San Francisco plain -> {'credit': '图片：sfchronicle.com', '_src': 'https://www.sfchronicle.com/realestate/article/openai-s-f-uber-lease-18451102.php', 'score': 13}
+OpenAI headquarters San Francisco cutout -> None
+errors: []
