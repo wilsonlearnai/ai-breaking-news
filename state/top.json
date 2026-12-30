@@ -1,13 +1,6 @@
 {
- "generated_myt": "2026-12-30T08:36+08:00",
+ "generated_myt": "2026-12-30T08:46+08:00",
  "top": [
-  {
-   "key": "gemini-google-hacker-models-stole",
-   "headline": "Google says a hacker stole code from two of its Gemini AI models",
-   "score": 80,
-   "bar": 12,
-   "outlets": 12
-  },
   {
    "key": "congress-others-safety-testify-zuckerberg",
    "headline": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
@@ -23,7 +16,7 @@
    "outlets": 3
   },
   {
-   "key": "expands-handle-million-probe-vehicles",
+   "key": "expands-handle-million-tesla-vehicles",
    "headline": "US expands Tesla door handle probe to 3.7 million vehicles",
    "score": 25,
    "bar": 12,
@@ -33,6 +26,13 @@
    "key": "founded-funding-million-raises-robbyant",
    "headline": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
    "score": 24,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "cyberattack-government-services-slovak-unaffected",
+   "headline": "Slovak government office hit by cyberattack, basic services unaffected",
+   "score": 22,
    "bar": 12,
    "outlets": 4
   }
