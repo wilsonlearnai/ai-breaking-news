@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "30 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "法国总理称\n网络攻击强度\n前所未有",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "person",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261230-2046-france-facing-wave-of-cyberattacks-of-un/web_01162846.jpg",
+   "credit": "图片：time.com",
+   "_src": "https://time.com/7315856/sebastien-lecornu-prime-minister-france-macron-bayrou-government-collapse-protests/",
+   "crop": [
+    100,
+    50,
+    15
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261230-2046-france-facing-wave-of-cyberattacks-of-un/web_6d62810f.jpg",
+   "bg_credit": "背景：rfi.fr",
+   "_bg_src": "https://www.rfi.fr/en/france/20260807-revamp-of-french-parliament-building-faces-criticism-over-cost-and-heritage",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261230-2046-france-facing-wave-of-cyberattacks-of-un/cut_main.png"
+  }
+ ]
+}

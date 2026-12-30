@@ -1,0 +1,63 @@
+{
+ "key": "cyberattacks-france-intensity-lecornu-unprecedented",
+ "score": 32.1,
+ "outlets": 4,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.9,
+ "headline": "France facing wave of cyberattacks of \"unprecedented\" intensity, PM Lecornu says",
+ "first_seen": "2026-12-30T11:52:06+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "France facing wave of cyberattacks of \"unprecedented\" intensity, PM Lecornu says",
+   "url": "https://www.channelnewsasia.com/business/france-facing-wave-cyberattacks-unprecedented-intensity-pm-lecornu-says-6743171",
+   "date": "2026-12-30T11:52:06+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--6UtYq-84--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-30T115206Z_1_LYNXMPEMBT0O9_RTROPTP_3_FRANCE-BUDGET.JPG?itok=B8Tfrhyf",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "France facing wave of cyberattacks of \"unprecedented\" intensity, PM Lecornu says",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQb0h6WnBGN21VcUttZGc3QzdWSUVnSlZZR3VaTThBUEt5Y284U2hidzNoblh2cGE1YzdXY09JaHljOGxGLTc5U0tmX3VFUG5FUVJZUG00aVd5dkFRZ2NYR0JfN3BNOUd3VUJENGhEeWpuWnIzcHBHWFpDSHFWTHVidXM4MlhXYVF1X3ZpVVp5cDlscTA3WHVYc09rWlA4STVXNnJaVEx2bzdmRHNTQ3VsZ2hhMGNZd2dXdU5Id2xXRU1vZw?oc=5",
+   "date": "2026-12-30T11:52:21+00:00",
+   "summary": "France facing wave of cyberattacks of \"unprecedented\" intensity, PM Lecornu says Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Edge Malaysia",
+   "title": "France facing wave of cyberattacks of 'unprecedented' intensity, PM Lecornu says",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmRjk0elkyV0tualJPZzczUVUya3VhQlZubk1Sc3lPV3hCR1A1bkhBUDhnS3pwU2ZpRnozQmlvNm0wOG1TZHIzSENlWnlPenEy?oc=5",
+   "date": "2026-12-30T11:55:21+00:00",
+   "summary": "France facing wave of cyberattacks of 'unprecedented' intensity, PM Lecornu says The Edge Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Straits Times Tech",
+   "title": "France facing wave of cyberattacks of ‘unprecedented’ intensity, PM Lecornu says",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdEZBYVpUZUJLMnc1dVZVS2l2WGZOdFIzZmlfLWpCbU9PcnRJY1dCUzdVMVJxbUJraEpLaDlLX19LV3dwb2RVbzU4bERoT0hQZ1JBa3E4anZreWFyNmlBbklHRDVtMDY5VXU2SUpVWndqd293LUNtcnBKd29CRmE5ZXh0QXVjcWFxREFja3R4dnJJUGllM1JaQUJzejRoQlRnc0Z1MlZveGQyX29FOWFGQWNES3lQXzNIVVFjSXRoMmdpQllGZllST2w3TDd4NE1TZ1JsdlBwYw?oc=5",
+   "date": "2026-12-30T12:41:00+00:00",
+   "summary": "France facing wave of cyberattacks of ‘unprecedented’ intensity, PM Lecornu says The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "French PM says France faces unprecedented wave of cyberattacks.",
+  "outlets": 3
+ }
+}

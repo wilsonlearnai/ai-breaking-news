@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-30T20:21:29+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52748702105",
+ "generated_myt": "2026-12-30T20:48:05+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52752751124",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-30T20:21:29+08:00",
-   "secs": 15.9,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-30T20:46:23+08:00",
+   "secs": 15.3,
+   "action": "Picked: France facing wave of cyberattacks of \"unprecedented\" intensity, PM Lecornu says (4 outlet(s), AI: security 4/5)",
+   "story_id": "20261230-2046-france-facing-wave-of-cyberattacks-of-un"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-30T20:16:46+08:00",
-   "secs": 8.5,
-   "action": "Wrote 1 poster + caption (numbers · The €25 million fine is the single concrete number, and Meta dropping its appeal is the action. · One fact stands on its own",
-   "story_id": "20261230-2016-meta-drops-appeal-against-25-million-fin"
+   "last_myt": "2026-12-30T20:47:44+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261230-2046-france-facing-wave-of-cyberattacks-of-un"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-30T20:16:46+08:00",
+   "last_myt": "2026-12-30T20:47:44+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261230-2016-meta-drops-appeal-against-25-million-fin"
+   "story_id": "20261230-2046-france-facing-wave-of-cyberattacks-of-un"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-30T20:17:46+08:00",
-   "secs": 38.0,
+   "last_myt": "2026-12-30T20:47:32+08:00",
+   "secs": 33.0,
    "action": "Rendered 1 slides",
-   "story_id": "20261230-2016-meta-drops-appeal-against-25-million-fin"
+   "story_id": "20261230-2046-france-facing-wave-of-cyberattacks-of-un"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-30T20:17:53+08:00",
-   "secs": 6.8,
-   "action": "Looks good",
-   "story_id": "20261230-2016-meta-drops-appeal-against-25-million-fin"
+   "last_myt": "2026-12-30T20:48:05+08:00",
+   "secs": 2.8,
+   "action": "Fixed after 1 rewrite",
+   "story_id": "20261230-2046-france-facing-wave-of-cyberattacks-of-un"
   },
   "publisher": {
    "status": "ok",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T16:52:50+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261230-1651-exclusive-india-asks-banks-to-simulate-c"
-  },
-  {
-   "at": "2026-12-30T16:53:02+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Held: slide 1 bad_photo: The photo is dominated by the RBI emblem and its wordmark, which is cropped at the top and right edge. The text reads 'RE",
-   "secs": 6.0,
-   "story_id": "20261230-1651-exclusive-india-asks-banks-to-simulate-c"
-  },
-  {
-   "at": "2026-12-30T16:53:11+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261230-1651-exclusive-india-asks-banks-to-simulate-c"
-  },
-  {
-   "at": "2026-12-30T16:56:00+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: NTUC Health hit by cybersecurity incident, 4,000 profiles potentially exposed (2 outlet(s), AI: security 3/5)",
-   "secs": 14.5,
-   "story_id": "20261230-1655-ntuc-health-hit-by-cybersecurity-inciden"
-  },
-  {
-   "at": "2026-12-30T16:56:24+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · 约 4,000 份 profile 可能外泄是最具体的数字事实。 · 一张海报只讲 NTUC Health 约 4,000 份 profile 可能外泄。)",
-   "secs": 19.4,
-   "story_id": "20261230-1655-ntuc-health-hit-by-cybersecurity-inciden"
-  },
-  {
-   "at": "2026-12-30T16:56:24+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261230-1655-ntuc-health-hit-by-cybersecurity-inciden"
-  },
-  {
-   "at": "2026-12-30T16:56:57+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 23.3,
-   "story_id": "20261230-1655-ntuc-health-hit-by-cybersecurity-inciden"
-  },
-  {
-   "at": "2026-12-30T16:57:02+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The blurred background photo shows a cropped, cut-off signage wordmark on the right (\"H…ea / Nursing",
-   "secs": 4.8,
-   "story_id": "20261230-1655-ntuc-health-hit-by-cybersecurity-inciden"
-  },
   {
    "at": "2026-12-30T16:57:12+08:00",
    "agent": "writer",
@@ -525,6 +461,70 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 15.9,
    "story_id": null
+  },
+  {
+   "at": "2026-12-30T20:46:23+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: France facing wave of cyberattacks of \"unprecedented\" intensity, PM Lecornu says (4 outlet(s), AI: security 4/5)",
+   "secs": 15.3,
+   "story_id": "20261230-2046-france-facing-wave-of-cyberattacks-of-un"
+  },
+  {
+   "at": "2026-12-30T20:46:48+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single stand-alone fact is the French PM's statement that France faces cyberattacks of \"unpreced · One poster states Lec",
+   "secs": 19.4,
+   "story_id": "20261230-2046-france-facing-wave-of-cyberattacks-of-un"
+  },
+  {
+   "at": "2026-12-30T20:46:48+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Artificial intelligence now enables the industrial' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261230-2046-france-facing-wave-of-cyberattacks-of-un"
+  },
+  {
+   "at": "2026-12-30T20:47:32+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 33.0,
+   "story_id": "20261230-2046-france-facing-wave-of-cyberattacks-of-un"
+  },
+  {
+   "at": "2026-12-30T20:47:36+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'Artificial intelligence now enables the indust",
+   "secs": 3.9,
+   "story_id": "20261230-2046-france-facing-wave-of-cyberattacks-of-un"
+  },
+  {
+   "at": "2026-12-30T20:47:44+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261230-2046-france-facing-wave-of-cyberattacks-of-un"
+  },
+  {
+   "at": "2026-12-30T20:47:44+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261230-2046-france-facing-wave-of-cyberattacks-of-un"
+  },
+  {
+   "at": "2026-12-30T20:48:05+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Fixed after 1 rewrite",
+   "secs": 2.8,
+   "story_id": "20261230-2046-france-facing-wave-of-cyberattacks-of-un"
   }
  ]
 }
