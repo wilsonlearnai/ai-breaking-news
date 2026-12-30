@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-31T06:26+08:00",
+ "generated_myt": "2026-12-31T07:21+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-31T06:25+08:00",
+ "last_run_myt": "2026-12-31T07:20+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 2,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 11,
-  "ready": 15
+  "held": 10,
+  "ready": 16
  },
  "stories": [
-  {
-   "at": "2026-12-30T06:26+08:00",
-   "status": "held",
-   "headline": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
-   "why": "Reviewer: slide 1 bad_photo: The picture is an archaeological bone fragment with a scale bar ('5 cm') and an arrow, next to a close-up of a rock or bone surface. It has nothing to do with Anthropic, Claude Desktop or data collection, and it looks like a scientific figure from Wikimedia Commons."
-  },
   {
    "at": "2026-12-30T09:25+08:00",
    "status": "held",
@@ -167,6 +161,12 @@
    "status": "ready",
    "headline": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
    "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'The dispute with Anthropic was resolved rapidly in' (translate it into Chinese))"
+  },
+  {
+   "at": "2026-12-31T06:41+08:00",
+   "status": "ready",
+   "headline": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say",
+   "why": ""
   }
  ],
  "failing_feeds": {},
