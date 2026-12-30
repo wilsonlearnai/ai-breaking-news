@@ -1,0 +1,43 @@
+{
+ "key": "billion-broadcom-chips-openai-oracle",
+ "score": 20,
+ "outlets": 2,
+ "tech": 7,
+ "my": false,
+ "age_h": 5.0,
+ "headline": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+ "first_seen": "2026-12-30T02:52:48+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
+   "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331",
+   "date": "2026-12-30T02:52:48+00:00",
+   "summary": "",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.75
+  },
+  {
+   "outlet": "CNBC",
+   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+   "date": "2026-12-30T06:23:11+00:00",
+   "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.75
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "Oracle reportedly lining up $15.7B Broadcom chips for OpenAI, reducing Nvidia reliance.",
+  "outlets": 2
+ }
+}

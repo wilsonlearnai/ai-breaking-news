@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "30 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "据报道 Oracle\n向 Broadcom 借\nUS$157亿",
+   "layout": "poster",
+   "source": "CNBC",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261230-1550-oracle-lines-up-to-15-7-billion-from-bro/web_91de05ec.jpg",
+   "credit": "图片：axios.com",
+   "_src": "https://www.axios.com/2020/12/12/oracle-silicon-valley-texas-headquarters",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261230-1550-oracle-lines-up-to-15-7-billion-from-bro/web_481b3fce.jpg",
+   "bg_credit": "背景：prpra.com",
+   "_bg_src": "https://prpra.com/property/broadcom-hq/",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261230-1550-oracle-lines-up-to-15-7-billion-from-bro/cut_main.png"
+  }
+ ]
+}

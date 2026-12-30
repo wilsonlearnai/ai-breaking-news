@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-30T15:46:14+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52705615368",
+ "generated_myt": "2026-12-30T16:01:54+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52706318841",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-30T15:46:14+08:00",
-   "secs": 15.5,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | AI growth, rising i",
-   "story_id": null
+   "last_myt": "2026-12-30T16:00:43+08:00",
+   "secs": 589.7,
+   "action": "Picked: Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says (2 outlet(s), AI: deal 4/5)",
+   "story_id": "20261230-1550-oracle-lines-up-to-15-7-billion-from-bro"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-30T15:41:36+08:00",
-   "secs": 10.6,
-   "action": "Wrote 1 poster + caption (numbers · The ABS pledge to compensate customers for breach losses is the one standalone fact. · One poster states the ABS compensatio",
-   "story_id": "20261230-1540-singapore-banks-to-compensate-customers"
+   "last_myt": "2026-12-30T16:01:04+08:00",
+   "secs": 15.2,
+   "action": "Wrote 1 poster + caption (numbers · The single striking fact is the up to US$15.7B loan from Broadcom to Oracle for OpenAI's chips. · One poster stating who bor",
+   "story_id": "20261230-1550-oracle-lines-up-to-15-7-billion-from-bro"
   },
   "checker": {
-   "status": "held",
-   "last_myt": "2026-12-30T15:41:36+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-30T16:01:04+08:00",
    "secs": 0.0,
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Banks will compensate customers for any account lo' (translate it into Chinese)",
-   "story_id": "20261230-1540-singapore-banks-to-compensate-customers"
+   "action": "All facts found in sources",
+   "story_id": "20261230-1550-oracle-lines-up-to-15-7-billion-from-bro"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-30T15:42:40+08:00",
-   "secs": 54.9,
-   "action": "no real photo found for the poster",
-   "story_id": "20261230-1540-singapore-banks-to-compensate-customers"
+   "status": "ok",
+   "last_myt": "2026-12-30T16:01:50+08:00",
+   "secs": 38.6,
+   "action": "Rendered 1 slides",
+   "story_id": "20261230-1550-oracle-lines-up-to-15-7-billion-from-bro"
   },
   "reviewer": {
-   "status": "error",
-   "last_myt": "2026-12-30T14:27:47+08:00",
-   "secs": 0.0,
-   "action": "Review failed: no slides to review",
-   "story_id": "20261230-1426-china-blames-taiwan-for-betraying-its-ow"
+   "status": "ok",
+   "last_myt": "2026-12-30T16:01:54+08:00",
+   "secs": 3.3,
+   "action": "Looks good",
+   "story_id": "20261230-1550-oracle-lines-up-to-15-7-billion-from-bro"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T07:06:02+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Australian writer who won multiple : not breaking, analysis, fit 2, 2 outlet(s) | Cyber stocks are up",
-   "secs": 18.8,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-30T07:56:12+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Cyber stocks are up on Alphabet's A: not breaking, market, fit 2, 1 outlet(s) | Meta’s AI chief calle",
-   "secs": 14.8,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-30T08:06:19+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Australian writer who won multiple : not breaking, analysis, fit 2, 2 outlet(s) | Cyber stocks are up",
-   "secs": 32.3,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-30T08:11:06+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Cyber stocks are up on Alphabet's A: not breaking, market, fit 2, 1 outlet(s) | Australian writer who",
-   "secs": 14.9,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-30T08:21:17+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Meta’s AI chief called humans ‘stup: not breaking, analysis, fit 3, 2 outlet(s) | Australian writer w",
-   "secs": 31.0,
-   "story_id": null
-  },
   {
    "at": "2026-12-30T08:26:05+08:00",
    "agent": "scout",
@@ -525,6 +485,46 @@
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | AI growth, rising i",
    "secs": 15.5,
    "story_id": null
+  },
+  {
+   "at": "2026-12-30T16:00:43+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says (2 outlet(s), AI: deal 4/5)",
+   "secs": 589.7,
+   "story_id": "20261230-1550-oracle-lines-up-to-15-7-billion-from-bro"
+  },
+  {
+   "at": "2026-12-30T16:01:04+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single striking fact is the up to US$15.7B loan from Broadcom to Oracle for OpenAI's chips. · One poster stating who bor",
+   "secs": 15.2,
+   "story_id": "20261230-1550-oracle-lines-up-to-15-7-billion-from-bro"
+  },
+  {
+   "at": "2026-12-30T16:01:04+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261230-1550-oracle-lines-up-to-15-7-billion-from-bro"
+  },
+  {
+   "at": "2026-12-30T16:01:50+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 38.6,
+   "story_id": "20261230-1550-oracle-lines-up-to-15-7-billion-from-bro"
+  },
+  {
+   "at": "2026-12-30T16:01:54+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.3,
+   "story_id": "20261230-1550-oracle-lines-up-to-15-7-billion-from-bro"
   }
  ]
 }

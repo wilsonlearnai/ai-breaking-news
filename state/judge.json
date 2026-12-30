@@ -1,11 +1,4 @@
 {
- "changing-entertainment-influence-operations-propaganda": {
-  "breaking": false,
-  "type": "pr",
-  "audience_fit": 2,
-  "reason": "Microsoft blog post on AI and influence operations; feature-style, not new event.",
-  "outlets": 1
- },
  "advice-gambling-pushed-spacex-suicide": {
   "breaking": true,
   "type": "legal",
@@ -2097,6 +2090,13 @@
   "type": "policy",
   "audience_fit": 4,
   "reason": "Singapore banks pledge to compensate customers for cyber breach losses; relevant regionally.",
+  "outlets": 2
+ },
+ "billion-broadcom-chips-openai-oracle": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "Oracle reportedly lining up $15.7B Broadcom chips for OpenAI, reducing Nvidia reliance.",
   "outlets": 2
  }
 }

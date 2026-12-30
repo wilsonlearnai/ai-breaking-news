@@ -1,0 +1,82 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single striking fact is the up to US$15.7B loan from Broadcom to Oracle for OpenAI's chips.",
+ "slide_plan_reason": "One poster stating who borrows how much from whom, attributed to The Information report.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "据报道 Oracle\n向 Broadcom 借\nUS$15.7B",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC / CNA (Reuters)",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Oracle data center",
+   "bg_query": "Broadcom headquarters",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月30日 —— 据 The Information 报道，Oracle 已安排向 Broadcom 借款最多 US$15.7B，用于购买 OpenAI 自研的 Jalapeño chip。",
+  "报道引述知情人士称，Oracle 可能购入这些 chip 并租给 OpenAI。总购买金额可能超过贷款额。",
+  "Oracle 和 Broadcom 在各自的文件中披露了相同的融资条款，但都没有点名对方，也没有指明是哪款 chip。Oracle 表示可在 2029年3月29日前提款，固定年利率 5.5%。",
+  "Reuters 表示无法立即核实该报道。Oracle、Broadcom 和 OpenAI 未立即回应置评请求。",
+  "此前，OpenAI 和 Broadcom 在6月发布了 Jalapeño，这是 OpenAI 首款自研 AI chip，专为 inference 设计。",
+  "来源：CNBC / CNA (Reuters)"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Oracle"
+ ],
+ "facts": [
+  {
+   "claim": "Oracle arranged to borrow up to US$15.7B from Broadcom to buy OpenAI's Jalapeño chips, per The Information",
+   "verbatim": "Oracle has arranged to borrow up to $15.7 billion from Broadcom to buy OpenAI 's custom Jalapeño chips, The Information reported , citing two people familiar with the deal.",
+   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+  },
+  {
+   "claim": "Oracle could buy chips and lease them to OpenAI",
+   "verbatim": "Under the arrangement, Oracle could buy the chips and lease them to OpenAI.",
+   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+  },
+  {
+   "claim": "Total purchase could exceed loan",
+   "verbatim": "However, the total purchase could exceed the size of the loan, according to The Information.",
+   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+  },
+  {
+   "claim": "Filings matching terms, no names",
+   "verbatim": "Oracle and Broadcom disclosed matching terms in separate regulatory filings . The filings did not name the other company or identify the chips.",
+   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+  },
+  {
+   "claim": "Draw date and 5.5% rate",
+   "verbatim": "Oracle said it could draw funds through March 29, 2029, at a fixed annual interest rate of 5.5%",
+   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+  },
+  {
+   "claim": "Reuters could not verify; no response",
+   "verbatim": "Reuters could not immediately verify the report. Oracle, Broadcom and OpenAI did not immediately respond to Reuters requests for comment outside regular business hours.",
+   "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331"
+  },
+  {
+   "claim": "Jalapeño unveiled in June, first custom chip, for inference",
+   "verbatim": "OpenAI and Broadcom unveiled Jalapeño , OpenAI's first custom AI chip, in June. It was designed for inference, the process of running a trained AI model.",
+   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+  }
+ ]
+}
