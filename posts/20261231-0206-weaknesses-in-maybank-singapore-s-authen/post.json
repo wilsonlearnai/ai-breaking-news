@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "31 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Maybank 新加坡\n138 客户被转账\n共 S$22.7万",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261231-0206-weaknesses-in-maybank-singapore-s-authen/web_e522ab8f.jpg",
+   "credit": "图片：straitstimes.com",
+   "_src": "https://www.straitstimes.com/business/concerned-customers-head-to-maybank-branches-to-check-on-accounts-following-cyberattack",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

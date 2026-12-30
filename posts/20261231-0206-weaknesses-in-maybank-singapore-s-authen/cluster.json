@@ -1,0 +1,43 @@
+{
+ "key": "authentication-authorities-cyberattacker-transactions-unauthorised",
+ "score": 12.3,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 2.7,
+ "headline": "Weaknesses in Maybank Singapore's authentication process allowed cyberattacker to make unauthorised transactions: Authorities",
+ "first_seen": "2026-12-30T15:25:00+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Weaknesses in Maybank Singapore's authentication process allowed cyberattacker to make unauthorised transactions: Authorities",
+   "url": "https://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336",
+   "date": "2026-12-30T15:25:00+00:00",
+   "summary": "\"Checks conducted by other key banks in Singapore have not identified similar vulnerabilities in their internet and mobile banking applications,\" said the Cyber Security Agency of Singapore and the Monetary Authority of Singapore.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--wUeWR7hW--/c_crop,h_1125,w_2000,x_0,y_153/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/28/maybank-nex-1.jpg?itok=2uairZy0",
+   "readable": true,
+   "rel": 0.72
+  },
+  {
+   "outlet": "NST",
+   "title": "Maybank Singapore cyber incident due to authentication weaknesses",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLXhtaGtQbUNWZi1LSkE0LS1kS3JDSTYtMHBib1pfMFFNdU9ReXBwRTNheWpZbWRNSzlGR1NwaWdVQmFxZG1tSnNSTkRabk45Rng1ZWxvMWNOdmR1bWhmM0Nyc1JpRkFPdTJRQmtTdnlabjJHMVA2MUNiS1prZDFKb3oyc0gzbFU1MlRhRmRDRVJzbmRZNnJpOUVOLVd0Mm5MSmoxNW5qZWZlWEpUckFadElySEXSAboBQVVfeXFMTk5ocmhKT0VCb215WlIteUlkVGtrNVMtYkhaOTRTTjZrZS0tVWRid0doTmtHNEZIYUIwV0lJYTBoTnI5ZEs5RHBHOGhPZ1VON0NDOEJxYnM2a0lfVVhndDVfYWQzdTVDenVXbHdNWE5STHF2QldzMXJnRjFwbDl1YlhZbUpsOW00V2JKTHFvWVlEc3NCLXRETVpENk5WV3EyeklyQ2pwb0l5c2lhZDE1ZTZfczNCc0NDeFhn?oc=5",
+   "date": "2026-12-30T16:32:51+00:00",
+   "summary": "Maybank Singapore cyber incident due to authentication weaknesses NST Online",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.72
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Authorities say Maybank Singapore authentication flaws let attacker make unauthorised transactions; relevant to Malaysian bank.",
+  "outlets": 2
+ }
+}
