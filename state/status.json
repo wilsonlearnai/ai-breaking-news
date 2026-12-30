@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-31T04:32+08:00",
+ "generated_myt": "2026-12-31T05:31+08:00",
  "workflow_state": "active",
- "runs_1h": 13,
- "last_run_myt": "2026-12-31T04:30+08:00",
+ "runs_1h": 12,
+ "last_run_myt": "2026-12-31T05:30+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 2,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 10,
-  "ready": 14
+  "held": 11,
+  "ready": 15
  },
  "stories": [
   {
@@ -154,6 +154,18 @@
    "at": "2026-12-31T03:55+08:00",
    "status": "ready",
    "headline": "SpaceX, Tesla Lose Anthropic AI Access After Reported Covert Model Use",
+   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'The dispute with Anthropic was resolved rapidly in' (translate it into Chinese))"
+  },
+  {
+   "at": "2026-12-31T04:40+08:00",
+   "status": "held",
+   "headline": "Spain's football federation says it suffered a cyberattack",
+   "why": "Reviewer: slide 1 bad_photo: The picture looks like a video screenshot. A play-button icon shows in the middle of the street, and a small red figure runs in front of the building. The front photo is also pasted over a background image with a visible offset, so the building looks doubled and ghosted, with a fl"
+  },
+  {
+   "at": "2026-12-31T04:51+08:00",
+   "status": "ready",
+   "headline": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
    "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'The dispute with Anthropic was resolved rapidly in' (translate it into Chinese))"
   }
  ],
