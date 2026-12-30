@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-30T18:02:09+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52726420132",
+ "generated_myt": "2026-12-30T18:07:11+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52727202756",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-30T18:02:09+08:00",
-   "secs": 57.6,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-30T18:06:21+08:00",
+   "secs": 28.8,
+   "action": "Picked: Indonesia says it does not re-export Nvidia chips (5 outlet(s), AI: policy 4/5)",
+   "story_id": "20261230-1805-indonesia-says-it-does-not-re-export-nvi"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-30T17:56:50+08:00",
-   "secs": 23.0,
-   "action": "Wrote 1 poster + caption (numbers · Tesla Malaysia's own announcement that FSD (Supervised) V14 is coming soon is the single standalone · One poster stating Tes",
-   "story_id": "20261230-1756-tesla-full-self-driving-supervised-v14-i"
+   "last_myt": "2026-12-30T18:06:39+08:00",
+   "secs": 12.6,
+   "action": "Wrote 1 poster + caption (numbers · Indonesia's chief economic minister says its Nvidia chips are not re-exported, the single clear fact · One named actor and o",
+   "story_id": "20261230-1805-indonesia-says-it-does-not-re-export-nvi"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-30T17:56:50+08:00",
+   "last_myt": "2026-12-30T18:06:39+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261230-1756-tesla-full-self-driving-supervised-v14-i"
+   "story_id": "20261230-1805-indonesia-says-it-does-not-re-export-nvi"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-30T17:57:27+08:00",
-   "secs": 25.7,
+   "last_myt": "2026-12-30T18:07:08+08:00",
+   "secs": 16.6,
    "action": "Rendered 1 slides",
-   "story_id": "20261230-1756-tesla-full-self-driving-supervised-v14-i"
+   "story_id": "20261230-1805-indonesia-says-it-does-not-re-export-nvi"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-30T17:57:30+08:00",
-   "secs": 3.3,
+   "last_myt": "2026-12-30T18:07:11+08:00",
+   "secs": 3.4,
    "action": "Looks good",
-   "story_id": "20261230-1756-tesla-full-self-driving-supervised-v14-i"
+   "story_id": "20261230-1805-indonesia-says-it-does-not-re-export-nvi"
   },
   "publisher": {
    "status": "ok",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T16:01:04+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261230-1550-oracle-lines-up-to-15-7-billion-from-bro"
-  },
-  {
-   "at": "2026-12-30T16:01:50+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 38.6,
-   "story_id": "20261230-1550-oracle-lines-up-to-15-7-billion-from-bro"
-  },
-  {
-   "at": "2026-12-30T16:01:54+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 3.3,
-   "story_id": "20261230-1550-oracle-lines-up-to-15-7-billion-from-bro"
-  },
-  {
-   "at": "2026-12-30T16:02:13+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhkLSUejow4/",
-   "secs": null,
-   "story_id": "20261230-1550-oracle-lines-up-to-15-7-billion-from-bro"
-  },
-  {
-   "at": "2026-12-30T16:06:11+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Meta AI Chief Apologizes for ‘Totally Dumb’ Remarks to Founders (6 outlet(s), AI: people 4/5)",
-   "secs": 21.4,
-   "story_id": "20261230-1605-meta-ai-chief-apologizes-for-totally-dum"
-  },
   {
    "at": "2026-12-30T16:06:30+08:00",
    "agent": "writer",
@@ -525,6 +485,46 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 57.6,
    "story_id": null
+  },
+  {
+   "at": "2026-12-30T18:06:21+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Indonesia says it does not re-export Nvidia chips (5 outlet(s), AI: policy 4/5)",
+   "secs": 28.8,
+   "story_id": "20261230-1805-indonesia-says-it-does-not-re-export-nvi"
+  },
+  {
+   "at": "2026-12-30T18:06:39+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · Indonesia's chief economic minister says its Nvidia chips are not re-exported, the single clear fact · One named actor and o",
+   "secs": 12.6,
+   "story_id": "20261230-1805-indonesia-says-it-does-not-re-export-nvi"
+  },
+  {
+   "at": "2026-12-30T18:06:39+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261230-1805-indonesia-says-it-does-not-re-export-nvi"
+  },
+  {
+   "at": "2026-12-30T18:07:08+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 16.6,
+   "story_id": "20261230-1805-indonesia-says-it-does-not-re-export-nvi"
+  },
+  {
+   "at": "2026-12-30T18:07:11+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.4,
+   "story_id": "20261230-1805-indonesia-says-it-does-not-re-export-nvi"
   }
  ]
 }

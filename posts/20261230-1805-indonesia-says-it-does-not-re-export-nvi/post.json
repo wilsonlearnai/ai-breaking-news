@@ -1,0 +1,24 @@
+{
+ "meta": {
+  "date": "30 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "印尼否认\n再出口\nNvidia chip",
+   "sub": "否认",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "person",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261230-1805-indonesia-says-it-does-not-re-export-nvi/web_237ec5f8.jpg",
+   "credit": "图片：nvidianews.nvidia.com",
+   "_src": "https://nvidianews.nvidia.com/news/nvidia-commits-1-billion-to-advance-us-science-over-the-next-five-years",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

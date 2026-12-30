@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-30T18:01+08:00",
+ "generated_myt": "2026-12-30T18:05+08:00",
  "top": [
   {
-   "key": "altman-congress-face-hearing-zuckerberg",
+   "key": "altman-congress-hearing-musk-zuckerberg",
    "headline": "Musk, Zuckerberg, Altman to face US Congress AI hearing",
    "score": 68,
    "bar": 12,
@@ -18,14 +18,14 @@
   {
    "key": "compensation-cyberattacks-losses-pledge-singapore",
    "headline": "Singapore banks pledge compensation for losses from cyberattacks",
-   "score": 39.3,
+   "score": 35.2,
    "bar": 12,
-   "outlets": 6
+   "outlets": 5
   },
   {
-   "key": "cyberattacks-exclusive-powered-simulate-threats",
+   "key": "cyberattacks-exclusive-powered-simulate-sources",
    "headline": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
-   "score": 31.8,
+   "score": 31.7,
    "bar": 12,
    "outlets": 5
   },

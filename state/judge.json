@@ -1,11 +1,4 @@
 {
- "announces-anthropic-features-launch-skydive": {
-  "breaking": true,
-  "type": "launch",
-  "audience_fit": 4,
-  "reason": "Anthropic launched new voice dictation 'quick write' and voice mode updates today.",
-  "outlets": 1
- },
  "chaos-cyber-hacking-security-supercharging": {
   "breaking": false,
   "type": "analysis",
@@ -2098,5 +2091,12 @@
   "audience_fit": 5,
   "reason": "Tesla Malaysia announced FSD Supervised V14 coming locally; big for Malaysian EV owners.",
   "outlets": 2
+ },
+ "chips-does-export-indonesia-nvidia": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Indonesia denies re-exporting Nvidia chips; relevant to Malaysia's chip export scrutiny, reported 1.5 hours ago.",
+  "outlets": 5
  }
 }

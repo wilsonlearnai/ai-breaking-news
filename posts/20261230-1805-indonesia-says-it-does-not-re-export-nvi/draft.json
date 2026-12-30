@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Indonesia's chief economic minister says its Nvidia chips are not re-exported, the single clear fact.",
+ "slide_plan_reason": "One named actor and one concrete statement stand on their own as the poster.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "印尼否认\n再出口\nNvidia chip",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Airlangga_Hartarto",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "否认",
+   "bg_wiki": "",
+   "front_query": "Airlangga Hartarto",
+   "bg_query": "Nvidia headquarters Santa Clara",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "雅加达，12月30日 —— 印尼首席经济部长 Airlangga Hartarto 表示，印尼 data centre 使用的 Nvidia chip 不会re-export 到其他国家。",
+  "他说，这些 chip 用于满足国内运营需求。Airlangga 称，美国政府关注 chip 可能被转运的问题。",
+  "「我们的立场是 Nvidia 的半导体用于 data centre，不是用来转售。」Airlangga 在声明中说。",
+  "此前，新加坡云端公司 Megaspeed 的印尼分公司，本月早些时候与数十家公司一同被特朗普政府列入贸易黑名单，华盛顿正打击向中国走私先进 chip 的行为。",
+  "Airlangga 还说，印尼正在制定规定，管理 data centre 中高性能计算硬件的使用。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "Indonesia's Nvidia chips are for domestic demand and not re-exported, said by chief economic minister on Dec 30",
+   "verbatim": "Indonesia's use of Nvidia chips in its data centres is to meet its domestic operational demands and they are not re-exported to other countries",
+   "url": "https://www.channelnewsasia.com/asia/indonesia-says-does-not-re-export-nvidia-chips-6742836"
+  },
+  {
+   "claim": "Airlangga Hartarto said US concerned about transshipments",
+   "verbatim": "Airlangga Hartarto said the US government was concerned about possible chip transshipments.",
+   "url": "https://www.channelnewsasia.com/asia/indonesia-says-does-not-re-export-nvidia-chips-6742836"
+  },
+  {
+   "claim": "Quote",
+   "verbatim": "\"Our position is Nvidia's semiconductors are used in data centres, not for resale,\" he said in a statement.",
+   "url": "https://www.channelnewsasia.com/asia/indonesia-says-does-not-re-export-nvidia-chips-6742836"
+  },
+  {
+   "claim": "Megaspeed unit blacklisted",
+   "verbatim": "An Indonesian unit of Singapore-based cloud firm Megaspeed was among dozens of companies added to a trade blacklist by the Trump administration earlier this month",
+   "url": "https://www.channelnewsasia.com/asia/indonesia-says-does-not-re-export-nvidia-chips-6742836"
+  },
+  {
+   "claim": "Washington cracking down on smuggling",
+   "verbatim": "as Washington seeks to crack down on the smuggling of advanced chips to China",
+   "url": "https://www.channelnewsasia.com/asia/indonesia-says-does-not-re-export-nvidia-chips-6742836"
+  },
+  {
+   "claim": "Indonesia preparing regulations",
+   "verbatim": "including the governance of the use of high-performance computing hardware in data centres",
+   "url": "https://www.channelnewsasia.com/asia/indonesia-says-does-not-re-export-nvidia-chips-6742836"
+  }
+ ]
+}
