@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-30T07:56:12+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52640986403",
+ "generated_myt": "2026-12-30T08:06:19+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52642479716",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-30T07:56:12+08:00",
-   "secs": 14.8,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Cyber stocks are up on Alphabet's A: not breaking, market, fit 2, 1 outlet(s) | Meta’s AI chief calle",
+   "last_myt": "2026-12-30T08:06:19+08:00",
+   "secs": 32.3,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Australian writer who won multiple : not breaking, analysis, fit 2, 2 outlet(s) | Cyber stocks are up",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-29T22:36:03+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | UK jobs being ‘devoured’ by AI, say: not breaking, analysis, fit 3, 1 outlet(s)",
-   "secs": 14.5,
-   "story_id": null
-  },
   {
    "at": "2026-12-29T23:11:20+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Cyber stocks are up on Alphabet's A: not breaking, market, fit 2, 1 outlet(s) | Meta’s AI chief calle",
    "secs": 14.8,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-30T08:06:19+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Australian writer who won multiple : not breaking, analysis, fit 2, 2 outlet(s) | Cyber stocks are up",
+   "secs": 32.3,
    "story_id": null
   }
  ]
