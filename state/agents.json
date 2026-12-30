@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-31T02:56:50+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52817018259",
+ "generated_myt": "2026-12-31T03:01:43+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52818738053",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-31T02:51:26+08:00",
-   "secs": 22.4,
-   "action": "Picked: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source s (2 outlet(s), AI: security 4/5)",
-   "story_id": "20261231-0251-anthropic-saw-unsuccessful-hacking-attem"
+   "status": "skipped",
+   "last_myt": "2026-12-31T03:01:43+08:00",
+   "secs": 20.2,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T20:17:53+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 6.8,
-   "story_id": "20261230-2016-meta-drops-appeal-against-25-million-fin"
-  },
   {
    "at": "2026-12-30T20:18:14+08:00",
    "agent": "publisher",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhlWNDToS3p/",
    "secs": null,
    "story_id": "20261231-0251-anthropic-saw-unsuccessful-hacking-attem"
+  },
+  {
+   "at": "2026-12-31T03:01:43+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 20.2,
+   "story_id": null
   }
  ]
 }
