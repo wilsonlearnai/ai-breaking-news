@@ -19,6 +19,8 @@ def _get(url, timeout=25):
 def _json(url):
     return json.loads(_get(url, 20))
 
+import collections
+REASONS = collections.Counter()
 TRACE = []   # one line per source tried: query, source, candidates, how many passed (saved next to a held post so a hold can be explained)
 ERRORS = []  # search failures this run (quota, bad key...), shown in the hold reason
 
@@ -124,22 +126,23 @@ def _has_text(im):
 def _check(c, who_ok, helpers, toks, reject=None, need=1):
     """Download one candidate, apply the hard photo rules, and score it. Returns (score, image) or None."""
     fetch, flat_card, n_faces = helpers
+    why = lambda r: (REASONS.update([r]), None)[1]  # count why a candidate was rejected
     u = c.get("url") or ""
-    if not u.startswith("http") or STOCK.search(u + " " + c["credit"]) or BAD_WORD.search(c["text"] + " " + u): return None
+    if not u.startswith("http") or STOCK.search(u + " " + c["credit"]) or BAD_WORD.search(c["text"] + " " + u): return why("stock/logo/bad word")
     hay = (c["text"] + " " + u + " " + (c.get("page") or "")).lower()
     hits = sum(1 for t in toks if t in hay)
-    if hits < need: return None  # the name/brand must appear in the title, domain or file name (keyless sources: at least 2 words / 60% of them, so 'Oracle' can't match an oracle bone)
-    if c["w"] and (c["w"] < 900 or (c["h"] and c["w"] / c["h"] < 0.9)): return None
+    if hits < need: return why("name not in title")  # the name/brand must appear in the title, domain or file name (keyless sources: at least 2 words / 60% of them, so 'Oracle' can't match an oracle bone)
+    if c["w"] and (c["w"] < 900 or (c["h"] and c["w"] / c["h"] < 0.9)): return why("too small")
     try:
         im = fetch(u)
-        if im.width < 900 or im.width / im.height < 0.9 or flat_card(im): return None
-        if not who_ok and n_faces(im) > 0: return None
-        if has_text(im): return None
-        if reject and reject(im): return None
+        if im.width < 900 or im.width / im.height < 0.9 or flat_card(im): return why("small/flat image")
+        if not who_ok and n_faces(im) > 0: return why("shows a face")
+        if has_text(im): return why("burned-in text")
+        if reject and reject(im): return why("cut-out/reuse/face rule")
         sc = 3 * min(hits, 3) + (3 if NEWS.search(c["credit"] + " " + (c.get("page") or "")) else 0) + (1 if im.width >= 1600 else 0) + min(sharp(im) / 150, 3)
         return sc, im
     except Exception:
-        return None
+        return why("download failed")
 
 def find(query, out, who_ok, helpers, exclude=(), reject=None):
     """Best-scoring real photo for the query (name in title, news domain, size, sharpness), or None. helpers = (fetch, flat_card, n_faces)."""
@@ -151,11 +154,12 @@ def find(query, out, who_ok, helpers, exclude=(), reject=None):
     for name, fn in sources:
         try: cands = [c for c in fn() if c.get("url") and c["url"] not in exclude and c.get("page") not in exclude]
         except Exception as e:
-            TRACE.append(f"{name}: {query!r}: FAILED {str(e)[:80]}")
+            TRACE.append(f"{name}: {query!r}: FAILED {type(e).__name__} {re.findall(r'HTTP \d+', str(e))[:1]}")
             print(f"imgsearch {name} failed: {str(e)[:100]}", file=sys.stderr); continue
+        REASONS.clear()
         with ThreadPoolExecutor(6) as ex: res = list(ex.map(lambda c: _check(c, who_ok, helpers, toks, reject, 1 if name in ("serper", "serpapi") else max(2, -(-len(toks) * 3 // 5))), cands))
         scored = sorted(((r[0], c, r[1]) for c, r in zip(cands, res) if r), key=lambda x: -x[0])
-        TRACE.append(f"{name}: {query!r}: {len(cands)} candidates, {len(scored)} passed")
+        TRACE.append(f"{name}: {query!r}: {len(cands)} candidates, {len(scored)} passed; rejected: {dict(REASONS)}")
         if scored:
             sc, c, im = scored[0]
             p = out / f"web_{hashlib.md5(c['url'].encode()).hexdigest()[:8]}.jpg"; im.thumbnail((2400, 2400)); im.save(p, quality=90)
