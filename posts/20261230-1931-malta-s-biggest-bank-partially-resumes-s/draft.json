@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The poster states one fact: Malta's biggest bank had payments disrupted for three days after a suspected cyberattack.",
+ "slide_plan_reason": "One standalone fact: a three-day payment disruption at Malta's biggest bank.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "马耳他最大银行\n疑遭网络攻击\n支付中断3天",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Bank of Valletta branch",
+   "bg_query": "Valletta Malta harbour",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "瓦莱塔，12月30日 —— 马耳他最大银行 Bank of Valletta 表示，在疑似网络攻击导致部分客户数据外泄、支付中断三天后，已部分恢复服务。",
+  "该行处理马耳他近一半的银行交易，称已成功处理多笔付款，包括薪水、私人公司薪资和学生助学金。",
+  "该行后来表示，「basic」客户数据已外泄，但账户凭证、PIN、密码和交易详情未被访问，也没有未经授权的交易。",
+  "周三，客户称仍无法使用该行的 app。该行表示将继续推出措施，把影响降到最低。",
+  "早前，该行在周一凌晨前暂停网上服务，并称发现可能与网络安全事件有关的可疑活动。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Bank of Valletta partially resumed services after suspected cyberattack exposed customer data and disrupted payments for three days",
+   "verbatim": "said on Wednesday that it had partially resumed services after a suspected cyberattack exposed some customer data and disrupted payments for three days.",
+   "url": "https://www.channelnewsasia.com/business/maltas-biggest-bank-partially-resumes-services-after-suspected-cyber-attack-6742881"
+  },
+  {
+   "claim": "Malta's biggest bank handles nearly half of Malta's banking transactions",
+   "verbatim": "The Bank of Valletta, which handles nearly half of Malta's banking transactions, said it had managed to process several payments, including salaries, payrolls of private companies and student grants.",
+   "url": "https://www.channelnewsasia.com/business/maltas-biggest-bank-partially-resumes-services-after-suspected-cyber-attack-6742881"
+  },
+  {
+   "claim": "Basic customer data compromised; credentials, PINs, passwords, transaction details not accessed",
+   "verbatim": "It later said \"basic\" customer data had been compromised, but added that account credentials, PINs, passwords and transaction details had not been accessed.",
+   "url": "https://www.channelnewsasia.com/business/maltas-biggest-bank-partially-resumes-services-after-suspected-cyber-attack-6742881"
+  },
+  {
+   "claim": "No unauthorised transactions",
+   "verbatim": "No unauthorised transactions had been made, it said.",
+   "url": "https://www.channelnewsasia.com/business/maltas-biggest-bank-partially-resumes-services-after-suspected-cyber-attack-6742881"
+  },
+  {
+   "claim": "Customers still could not access the app; bank continuing measures",
+   "verbatim": "It added that it was continuing to introduce measures to minimise disruption, with customers reporting on Wednesday that they still could not access the bank's app.",
+   "url": "https://www.channelnewsasia.com/business/maltas-biggest-bank-partially-resumes-services-after-suspected-cyber-attack-6742881"
+  },
+  {
+   "claim": "Bank suspended online services overnight into Monday after suspicious activity",
+   "verbatim": "The bank had suspended online services overnight into Monday after reporting suspicious activity it said could be linked to a cybersecurity incident.",
+   "url": "https://www.channelnewsasia.com/business/maltas-biggest-bank-partially-resumes-services-after-suspected-cyber-attack-6742881"
+  }
+ ]
+}

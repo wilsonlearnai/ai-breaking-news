@@ -1,0 +1,43 @@
+{
+ "key": "biggest-partially-resumes-services-suspected",
+ "score": 16.5,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 2.5,
+ "headline": "Malta's biggest bank partially resumes services after suspected cyber attack",
+ "first_seen": "2026-12-30T09:00:10+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Malta's biggest bank partially resumes services after suspected cyber attack",
+   "url": "https://www.channelnewsasia.com/business/maltas-biggest-bank-partially-resumes-services-after-suspected-cyber-attack-6742881",
+   "date": "2026-12-30T09:00:10+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--fT8Hiru3--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-30T090010Z_1_LYNXMPEMBT0FJ_RTROPTP_3_BANK-OF-VALLETTA-CYBERSECURITY.JPG?itok=C7pjAtPn",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Malta's biggest bank partially resumes services after suspected cyber attack",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZmc5LS1HejRWeUxTbkF5VXdtMnNUVHJCOFRKbXJseFM3N01JQmVzN2kxTGFKd0lHQUh6U19GcTBsc2F4YmFRWFVMUE9rZHhaUDRNc0lHaHNlUXZMcm11Tmplb1ZhMGxkVE9odDM5NUR4bEFpMERhQ1hHdXM2M0tQaWplc01Xa1hOQ0cwMFVyX1M5TGcyeERMSUdDOWRkNWE1YnNVY1dwS1dLZEZCTURiU2tqNk5ZVGRxRGFldV9kZHdyZ3M?oc=5",
+   "date": "2026-12-30T10:44:05+00:00",
+   "summary": "Malta's biggest bank partially resumes services after suspected cyber attack Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Suspected cyber attack disrupted Malta's largest bank; services partially restored, new event hours ago.",
+  "outlets": 2
+ }
+}
