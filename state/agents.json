@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-30T13:01:28+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52683267752",
+ "generated_myt": "2026-12-30T14:11:25+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52692431579",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-30T13:01:28+08:00",
-   "secs": 19.7,
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s)",
+   "last_myt": "2026-12-30T14:11:25+08:00",
+   "secs": 24.8,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | AI growth, rising i",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T00:46:13+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Cyber stocks are up on Alphabet's A: not breaking, market, fit 2, 1 outlet(s) | Misinformation quickl",
-   "secs": 19.5,
-   "story_id": null
-  },
   {
    "at": "2026-12-30T01:21:26+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s)",
    "secs": 19.7,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-30T14:11:25+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | AI growth, rising i",
+   "secs": 24.8,
    "story_id": null
   }
  ]

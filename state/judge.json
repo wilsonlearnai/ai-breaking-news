@@ -1,11 +1,4 @@
 {
- "board-nvidia-others-senators-testify": {
-  "breaking": true,
-  "type": "policy",
-  "audience_fit": 4,
-  "reason": "US Senate summons Nvidia board and counsel over chip smuggling investigation; hearing within six weeks.",
-  "outlets": 4
- },
  "bessent-blames-everyone-himself-lutnick": {
   "breaking": true,
   "type": "policy",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "Oracle reportedly borrowing up to $16B to buy OpenAI chips; big AI infrastructure financing.",
   "outlets": 3
+ },
+ "economy-growth-interest-rising-underpin": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "UK economy charts feature; forward-looking analysis, not a concrete new tech event.",
+  "outlets": 1
  }
 }
