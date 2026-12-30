@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The poster is clean. The headline is fully readable and has a clear who and a striking number. There are no blank areas, cut-off text or raw English. The only note is that the photo is a generic colourful building with no visible link to the police, which is minor.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "minor",
+   "detail": "The photo is a colourful-shutter heritage building. Nothing in it shows it is the police or a cyber or data story, and it looks like a generic tourist shot.",
+   "fix": "If a better image is available, use a Singapore Police Force sign, a police vehicle or a police building. Otherwise keep this one."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

@@ -1,0 +1,87 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single striking fact is that more than 200 people's data was accessed in two SPF e-services.",
+ "slide_plan_reason": "One poster states that SPF confirmed 200多人 personal data accessed via two e-services.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "新加坡警方两项\n电子服务遭入侵\n200多人资料外泄",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / The Straits Times",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Singapore Police Force headquarters",
+   "bg_query": "Singapore Police Force e-services website",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "新加坡，12月30日 —— 新加坡警察部队（SPF）表示，两项警方电子服务发生网络安全事件，200多人的个人资料被访问。",
+  "受影响的服务是 EDDIES 和 SONAR。SPF 说，事件于12月26日首次被发现，起因是两项服务出现异常大量的请求。",
+  "SPF 说，事件源于系统供应商对两项电子服务的错误配置，漏洞已修复，其他警方电子服务不受影响。",
+  "EDDIES 被访问的资料包括姓名、NRIC 和 FIN 号码、出生日期，以及驾照状态、驾照类别和到期日。SONAR 被访问的资料包括姓名、出生日期、NRIC 号码、电邮和公司地址。",
+  "SPF 说，正通过电邮和短信直接联系受影响的人。",
+  "来源：CNA / The Straits Times"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "More than 200 people's personal information accessed in two SPF e-services incident",
+   "verbatim": "The personal information of more than 200 people has been accessed after two e-services provided by the police were involved in a cybersecurity incident.",
+   "url": "https://www.channelnewsasia.com/singapore/spf-e-services-cybersecurity-incident-personal-information-6743491"
+  },
+  {
+   "claim": "Affected services are EDDIES and SONAR, announced Dec 30",
+   "verbatim": "the Singapore Police Force (SPF) said in a news release on Wednesday (Dec 30).",
+   "url": "https://www.channelnewsasia.com/singapore/spf-e-services-cybersecurity-incident-personal-information-6743491"
+  },
+  {
+   "claim": "Incident first detected Dec 26 after unusually high volume of requests",
+   "verbatim": "The incident was first detected on Dec 26, following the identification of an unusually high volume of requests made through the two e-services, the police said.",
+   "url": "https://www.channelnewsasia.com/singapore/spf-e-services-cybersecurity-incident-personal-information-6743491"
+  },
+  {
+   "claim": "Cause was vendor misconfiguration and vulnerability remediated",
+   "verbatim": "SPF said the incident arose from the system vendor's misconfiguration of the two e-services, which allowed the unauthorised parties to gain access to the information.",
+   "url": "https://www.channelnewsasia.com/singapore/spf-e-services-cybersecurity-incident-personal-information-6743491"
+  },
+  {
+   "claim": "Vulnerability fixed, no other e-services affected",
+   "verbatim": "The vulnerability has been remediated. No other police e-services are affected, and all police e-services continue to function normally,",
+   "url": "https://www.channelnewsasia.com/singapore/spf-e-services-cybersecurity-incident-personal-information-6743491"
+  },
+  {
+   "claim": "EDDIES data affected",
+   "verbatim": "such as names, NRIC and FIN numbers and dates of birth, as well as driving licence-related information, such as licence status, licence classes held and expiry dates.",
+   "url": "https://www.channelnewsasia.com/singapore/spf-e-services-cybersecurity-incident-personal-information-6743491"
+  },
+  {
+   "claim": "SONAR data affected",
+   "verbatim": "with names, dates of birth, NRIC numbers, emails and company addresses among the information affected, said the police.",
+   "url": "https://www.channelnewsasia.com/singapore/spf-e-services-cybersecurity-incident-personal-information-6743491"
+  },
+  {
+   "claim": "Police contacting affected individuals via email and SMS",
+   "verbatim": "The police said they were contacting the affected individuals directly via email and SMS.",
+   "url": "https://www.channelnewsasia.com/singapore/spf-e-services-cybersecurity-incident-personal-information-6743491"
+  }
+ ]
+}

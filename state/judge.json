@@ -1,18 +1,4 @@
 {
- "cyberattacks-hit-series-spain": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 4,
-  "reason": "Spain hit by cyberattacks, tax authority user identity data possibly accessed.",
-  "outlets": 3
- },
- "claude-elevated-errors-fable-mythos": {
-  "breaking": false,
-  "type": "security",
-  "audience_fit": 2,
-  "reason": "Brief 19-minute elevated errors, already resolved; minor outage.",
-  "outlets": 1
- },
  "customers-documents-making-nvidia-providers": {
   "breaking": true,
   "type": "policy",
@@ -2098,5 +2084,19 @@
   "audience_fit": 2,
   "reason": "Year-end listicle/feature on silly AI moments, not a new concrete event.",
   "outlets": 1
+ },
+ "breach-compromised-personal-police-services": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Police e-services data breach exposed 200+ people's personal data, reported two hours ago.",
+  "outlets": 2
+ },
+ "authentication-authorities-cyberattacker-transactions-unauthorised": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Authorities say Maybank Singapore authentication flaws let attacker make unauthorised transactions; relevant to Malaysian bank.",
+  "outlets": 2
  }
 }

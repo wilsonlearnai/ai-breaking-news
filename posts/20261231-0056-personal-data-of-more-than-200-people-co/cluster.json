@@ -1,0 +1,43 @@
+{
+ "key": "breach-compromised-personal-police-services",
+ "score": 15.0,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 2.0,
+ "headline": "Personal data of more than 200 people compromised in police e-services breach",
+ "first_seen": "2026-12-30T14:58:00+00:00",
+ "sources": [
+  {
+   "outlet": "Straits Times Tech",
+   "title": "Personal data of more than 200 people compromised in police e-services breach",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNFNrVEtlLUJrOGU0cW1XbG5adjdERERGdGVBVG1IZ3lTTHAwTzlma2p4YkFBSkJiMHNvRWEtcEdmelROb2NhR080dWN2WGk2ZGtNdnF5ZEZ4M0F6QXBXcklpekNtTkQyY1c4dmp0ZXNTX29JVGdqckRlNVZaZ295U056bnVudnhRVmI0a3oyWWJiMllrUWRsRjh5c3U1emlzay1FZmVyLUtSVm1lTk5xaVJ3bWhCaFU?oc=5",
+   "date": "2026-12-30T14:58:00+00:00",
+   "summary": "Personal data of more than 200 people compromised in police e-services breach The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.58
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "Two SPF e-services hit by cybersecurity incident; personal information of more than 200 people accessed",
+   "url": "https://www.channelnewsasia.com/singapore/spf-e-services-cybersecurity-incident-personal-information-6743491",
+   "date": "2026-12-30T15:57:00+00:00",
+   "summary": "The affected services are the Electronic Driver Data Information and Enquiry System and the Suspicious Transaction Reporting Office's Online Notices and Reporting platform.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--e-AM8xvt--/c_crop,h_1125,w_2000,x_0,y_123/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/30/spf-npp.jpeg?itok=mZSJwNgi",
+   "readable": true,
+   "rel": 0.58
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Police e-services data breach exposed 200+ people's personal data, reported two hours ago.",
+  "outlets": 2
+ }
+}

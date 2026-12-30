@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "31 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "新加坡警方两项\n电子服务遭入侵\n200多人资料外泄",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261231-0056-personal-data-of-more-than-200-people-co/web_24e1b83b.jpg",
+   "credit": "图片：police.gov.sg",
+   "_src": "https://www.police.gov.sg/who-we-are/our-present-and-history",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}
