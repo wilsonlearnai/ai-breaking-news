@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-30T23:47:33+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52783962381",
+ "generated_myt": "2026-12-30T23:51:10+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52784863063",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-30T23:46:28+08:00",
-   "secs": 30.9,
-   "action": "Picked: Italy reports surge in cyberattacks on banks, energy and IT firms (3 outlet(s), AI: security 3/5)",
-   "story_id": "20261230-2345-italy-reports-surge-in-cyberattacks-on-b"
+   "status": "skipped",
+   "last_myt": "2026-12-30T23:51:10+08:00",
+   "secs": 0.0,
+   "action": "Daily cap reached (10 posters today)",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T17:16:27+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 31.3,
-   "story_id": null
-  },
   {
    "at": "2026-12-30T17:56:22+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhlAisVncuk/",
    "secs": null,
    "story_id": "20261230-2345-italy-reports-surge-in-cyberattacks-on-b"
+  },
+  {
+   "at": "2026-12-30T23:51:10+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Daily cap reached (10 posters today)",
+   "secs": 0.0,
+   "story_id": null
   }
  ]
 }
