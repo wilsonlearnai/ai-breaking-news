@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-30T12:30+08:00",
+ "generated_myt": "2026-12-30T12:35+08:00",
  "top": [
   {
    "key": "altman-congress-face-hearing-zuckerberg",
@@ -7,13 +7,6 @@
    "score": 64,
    "bar": 12,
    "outlets": 9
-  },
-  {
-   "key": "billion-borrowing-information-jalape-oracle",
-   "headline": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
-   "score": 37.4,
-   "bar": 12,
-   "outlets": 6
   },
   {
    "key": "cyberweapons-fears-google-stokes-stolen",
@@ -35,6 +28,13 @@
    "score": 24,
    "bar": 12,
    "outlets": 4
+  },
+  {
+   "key": "demand-huawei-massive-record-touts",
+   "headline": "Huawei Touts Sales Record and Massive AI Chip Demand",
+   "score": 21.5,
+   "bar": 12,
+   "outlets": 2
   }
  ]
 }
