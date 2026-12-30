@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-31T03:57:32+08:00",
+ "generated_myt": "2026-12-31T03:57:55+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52828143724",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "ok",
-   "last_myt": "2026-12-31T02:56:50+08:00",
+   "last_myt": "2026-12-31T03:57:55+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhlWNDToS3p/",
-   "story_id": "20261231-0251-anthropic-saw-unsuccessful-hacking-attem"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhldMIWmukd/",
+   "story_id": "20261231-0355-spacex-tesla-lose-anthropic-ai-access-af"
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T20:51:28+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 19.5,
-   "story_id": null
-  },
   {
    "at": "2026-12-30T21:31:23+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Fixed after 1 rewrite",
    "secs": 3.1,
+   "story_id": "20261231-0355-spacex-tesla-lose-anthropic-ai-access-af"
+  },
+  {
+   "at": "2026-12-31T03:57:55+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhldMIWmukd/",
+   "secs": null,
    "story_id": "20261231-0355-spacex-tesla-lose-anthropic-ai-access-af"
   }
  ]
