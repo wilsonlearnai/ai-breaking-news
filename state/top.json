@@ -1,19 +1,12 @@
 {
- "generated_myt": "2026-12-30T10:31+08:00",
+ "generated_myt": "2026-12-30T10:35+08:00",
  "top": [
   {
-   "key": "altman-congress-safety-testify-zuckerberg",
+   "key": "congress-others-safety-testify-zuckerberg",
    "headline": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
    "score": 44,
    "bar": 12,
    "outlets": 5
-  },
-  {
-   "key": "charges-criminal-faces-megaspeed-singapore",
-   "headline": "Megaspeed now faces criminal charges in Singapore",
-   "score": 26,
-   "bar": 12,
-   "outlets": 3
   },
   {
    "key": "expands-handle-million-tesla-vehicles",
@@ -35,6 +28,13 @@
    "score": 20,
    "bar": 12,
    "outlets": 3
+  },
+  {
+   "key": "loosens-market-nvidia-persist-troubles",
+   "headline": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+   "score": 19.7,
+   "bar": 12,
+   "outlets": 2
   }
  ]
 }
