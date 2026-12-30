@@ -1,0 +1,78 @@
+[0;93m2026-12-30 15:51:55.865342804 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+imgsearch: nothing usable for 'Googleplex Mountain View headquarters building'
+imgsearch: nothing usable for 'Googleplex Mountain View'
+imgsearch: nothing usable for 'Google'
+imgsearch serper: 'Google building' -> https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Bay_View_22-02_BIG_ (score 6.0, 2 passed)
+cutout skipped (subject covers 9%)
+imgsearch: nothing usable for 'Googleplex Mountain View headquarters building'
+imgsearch serper: 'Googleplex Mountain View headquarters building' -> https://upload.wikimedia.org/wikipedia/commons/e/e2/Google_Campus%2C_Mountain_View%2C_CA.j (score 16.0, 4 passed)
+imgsearch: nothing usable for 'Singapore Pools branch'
+imgsearch: nothing usable for 'Singapore Pools'
+imgsearch serper: 'Singapore Pools building' -> https://upload.wikimedia.org/wikipedia/commons/6/6f/Sede_de_Singapore_Pools%2C_Middle_Road (score 13.0, 2 passed)
+imgsearch: nothing usable for 'Singapore Pools website'
+imgsearch: nothing usable for 'Singapore Pools branch'
+imgsearch: nothing usable for 'Singapore Pools branch'
+imgsearch: nothing usable for 'Singapore Pools'
+imgsearch serper: 'Singapore Pools' -> https://cdn.tatlerasia.com/tatlerasia/i/2021/09/08125854-will-truettner-7zz-fmvelqy-unspla (score 10.0, 2 passed)
+imgsearch serper: 'NTUC Health nursing home Singapore' -> https://assets.ntuchealth.sg/_1200x630_crop_center-center_82_none/8269/NTUC-Health-Nursing (score 12.0, 1 passed)
+imgsearch serper: 'Singapore Ministry of Health building' -> https://cassette.sphdigital.com.sg/image/straitstimes/eb46afba678457fd484b3f91f20bcc2bb4c0 (score 15.0, 5 passed)
+imgsearch serper: 'NTUC Health nursing home Singapore' -> https://assets.ntuchealth.sg/_1200x630_crop_center-center_82_none/8269/NTUC-Health-Nursing (score 12.0, 1 passed)
+imgsearch serper: 'Singapore Ministry of Health building' -> https://cassette.sphdigital.com.sg/image/straitstimes/eb46afba678457fd484b3f91f20bcc2bb4c0 (score 15.0, 4 passed)
+imgsearch: nothing usable for 'Maybank Singapore building'
+imgsearch serper: 'Maybank Singapore' -> https://media.zenfs.com/en/mmail.com.my/54c5dd76a56b97143607b805a547f729_up.jpg (score 9.0, 1 passed)
+cutout skipped (subject runs into the photo border: ['left'] )
+imgsearch: nothing usable for 'Maybank Singapore building'
+imgsearch: nothing usable for 'Maybank Singapore building'
+imgsearch serper: 'Maybank Singapore' -> https://media.zenfs.com/en/mmail.com.my/54c5dd76a56b97143607b805a547f729_up.jpg (score 9.0, 1 passed)
+cutout skipped (subject runs into the photo border: ['left'] )
+imgsearch serper: 'TSMC headquarters Hsinchu' -> https://upload.wikimedia.org/wikipedia/commons/0/02/Tsmc_factory_hsinchu.JPG?utm_source=co (score 13.0, 2 passed)
+imgsearch serper: 'Taiwan Affairs Office Beijing' -> https://cassette.sphdigital.com.sg/image/zaobao/88648a0e1d9d46d70cf6e8da7a7e6c448c2c9038ff (score 12.0, 1 passed)
+imgsearch serper: 'TSMC headquarters Hsinchu' -> https://upload.wikimedia.org/wikipedia/commons/0/02/Tsmc_factory_hsinchu.JPG?utm_source=co (score 13.0, 2 passed)
+imgsearch serper: 'Taiwan Affairs Office Beijing' -> https://cassette.sphdigital.com.sg/image/zaobao/88648a0e1d9d46d70cf6e8da7a7e6c448c2c9038ff (score 12.0, 1 passed)
+imgsearch: nothing usable for 'Oracle Cloud data center servers'
+imgsearch serper: 'Oracle' -> https://images.wsj.net/im-43445221/social (score 9.0, 1 passed)
+imgsearch serper: 'OpenAI headquarters San Francisco' -> https://s.hdnux.com/photos/01/35/01/14/24384289/3/rawImage.jpg (score 13.0, 4 passed)
+imgsearch: nothing usable for 'Oracle Cloud data center servers'
+imgsearch serper: 'Oracle Cloud data center servers' -> https://imageio.forbes.com/specials-images/imageserve/62e7ce93eb756e63ea9932e6/0x0.jpg?for (score 15.0, 2 passed)
+imgsearch: nothing usable for 'Claude Desktop app Anthropic'
+imgsearch: nothing usable for 'Anthropic'
+imgsearch: nothing usable for 'Anthropic building'
+imgsearch openverse failed: HTTP Error 429: Too Many Requests
+imgsearch: nothing usable for 'Anthropic headquarters'
+imgsearch serper: 'Claude Desktop app Anthropic' -> https://cdn.mos.cms.futurecdn.net/SEKeBk77VoRX5EgGrrnfxa.jpg (score 13.0, 4 passed)
+imgsearch: nothing usable for 'Claude Desktop app Anthropic'
+imgsearch serper: 'Claude Desktop app Anthropic' -> https://cdn.mos.cms.futurecdn.net/SEKeBk77VoRX5EgGrrnfxa.jpg (score 13.0, 4 passed)
+imgsearch serper: 'OpenAI headquarters San Francisco' -> https://media.bizj.us/view/img/11953381/1725third*1200xx3024-3024-504-0.jpg (score 12.0, 1 passed)
+imgsearch serper: 'OpenAI ChatGPT app interface' -> https://images.ctfassets.net/kftzwdyauwt9/2vKwAh34bawGmCw0ozfjg/191c1d3488fb6f331f93583000 (score 13.0, 6 passed)
+imgsearch serper: 'OpenAI headquarters San Francisco' -> https://media.bizj.us/view/img/11953381/1725third*1200xx3024-3024-504-0.jpg (score 12.0, 1 passed)
+imgsearch serper: 'OpenAI ChatGPT app interface' -> https://storage.ghost.io/c/74/1b/741b667e-bca4-4d4a-a324-2feaee7a1038/content/images/2022/ (score 16.0, 5 passed)
+imgsearch openverse failed: HTTP Error 429: Too Many Requests
+imgsearch: nothing usable for 'Kmart Australia store'
+imgsearch openverse failed: HTTP Error 429: Too Many Requests
+imgsearch: nothing usable for 'Kmart'
+imgsearch serper: 'Kmart building' -> https://www.redlandsdailyfacts.com/wp-content/uploads/2021/10/RPE-L-KMARTCLOSING-0808-01JM (score 7.0, 3 passed)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/PIL/Image.py:1134: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+  warnings.warn(
+imgsearch serper: 'Yotpo e-commerce platform' -> https://www.yotpo.com/wp-content/uploads/2023/05/Generic-social-Platform-page.png (score 12.0, 3 passed)
+imgsearch: nothing usable for 'Kmart Australia store'
+imgsearch serper: 'Kmart Australia store' -> https://i.guim.co.uk/img/media/785a460af68f39a9d5680ed6d33102da26c887a0/0_2_3751_2251/mast (score 15.0, 2 passed)
+imgsearch openverse failed: HTTP Error 429: Too Many Requests
+imgsearch: nothing usable for 'Telecom Italia TIM headquarters'
+imgsearch openverse failed: HTTP Error 429: Too Many Requests
+imgsearch: nothing usable for 'Telecom Italia TIM'
+imgsearch openverse failed: HTTP Error 429: Too Many Requests
+imgsearch: nothing usable for 'AI'
+imgsearch serper: 'AI building' -> https://images.adsttc.com/media/images/644f/3a6b/2f92/327f/02fd/6eba/large_jpg/in-conversa (score 6.0, 2 passed)
+imgsearch serper: 'Poste Italiane headquarters Rome' -> https://www.corip.it/wp-content/uploads/2022/12/Edificio-Poste-Italiane-CORIP-Architettura (score 13.0, 2 passed)
+imgsearch: nothing usable for 'Telecom Italia TIM headquarters'
+imgsearch serper: 'Telecom Italia TIM headquarters' -> https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ipMGidJBMnOo/v1/-1x-1.webp (score 13.0, 4 passed)
+{"post": "20261230-2316-explainer-what-we-know-abo", "front_query": "Googleplex Mountain View headquarters building", "bg_query": "Google data center servers", "face": "", "old": {"front": "图片：blog.google", "front_src": "https://blog.google/company-news/inside-google/life-at-google/bay-view-campus-grand-opening/", "cutout": false, "back": null, "serper_credits": 4}, "new": {"front": "图片：en.wikipedia.org", "front_src": "https://en.wikipedia.org/wiki/Googleplex", "cutout": false, "back": null, "serper_credits": 1}}
+{"post": "20261229-2010-singapore-pools-becomes-la", "front_query": "Singapore Pools branch", "bg_query": "Singapore Pools website", "face": "", "old": {"front": "图片：commons.wikimedia.org", "front_src": "https://commons.wikimedia.org/wiki/File:Sede_de_Singapore_Pools,_Middle_Road,_Singapur,_2023-08-16,_DD_02.jpg", "cutout": true, "back": null, "serper_credits": 4}, "new": {"front": "图片：tatlerasia.com", "front_src": "https://www.tatlerasia.com/lifestyle/travel/the-most-instagram-worthy-hotel-pools-in-singapore", "cutout": false, "back": null, "serper_credits": 2}}
+{"post": "20261230-1655-ntuc-health-hit-by-cyberse", "front_query": "NTUC Health nursing home Singapore", "bg_query": "Singapore Ministry of Health building", "face": "", "old": {"front": "图片：ntuchealth.sg", "front_src": "https://ntuchealth.sg/elderly-care/locations/nursing-home-pasir-ris", "cutout": true, "back": "图片：straitstimes.com", "serper_credits": 2}, "new": {"front": "图片：ntuchealth.sg", "front_src": "https://ntuchealth.sg/elderly-care/locations/nursing-home-pasir-ris", "cutout": true, "back": "图片：straitstimes.com", "serper_credits": 2}}
+{"post": "20261230-1631-singapore-banks-pledge-com", "front_query": "Maybank Singapore building", "bg_query": "Association of Banks in Singapore", "face": "", "old": {"front": "图片：malaysia.news.yahoo.com", "front_src": "https://malaysia.news.yahoo.com/maybank-singapore-reimburse-customers-cyber-005600611.html", "cutout": false, "back": null, "serper_credits": 2}, "new": {"front": "图片：malaysia.news.yahoo.com", "front_src": "https://malaysia.news.yahoo.com/maybank-singapore-reimburse-customers-cyber-005600611.html", "cutout": false, "back": null, "serper_credits": 2}}
+{"post": "20261230-1426-china-blames-taiwan-for-be", "front_query": "TSMC headquarters Hsinchu", "bg_query": "Taiwan Affairs Office Beijing", "face": "", "old": {"front": "图片：commons.wikimedia.org", "front_src": "https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG", "cutout": true, "back": "图片：zaobao.com.sg", "serper_credits": 2}, "new": {"front": "图片：commons.wikimedia.org", "front_src": "https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG", "cutout": true, "back": "图片：zaobao.com.sg", "serper_credits": 2}}
+{"post": "20261230-1101-oracle-borrowing-up-to-16-", "front_query": "Oracle Cloud data center servers", "bg_query": "OpenAI headquarters San Francisco", "face": "", "old": {"front": "图片：wsj.com", "front_src": "https://www.wsj.com/tech/ai/oracle-says-its-fully-funded-it-needs-openai-to-do-the-same-67456bf4", "cutout": true, "back": "图片：sfchronicle.com", "serper_credits": 3}, "new": {"front": "图片：forbes.com", "front_src": "https://www.forbes.com/sites/moorinsights/2022/08/01/new-oracle-database-platforms-and-services-deliver-outsta", "cutout": false, "back": null, "serper_credits": 1}}
+{"post": "20261230-0626-anthropic-turns-off-cybers", "front_query": "Claude Desktop app Anthropic", "bg_query": "Anthropic headquarters San Francisco", "face": "", "old": {"front": "图片：windowscentral.com", "front_src": "https://www.windowscentral.com/software-apps/anthropic-unveils-claude-ai-desktop-app-with-windows-on-arm-suppo", "cutout": false, "back": null, "serper_credits": 4}, "new": {"front": "图片：windowscentral.com", "front_src": "https://www.windowscentral.com/software-apps/anthropic-unveils-claude-ai-desktop-app-with-windows-on-arm-suppo", "cutout": false, "back": null, "serper_credits": 1}}
+{"post": "20261221-0840-openai-halts-experimental-", "front_query": "OpenAI headquarters San Francisco", "bg_query": "OpenAI ChatGPT app interface", "face": "", "old": {"front": "图片：bizjournals.com", "front_src": "https://www.bizjournals.com/sanfrancisco/news/2023/08/24/open-a-i-expansion-mission-bay-uber-sublease-s-f.html", "cutout": true, "back": "图片：openai.com", "serper_credits": 2}, "new": {"front": "图片：bizjournals.com", "front_src": "https://www.bizjournals.com/sanfrancisco/news/2023/08/24/open-a-i-expansion-mission-bay-uber-sublease-s-f.html", "cutout": true, "back": "图片：createwithswift.com", "serper_credits": 2}}
+{"post": "20261219-1115-australian-retailer-kmart-", "front_query": "Kmart Australia store", "bg_query": "Yotpo e-commerce platform", "face": "", "old": {"front": "图片：redlandsdailyfacts.com", "front_src": "https://www.redlandsdailyfacts.com/2021/10/05/3-story-adaptive-reuse-planned-for-redlands-kmart-building/", "cutout": true, "back": "图片：yotpo.com", "serper_credits": 4}, "new": {"front": "图片：theguardian.com", "front_src": "https://www.theguardian.com/australia-news/2024/oct/27/kmart-discount-store-profits-australia-big-w", "cutout": false, "back": null, "serper_credits": 1}}
+{"post": "20261223-0211-italy-s-bid-for-eu-backed-", "front_query": "Telecom Italia TIM headquarters", "bg_query": "Poste Italiane headquarters Rome", "face": "", "old": {"front": "图片：archdaily.com", "front_src": "https://www.archdaily.com/1000267/in-conversation-with-chatgpt-can-ai-design-a-building", "cutout": true, "back": "图片：corip.it", "serper_credits": 5}, "new": {"front": "图片：bloomberg.com", "front_src": "https://www.bloomberg.com/news/articles/2023-06-08/telecom-italia-nearing-crossroads-decision-on-landline-grid", "cutout": false, "back": null, "serper_credits": 1}}
