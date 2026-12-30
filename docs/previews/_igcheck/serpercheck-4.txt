@@ -1,0 +1,47 @@
+imgsearch serper: 'TSMC headquarters Hsinchu' -> https://upload.wikimedia.org/wikipedia/commons/0/02/Tsmc_factory_hsinchu.JPG?utm_source=co (score 13.0, 2 passed)
+[0;93m2026-12-30 06:33:54.720907829 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+imgsearch serper: 'TSMC headquarters Hsinchu' -> https://upload.wikimedia.org/wikipedia/commons/0/02/Tsmc_factory_hsinchu.JPG?utm_source=co (score 13.0, 2 passed)
+imgsearch serper: 'TSMC chip fabrication plant Taiwan' -> https://spectrum.ieee.org/media-library/aerial-photo-of-a-manufacturing-facility-in-desert (score 12.0, 2 passed)
+imgsearch: nothing usable for 'TSMC chip fabrication plant Taiwan'
+imgsearch: nothing usable for 'Taiwan Affairs Office Beijing'
+imgsearch: nothing usable for 'Taiwan Affairs Office Beijing'
+key set: True
+keys: ['searchParameters', 'images', 'credits'] | credits: 1 | results: 10
+first: {"title": "Austin | US Fab | Samsung Semiconductor Global", "imageUrl": "https://image.semiconductor.samsung.com/image/samsung/p6/semiconductor-us/sas/foundry_sas_austin_us_ogimage.png", "imageWidth": 1200, "imageHeight": 630, "thumbnailUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxIQhlxCFCJsWzDhu6nQf_qVK1GR9FJ854bLMds17UrQ&s=10", "thumbnailWidth": 617, "thumbnailHeight": 324, "so
+TSMC headquarters Hsinchu plain -> {'credit': '图片：commons.wikimedia.org', '_src': 'https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG', 'score': 13}
+TSMC headquarters Hsinchu cutout -> {'credit': '图片：commons.wikimedia.org', '_src': 'https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG', 'score': 13}
+TSMC chip fabrication plant Taiwan plain -> {'credit': '图片：spectrum.ieee.org', '_src': 'https://spectrum.ieee.org/tsmc-arizona', 'score': 12}
+TSMC chip fabrication plant Taiwan cutout -> None
+Taiwan Affairs Office Beijing plain -> None
+Taiwan Affairs Office Beijing cutout -> None
+DIAG TSMC headquarters Hsinchu tokens ['tsmc', 'hsinchu']
+   serper 10 results; hits per result: [1, 1, 1, 2, 1, 1, 2, 2, 1, 2]
+       5472 x 3648 Business Contacts - Taiwan Semiconductor Manufacturing Company Limited | https://www.tsmc.com/system/files/inline-images/F12%20P1P2.jpg
+       2420 x 1816 As political winds shift, top chipmaker TSMC looks beyond Taiwan | New | https://www.wliw.org/wp-content/uploads/sites/128/2025/12/ruwitch-tsmc
+       1280 x 960 Hsinchu Science Park - Wikipedia en.wikipedia.org | https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Taiwan_Photon
+       700 x 353 TSMC secures 90 hectares for its 2nm chip factory in Hsinchu - Compone | https://hexus.net/media/uploaded/2021/6/1fe20ca0-273e-4da9-a38e-d4a5f3
+       546 x 362 TSMC Global R&D Center | KRIS YAO | ARTECH | Archello archello.com | https://archello.com/thumbs/images/2026/03/27/kris-yao---artech-tsmc-g
+       1600 x 900 TSMC Breaks Ground for Its First Twelve-Inch Fab in Hsin-Chu pr.tsmc.c | https://pr.tsmc.com/themes/custom/tsmc_press_center/images/logo16x9.jp
+   commons 0 results; hits per result: []
+   openverse 0 results; hits per result: []
+DIAG TSMC chip fabrication plant Taiwan tokens ['tsmc', 'chip', 'fabrication', 'plant', 'taiwan']
+   serper 10 results; hits per result: [4, 3, 2, 2, 2, 1, 2, 3, 2, 4]
+       1920 x 1280 TSMC to add 2 advanced chip packaging plants in Chiayi, Taiwan ministe | https://www.reuters.com/resizer/v2/XMLWMXHCUNOOXIFBQOPYGHRTQA.jpg?auth
+       2000 x 1301 TSMC: How the world's biggest chipmaker is working to overcome a short | https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-123994580
+       1280 x 684 TSMC Arizona - Taiwan Semiconductor Manufacturing Company Limited www. | https://www.tsmc.com/static/abouttsmcaz/img/about_arizona.jpg
+       640 x 354 What Happens Without Taiwan's Chips? www.chinatalk.media | https://substackcdn.com/image/fetch/$s_!DvDv!,f_auto,q_auto:good,fl_pr
+       2560 x 1707 Taiwan Makes the Majority of the World's Computer Chips. Now It's Runn | https://media.wired.com/photos/66fecd361acec57321588b7a/3:2/w_2560%2Cc
+       8064 x 6048 TSMC Arizona - Wikipedia en.wikipedia.org | https://upload.wikimedia.org/wikipedia/commons/9/94/231105-1_TSMC_Fab_
+   commons 0 results; hits per result: []
+   openverse 0 results; hits per result: []
+DIAG Taiwan Affairs Office Beijing tokens ['taiwan', 'affairs', 'beijing']
+   serper 10 results; hits per result: [2, 1, 2, 3, 2, 1, 2, 2, 2, 3]
+       389 x 255 Taiwan Affairs Office - Wikipedia en.wikipedia.org | https://upload.wikimedia.org/wikipedia/en/6/62/Taiwan_Affairs_Office_o
+       1022 x 700 Mainland urges Taiwan's DPP to abandon 'independence' delusion www.chi | https://www.chinadailyhk.com/upload/main/image/2026/10/21/ed4a7438e563
+       4096 x 3077 Taiwan Affairs Office: Latest News and Updates | South China Morning P | https://cdn.i-scmp.com/sites/default/files/d8/images/canvas/2026/12/23
+       1140 x 769 One-China principle is the political foundation of China-US ties, says | https://cassette.sphdigital.com.sg/image/zaobao/88648a0e1d9d46d70cf6e8
+       1020 x 680 Reunification is inevitable, Beijing warns Taiwan as Hong Kong localis | https://cdn.i-scmp.com/sites/default/files/styles/1020x680/public/imag
+       1023 x 575 China makes demarches to Japan over politician's Taiwan remarks www.ch | https://campus-cdhk.oss-cn-hongkong.aliyuncs.com/attachments/image/202
+   commons 0 results; hits per result: []
+   openverse 0 results; hits per result: []
+errors: []
