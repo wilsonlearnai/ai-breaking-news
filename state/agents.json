@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-31T04:52:51+08:00",
+ "generated_myt": "2026-12-31T04:53:23+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52837365587",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261231-0451-musk-says-he-cut-off-anthropic-at-spacex"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-31T04:43:05+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-31T04:53:23+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261231-0440-spain-s-football-federation-says-it-suff"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhljhihI3AS/",
+   "story_id": "20261231-0451-musk-says-he-cut-off-anthropic-at-spacex"
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T23:47:33+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhlAisVncuk/",
-   "secs": null,
-   "story_id": "20261230-2345-italy-reports-surge-in-cyberattacks-on-b"
-  },
   {
    "at": "2026-12-30T23:51:10+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Fixed after 1 rewrite",
    "secs": 3.2,
+   "story_id": "20261231-0451-musk-says-he-cut-off-anthropic-at-spacex"
+  },
+  {
+   "at": "2026-12-31T04:53:23+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhljhihI3AS/",
+   "secs": null,
    "story_id": "20261231-0451-musk-says-he-cut-off-anthropic-at-spacex"
   }
  ]
