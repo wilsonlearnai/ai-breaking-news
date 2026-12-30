@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is Meta's AI chief Alexandr Wang apologising for a slur used at a private event.",
+ "slide_plan_reason": "One poster: Wang apologised after the NYT published excerpts of his private remarks.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Meta AI 主管\nWang 为侮辱\n用语道歉",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Alexandr_Wang",
+   "source": "CNA / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Alexandr Wang Meta",
+   "bg_query": "Meta headquarters Menlo Park",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "旧金山，12月29日 —— Meta 的 AI 主管 Alexandr Wang 为使用侮辱性字眼及其他“provocative”言论道歉。",
+  "此前，The New York Times 公布了他去年夏天出席一场私人活动的录音摘录。该录音长 45 分钟，Wang 是对一屋子的 startup founders 发表这些言论。",
+  "「我为去年夏天在一场私人活动上使用的言语道歉。这完全是愚蠢和错误的，责任在我。」Wang 在 X 上说。",
+  "Wang 也表示，这些摘录是断章取义。现年 29 岁的 Wang 负责 Meta 的 AI 部门。",
+  "早前，Wang 去年加入 Meta，当时 Meta 与他的 startup Scale AI 签下 US$14B 的交易。",
+  "来源：CNA / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Meta"
+ ],
+ "facts": [
+  {
+   "claim": "Wang apologised on Tuesday (Dec 29) after NYT published excerpts of a private meeting",
+   "verbatim": "Meta's chief of artificial intelligence Alexandr Wang apologised on Tuesday (Dec 29) for using an ableist slur and other \"provocative\" language after The New York Times published excerpts from a private meeting he attended last summer.",
+   "url": "https://www.channelnewsasia.com/business/meta-ai-chief-apologises-using-dehumanising-slur-humans-stupid-6742726"
+  },
+  {
+   "claim": "Remarks made to startup founders; 45-minute audio recording",
+   "verbatim": "He made the comments to a room full of startup founders, according to a 45-minute audio recording reviewed by the Times.",
+   "url": "https://www.channelnewsasia.com/business/meta-ai-chief-apologises-using-dehumanising-slur-humans-stupid-6742726"
+  },
+  {
+   "claim": "Wang is 29 and oversees Meta's AI division",
+   "verbatim": "The 29-year-old executive oversees the AI division at the world's biggest social media company.",
+   "url": "https://www.channelnewsasia.com/business/meta-ai-chief-apologises-using-dehumanising-slur-humans-stupid-6742726"
+  },
+  {
+   "claim": "Wang's apology quote on X",
+   "verbatim": "I apologise for language I used at a private event last summer. It was totally dumb and wrong and that's on me,\" Wang wrote on X.",
+   "url": "https://www.channelnewsasia.com/business/meta-ai-chief-apologises-using-dehumanising-slur-humans-stupid-6742726"
+  },
+  {
+   "claim": "Wang said excerpts were taken out of context",
+   "verbatim": "On Tuesday, Wang said the excerpts were taken out of context.",
+   "url": "https://www.channelnewsasia.com/business/meta-ai-chief-apologises-using-dehumanising-slur-humans-stupid-6742726"
+  },
+  {
+   "claim": "Wang joined Meta last year after US$14 billion Scale AI deal",
+   "verbatim": "Wang joined Meta last year after the Facebook-maker signed a US$14 billion deal with Wang's startup, Scale AI.",
+   "url": "https://www.channelnewsasia.com/business/meta-ai-chief-apologises-using-dehumanising-slur-humans-stupid-6742726"
+  }
+ ]
+}

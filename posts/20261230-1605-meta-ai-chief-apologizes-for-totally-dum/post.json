@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "30 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Meta AI 主管\nWang 为侮辱\n用语道歉",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "person",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261230-1605-meta-ai-chief-apologizes-for-totally-dum/web_9dd9cecc.jpg",
+   "credit": "图片：wsj.com",
+   "_src": "https://www.wsj.com/tech/ai/meta-in-talks-to-invest-14-billion-in-scale-ai-hire-ceo-alexandr-wang-5268564e",
+   "crop": [
+    100,
+    50,
+    15
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261230-1605-meta-ai-chief-apologizes-for-totally-dum/web_9384c432.jpg",
+   "bg_credit": "背景：about.fb.com",
+   "_bg_src": "https://about.fb.com/news/2018/09/expanding-our-home-in-menlo-park/",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261230-1605-meta-ai-chief-apologizes-for-totally-dum/cut_main.png"
+  }
+ ]
+}

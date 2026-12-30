@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-30T16:02:13+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52706318841",
+ "generated_myt": "2026-12-30T16:07:24+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52708466549",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-30T16:00:43+08:00",
-   "secs": 589.7,
-   "action": "Picked: Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says (2 outlet(s), AI: deal 4/5)",
-   "story_id": "20261230-1550-oracle-lines-up-to-15-7-billion-from-bro"
+   "last_myt": "2026-12-30T16:06:11+08:00",
+   "secs": 21.4,
+   "action": "Picked: Meta AI Chief Apologizes for ‘Totally Dumb’ Remarks to Founders (6 outlet(s), AI: people 4/5)",
+   "story_id": "20261230-1605-meta-ai-chief-apologizes-for-totally-dum"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-30T16:01:04+08:00",
-   "secs": 15.2,
-   "action": "Wrote 1 poster + caption (numbers · The single striking fact is the up to US$15.7B loan from Broadcom to Oracle for OpenAI's chips. · One poster stating who bor",
-   "story_id": "20261230-1550-oracle-lines-up-to-15-7-billion-from-bro"
+   "last_myt": "2026-12-30T16:06:30+08:00",
+   "secs": 13.2,
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Meta's AI chief Alexandr Wang apologising for a slur used at a private · One poster: Wang apol",
+   "story_id": "20261230-1605-meta-ai-chief-apologizes-for-totally-dum"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-30T16:01:04+08:00",
+   "last_myt": "2026-12-30T16:06:30+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261230-1550-oracle-lines-up-to-15-7-billion-from-bro"
+   "story_id": "20261230-1605-meta-ai-chief-apologizes-for-totally-dum"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-30T16:01:50+08:00",
-   "secs": 38.6,
+   "last_myt": "2026-12-30T16:07:22+08:00",
+   "secs": 42.5,
    "action": "Rendered 1 slides",
-   "story_id": "20261230-1550-oracle-lines-up-to-15-7-billion-from-bro"
+   "story_id": "20261230-1605-meta-ai-chief-apologizes-for-totally-dum"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-30T16:01:54+08:00",
-   "secs": 3.3,
+   "last_myt": "2026-12-30T16:07:24+08:00",
+   "secs": 2.8,
    "action": "Looks good",
-   "story_id": "20261230-1550-oracle-lines-up-to-15-7-billion-from-bro"
+   "story_id": "20261230-1605-meta-ai-chief-apologizes-for-totally-dum"
   },
   "publisher": {
    "status": "ok",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T08:31:26+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Australian writer who won multiple : not breaking, analysis, fit 2, 2 outlet(s) | Meta’s AI chief cal",
-   "secs": 19.8,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-30T08:36:32+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Meta’s AI chief called humans ‘stup: not breaking, analysis, fit 3, 2 outlet(s) | Australian writer w",
-   "secs": 14.8,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-30T08:41:17+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Australian writer who won multiple : not breaking, analysis, fit 2, 2 outlet(s) | Meta’s AI chief cal",
-   "secs": 19.4,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-30T08:51:34+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Australian writer who won multiple : not breaking, analysis, fit 2, 2 outlet(s) | New AI tool spots h",
-   "secs": 14.5,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-30T09:06:09+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Australian writer who won multiple : not breaking, analysis, fit 2, 2 outlet(s)",
-   "secs": 19.7,
-   "story_id": null
-  },
   {
    "at": "2026-12-30T09:26:12+08:00",
    "agent": "scout",
@@ -525,6 +485,46 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhkLSUejow4/",
    "secs": null,
    "story_id": "20261230-1550-oracle-lines-up-to-15-7-billion-from-bro"
+  },
+  {
+   "at": "2026-12-30T16:06:11+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Meta AI Chief Apologizes for ‘Totally Dumb’ Remarks to Founders (6 outlet(s), AI: people 4/5)",
+   "secs": 21.4,
+   "story_id": "20261230-1605-meta-ai-chief-apologizes-for-totally-dum"
+  },
+  {
+   "at": "2026-12-30T16:06:30+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Meta's AI chief Alexandr Wang apologising for a slur used at a private · One poster: Wang apol",
+   "secs": 13.2,
+   "story_id": "20261230-1605-meta-ai-chief-apologizes-for-totally-dum"
+  },
+  {
+   "at": "2026-12-30T16:06:30+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261230-1605-meta-ai-chief-apologizes-for-totally-dum"
+  },
+  {
+   "at": "2026-12-30T16:07:22+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 42.5,
+   "story_id": "20261230-1605-meta-ai-chief-apologizes-for-totally-dum"
+  },
+  {
+   "at": "2026-12-30T16:07:24+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 2.8,
+   "story_id": "20261230-1605-meta-ai-chief-apologizes-for-totally-dum"
   }
  ]
 }
