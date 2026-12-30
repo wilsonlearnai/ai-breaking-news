@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-31T03:41:26+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52825616653",
+ "generated_myt": "2026-12-31T03:51:08+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52827310819",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-31T03:41:26+08:00",
-   "secs": 24.3,
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none approved | SpaceX covertly used Anthropic AI t: breaking, analysis, fit 4, 4 outlet(s) | AI will bring ‘magical’",
+   "last_myt": "2026-12-31T03:51:08+08:00",
+   "secs": 14.9,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | SpaceX covertly used Anthropic AI t: breaking, analysis, fit 4, 4 outlet(s) | Trump as Christ and a r",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T20:46:23+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: France facing wave of cyberattacks of \"unprecedented\" intensity, PM Lecornu says (4 outlet(s), AI: security 4/5)",
-   "secs": 15.3,
-   "story_id": "20261230-2046-france-facing-wave-of-cyberattacks-of-un"
-  },
   {
    "at": "2026-12-30T20:46:48+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 5 candidate(s), AI judge: none approved | SpaceX covertly used Anthropic AI t: breaking, analysis, fit 4, 4 outlet(s) | AI will bring ‘magical’",
    "secs": 24.3,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-31T03:51:08+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | SpaceX covertly used Anthropic AI t: breaking, analysis, fit 4, 4 outlet(s) | Trump as Christ and a r",
+   "secs": 14.9,
    "story_id": null
   }
  ]
