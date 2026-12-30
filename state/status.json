@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-30T20:18+08:00",
+ "generated_myt": "2026-12-30T21:16+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-30T20:15+08:00",
+ "last_run_myt": "2026-12-30T21:15+08:00",
  "runs_24h": 291,
  "failed_runs_24h": 1,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
   "held": 13,
-  "ready": 9
+  "ready": 10
  },
  "stories": [
   {
@@ -143,6 +143,12 @@
    "status": "ready",
    "headline": "Meta drops appeal against €25 million fine for Italy election data collection, regulator says",
    "why": ""
+  },
+  {
+   "at": "2026-12-30T20:46+08:00",
+   "status": "ready",
+   "headline": "France facing wave of cyberattacks of \"unprecedented\" intensity, PM Lecornu says",
+   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'Artificial intelligence now enables the industrial' (translate it into Chinese))"
   }
  ],
  "failing_feeds": {},
