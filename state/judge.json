@@ -1,11 +1,4 @@
 {
- "attacks-britain-cyber-watchdog-week": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 3,
-  "reason": "UK watchdog: 100+ weekly cyber-attacks, AI-fuelled, worst hacking year on record",
-  "outlets": 1
- },
  "business-consumer-including-instarem-services": {
   "breaking": true,
   "type": "deal",
@@ -2097,6 +2090,13 @@
   "type": "analysis",
   "audience_fit": 2,
   "reason": "First-person feature on San Francisco job hunting.",
+  "outlets": 1
+ },
+ "australia-briefing-copyright-government-sounds": {
+  "breaking": false,
+  "type": "policy",
+  "audience_fit": 2,
+  "reason": "Australian arts sector reacts to AI copyright plans; regional, no concrete new decision.",
   "outlets": 1
  }
 }

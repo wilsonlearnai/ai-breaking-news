@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-30T22:06:20+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52766046952",
+ "generated_myt": "2026-12-30T22:11:15+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52766919610",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-30T22:06:20+08:00",
-   "secs": 29.0,
-   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none approved | Investors eye space as extension of: not breaking, analysis, fit 2, 4 outlet(s) | AI will bring ‘magi",
+   "last_myt": "2026-12-30T22:11:15+08:00",
+   "secs": 20.6,
+   "action": "32/32 feeds ok · 7 candidate(s), AI judge: none approved | Investors eye space as extension of: not breaking, analysis, fit 2, 4 outlet(s) | AI will bring ‘magi",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T17:01:42+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | AI agents could be ",
-   "secs": 25.9,
-   "story_id": null
-  },
   {
    "at": "2026-12-30T17:06:18+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 6 candidate(s), AI judge: none approved | Investors eye space as extension of: not breaking, analysis, fit 2, 4 outlet(s) | AI will bring ‘magi",
    "secs": 29.0,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-30T22:11:15+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 7 candidate(s), AI judge: none approved | Investors eye space as extension of: not breaking, analysis, fit 2, 4 outlet(s) | AI will bring ‘magi",
+   "secs": 20.6,
    "story_id": null
   }
  ]
