@@ -1,0 +1,82 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Google confirmed a hacker stole code from two Gemini 4 models, a concrete and striking fact.",
+ "slide_plan_reason": "One standalone fact: Google says a hacker stole code from two of its newest AI models.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Google 称黑客\n盗走两款\nGemini 4 代码",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / CNA / The Star",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Googleplex Mountain View headquarters building",
+   "bg_query": "Google data center servers",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月30日 —— Google 表示，有黑客从旗下两款最新 AI model 盗取了代码。",
+  "被入侵的是 Gemini 4 Hydrogen 和 Carbon，两款 model 都是几周前才发布。",
+  "Google 在博客文章中说，攻击者利用一个「涉及员工凭证」的漏洞，闯入托管 Gemini models 的 cloud 测试环境，并在圣诞假期期间取得代码。",
+  "Google 称没有迹象显示 model 被篡改、有内部人员涉案，或客户、用户及训练数据遭未经授权访问。Google 正与执法部门合作调查并追查攻击者。",
+  "此前，Mistral 在 Google 披露事件的两天前通报了影响其测试环境的「security incident」。Reuters 无法确定两起事件是否有关联。",
+  "来源：Reuters / CNA / The Star"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Google"
+ ],
+ "facts": [
+  {
+   "claim": "Google says hacker stole code from two newest AI models",
+   "verbatim": "Google has said that a hacker stole code from two of its newest AI models",
+   "url": "https://www.channelnewsasia.com/business/explainer-what-we-know-about-hack-hit-googles-ai-models-6743401"
+  },
+  {
+   "claim": "Models are Gemini 4 Hydrogen and Carbon, released weeks ago",
+   "verbatim": "The breach hit Gemini 4 Hydrogen and Carbon, both released only weeks ago.",
+   "url": "https://www.channelnewsasia.com/business/explainer-what-we-know-about-hack-hit-googles-ai-models-6743401"
+  },
+  {
+   "claim": "Attacker exploited employee credential vulnerability, got code over Christmas",
+   "verbatim": "an attacker exploited a vulnerability \"involving an employee credential\" to break into a cloud testing environment hosting the Alphabet-owned company's Gemini models and obtained the code over the Christmas holiday",
+   "url": "https://www.channelnewsasia.com/business/explainer-what-we-know-about-hack-hit-googles-ai-models-6743401"
+  },
+  {
+   "claim": "No signs of tampering, insider involvement or data access",
+   "verbatim": "no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data.",
+   "url": "https://www.channelnewsasia.com/business/explainer-what-we-know-about-hack-hit-googles-ai-models-6743401"
+  },
+  {
+   "claim": "Google working with law enforcement",
+   "verbatim": "Google said it was working with law enforcement to investigate the incident and identify the attacker.",
+   "url": "https://www.channelnewsasia.com/business/explainer-what-we-know-about-hack-hit-googles-ai-models-6743401"
+  },
+  {
+   "claim": "Mistral reported security incident two days earlier",
+   "verbatim": "Google's disclosure came two days after French AI company Mistral reported a \"security incident\" that affected its testing environments.",
+   "url": "https://www.channelnewsasia.com/business/explainer-what-we-know-about-hack-hit-googles-ai-models-6743401"
+  },
+  {
+   "claim": "Reuters could not determine link",
+   "verbatim": "Reuters could not determine whether the two incidents were related.",
+   "url": "https://www.channelnewsasia.com/business/explainer-what-we-know-about-hack-hit-googles-ai-models-6743401"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "key": "explainer-google-hack-know-models",
+ "score": 26.7,
+ "outlets": 4,
+ "tech": 8,
+ "my": false,
+ "age_h": 0.3,
+ "headline": "Explainer: What we know about the hack that hit Google's AI models",
+ "first_seen": "2026-12-30T14:55:28+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Explainer-What we know about the hack that hit Google's AI models",
+   "url": "https://www.channelnewsasia.com/business/explainer-what-we-know-about-hack-hit-googles-ai-models-6743401",
+   "date": "2026-12-30T14:55:28+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--CZlpZP7Q--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-30T150632Z_1_LYNXMPEMBT0XG_RTROPTP_3_GOOGLE-AI.JPG?itok=fvpqKq3h",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star",
+   "title": "Explainer-What we know about the hack that hit Google's AI models",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQczcxNDZMdlNwUnA2WVFqeHVNV2xvMEMyNXpERGhtWjZFYmFiRF9tMmF0TS1MM0psR05rbGx3MXdBaHd6UjFNUmhZY0puVWRmdjMtbmtQbU9jdndncnBaZkRGMGhpRGVocGpuWHFYZnRRMk83RkIyRm9KYjEwMHV6VHozb3U3T3pzVGFmRmlTcTdKMHBUMVVLZ3A1WE5uYW12MEltVTR3SUVidGtGVlJZV0N6SjFMRHZtWjdYQQ?oc=5",
+   "date": "2026-12-30T15:06:00+00:00",
+   "summary": "Explainer-What we know about the hack that hit Google's AI models The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "Explainer-What we know about the hack that hit Google's AI models",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQczcxNDZMdlNwUnA2WVFqeHVNV2xvMEMyNXpERGhtWjZFYmFiRF9tMmF0TS1MM0psR05rbGx3MXdBaHd6UjFNUmhZY0puVWRmdjMtbmtQbU9jdndncnBaZkRGMGhpRGVocGpuWHFYZnRRMk83RkIyRm9KYjEwMHV6VHozb3U3T3pzVGFmRmlTcTdKMHBUMVVLZ3A1WE5uYW12MEltVTR3SUVidGtGVlJZV0N6SjFMRHZtWjdYQQ?oc=5",
+   "date": "2026-12-30T15:06:00+00:00",
+   "summary": "Explainer-What we know about the hack that hit Google's AI models The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Explainer: What we know about the hack that hit Google's AI models",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTdaVmd4RzI4R0ZPQkZrenJlenlXRllCVndsVmE3ZEVGMEU4MERQTzBJRkZLM280SENmbUctS2FBT1dlRDdqY0JpbmtmLWhDaFZjYjFlcWt3QU8wa2hYVktfdlAzcC1Cb3FpcE5YaHJXRUtLNzVLUUpJQ3FtbDJ0WGtMckJkejUwQVNUXzFkOXdtSlN1QndGV09pdw?oc=5",
+   "date": "2026-12-30T15:06:50+00:00",
+   "summary": "Explainer: What we know about the hack that hit Google's AI models Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Hack hitting Google's AI models, covered by Reuters just now; explainer framing but new event.",
+  "outlets": 4
+ }
+}

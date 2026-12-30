@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and has a clear who and striking fact. The photo is the problem: a floating Google bicycle cut-out is unrelated to the hacking story and must be replaced.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The main picture is a cut-out Google-coloured bicycle floating over the data centre background. It looks odd and has nothing to do with the hacking and code theft story. The cut-out is also rough, with a stray line trailing from the front wheel.",
+   "fix": "Replace the bicycle with a relevant image, such as the Google HQ building, a clean Google data centre or server photo, or a generic hacking visual. Don't use a cut-out bike."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

@@ -2093,10 +2093,10 @@
   "outlets": 1
  },
  "explainer-google-hack-know-models": {
-  "breaking": false,
-  "type": "analysis",
+  "breaking": true,
+  "type": "security",
   "audience_fit": 4,
-  "reason": "Explainer on a hack of Google's AI models; explainer format, not a new report.",
-  "outlets": 2
+  "reason": "Hack hitting Google's AI models, covered by Reuters just now; explainer framing but new event.",
+  "outlets": 4
  }
 }
