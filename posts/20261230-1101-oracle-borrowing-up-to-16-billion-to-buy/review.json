@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and there are no layout problems. The picture is the issue: it shows an ancient oracle bone, which has no connection to the story, so it must be replaced before posting.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is an ancient oracle bone fragment with carved characters. It was matched on the word 'Oracle' and has nothing to do with Oracle the company, OpenAI, or chips.",
+   "fix": "Replace it with a relevant photo, such as an Oracle data centre or servers, an Oracle logo or building, or OpenAI chips or a data centre."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

@@ -1,0 +1,24 @@
+{
+ "meta": {
+  "date": "30 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Oracle 据报借\n近US$160亿\n买OpenAI芯片",
+   "sub": "指控，未证实",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261230-1101-oracle-borrowing-up-to-16-billion-to-buy/web_47af7a40.jpg",
+   "credit": "图片：rawpixel",
+   "_src": "https://www.rawpixel.com/image/8446199/oracle-bone-fragment",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "key": "billion-borrowing-information-jalape-openai",
+ "score": 19.9,
+ "outlets": 3,
+ "tech": 5,
+ "my": false,
+ "age_h": 0.1,
+ "headline": "Oracle borrowing up to $16 billion to buy OpenAI's jalapeño chips, the Information reports",
+ "first_seen": "2026-12-30T02:52:48+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Oracle borrowing up to $16 billion to buy OpenAI's jalapeño chips, the Information reports",
+   "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331",
+   "date": "2026-12-30T02:52:48+00:00",
+   "summary": "",
+   "image_url": "",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star",
+   "title": "Oracle borrowing up to $16 billion to buy OpenAI's jalapeño chips, the Information reports",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUjRZVVI1OC1MTGh6dFpZR1Vsak4tcEQ0ZFNYRE5PTGozUF9KQjItUGloUmpVLVRNU0RhNTFyZnlWT1pOXzFTUnQ3Q3ctMmZadFNYS25Dc3Jwam5TLUthX2pQdll6WGdranU5M1ItS3JBY05RZWhXQ0p6WjhaeU9lZlYtQ1Rzb0lfMHBTV29OeHNPUnF5SDYwMW5XNEptdHVCWGNjVHV4VmJuYng0bTJHR1ljRi1vVjc1ZDJJdlBVRnlRd1dYeHRKNWxLQzRFeXAyd0N0d2FNdzZVZw?oc=5",
+   "date": "2026-12-30T02:54:00+00:00",
+   "summary": "Oracle borrowing up to $16 billion to buy OpenAI's jalapeño chips, the Information reports The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "Oracle borrowing up to $16 billion to buy OpenAI's jalapeño chips, the Information reports",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUjRZVVI1OC1MTGh6dFpZR1Vsak4tcEQ0ZFNYRE5PTGozUF9KQjItUGloUmpVLVRNU0RhNTFyZnlWT1pOXzFTUnQ3Q3ctMmZadFNYS25Dc3Jwam5TLUthX2pQdll6WGdranU5M1ItS3JBY05RZWhXQ0p6WjhaeU9lZlYtQ1Rzb0lfMHBTV29OeHNPUnF5SDYwMW5XNEptdHVCWGNjVHV4VmJuYng0bTJHR1ljRi1vVjc1ZDJJdlBVRnlRd1dYeHRKNWxLQzRFeXAyd0N0d2FNdzZVZw?oc=5",
+   "date": "2026-12-30T02:54:00+00:00",
+   "summary": "Oracle borrowing up to $16 billion to buy OpenAI's jalapeño chips, the Information reports The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "Oracle reportedly borrowing up to $16B to buy OpenAI chips; big AI infrastructure financing.",
+  "outlets": 3
+ }
+}

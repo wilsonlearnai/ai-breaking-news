@@ -1,11 +1,4 @@
 {
- "china-dominance-mistral-models-takes": {
-  "breaking": true,
-  "type": "launch",
-  "audience_fit": 4,
-  "reason": "Mistral releases two new open-weight models to compete with Chinese rivals.",
-  "outlets": 2
- },
  "board-nvidia-others-senators-testify": {
   "breaking": true,
   "type": "policy",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "Two Chinese chip designers surged in Hong Kong debuts today; relevant to chips and markets.",
   "outlets": 2
+ },
+ "billion-borrowing-information-jalape-openai": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "Oracle reportedly borrowing up to $16B to buy OpenAI chips; big AI infrastructure financing.",
+  "outlets": 3
  }
 }

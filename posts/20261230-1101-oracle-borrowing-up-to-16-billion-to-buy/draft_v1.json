@@ -1,0 +1,60 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": true,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single striking fact is the nearly US$16B borrowing by Oracle for OpenAI chips, reported by The Information.",
+ "slide_plan_reason": "One poster states the reported US$16B financing; it is unconfirmed so it is labelled.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Oracle 据报借\n近US$16B\n买OpenAI芯片",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / CNA / The Star",
+   "hero": "",
+   "sub": "指控，未证实",
+   "bg_wiki": "",
+   "front_query": "Oracle data center",
+   "bg_query": "OpenAI ChatGPT app interface",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月29日 —— 据 The Information 报道，Oracle 已安排借款近 US$16B，用于购买 OpenAI 自行设计的 data center chip。",
+  "报道称，这是这家 AI 开发商首次出现此类融资安排。消息引述知情人士。",
+  "Reuters 表示，暂时无法证实这项报道。",
+  "来源：Reuters / CNA / The Star"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Oracle"
+ ],
+ "facts": [
+  {
+   "claim": "Oracle arranged to borrow nearly $16 billion for OpenAI custom chips, per The Information, first such financing",
+   "verbatim": "Oracle has arranged to borrow nearly $16 billion for the purchase of OpenAI’s custom-designed data center chips in the first such financing arrangement for the AI developer",
+   "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331"
+  },
+  {
+   "claim": "Reported Tuesday citing people familiar",
+   "verbatim": "the Information reported on Tuesday, citing people familiar with the matter",
+   "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331"
+  },
+  {
+   "claim": "Reuters could not verify",
+   "verbatim": "Reuters could not immediately verify the report.",
+   "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331"
+  }
+ ]
+}

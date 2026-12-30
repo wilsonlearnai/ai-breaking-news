@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-30T10:21:22+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52661955007",
+ "generated_myt": "2026-12-30T11:02:41+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52667374098",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-30T10:21:22+08:00",
-   "secs": 19.6,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-30T11:01:26+08:00",
+   "secs": 25.0,
+   "action": "Picked: Oracle borrowing up to $16 billion to buy OpenAI's jalapeño chips, the Information reports (3 outlet(s), AI: deal 4/5)",
+   "story_id": "20261230-1101-oracle-borrowing-up-to-16-billion-to-buy"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-30T10:16:55+08:00",
-   "secs": 14.1,
-   "action": "Wrote 1 poster + caption (numbers · The two Hong Kong debuts and the combined HK$973.1 million raised are the one standalone fact. · One poster: two Chinese chi",
-   "story_id": "20261230-1015-chinese-chip-designers-cva-innovation-xt"
+   "last_myt": "2026-12-30T11:02:30+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261230-1101-oracle-borrowing-up-to-16-billion-to-buy"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-30T10:16:55+08:00",
+   "last_myt": "2026-12-30T11:01:42+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261230-1015-chinese-chip-designers-cva-innovation-xt"
+   "story_id": "20261230-1101-oracle-borrowing-up-to-16-billion-to-buy"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-30T10:17:19+08:00",
-   "secs": 16.9,
+   "last_myt": "2026-12-30T11:02:18+08:00",
+   "secs": 25.9,
    "action": "Rendered 1 slides",
-   "story_id": "20261230-1015-chinese-chip-designers-cva-innovation-xt"
+   "story_id": "20261230-1101-oracle-borrowing-up-to-16-billion-to-buy"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-30T10:17:22+08:00",
-   "secs": 2.7,
-   "action": "Looks good",
-   "story_id": "20261230-1015-chinese-chip-designers-cva-innovation-xt"
+   "status": "held",
+   "last_myt": "2026-12-30T11:02:41+08:00",
+   "secs": 4.2,
+   "action": "Held: slide 1 bad_photo: The picture is an ancient oracle bone fragment with carved characters. It was matched on the word 'Oracle' and has nothin",
+   "story_id": "20261230-1101-oracle-borrowing-up-to-16-billion-to-buy"
   },
   "publisher": {
    "status": "ok",
@@ -46,62 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T00:33:10+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.0,
-   "story_id": "20261230-0031-musk-altman-zuckerberg-and-others-to-tes"
-  },
-  {
-   "at": "2026-12-30T00:33:17+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261230-0031-musk-altman-zuckerberg-and-others-to-tes"
-  },
-  {
-   "at": "2026-12-30T00:36:06+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 14.8,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-30T00:41:42+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: US House panel sets February hearing with leading AI executives (4 outlet(s), AI: policy 4/5)",
-   "secs": 23.7,
-   "story_id": "20261230-0041-us-house-panel-sets-february-hearing-wit"
-  },
-  {
-   "at": "2026-12-30T00:41:56+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single fact is the February 9 hearing with five named AI CEOs. · One standalone fact: US House panel sets a February 9 h",
-   "secs": 7.9,
-   "story_id": "20261230-0041-us-house-panel-sets-february-hearing-wit"
-  },
-  {
-   "at": "2026-12-30T00:41:56+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'The American people want Congress to establish rul' (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261230-0041-us-house-panel-sets-february-hearing-wit"
-  },
-  {
-   "at": "2026-12-30T00:42:37+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 23.7,
-   "story_id": "20261230-0041-us-house-panel-sets-february-hearing-wit"
-  },
   {
    "at": "2026-12-30T00:42:43+08:00",
    "agent": "reviewer",
@@ -525,6 +469,62 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 19.6,
    "story_id": null
+  },
+  {
+   "at": "2026-12-30T11:01:26+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Oracle borrowing up to $16 billion to buy OpenAI's jalapeño chips, the Information reports (3 outlet(s), AI: deal 4/5)",
+   "secs": 25.0,
+   "story_id": "20261230-1101-oracle-borrowing-up-to-16-billion-to-buy"
+  },
+  {
+   "at": "2026-12-30T11:01:42+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single striking fact is the nearly US$16B borrowing by Oracle for OpenAI chips, reported by The · One poster states the ",
+   "secs": 10.8,
+   "story_id": "20261230-1101-oracle-borrowing-up-to-16-billion-to-buy"
+  },
+  {
+   "at": "2026-12-30T11:01:42+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261230-1101-oracle-borrowing-up-to-16-billion-to-buy"
+  },
+  {
+   "at": "2026-12-30T11:02:18+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 25.9,
+   "story_id": "20261230-1101-oracle-borrowing-up-to-16-billion-to-buy"
+  },
+  {
+   "at": "2026-12-30T11:02:22+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The front picture is an ancient carved stone or bone fragment. It has nothing to do with Oracle, a da",
+   "secs": 3.5,
+   "story_id": "20261230-1101-oracle-borrowing-up-to-16-billion-to-buy"
+  },
+  {
+   "at": "2026-12-30T11:02:30+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261230-1101-oracle-borrowing-up-to-16-billion-to-buy"
+  },
+  {
+   "at": "2026-12-30T11:02:41+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Held: slide 1 bad_photo: The picture is an ancient oracle bone fragment with carved characters. It was matched on the word 'Oracle' and has nothin",
+   "secs": 4.2,
+   "story_id": "20261230-1101-oracle-borrowing-up-to-16-billion-to-buy"
   }
  ]
 }
