@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-30T13:45+08:00",
+ "generated_myt": "2026-12-30T13:51+08:00",
  "top": [
   {
    "key": "altman-congress-hearing-musk-zuckerberg",
@@ -16,14 +16,7 @@
    "outlets": 4
   },
   {
-   "key": "approval-around-lunarlink-network-satellite",
-   "headline": "SpaceX seeks US approval for Lunarlink satellite network around moon",
-   "score": 27,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "expands-handle-million-tesla-vehicles",
+   "key": "expands-handle-million-probe-vehicles",
    "headline": "US expands Tesla door handle probe to 3.7 million vehicles",
    "score": 25,
    "bar": 12,
@@ -35,6 +28,13 @@
    "score": 24,
    "bar": 12,
    "outlets": 4
+  },
+  {
+   "key": "apologizes-chief-founders-remarks-totally",
+   "headline": "Meta AI Chief Apologizes for ‘Totally Dumb’ Remarks to Founders",
+   "score": 23.2,
+   "bar": 12,
+   "outlets": 3
   }
  ]
 }
