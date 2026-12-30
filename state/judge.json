@@ -1,11 +1,4 @@
 {
- "chaos-cyber-hacking-security-supercharging": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 3,
-  "reason": "Feature on AI-fuelled hacking trend; no concrete new event identified.",
-  "outlets": 1
- },
  "anthropic-biological-discoveries-hundreds-potential": {
   "breaking": true,
   "type": "research",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "Indonesia denies re-exporting Nvidia chips; relevant to Malaysia's chip export scrutiny, reported 1.5 hours ago.",
   "outlets": 5
+ },
+ "bets-extension-infrastructure-investors-space": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Trend piece on investor interest in space; no concrete new event.",
+  "outlets": 2
  }
 }
