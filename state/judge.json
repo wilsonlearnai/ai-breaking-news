@@ -1,32 +1,4 @@
 {
- "breaches-double-hacking-korea-prison": {
-  "breaking": true,
-  "type": "policy",
-  "audience_fit": 3,
-  "reason": "South Korea plans to double prison terms for hacking amid surging data breaches.",
-  "outlets": 2
- },
- "changes-coach-job-managers-teams": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Advice-style explainer on managing teams with AI; no concrete new event.",
-  "outlets": 1
- },
- "clearing-concerns-cybersecurity-interbank-suspends": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 3,
-  "reason": "HKICL briefly suspended website over cybersecurity concerns; resumed, other services unaffected.",
-  "outlets": 2
- },
- "exclusive-million-shortage-targets-threatens": {
-  "breaking": true,
-  "type": "analysis",
-  "audience_fit": 4,
-  "reason": "Reuters exclusive: Huawei targets 2M+ AI chips in 2027, memory shortage risk",
-  "outlets": 5
- },
  "attacks-britain-cyber-watchdog-week": {
   "breaking": true,
   "type": "security",
@@ -2085,18 +2057,46 @@
   "reason": "Indonesia denies re-exporting Nvidia chips; relevant to Malaysia's chip export scrutiny, reported 1.5 hours ago.",
   "outlets": 5
  },
- "bets-extension-infrastructure-investors-space": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Trend piece on investor interest in space; no concrete new event.",
-  "outlets": 2
- },
  "biggest-partially-resumes-services-suspected": {
   "breaking": true,
   "type": "security",
   "audience_fit": 3,
   "reason": "Suspected cyber attack disrupted Malta's largest bank; services partially restored, new event hours ago.",
   "outlets": 2
+ },
+ "against-collection-election-million-regulator": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 3,
+  "reason": "Meta drops appeal of €25m Italian fine over election data collection.",
+  "outlets": 4
+ },
+ "cyberattacks-facing-intensity-lecornu-unprecedented": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "French PM says France faces unprecedented wave of cyberattacks.",
+  "outlets": 3
+ },
+ "bets-extension-infrastructure-investors-space": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Analysis piece on investors and space as AI infrastructure.",
+  "outlets": 4
+ },
+ "advances-control-humans-magical-medical": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Expert predictions and warnings, not a concrete new event.",
+  "outlets": 1
+ },
+ "francisco-gigs-hellish-hunt-today": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "First-person feature on San Francisco job hunting.",
+  "outlets": 1
  }
 }

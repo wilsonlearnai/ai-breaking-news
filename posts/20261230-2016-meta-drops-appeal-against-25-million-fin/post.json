@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "30 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Meta 撤回上诉\n€2500万\n罚款正式生效",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "object",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261230-2016-meta-drops-appeal-against-25-million-fin/web_1ffb839d.jpg",
+   "credit": "图片：bbc.co.uk",
+   "_src": "https://www.bbc.co.uk/news/live/crq8lekel478t",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

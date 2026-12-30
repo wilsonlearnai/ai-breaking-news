@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-30T19:36:07+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52741595813",
+ "generated_myt": "2026-12-30T20:17:53+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52747891951",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-30T19:36:07+08:00",
-   "secs": 15.2,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-30T20:16:32+08:00",
+   "secs": 23.4,
+   "action": "Picked: Meta drops appeal against €25 million fine for Italy election data collection, regulator s (4 outlet(s), AI: legal 3/5)",
+   "story_id": "20261230-2016-meta-drops-appeal-against-25-million-fin"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-30T19:31:56+08:00",
-   "secs": 13.7,
-   "action": "Wrote 1 poster + caption (numbers · The poster states one fact: Malta's biggest bank had payments disrupted for three days after a suspe · One standalone fact: ",
-   "story_id": "20261230-1931-malta-s-biggest-bank-partially-resumes-s"
+   "last_myt": "2026-12-30T20:16:46+08:00",
+   "secs": 8.5,
+   "action": "Wrote 1 poster + caption (numbers · The €25 million fine is the single concrete number, and Meta dropping its appeal is the action. · One fact stands on its own",
+   "story_id": "20261230-2016-meta-drops-appeal-against-25-million-fin"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-30T19:31:56+08:00",
+   "last_myt": "2026-12-30T20:16:46+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261230-1931-malta-s-biggest-bank-partially-resumes-s"
+   "story_id": "20261230-2016-meta-drops-appeal-against-25-million-fin"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-30T19:32:21+08:00",
-   "secs": 10.7,
+   "last_myt": "2026-12-30T20:17:46+08:00",
+   "secs": 38.0,
    "action": "Rendered 1 slides",
-   "story_id": "20261230-1931-malta-s-biggest-bank-partially-resumes-s"
+   "story_id": "20261230-2016-meta-drops-appeal-against-25-million-fin"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-30T19:32:25+08:00",
-   "secs": 3.9,
+   "last_myt": "2026-12-30T20:17:53+08:00",
+   "secs": 6.8,
    "action": "Looks good",
-   "story_id": "20261230-1931-malta-s-biggest-bank-partially-resumes-s"
+   "story_id": "20261230-2016-meta-drops-appeal-against-25-million-fin"
   },
   "publisher": {
    "status": "ok",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T16:35:59+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 14.9,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-30T16:51:45+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources (4 outlet(s), AI: policy 3/5)",
-   "secs": 26.2,
-   "story_id": "20261230-1651-exclusive-india-asks-banks-to-simulate-c"
-  },
-  {
-   "at": "2026-12-30T16:52:04+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single concrete action is the RBI asking banks to simulate more than two dozen attack scenarios. · One standalone fact: ",
-   "secs": 13.8,
-   "story_id": "20261230-1651-exclusive-india-asks-banks-to-simulate-c"
-  },
-  {
-   "at": "2026-12-30T16:52:04+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - number 24 not in sources - number 24 not in sources",
-   "secs": 0.0,
-   "story_id": "20261230-1651-exclusive-india-asks-banks-to-simulate-c"
-  },
-  {
-   "at": "2026-12-30T16:52:30+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 13.8,
-   "story_id": "20261230-1651-exclusive-india-asks-banks-to-simulate-c"
-  },
   {
    "at": "2026-12-30T16:52:36+08:00",
    "agent": "reviewer",
@@ -525,6 +485,46 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 15.2,
    "story_id": null
+  },
+  {
+   "at": "2026-12-30T20:16:32+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Meta drops appeal against €25 million fine for Italy election data collection, regulator s (4 outlet(s), AI: legal 3/5)",
+   "secs": 23.4,
+   "story_id": "20261230-2016-meta-drops-appeal-against-25-million-fin"
+  },
+  {
+   "at": "2026-12-30T20:16:46+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The €25 million fine is the single concrete number, and Meta dropping its appeal is the action. · One fact stands on its own",
+   "secs": 8.5,
+   "story_id": "20261230-2016-meta-drops-appeal-against-25-million-fin"
+  },
+  {
+   "at": "2026-12-30T20:16:46+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261230-2016-meta-drops-appeal-against-25-million-fin"
+  },
+  {
+   "at": "2026-12-30T20:17:46+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 38.0,
+   "story_id": "20261230-2016-meta-drops-appeal-against-25-million-fin"
+  },
+  {
+   "at": "2026-12-30T20:17:53+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 6.8,
+   "story_id": "20261230-2016-meta-drops-appeal-against-25-million-fin"
   }
  ]
 }

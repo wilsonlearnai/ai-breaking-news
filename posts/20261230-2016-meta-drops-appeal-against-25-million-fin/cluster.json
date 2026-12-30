@@ -1,0 +1,63 @@
+{
+ "key": "against-collection-election-million-regulator",
+ "score": 25.1,
+ "outlets": 4,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.9,
+ "headline": "Meta drops appeal against €25 million fine for Italy election data collection, regulator says",
+ "first_seen": "2026-12-30T11:23:35+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Meta drops appeal against €25 million fine for Italy election data collection, regulator says",
+   "url": "https://www.channelnewsasia.com/business/meta-drops-appeal-against-eur25-million-fine-italy-election-data-collection-regulator-says-6743136",
+   "date": "2026-12-30T11:23:35+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--484SvWTb--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-30T112335Z_2_LYNXMPEMBT0MZ_RTROPTP_3_META-PLATFORMS-AI.JPG?itok=eJTBlDB_",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Meta drops appeal against €25 million fine for Italy election data collection, regulator says",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSHE5Si0xWjM5SnJpNWpMT2YyX1lHVjZRbFhoVkI1X2JpeHAzVThmYWo2R3lRcnAzNU5nak9NMnhwYmZYZTI3UGNIZXIxT01OcVItYVcyOFp4bmZjREtsb2NpZ3B3MHdlSS1jV0ZpWjdlb1dwaUtyX3ExUW0zd0dfbFRhRDVCamk5ODVXcFE0cTJpSWlQWmhmN2NCY1d1S3JkaDBiWC1wa055dXI2dk5Xb3lhR016Y2NBWVBZ?oc=5",
+   "date": "2026-12-30T11:23:59+00:00",
+   "summary": "Meta drops appeal against €25 million fine for Italy election data collection, regulator says Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star",
+   "title": "Meta drops appeal against €25 million fine for Italy election data collection, regulator says",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdnNmREgwRzh1RHF0VGFYR3h3VU9BNzZJUGpSRFVLM1d5ZjVnREhTdDZnVG9TVnFNM0pudnZaYzR5Yk1NNVRBa3JXb01nRDRTS2NDdjY0VEZISUp2aDB6eEZSVER5VGVGRkdLM2ZuVmVPVkg4TlJfVDlqREc0UnZFdHhaaDBqNDJXZHVWc2ZjcnduRko1ak1VZTl1R0tPYmdDWlQwZWtoejdfaGN2YW5uTU1BOEY2XzF4Y0tJUGtoQ0ZpM1lKcS1zNFY0dVFMRmFsQ0xPNm5iR0phaVFt?oc=5",
+   "date": "2026-12-30T11:27:00+00:00",
+   "summary": "Meta drops appeal against €25 million fine for Italy election data collection, regulator says The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "Meta drops appeal against €25 million fine for Italy election data collection, regulator says",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdnNmREgwRzh1RHF0VGFYR3h3VU9BNzZJUGpSRFVLM1d5ZjVnREhTdDZnVG9TVnFNM0pudnZaYzR5Yk1NNVRBa3JXb01nRDRTS2NDdjY0VEZISUp2aDB6eEZSVER5VGVGRkdLM2ZuVmVPVkg4TlJfVDlqREc0UnZFdHhaaDBqNDJXZHVWc2ZjcnduRko1ak1VZTl1R0tPYmdDWlQwZWtoejdfaGN2YW5uTU1BOEY2XzF4Y0tJUGtoQ0ZpM1lKcS1zNFY0dVFMRmFsQ0xPNm5iR0phaVFt?oc=5",
+   "date": "2026-12-30T11:27:00+00:00",
+   "summary": "Meta drops appeal against €25 million fine for Italy election data collection, regulator says The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "legal",
+  "audience_fit": 3,
+  "reason": "Meta drops appeal of €25m Italian fine over election data collection.",
+  "outlets": 4
+ }
+}
