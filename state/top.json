@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-30T14:31+08:00",
+ "generated_myt": "2026-12-30T14:35+08:00",
  "top": [
   {
    "key": "altman-congress-hearing-musk-zuckerberg",
@@ -16,7 +16,14 @@
    "outlets": 4
   },
   {
-   "key": "expands-handle-million-tesla-vehicles",
+   "key": "apologizes-chief-founders-remarks-totally",
+   "headline": "Meta AI Chief Apologizes for ‘Totally Dumb’ Remarks to Founders",
+   "score": 30.4,
+   "bar": 12,
+   "outlets": 5
+  },
+  {
+   "key": "expands-handle-million-probe-vehicles",
    "headline": "US expands Tesla door handle probe to 3.7 million vehicles",
    "score": 25,
    "bar": 12,
@@ -26,13 +33,6 @@
    "key": "founded-funding-million-raises-robbyant",
    "headline": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
    "score": 24,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "approval-lunarlink-network-seeks-spacex",
-   "headline": "SpaceX seeks US approval for Lunarlink moon network",
-   "score": 23,
    "bar": 12,
    "outlets": 4
   }
