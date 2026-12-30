@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-30T08:51:34+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52649263518",
+ "generated_myt": "2026-12-30T09:06:09+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52651446656",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-30T08:51:34+08:00",
-   "secs": 14.5,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Australian writer who won multiple : not breaking, analysis, fit 2, 2 outlet(s) | New AI tool spots h",
+   "last_myt": "2026-12-30T09:06:09+08:00",
+   "secs": 19.7,
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Australian writer who won multiple : not breaking, analysis, fit 2, 2 outlet(s)",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-29T23:13:08+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Held: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'We will find ways to be more transparent with user' (translate it",
-   "secs": 3.8,
-   "story_id": "20261229-2310-anthropic-ends-claude-data-collection-te"
-  },
   {
    "at": "2026-12-29T23:13:19+08:00",
    "agent": "publisher",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Australian writer who won multiple : not breaking, analysis, fit 2, 2 outlet(s) | New AI tool spots h",
    "secs": 14.5,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-30T09:06:09+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Australian writer who won multiple : not breaking, analysis, fit 2, 2 outlet(s)",
+   "secs": 19.7,
    "story_id": null
   }
  ]
