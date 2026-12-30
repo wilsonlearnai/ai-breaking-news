@@ -1,0 +1,66 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The ABS pledge to compensate customers for breach losses is the one standalone fact.",
+ "slide_plan_reason": "One poster states the ABS compensation commitment.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "新加坡银行协会\n称银行将赔偿\n网络入侵损失",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / The Straits Times",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Maybank Singapore building",
+   "bg_query": "Maybank2u SG web banking",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "新加坡，12月30日 —— 新加坡银行公会（ABS）表示，银行将赔偿客户因银行或其外包服务供应商网络安全防御被攻破而造成的账户损失。",
+  "ABS 也表示，银行可能采取额外预防措施，包括暂时停止部分网上服务和降低交易限额。",
+  "「Banks will compensate customers for any account losses arising from a breach of their cybersecurity defences or those of their outsourced service providers.」ABS director Mrs Ong-Ang Ai Boon 在周三（12月30日）的声明中说。",
+  "此前，Maybank Singapore 周日表示，约 1,160 名客户受网络安全事件影响，其中 138 人出现未经授权转账，总额 S$227,000（US$174,000）。",
+  "来源：CNA / The Straits Times"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Banks will compensate customers for losses from breaches",
+   "verbatim": "Banks will compensate customers for any account losses arising from a breach of their cybersecurity defences or those of their outsourced service providers.",
+   "url": "https://www.channelnewsasia.com/singapore/banks-cybersecurity-maybank-abs-6739296"
+  },
+  {
+   "claim": "Banks may suspend some online services and lower transaction limits",
+   "verbatim": "including the temporary suspension of some online services and lower transaction limits, amid rising cyber threats, said the Association of Banks in Singapore (ABS)",
+   "url": "https://www.channelnewsasia.com/singapore/banks-cybersecurity-maybank-abs-6739296"
+  },
+  {
+   "claim": "Statement date and speaker",
+   "verbatim": "Mrs Ong-Ang Ai Boon, director of ABS said in a statement on Wednesday (Dec 30)",
+   "url": "https://www.channelnewsasia.com/singapore/banks-cybersecurity-maybank-abs-6739296"
+  },
+  {
+   "claim": "Maybank Singapore incident figures",
+   "verbatim": "around 1,160 customers were affected by a cybersecurity incident , with 138 experiencing unauthorised fund transfers totalling S$227,000 (US$174,000)",
+   "url": "https://www.channelnewsasia.com/singapore/banks-cybersecurity-maybank-abs-6739296"
+  }
+ ]
+}

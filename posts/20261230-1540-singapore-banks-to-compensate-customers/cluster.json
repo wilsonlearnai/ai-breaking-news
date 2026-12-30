@@ -1,0 +1,43 @@
+{
+ "key": "breaches-compensate-customers-cybersecurity-singapore",
+ "score": 16.6,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.4,
+ "headline": "Singapore banks to compensate customers for losses arising from cybersecurity breaches: ABS",
+ "first_seen": "2026-12-30T07:17:00+00:00",
+ "sources": [
+  {
+   "outlet": "Straits Times Tech",
+   "title": "Singapore banks to compensate customers for losses arising from cybersecurity breaches: ABS",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ0hIRVRHM011clo2TjhyUmd0N0JQRTFmTjNuVFc2bTJCYUlkZ1BZeUplTm1zTmdrM3Z5U0ppVzJpOURqTEFlS3ZQeWlnVXBLMm95N2dBVHZMc2hqU1Fwb0hibHZJSHpHOHYyU2duS0ZGbkg4WWFSNE4tMkVOWkRTYVRzTU5hTlFzb3RxTllOZTlta0trRjZ5UlRmWVd0ZURkTmZDM1BKWU1mZWFBSTB3enAwYkxSTzhtNTdXdTdXRkJZenhmalQxZg?oc=5",
+   "date": "2026-12-30T07:17:00+00:00",
+   "summary": "Singapore banks to compensate customers for losses arising from cybersecurity breaches: ABS The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.88
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "Singapore banks may lower transaction limits, suspend some online services amid rising cyber threats: ABS",
+   "url": "https://www.channelnewsasia.com/singapore/banks-cybersecurity-maybank-abs-6739296",
+   "date": "2026-12-30T07:35:04+00:00",
+   "summary": "\"Banks will compensate customers for any account losses arising from a breach of their cybersecurity defences or those of their outsourced service providers,\" says the Association of Banks in Singapore.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--SNmXNTxl--/c_crop,h_843,w_1500,x_0,y_36/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2022/02/22/istock-540848970.jpg?itok=VTjCgy_N",
+   "readable": true,
+   "rel": 0.88
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Singapore banks pledge to compensate customers for cyber breach losses; relevant regionally.",
+  "outlets": 2
+ }
+}

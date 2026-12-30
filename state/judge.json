@@ -1,11 +1,4 @@
 {
- "hearing-lutnick-nvidia-rejects-smuggling": {
-  "breaking": true,
-  "type": "policy",
-  "audience_fit": 4,
-  "reason": "Lutnick faces resignation calls at hearing over Nvidia chip smuggling to China.",
-  "outlets": 1
- },
  "changing-entertainment-influence-operations-propaganda": {
   "breaking": false,
   "type": "pr",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "China reacts to US chip bill involving Taiwan; geopolitical chip supply story, new today.",
   "outlets": 3
+ },
+ "breaches-compensate-customers-cybersecurity-singapore": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Singapore banks pledge to compensate customers for cyber breach losses; relevant regionally.",
+  "outlets": 2
  }
 }
