@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-30T17:57:52+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52725590084",
+ "generated_myt": "2026-12-30T18:02:09+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52726420132",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-30T17:56:22+08:00",
-   "secs": 20.6,
-   "action": "Picked: Tesla Full Self-Driving (Supervised) V14 is coming soon to Malaysia (2 outlet(s), AI: launch 5/5)",
-   "story_id": "20261230-1756-tesla-full-self-driving-supervised-v14-i"
+   "status": "skipped",
+   "last_myt": "2026-12-30T18:02:09+08:00",
+   "secs": 57.6,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T16:01:04+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single striking fact is the up to US$15.7B loan from Broadcom to Oracle for OpenAI's chips. · One poster stating who bor",
-   "secs": 15.2,
-   "story_id": "20261230-1550-oracle-lines-up-to-15-7-billion-from-bro"
-  },
   {
    "at": "2026-12-30T16:01:04+08:00",
    "agent": "checker",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhkYhTUG1hG/",
    "secs": null,
    "story_id": "20261230-1756-tesla-full-self-driving-supervised-v14-i"
+  },
+  {
+   "at": "2026-12-30T18:02:09+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 57.6,
+   "story_id": null
   }
  ]
 }
