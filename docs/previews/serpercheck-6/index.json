@@ -1,0 +1,16 @@
+{
+ "run": "serpercheck-6",
+ "stories": [
+  {
+   "dir": "hacker-steals-google-gemini-ai-code",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  }
+ ]
+}
