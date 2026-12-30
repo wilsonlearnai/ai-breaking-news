@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-31T03:05+08:00",
+ "generated_myt": "2026-12-31T03:11+08:00",
  "top": [
   {
    "key": "altman-congress-hearing-musk-zuckerberg",
@@ -9,7 +9,7 @@
    "outlets": 9
   },
   {
-   "key": "banks-cyberattacks-energy-italy-surge",
+   "key": "banks-cyberattacks-energy-firms-italy",
    "headline": "Italy reports surge in cyberattacks on banks, energy and IT firms",
    "score": 35.3,
    "bar": 12,
@@ -23,16 +23,16 @@
    "outlets": 5
   },
   {
+   "key": "anthropic-covertly-spacex-times-train",
+   "headline": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
+   "score": 32.7,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
    "key": "google-hack-hit-know-models",
    "headline": "What we know about the hack that hit Google's AI models",
    "score": 31,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
-   "key": "apologises-chief-founders-remarks-totally",
-   "headline": "Meta AI chief apologises for ‘totally dumb’ remarks to founders",
-   "score": 29,
    "bar": 12,
    "outlets": 5
   }
