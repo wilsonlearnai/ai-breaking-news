@@ -242,9 +242,9 @@ def poster_images(s, pool, out, src_txt):
         qs = list(dict.fromkeys(x for x in (q, bare, ent, f"{ent} building" if ent and kind == "place" else "", f"{ent} headquarters" if ent else "") if x))  # the Writer's query first, then simpler wordings of the same subject
         if os.environ.get("SEARCH_ORDER") == "old":  # kept only so previews can compare the two orders
             steps = [(qq, lambda im: not cutout.usable(im, big), None) for qq in qs] + [(qq, None, None) for qq in qs]
-        else:  # every wording on the search engine first (clean cut-out, then plain photo); Wikimedia Commons / Openverse only when it found nothing
-            steps = ([(qq, lambda im: not cutout.usable(im, big), "paid") for qq in qs] + [(qq, None, "paid") for qq in qs]
-                     + [(qq, lambda im: not cutout.usable(im, big), "free") for qq in qs] + [(qq, None, "free") for qq in qs])
+        else:  # search engine first, wording by wording (the Writer's most specific first; clean cut-out, then plain photo); Wikimedia Commons / Openverse only when it found nothing
+            cutj = lambda im: not cutout.usable(im, big)
+            steps = [(qq, rj, "paid") for qq in qs for rj in (cutj, None)] + [(qq, rj, "free") for qq in qs for rj in (cutj, None)]
         for qq, rj, tr in steps:
             front = web_photo(qq, out, reject=rj, tier=tr)
             if front:
