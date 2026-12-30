@@ -1,11 +1,4 @@
 {
- "finance-google-insights.-instant-market": {
-  "breaking": false,
-  "type": "launch",
-  "audience_fit": 2,
-  "reason": "Minor app expansion: Google Finance app arrives on iOS.",
-  "outlets": 2
- },
  "china-dominance-mistral-models-takes": {
   "breaking": true,
   "type": "launch",
@@ -2098,5 +2091,12 @@
   "audience_fit": 3,
   "reason": "Forward-looking explainer on bank cyberattack fallout; attacks' timing unclear, 'what could change in 2027' framing.",
   "outlets": 1
+ },
+ "chinese-debuts-designers-innovation-technology": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 4,
+  "reason": "Two Chinese chip designers surged in Hong Kong debuts today; relevant to chips and markets.",
+  "outlets": 2
  }
 }

@@ -1,0 +1,43 @@
+{
+ "key": "chinese-debuts-designers-innovation-technology",
+ "score": 15.9,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.1,
+ "headline": "Chinese chip designers CVA Innovation, XTX Technology surge in Hong Kong debuts",
+ "first_seen": "2026-12-30T02:07:00+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Chinese chip designers CVA Innovation, XTX Technology surge in Hong Kong debuts",
+   "url": "https://www.channelnewsasia.com/business/chinese-chip-designers-cva-innovation-xtx-technology-surge-in-hong-kong-debuts-6742276",
+   "date": "2026-12-30T02:07:00+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--Z6HghqnJ--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-30T020700Z_1_LYNXMPEMBT03A_RTROPTP_3_HKEX-TRADING.JPG?itok=ZHpHjzrR",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Chinese chip designers CVA Innovation, XTX Technology surge in Hong Kong debuts",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTTYzblB4TElvTjExUWRoV2FUdnNaNm1yLXdpdkpFbVpTNUhxTWpOdkpYam02aGx4MlJOTDF4YVEyMmtWRTZtazl2MmtKMUZUYmRnTzA0dTdfaWNpNndlOG9ORmZpWHRqdV9RQjVNSkF2cEM0cVhVemVZY0VIYmFORGtCdGI4NE8wbDNJTGNDQk8xZDhTWS03NFB4MVgwZTREV2ZaQ1c3Zm0yVW9yMUhqajlvaGZTMFZrQmFfSmRjUm5PR1M5RE9kcWdn?oc=5",
+   "date": "2026-12-30T02:10:45+00:00",
+   "summary": "Chinese chip designers CVA Innovation, XTX Technology surge in Hong Kong debuts Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 4,
+  "reason": "Two Chinese chip designers surged in Hong Kong debuts today; relevant to chips and markets.",
+  "outlets": 2
+ }
+}

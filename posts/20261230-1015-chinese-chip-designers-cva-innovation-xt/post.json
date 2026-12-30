@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "30 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "两家中国芯片商\n港股首日大涨\n合募HK$9.731亿",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261230-1015-chinese-chip-designers-cva-innovation-xt/web_1096f811.jpg",
+   "credit": "图片：en.wikipedia.org",
+   "_src": "https://en.wikipedia.org/wiki/Hong_Kong_Exchanges_and_Clearing",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

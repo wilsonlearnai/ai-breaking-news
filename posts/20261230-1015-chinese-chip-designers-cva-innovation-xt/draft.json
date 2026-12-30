@@ -1,0 +1,49 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The two Hong Kong debuts and the combined HK$973.1 million raised are the one standalone fact.",
+ "slide_plan_reason": "One poster: two Chinese chip designers surged on Hong Kong debut after raising HK$973.1 million.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "两家中国芯片商\n港股首日大涨\n合募HK$9.731亿",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Hong Kong Exchange Square HKEX",
+   "bg_query": "Shenzhen CVA Innovation chip",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "香港，12月30日 —— 中国 chip 设计公司 Shenzhen CVA Innovation 和 XTX Technology 周三在香港上市首日股价上涨。",
+  "两家公司通过 IPO 合共筹得 HK$9.731亿（US$1.24亿）。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#芯片"
+ ],
+ "facts": [
+  {
+   "claim": "Both chip designers jumped on Hong Kong debut, raising combined HK$973.1 million ($124 million) in IPOs",
+   "verbatim": "Chinese chip designers Shenzhen CVA Innovation and XTX Technology jumped after making their Hong Kong trading debuts on Wednesday, after raising a combined HK$973.1 million ($124 million) from their initial public offerings.",
+   "url": "https://www.channelnewsasia.com/business/chinese-chip-designers-cva-innovation-xtx-technology-surge-in-hong-kong-debuts-6742276"
+  }
+ ]
+}
