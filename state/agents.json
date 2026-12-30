@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-30T19:32:42+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52740833498",
+ "generated_myt": "2026-12-30T19:36:07+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52741595813",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-30T19:31:37+08:00",
-   "secs": 33.3,
-   "action": "Picked: Malta's biggest bank partially resumes services after suspected cyber attack (2 outlet(s), AI: security 3/5)",
-   "story_id": "20261230-1931-malta-s-biggest-bank-partially-resumes-s"
+   "status": "skipped",
+   "last_myt": "2026-12-30T19:36:07+08:00",
+   "secs": 15.2,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T16:33:16+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261230-1631-singapore-banks-pledge-compensation-for"
-  },
   {
    "at": "2026-12-30T16:35:59+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhkjYNKDSvW/",
    "secs": null,
    "story_id": "20261230-1931-malta-s-biggest-bank-partially-resumes-s"
+  },
+  {
+   "at": "2026-12-30T19:36:07+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 15.2,
+   "story_id": null
   }
  ]
 }
