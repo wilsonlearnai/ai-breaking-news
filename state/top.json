@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-30T17:35+08:00",
+ "generated_myt": "2026-12-30T17:41+08:00",
  "top": [
   {
-   "key": "altman-congress-face-hearing-zuckerberg",
+   "key": "altman-congress-hearing-musk-zuckerberg",
    "headline": "Musk, Zuckerberg, Altman to face US Congress AI hearing",
    "score": 68,
    "bar": 12,
@@ -18,23 +18,23 @@
   {
    "key": "compensation-cyberattacks-losses-pledge-singapore",
    "headline": "Singapore banks pledge compensation for losses from cyberattacks",
-   "score": 39.7,
+   "score": 39.6,
    "bar": 12,
    "outlets": 6
   },
   {
-   "key": "cyberattacks-exclusive-powered-simulate-threats",
+   "key": "cyberattacks-exclusive-simulate-sources-threats",
    "headline": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
-   "score": 32.2,
+   "score": 32.1,
    "bar": 12,
    "outlets": 5
   },
   {
-   "key": "arrests-authority-cyberattack-powered-suspected",
-   "headline": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
-   "score": 27.0,
+   "key": "banks-cybersecurity-limit-service-threats",
+   "headline": "Three Dutch banks limit service due to cybersecurity threats",
+   "score": 28,
    "bar": 12,
-   "outlets": 3
+   "outlets": 5
   }
  ]
 }
