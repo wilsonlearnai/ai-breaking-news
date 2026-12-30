@@ -120,14 +120,14 @@ def _has_text(im):
     except Exception:
         return False
 
-def _check(c, who_ok, helpers, toks, reject=None):
+def _check(c, who_ok, helpers, toks, reject=None, need=1):
     """Download one candidate, apply the hard photo rules, and score it. Returns (score, image) or None."""
     fetch, flat_card, n_faces = helpers
     u = c.get("url") or ""
     if not u.startswith("http") or STOCK.search(u + " " + c["credit"]) or BAD_WORD.search(c["text"] + " " + u): return None
     hay = (c["text"] + " " + u + " " + (c.get("page") or "")).lower()
     hits = sum(1 for t in toks if t in hay)
-    if not hits: return None  # the name/brand must appear in the title, domain or file name
+    if hits < need: return None  # the name/brand must appear in the title, domain or file name (keyless sources: at least 2 words / 60% of them, so 'Oracle' can't match an oracle bone)
     if c["w"] and (c["w"] < 900 or (c["h"] and c["w"] / c["h"] < 0.9)): return None
     try:
         im = fetch(u)
@@ -151,7 +151,7 @@ def find(query, out, who_ok, helpers, exclude=(), reject=None):
         try: cands = [c for c in fn() if c.get("url") and c["url"] not in exclude and c.get("page") not in exclude]
         except Exception as e:
             print(f"imgsearch {name} failed: {str(e)[:100]}", file=sys.stderr); continue
-        with ThreadPoolExecutor(6) as ex: res = list(ex.map(lambda c: _check(c, who_ok, helpers, toks, reject), cands))
+        with ThreadPoolExecutor(6) as ex: res = list(ex.map(lambda c: _check(c, who_ok, helpers, toks, reject, 1 if name in ("serper", "serpapi") else max(2, -(-len(toks) * 3 // 5))), cands))
         scored = sorted(((r[0], c, r[1]) for c, r in zip(cands, res) if r), key=lambda x: -x[0])
         if scored:
             sc, c, im = scored[0]
