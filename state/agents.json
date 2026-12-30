@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-30T18:11:19+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52728027122",
+ "generated_myt": "2026-12-30T18:51:19+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52734432926",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-30T18:11:19+08:00",
-   "secs": 20.6,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "status": "ok",
+   "last_myt": "2026-12-30T18:51:19+08:00",
+   "secs": 15.2,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | AI agents could be ",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T16:07:22+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 42.5,
-   "story_id": "20261230-1605-meta-ai-chief-apologizes-for-totally-dum"
-  },
   {
    "at": "2026-12-30T16:07:24+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "skipped",
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 20.6,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-30T18:51:19+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | AI agents could be ",
+   "secs": 15.2,
    "story_id": null
   }
  ]
