@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-31T05:41:17+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52845527347",
+ "generated_myt": "2026-12-31T06:06:15+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52849436825",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-31T05:41:17+08:00",
-   "secs": 15.0,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | SpaceX covertly used Anthropic AI t: breaking, analysis, fit 4, 2 outlet(s) | Domyn leads Italy's bid",
+   "last_myt": "2026-12-31T06:06:15+08:00",
+   "secs": 20.1,
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | SpaceX covertly used Anthropic AI t: breaking, analysis, fit 4, 2 outlet(s) | Domyn leads Italy's bid",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-31T00:31:41+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none approved | Investors eye space as extension of: not breaking, analysis, fit 2, 4 outlet(s) | Trump as Christ and",
-   "secs": 26.7,
-   "story_id": null
-  },
   {
    "at": "2026-12-31T00:56:49+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | SpaceX covertly used Anthropic AI t: breaking, analysis, fit 4, 2 outlet(s) | Domyn leads Italy's bid",
    "secs": 15.0,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-31T06:06:15+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | SpaceX covertly used Anthropic AI t: breaking, analysis, fit 4, 2 outlet(s) | Domyn leads Italy's bid",
+   "secs": 20.1,
    "story_id": null
   }
  ]
