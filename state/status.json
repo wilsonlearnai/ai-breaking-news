@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-30T22:11+08:00",
+ "generated_myt": "2026-12-30T23:06+08:00",
  "workflow_state": "active",
- "runs_1h": 13,
- "last_run_myt": "2026-12-30T22:10+08:00",
+ "runs_1h": 12,
+ "last_run_myt": "2026-12-30T23:05+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 1,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 13,
+  "held": 12,
   "ready": 10
  },
  "stories": [
-  {
-   "at": "2026-12-29T22:31+08:00",
-   "status": "held",
-   "headline": "Google says attacker stole code of two Gemini AI models in testing environment breach",
-   "why": "Reviewer: slide 1 bad_photo: The photo is a close-up of the Google wordmark sign. The final 'e' is cut off at the right edge, and the sign is cropped at the left too. A cropped logo as the main picture looks unfinished."
-  },
   {
    "at": "2026-12-29T23:10+08:00",
    "status": "held",
