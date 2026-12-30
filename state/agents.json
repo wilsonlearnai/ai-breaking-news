@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-30T16:57:23+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52716041456",
+ "generated_myt": "2026-12-30T17:01:42+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52716831973",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-30T16:56:00+08:00",
-   "secs": 14.5,
-   "action": "Picked: NTUC Health hit by cybersecurity incident, 4,000 profiles potentially exposed (2 outlet(s), AI: security 3/5)",
-   "story_id": "20261230-1655-ntuc-health-hit-by-cybersecurity-inciden"
+   "last_myt": "2026-12-30T17:01:42+08:00",
+   "secs": 25.9,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | AI agents could be ",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T11:06:01+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | Australian writer w",
-   "secs": 14.4,
-   "story_id": null
-  },
   {
    "at": "2026-12-30T12:16:20+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261230-1655-ntuc-health-hit-by-cybersecurity-inciden"
+  },
+  {
+   "at": "2026-12-30T17:01:42+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | AI agents could be ",
+   "secs": 25.9,
+   "story_id": null
   }
  ]
 }
