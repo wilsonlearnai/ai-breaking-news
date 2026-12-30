@@ -1,0 +1,83 @@
+{
+ "key": "compensation-cyberattacks-losses-pledge-singapore",
+ "score": 40.8,
+ "outlets": 6,
+ "tech": 3,
+ "my": false,
+ "age_h": 1.2,
+ "headline": "Singapore banks pledge compensation for losses from cyberattacks",
+ "first_seen": "2026-12-30T07:17:00+00:00",
+ "sources": [
+  {
+   "outlet": "Reuters",
+   "title": "Singapore banks pledge compensation for losses from cyberattacks",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYklwaWxHUVphY3k2MWZqMFRQekRVQ2dUSmlKUG40Z3UzT0xERGc5bW44R1hJZ05LQ0dIdEdqSUNUNnBlYkFpaEx6aGhHNDlPVl9ZNW1FZmNCOHF5THM4bnFpcTQ3ejJHejNlTWdRMXhNbWNqUkY5c2lNZ25IczQyX2hXMzRTejRNSExEWEU0bzRSN0NyNzNmbUNPRG41aUp2U1ZWU3dpdXpTNU5XdU5HWQ?oc=5",
+   "date": "2026-12-30T08:07:51+00:00",
+   "summary": "Singapore banks pledge compensation for losses from cyberattacks Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.81
+  },
+  {
+   "outlet": "The Edge Malaysia",
+   "title": "Singapore banks pledge compensation for losses from cyberattacks",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kdnRRWXI4aE8yNndfWURwaUl4RGZST0x0ZFNJeHVjbEs3WnlVNWUzbGVIMzBackFEMlk2bVNJek9GbFVVcGRjMGRya01JZXUt?oc=5",
+   "date": "2026-12-30T08:10:13+00:00",
+   "summary": "Singapore banks pledge compensation for losses from cyberattacks The Edge Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.81
+  },
+  {
+   "outlet": "The Star",
+   "title": "Singapore banks pledge compensation for losses from cyberattacks",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdmdaYmRIWW5kSlpMM2xVTG1JRk9PT3FrYnd3MHYtejNYbEpYemM4cjgtbThMOUl5M0RsOGlvQUlsaV8ybmlLSURvRi1QZy1iQW1kQ3BWcjI1cjZtTWx2VFZJWWN5X0xlRjhSNXNHLXdjLVN3ZFpZeldWYnR3TXNpQU9zRloxZExaQ2ZZZXA1amdYdF9fdlhpeHBWNC1mYlo3NVEzTXNDRklGd09tSXVUYVNQUzBfNU1L?oc=5",
+   "date": "2026-12-30T08:22:00+00:00",
+   "summary": "Singapore banks pledge compensation for losses from cyberattacks The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.81
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "Singapore banks pledge compensation for losses from cyberattacks",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdmdaYmRIWW5kSlpMM2xVTG1JRk9PT3FrYnd3MHYtejNYbEpYemM4cjgtbThMOUl5M0RsOGlvQUlsaV8ybmlLSURvRi1QZy1iQW1kQ3BWcjI1cjZtTWx2VFZJWWN5X0xlRjhSNXNHLXdjLVN3ZFpZeldWYnR3TXNpQU9zRloxZExaQ2ZZZXA1amdYdF9fdlhpeHBWNC1mYlo3NVEzTXNDRklGd09tSXVUYVNQUzBfNU1L?oc=5",
+   "date": "2026-12-30T08:22:00+00:00",
+   "summary": "Singapore banks pledge compensation for losses from cyberattacks The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.81
+  },
+  {
+   "outlet": "Straits Times Tech",
+   "title": "Singapore banks to compensate customers for losses from cyberattacks: ABS",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ0hIRVRHM011clo2TjhyUmd0N0JQRTFmTjNuVFc2bTJCYUlkZ1BZeUplTm1zTmdrM3Z5U0ppVzJpOURqTEFlS3ZQeWlnVXBLMm95N2dBVHZMc2hqU1Fwb0hibHZJSHpHOHYyU2duS0ZGbkg4WWFSNE4tMkVOWkRTYVRzTU5hTlFzb3RxTllOZTlta0trRjZ5UlRmWVd0ZURkTmZDM1BKWU1mZWFBSTB3enAwYkxSTzhtNTdXdTdXRkJZenhmalQxZg?oc=5",
+   "date": "2026-12-30T07:17:00+00:00",
+   "summary": "Singapore banks to compensate customers for losses from cyberattacks: ABS The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.65
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "Singapore banks may lower transaction limits, suspend some online services amid rising cyber threats: ABS",
+   "url": "https://www.channelnewsasia.com/singapore/banks-cybersecurity-maybank-abs-6739296",
+   "date": "2026-12-30T07:35:04+00:00",
+   "summary": "\"Banks will compensate customers for any account losses arising from a breach of their cybersecurity defences or those of their outsourced service providers,\" says the Association of Banks in Singapore.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--SNmXNTxl--/c_crop,h_843,w_1500,x_0,y_36/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2022/02/22/istock-540848970.jpg?itok=VTjCgy_N",
+   "readable": true,
+   "rel": 0.53
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Singapore banks pledge to compensate cyberattack losses; new, widely covered, relevant to regional banking customers.",
+  "outlets": 6
+ }
+}

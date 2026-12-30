@@ -1,11 +1,4 @@
 {
- "controls-defends-lutnick-nvidia-shares": {
-  "breaking": true,
-  "type": "market",
-  "audience_fit": 4,
-  "reason": "Nvidia shares jump as Lutnick defends China chip export controls amid scandal.",
-  "outlets": 2
- },
  "accessing-accounts-agents-customer-prevents": {
   "breaking": true,
   "type": "policy",
@@ -2097,6 +2090,13 @@
   "type": "people",
   "audience_fit": 4,
   "reason": "Meta AI chief Wang apologizes after NYT reported slur at founders event.",
+  "outlets": 6
+ },
+ "compensation-cyberattacks-losses-pledge-singapore": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Singapore banks pledge to compensate cyberattack losses; new, widely covered, relevant to regional banking customers.",
   "outlets": 6
  }
 }
