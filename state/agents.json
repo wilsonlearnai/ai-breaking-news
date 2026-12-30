@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-30T14:27:54+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52694459434",
+ "generated_myt": "2026-12-30T14:31:23+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52695167313",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-30T14:26:33+08:00",
-   "secs": 24.2,
-   "action": "Picked: China blames Taiwan for betraying its own interests over US chip bill (3 outlet(s), AI: policy 4/5)",
-   "story_id": "20261230-1426-china-blames-taiwan-for-betraying-its-ow"
+   "last_myt": "2026-12-30T14:31:23+08:00",
+   "secs": 20.4,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | AI growth, rising i",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T06:27:24+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 32.3,
-   "story_id": "20261230-0626-anthropic-turns-off-cybersecurity-test-a"
-  },
   {
    "at": "2026-12-30T06:27:29+08:00",
    "agent": "reviewer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261230-1426-china-blames-taiwan-for-betraying-its-ow"
+  },
+  {
+   "at": "2026-12-30T14:31:23+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | AI growth, rising i",
+   "secs": 20.4,
+   "story_id": null
   }
  ]
 }
