@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-30T23:06+08:00",
+ "generated_myt": "2026-12-31T00:01+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-30T23:05+08:00",
+ "last_run_myt": "2026-12-31T00:00+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 1,
  "avg_gap_min": 4.9,
@@ -12,18 +12,6 @@
   "ready": 10
  },
  "stories": [
-  {
-   "at": "2026-12-29T23:10+08:00",
-   "status": "held",
-   "headline": "Anthropic ends Claude data collection test from desktops after privacy backlash",
-   "why": "HOLD: - caption has an untranslated English phrase: 'We will find ways to be more transparent with user' (translate it into Chinese) | Reviewer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'We will find ways to be more transparent with user' (translate it into Chinese); slide 1 bad_photo: The picture is a photo of a typed physics paper (cosmological constant and anthropic principle). It has nothing to do with Ant"
-  },
-  {
-   "at": "2026-12-29T23:56+08:00",
-   "status": "ready",
-   "headline": "Google reports cyber-attack on two of its AI Gemini models",
-   "why": ""
-  },
   {
    "at": "2026-12-30T00:31+08:00",
    "status": "held",
@@ -143,6 +131,18 @@
    "status": "ready",
    "headline": "France facing wave of cyberattacks of \"unprecedented\" intensity, PM Lecornu says",
    "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'Artificial intelligence now enables the industrial' (translate it into Chinese))"
+  },
+  {
+   "at": "2026-12-30T23:16+08:00",
+   "status": "held",
+   "headline": "Explainer: What we know about the hack that hit Google's AI models",
+   "why": "Reviewer: slide 1 bad_photo: The main picture is a cut-out Google-coloured bicycle floating over the data centre background. It looks odd and has nothing to do with the hacking and code theft story. The cut-out is also rough, with a stray line trailing from the front wheel."
+  },
+  {
+   "at": "2026-12-30T23:45+08:00",
+   "status": "ready",
+   "headline": "Italy reports surge in cyberattacks on banks, energy and IT firms",
+   "why": ""
   }
  ],
  "failing_feeds": {},
