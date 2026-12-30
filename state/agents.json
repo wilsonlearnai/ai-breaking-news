@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-30T08:31:26+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52646320822",
+ "generated_myt": "2026-12-30T08:36:32+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52647047729",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-30T08:31:26+08:00",
-   "secs": 19.8,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Australian writer who won multiple : not breaking, analysis, fit 2, 2 outlet(s) | Meta’s AI chief cal",
+   "last_myt": "2026-12-30T08:36:32+08:00",
+   "secs": 14.8,
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Meta’s AI chief called humans ‘stup: not breaking, analysis, fit 3, 2 outlet(s) | Australian writer w",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-29T23:12:46+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'did not read your chats, documents, or anythin",
-   "secs": 3.9,
-   "story_id": "20261229-2310-anthropic-ends-claude-data-collection-te"
-  },
   {
    "at": "2026-12-29T23:12:55+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Australian writer who won multiple : not breaking, analysis, fit 2, 2 outlet(s) | Meta’s AI chief cal",
    "secs": 19.8,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-30T08:36:32+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Meta’s AI chief called humans ‘stup: not breaking, analysis, fit 3, 2 outlet(s) | Australian writer w",
+   "secs": 14.8,
    "story_id": null
   }
  ]
