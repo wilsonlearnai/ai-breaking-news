@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "30 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "中国指责台湾\n为美国芯片法案\n损害自身利益",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261230-1426-china-blames-taiwan-for-betraying-its-ow/web_f8caa303.jpg",
+   "credit": "图片：reuters.com",
+   "_src": "https://www.reuters.com/world/asia-pacific/tsmc-add-2-advanced-chip-packaging-plants-chiayi-taiwan-minister-says-2026-07-13/",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261230-1426-china-blames-taiwan-for-betraying-its-ow/web_13f8196f.jpg",
+   "bg_credit": "背景：zaobao.com.sg",
+   "_bg_src": "https://www.zaobao.com.sg/en/news/china/one-china-principle-political-foundation-china-us-ties-says-beijings-taiwan-affairs-office",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261230-1426-china-blames-taiwan-for-betraying-its-ow/cut_main.png"
+  }
+ ]
+}

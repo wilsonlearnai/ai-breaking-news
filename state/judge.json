@@ -1,11 +1,4 @@
 {
- "bessent-blames-everyone-himself-lutnick": {
-  "breaking": true,
-  "type": "policy",
-  "audience_fit": 4,
-  "reason": "Lutnick grilled by senators over Nvidia chips sold to China, export controls.",
-  "outlets": 2
- },
  "hearing-lutnick-nvidia-rejects-smuggling": {
   "breaking": true,
   "type": "policy",
@@ -2098,5 +2091,12 @@
   "audience_fit": 2,
   "reason": "UK economy charts feature; forward-looking analysis, not a concrete new tech event.",
   "outlets": 1
+ },
+ "betraying-blames-china-interests-taiwan": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "China reacts to US chip bill involving Taiwan; geopolitical chip supply story, new today.",
+  "outlets": 3
  }
 }

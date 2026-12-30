@@ -1,0 +1,53 @@
+{
+ "key": "betraying-blames-china-interests-taiwan",
+ "score": 23.1,
+ "outlets": 3,
+ "tech": 5,
+ "my": false,
+ "age_h": 1.9,
+ "headline": "China blames Taiwan for betraying its own interests over US chip bill",
+ "first_seen": "2026-12-30T04:33:00+00:00",
+ "sources": [
+  {
+   "outlet": "Straits Times Tech",
+   "title": "China blames Taiwan for betraying its own interests over US chip bill",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOHJpLUZhZnkwZHIzXzlzR0MteEdza1U4SXBudFZKRHJwLUtncWVDUnhhRnR3Z3dueDFseU5OTVYwR2dzZ3hlUGFnMV9VZlBCQ1RYdGFma29HTThJS3d1ODhOZk1GdGw5VWJNOFJINU8zdGp6Xy02YXRvRDFHWVFhd0xCQkFXcUtJMk9FZFBYeHIzd1hhX0JybEJKMXNabDQ3TGpFSE1GYlYyLS1HSGNNS0dXZw?oc=5",
+   "date": "2026-12-30T04:33:00+00:00",
+   "summary": "China blames Taiwan for betraying its own interests over US chip bill The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "China blames Taiwan for betraying its own interests over US chip bill",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR200ZXh0TmVaWmZxbW9nbE5FcXN1bEJyUUhIS2tETW5rY05jYk1WZkNjNjV1aXNyRGhZUmY3Vl9XbHc2T3N2T0Y3TTNENXUtMUNKU1BiZmt3X1hXUzVsbWVfbUN5d2dmeEdqemtib1RlSjF0Y0o0dE92emZVYUp4MEdCQjY5aWk4UGttUi1lTkl3eldrblN4V2VPcldOZE1rMHFNaXJWXzltcklXUzNSekM2TQ?oc=5",
+   "date": "2026-12-30T04:48:32+00:00",
+   "summary": "China blames Taiwan for betraying its own interests over US chip bill Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "China blames Taiwan for betraying its own interests over US chip bill",
+   "url": "https://www.channelnewsasia.com/east-asia/china-blames-taiwan-over-us-semiconductor-chip-bill-6742456",
+   "date": "2026-12-30T06:13:00+00:00",
+   "summary": "China said that the US' export controls on advanced AI chips will also hit Taiwan's chip supply chain.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--e4bLR9GA--/c_crop,h_449,w_799,x_1,y_42/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-30T042935Z_1_LYNXMPEMBT045_RTROPTP_3_USA-TRUMP-TAIWAN.JPG?itok=CFs1Pd5U",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "China reacts to US chip bill involving Taiwan; geopolitical chip supply story, new today.",
+  "outlets": 3
+ }
+}

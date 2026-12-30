@@ -1,0 +1,81 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is China's Dec 30 accusation that Taiwan betrayed its own interests over the US AI chip export-control bill.",
+ "slide_plan_reason": "One poster states China's public accusation against Taiwan over the US chip bill.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "中国指责台湾\n为美国芯片法案\n损害自身利益",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters / The Straits Times",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "TSMC chip fabrication plant Taiwan",
+   "bg_query": "Taiwan Affairs Office Beijing",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "香港，12月30日 —— 中国指责台湾为美国的芯片出口管制法案，背叛自身利益。",
+  "中国表示，美国针对先进 AI chip 的出口管制「必然」也会影响台湾的半导体供应链。国台办发言人朱凤莲在每周例行记者会上作出上述表态。",
+  "「这完全是出于他们肆无忌惮地谋求独立、迎合美国、背叛台湾产业利益。」朱凤莲在记者会上说。",
+  "此前，美国总统 Donald Trump 表示，他将让这项法案不经签署成为法律。北京反对该法案，并表示若法案实施将采取反制措施。台北则称 Trump 的言论「错误」，但强调与美国的长期紧密伙伴关系是「最重要的威慑」。",
+  "来源：CNA / Reuters / The Straits Times"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#芯片"
+ ],
+ "facts": [
+  {
+   "claim": "China accused Taiwan on Dec 30 of betraying its own interests over US export-control bill",
+   "verbatim": "China accused Taiwan on Wednesday (Dec 30) of betraying its own interests for a US export-control bill aimed at restricting Beijing's access to advanced AI chips",
+   "url": "https://www.channelnewsasia.com/east-asia/china-blames-taiwan-over-us-semiconductor-chip-bill-6742456"
+  },
+  {
+   "claim": "US move will inevitably impact Taiwan's supply chain",
+   "verbatim": "saying that the US move will \"inevitably\" impact Taiwan's semiconductor supply chain too",
+   "url": "https://www.channelnewsasia.com/east-asia/china-blames-taiwan-over-us-semiconductor-chip-bill-6742456"
+  },
+  {
+   "claim": "Zhu Fenglian quote and briefing",
+   "verbatim": "This is entirely driven by their unscrupulous pursuit of independence, pandering to the US and betraying the interests of Taiwan’s industry,\" she said at a weekly news briefing.",
+   "url": "https://www.channelnewsasia.com/east-asia/china-blames-taiwan-over-us-semiconductor-chip-bill-6742456"
+  },
+  {
+   "claim": "Zhu is spokesperson for Taiwan Affairs Office",
+   "verbatim": "the spokesperson for China's Taiwan Affairs Office, Zhu Fenglian, said.",
+   "url": "https://www.channelnewsasia.com/east-asia/china-blames-taiwan-over-us-semiconductor-chip-bill-6742456"
+  },
+  {
+   "claim": "Trump will let bill become law without signature; Beijing opposes",
+   "verbatim": "Beijing has opposed the legislation that US President Donald Trump said he will allow to become law without his signature",
+   "url": "https://www.channelnewsasia.com/east-asia/china-blames-taiwan-over-us-semiconductor-chip-bill-6742456"
+  },
+  {
+   "claim": "Beijing warned of countermeasures",
+   "verbatim": "warned it would take countermeasures if implemented.",
+   "url": "https://www.channelnewsasia.com/east-asia/china-blames-taiwan-over-us-semiconductor-chip-bill-6742456"
+  },
+  {
+   "claim": "Taipei response",
+   "verbatim": "Taipei called Trump's remarks \"erroneous\" and unhelpful to Taiwan, but stressed that their long-standing and close partnership was \"the most vital deterrent\"",
+   "url": "https://www.channelnewsasia.com/east-asia/china-blames-taiwan-over-us-semiconductor-chip-bill-6742456"
+  }
+ ]
+}

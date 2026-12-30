@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and has a clear hook. The one problem is the crude fab cut-out pasted over the press-conference background, which needs fixing before posting.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The fab building is a rough cut-out pasted over the press-conference photo. It floats at an odd angle with hard jagged edges and covers the podium and the spokesperson's lower half. It looks like a bad composite.",
+   "fix": "Use one clean photo, either the press briefing or a TSMC fab, or place the fab cut-out neatly in a framed inset so it doesn't cover the speaker."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
