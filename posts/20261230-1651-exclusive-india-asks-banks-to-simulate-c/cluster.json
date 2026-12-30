@@ -1,0 +1,63 @@
+{
+ "key": "cyberattacks-exclusive-powered-simulate-sources",
+ "score": 24.9,
+ "outlets": 4,
+ "tech": 6,
+ "my": false,
+ "age_h": 2.1,
+ "headline": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+ "first_seen": "2026-12-30T06:48:00+00:00",
+ "sources": [
+  {
+   "outlet": "The Star",
+   "title": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZ0dPaDBBc2dCNXN0TmRJZy1jR0RxT1pMUHVCSzJvbmJRbG5MVjFuQm9Va1J3Sm9OOFZqY0dQdGFnRFFBaHJCdmVJQy04aVNfRkpaR3RqbXZtMmY4V00wY0RodWhZU0IxUk1idVczZ2FrcEZoRkxucDNXWFdabkV3aExBeUVxel9ySjZOZnZYS2xveWhNVDhLSnZVYUt6dlQtVkR1SW50T3ZsQUtpMkJvZWM4Q0hRVnNTd3NHbmhsdGhkc0dNcjMwNXBKaGYxQ2I3bnZJWmpiaWREMXhU?oc=5",
+   "date": "2026-12-30T06:48:00+00:00",
+   "summary": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZ0dPaDBBc2dCNXN0TmRJZy1jR0RxT1pMUHVCSzJvbmJRbG5MVjFuQm9Va1J3Sm9OOFZqY0dQdGFnRFFBaHJCdmVJQy04aVNfRkpaR3RqbXZtMmY4V00wY0RodWhZU0IxUk1idVczZ2FrcEZoRkxucDNXWFdabkV3aExBeUVxel9ySjZOZnZYS2xveWhNVDhLSnZVYUt6dlQtVkR1SW50T3ZsQUtpMkJvZWM4Q0hRVnNTd3NHbmhsdGhkc0dNcjMwNXBKaGYxQ2I3bnZJWmpiaWREMXhU?oc=5",
+   "date": "2026-12-30T06:48:00+00:00",
+   "summary": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHJfTTlVbzFzRXJhN1dWVm1UVGd3enN4MVpFWlE0SUVjTmZCQTFfMDhfWlktUW9wT3R5MjNFTVRldVc5LXVfQnV5NVlZTjljRTE3b1Q1QXo3QkhBTXlNeWZCSkZGSEg4WTY2SWNrX3gwTFVkQ3I1aHBobWxsNmdpXzhFa2ZkcksydmkycHJ1RENWbkhkRldnS0JySHotT3JNcTFIbExPT09pVnktSktGZ0NSWG84Vmd3ZmJBa3FtNC0?oc=5",
+   "date": "2026-12-30T07:53:18+00:00",
+   "summary": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+   "url": "https://www.channelnewsasia.com/asia/india-banks-simulate-cyberattacks-ai-6742641",
+   "date": "2026-12-30T08:15:00+00:00",
+   "summary": "Five Indian banks have reported cyberattacks in December alone, with more than US$9.62 million stolen in one incident.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--WJAS5HFX--/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/india_central_bank_59321.jpg?itok=2e951ttm",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "India reportedly orders banks to simulate cyberattacks over AI-powered threats; exclusive, new.",
+  "outlets": 4
+ }
+}

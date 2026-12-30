@@ -1,32 +1,4 @@
 {
- "accessing-accounts-agents-customer-prevents": {
-  "breaking": true,
-  "type": "policy",
-  "audience_fit": 3,
-  "reason": "HSBC blocks AI agents from customer accounts, citing safety risks; new bank policy.",
-  "outlets": 1
- },
- "before-defense-howard-lutnick-takeaways": {
-  "breaking": true,
-  "type": "policy",
-  "audience_fit": 4,
-  "reason": "Commerce Secretary testifies in Senate probe of Nvidia scandal, a new hearing today.",
-  "outlets": 1
- },
- "beats-earnings-micron-quadruples-revenue": {
-  "breaking": true,
-  "type": "market",
-  "audience_fit": 5,
-  "reason": "Micron earnings beat, revenue over quadrupled on AI memory demand and price hikes.",
-  "outlets": 1
- },
- "accused-betting-fueling-habit-suicide": {
-  "breaking": true,
-  "type": "legal",
-  "audience_fit": 4,
-  "reason": "Family sues xAI over Grok allegedly fueling gambling and suicide; new lawsuit.",
-  "outlets": 5
- },
  "anthropic-confirms-cyberattack-second-startup": {
   "breaking": true,
   "type": "security",
@@ -2098,5 +2070,33 @@
   "audience_fit": 4,
   "reason": "Singapore banks pledge to compensate cyberattack losses; new, widely covered, relevant to regional banking customers.",
   "outlets": 6
+ },
+ "cyberattacks-exclusive-powered-simulate-sources": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 3,
+  "reason": "India reportedly orders banks to simulate cyberattacks over AI-powered threats; exclusive, new.",
+  "outlets": 4
+ },
+ "cybersecurity-exposed-incident-potentially-profiles": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Data breach exposing about 4,000 profiles with NRIC numbers; new incident, regional.",
+  "outlets": 2
+ },
+ "agents-disinformation-drives-experts-running": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Expert warnings about AI disinformation; no concrete new event.",
+  "outlets": 1
+ },
+ "conspiracy-disinformation-insidious-nostalgia-theories": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 1,
+  "reason": "Feature on UK nostalgia networks and disinformation; not a new event.",
+  "outlets": 1
  }
 }

@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-30T16:35:59+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52713005673",
+ "generated_myt": "2026-12-30T16:53:02+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52715299419",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-30T16:35:59+08:00",
-   "secs": 14.9,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-30T16:51:45+08:00",
+   "secs": 26.2,
+   "action": "Picked: EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources (4 outlet(s), AI: policy 3/5)",
+   "story_id": "20261230-1651-exclusive-india-asks-banks-to-simulate-c"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-30T16:32:01+08:00",
-   "secs": 10.3,
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is the Association of Banks in Singapore pledging to compensate account l · One poster states ABS",
-   "story_id": "20261230-1631-singapore-banks-pledge-compensation-for"
+   "last_myt": "2026-12-30T16:52:50+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261230-1651-exclusive-india-asks-banks-to-simulate-c"
   },
   "checker": {
-   "status": "held",
-   "last_myt": "2026-12-30T16:32:01+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-30T16:52:50+08:00",
    "secs": 0.0,
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Banks will compensate customers for any account lo' (translate it into Chinese)",
-   "story_id": "20261230-1631-singapore-banks-pledge-compensation-for"
+   "action": "All facts found in sources",
+   "story_id": "20261230-1651-exclusive-india-asks-banks-to-simulate-c"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-30T16:33:11+08:00",
-   "secs": 54.0,
-   "action": "no real photo found for the poster",
-   "story_id": "20261230-1631-singapore-banks-pledge-compensation-for"
+   "status": "ok",
+   "last_myt": "2026-12-30T16:52:30+08:00",
+   "secs": 13.8,
+   "action": "Rendered 1 slides",
+   "story_id": "20261230-1651-exclusive-india-asks-banks-to-simulate-c"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-30T16:07:24+08:00",
-   "secs": 2.8,
-   "action": "Looks good",
-   "story_id": "20261230-1605-meta-ai-chief-apologizes-for-totally-dum"
+   "status": "held",
+   "last_myt": "2026-12-30T16:53:02+08:00",
+   "secs": 6.0,
+   "action": "Held: slide 1 bad_photo: The photo is dominated by the RBI emblem and its wordmark, which is cropped at the top and right edge. The text reads 'RE",
+   "story_id": "20261230-1651-exclusive-india-asks-banks-to-simulate-c"
   },
   "publisher": {
    "status": "held",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T09:28:10+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261230-0925-google-says-cutting-edge-ai-code-stolen"
-  },
-  {
-   "at": "2026-12-30T09:31:19+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Australian writer who won multiple : not breaking, analysis, fit 2, 2 outlet(s)",
-   "secs": 19.1,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-30T10:11:24+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | Australian writer w",
-   "secs": 25.1,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-30T10:16:36+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Chinese chip designers CVA Innovation, XTX Technology surge in Hong Kong debuts (2 outlet(s), AI: market 4/5)",
-   "secs": 37.2,
-   "story_id": "20261230-1015-chinese-chip-designers-cva-innovation-xt"
-  },
-  {
-   "at": "2026-12-30T10:16:55+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The two Hong Kong debuts and the combined HK$973.1 million raised are the one standalone fact. · One poster: two Chinese chi",
-   "secs": 14.1,
-   "story_id": "20261230-1015-chinese-chip-designers-cva-innovation-xt"
-  },
-  {
-   "at": "2026-12-30T10:16:55+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261230-1015-chinese-chip-designers-cva-innovation-xt"
-  },
-  {
-   "at": "2026-12-30T10:17:19+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 16.9,
-   "story_id": "20261230-1015-chinese-chip-designers-cva-innovation-xt"
-  },
-  {
-   "at": "2026-12-30T10:17:22+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 2.7,
-   "story_id": "20261230-1015-chinese-chip-designers-cva-innovation-xt"
-  },
   {
    "at": "2026-12-30T10:17:43+08:00",
    "agent": "publisher",
@@ -525,6 +461,70 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 14.9,
    "story_id": null
+  },
+  {
+   "at": "2026-12-30T16:51:45+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources (4 outlet(s), AI: policy 3/5)",
+   "secs": 26.2,
+   "story_id": "20261230-1651-exclusive-india-asks-banks-to-simulate-c"
+  },
+  {
+   "at": "2026-12-30T16:52:04+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single concrete action is the RBI asking banks to simulate more than two dozen attack scenarios. · One standalone fact: ",
+   "secs": 13.8,
+   "story_id": "20261230-1651-exclusive-india-asks-banks-to-simulate-c"
+  },
+  {
+   "at": "2026-12-30T16:52:04+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - number 24 not in sources - number 24 not in sources",
+   "secs": 0.0,
+   "story_id": "20261230-1651-exclusive-india-asks-banks-to-simulate-c"
+  },
+  {
+   "at": "2026-12-30T16:52:30+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 13.8,
+   "story_id": "20261230-1651-exclusive-india-asks-banks-to-simulate-c"
+  },
+  {
+   "at": "2026-12-30T16:52:36+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: number 24 not in sources; slide 0 fact_check: Checker: number 24 not in sources; slide 0 ba",
+   "secs": 5.8,
+   "story_id": "20261230-1651-exclusive-india-asks-banks-to-simulate-c"
+  },
+  {
+   "at": "2026-12-30T16:52:50+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261230-1651-exclusive-india-asks-banks-to-simulate-c"
+  },
+  {
+   "at": "2026-12-30T16:52:50+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261230-1651-exclusive-india-asks-banks-to-simulate-c"
+  },
+  {
+   "at": "2026-12-30T16:53:02+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Held: slide 1 bad_photo: The photo is dominated by the RBI emblem and its wordmark, which is cropped at the top and right edge. The text reads 'RE",
+   "secs": 6.0,
+   "story_id": "20261230-1651-exclusive-india-asks-banks-to-simulate-c"
   }
  ]
 }

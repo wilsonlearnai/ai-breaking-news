@@ -1,0 +1,92 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single concrete action is the RBI ordering banks to simulate cyberattack and fraud scenarios.",
+ "slide_plan_reason": "One standalone fact: RBI asks banks to simulate cyberattacks, with no unsupported number in the headline.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "印度央行要求\n银行模拟\n网络攻击演练",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Reserve Bank of India building Mumbai",
+   "bg_query": "Mumbai India skyline",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "孟买，12月30日 —— 据三名知情人士透露，印度央行 Reserve Bank of India（RBI）已要求银行模拟两打以上的网络攻击和欺诈情景，以测试防御能力。",
+  "RBI 上周发出书面通知，要求银行评估应对可能危及客户数据和资金的攻击的能力。银行须在完成测试后 10 天内向央行提交结果。",
+  "演练情景包括客户银行凭证和一次性密码系统被入侵，也涵盖 IMPS 等关键支付基础设施。",
+  "此前，RBI 受监管机构今年共报告 384 起网络事件，总损失为 41.9亿卢比。本月已有五家印度银行报告遭受攻击，其中一起事件中，一家小型银行被盗逾 9亿卢比（US$9.62M）。",
+  "RBI 未立即回应置评请求。",
+  "来源：Reuters / CNA"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "RBI asked banks to simulate cyberattack and fraud scenarios, per three sources",
+   "verbatim": "India's central bank has asked banks to simulate more than two dozen cyberattack and fraud scenarios to test their defences",
+   "url": "https://www.channelnewsasia.com/asia/india-banks-simulate-cyberattacks-ai-6742641"
+  },
+  {
+   "claim": "Three people familiar with the matter",
+   "verbatim": "three people directly familiar with the matter said",
+   "url": "https://www.channelnewsasia.com/asia/india-banks-simulate-cyberattacks-ai-6742641"
+  },
+  {
+   "claim": "Written advisory issued last week",
+   "verbatim": "in a written advisory issued last week, asked lenders to assess their ability to withstand and respond to attacks",
+   "url": "https://www.channelnewsasia.com/asia/india-banks-simulate-cyberattacks-ai-6742641"
+  },
+  {
+   "claim": "Results due within 10 days",
+   "verbatim": "Banks must submit the results to the central bank within 10 days of completing the tests",
+   "url": "https://www.channelnewsasia.com/asia/india-banks-simulate-cyberattacks-ai-6742641"
+  },
+  {
+   "claim": "Scenarios include credentials and OTP breaches",
+   "verbatim": "including breaches of customer banking credentials and one-time password systems used to authenticate transactions",
+   "url": "https://www.channelnewsasia.com/asia/india-banks-simulate-cyberattacks-ai-6742641"
+  },
+  {
+   "claim": "Payment infrastructure IMPS covered",
+   "verbatim": "The exercises also cover key payment infrastructure, including India's Immediate Payment Service (IMPS)",
+   "url": "https://www.channelnewsasia.com/asia/india-banks-simulate-cyberattacks-ai-6742641"
+  },
+  {
+   "claim": "Five banks attacked, 900 million rupees stolen",
+   "verbatim": "five Indian banks have reported attacks, with one incident resulting in the theft of more than 900 million rupees (US$9.62 million) from a small lender",
+   "url": "https://www.channelnewsasia.com/asia/india-banks-simulate-cyberattacks-ai-6742641"
+  },
+  {
+   "claim": "384 incidents, 4.19 billion rupees loss",
+   "verbatim": "RBI-regulated firms reported 384 cyber incidents this year - more than double last year's total - resulting in a total loss of 4.19 billion rupees",
+   "url": "https://www.channelnewsasia.com/asia/india-banks-simulate-cyberattacks-ai-6742641"
+  },
+  {
+   "claim": "RBI did not respond",
+   "verbatim": "The RBI did not immediately respond to an email seeking comment.",
+   "url": "https://www.channelnewsasia.com/asia/india-banks-simulate-cyberattacks-ai-6742641"
+  }
+ ]
+}

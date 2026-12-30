@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and the Chinese text is fine. The photo suits the story, but the Reserve Bank of India wordmark in it is cut off at the edge and partly covered by the badge. That needs fixing.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The photo is dominated by the RBI emblem and its wordmark, which is cropped at the top and right edge. The text reads 'RESERVE BANK OF I' and is cut off. The BREAKING NEWS badge also covers part of the emblem.",
+   "fix": "Use a photo where the RBI building or signage is fully visible, or reframe the crop so the emblem is whole. Move the badge so it doesn't cover the emblem."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

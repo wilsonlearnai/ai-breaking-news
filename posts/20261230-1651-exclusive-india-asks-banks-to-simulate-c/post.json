@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "30 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "印度央行要求\n银行模拟\n网络攻击演练",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261230-1651-exclusive-india-asks-banks-to-simulate-c/photo1.jpg",
+   "credit": "图片：CNA Tech",
+   "_src": "https://dam.mediacorp.sg/image/upload/s--CKvYL_9J--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/v1/one-cms/core/india_central_bank_59321.jpg?itok=SsgLWYTQ",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}
