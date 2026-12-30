@@ -1,11 +1,4 @@
 {
- "chairman-entire-military-oversight-scrutiny": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Lawmaker's SpaceX stake sale is political scrutiny; minor, limited tech angle.",
-  "outlets": 1
- },
  "creating-issue-requests-support": {
   "breaking": false,
   "type": "pr",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "New update: 246,000 Healthier SG records leaked in NHG Health data breach, Singapore.",
   "outlets": 2
+ },
+ "chinese-controls-cyberattacks-sources-tighten": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Chinese banks tighten payment controls after AI-powered cyberattacks, reported by Reuters 30 minutes ago.",
+  "outlets": 3
  }
 }

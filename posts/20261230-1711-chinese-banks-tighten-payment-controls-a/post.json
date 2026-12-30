@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "30 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "中国大银行\n恢复人工审核\n企业付款",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261230-1711-chinese-banks-tighten-payment-controls-a/web_ca2bb3c4.jpg",
+   "credit": "图片：en.wikipedia.org",
+   "_src": "https://en.wikipedia.org/wiki/Industrial_and_Commercial_Bank_of_China",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

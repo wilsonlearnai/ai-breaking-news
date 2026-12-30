@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "summary": "The poster is clean: the headline is fully readable, a bank building photo fits the story, no face is shown, and there is no blank area or raw English. The only issue is a vague headline that names no bank and gives no striking fact.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "Headline says only '中国大银行' (a vague 'big Chinese bank') with no named bank and no striking number or reason, so the who and the hook are weak.",
+   "fix": "Name the bank (e.g. 工商银行) and add the reason or a striking fact, such as the AI/system problem that forced manual review."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

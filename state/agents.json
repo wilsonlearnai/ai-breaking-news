@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-30T17:07:37+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52717584458",
+ "generated_myt": "2026-12-30T17:12:50+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52718399282",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-30T17:06:18+08:00",
-   "secs": 26.3,
-   "action": "Picked: About 246,000 individuals had Healthier SG info leaked from NHG Health’s system (2 outlet(s), AI: security 4/5)",
-   "story_id": "20261230-1705-about-246-000-individuals-had-healthier"
+   "last_myt": "2026-12-30T17:11:46+08:00",
+   "secs": 27.4,
+   "action": "Picked: Chinese banks tighten payment controls after AI-powered cyberattacks, sources say (3 outlet(s), AI: security 4/5)",
+   "story_id": "20261230-1711-chinese-banks-tighten-payment-controls-a"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-30T17:07:25+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261230-1705-about-246-000-individuals-had-healthier"
+   "last_myt": "2026-12-30T17:12:06+08:00",
+   "secs": 14.0,
+   "action": "Wrote 1 poster + caption (numbers · One concrete action: China's biggest banks resume manual checks on corporate payments after hacks. · The poster states one s",
+   "story_id": "20261230-1711-chinese-banks-tighten-payment-controls-a"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-30T17:07:25+08:00",
+   "last_myt": "2026-12-30T17:12:06+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261230-1705-about-246-000-individuals-had-healthier"
+   "story_id": "20261230-1711-chinese-banks-tighten-payment-controls-a"
   },
   "designer": {
-   "status": "held",
-   "last_myt": "2026-12-30T17:07:30+08:00",
-   "secs": 5.5,
-   "action": "no real photo found for the poster",
-   "story_id": "20261230-1705-about-246-000-individuals-had-healthier"
+   "status": "ok",
+   "last_myt": "2026-12-30T17:12:46+08:00",
+   "secs": 31.7,
+   "action": "Rendered 1 slides",
+   "story_id": "20261230-1711-chinese-banks-tighten-payment-controls-a"
   },
   "reviewer": {
-   "status": "error",
-   "last_myt": "2026-12-30T17:07:31+08:00",
-   "secs": 0.0,
-   "action": "Review failed: no slides to review",
-   "story_id": "20261230-1705-about-246-000-individuals-had-healthier"
+   "status": "ok",
+   "last_myt": "2026-12-30T17:12:50+08:00",
+   "secs": 4.2,
+   "action": "Looks good (1 small notes)",
+   "story_id": "20261230-1711-chinese-banks-tighten-payment-controls-a"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T14:27:47+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 3.1,
-   "story_id": "20261230-1426-china-blames-taiwan-for-betraying-its-ow"
-  },
-  {
-   "at": "2026-12-30T14:27:47+08:00",
-   "agent": "reviewer",
-   "status": "error",
-   "action": "Review failed: no slides to review",
-   "secs": 0.0,
-   "story_id": "20261230-1426-china-blames-taiwan-for-betraying-its-ow"
-  },
-  {
-   "at": "2026-12-30T14:27:54+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261230-1426-china-blames-taiwan-for-betraying-its-ow"
-  },
-  {
-   "at": "2026-12-30T14:31:23+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | AI growth, rising i",
-   "secs": 20.4,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-30T15:02:32+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "31/32 feeds ok · 2 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | AI growth, rising i",
-   "secs": 79.2,
-   "story_id": null
-  },
   {
    "at": "2026-12-30T15:06:05+08:00",
    "agent": "scout",
@@ -525,6 +485,46 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261230-1705-about-246-000-individuals-had-healthier"
+  },
+  {
+   "at": "2026-12-30T17:11:46+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Chinese banks tighten payment controls after AI-powered cyberattacks, sources say (3 outlet(s), AI: security 4/5)",
+   "secs": 27.4,
+   "story_id": "20261230-1711-chinese-banks-tighten-payment-controls-a"
+  },
+  {
+   "at": "2026-12-30T17:12:06+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · One concrete action: China's biggest banks resume manual checks on corporate payments after hacks. · The poster states one s",
+   "secs": 14.0,
+   "story_id": "20261230-1711-chinese-banks-tighten-payment-controls-a"
+  },
+  {
+   "at": "2026-12-30T17:12:06+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261230-1711-chinese-banks-tighten-payment-controls-a"
+  },
+  {
+   "at": "2026-12-30T17:12:46+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 31.7,
+   "story_id": "20261230-1711-chinese-banks-tighten-payment-controls-a"
+  },
+  {
+   "at": "2026-12-30T17:12:50+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good (1 small notes)",
+   "secs": 4.2,
+   "story_id": "20261230-1711-chinese-banks-tighten-payment-controls-a"
   }
  ]
 }

@@ -1,0 +1,82 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One concrete action: China's biggest banks resume manual checks on corporate payments after hacks.",
+ "slide_plan_reason": "The poster states one sourced fact: big banks bring back manual payment checks after hackers took millions of yuan.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "中国大银行\n恢复人工审核\n企业付款",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Industrial and Commercial Bank of China headquarters",
+   "bg_query": "China Construction Bank headquarters Beijing",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月30日 —— 据四名知情人士透露,中国最大的银行正恢复对企业付款的人工审核,并加强审查第三方系统。",
+  "此前,黑客从一些企业盗走数百万元人民币(yuan)。中国四大国有银行和数家股份制银行已要求企业客户检查付款系统漏洞,并断开可能让黑客进入账户的第三方接口。",
+  "消息人士称,上周的攻击入侵了与数十家中国第三方支付公司相关的结算账户,部分企业损失达数百万 yuan。最新一波攻击发生在周四,目标是企业的 ERP 和办公自动化系统,而不是银行的核心网络。",
+  "Reuters 无法独立确认 AI 在攻击中如何使用,或是否起到重要作用。",
+  "中国公安部周二表示,黑客已入侵“multiple institutions”的支付系统,但没有透露受影响的公司或被盗金额。",
+  "来源:Reuters / CNA"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Big banks resuming manual checks after hackers siphoned millions of yuan, per four people",
+   "verbatim": "China's biggest banks are resuming manual checks on corporate payments and tightening scrutiny of third-party systems after hackers siphoned millions of yuan from some businesses, four people familiar with the matter said.",
+   "url": "https://www.channelnewsasia.com/east-asia/china-banks-payment-controls-ai-cyberattacks-6742801"
+  },
+  {
+   "claim": "Banks urged clients to check systems and disconnect third-party interfaces",
+   "verbatim": "China's four biggest state-owned lenders and several joint-stock banks have urged corporate clients to check payment systems for weaknesses and disconnect third-party interfaces that could let hackers access their accounts, the people said.",
+   "url": "https://www.channelnewsasia.com/east-asia/china-banks-payment-controls-ai-cyberattacks-6742801"
+  },
+  {
+   "claim": "Last week's attacks compromised settlement accounts, losses in millions of yuan",
+   "verbatim": "Last week's attacks compromised settlement accounts linked to dozens of third-party Chinese payment firms, leaving some businesses with losses running into millions of yuan",
+   "url": "https://www.channelnewsasia.com/east-asia/china-banks-payment-controls-ai-cyberattacks-6742801"
+  },
+  {
+   "claim": "Latest attacks Thursday targeted ERP and office automation systems",
+   "verbatim": "The latest attacks occurred on Thursday and targeted businesses' enterprise resource planning (ERP) and office automation systems rather than the banks' core networks, two of the people said.",
+   "url": "https://www.channelnewsasia.com/east-asia/china-banks-payment-controls-ai-cyberattacks-6742801"
+  },
+  {
+   "claim": "Reuters could not establish AI's role",
+   "verbatim": "Reuters could not independently establish how the technology was used or whether it played a significant role.",
+   "url": "https://www.channelnewsasia.com/east-asia/china-banks-payment-controls-ai-cyberattacks-6742801"
+  },
+  {
+   "claim": "Ministry of Public Security statement",
+   "verbatim": "On Tuesday, China's Ministry of Public Security said hackers had breached payment systems at \"multiple institutions\" and urged businesses to strengthen cybersecurity protections.",
+   "url": "https://www.channelnewsasia.com/east-asia/china-banks-payment-controls-ai-cyberattacks-6742801"
+  },
+  {
+   "claim": "Ministry did not identify companies or sums",
+   "verbatim": "It did not identify the affected companies or disclose the sums stolen.",
+   "url": "https://www.channelnewsasia.com/east-asia/china-banks-payment-controls-ai-cyberattacks-6742801"
+  }
+ ]
+}
