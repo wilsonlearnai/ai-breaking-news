@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-30T09:55+08:00",
+ "generated_myt": "2026-12-30T10:51+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-30T09:55+08:00",
+ "last_run_myt": "2026-12-30T10:50+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 10,
-  "ready": 3
+  "ready": 4,
+  "held": 9
  },
  "stories": [
-  {
-   "at": "2026-12-29T10:15+08:00",
-   "status": "held",
-   "headline": "Ant Group-founded AI firm RobbyAnt raises $840 million in funding round",
-   "why": "no real photo found for the poster"
-  },
   {
    "at": "2026-12-29T11:41+08:00",
    "status": "ready",
@@ -89,6 +83,12 @@
    "status": "held",
    "headline": "Google says cutting-edge AI code stolen in Christmas hack",
    "why": "HOLD: - caption has an untranslated English phrase: 'Our products and operations continue to operate no' (translate it into Chinese) | Reviewer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'Our products and operations continue to operate no' (translate it into Chinese); slide 0 bad_photo: The photo shows a Pride parade float with Google/YouTube banners, rainbow flags and shirtless people. It has nothing to do wit"
+  },
+  {
+   "at": "2026-12-30T10:15+08:00",
+   "status": "ready",
+   "headline": "Chinese chip designers CVA Innovation, XTX Technology surge in Hong Kong debuts",
+   "why": ""
   }
  ],
  "failing_feeds": {},
