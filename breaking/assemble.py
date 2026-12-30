@@ -185,14 +185,14 @@ def wiki_bg(title, out, src_txt):
     except Exception: return None
     return {"path": ph["path"], "credit": "背景：Wikimedia Commons", "_src": ph["_src"]}
 
-def web_photo(query, out, who_ok=False, exclude=(), reject=None):
+def web_photo(query, out, who_ok=False, exclude=(), reject=None, tier=None):
     """Real online photo of the entity (SerpAPI Google Images if SERPAPI_KEY is set, else Wikimedia Commons / Openverse). Never raises."""
     if not query: return None
     try:
         import imgsearch
         if who_ok: rj = reject  # named-person portraits may repeat
         else: rj = (lambda im: recently_used(im) or (reject(im) if reject else False))
-        return imgsearch.find(query, out, who_ok, (fetch, flat_card, n_faces), set(exclude), rj)
+        return imgsearch.find(query, out, who_ok, (fetch, flat_card, n_faces), set(exclude), rj, tier)
     except Exception as e:
         print("web photo failed", e, file=sys.stderr); return None
 
@@ -240,13 +240,16 @@ def poster_images(s, pool, out, src_txt):
         ent = entity_of(s)
         bare = " ".join(w for w in q.split() if w.lower() not in imgsearch.GENERIC)  # the Writer's query without generic words ("Maybank Singapore building" -> "Maybank Singapore")
         qs = list(dict.fromkeys(x for x in (q, bare, ent, f"{ent} building" if ent and kind == "place" else "", f"{ent} headquarters" if ent else "") if x))  # the Writer's query first, then simpler wordings of the same subject
-        for qq in qs:
-            front = web_photo(qq, out, reject=lambda im: not cutout.usable(im, big))  # one big whole subject, so it can be cut out
-            if front: cut = cutout.cut(Image.open(front["path"]), out / "cut_main.png", big); break
-        if not front:  # nothing cuts out cleanly: a plain full-bleed photo of the subject (no overlay)
-            for qq in qs:
-                front = web_photo(qq, out)
-                if front: break
+        if os.environ.get("SEARCH_ORDER") == "old":  # kept only so previews can compare the two orders
+            steps = [(qq, lambda im: not cutout.usable(im, big), None) for qq in qs] + [(qq, None, None) for qq in qs]
+        else:  # every wording on the search engine first (clean cut-out, then plain photo); Wikimedia Commons / Openverse only when it found nothing
+            steps = ([(qq, lambda im: not cutout.usable(im, big), "paid") for qq in qs] + [(qq, None, "paid") for qq in qs]
+                     + [(qq, lambda im: not cutout.usable(im, big), "free") for qq in qs] + [(qq, None, "free") for qq in qs])
+        for qq, rj, tr in steps:
+            front = web_photo(qq, out, reject=rj, tier=tr)
+            if front:
+                if rj: cut = cutout.cut(Image.open(front["path"]), out / "cut_main.png", big)  # the cut-out run: one big whole subject
+                break
         if not front:  # backup: the article's own photo (no face unless it is the named person; cropped logos are caught by the Reviewer)
             toks = imgsearch.tokens(q)
             front = next((p for p in pool if not p.get("who") and p.get("fit") != "contain" and any(t in (p.get("text", "") + p["_src"]).lower() for t in toks)), None)

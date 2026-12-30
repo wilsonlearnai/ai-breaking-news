@@ -1,0 +1,34 @@
+name: order-compare
+# Preview only (nothing posted): push dryrun-requests/ordercompare-<n>.json {"posts":[...]} -> docs/previews/ordercompare-<n>/
+on:
+  push:
+    branches: [main, search-order]
+    paths: ["dryrun-requests/ordercompare-*.json"]
+permissions:
+  contents: write
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q -r requirements.txt
+      - name: Cache cut-out model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/isnet-general-use.onnx
+          key: isnet-general-use-v1
+      - name: Compare
+        env:
+          SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
+        run: |
+          F=$(git diff --name-only HEAD~1 HEAD -- 'dryrun-requests/ordercompare-*.json' | tail -1)
+          N=$(basename "$F" .json)
+          mkdir -p "docs/previews/$N"
+          python breaking/order_compare.py "$F" "docs/previews/$N" > "/tmp/$N.log" 2>&1 || true
+          cp "/tmp/$N.log" "docs/previews/$N/run.log"
+          git config user.name "breaking-news-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/previews/$N && git commit -qm "order compare: $N" && git pull -q --rebase && git push -q

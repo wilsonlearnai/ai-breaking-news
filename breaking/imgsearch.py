@@ -144,13 +144,15 @@ def _check(c, who_ok, helpers, toks, reject=None, need=1):
     except Exception:
         return why("download failed")
 
-def find(query, out, who_ok, helpers, exclude=(), reject=None):
+def find(query, out, who_ok, helpers, exclude=(), reject=None, tier=None):
     """Best-scoring real photo for the query (name in title, news domain, size, sharpness), or None. helpers = (fetch, flat_card, n_faces)."""
     out = pathlib.Path(out); toks = tokens(query)
     sources = []
     if os.environ.get("SERPER_API_KEY", "").strip(): sources.append(("serper", lambda: serper(query, os.environ["SERPER_API_KEY"].strip())))
     if os.environ.get("SERPAPI_KEY", "").strip() and not os.environ.get("SERPER_API_KEY", "").strip(): sources.append(("serpapi", lambda: serp(query, os.environ["SERPAPI_KEY"].strip())))
     sources += [("commons", lambda: commons(query)), ("openverse", lambda: openverse(query))]
+    if tier == "paid": sources = [x for x in sources if x[0] in ("serper", "serpapi")]  # search-engine sources only
+    elif tier == "free": sources = [x for x in sources if x[0] in ("commons", "openverse")]  # keyless sources only
     for name, fn in sources:
         try: cands = [c for c in fn() if c.get("url") and c["url"] not in exclude and c.get("page") not in exclude]
         except Exception as e:
