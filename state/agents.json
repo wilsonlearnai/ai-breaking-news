@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-30T12:55:53+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52681362654",
+ "generated_myt": "2026-12-30T13:01:28+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52683267752",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-30T12:55:53+08:00",
-   "secs": 573.2,
-   "action": "24/32 feeds ok · 2 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | Australian writer w",
+   "last_myt": "2026-12-30T13:01:28+08:00",
+   "secs": 19.7,
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s)",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T00:43:28+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261230-0041-us-house-panel-sets-february-hearing-wit"
-  },
   {
    "at": "2026-12-30T00:46:13+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "24/32 feeds ok · 2 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | Australian writer w",
    "secs": 573.2,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-30T13:01:28+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s)",
+   "secs": 19.7,
    "story_id": null
   }
  ]
