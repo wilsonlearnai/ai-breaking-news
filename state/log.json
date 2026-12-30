@@ -2063,5 +2063,12 @@
   "status": "ready",
   "headline": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
   "why": ""
+ },
+ {
+  "id": "20261231-0355-spacex-tesla-lose-anthropic-ai-access-af",
+  "at": "2026-12-31T03:55+08:00",
+  "status": "ready",
+  "headline": "SpaceX, Tesla Lose Anthropic AI Access After Reported Covert Model Use",
+  "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'The dispute with Anthropic was resolved rapidly in' (translate it into Chinese))"
  }
 ]

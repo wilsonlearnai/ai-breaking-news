@@ -1,11 +1,4 @@
 {
- "buildout.-offers-reassurance-remains-skepticism": {
-  "breaking": true,
-  "type": "market",
-  "audience_fit": 4,
-  "reason": "Micron guides revenue to nearly triple, signalling continued AI chip demand.",
-  "outlets": 1
- },
  "billion-chocolate-corner-fueled-micron": {
   "breaking": false,
   "type": "analysis",
@@ -2097,6 +2090,13 @@
   "type": "security",
   "audience_fit": 4,
   "reason": "Reuters: Anthropic saw failed hacking attempts around time of Google AI breach, new development.",
+  "outlets": 2
+ },
+ "access-anthropic-covert-reported-spacex": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "Report of SpaceX/Tesla losing Anthropic AI access; Musk disputes, says resolved.",
   "outlets": 2
  }
 }

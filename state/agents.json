@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-31T03:51:08+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52827310819",
+ "generated_myt": "2026-12-31T03:57:32+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52828143724",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-31T03:51:08+08:00",
-   "secs": 14.9,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | SpaceX covertly used Anthropic AI t: breaking, analysis, fit 4, 4 outlet(s) | Trump as Christ and a r",
-   "story_id": null
+   "last_myt": "2026-12-31T03:56:20+08:00",
+   "secs": 22.4,
+   "action": "Picked: SpaceX, Tesla Lose Anthropic AI Access After Reported Covert Model Use (2 outlet(s), AI: deal 4/5)",
+   "story_id": "20261231-0355-spacex-tesla-lose-anthropic-ai-access-af"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-31T02:55:00+08:00",
+   "last_myt": "2026-12-31T03:57:19+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261231-0251-anthropic-saw-unsuccessful-hacking-attem"
+   "story_id": "20261231-0355-spacex-tesla-lose-anthropic-ai-access-af"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-31T02:51:48+08:00",
+   "last_myt": "2026-12-31T03:57:19+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261231-0251-anthropic-saw-unsuccessful-hacking-attem"
+   "story_id": "20261231-0355-spacex-tesla-lose-anthropic-ai-access-af"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-31T02:54:45+08:00",
-   "secs": 149.7,
+   "last_myt": "2026-12-31T03:57:05+08:00",
+   "secs": 11.4,
    "action": "Rendered 1 slides",
-   "story_id": "20261231-0251-anthropic-saw-unsuccessful-hacking-attem"
+   "story_id": "20261231-0355-spacex-tesla-lose-anthropic-ai-access-af"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-31T02:56:30+08:00",
-   "secs": 3.5,
+   "last_myt": "2026-12-31T03:57:32+08:00",
+   "secs": 3.1,
    "action": "Fixed after 1 rewrite",
-   "story_id": "20261231-0251-anthropic-saw-unsuccessful-hacking-attem"
+   "story_id": "20261231-0355-spacex-tesla-lose-anthropic-ai-access-af"
   },
   "publisher": {
    "status": "ok",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T20:46:48+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single stand-alone fact is the French PM's statement that France faces cyberattacks of \"unpreced · One poster states Lec",
-   "secs": 19.4,
-   "story_id": "20261230-2046-france-facing-wave-of-cyberattacks-of-un"
-  },
-  {
-   "at": "2026-12-30T20:46:48+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Artificial intelligence now enables the industrial' (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261230-2046-france-facing-wave-of-cyberattacks-of-un"
-  },
-  {
-   "at": "2026-12-30T20:47:32+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 33.0,
-   "story_id": "20261230-2046-france-facing-wave-of-cyberattacks-of-un"
-  },
-  {
-   "at": "2026-12-30T20:47:36+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'Artificial intelligence now enables the indust",
-   "secs": 3.9,
-   "story_id": "20261230-2046-france-facing-wave-of-cyberattacks-of-un"
-  },
-  {
-   "at": "2026-12-30T20:47:44+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261230-2046-france-facing-wave-of-cyberattacks-of-un"
-  },
-  {
-   "at": "2026-12-30T20:47:44+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261230-2046-france-facing-wave-of-cyberattacks-of-un"
-  },
-  {
-   "at": "2026-12-30T20:48:05+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Fixed after 1 rewrite",
-   "secs": 2.8,
-   "story_id": "20261230-2046-france-facing-wave-of-cyberattacks-of-un"
-  },
-  {
-   "at": "2026-12-30T20:48:25+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhksCndjrza/",
-   "secs": null,
-   "story_id": "20261230-2046-france-facing-wave-of-cyberattacks-of-un"
-  },
   {
    "at": "2026-12-30T20:51:28+08:00",
    "agent": "scout",
@@ -525,6 +461,70 @@
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | SpaceX covertly used Anthropic AI t: breaking, analysis, fit 4, 4 outlet(s) | Trump as Christ and a r",
    "secs": 14.9,
    "story_id": null
+  },
+  {
+   "at": "2026-12-31T03:56:20+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: SpaceX, Tesla Lose Anthropic AI Access After Reported Covert Model Use (2 outlet(s), AI: deal 4/5)",
+   "secs": 22.4,
+   "story_id": "20261231-0355-spacex-tesla-lose-anthropic-ai-access-af"
+  },
+  {
+   "at": "2026-12-31T03:56:39+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · Musk 本人确认曾切断 SpaceX、Tesla 对 Anthropic 模型的使用权限，数日后恢复。 · 单一事实：Musk 称曾因 \"tainted data\" 争议暂停 Anthropic 权限，数日内恢复。)",
+   "secs": 13.9,
+   "story_id": "20261231-0355-spacex-tesla-lose-anthropic-ai-access-af"
+  },
+  {
+   "at": "2026-12-31T03:56:39+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'The dispute with Anthropic was resolved rapidly in' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261231-0355-spacex-tesla-lose-anthropic-ai-access-af"
+  },
+  {
+   "at": "2026-12-31T03:57:05+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 11.4,
+   "story_id": "20261231-0355-spacex-tesla-lose-anthropic-ai-access-af"
+  },
+  {
+   "at": "2026-12-31T03:57:08+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'The dispute with Anthropic was resolved rapidl",
+   "secs": 3.5,
+   "story_id": "20261231-0355-spacex-tesla-lose-anthropic-ai-access-af"
+  },
+  {
+   "at": "2026-12-31T03:57:19+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261231-0355-spacex-tesla-lose-anthropic-ai-access-af"
+  },
+  {
+   "at": "2026-12-31T03:57:19+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261231-0355-spacex-tesla-lose-anthropic-ai-access-af"
+  },
+  {
+   "at": "2026-12-31T03:57:32+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Fixed after 1 rewrite",
+   "secs": 3.1,
+   "story_id": "20261231-0355-spacex-tesla-lose-anthropic-ai-access-af"
   }
  ]
 }
