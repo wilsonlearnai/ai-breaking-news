@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-30T19:32:25+08:00",
+ "generated_myt": "2026-12-30T19:32:42+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52740833498",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "ok",
-   "last_myt": "2026-12-30T18:07:32+08:00",
+   "last_myt": "2026-12-30T19:32:42+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhkZn_Xkea8/",
-   "story_id": "20261230-1805-indonesia-says-it-does-not-re-export-nvi"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhkjYNKDSvW/",
+   "story_id": "20261230-1931-malta-s-biggest-bank-partially-resumes-s"
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T16:33:11+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 54.0,
-   "story_id": "20261230-1631-singapore-banks-pledge-compensation-for"
-  },
   {
    "at": "2026-12-30T16:33:16+08:00",
    "agent": "publisher",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 3.9,
+   "story_id": "20261230-1931-malta-s-biggest-bank-partially-resumes-s"
+  },
+  {
+   "at": "2026-12-30T19:32:42+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhkjYNKDSvW/",
+   "secs": null,
    "story_id": "20261230-1931-malta-s-biggest-bank-partially-resumes-s"
   }
  ]
