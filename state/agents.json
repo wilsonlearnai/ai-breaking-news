@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-30T20:48:25+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52752751124",
+ "generated_myt": "2026-12-30T20:51:28+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52753550318",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-30T20:46:23+08:00",
-   "secs": 15.3,
-   "action": "Picked: France facing wave of cyberattacks of \"unprecedented\" intensity, PM Lecornu says (4 outlet(s), AI: security 4/5)",
-   "story_id": "20261230-2046-france-facing-wave-of-cyberattacks-of-un"
+   "status": "skipped",
+   "last_myt": "2026-12-30T20:51:28+08:00",
+   "secs": 19.5,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T16:57:17+08:00",
-   "agent": "designer",
-   "status": "held",
-   "action": "no real photo found for the poster",
-   "secs": 4.4,
-   "story_id": "20261230-1655-ntuc-health-hit-by-cybersecurity-inciden"
-  },
   {
    "at": "2026-12-30T16:57:17+08:00",
    "agent": "reviewer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhksCndjrza/",
    "secs": null,
    "story_id": "20261230-2046-france-facing-wave-of-cyberattacks-of-un"
+  },
+  {
+   "at": "2026-12-30T20:51:28+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 19.5,
+   "story_id": null
   }
  ]
 }
