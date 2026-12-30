@@ -1,0 +1,43 @@
+{
+ "key": "cybersecurity-exposed-incident-potentially-profiles",
+ "score": 14.8,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 1.2,
+ "headline": "NTUC Health hit by cybersecurity incident, 4,000 profiles potentially exposed",
+ "first_seen": "2026-12-30T07:42:00+00:00",
+ "sources": [
+  {
+   "outlet": "Straits Times Tech",
+   "title": "NTUC Health hit by cybersecurity incident, 4,000 profiles potentially exposed",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHNUNXpyX1UzN2xyTTk1VEpsekoya3pQQW9jRVRuN040Q2EycnhWVVlHamhNTHJZUnZaRUFYTzJoeVo1cVJwNGpQVDhyMm0zTy1YM1JjMGZxcnk1dWRTOEhkZEowVjNzazVXRmMzRGlLMlptVEdUVXRFODZyMHRVZlJSUGNoLW51MFZWU2gtZ2FQSXVnVlFjdXVsM0dod19XMDZSOV9qSDNrMVF3YXlYXzJZRVE?oc=5",
+   "date": "2026-12-30T07:42:00+00:00",
+   "summary": "NTUC Health hit by cybersecurity incident, 4,000 profiles potentially exposed The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "4,000 NTUC Health profiles potentially exposed in cybersecurity incident",
+   "url": "https://www.channelnewsasia.com/singapore/ntuc-health-nursing-homes-data-breach-cybersecurity-6742681",
+   "date": "2026-12-30T07:54:00+00:00",
+   "summary": "Personal information including names, NRIC numbers, phone numbers and birth dates may have been compromised in the incident.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--qs4qTtXI--/c_crop,h_2082,w_3703,x_1,y_483/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2021-09/ec859193-434b-49f2-a756-0384d3ae3a81.jpeg?itok=h0n4fBkw",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Data breach exposing about 4,000 profiles with NRIC numbers; new incident, regional.",
+  "outlets": 2
+ }
+}

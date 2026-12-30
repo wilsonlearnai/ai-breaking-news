@@ -1,0 +1,97 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "约 4,000 份 profile 可能外泄是最具体的数字事实。",
+ "slide_plan_reason": "一张海报只讲 NTUC Health 约 4,000 份 profile 可能外泄。",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "NTUC Health\n约4,000份资料\n可能外泄",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / The Straits Times",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "NTUC Health nursing home Singapore",
+   "bg_query": "Singapore Ministry of Health building",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "新加坡，12月30日 —— NTUC Health 宣布，约 4,000 份属于 clients、访客和员工的 profile 可能在一起 cybersecurity 事件中外泄。",
+  "可能外泄的个人资料包括姓名、NRIC 号码、电话号码和出生日期。事件涉及其 visitor management system（VMS）遭未经授权访问。",
+  "NTUC Health 表示，事件仅限于六家 nursing homes 的 VMS。该系统不储存任何 clinical、medical 或 financial 记录，目前没有迹象显示这些记录被泄露。",
+  "NTUC Health 称，它在 12月18日 得知事件，并已将 VMS self-registration portal 下线。公司已通知 Ministry of Health、Cybersecurity Agency of Singapore 和 Personal Data Protection Commission。",
+  "此前，Singapore Police Force 与 Cyber Security Agency of Singapore 在 12月27日 的联合声明中说，近期 data breaches 涉及使用 artificial intelligence-enabled tools。",
+  "来源：CNA / The Straits Times"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#数据外泄"
+ ],
+ "facts": [
+  {
+   "claim": "About 4,000 profiles may have been exposed; announced Dec 30",
+   "verbatim": "About 4,000 NTUC Health profiles belonging to clients, visitors and staff members may have been exposed in a cybersecurity incident, the organisation said in a media statement on Wednesday (Dec 30).",
+   "url": "https://www.channelnewsasia.com/singapore/ntuc-health-nursing-homes-data-breach-cybersecurity-6742681"
+  },
+  {
+   "claim": "Types of personal data",
+   "verbatim": "Personal information including names, NRIC numbers, phone numbers and birth dates was potentially compromised in the incident.",
+   "url": "https://www.channelnewsasia.com/singapore/ntuc-health-nursing-homes-data-breach-cybersecurity-6742681"
+  },
+  {
+   "claim": "Incident involved unauthorised access to VMS",
+   "verbatim": "which involved unauthorised access to its visitor management system (VMS), an administrative platform used for site access and visitor registration at its care premises.",
+   "url": "https://www.channelnewsasia.com/singapore/ntuc-health-nursing-homes-data-breach-cybersecurity-6742681"
+  },
+  {
+   "claim": "Limited to six nursing homes' VMS",
+   "verbatim": "the incident is limited to the VMS at our six nursing homes, including the day rehab centres and senior care centre co-located within these sites",
+   "url": "https://www.channelnewsasia.com/singapore/ntuc-health-nursing-homes-data-breach-cybersecurity-6742681"
+  },
+  {
+   "claim": "Aware on Dec 18",
+   "verbatim": "it became aware of the incident on Dec 18 and immediately started investigations to establish the nature and extent of the case.",
+   "url": "https://www.channelnewsasia.com/singapore/ntuc-health-nursing-homes-data-breach-cybersecurity-6742681"
+  },
+  {
+   "claim": "No clinical, medical or financial records stored",
+   "verbatim": "the VMS is separate from its care systems, and is an administrative system that does not store any clinical, medical or financial records.",
+   "url": "https://www.channelnewsasia.com/singapore/ntuc-health-nursing-homes-data-breach-cybersecurity-6742681"
+  },
+  {
+   "claim": "No indication records compromised",
+   "verbatim": "There is no indication that any such records have been compromised,",
+   "url": "https://www.channelnewsasia.com/singapore/ntuc-health-nursing-homes-data-breach-cybersecurity-6742681"
+  },
+  {
+   "claim": "Portal taken offline",
+   "verbatim": "it has taken measures, including taking the VMS self-registration portal offline to prevent further unauthorised access.",
+   "url": "https://www.channelnewsasia.com/singapore/ntuc-health-nursing-homes-data-breach-cybersecurity-6742681"
+  },
+  {
+   "claim": "Authorities notified",
+   "verbatim": "It has also notified the relevant authorities, including the Ministry of Health, the Cybersecurity Agency of Singapore and the Personal Data Protection Commission.",
+   "url": "https://www.channelnewsasia.com/singapore/ntuc-health-nursing-homes-data-breach-cybersecurity-6742681"
+  },
+  {
+   "claim": "Joint statement Dec 27 on AI-enabled tools",
+   "verbatim": "In a joint statement on Dec 27, the Singapore Police Force and Cyber Security Agency of Singapore said recent data breaches involved the use of artificial intelligence-enabled tools",
+   "url": "https://www.channelnewsasia.com/singapore/ntuc-health-nursing-homes-data-breach-cybersecurity-6742681"
+  }
+ ]
+}

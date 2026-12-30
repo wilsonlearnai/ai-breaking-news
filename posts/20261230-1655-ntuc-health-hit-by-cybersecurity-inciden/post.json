@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "30 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "NTUC Health\n约4,000份资料\n可能外泄",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261230-1655-ntuc-health-hit-by-cybersecurity-inciden/web_5661015d.jpg",
+   "credit": "图片：ntuchealth.sg",
+   "_src": "https://ntuchealth.sg/elderly-care/locations/nursing-home-pasir-ris",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261230-1655-ntuc-health-hit-by-cybersecurity-inciden/web_cda93be4.jpg",
+   "bg_credit": "背景：ntuchealth.sg",
+   "_bg_src": "https://ntuchealth.sg/elderly-care/locations/nursing-home-jurong-west",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261230-1655-ntuc-health-hit-by-cybersecurity-inciden/cut_main.png"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and has a clear hook, and there are no blank areas or raw English. The picture is the problem: the background has a cut-off signage wordmark, and the cut-out building over a second building reads as a ghosted double image.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The blurred background photo shows a cropped, cut-off signage wordmark on the right (\"H…ea / Nursing H…\"). The pasted cut-out building in front also looks like a ghosted double image over a different building, so the picture looks messy and composited.",
+   "fix": "Use one clean photo of the NTUC Health nursing home with no cropped signage or logo. Drop the doubled background layer, or choose a background where the sign is fully visible or absent."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
