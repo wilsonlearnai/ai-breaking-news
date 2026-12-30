@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-30T20:18:14+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52747891951",
+ "generated_myt": "2026-12-30T20:21:29+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52748702105",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-30T20:16:32+08:00",
-   "secs": 23.4,
-   "action": "Picked: Meta drops appeal against €25 million fine for Italy election data collection, regulator s (4 outlet(s), AI: legal 3/5)",
-   "story_id": "20261230-2016-meta-drops-appeal-against-25-million-fin"
+   "status": "skipped",
+   "last_myt": "2026-12-30T20:21:29+08:00",
+   "secs": 15.9,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T16:52:50+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261230-1651-exclusive-india-asks-banks-to-simulate-c"
-  },
   {
    "at": "2026-12-30T16:52:50+08:00",
    "agent": "checker",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhkolYljAss/",
    "secs": null,
    "story_id": "20261230-2016-meta-drops-appeal-against-25-million-fin"
+  },
+  {
+   "at": "2026-12-30T20:21:29+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 15.9,
+   "story_id": null
   }
  ]
 }
