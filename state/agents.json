@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-31T03:11:28+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52820465976",
+ "generated_myt": "2026-12-31T03:41:26+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52825616653",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-31T03:11:28+08:00",
-   "secs": 19.6,
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | SpaceX covertly used Anthropic AI t: breaking, analysis, fit 4, 4 outlet(s)",
+   "last_myt": "2026-12-31T03:41:26+08:00",
+   "secs": 24.3,
+   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none approved | SpaceX covertly used Anthropic AI t: breaking, analysis, fit 4, 4 outlet(s) | AI will bring ‘magical’",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T20:21:29+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 15.9,
-   "story_id": null
-  },
   {
    "at": "2026-12-30T20:46:23+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | SpaceX covertly used Anthropic AI t: breaking, analysis, fit 4, 4 outlet(s)",
    "secs": 19.6,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-31T03:41:26+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none approved | SpaceX covertly used Anthropic AI t: breaking, analysis, fit 4, 4 outlet(s) | AI will bring ‘magical’",
+   "secs": 24.3,
    "story_id": null
   }
  ]
