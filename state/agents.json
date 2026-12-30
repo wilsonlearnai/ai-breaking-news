@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-30T14:31:23+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52695167313",
+ "generated_myt": "2026-12-30T15:02:32+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52699253509",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-30T14:31:23+08:00",
-   "secs": 20.4,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | AI growth, rising i",
+   "last_myt": "2026-12-30T15:02:32+08:00",
+   "secs": 79.2,
+   "action": "31/32 feeds ok · 2 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | AI growth, rising i",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T06:27:29+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'The test did not read your chats, documents, o",
-   "secs": 4.4,
-   "story_id": "20261230-0626-anthropic-turns-off-cybersecurity-test-a"
-  },
   {
    "at": "2026-12-30T06:27:37+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | AI growth, rising i",
    "secs": 20.4,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-30T15:02:32+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "31/32 feeds ok · 2 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | AI growth, rising i",
+   "secs": 79.2,
    "story_id": null
   }
  ]
