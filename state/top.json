@@ -1,8 +1,8 @@
 {
- "generated_myt": "2026-12-30T10:50+08:00",
+ "generated_myt": "2026-12-30T10:55+08:00",
  "top": [
   {
-   "key": "altman-congress-safety-testify-zuckerberg",
+   "key": "altman-congress-others-testify-zuckerberg",
    "headline": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
    "score": 44,
    "bar": 12,
@@ -23,18 +23,18 @@
    "outlets": 4
   },
   {
+   "key": "altman-bosses-congress-democrats-regulation",
+   "headline": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
+   "score": 21.1,
+   "bar": 12,
+   "outlets": 2
+  },
+  {
    "key": "caution-equities-rising-worries-yields",
    "headline": "Equities end lower as AI worries, rising yields stir caution",
    "score": 20,
    "bar": 12,
    "outlets": 3
-  },
-  {
-   "key": "loosens-market-nvidia-persist-troubles",
-   "headline": "Nvidia's grip on AI market loosens as Huang's troubles persist",
-   "score": 19.4,
-   "bar": 12,
-   "outlets": 2
   }
  ]
 }
