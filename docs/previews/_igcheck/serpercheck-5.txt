@@ -1,0 +1,79 @@
+imgsearch serper: 'Maybank Singapore' -> https://www.cmgassets.com/s3fs-public/users/user2225/mspace-maybank-tower-2.jpg (score 10.0, 3 passed)
+[0;93m2026-12-30 08:34:01.535268918 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+imgsearch: nothing usable for 'Maybank Singapore'
+imgsearch: nothing usable for 'Maybank Singapore building'
+imgsearch: nothing usable for 'Maybank Singapore building'
+imgsearch serper: 'Association of Banks in Singapore' -> https://danielsim.com/wp-content/uploads/ABS_1.jpg (score 12.0, 1 passed)
+imgsearch serper: 'Association of Banks in Singapore' -> https://danielsim.com/wp-content/uploads/ABS_1.jpg (score 12.0, 1 passed)
+imgsearch serper: 'Singapore bank branch' -> https://upload.wikimedia.org/wikipedia/commons/e/ed/POSB_Waterway_Point_branch.jpg?utm_sou (score 13.0, 4 passed)
+imgsearch: nothing usable for 'Singapore bank branch'
+key set: True
+keys: ['searchParameters', 'images', 'credits'] | credits: 1 | results: 10
+first: {"title": "Austin | US Fab | Samsung Semiconductor Global", "imageUrl": "https://image.semiconductor.samsung.com/image/samsung/p6/semiconductor-us/sas/foundry_sas_austin_us_ogimage.png", "imageWidth": 1200, "imageHeight": 630, "thumbnailUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxIQhlxCFCJsWzDhu6nQf_qVK1GR9FJ854bLMds17UrQ&s=10", "thumbnailWidth": 617, "thumbnailHeight": 324, "so
+Maybank Singapore plain -> {'credit': '图片：asianbankingandfinance.net', '_src': 'https://asianbankingandfinance.net/news/maybank-singapore-unveils-second-lifestyle-banking-space', 'score': 10}
+Maybank Singapore cutout -> None
+Maybank Singapore building plain -> None
+Maybank Singapore building cutout -> None
+Association of Banks in Singapore plain -> {'credit': '图片：danielsim.com', '_src': 'https://danielsim.com/the-association-of-banks-in-singapore-logo-design-graphic-design/', 'score': 12}
+Association of Banks in Singapore cutout -> {'credit': '图片：danielsim.com', '_src': 'https://danielsim.com/the-association-of-banks-in-singapore-logo-design-graphic-design/', 'score': 12}
+Singapore bank branch plain -> {'credit': '图片：en.wikipedia.org', '_src': 'https://en.wikipedia.org/wiki/POSB_Bank', 'score': 13}
+Singapore bank branch cutout -> None
+DIAG Maybank Singapore tokens ['maybank', 'singapore']
+   serper 10 results; hits per result: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+       524 x 1017 Maybank Tower (Singapore) - Wikipedia en.wikipedia.org | https://upload.wikimedia.org/wikipedia/commons/8/89/Aerial_panorama_of
+       1020 x 680 Maybank Singapore breach drains US$175,000 from 138 accounts | South C | https://cdn.i-scmp.com/sites/default/files/styles/1020x680/public/d8/i
+       250 x 333 Maybank Tower (Singapore) - Wikipedia en.wikipedia.org | https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/May_bank_sing
+       800 x 533 Maybank Singapore to reimburse customers after cyber breach hits 1,160 | https://www.malaymail.com/malaymail/uploads/images/2026/12/28/381812.w
+       1224 x 404 About Maybank Singapore www.maybank2u.com.sg | https://www.maybank2u.com.sg/iwov-resources/sg/images/aboutus/maybank-
+       800 x 454 Maybank Singapore cyberattack hits 1,160 customers, S$227k transferred | https://media.thevibes.com/images/uploads/covers/_large/Maybank_Singap
+   commons 12 results; hits per result: [2, 1, 2, 2, 2, 1, 1, 0, 1, 1, 1, 1]
+       981 x 653 File:Maybank Singapore.jpg | https://upload.wikimedia.org/wikipedia/commons/9/93/Maybank_Singapore.
+       1200 x 1600 File:Maybank Tower, Aug 06.JPG | https://upload.wikimedia.org/wikipedia/commons/4/4e/Maybank_Tower%2C_A
+       2592 x 3872 File:Maybank Tower, Singapore, at night - 20070127-01.jpg | https://upload.wikimedia.org/wikipedia/commons/1/10/Maybank_Tower%2C_S
+       2592 x 3872 File:Maybank Tower, Singapore, at night - 20070127-02.jpg | https://upload.wikimedia.org/wikipedia/commons/9/94/Maybank_Tower%2C_S
+       2592 x 3888 File:Maybank Tower, Singapore (4133122841).jpg | https://upload.wikimedia.org/wikipedia/commons/0/0e/Maybank_Tower%2C_S
+       1200 x 1600 File:Maybank Tower 2, Aug 06.JPG | https://upload.wikimedia.org/wikipedia/commons/6/64/Maybank_Tower_2%2C
+   openverse 0 results; hits per result: []
+DIAG Maybank Singapore building tokens ['maybank', 'singapore']
+   serper 10 results; hits per result: [2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
+       524 x 1017 Maybank Tower (Singapore) - Wikipedia en.wikipedia.org | https://upload.wikimedia.org/wikipedia/commons/8/89/Aerial_panorama_of
+       250 x 333 Maybank Tower (Singapore) - Wikipedia en.wikipedia.org | https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/May_bank_sing
+       533 x 800 Maybank Tower - The Skyscraper Center www.skyscrapercenter.com | https://images.skyscrapercenter.com/building/maybank-tower_terri-meyer
+       533 x 800 Maybank Tower - The Skyscraper Center www.skyscrapercenter.com | https://images.skyscrapercenter.com/building/maybank-tower_terri-meyer
+       250 x 333 Category:Maybank Tower, Singapore - Wikimedia Commons commons.wikimedi | https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Maybank_Tower
+       533 x 800 Maybank Tower - The Skyscraper Center www.skyscrapercenter.com | https://images.skyscrapercenter.com/building/maybank-tower_terri-meyer
+   commons 12 results; hits per result: [1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1]
+       2448 x 3264 File:Anderson Bridge view south to Maybank, BoC etc.jpg | https://upload.wikimedia.org/wikipedia/commons/4/4f/Anderson_Bridge_vi
+       1200 x 1600 File:Bank of China Building and Maybank Tower.JPG | https://upload.wikimedia.org/wikipedia/commons/2/2e/Bank_of_China_Buil
+       6208 x 3492 File:Marina Bays Sands Hotel and skyline of the Central Business Distr | https://upload.wikimedia.org/wikipedia/commons/7/78/Marina_Bays_Sands_
+       1200 x 1600 File:Maybank Tower, Bank Of China and 6 Battery Road.JPG | https://upload.wikimedia.org/wikipedia/commons/b/bb/Maybank_Tower%2C_B
+       2592 x 3872 File:Maybank Tower, Singapore, at night - 20070127-02.jpg | https://upload.wikimedia.org/wikipedia/commons/9/94/Maybank_Tower%2C_S
+       1200 x 1600 File:Maybank Tower and Bank of China Building, Aug 06.JPG | https://upload.wikimedia.org/wikipedia/commons/2/2f/Maybank_Tower_and_
+   openverse 0 results; hits per result: []
+DIAG Association of Banks in Singapore tokens ['association', 'banks', 'singapore']
+   serper 10 results; hits per result: [3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+       789 x 789 The Association of Banks in Singapore | Singapore Singapore www.facebo | https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=10006407
+       1667 x 1249 The Association of Banks in Singapore (ABS) - ASIFMA www.asifma.org | https://www.asifma.org/wp-content/uploads/2020/01/abs_website.png
+       200 x 200 The Association of Banks in Singapore | LinkedIn sg.linkedin.com | https://media.licdn.com/dms/image/v2/C4E0BAQF_shVvw_I3gQ/company-logo_
+       1667 x 1249 Association of Banks in Singapore (ABS) (2018 Annual) - ASIFMA www.asi | https://www.asifma.org/wp-content/uploads/2018/11/website_abs-1.png
+       736 x 334 Association of Banks in Singapore (ABS) (2018 Annual) - ASIFMA www.asi | https://www.asifma.org/wp-content/uploads/bfi_thumb/website_abs-1-323o
+       524 x 396 The Association of Banks in Singapore (ABS) events.abs.org.sg | https://events.abs.org.sg/images/abs_with_bg.png
+   commons 0 results; hits per result: []
+   openverse 0 results; hits per result: []
+DIAG Singapore bank branch tokens ['singapore', 'bank', 'branch']
+   serper 10 results; hits per result: [3, 2, 3, 1, 3, 3, 2, 2, 2, 2]
+       4032 x 3024 Our Heritage: The Evolution Of Bank Branches In Singapore dollarsandse | https://dollarsandsense.sg/wp-content/uploads/2024/08/Event-Space_OCBC
+       5056 x 3792 POSB Bank - Wikipedia en.wikipedia.org | https://upload.wikimedia.org/wikipedia/commons/e/ed/POSB_Waterway_Poin
+       1024 x 538 OCBC Bank To Close 22 S'pore Branches From April 9 To May 4 vulcanpost | https://vulcanpost.com/wp-content/uploads/2020/04/ocbc-bank-1024x538.j
+       500 x 252 DBS rolls out branch transformation to boost convenience and accessibi | https://www.dbs.com/iwov-resources/images/newsroom/The%20DBS%20Takashi
+       800 x 533 UCO Bank Branch in Singapore Editorial Stock Image - Image of downtown | https://thumbs.dreamstime.com/b/uco-bank-branch-singapore-city-march-p
+       348 x 348 DBS TELEPARK BRANCH - Updated December 2026 - 5 Tampines Central 6,  S | https://s3-media0.fl.yelpcdn.com/bphoto/JlE9iZEa7cIo8tGl4wi0kQ/348s.jp
+   commons 10 results; hits per result: [2, 2, 1, 1, 2, 1, 2, 2, 2, 1]
+       750 x 483 File:Bank of Taiwan at Battery Road, Singapore 01.jpg | https://upload.wikimedia.org/wikipedia/commons/6/6f/Bank_of_Taiwan_at_
+       718 x 462 File:Bank of Taiwan at Battery Road, Singapore 02.jpg | https://upload.wikimedia.org/wikipedia/commons/0/0b/Bank_of_Taiwan_at_
+       1600 x 1200 File:Former OCBC South branch.JPG | https://upload.wikimedia.org/wikipedia/commons/1/1d/Former_OCBC_South_
+       1068 x 1600 File:International Building, Singapore - 20121013.jpg | https://upload.wikimedia.org/wikipedia/commons/6/60/International_Buil
+       800 x 533 File:KwongOnBank ShauKeiWan Branch.jpg | https://upload.wikimedia.org/wikipedia/commons/0/01/KwongOnBank_ShauKe
+       1426 x 1426 File:SNB (Swiss National Bank) headquarters at Bundesplatz, Bern, Swit | https://upload.wikimedia.org/wikipedia/commons/5/54/SNB_%28Swiss_Natio
+   openverse 0 results; hits per result: []
+errors: []
