@@ -238,7 +238,8 @@ def poster_images(s, pool, out, src_txt):
     if not front and q:
         big = None if kind == "place" else (kind != "person")  # object: one big blob; place: any; person: usual rules
         ent = entity_of(s)
-        qs = list(dict.fromkeys(x for x in (q, ent, f"{ent} building" if ent and kind == "place" else "", f"{ent} headquarters" if ent else "") if x))  # the Writer's query first, then simpler wordings of the same subject
+        bare = " ".join(w for w in q.split() if w.lower() not in imgsearch.GENERIC)  # the Writer's query without generic words ("Maybank Singapore building" -> "Maybank Singapore")
+        qs = list(dict.fromkeys(x for x in (q, bare, ent, f"{ent} building" if ent and kind == "place" else "", f"{ent} headquarters" if ent else "") if x))  # the Writer's query first, then simpler wordings of the same subject
         for qq in qs:
             front = web_photo(qq, out, reject=lambda im: not cutout.usable(im, big))  # one big whole subject, so it can be cut out
             if front: cut = cutout.cut(Image.open(front["path"]), out / "cut_main.png", big); break
