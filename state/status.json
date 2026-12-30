@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-30T08:31+08:00",
+ "generated_myt": "2026-12-30T09:28+08:00",
  "workflow_state": "active",
- "runs_1h": 13,
- "last_run_myt": "2026-12-30T08:30+08:00",
+ "runs_1h": 12,
+ "last_run_myt": "2026-12-30T09:25+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "ready": 4,
-  "held": 9
+  "held": 10,
+  "ready": 3
  },
  "stories": [
-  {
-   "at": "2026-12-29T08:31+08:00",
-   "status": "ready",
-   "headline": "US removes CXMT from Pentagon’s list of Chinese military companies",
-   "why": ""
-  },
   {
    "at": "2026-12-29T10:15+08:00",
    "status": "held",
@@ -89,6 +83,12 @@
    "status": "held",
    "headline": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
    "why": "Reviewer: slide 1 bad_photo: The picture is an archaeological bone fragment with a scale bar ('5 cm') and an arrow, next to a close-up of a rock or bone surface. It has nothing to do with Anthropic, Claude Desktop or data collection, and it looks like a scientific figure from Wikimedia Commons."
+  },
+  {
+   "at": "2026-12-30T09:25+08:00",
+   "status": "held",
+   "headline": "Google says cutting-edge AI code stolen in Christmas hack",
+   "why": "HOLD: - caption has an untranslated English phrase: 'Our products and operations continue to operate no' (translate it into Chinese) | Reviewer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'Our products and operations continue to operate no' (translate it into Chinese); slide 0 bad_photo: The photo shows a Pride parade float with Google/YouTube banners, rainbow flags and shirtless people. It has nothing to do wit"
   }
  ],
  "failing_feeds": {},
