@@ -1,17 +1,17 @@
 {
- "generated_myt": "2026-12-30T12:10+08:00",
+ "generated_myt": "2026-12-30T12:16+08:00",
  "top": [
   {
-   "key": "altman-congress-face-hearing-zuckerberg",
+   "key": "altman-congress-hearing-musk-zuckerberg",
    "headline": "Musk, Zuckerberg, Altman to face US Congress AI hearing",
    "score": 64,
    "bar": 12,
    "outlets": 9
   },
   {
-   "key": "billion-borrowing-information-openai-oracle",
-   "headline": "Oracle borrowing up to $16 billion to buy OpenAI's jalapeño chips, the Information reports",
-   "score": 37.7,
+   "key": "billion-borrowing-information-jalape-oracle",
+   "headline": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
+   "score": 37.6,
    "bar": 12,
    "outlets": 6
   },
@@ -23,7 +23,7 @@
    "outlets": 4
   },
   {
-   "key": "expands-handle-million-tesla-vehicles",
+   "key": "expands-handle-million-probe-vehicles",
    "headline": "US expands Tesla door handle probe to 3.7 million vehicles",
    "score": 25,
    "bar": 12,
