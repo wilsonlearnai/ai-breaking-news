@@ -1,0 +1,19 @@
+imgsearch serper: 'NTUC Health' -> https://cassette.sphdigital.com.sg/image/straitstimes/62f52ff919f0bf1254a68db8389dd79c3392 (score 12.0, 4 passed)
+[0;93m2026-12-30 09:33:44.535749286 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+imgsearch serper: 'NTUC Health' -> https://assets.ntuchealth.sg/_imageFullSizeDesktop/Elevated-West-view.jpg (score 9.0, 1 passed)
+key set: True
+keys: ['searchParameters', 'images', 'credits'] | credits: 1 | results: 10
+first: {"title": "Austin | US Fab | Samsung Semiconductor Global", "imageUrl": "https://image.semiconductor.samsung.com/image/samsung/p6/semiconductor-us/sas/foundry_sas_austin_us_ogimage.png", "imageWidth": 1200, "imageHeight": 630, "thumbnailUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxIQhlxCFCJsWzDhu6nQf_qVK1GR9FJ854bLMds17UrQ&s=10", "thumbnailWidth": 617, "thumbnailHeight": 324, "so
+NTUC Health plain -> {'credit': '图片：straitstimes.com', '_src': 'https://www.straitstimes.com/singapore/ntuc-health-hit-by-cybersecurity-incident-4000-profiles-potentially-exposed', 'score': 12}
+NTUC Health cutout -> {'credit': '图片：ntuchealth.sg', '_src': 'https://ntuchealth.sg/', 'score': 9}
+DIAG NTUC Health tokens ['ntuc', 'health']
+   serper 10 results; hits per result: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+       1500 x 1500 NTUC Health (@NTUCHealth) • Facebook www.facebook.com | https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=10006476
+       6515 x 4343 Careers | NTUC Health Careers ntuchealth.sg | https://assets.ntuchealth.sg/careers/ntuc_SDC-6-of-27_2023-08-24-03585
+       1140 x 760 NTUC Health hit by cybersecurity incident, 4,000 profiles potentially  | https://cassette.sphdigital.com.sg/image/businesstimes/d19e832587f5c04
+       800 x 183 Careers | NTUC Health Careers ntuchealth.sg | https://ntuchealth.sg/assets/img/logo-ntuchealth.svg
+       1920 x 1200 NTUC Health Nursing Home (Jurong West) | NTUC Health Elderly Care ntuc | https://assets.ntuchealth.sg/Images/_normal/JWNH-1.jpg
+       1140 x 760 NTUC Health data breach exposes 4,000 profiles | The Straits Times www | https://cassette.sphdigital.com.sg/image/straitstimes/62f52ff919f0bf12
+   commons 0 results; hits per result: []
+   openverse 0 results; hits per result: []
+errors: []
