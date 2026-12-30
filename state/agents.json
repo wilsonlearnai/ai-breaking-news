@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-30T23:21:30+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52779430015",
+ "generated_myt": "2026-12-30T23:47:14+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52783962381",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-30T23:21:30+08:00",
-   "secs": 14.8,
-   "action": "32/32 feeds ok · 7 candidate(s), AI judge: none approved | Investors eye space as extension of: not breaking, analysis, fit 2, 4 outlet(s) | AI will bring ‘magi",
-   "story_id": null
+   "last_myt": "2026-12-30T23:46:28+08:00",
+   "secs": 30.9,
+   "action": "Picked: Italy reports surge in cyberattacks on banks, energy and IT firms (3 outlet(s), AI: security 3/5)",
+   "story_id": "20261230-2345-italy-reports-surge-in-cyberattacks-on-b"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-30T23:17:26+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20261230-2316-explainer-what-we-know-about-the-hack-th"
+   "last_myt": "2026-12-30T23:46:42+08:00",
+   "secs": 9.7,
+   "action": "Wrote 1 poster + caption (numbers · The 1,422 vs 137 incident count is the single striking number. · One fact: Italy's cyber incidents rose from 137 to 1,422 ye",
+   "story_id": "20261230-2345-italy-reports-surge-in-cyberattacks-on-b"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-30T23:16:47+08:00",
+   "last_myt": "2026-12-30T23:46:42+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261230-2316-explainer-what-we-know-about-the-hack-th"
+   "story_id": "20261230-2345-italy-reports-surge-in-cyberattacks-on-b"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-30T23:17:12+08:00",
-   "secs": 14.5,
+   "last_myt": "2026-12-30T23:47:11+08:00",
+   "secs": 17.9,
    "action": "Rendered 1 slides",
-   "story_id": "20261230-2316-explainer-what-we-know-about-the-hack-th"
+   "story_id": "20261230-2345-italy-reports-surge-in-cyberattacks-on-b"
   },
   "reviewer": {
-   "status": "held",
-   "last_myt": "2026-12-30T23:17:56+08:00",
-   "secs": 4.6,
-   "action": "Held: slide 1 bad_photo: The main picture is a cut-out Google-coloured bicycle floating over the data centre background. It looks odd and has noth",
-   "story_id": "20261230-2316-explainer-what-we-know-about-the-hack-th"
+   "status": "ok",
+   "last_myt": "2026-12-30T23:47:14+08:00",
+   "secs": 3.7,
+   "action": "Looks good",
+   "story_id": "20261230-2345-italy-reports-surge-in-cyberattacks-on-b"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T17:11:46+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Chinese banks tighten payment controls after AI-powered cyberattacks, sources say (3 outlet(s), AI: security 4/5)",
-   "secs": 27.4,
-   "story_id": "20261230-1711-chinese-banks-tighten-payment-controls-a"
-  },
-  {
-   "at": "2026-12-30T17:12:06+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · One concrete action: China's biggest banks resume manual checks on corporate payments after hacks. · The poster states one s",
-   "secs": 14.0,
-   "story_id": "20261230-1711-chinese-banks-tighten-payment-controls-a"
-  },
-  {
-   "at": "2026-12-30T17:12:06+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261230-1711-chinese-banks-tighten-payment-controls-a"
-  },
-  {
-   "at": "2026-12-30T17:12:46+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 31.7,
-   "story_id": "20261230-1711-chinese-banks-tighten-payment-controls-a"
-  },
-  {
-   "at": "2026-12-30T17:12:50+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good (1 small notes)",
-   "secs": 4.2,
-   "story_id": "20261230-1711-chinese-banks-tighten-payment-controls-a"
-  },
   {
    "at": "2026-12-30T17:13:17+08:00",
    "agent": "publisher",
@@ -525,6 +485,46 @@
    "action": "32/32 feeds ok · 7 candidate(s), AI judge: none approved | Investors eye space as extension of: not breaking, analysis, fit 2, 4 outlet(s) | AI will bring ‘magi",
    "secs": 14.8,
    "story_id": null
+  },
+  {
+   "at": "2026-12-30T23:46:28+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Italy reports surge in cyberattacks on banks, energy and IT firms (3 outlet(s), AI: security 3/5)",
+   "secs": 30.9,
+   "story_id": "20261230-2345-italy-reports-surge-in-cyberattacks-on-b"
+  },
+  {
+   "at": "2026-12-30T23:46:42+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The 1,422 vs 137 incident count is the single striking number. · One fact: Italy's cyber incidents rose from 137 to 1,422 ye",
+   "secs": 9.7,
+   "story_id": "20261230-2345-italy-reports-surge-in-cyberattacks-on-b"
+  },
+  {
+   "at": "2026-12-30T23:46:42+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261230-2345-italy-reports-surge-in-cyberattacks-on-b"
+  },
+  {
+   "at": "2026-12-30T23:47:11+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 17.9,
+   "story_id": "20261230-2345-italy-reports-surge-in-cyberattacks-on-b"
+  },
+  {
+   "at": "2026-12-30T23:47:14+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.7,
+   "story_id": "20261230-2345-italy-reports-surge-in-cyberattacks-on-b"
   }
  ]
 }

@@ -1,0 +1,53 @@
+{
+ "key": "banks-cyberattacks-energy-italy-surge",
+ "score": 26.7,
+ "outlets": 3,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.3,
+ "headline": "Italy reports surge in cyberattacks on banks, energy and IT firms",
+ "first_seen": "2026-12-30T15:26:46+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Italy reports surge in cyberattacks on banks, energy and IT firms",
+   "url": "https://www.channelnewsasia.com/business/italy-reports-surge-in-cyberattacks-banks-energy-and-it-firms-6743481",
+   "date": "2026-12-30T15:37:55+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--ArkatsS---/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-30T153755Z_1_LYNXMPEMBT0ZK_RTROPTP_3_CYBERSECURITY-PHP.JPG?itok=onvnOoG_",
+   "readable": true,
+   "rel": 0.75
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Italy reports surge in cyberattacks on banks, energy and IT firms",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVRObGhqaUJGMVRLbEJCT2prbkZKZl9Db3RTNWgxSkZXaWgzTURjaEVOZWI1dXI5VDIxTkk1cmktQmdkYUJSa0ZrTHp2Z1pqLWVDUkN1SHdjcW93U3FsRExLa2Z5ZXFjRXJGVkV1VlREVHBKOW12R2RlcEhnNWYwMUpIcjdEejdOSXRXanQ2S19NdjFsZHl2YzRza0Fka0tHTnJkRU1GbW84cG8?oc=5",
+   "date": "2026-12-30T15:39:43+00:00",
+   "summary": "Italy reports surge in cyberattacks on banks, energy and IT firms Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.75
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "Italy Warns of Tenfold Surge in Cyberattacks Ahead of Election",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/italy-warns-of-tenfold-surge-in-cyberattacks-ahead-of-election",
+   "date": "2026-12-30T15:26:46+00:00",
+   "summary": "Cyberattacks in Italy have surged more than ten times in the past three months compared to last year, according to government officials, who warned against systemic risks to critical industries.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.51
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Fresh report of surge in cyberattacks on Italian banks, energy and IT firms.",
+  "outlets": 3
+ }
+}

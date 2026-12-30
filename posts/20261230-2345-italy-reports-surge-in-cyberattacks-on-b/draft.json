@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The 1,422 vs 137 incident count is the single striking number.",
+ "slide_plan_reason": "One fact: Italy's cyber incidents rose from 137 to 1,422 year on year.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "意大利网络攻击\n单季达1,422起\n去年同期137起",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Palazzo Chigi Rome",
+   "bg_query": "Italy national cybersecurity agency",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "罗马，12月30日 —— 意大利政府表示，2026年第四季网络攻击事件较去年同期激增逾十倍。",
+  "政府称，10月1日至12月28日期间，意大利录得 1,422 起有确认影响的网络事件，2025年同期为 137 起。银行与保险业、能源和电信公司，以及金融业的 IT 服务供应商，是主要目标。",
+  "意大利数据保护机构向 Reuters 透露，自11月初以来已收到逾 2,500 份数据泄露通报，超过2025年全年总数。",
+  "「特别令人关切的是目标的性质，包括银行和保险业、能源和电信公司，以及金融业的 IT 服务供应商。」政府声明说。",
+  "此前，意大利国家网络安全局上周警告假期期间风险升高。政府称，12月23日至28日录得 101 起确认事件，去年同期为 6 起。",
+  "来源：CNA / Reuters / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "1,422 incidents vs 137 in same period",
+   "verbatim": "Italy recorded 1,422 cyber incidents with a confirmed impact between October 1 and December 28, compared with 137 in the same period of 2025, the government said.",
+   "url": "https://www.channelnewsasia.com/business/italy-reports-surge-in-cyberattacks-banks-energy-and-it-firms-6743481"
+  },
+  {
+   "claim": "More than tenfold surge, announced Wednesday",
+   "verbatim": "Cyberattacks in Italy surged more than tenfold in the final quarter of 2026 from a year earlier, the government said on Wednesday",
+   "url": "https://www.channelnewsasia.com/business/italy-reports-surge-in-cyberattacks-banks-energy-and-it-firms-6743481"
+  },
+  {
+   "claim": "2,500 data breach notifications",
+   "verbatim": "Italy's data protection authority told Reuters it had received more than 2,500 data breach notifications since the start of November, exceeding the total for all of 2025.",
+   "url": "https://www.channelnewsasia.com/business/italy-reports-surge-in-cyberattacks-banks-energy-and-it-firms-6743481"
+  },
+  {
+   "claim": "Government quote on targets",
+   "verbatim": "Particular concern surrounds the nature of the targets, which include the banking and insurance sectors, energy and telecommunications companies, and IT service providers to the financial sector,\" a government statement said.",
+   "url": "https://www.channelnewsasia.com/business/italy-reports-surge-in-cyberattacks-banks-energy-and-it-firms-6743481"
+  },
+  {
+   "claim": "101 incidents Dec 23-28 vs 6",
+   "verbatim": "The country recorded 101 confirmed cyber incidents between December 23 and 28, compared with 6 a year earlier, the government said on Wednesday.",
+   "url": "https://www.channelnewsasia.com/business/italy-reports-surge-in-cyberattacks-banks-energy-and-it-firms-6743481"
+  },
+  {
+   "claim": "Agency warned last week",
+   "verbatim": "Italy's national cybersecurity agency warned last week of heightened risks over the holidays.",
+   "url": "https://www.channelnewsasia.com/business/italy-reports-surge-in-cyberattacks-banks-energy-and-it-firms-6743481"
+  }
+ ]
+}

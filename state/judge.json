@@ -1,11 +1,4 @@
 {
- "anwar-cyberattacks-launched-malaysia-ukraine": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 5,
-  "reason": "Malaysian PM says some cyberattacks on Malaysia came from Ukraine; major local security story.",
-  "outlets": 4
- },
  "against-challenge-facebook-legal-regulator": {
   "breaking": true,
   "type": "legal",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "Hack hitting Google's AI models, covered by Reuters just now; explainer framing but new event.",
   "outlets": 4
+ },
+ "banks-cyberattacks-energy-italy-surge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Fresh report of surge in cyberattacks on Italian banks, energy and IT firms.",
+  "outlets": 3
  }
 }

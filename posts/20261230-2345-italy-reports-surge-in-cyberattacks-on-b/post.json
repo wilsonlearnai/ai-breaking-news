@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "30 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "意大利网络攻击\n单季达1,422起\n去年同期137起",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261230-2345-italy-reports-surge-in-cyberattacks-on-b/web_9b1432fd.jpg",
+   "credit": "图片：griven.com",
+   "_src": "https://www.griven.com/en/griven/projects/palazzo-chigi-rome?siteid=3&pageid=16",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}
