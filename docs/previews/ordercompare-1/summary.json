@@ -1,0 +1,202 @@
+[
+ {
+  "post": "20261230-2316-explainer-what-we-know-abo",
+  "front_query": "Googleplex Mountain View headquarters building",
+  "bg_query": "Google data center servers",
+  "face": "",
+  "old": {
+   "front": "图片：Wikimedia Commons",
+   "front_src": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Mountain_View_%28CA%2C_USA%29%2C_Charleston_Road%2C_Google",
+   "cutout": true,
+   "back": "图片：time.com",
+   "serper_credits": 2
+  },
+  "new": {
+   "front": "图片：blog.google",
+   "front_src": "https://blog.google/company-news/inside-google/life-at-google/bay-view-campus-grand-opening/",
+   "cutout": false,
+   "back": null,
+   "serper_credits": 4
+  }
+ },
+ {
+  "post": "20261229-2010-singapore-pools-becomes-la",
+  "front_query": "Singapore Pools branch",
+  "bg_query": "Singapore Pools website",
+  "face": "",
+  "old": {
+   "front": "图片：commons.wikimedia.org",
+   "front_src": "https://commons.wikimedia.org/wiki/File:Sede_de_Singapore_Pools,_Middle_Road,_Singapur,_2023-08-16,_DD_02.jpg",
+   "cutout": true,
+   "back": null,
+   "serper_credits": 4
+  },
+  "new": {
+   "front": "图片：commons.wikimedia.org",
+   "front_src": "https://commons.wikimedia.org/wiki/File:Sede_de_Singapore_Pools,_Middle_Road,_Singapur,_2023-08-16,_DD_02.jpg",
+   "cutout": true,
+   "back": null,
+   "serper_credits": 4
+  }
+ },
+ {
+  "post": "20261230-1655-ntuc-health-hit-by-cyberse",
+  "front_query": "NTUC Health nursing home Singapore",
+  "bg_query": "Singapore Ministry of Health building",
+  "face": "",
+  "old": {
+   "front": "图片：ntuchealth.sg",
+   "front_src": "https://ntuchealth.sg/elderly-care/locations/nursing-home-pasir-ris",
+   "cutout": true,
+   "back": "图片：straitstimes.com",
+   "serper_credits": 2
+  },
+  "new": {
+   "front": "图片：ntuchealth.sg",
+   "front_src": "https://ntuchealth.sg/elderly-care/locations/nursing-home-pasir-ris",
+   "cutout": true,
+   "back": "图片：straitstimes.com",
+   "serper_credits": 2
+  }
+ },
+ {
+  "post": "20261230-1631-singapore-banks-pledge-com",
+  "front_query": "Maybank Singapore building",
+  "bg_query": "Association of Banks in Singapore",
+  "face": "",
+  "old": {
+   "front": "图片：malaysia.news.yahoo.com",
+   "front_src": "https://malaysia.news.yahoo.com/maybank-singapore-reimburse-customers-cyber-005600611.html",
+   "cutout": false,
+   "back": null,
+   "serper_credits": 2
+  },
+  "new": {
+   "front": "图片：malaysia.news.yahoo.com",
+   "front_src": "https://malaysia.news.yahoo.com/maybank-singapore-reimburse-customers-cyber-005600611.html",
+   "cutout": false,
+   "back": null,
+   "serper_credits": 2
+  }
+ },
+ {
+  "post": "20261230-1426-china-blames-taiwan-for-be",
+  "front_query": "TSMC headquarters Hsinchu",
+  "bg_query": "Taiwan Affairs Office Beijing",
+  "face": "",
+  "old": {
+   "front": "图片：commons.wikimedia.org",
+   "front_src": "https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG",
+   "cutout": true,
+   "back": "图片：zaobao.com.sg",
+   "serper_credits": 2
+  },
+  "new": {
+   "front": "图片：commons.wikimedia.org",
+   "front_src": "https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG",
+   "cutout": true,
+   "back": "图片：zaobao.com.sg",
+   "serper_credits": 2
+  }
+ },
+ {
+  "post": "20261230-1101-oracle-borrowing-up-to-16-",
+  "front_query": "Oracle Cloud data center servers",
+  "bg_query": "OpenAI headquarters San Francisco",
+  "face": "",
+  "old": {
+   "front": "图片：wsj.com",
+   "front_src": "https://www.wsj.com/tech/ai/oracle-says-its-fully-funded-it-needs-openai-to-do-the-same-67456bf4",
+   "cutout": true,
+   "back": "图片：sfchronicle.com",
+   "serper_credits": 3
+  },
+  "new": {
+   "front": "图片：wsj.com",
+   "front_src": "https://www.wsj.com/tech/ai/oracle-says-its-fully-funded-it-needs-openai-to-do-the-same-67456bf4",
+   "cutout": true,
+   "back": "图片：sfchronicle.com",
+   "serper_credits": 3
+  }
+ },
+ {
+  "post": "20261230-0626-anthropic-turns-off-cybers",
+  "front_query": "Claude Desktop app Anthropic",
+  "bg_query": "Anthropic headquarters San Francisco",
+  "face": "",
+  "old": {
+   "front": "图片：windowscentral.com",
+   "front_src": "https://www.windowscentral.com/software-apps/anthropic-unveils-claude-ai-desktop-app-with-windows-on-arm-suppo",
+   "cutout": false,
+   "back": null,
+   "serper_credits": 4
+  },
+  "new": {
+   "front": "图片：windowscentral.com",
+   "front_src": "https://www.windowscentral.com/software-apps/anthropic-unveils-claude-ai-desktop-app-with-windows-on-arm-suppo",
+   "cutout": false,
+   "back": null,
+   "serper_credits": 4
+  }
+ },
+ {
+  "post": "20261221-0840-openai-halts-experimental-",
+  "front_query": "OpenAI headquarters San Francisco",
+  "bg_query": "OpenAI ChatGPT app interface",
+  "face": "",
+  "old": {
+   "front": "图片：bizjournals.com",
+   "front_src": "https://www.bizjournals.com/sanfrancisco/news/2023/08/24/open-a-i-expansion-mission-bay-uber-sublease-s-f.html",
+   "cutout": true,
+   "back": "图片：openai.com",
+   "serper_credits": 2
+  },
+  "new": {
+   "front": "图片：bizjournals.com",
+   "front_src": "https://www.bizjournals.com/sanfrancisco/news/2023/08/24/open-a-i-expansion-mission-bay-uber-sublease-s-f.html",
+   "cutout": true,
+   "back": "图片：openai.com",
+   "serper_credits": 2
+  }
+ },
+ {
+  "post": "20261219-1115-australian-retailer-kmart-",
+  "front_query": "Kmart Australia store",
+  "bg_query": "Yotpo e-commerce platform",
+  "face": "",
+  "old": {
+   "front": "图片：pymnts.com",
+   "front_src": "https://www.pymnts.com/news/retail/2022/attention-kmart-shoppers-only-3-stores-left-united-states-after-april-",
+   "cutout": true,
+   "back": "图片：yotpo.com",
+   "serper_credits": 3
+  },
+  "new": {
+   "front": "图片：pymnts.com",
+   "front_src": "https://www.pymnts.com/news/retail/2022/attention-kmart-shoppers-only-3-stores-left-united-states-after-april-",
+   "cutout": true,
+   "back": "图片：yotpo.com",
+   "serper_credits": 3
+  }
+ },
+ {
+  "post": "20261223-0211-italy-s-bid-for-eu-backed-",
+  "front_query": "Telecom Italia TIM headquarters",
+  "bg_query": "Poste Italiane headquarters Rome",
+  "face": "",
+  "old": {
+   "front": "图片：bloomberg.com",
+   "front_src": "https://www.bloomberg.com/news/articles/2024-04-05/telecom-italia-signs-1-5-billion-bridge-loan-for-refinancin",
+   "cutout": true,
+   "back": "图片：corip.it",
+   "serper_credits": 2
+  },
+  "new": {
+   "front": "图片：archdaily.com",
+   "front_src": "https://www.archdaily.com/1000267/in-conversation-with-chatgpt-can-ai-design-a-building",
+   "cutout": true,
+   "back": "图片：corip.it",
+   "serper_credits": 5
+  }
+ }
+]
