@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-30T23:18:05+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52778520280",
+ "generated_myt": "2026-12-30T23:21:30+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52779430015",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-30T23:16:29+08:00",
-   "secs": 21.5,
-   "action": "Picked: Explainer: What we know about the hack that hit Google's AI models (4 outlet(s), AI: security 4/5)",
-   "story_id": "20261230-2316-explainer-what-we-know-about-the-hack-th"
+   "last_myt": "2026-12-30T23:21:30+08:00",
+   "secs": 14.8,
+   "action": "32/32 feeds ok · 7 candidate(s), AI judge: none approved | Investors eye space as extension of: not breaking, analysis, fit 2, 4 outlet(s) | AI will bring ‘magi",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T17:07:37+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261230-1705-about-246-000-individuals-had-healthier"
-  },
   {
    "at": "2026-12-30T17:11:46+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261230-2316-explainer-what-we-know-about-the-hack-th"
+  },
+  {
+   "at": "2026-12-30T23:21:30+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 7 candidate(s), AI judge: none approved | Investors eye space as extension of: not breaking, analysis, fit 2, 4 outlet(s) | AI will bring ‘magi",
+   "secs": 14.8,
+   "story_id": null
   }
  ]
 }
