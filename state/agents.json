@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-30T16:01:54+08:00",
+ "generated_myt": "2026-12-30T16:02:13+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52706318841",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261230-1550-oracle-lines-up-to-15-7-billion-from-bro"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-30T15:42:45+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-30T16:02:13+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261230-1540-singapore-banks-to-compensate-customers"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhkLSUejow4/",
+   "story_id": "20261230-1550-oracle-lines-up-to-15-7-billion-from-bro"
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T08:26:05+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Australian writer who won multiple : not breaking, analysis, fit 2, 2 outlet(s) | New AI tool spots h",
-   "secs": 15.2,
-   "story_id": null
-  },
   {
    "at": "2026-12-30T08:31:26+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 3.3,
+   "story_id": "20261230-1550-oracle-lines-up-to-15-7-billion-from-bro"
+  },
+  {
+   "at": "2026-12-30T16:02:13+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhkLSUejow4/",
+   "secs": null,
    "story_id": "20261230-1550-oracle-lines-up-to-15-7-billion-from-bro"
   }
  ]
