@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is that RFEF confirmed a cyberattack on its Fenix licence platform.",
+ "slide_plan_reason": "One confirmed fact: RFEF said its Fenix licence platform was hit by a cyberattack; photo changed to avoid logo clutter.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "西班牙足协\n遭网络攻击\n执照平台受影响",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Ciudad del Fútbol Las Rozas",
+   "bg_query": "Dirección General de Tráfico Madrid",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "马德里，12月30日 —— 西班牙足球总会（RFEF）周三表示，其遭到网络攻击，影响了管理执照的平台。",
+  "RFEF 在声明中说，受影响的是 Fenix，即负责管理执照和会籍的平台。攻击已向西班牙数据保护机构通报。",
+  "RFEF 警告，系统逐步恢复期间会出现延误。",
+  "此前，西班牙警方周三表示，一名在巴塞罗那被捕的中国籍男子涉嫌使用 AI 工具攻击西班牙国家交通部门，可能也与其他公共机构和战略企业的黑客攻击有关。Reuters 未能联系到嫌疑人的律师置评。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "RFEF said it suffered a cyberattack affecting licence platform",
+   "verbatim": "The Spanish football federation (RFEF) said on Wednesday it had suffered a cyberattack which affected its platform for managing licences.",
+   "url": "https://www.channelnewsasia.com/business/spains-football-federation-says-it-suffered-cyberattack-6743701"
+  },
+  {
+   "claim": "Fenix affected, reported to data protection agency",
+   "verbatim": "The attack, which was reported to the Spanish data protection agency, had affected Fenix, the football federation's platform that manages licences and affiliations",
+   "url": "https://www.channelnewsasia.com/business/spains-football-federation-says-it-suffered-cyberattack-6743701"
+  },
+  {
+   "claim": "Warned of delays",
+   "verbatim": "It warned of delays as it gradually restores the system.",
+   "url": "https://www.channelnewsasia.com/business/spains-football-federation-says-it-suffered-cyberattack-6743701"
+  },
+  {
+   "claim": "Chinese man arrested in Barcelona",
+   "verbatim": "a Chinese man arrested in Barcelona on suspicion of using an AI tool to carry out a cyberattack on Spain's national traffic authority could have been responsible for hacks of other public bodies and strategic companies.",
+   "url": "https://www.channelnewsasia.com/business/spains-football-federation-says-it-suffered-cyberattack-6743701"
+  },
+  {
+   "claim": "No lawyer comment",
+   "verbatim": "Reuters could not reach a lawyer for the suspect for comment.",
+   "url": "https://www.channelnewsasia.com/business/spains-football-federation-says-it-suffered-cyberattack-6743701"
+  }
+ ]
+}

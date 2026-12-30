@@ -1,0 +1,43 @@
+{
+ "key": "cyberattack-federation-football-spain-suffered",
+ "score": 17.5,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.5,
+ "headline": "Spain's football federation says it suffered a cyberattack",
+ "first_seen": "2026-12-30T20:10:59+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Spain's football federation says it suffered a cyberattack",
+   "url": "https://www.channelnewsasia.com/business/spains-football-federation-says-it-suffered-cyberattack-6743701",
+   "date": "2026-12-30T20:10:59+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--C0APWwlm--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-30T201059Z_2_LYNXMPEMBT18I_RTROPTP_3_NETHERLANDS-CYBER-BANKS.JPG?itok=htkjlEDS",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Straits Times Tech",
+   "title": "Spain's football federation says it suffered a cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOVFjUFZ5Q3NETU96QksxamZQV28wZnJndHRzcWd6MWRJLUxNVzJpRlZ4S1ppM29qZ1Q2VTJjT3JON1ItME9ZOFp4UThBSUVRLVduVVNRLWVoVWY1V3VWV0xsOXBYTjZaSVdtLUdNc2NJbm5iSjFIbWlGcEdRcHZ2S3ZjQm9aS1ZEVFBlejBDUVl1TGdqYTdsdlduSHRRMWxNek1V?oc=5",
+   "date": "2026-12-30T20:11:00+00:00",
+   "summary": "Spain's football federation says it suffered a cyberattack The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Spain's football federation reports a fresh cyberattack.",
+  "outlets": 2
+ }
+}

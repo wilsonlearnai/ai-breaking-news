@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-31T04:02:02+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52829012375",
+ "generated_myt": "2026-12-31T04:42:58+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52835720161",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-31T04:02:02+08:00",
-   "secs": 23.9,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-31T04:41:38+08:00",
+   "secs": 43.0,
+   "action": "Picked: Spain's football federation says it suffered a cyberattack (2 outlet(s), AI: security 3/5)",
+   "story_id": "20261231-0440-spain-s-football-federation-says-it-suff"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-31T03:57:19+08:00",
+   "last_myt": "2026-12-31T04:42:30+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261231-0355-spacex-tesla-lose-anthropic-ai-access-af"
+   "story_id": "20261231-0440-spain-s-football-federation-says-it-suff"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-31T03:57:19+08:00",
+   "last_myt": "2026-12-31T04:41:52+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261231-0355-spacex-tesla-lose-anthropic-ai-access-af"
+   "story_id": "20261231-0440-spain-s-football-federation-says-it-suff"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-31T03:57:05+08:00",
-   "secs": 11.4,
+   "last_myt": "2026-12-31T04:42:16+08:00",
+   "secs": 12.8,
    "action": "Rendered 1 slides",
-   "story_id": "20261231-0355-spacex-tesla-lose-anthropic-ai-access-af"
+   "story_id": "20261231-0440-spain-s-football-federation-says-it-suff"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-31T03:57:32+08:00",
-   "secs": 3.1,
-   "action": "Fixed after 1 rewrite",
-   "story_id": "20261231-0355-spacex-tesla-lose-anthropic-ai-access-af"
+   "status": "held",
+   "last_myt": "2026-12-31T04:42:58+08:00",
+   "secs": 5.5,
+   "action": "Held: slide 1 bad_photo: The picture looks like a video screenshot. A play-button icon shows in the middle of the street, and a small red figure r",
+   "story_id": "20261231-0440-spain-s-football-federation-says-it-suff"
   },
   "publisher": {
    "status": "ok",
@@ -46,62 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T22:06:20+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none approved | Investors eye space as extension of: not breaking, analysis, fit 2, 4 outlet(s) | AI will bring ‘magi",
-   "secs": 29.0,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-30T22:11:15+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 7 candidate(s), AI judge: none approved | Investors eye space as extension of: not breaking, analysis, fit 2, 4 outlet(s) | AI will bring ‘magi",
-   "secs": 20.6,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-30T23:06:35+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 8 candidate(s), AI judge: none approved | Investors eye space as extension of: not breaking, analysis, fit 2, 4 outlet(s) | Explainer: What we ",
-   "secs": 24.9,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-30T23:16:29+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Explainer: What we know about the hack that hit Google's AI models (4 outlet(s), AI: security 4/5)",
-   "secs": 21.5,
-   "story_id": "20261230-2316-explainer-what-we-know-about-the-hack-th"
-  },
-  {
-   "at": "2026-12-30T23:16:47+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · Google confirmed a hacker stole code from two Gemini 4 models, a concrete and striking fact. · One standalone fact: Google s",
-   "secs": 13.5,
-   "story_id": "20261230-2316-explainer-what-we-know-about-the-hack-th"
-  },
-  {
-   "at": "2026-12-30T23:16:47+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261230-2316-explainer-what-we-know-about-the-hack-th"
-  },
-  {
-   "at": "2026-12-30T23:17:12+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 14.5,
-   "story_id": "20261230-2316-explainer-what-we-know-about-the-hack-th"
-  },
   {
    "at": "2026-12-30T23:17:17+08:00",
    "agent": "reviewer",
@@ -525,6 +469,62 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 23.9,
    "story_id": null
+  },
+  {
+   "at": "2026-12-31T04:41:38+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Spain's football federation says it suffered a cyberattack (2 outlet(s), AI: security 3/5)",
+   "secs": 43.0,
+   "story_id": "20261231-0440-spain-s-football-federation-says-it-suff"
+  },
+  {
+   "at": "2026-12-31T04:41:52+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is that the Spanish football federation (RFEF) confirmed a cyberattack on · One confirmed fact: R",
+   "secs": 8.1,
+   "story_id": "20261231-0440-spain-s-football-federation-says-it-suff"
+  },
+  {
+   "at": "2026-12-31T04:41:52+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261231-0440-spain-s-football-federation-says-it-suff"
+  },
+  {
+   "at": "2026-12-31T04:42:16+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 12.8,
+   "story_id": "20261231-0440-spain-s-football-federation-says-it-suff"
+  },
+  {
+   "at": "2026-12-31T04:42:20+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The picture area is covered by overlapping logos: a large RFEF logo on the building, a second RFEF ba",
+   "secs": 3.9,
+   "story_id": "20261231-0440-spain-s-football-federation-says-it-suff"
+  },
+  {
+   "at": "2026-12-31T04:42:30+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261231-0440-spain-s-football-federation-says-it-suff"
+  },
+  {
+   "at": "2026-12-31T04:42:58+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Held: slide 1 bad_photo: The picture looks like a video screenshot. A play-button icon shows in the middle of the street, and a small red figure r",
+   "secs": 5.5,
+   "story_id": "20261231-0440-spain-s-football-federation-says-it-suff"
   }
  ]
 }

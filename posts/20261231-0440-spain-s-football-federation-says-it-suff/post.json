@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "31 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "西班牙足协\n遭网络攻击\n执照平台受影响",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261231-0440-spain-s-football-federation-says-it-suff/web_4f943f61.jpg",
+   "credit": "图片：goal.com",
+   "_src": "https://www.goal.com/es/noticias/asi-es-la-ciudad-del-futbol-de-las-rozas-la-casa-de-la-seleccion-espanola-que-utilizara-boca-en-madrid/1mipw2xvyfes11faob0df6onu",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261231-0440-spain-s-football-federation-says-it-suff/web_e929a5b0.jpg",
+   "bg_credit": "背景：blog.eurolloyd.es",
+   "_bg_src": "https://blog.eurolloyd.es/la-direccion-general-de-trafico-cumple-65-anos/",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261231-0440-spain-s-football-federation-says-it-suff/cut_main.png"
+  }
+ ]
+}

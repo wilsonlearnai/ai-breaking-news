@@ -1,18 +1,4 @@
 {
- "billion-chocolate-corner-fueled-micron": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Feature on Rust Belt town and Micron's investment; not new event.",
-  "outlets": 1
- },
- "consent-immigration-refugees-verification-without": {
-  "breaking": true,
-  "type": "analysis",
-  "audience_fit": 3,
-  "reason": "Guardian report: UK Home Office used child refugees' images without consent to test biased AI age checks.",
-  "outlets": 1
- },
  "centres-former-mongolian-pacific-powering": {
   "breaking": false,
   "type": "analysis",
@@ -2097,6 +2083,20 @@
   "type": "deal",
   "audience_fit": 4,
   "reason": "Report of SpaceX/Tesla losing Anthropic AI access; Musk disputes, says resolved.",
+  "outlets": 2
+ },
+ "cyberattack-federation-football-spain-suffered": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Spain's football federation reports a fresh cyberattack.",
+  "outlets": 2
+ },
+ "domyn-gigafactory-host-italy-leads": {
+  "breaking": false,
+  "type": "deal",
+  "audience_fit": 2,
+  "reason": "Italian bid for EU AI gigafactory; regional bid, not a decision.",
   "outlets": 2
  }
 }

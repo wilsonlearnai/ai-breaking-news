@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-31T04:35+08:00",
+ "generated_myt": "2026-12-31T04:40+08:00",
  "top": [
   {
    "key": "altman-congress-hearing-musk-zuckerberg",
@@ -7,13 +7,6 @@
    "score": 52,
    "bar": 12,
    "outlets": 8
-  },
-  {
-   "key": "cyberattacks-energy-firms-italy-surge",
-   "headline": "Italy reports surge in cyberattacks on banks, energy and IT firms",
-   "score": 35,
-   "bar": 12,
-   "outlets": 5
   },
   {
    "key": "access-anthropic-musk-restored-spacex",
@@ -33,6 +26,13 @@
    "key": "compensation-cyberattacks-losses-pledge-singapore",
    "headline": "Singapore banks pledge compensation for losses from cyberattacks",
    "score": 34,
+   "bar": 12,
+   "outlets": 5
+  },
+  {
+   "key": "google-hack-hit-know-models",
+   "headline": "What we know about the hack that hit Google's AI models",
+   "score": 31,
    "bar": 12,
    "outlets": 5
   }

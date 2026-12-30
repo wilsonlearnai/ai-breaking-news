@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and the hook is clear. The picture needs replacing: it is a video screenshot with a play icon and a doubled, ghosted building.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture looks like a video screenshot. A play-button icon shows in the middle of the street, and a small red figure runs in front of the building. The front photo is also pasted over a background image with a visible offset, so the building looks doubled and ghosted, with a floating sign band and hard edges.",
+   "fix": "Use one clean, sharp photo of the Ciudad del Fútbol building or RFEF HQ with no play icon, no player and no overlaid second image."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
