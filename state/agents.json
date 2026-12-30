@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-31T02:56:30+08:00",
+ "generated_myt": "2026-12-31T02:56:50+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52817018259",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "ok",
-   "last_myt": "2026-12-31T02:09:16+08:00",
+   "last_myt": "2026-12-31T02:56:50+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhlQv7fjyia/",
-   "story_id": "20261231-0206-weaknesses-in-maybank-singapore-s-authen"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhlWNDToS3p/",
+   "story_id": "20261231-0251-anthropic-saw-unsuccessful-hacking-attem"
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T20:17:46+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 38.0,
-   "story_id": "20261230-2016-meta-drops-appeal-against-25-million-fin"
-  },
   {
    "at": "2026-12-30T20:17:53+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Fixed after 1 rewrite",
    "secs": 3.5,
+   "story_id": "20261231-0251-anthropic-saw-unsuccessful-hacking-attem"
+  },
+  {
+   "at": "2026-12-31T02:56:50+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhlWNDToS3p/",
+   "secs": null,
    "story_id": "20261231-0251-anthropic-saw-unsuccessful-hacking-attem"
   }
  ]
