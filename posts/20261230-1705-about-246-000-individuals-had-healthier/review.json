@@ -1,0 +1,28 @@
+{
+ "pass": false,
+ "summary": "The poster has one major problem: a faint credit line overlaps the last headline line, which sits too close to the bottom edge. The headline hook is also fragmented, a minor issue. The building photo fits the story and nothing else is wrong. I ignored the automatic 2-3 line headline rule, as instructed.",
+ "issues": [
+  {
+   "slide": 0,
+   "kind": "fact_check",
+   "severity": "major",
+   "detail": "Checker: poster headline must be 2-3 lines",
+   "fix": "change the slide so this rule passes, using only the sources"
+  },
+  {
+   "slide": 0,
+   "kind": "text_cut",
+   "severity": "major",
+   "detail": "A faint source/credit line runs across the bottom headline line '数据被访问' and overlaps the characters. That line also sits very close to the bottom edge of the poster.",
+   "fix": "Move the source credit out of the headline area, below it or into a clear margin. Add bottom padding so the last headline line is fully readable and not near the edge."
+  },
+  {
+   "slide": 0,
+   "kind": "weak_hook",
+   "severity": "minor",
+   "detail": "The headline is split into fragments ('NHG Health / 24.6万人 / Healthier SG / 数据被访问'). The English program name sits in the middle and breaks the sentence, so the striking fact (who was affected and what happened) is hard to read at a glance.",
+   "fix": "Rewrite as 2-3 lines that read as one sentence, for example 'NHG Health 24.6万人数据被访问' with Healthier SG on its own line."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

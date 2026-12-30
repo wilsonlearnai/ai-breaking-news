@@ -1,0 +1,92 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The new number, 24.6万 people with Healthier SG data accessed, is the one fact that stands alone.",
+ "slide_plan_reason": "One poster states that NHG Health confirmed 24.6万 people had health data accessed.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "NHG Health\n24.6万人健康资料\n遭未经授权访问",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / The Straits Times",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "NHG Health Singapore",
+   "bg_query": "Healthier SG Singapore",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "新加坡，12月30日 —— NHG Health 与 Synapxe 表示,约 24.6万 人的健康资料在 NHG Health 的网络安全事件中被未经授权访问。",
+  "被访问的资料包括血压、血糖和胆固醇读数等 Healthier SG 筛查结果,以及运动计划、体重管理计划和疫苗接种资料。",
+  "NHG Health 与 Synapxe 称,病人医疗记录存放在另外的系统,没有被访问。进一步调查显示,未经授权的访问来自海外 IP 地址,这些地址滥用了与供应商服务相关的合法 session key。",
+  "此前,NHG Health 在12月24日表示,约 110万 人的个人资料受影响,包括 NRIC 号码和慢性病行政代码。",
+  "NHG Health 正在联系这 24.6万 名病人。",
+  "来源:CNA / The Straits Times"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "About 246,000 people had health information accessed",
+   "verbatim": "The health information of about 246,000 people, including vaccination information and screening results, was also accessed without authorisation",
+   "url": "https://www.channelnewsasia.com/singapore/nhg-health-cybersecurity-incident-data-breach-6742701"
+  },
+  {
+   "claim": "Healthier SG info of 246,000 accessed",
+   "verbatim": "out of those affected, about 246,000 people also had their Healthier SG-related information accessed.",
+   "url": "https://www.channelnewsasia.com/singapore/nhg-health-cybersecurity-incident-data-breach-6742701"
+  },
+  {
+   "claim": "Screening results types",
+   "verbatim": "This included Healthier SG screening results such as blood pressure, blood glucose and cholesterol readings",
+   "url": "https://www.channelnewsasia.com/singapore/nhg-health-cybersecurity-incident-data-breach-6742701"
+  },
+  {
+   "claim": "Exercise and weight plans accessed",
+   "verbatim": "Health goals and activities, such as exercise plans and weight management plans, as well as vaccination information, were also accessed.",
+   "url": "https://www.channelnewsasia.com/singapore/nhg-health-cybersecurity-incident-data-breach-6742701"
+  },
+  {
+   "claim": "Medical records not accessed",
+   "verbatim": "patient medical records held in separate systems used for clinical care and which were not accessed",
+   "url": "https://www.channelnewsasia.com/singapore/nhg-health-cybersecurity-incident-data-breach-6742701"
+  },
+  {
+   "claim": "Overseas IP addresses misused session key",
+   "verbatim": "traced the unauthorised access to overseas Internet Protocol (IP) addresses that misused a legitimate session key associated with a vendor service.",
+   "url": "https://www.channelnewsasia.com/singapore/nhg-health-cybersecurity-incident-data-breach-6742701"
+  },
+  {
+   "claim": "Dec 24 disclosure of 1.1 million",
+   "verbatim": "the personal data of about 1.1 million people, including NRIC numbers and administrative codes for chronic diseases, was affected",
+   "url": "https://www.channelnewsasia.com/singapore/nhg-health-cybersecurity-incident-data-breach-6742701"
+  },
+  {
+   "claim": "Dec 24 date",
+   "verbatim": "NHG Health said on Dec 24 that it was investigating a cybersecurity incident",
+   "url": "https://www.channelnewsasia.com/singapore/nhg-health-cybersecurity-incident-data-breach-6742701"
+  },
+  {
+   "claim": "Contacting patients",
+   "verbatim": "The healthcare provider is contacting the 246,000 patients to inform them and address any concerns.",
+   "url": "https://www.channelnewsasia.com/singapore/nhg-health-cybersecurity-incident-data-breach-6742701"
+  }
+ ]
+}

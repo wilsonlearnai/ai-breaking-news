@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-30T17:01:42+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52716831973",
+ "generated_myt": "2026-12-30T17:07:31+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52717584458",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-30T17:01:42+08:00",
-   "secs": 25.9,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | AI agents could be ",
-   "story_id": null
+   "last_myt": "2026-12-30T17:06:18+08:00",
+   "secs": 26.3,
+   "action": "Picked: About 246,000 individuals had Healthier SG info leaked from NHG Health’s system (2 outlet(s), AI: security 4/5)",
+   "story_id": "20261230-1705-about-246-000-individuals-had-healthier"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-30T16:57:12+08:00",
+   "last_myt": "2026-12-30T17:07:25+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261230-1655-ntuc-health-hit-by-cybersecurity-inciden"
+   "story_id": "20261230-1705-about-246-000-individuals-had-healthier"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-30T16:56:24+08:00",
+   "last_myt": "2026-12-30T17:07:25+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261230-1655-ntuc-health-hit-by-cybersecurity-inciden"
+   "story_id": "20261230-1705-about-246-000-individuals-had-healthier"
   },
   "designer": {
    "status": "held",
-   "last_myt": "2026-12-30T16:57:17+08:00",
-   "secs": 4.4,
+   "last_myt": "2026-12-30T17:07:30+08:00",
+   "secs": 5.5,
    "action": "no real photo found for the poster",
-   "story_id": "20261230-1655-ntuc-health-hit-by-cybersecurity-inciden"
+   "story_id": "20261230-1705-about-246-000-individuals-had-healthier"
   },
   "reviewer": {
    "status": "error",
-   "last_myt": "2026-12-30T16:57:17+08:00",
+   "last_myt": "2026-12-30T17:07:31+08:00",
    "secs": 0.0,
    "action": "Review failed: no slides to review",
-   "story_id": "20261230-1655-ntuc-health-hit-by-cybersecurity-inciden"
+   "story_id": "20261230-1705-about-246-000-individuals-had-healthier"
   },
   "publisher": {
    "status": "held",
@@ -46,78 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T12:16:20+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s)",
-   "secs": 15.8,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-30T12:55:53+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "24/32 feeds ok · 2 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | Australian writer w",
-   "secs": 573.2,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-30T13:01:28+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s)",
-   "secs": 19.7,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-30T14:11:25+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | AI growth, rising i",
-   "secs": 24.8,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-30T14:26:33+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: China blames Taiwan for betraying its own interests over US chip bill (3 outlet(s), AI: policy 4/5)",
-   "secs": 24.2,
-   "story_id": "20261230-1426-china-blames-taiwan-for-betraying-its-ow"
-  },
-  {
-   "at": "2026-12-30T14:27:00+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is China's Dec 30 accusation that Taiwan betrayed its own interests over · One poster states Chin",
-   "secs": 22.5,
-   "story_id": "20261230-1426-china-blames-taiwan-for-betraying-its-ow"
-  },
-  {
-   "at": "2026-12-30T14:27:00+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261230-1426-china-blames-taiwan-for-betraying-its-ow"
-  },
-  {
-   "at": "2026-12-30T14:27:30+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 20.4,
-   "story_id": "20261230-1426-china-blames-taiwan-for-betraying-its-ow"
-  },
-  {
-   "at": "2026-12-30T14:27:34+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The fab building is a rough cut-out pasted over the press-conference photo. It floats at an odd angle",
-   "secs": 4.0,
-   "story_id": "20261230-1426-china-blames-taiwan-for-betraying-its-ow"
-  },
   {
    "at": "2026-12-30T14:27:44+08:00",
    "agent": "writer",
@@ -525,6 +453,78 @@
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | AI agents could be ",
    "secs": 25.9,
    "story_id": null
+  },
+  {
+   "at": "2026-12-30T17:06:18+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: About 246,000 individuals had Healthier SG info leaked from NHG Health’s system (2 outlet(s), AI: security 4/5)",
+   "secs": 26.3,
+   "story_id": "20261230-1705-about-246-000-individuals-had-healthier"
+  },
+  {
+   "at": "2026-12-30T17:06:35+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The new number, 24.6万 people with Healthier SG data accessed, is the one fact that stands alone. · One poster states that NH",
+   "secs": 10.8,
+   "story_id": "20261230-1705-about-246-000-individuals-had-healthier"
+  },
+  {
+   "at": "2026-12-30T17:06:35+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - poster headline must be 2-3 lines",
+   "secs": 0.0,
+   "story_id": "20261230-1705-about-246-000-individuals-had-healthier"
+  },
+  {
+   "at": "2026-12-30T17:07:08+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 19.9,
+   "story_id": "20261230-1705-about-246-000-individuals-had-healthier"
+  },
+  {
+   "at": "2026-12-30T17:07:16+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: poster headline must be 2-3 lines; slide 0 text_cut: A faint source/credit line runs across",
+   "secs": 7.4,
+   "story_id": "20261230-1705-about-246-000-individuals-had-healthier"
+  },
+  {
+   "at": "2026-12-30T17:07:25+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261230-1705-about-246-000-individuals-had-healthier"
+  },
+  {
+   "at": "2026-12-30T17:07:25+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261230-1705-about-246-000-individuals-had-healthier"
+  },
+  {
+   "at": "2026-12-30T17:07:30+08:00",
+   "agent": "designer",
+   "status": "held",
+   "action": "no real photo found for the poster",
+   "secs": 5.5,
+   "story_id": "20261230-1705-about-246-000-individuals-had-healthier"
+  },
+  {
+   "at": "2026-12-30T17:07:31+08:00",
+   "agent": "reviewer",
+   "status": "error",
+   "action": "Review failed: no slides to review",
+   "secs": 0.0,
+   "story_id": "20261230-1705-about-246-000-individuals-had-healthier"
   }
  ]
 }

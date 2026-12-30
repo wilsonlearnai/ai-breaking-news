@@ -1,0 +1,43 @@
+{
+ "key": "health-healthier-individuals-leaked-system",
+ "score": 18.9,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.1,
+ "headline": "About 246,000 individuals had Healthier SG info leaked from NHG Health’s system",
+ "first_seen": "2026-12-30T09:00:00+00:00",
+ "sources": [
+  {
+   "outlet": "Straits Times Tech",
+   "title": "About 246,000 individuals had Healthier SG info leaked from NHG Health’s system",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcEFnMTJnRGtZUnVFaDItdm82UDBteW5SekxWRkR3bE5qbHNpYW9DVzlibkwyR3o1Q2tGcUdGNjdCLW9wME9FTVVHN1ZwMHNRallZeHQtRElNNTFEZlRlZGd4aTNIZk5sdWRtRDl3b2xBVV9lSDlxY0JSbU1mS1IySHBXQ3hVSngzQ09TbjRuVGd3NTVVb2JGS0hNWW56RURGTFdCdVdTYTFYOUpPZVd4WlJSczdtOUZZMEx3a29zS3Q?oc=5",
+   "date": "2026-12-30T09:00:00+00:00",
+   "summary": "About 246,000 individuals had Healthier SG info leaked from NHG Health’s system The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.58
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "NHG Health data breach: Healthier SG information of 246,000 people, including screening results, also accessed",
+   "url": "https://www.channelnewsasia.com/singapore/nhg-health-cybersecurity-incident-data-breach-6742701",
+   "date": "2026-12-30T09:00:05+00:00",
+   "summary": "NHG Health said last week that the personal data of about 1.1 million people had been accessed in a cybersecurity incident involving its customer relationship management system.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--uQpKJNUa--/c_crop,h_1125,w_2000,x_0,y_238/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/10/13/_wal7822.jpg?itok=gsUsdrEO",
+   "readable": true,
+   "rel": 0.58
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "New update: 246,000 Healthier SG records leaked in NHG Health data breach, Singapore.",
+  "outlets": 2
+ }
+}

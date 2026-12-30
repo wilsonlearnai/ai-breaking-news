@@ -1,11 +1,4 @@
 {
- "anthropic-confirms-cyberattack-second-startup": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 4,
-  "reason": "Mercor confirms second cyberattack this year, following Anthropic pause.",
-  "outlets": 2
- },
  "chairman-entire-military-oversight-scrutiny": {
   "breaking": false,
   "type": "analysis",
@@ -2098,5 +2091,12 @@
   "audience_fit": 1,
   "reason": "Feature on UK nostalgia networks and disinformation; not a new event.",
   "outlets": 1
+ },
+ "health-healthier-individuals-leaked-system": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "New update: 246,000 Healthier SG records leaked in NHG Health data breach, Singapore.",
+  "outlets": 2
  }
 }
