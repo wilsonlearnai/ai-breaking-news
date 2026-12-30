@@ -1,11 +1,4 @@
 {
- "information-microsoft-quarterly-sharply-subscriber": {
-  "breaking": true,
-  "type": "market",
-  "audience_fit": 4,
-  "reason": "Report says Microsoft 365 Copilot subscriber growth slowed sharply; key AI revenue signal.",
-  "outlets": 2
- },
  "finance-google-insights.-instant-market": {
   "breaking": false,
   "type": "launch",
@@ -2097,6 +2090,13 @@
   "type": "security",
   "audience_fit": 5,
   "reason": "Google confirms cutting-edge AI code stolen in a hack; fresh, major breach.",
+  "outlets": 1
+ },
+ "change-cyberattacks-million-transfers.-unauthorized": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Forward-looking explainer on bank cyberattack fallout; attacks' timing unclear, 'what could change in 2027' framing.",
   "outlets": 1
  }
 }

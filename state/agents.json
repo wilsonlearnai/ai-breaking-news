@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-30T09:31:19+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52655052563",
+ "generated_myt": "2026-12-30T10:11:24+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52660550859",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-30T09:31:19+08:00",
-   "secs": 19.1,
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Australian writer who won multiple : not breaking, analysis, fit 2, 2 outlet(s)",
+   "last_myt": "2026-12-30T10:11:24+08:00",
+   "secs": 25.1,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | Australian writer w",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T00:32:03+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety (3 outlet(s), AI: policy 5/5)",
-   "secs": 62.8,
-   "story_id": "20261230-0031-musk-altman-zuckerberg-and-others-to-tes"
-  },
   {
    "at": "2026-12-30T00:32:18+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Australian writer who won multiple : not breaking, analysis, fit 2, 2 outlet(s)",
    "secs": 19.1,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-30T10:11:24+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | Australian writer w",
+   "secs": 25.1,
    "story_id": null
   }
  ]
