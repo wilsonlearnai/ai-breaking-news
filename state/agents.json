@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-30T16:53:02+08:00",
+ "generated_myt": "2026-12-30T16:53:11+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52715299419",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-30T16:33:16+08:00",
+   "last_myt": "2026-12-30T16:53:11+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261230-1631-singapore-banks-pledge-compensation-for"
+   "story_id": "20261230-1651-exclusive-india-asks-banks-to-simulate-c"
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T10:17:43+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/Dhjj2_ODUm5/",
-   "secs": null,
-   "story_id": "20261230-1015-chinese-chip-designers-cva-innovation-xt"
-  },
   {
    "at": "2026-12-30T10:21:22+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "Held: slide 1 bad_photo: The photo is dominated by the RBI emblem and its wordmark, which is cropped at the top and right edge. The text reads 'RE",
    "secs": 6.0,
+   "story_id": "20261230-1651-exclusive-india-asks-banks-to-simulate-c"
+  },
+  {
+   "at": "2026-12-30T16:53:11+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261230-1651-exclusive-india-asks-banks-to-simulate-c"
   }
  ]
