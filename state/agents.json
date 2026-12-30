@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-30T17:13:17+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52718399282",
+ "generated_myt": "2026-12-30T17:16:27+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52719205347",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-30T17:11:46+08:00",
-   "secs": 27.4,
-   "action": "Picked: Chinese banks tighten payment controls after AI-powered cyberattacks, sources say (3 outlet(s), AI: security 4/5)",
-   "story_id": "20261230-1711-chinese-banks-tighten-payment-controls-a"
+   "status": "skipped",
+   "last_myt": "2026-12-30T17:16:27+08:00",
+   "secs": 31.3,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T15:41:20+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Singapore banks to compensate customers for losses arising from cybersecurity breaches: AB (2 outlet(s), AI: policy 4/5)",
-   "secs": 26.4,
-   "story_id": "20261230-1540-singapore-banks-to-compensate-customers"
-  },
   {
    "at": "2026-12-30T15:41:36+08:00",
    "agent": "writer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhkTaFoj7Aw/",
    "secs": null,
    "story_id": "20261230-1711-chinese-banks-tighten-payment-controls-a"
+  },
+  {
+   "at": "2026-12-30T17:16:27+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 31.3,
+   "story_id": null
   }
  ]
 }
