@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-30T17:12:50+08:00",
+ "generated_myt": "2026-12-30T17:13:17+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52718399282",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261230-1711-chinese-banks-tighten-payment-controls-a"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-30T17:07:37+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-30T17:13:17+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261230-1705-about-246-000-individuals-had-healthier"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhkTaFoj7Aw/",
+   "story_id": "20261230-1711-chinese-banks-tighten-payment-controls-a"
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T15:06:05+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | AI growth, rising i",
-   "secs": 15.3,
-   "story_id": null
-  },
   {
    "at": "2026-12-30T15:41:20+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good (1 small notes)",
    "secs": 4.2,
+   "story_id": "20261230-1711-chinese-banks-tighten-payment-controls-a"
+  },
+  {
+   "at": "2026-12-30T17:13:17+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhkTaFoj7Aw/",
+   "secs": null,
    "story_id": "20261230-1711-chinese-banks-tighten-payment-controls-a"
   }
  ]
