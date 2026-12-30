@@ -19,6 +19,7 @@ def _get(url, timeout=25):
 def _json(url):
     return json.loads(_get(url, 20))
 
+TRACE = []   # one line per source tried: query, source, candidates, how many passed (saved next to a held post so a hold can be explained)
 ERRORS = []  # search failures this run (quota, bad key...), shown in the hold reason
 
 _SERPER_CACHE = {}
@@ -150,9 +151,11 @@ def find(query, out, who_ok, helpers, exclude=(), reject=None):
     for name, fn in sources:
         try: cands = [c for c in fn() if c.get("url") and c["url"] not in exclude and c.get("page") not in exclude]
         except Exception as e:
+            TRACE.append(f"{name}: {query!r}: FAILED {str(e)[:80]}")
             print(f"imgsearch {name} failed: {str(e)[:100]}", file=sys.stderr); continue
         with ThreadPoolExecutor(6) as ex: res = list(ex.map(lambda c: _check(c, who_ok, helpers, toks, reject, 1 if name in ("serper", "serpapi") else max(2, -(-len(toks) * 3 // 5))), cands))
         scored = sorted(((r[0], c, r[1]) for c, r in zip(cands, res) if r), key=lambda x: -x[0])
+        TRACE.append(f"{name}: {query!r}: {len(cands)} candidates, {len(scored)} passed")
         if scored:
             sc, c, im = scored[0]
             p = out / f"web_{hashlib.md5(c['url'].encode()).hexdigest()[:8]}.jpg"; im.thumbnail((2400, 2400)); im.save(p, quality=90)

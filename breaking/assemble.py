@@ -302,7 +302,7 @@ def main():
                 sl["outage_panel"] = True; slides.append(sl); continue
             if not fph:
                 if imgsearch_errors(): print("SEARCH_ERROR:", "; ".join(imgsearch_errors()[:2]), file=sys.stderr)
-                print("POSTER_NO_PHOTO: no real photo found for this poster; held", file=sys.stderr); sys.exit(3)
+                import imgsearch as _is; (out / "imgsearch_trace.json").write_text(json.dumps(_is.TRACE, indent=1)); print("POSTER_NO_PHOTO: no real photo found for this poster; held", file=sys.stderr); sys.exit(3)
             sl.update(cutout_kind=s.get("front_kind") or "object", photo=fph["path"], credit=fph["credit"], _src=fph["_src"], crop=[100, 50, 15] if fph.get("face") else [100, 50, 50])
             if bph and cut:  # overlay: related image under the whole, un-faded cut-out subject
                 sl.update(bg=bph["path"], bg_credit=bph["credit"].replace("图片：", "背景：", 1), _bg_src=bph["_src"], cutout=cut)
@@ -345,7 +345,7 @@ def main():
         elif lay == "photo":
             sl["layout"] = "text"
         if lay == "poster" and not ph:  # no face, no article photo, no web photo: never a number-only panel (Wilson, 12 Dec): hold the story
-            print("POSTER_NO_PHOTO: no real photo found for this poster; held", file=sys.stderr); sys.exit(3)
+            import imgsearch as _is; (out / "imgsearch_trace.json").write_text(json.dumps(_is.TRACE, indent=1)); print("POSTER_NO_PHOTO: no real photo found for this poster; held", file=sys.stderr); sys.exit(3)
         if lay == "poster" and ph and ph.get("fit") != "contain":  # main subject in front (person, plane, passport, building...), a different related real image faintly behind
             bg = next((p for p in pool if p is not ph and not p.get("who") and p.get("fit") != "contain"), None)
             if bg:
