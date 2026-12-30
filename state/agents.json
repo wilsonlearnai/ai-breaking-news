@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-30T21:31:23+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52760199134",
+ "generated_myt": "2026-12-30T22:06:20+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52766046952",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-30T21:31:23+08:00",
-   "secs": 23.7,
-   "action": "32/32 feeds ok · 7 candidate(s), AI judge: none approved | Investors eye space as extension of: not breaking, analysis, fit 2, 4 outlet(s) | AI will bring ‘magi",
+   "last_myt": "2026-12-30T22:06:20+08:00",
+   "secs": 29.0,
+   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none approved | Investors eye space as extension of: not breaking, analysis, fit 2, 4 outlet(s) | AI will bring ‘magi",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T16:57:23+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20261230-1655-ntuc-health-hit-by-cybersecurity-inciden"
-  },
   {
    "at": "2026-12-30T17:01:42+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 7 candidate(s), AI judge: none approved | Investors eye space as extension of: not breaking, analysis, fit 2, 4 outlet(s) | AI will bring ‘magi",
    "secs": 23.7,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-30T22:06:20+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 6 candidate(s), AI judge: none approved | Investors eye space as extension of: not breaking, analysis, fit 2, 4 outlet(s) | AI will bring ‘magi",
+   "secs": 29.0,
    "story_id": null
   }
  ]
