@@ -1,17 +1,17 @@
 {
- "generated_myt": "2026-12-31T03:25+08:00",
+ "generated_myt": "2026-12-31T03:31+08:00",
  "top": [
   {
-   "key": "altman-congress-face-hearing-zuckerberg",
+   "key": "altman-congress-hearing-musk-zuckerberg",
    "headline": "Musk, Zuckerberg, Altman to face US Congress AI hearing",
    "score": 60,
    "bar": 12,
    "outlets": 9
   },
   {
-   "key": "banks-cyberattacks-energy-firms-surge",
+   "key": "cyberattacks-energy-firms-italy-surge",
    "headline": "Italy reports surge in cyberattacks on banks, energy and IT firms",
-   "score": 35.0,
+   "score": 35,
    "bar": 12,
    "outlets": 5
   },
@@ -25,7 +25,7 @@
   {
    "key": "anthropic-covertly-spacex-times-train",
    "headline": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
-   "score": 32.5,
+   "score": 32.4,
    "bar": 12,
    "outlets": 4
   },
