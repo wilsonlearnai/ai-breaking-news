@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-30T11:02:47+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52667374098",
+ "generated_myt": "2026-12-30T11:06:01+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52668032240",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-30T11:01:26+08:00",
-   "secs": 25.0,
-   "action": "Picked: Oracle borrowing up to $16 billion to buy OpenAI's jalapeño chips, the Information reports (3 outlet(s), AI: deal 4/5)",
-   "story_id": "20261230-1101-oracle-borrowing-up-to-16-billion-to-buy"
+   "last_myt": "2026-12-30T11:06:01+08:00",
+   "secs": 14.4,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | Australian writer w",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T00:42:50+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261230-0041-us-house-panel-sets-february-hearing-wit"
-  },
   {
    "at": "2026-12-30T00:42:50+08:00",
    "agent": "checker",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261230-1101-oracle-borrowing-up-to-16-billion-to-buy"
+  },
+  {
+   "at": "2026-12-30T11:06:01+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Asian bank cyberattacks led to $20 : not breaking, analysis, fit 3, 1 outlet(s) | Australian writer w",
+   "secs": 14.4,
+   "story_id": null
   }
  ]
 }
