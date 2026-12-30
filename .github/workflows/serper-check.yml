@@ -19,6 +19,7 @@ jobs:
       - name: Check Serper
         env:
           SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
+          DIAG: "1"
         run: |
           mkdir -p docs/previews/_igcheck
           F=$(git diff --name-only HEAD~1 HEAD -- 'dryrun-requests/serpercheck-*.json' | tail -1); export REQ="$F"
@@ -42,6 +43,14 @@ jobs:
                   rj = assemble.recently_used if mode == "plain" else (lambda im: assemble.recently_used(im) or not __import__("cutout").usable(im, None))
                   res = imgsearch.find(q, "/tmp/o", False, (assemble.fetch, assemble.flat_card, assemble.n_faces), set(), rj)
                   print(q, mode, "->", res and {x: res[x] for x in ("credit", "_src", "score")})
+          if os.environ.get("DIAG"):
+              for q in qs:
+                  toks = imgsearch.tokens(q); print("DIAG", q, "tokens", toks)
+                  for src, fn in (("serper", lambda: imgsearch.serper(q, k)), ("commons", lambda: imgsearch.commons(q)), ("openverse", lambda: imgsearch.openverse(q))):
+                      try: cs = fn()
+                      except Exception as e: print("  ", src, "ERR", str(e)[:80]); continue
+                      print("  ", src, len(cs), "results;", "hits per result:", [sum(1 for t in toks if t in (c["text"] + " " + (c["url"] or "") + " " + (c.get("page") or "")).lower()) for c in cs])
+                      for c in cs[:6]: print("      ", c["w"], "x", c["h"], c["text"][:70], "|", (c["url"] or "")[:70])
           print("errors:", imgsearch.ERRORS)
           PY
           git config user.name "breaking-news-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
