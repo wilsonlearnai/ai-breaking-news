@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-31T06:46+08:00",
+ "generated_myt": "2026-12-31T06:51+08:00",
  "top": [
   {
    "key": "altman-congress-face-hearing-zuckerberg",
@@ -7,13 +7,6 @@
    "score": 52,
    "bar": 12,
    "outlets": 8
-  },
-  {
-   "key": "anthropic-dispute-spacex-tainted-tesla",
-   "headline": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
-   "score": 35,
-   "bar": 12,
-   "outlets": 4
   },
   {
    "key": "chief-comments-humans-leaked-stupid",
@@ -28,6 +21,13 @@
    "score": 34,
    "bar": 12,
    "outlets": 5
+  },
+  {
+   "key": "access-anthropic-dispute-restored-spacex",
+   "headline": "Musk Says SpaceX’s Anthropic Access Restored After Dispute",
+   "score": 31,
+   "bar": 12,
+   "outlets": 3
   },
   {
    "key": "apologises-chief-founders-remarks-totally",
