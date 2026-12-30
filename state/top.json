@@ -1,19 +1,12 @@
 {
- "generated_myt": "2026-12-30T16:10+08:00",
+ "generated_myt": "2026-12-30T16:16+08:00",
  "top": [
   {
-   "key": "altman-congress-face-hearing-zuckerberg",
+   "key": "altman-congress-hearing-musk-zuckerberg",
    "headline": "Musk, Zuckerberg, Altman to face US Congress AI hearing",
    "score": 68,
    "bar": 12,
    "outlets": 10
-  },
-  {
-   "key": "cyberweapons-fears-google-stokes-stolen",
-   "headline": "Google AI Hack Stokes Fears of Stolen Code Used as Cyberweapons",
-   "score": 36,
-   "bar": 12,
-   "outlets": 4
   },
   {
    "key": "apologizes-chief-founders-remarks-totally",
@@ -23,9 +16,16 @@
    "outlets": 6
   },
   {
+   "key": "compensate-customers-cyberattacks-losses-singapore",
+   "headline": "Singapore banks to compensate customers for losses from cyberattacks: ABS",
+   "score": 33.0,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
    "key": "arrests-authority-cyberattack-suspected-traffic",
    "headline": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
-   "score": 28.4,
+   "score": 28.3,
    "bar": 12,
    "outlets": 3
   },
