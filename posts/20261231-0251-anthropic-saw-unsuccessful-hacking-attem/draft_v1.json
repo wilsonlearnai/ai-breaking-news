@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The standalone fact is Google's disclosure that code from two Gemini 4 models was stolen on December 24 and 25.",
+ "slide_plan_reason": "One poster states Google's disclosed theft of code from two AI models.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Google 披露\n两款 AI 模型\n代码遭窃取",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Google headquarters Mountain View",
+   "bg_query": "Google Gemini app interface",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月30日 —— Google 披露，有攻击者在12月24日和25日从 Google 两款新发布的 AI 模型 Gemini 4 Hydrogen 和 Gemini 4 Carbon 窃取了软件代码。",
+  "专家称，这是首次公开披露的、来自硅谷大型公司的 AI 技术被盗事件。",
+  "Alphabet 向美国证券交易委员会（SEC）提交的披露文件称，没有发现模型遭篡改、内部人员参与，或客户、用户、训练数据被未经授权访问的迹象。",
+  "Google 表示正配合执法部门查明责任方，但未详述被盗范围。",
+  "另据知情人士向 Reuters 透露，Anthropic 也侦测并挫败了类似的入侵企图，目前没有迹象显示有任何东西被盗。",
+  "来源：Reuters / CNA"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Google"
+ ],
+ "facts": [
+  {
+   "claim": "Attacker stole code from two Gemini 4 models on December 24 and 25",
+   "verbatim": "an attacker on December 24 and 25 stole software code from two of Google’s recently released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-source-says-6743631"
+  },
+  {
+   "claim": "Experts said first disclosed theft",
+   "verbatim": "Experts said this was the first disclosed theft of AI technology from a major Silicon Valley firm.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-source-says-6743631"
+  },
+  {
+   "claim": "SEC disclosure found no signs of tampering",
+   "verbatim": "no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-source-says-6743631"
+  },
+  {
+   "claim": "Google cooperating with law enforcement, scope not detailed",
+   "verbatim": "Google has said it was cooperating with law enforcement efforts to identify who was responsible for the breach that affected Gemini model code.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-source-says-6743631"
+  },
+  {
+   "claim": "Google has not detailed scope",
+   "verbatim": "Google has not detailed the scope of the theft.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-source-says-6743631"
+  },
+  {
+   "claim": "Anthropic foiled similar attempts, nothing stolen per source",
+   "verbatim": "Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google on Tuesday, a source familiar with the matter said on Wednesday, adding that Anthropic has no indication that anything was stolen.",
+   "url": "https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-source-says-6743631"
+  }
+ ]
+}

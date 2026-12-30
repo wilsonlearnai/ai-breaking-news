@@ -1418,5 +1418,10 @@
   "key": "authentication-authorities-cyberattacker-transactions-unauthorised",
   "headline": "Weaknesses in Maybank Singapore's authentication process allowed cyberattacker to make unauthorised transactions: Authorities",
   "at": "2026-12-31T02:06+08:00"
+ },
+ {
+  "key": "anthropic-attempts-google-hacking-unsuccessful",
+  "headline": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+  "at": "2026-12-31T02:51+08:00"
  }
 ]

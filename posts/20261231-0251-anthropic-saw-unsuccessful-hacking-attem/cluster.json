@@ -1,0 +1,43 @@
+{
+ "key": "anthropic-attempts-google-hacking-unsuccessful",
+ "score": 21.7,
+ "outlets": 2,
+ "tech": 8,
+ "my": false,
+ "age_h": 0.3,
+ "headline": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+ "first_seen": "2026-12-30T18:33:52+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+   "url": "https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-source-says-6743631",
+   "date": "2026-12-30T18:33:52+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--6E0IYDyY--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-30T183818Z_2_LYNXMPEMBT16D_RTROPTP_3_USA-IPO-ANTHROPIC.JPG?itok=Px3Y54-6",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+   "date": "2026-12-30T18:43:15+00:00",
+   "summary": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Reuters: Anthropic saw failed hacking attempts around time of Google AI breach, new development.",
+  "outlets": 2
+ }
+}

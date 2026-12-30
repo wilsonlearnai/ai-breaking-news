@@ -1,11 +1,4 @@
 {
- "doctors-fear-patients-still-training": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Feature on doctors training medical AI chatbots; not a new event.",
-  "outlets": 1
- },
  "buildout.-offers-reassurance-remains-skepticism": {
   "breaking": true,
   "type": "market",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "NYT report: SpaceX secretly used Anthropic AI to train Grok; major AI industry revelation.",
   "outlets": 3
+ },
+ "anthropic-attempts-google-hacking-unsuccessful": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Reuters: Anthropic saw failed hacking attempts around time of Google AI breach, new development.",
+  "outlets": 2
  }
 }

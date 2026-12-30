@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-31T02:11:24+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52809989283",
+ "generated_myt": "2026-12-31T02:56:30+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52817018259",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-31T02:11:24+08:00",
-   "secs": 28.5,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2026-12-31T02:51:26+08:00",
+   "secs": 22.4,
+   "action": "Picked: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source s (2 outlet(s), AI: security 4/5)",
+   "story_id": "20261231-0251-anthropic-saw-unsuccessful-hacking-attem"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-31T02:07:14+08:00",
-   "secs": 22.2,
-   "action": "Wrote 1 poster + caption (numbers · 138 名客户被未经授权转账、总额 S$227,000 是最具体的事实。 · 单一海报只陈述 Maybank Singapore 138 名客户损失 S$22.7万这一事实。)",
-   "story_id": "20261231-0206-weaknesses-in-maybank-singapore-s-authen"
+   "last_myt": "2026-12-31T02:55:00+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261231-0251-anthropic-saw-unsuccessful-hacking-attem"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-31T02:07:14+08:00",
+   "last_myt": "2026-12-31T02:51:48+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261231-0206-weaknesses-in-maybank-singapore-s-authen"
+   "story_id": "20261231-0251-anthropic-saw-unsuccessful-hacking-attem"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-31T02:08:49+08:00",
-   "secs": 85.1,
+   "last_myt": "2026-12-31T02:54:45+08:00",
+   "secs": 149.7,
    "action": "Rendered 1 slides",
-   "story_id": "20261231-0206-weaknesses-in-maybank-singapore-s-authen"
+   "story_id": "20261231-0251-anthropic-saw-unsuccessful-hacking-attem"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-31T02:08:52+08:00",
-   "secs": 3.2,
-   "action": "Looks good",
-   "story_id": "20261231-0206-weaknesses-in-maybank-singapore-s-authen"
+   "last_myt": "2026-12-31T02:56:30+08:00",
+   "secs": 3.5,
+   "action": "Fixed after 1 rewrite",
+   "story_id": "20261231-0251-anthropic-saw-unsuccessful-hacking-attem"
   },
   "publisher": {
    "status": "ok",
@@ -46,62 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T19:32:21+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 10.7,
-   "story_id": "20261230-1931-malta-s-biggest-bank-partially-resumes-s"
-  },
-  {
-   "at": "2026-12-30T19:32:25+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 3.9,
-   "story_id": "20261230-1931-malta-s-biggest-bank-partially-resumes-s"
-  },
-  {
-   "at": "2026-12-30T19:32:42+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhkjYNKDSvW/",
-   "secs": null,
-   "story_id": "20261230-1931-malta-s-biggest-bank-partially-resumes-s"
-  },
-  {
-   "at": "2026-12-30T19:36:07+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 15.2,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-30T20:16:32+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Meta drops appeal against €25 million fine for Italy election data collection, regulator s (4 outlet(s), AI: legal 3/5)",
-   "secs": 23.4,
-   "story_id": "20261230-2016-meta-drops-appeal-against-25-million-fin"
-  },
-  {
-   "at": "2026-12-30T20:16:46+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The €25 million fine is the single concrete number, and Meta dropping its appeal is the action. · One fact stands on its own",
-   "secs": 8.5,
-   "story_id": "20261230-2016-meta-drops-appeal-against-25-million-fin"
-  },
-  {
-   "at": "2026-12-30T20:16:46+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261230-2016-meta-drops-appeal-against-25-million-fin"
-  },
   {
    "at": "2026-12-30T20:17:46+08:00",
    "agent": "designer",
@@ -525,6 +469,62 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 28.5,
    "story_id": null
+  },
+  {
+   "at": "2026-12-31T02:51:26+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source s (2 outlet(s), AI: security 4/5)",
+   "secs": 22.4,
+   "story_id": "20261231-0251-anthropic-saw-unsuccessful-hacking-attem"
+  },
+  {
+   "at": "2026-12-31T02:51:48+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The standalone fact is Google's disclosure that code from two Gemini 4 models was stolen on December · One poster states Goo",
+   "secs": 16.5,
+   "story_id": "20261231-0251-anthropic-saw-unsuccessful-hacking-attem"
+  },
+  {
+   "at": "2026-12-31T02:51:48+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261231-0251-anthropic-saw-unsuccessful-hacking-attem"
+  },
+  {
+   "at": "2026-12-31T02:54:45+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 149.7,
+   "story_id": "20261231-0251-anthropic-saw-unsuccessful-hacking-attem"
+  },
+  {
+   "at": "2026-12-31T02:54:50+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 text_cut: The headline's Chinese characters render as empty boxes (missing CJK font). Only 'GOOGLE' and 'AI' can",
+   "secs": 4.3,
+   "story_id": "20261231-0251-anthropic-saw-unsuccessful-hacking-attem"
+  },
+  {
+   "at": "2026-12-31T02:55:00+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261231-0251-anthropic-saw-unsuccessful-hacking-attem"
+  },
+  {
+   "at": "2026-12-31T02:56:30+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Fixed after 1 rewrite",
+   "secs": 3.5,
+   "story_id": "20261231-0251-anthropic-saw-unsuccessful-hacking-attem"
   }
  ]
 }
