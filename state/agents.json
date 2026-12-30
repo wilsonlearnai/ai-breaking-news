@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-30T16:33:16+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52712261924",
+ "generated_myt": "2026-12-30T16:35:59+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52713005673",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-30T16:31:46+08:00",
-   "secs": 37.9,
-   "action": "Picked: Singapore banks pledge compensation for losses from cyberattacks (6 outlet(s), AI: policy 4/5)",
-   "story_id": "20261230-1631-singapore-banks-pledge-compensation-for"
+   "status": "skipped",
+   "last_myt": "2026-12-30T16:35:59+08:00",
+   "secs": 14.9,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T09:28:02+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Held: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'Our products and operations continue to operate no' (translate it",
-   "secs": 5.0,
-   "story_id": "20261230-0925-google-says-cutting-edge-ai-code-stolen"
-  },
   {
    "at": "2026-12-30T09:28:10+08:00",
    "agent": "publisher",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261230-1631-singapore-banks-pledge-compensation-for"
+  },
+  {
+   "at": "2026-12-30T16:35:59+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 14.9,
+   "story_id": null
   }
  ]
 }
