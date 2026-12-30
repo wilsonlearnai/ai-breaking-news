@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-31T06:42:49+08:00",
+ "generated_myt": "2026-12-31T06:43:14+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52854952690",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "ok",
-   "last_myt": "2026-12-31T04:53:23+08:00",
+   "last_myt": "2026-12-31T06:43:14+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhljhihI3AS/",
-   "story_id": "20261231-0451-musk-says-he-cut-off-anthropic-at-spacex"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhlwGxuGpkx/",
+   "story_id": "20261231-0641-exclusive-cyberattack-on-it-provider-aff"
   }
  },
  "history": [
-  {
-   "at": "2026-12-31T00:58:02+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261231-0056-personal-data-of-more-than-200-people-co"
-  },
   {
    "at": "2026-12-31T00:58:22+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 4.2,
+   "story_id": "20261231-0641-exclusive-cyberattack-on-it-provider-aff"
+  },
+  {
+   "at": "2026-12-31T06:43:14+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhlwGxuGpkx/",
+   "secs": null,
    "story_id": "20261231-0641-exclusive-cyberattack-on-it-provider-aff"
   }
  ]
