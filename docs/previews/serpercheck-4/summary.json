@@ -1,0 +1,74 @@
+[
+ {
+  "headline": "Hacker Steals Google Gemini AI Code",
+  "outlets": [
+   "Engadget",
+   "Bloomberg",
+   "The Star Tech",
+   "The Star",
+   "Reuters",
+   "The Edge Malaysia",
+   "Straits Times Tech",
+   "Malay Mail",
+   "CNBC",
+   "NYT",
+   "NST",
+   "Outage news",
+   "VentureBeat",
+   "BusinessToday"
+  ],
+  "dir": "hacker-steals-google-gemini-ai-code",
+  "gate": {
+   "score": 84,
+   "bar": 8,
+   "outlets": 14,
+   "tech": 13,
+   "age_h": 15.9,
+   "readable": [
+    "Engadget",
+    "Malay Mail",
+    "CNBC",
+    "VentureBeat"
+   ],
+   "unreadable": [
+    "Bloomberg",
+    "The Star Tech",
+    "The Star",
+    "Reuters",
+    "The Edge Malaysia",
+    "Straits Times Tech",
+    "NYT",
+    "NST",
+    "Outage news",
+    "BusinessToday"
+   ],
+   "seen_similar": [],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "Google confirmed a hacker copied code from 2 Gemini 4 models, the single standalone fact.",
+  "slide_plan_reason": "One fact: Google says code of two Gemini models was stolen on Dec 24 and 25.",
+  "stage_secs": {
+   "write": 13.6,
+   "verify": 0.0,
+   "assemble": 16.1,
+   "review": 3.2
+  },
+  "detect_secs": 14.6,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]

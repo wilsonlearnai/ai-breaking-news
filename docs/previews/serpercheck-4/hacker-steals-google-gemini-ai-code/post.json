@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "30 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Google 称\n2 款 Gemini\n代码遭黑客窃取",
+   "layout": "poster",
+   "source": "Malay Mail / CNBC",
+   "cutout_kind": "place",
+   "photo": "/tmp/dry/hacker-steals-google-gemini-ai-code/web_7a1d765e.jpg",
+   "credit": "图片：seattletimes.com",
+   "_src": "https://www.seattletimes.com/business/technology/google-opens-futuristic-mountain-view-campus-where-4000-will-work/",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/tmp/dry/hacker-steals-google-gemini-ai-code/web_ff8c9974.jpg",
+   "bg_credit": "背景：android.gadgethacks.com",
+   "_bg_src": "https://android.gadgethacks.com/news/gemini-app-redesign-how-google-builds-ui-on-the-fly/",
+   "cutout": "/tmp/dry/hacker-steals-google-gemini-ai-code/cut_main.png"
+  }
+ ]
+}
