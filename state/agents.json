@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-30T10:17:22+08:00",
+ "generated_myt": "2026-12-30T10:17:43+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52661250309",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261230-1015-chinese-chip-designers-cva-innovation-xt"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-30T09:28:10+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-30T10:17:43+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20261230-0925-google-says-cutting-edge-ai-code-stolen"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/Dhjj2_ODUm5/",
+   "story_id": "20261230-1015-chinese-chip-designers-cva-innovation-xt"
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T00:33:04+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261230-0031-musk-altman-zuckerberg-and-others-to-tes"
-  },
   {
    "at": "2026-12-30T00:33:10+08:00",
    "agent": "designer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 2.7,
+   "story_id": "20261230-1015-chinese-chip-designers-cva-innovation-xt"
+  },
+  {
+   "at": "2026-12-30T10:17:43+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/Dhjj2_ODUm5/",
+   "secs": null,
    "story_id": "20261230-1015-chinese-chip-designers-cva-innovation-xt"
   }
  ]
