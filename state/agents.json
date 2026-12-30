@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-30T09:28:10+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52654339563",
+ "generated_myt": "2026-12-30T09:31:19+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52655052563",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-30T09:26:12+08:00",
-   "secs": 21.7,
-   "action": "Picked: Google says cutting-edge AI code stolen in Christmas hack (1 outlet(s), AI: security 5/5)",
-   "story_id": "20261230-0925-google-says-cutting-edge-ai-code-stolen"
+   "last_myt": "2026-12-30T09:31:19+08:00",
+   "secs": 19.1,
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Australian writer who won multiple : not breaking, analysis, fit 2, 2 outlet(s)",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T00:01:48+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 28.1,
-   "story_id": null
-  },
   {
    "at": "2026-12-30T00:32:03+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20261230-0925-google-says-cutting-edge-ai-code-stolen"
+  },
+  {
+   "at": "2026-12-30T09:31:19+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Australian writer who won multiple : not breaking, analysis, fit 2, 2 outlet(s)",
+   "secs": 19.1,
+   "story_id": null
   }
  ]
 }
