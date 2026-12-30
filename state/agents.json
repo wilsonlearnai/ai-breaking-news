@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-30T09:28:02+08:00",
+ "generated_myt": "2026-12-30T09:28:10+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52654339563",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-30T06:28:01+08:00",
+   "last_myt": "2026-12-30T09:28:10+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261230-0626-anthropic-turns-off-cybersecurity-test-a"
+   "story_id": "20261230-0925-google-says-cutting-edge-ai-code-stolen"
   }
  },
  "history": [
-  {
-   "at": "2026-12-29T23:57:43+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/Dhic6AhDAlr/",
-   "secs": null,
-   "story_id": "20261229-2356-google-reports-cyber-attack-on-two-of-it"
-  },
   {
    "at": "2026-12-30T00:01:48+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "Held: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'Our products and operations continue to operate no' (translate it",
    "secs": 5.0,
+   "story_id": "20261230-0925-google-says-cutting-edge-ai-code-stolen"
+  },
+  {
+   "at": "2026-12-30T09:28:10+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261230-0925-google-says-cutting-edge-ai-code-stolen"
   }
  ]
