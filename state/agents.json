@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-30T18:07:11+08:00",
+ "generated_myt": "2026-12-30T18:07:32+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52727202756",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "ok",
-   "last_myt": "2026-12-30T17:57:52+08:00",
+   "last_myt": "2026-12-30T18:07:32+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhkYhTUG1hG/",
-   "story_id": "20261230-1756-tesla-full-self-driving-supervised-v14-i"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhkZn_Xkea8/",
+   "story_id": "20261230-1805-indonesia-says-it-does-not-re-export-nvi"
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T16:06:30+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Meta's AI chief Alexandr Wang apologising for a slur used at a private · One poster: Wang apol",
-   "secs": 13.2,
-   "story_id": "20261230-1605-meta-ai-chief-apologizes-for-totally-dum"
-  },
   {
    "at": "2026-12-30T16:06:30+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 3.4,
+   "story_id": "20261230-1805-indonesia-says-it-does-not-re-export-nvi"
+  },
+  {
+   "at": "2026-12-30T18:07:32+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhkZn_Xkea8/",
+   "secs": null,
    "story_id": "20261230-1805-indonesia-says-it-does-not-re-export-nvi"
   }
  ]
