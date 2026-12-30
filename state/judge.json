@@ -1,11 +1,4 @@
 {
- "against-challenge-facebook-legal-regulator": {
-  "breaking": true,
-  "type": "legal",
-  "audience_fit": 4,
-  "reason": "Meta loses court challenge against UK regulator Ofcom; affects platform regulation.",
-  "outlets": 6
- },
  "cyberattacks-hit-series-spain": {
   "breaking": true,
   "type": "security",
@@ -2098,5 +2091,12 @@
   "audience_fit": 3,
   "reason": "Fresh report of surge in cyberattacks on Italian banks, energy and IT firms.",
   "outlets": 3
+ },
+ "christ-kicking-moments-robot-seven": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Year-end listicle/feature on silly AI moments, not a new concrete event.",
+  "outlets": 1
  }
 }

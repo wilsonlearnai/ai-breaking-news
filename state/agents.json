@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-31T00:01:53+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52786682033",
+ "generated_myt": "2026-12-31T00:31:41+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52792177736",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-31T00:01:53+08:00",
-   "secs": 36.5,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "status": "ok",
+   "last_myt": "2026-12-31T00:31:41+08:00",
+   "secs": 26.7,
+   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none approved | Investors eye space as extension of: not breaking, analysis, fit 2, 4 outlet(s) | Trump as Christ and",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T17:56:50+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · Tesla Malaysia's own announcement that FSD (Supervised) V14 is coming soon is the single standalone · One poster stating Tes",
-   "secs": 23.0,
-   "story_id": "20261230-1756-tesla-full-self-driving-supervised-v14-i"
-  },
   {
    "at": "2026-12-30T17:56:50+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "skipped",
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 36.5,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-31T00:31:41+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none approved | Investors eye space as extension of: not breaking, analysis, fit 2, 4 outlet(s) | Trump as Christ and",
+   "secs": 26.7,
    "story_id": null
   }
  ]
