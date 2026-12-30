@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-31T04:05+08:00",
+ "generated_myt": "2026-12-31T04:11+08:00",
  "top": [
   {
    "key": "altman-congress-hearing-musk-zuckerberg",
@@ -16,6 +16,13 @@
    "outlets": 5
   },
   {
+   "key": "access-anthropic-dispute-restored-spacex",
+   "headline": "Musk Says SpaceX’s Anthropic Access Restored After Dispute",
+   "score": 35,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
    "key": "chief-comments-humans-leaked-stupid",
    "headline": "Meta AI chief says 'humans are so stupid' in leaked comments",
    "score": 34,
@@ -26,13 +33,6 @@
    "key": "compensation-cyberattacks-losses-pledge-singapore",
    "headline": "Singapore banks pledge compensation for losses from cyberattacks",
    "score": 34,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
-   "key": "google-hack-hit-know-models",
-   "headline": "What we know about the hack that hit Google's AI models",
-   "score": 31,
    "bar": 12,
    "outlets": 5
   }
