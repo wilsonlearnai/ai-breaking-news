@@ -1,29 +1,17 @@
 {
- "generated_myt": "2026-12-30T19:21+08:00",
+ "generated_myt": "2026-12-30T20:18+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-30T19:20+08:00",
+ "last_run_myt": "2026-12-30T20:15+08:00",
  "runs_24h": 291,
  "failed_runs_24h": 1,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 14,
-  "ready": 8
+  "held": 13,
+  "ready": 9
  },
  "stories": [
-  {
-   "at": "2026-12-29T20:10+08:00",
-   "status": "held",
-   "headline": "Singapore Pools becomes latest victim of data breach; almost 500,000 customers’ data compromised",
-   "why": "photo search FAILED (SerpAPI HTTP 429: {), not a missing photo"
-  },
-  {
-   "at": "2026-12-29T20:15+08:00",
-   "status": "ready",
-   "headline": "Three Dutch banks limit service due to cybersecurity threats",
-   "why": ""
-  },
   {
    "at": "2026-12-29T22:31+08:00",
    "status": "held",
@@ -142,6 +130,18 @@
    "at": "2026-12-30T18:05+08:00",
    "status": "ready",
    "headline": "Indonesia says it does not re-export Nvidia chips",
+   "why": ""
+  },
+  {
+   "at": "2026-12-30T19:31+08:00",
+   "status": "ready",
+   "headline": "Malta's biggest bank partially resumes services after suspected cyber attack",
+   "why": ""
+  },
+  {
+   "at": "2026-12-30T20:16+08:00",
+   "status": "ready",
+   "headline": "Meta drops appeal against €25 million fine for Italy election data collection, regulator says",
    "why": ""
   }
  ],
