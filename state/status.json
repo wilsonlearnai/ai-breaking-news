@@ -1,14 +1,14 @@
 {
- "generated_myt": "2026-12-30T13:36+08:00",
+ "generated_myt": "2026-12-30T14:31+08:00",
  "workflow_state": "active",
- "runs_1h": 12,
- "last_run_myt": "2026-12-30T13:35+08:00",
- "runs_24h": 291,
+ "runs_1h": 13,
+ "last_run_myt": "2026-12-30T14:30+08:00",
+ "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 10,
+  "held": 11,
   "ready": 3
  },
  "stories": [
@@ -89,6 +89,12 @@
    "status": "held",
    "headline": "Oracle borrowing up to $16 billion to buy OpenAI's jalapeño chips, the Information reports",
    "why": "Reviewer: slide 1 bad_photo: The picture is an ancient oracle bone fragment with carved characters. It was matched on the word 'Oracle' and has nothing to do with Oracle the company, OpenAI, or chips."
+  },
+  {
+   "at": "2026-12-30T14:26+08:00",
+   "status": "held",
+   "headline": "China blames Taiwan for betraying its own interests over US chip bill",
+   "why": "no real photo found for the poster"
   }
  ],
  "failing_feeds": {},
