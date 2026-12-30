@@ -1,0 +1,72 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Google 自己确认两款 Gemini 4 模型的代码被黑客窃取，是单一、清楚的事实。",
+ "slide_plan_reason": "一张海报只讲 Google 确认黑客窃取两款 Gemini 4 模型代码这一件事。",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Google 确认\n黑客窃取两款\nGemini 代码",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC / Engadget / Malay Mail",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Google Gemini AI logo app",
+   "bg_query": "Google headquarters Mountain View",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "旧金山，12月30日 —— Google 宣布，有黑客窃取了旗下两款 Gemini AI 模型的代码。",
+  "据 Alphabet 向 SEC 提交的文件，黑客于 12月24日和25日闯入 cloud 测试环境，取得 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的代码副本。",
+  "Google 表示，没有迹象显示模型被篡改、有内部人员涉案，或客户、用户及训练数据被未经授权访问。",
+  "Google 说，正与执法部门合作调查此事，并设法找出黑客身份。",
+  "Google 没有说明 model weights 是否也被复制。",
+  "来源：CNBC、Engadget、Malay Mail"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Google"
+ ],
+ "facts": [
+  {
+   "claim": "Alphabet said attacker stole code from two Gemini models via cloud testing environment",
+   "verbatim": "Alphabet said Tuesday that an attacker last week stole code from versions of two of Google's Gemini models by breaking into a cloud testing environment.",
+   "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+  },
+  {
+   "claim": "Dec. 24 and 25, Gemini 4 Hydrogen and Carbon, SEC filing",
+   "verbatim": "procuring copies of code from versions of its Gemini 4 Hydrogen and Gemini 4 Carbon models, Alphabet said in a filing with the Securities and Exchange Commission.",
+   "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+  },
+  {
+   "claim": "No signs of tampering, insider involvement or unauthorised data access",
+   "verbatim": "There are no signs of model tampering, insider involvement, or unauthorised access to customer, user, or training data,” Google said in a blog post.",
+   "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/30/hacker-steals-code-from-googles-gemini-ai-models-in-cloud-breach/248901"
+  },
+  {
+   "claim": "Working with law enforcement",
+   "verbatim": "Google said it is working with law enforcement, while wider concerns grow over AI cybersecurity risks after recent breaches linked to AI-powered hacks worldwide.",
+   "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/30/hacker-steals-code-from-googles-gemini-ai-models-in-cloud-breach/248901"
+  },
+  {
+   "claim": "Google did not address whether model weights were copied; dateline San Francisco Dec 30",
+   "verbatim": "However, the company did not address whether the underlying model weights were copied.",
+   "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/30/hacker-steals-code-from-googles-gemini-ai-models-in-cloud-breach/248901"
+  }
+ ]
+}

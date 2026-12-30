@@ -1,0 +1,16 @@
+{
+ "run": "serpercheck-3",
+ "stories": [
+  {
+   "dir": "google-says-a-hacker-stole-code-from-two",
+   "files": [
+    "caption.txt",
+    "draft.json",
+    "post.json",
+    "review.json",
+    "sheet.jpg",
+    "slide1.jpg"
+   ]
+  }
+ ]
+}

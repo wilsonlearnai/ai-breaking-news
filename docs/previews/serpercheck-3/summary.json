@@ -1,0 +1,76 @@
+[
+ {
+  "headline": "Google says a hacker stole code from two of its Gemini AI models",
+  "outlets": [
+   "Engadget",
+   "Bloomberg",
+   "The Star",
+   "The Star Tech",
+   "Reuters",
+   "The Edge Malaysia",
+   "Straits Times Tech",
+   "CNBC",
+   "Malay Mail",
+   "NYT",
+   "NST",
+   "Outage news",
+   "VentureBeat",
+   "BusinessToday"
+  ],
+  "dir": "google-says-a-hacker-stole-code-from-two",
+  "gate": {
+   "score": 84,
+   "bar": 8,
+   "outlets": 14,
+   "tech": 13,
+   "age_h": 12.9,
+   "readable": [
+    "Engadget",
+    "CNBC",
+    "Malay Mail",
+    "VentureBeat"
+   ],
+   "unreadable": [
+    "Bloomberg",
+    "The Star",
+    "The Star Tech",
+    "Reuters",
+    "The Edge Malaysia",
+    "Straits Times Tech",
+    "NYT",
+    "NST",
+    "Outage news",
+    "BusinessToday"
+   ],
+   "seen_similar": [
+    "attack-cyber-gemini-google-models"
+   ],
+   "live_candidate": false,
+   "lane": null
+  },
+  "result": "ready",
+  "checker": "OK",
+  "review": {
+   "pass": true,
+   "major": 0,
+   "minor": 0,
+   "why": ""
+  },
+  "rewrites": 0,
+  "slides": 1,
+  "format": "poster",
+  "arc": "numbers",
+  "arc_reason": "Google 自己确认两款 Gemini 4 模型的代码被黑客窃取，是单一、清楚的事实。",
+  "slide_plan_reason": "一张海报只讲 Google 确认黑客窃取两款 Gemini 4 模型代码这一件事。",
+  "stage_secs": {
+   "write": 14.1,
+   "verify": 0.0,
+   "assemble": 35.9,
+   "review": 3.2
+  },
+  "detect_secs": 14.8,
+  "purposes": [
+   "announcement"
+  ]
+ }
+]

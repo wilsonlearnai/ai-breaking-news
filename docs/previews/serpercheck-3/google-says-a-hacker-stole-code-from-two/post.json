@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "30 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Google 确认\n黑客窃取两款\nGemini 代码",
+   "layout": "poster",
+   "source": "Engadget / CNBC / Malay Mail",
+   "cutout_kind": "place",
+   "photo": "/tmp/dry/google-says-a-hacker-stole-code-from-two/web_a4b828d8.jpg",
+   "credit": "图片：blog.google",
+   "_src": "https://blog.google/company-news/inside-google/life-at-google/bay-view-campus-grand-opening/",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}
