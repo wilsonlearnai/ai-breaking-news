@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-30T15:42:40+08:00",
+ "generated_myt": "2026-12-30T15:42:45+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52704906209",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2026-12-30T14:27:54+08:00",
+   "last_myt": "2026-12-30T15:42:45+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20261230-1426-china-blames-taiwan-for-betraying-its-ow"
+   "story_id": "20261230-1540-singapore-banks-to-compensate-customers"
   }
  },
  "history": [
-  {
-   "at": "2026-12-30T06:55:42+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "24/32 feeds ok · 4 candidate(s), AI judge: none approved | Cyber stocks are up on Alphabet's A: not breaking, market, fit 2, 1 outlet(s) | Australian writer who",
-   "secs": 571.4,
-   "story_id": null
-  },
   {
    "at": "2026-12-30T07:01:52+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "no real photo found for the poster",
    "secs": 54.9,
+   "story_id": "20261230-1540-singapore-banks-to-compensate-customers"
+  },
+  {
+   "at": "2026-12-30T15:42:45+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20261230-1540-singapore-banks-to-compensate-customers"
   }
  ]
