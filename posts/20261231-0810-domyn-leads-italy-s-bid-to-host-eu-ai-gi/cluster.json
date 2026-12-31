@@ -1,0 +1,63 @@
+{
+ "key": "domyn-gigafactory-host-italy-leads",
+ "score": 24.4,
+ "outlets": 4,
+ "tech": 8,
+ "my": false,
+ "age_h": 3.6,
+ "headline": "Domyn leads Italy's bid to host EU AI gigafactory",
+ "first_seen": "2026-12-30T20:32:45+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Domyn leads Italy's bid to host EU AI gigafactory",
+   "url": "https://www.channelnewsasia.com/business/domyn-leads-italys-bid-host-eu-ai-gigafactory-6743711",
+   "date": "2026-12-30T20:32:45+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--ICLVsrzf--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-30T203245Z_1_LYNXMPEMBT191_RTROPTP_3_AG-AISUIT.JPG?itok=ibdk9Xyb",
+   "readable": true,
+   "rel": 0.88
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Domyn leads Italy's bid to host EU AI gigafactory",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPckoxYkRDQ1FTLTRvWnBxOXNHNktnTmZYak5nSnA4cUVNWDVUNFVVWlc5QVZTc180RVB2ZVhDV3FpVUtTUTR4U19tT0lHb3M4Ym9Zbjlka1dXTFBnZDl1bGpidEtBRk93dnQzVzFZTlFrU0FHeEZxUnlpcUllalFvc2lzSE1DbnMzZVJ2dy1PdnhET2M0MThDNUJCeU1uZ3M?oc=5",
+   "date": "2026-12-30T20:33:00+00:00",
+   "summary": "Domyn leads Italy's bid to host EU AI gigafactory Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.88
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "Domyn leads Italy's bid to host EU AI gigafactory",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaTJfWWpFNTBQSnI0TTVvVFpQRGRDVUp3SzhoazE2SURYb2k3SW1Xb0lNZ2NOWWFuRWtRbnl2VmFpYzRoV3AwelItUzZLV0pwZHpYU1RpVVZBS3pUNGFRZndjUE9pdkI0MFlQZC0xTGFId1Y4Tm03OE1ZSzVVelhSNWNGNV9vaHBfRV9mVUdJM0tFa042X2pOTlllM0JQSFFReTJsZkdZOA?oc=5",
+   "date": "2026-12-31T00:04:00+00:00",
+   "summary": "Domyn leads Italy's bid to host EU AI gigafactory The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.88
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "Italy Startup Domyn Said to Make Last-Minute AI Gigafactory Bid",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/italy-startup-domyn-said-to-make-last-minute-ai-gigafactory-bid",
+   "date": "2026-12-30T22:55:48+00:00",
+   "summary": "Italian artificial intelligence startup Domyn SpA submitted a last-minute bid to build one of the European Union’s planned AI data centers in Italy, according to people familiar with the matter.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.65
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 3,
+  "reason": "Italy's Domyn-led bid to host EU AI gigafactory; fresh, data-centre relevant.",
+  "outlets": 4
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The standalone fact is Domyn submitting Italy's bid for an EU AI gigafactory, among 5 bids received.",
+ "slide_plan_reason": "One poster states who submitted the Italian bid and for what, with a clean EU building photo.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Domyn 提交\n意大利申办\n欧盟 AI 工厂",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / CNA / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "European Commission Berlaymont building Brussels",
+   "bg_query": "Milan Italy skyline",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "米兰，12月30日 —— AI 公司 Domyn 已提交意大利的申办，争取主办欧盟计划中的 AI gigafactory 之一。",
+  "据知情人士透露，Domyn 已开发面向金融等受监管行业的 AI 模型，并在6月承诺于2027年发布完全开源的模型。",
+  "欧盟委员会发言人 Thomas Regnier 说，委员会已收到来自德国、意大利、西班牙和葡萄牙的产业联盟提交的5份申办。",
+  "此前，欧盟委员会在7月启动招标，计划在欧盟成立7座 AI gigafactory，目标动员超过€30B 投资，其中至少€20B 来自私营部门。",
+  "早前，国家支持的 Telecom Italia 原本预计领导意大利的申办，但知情人士向 Reuters 透露，因担心经济回报，董事会对提案的最终审议被取消。",
+  "来源：Reuters / CNA / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#欧盟AI"
+ ],
+ "facts": [
+  {
+   "claim": "Domyn submitted the Italian bid to host an EU AI gigafactory",
+   "verbatim": "Artificial intelligence company Domyn has submitted the Italian bid to host one of the European Union's planned AI gigafactories, a person familiar with the matter said on Wednesday.",
+   "url": "https://www.channelnewsasia.com/business/domyn-leads-italys-bid-host-eu-ai-gigafactory-6743711"
+  },
+  {
+   "claim": "Tender launched in July for seven gigafactories, over €30 billion, at least €20 billion private",
+   "verbatim": "The Commission launched a tender in July to establish seven AI gigafactories across the bloc, seeking to mobilise more than €30 billion ($31.82 billion) in investment, including at least €20 billion from the private sector.",
+   "url": "https://www.channelnewsasia.com/business/domyn-leads-italys-bid-host-eu-ai-gigafactory-6743711"
+  },
+  {
+   "claim": "Domyn models and open-source pledge",
+   "verbatim": "Domyn has already developed AI models designed for regulated sectors such as finance and pledged in June to release a fully open-source model in 2027.",
+   "url": "https://www.channelnewsasia.com/business/domyn-leads-italys-bid-host-eu-ai-gigafactory-6743711"
+  },
+  {
+   "claim": "Five bids received from four countries, spokesperson Thomas Regnier",
+   "verbatim": "The European Commission has received five bids from industrial consortia, EU Commission spokesperson Thomas Regnier said, from Germany, Italy, Spain and Portugal.",
+   "url": "https://www.channelnewsasia.com/business/domyn-leads-italys-bid-host-eu-ai-gigafactory-6743711"
+  },
+  {
+   "claim": "Telecom Italia board review scrapped",
+   "verbatim": "Italy's state-backed Telecom Italia was expected to lead the Italian bid, but people familiar with the matter told Reuters that a final board review of the proposal was scrapped amid concerns over the economic returns.",
+   "url": "https://www.channelnewsasia.com/business/domyn-leads-italys-bid-host-eu-ai-gigafactory-6743711"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "31 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Domyn 提交\n意大利申办\n欧盟 AI 工厂",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261231-0810-domyn-leads-italy-s-bid-to-host-eu-ai-gi/web_ca4314e6.jpg",
+   "credit": "图片：en.wikipedia.org",
+   "_src": "https://en.wikipedia.org/wiki/Berlaymont_building",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261231-0810-domyn-leads-italy-s-bid-to-host-eu-ai-gi/web_5d139499.jpg",
+   "bg_credit": "背景：nationalgeographic.com",
+   "_bg_src": "https://www.nationalgeographic.com/travel/article/top-activities-things-to-do-81",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261231-0810-domyn-leads-italy-s-bid-to-host-eu-ai-gi/cut_main.png"
+  }
+ ]
+}

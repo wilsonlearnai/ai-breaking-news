@@ -2078,13 +2078,6 @@
   "reason": "Spain's football federation reports a fresh cyberattack.",
   "outlets": 2
  },
- "domyn-gigafactory-host-italy-leads": {
-  "breaking": false,
-  "type": "deal",
-  "audience_fit": 2,
-  "reason": "Italian bid for EU AI gigafactory; regional bid, not a decision.",
-  "outlets": 2
- },
  "anthropic-dispute-spacex-tainted-tesla": {
   "breaking": true,
   "type": "deal",
@@ -2098,5 +2091,12 @@
   "audience_fit": 3,
   "reason": "New cyberattack on IT provider hit dozens of Italian financial firms, reported 4 hours ago.",
   "outlets": 2
+ },
+ "domyn-gigafactory-host-italy-leads": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 3,
+  "reason": "Italy's Domyn-led bid to host EU AI gigafactory; fresh, data-centre relevant.",
+  "outlets": 4
  }
 }

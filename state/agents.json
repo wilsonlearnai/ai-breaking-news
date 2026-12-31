@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-31T08:06:27+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52867371765",
+ "generated_myt": "2026-12-31T08:12:38+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52868098911",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-31T08:06:27+08:00",
-   "secs": 14.7,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Domyn leads Italy's bid to host EU : not breaking, deal, fit 2, 3 outlet(s) | SpaceX covertly used An",
-   "story_id": null
+   "last_myt": "2026-12-31T08:11:21+08:00",
+   "secs": 25.7,
+   "action": "Picked: Domyn leads Italy's bid to host EU AI gigafactory (4 outlet(s), AI: deal 3/5)",
+   "story_id": "20261231-0810-domyn-leads-italy-s-bid-to-host-eu-ai-gi"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-31T06:41:48+08:00",
-   "secs": 16.3,
-   "action": "Wrote 1 poster + caption (numbers · The single striking fact is that around 30 Italian financial firms were hit by one IT provider breac · One number (约30家) plu",
-   "story_id": "20261231-0641-exclusive-cyberattack-on-it-provider-aff"
+   "last_myt": "2026-12-31T08:12:22+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20261231-0810-domyn-leads-italy-s-bid-to-host-eu-ai-gi"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-31T06:41:48+08:00",
+   "last_myt": "2026-12-31T08:11:41+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261231-0641-exclusive-cyberattack-on-it-provider-aff"
+   "story_id": "20261231-0810-domyn-leads-italy-s-bid-to-host-eu-ai-gi"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-31T06:42:45+08:00",
-   "secs": 46.6,
+   "last_myt": "2026-12-31T08:12:09+08:00",
+   "secs": 11.7,
    "action": "Rendered 1 slides",
-   "story_id": "20261231-0641-exclusive-cyberattack-on-it-provider-aff"
+   "story_id": "20261231-0810-domyn-leads-italy-s-bid-to-host-eu-ai-gi"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2026-12-31T06:42:49+08:00",
-   "secs": 4.2,
-   "action": "Looks good",
-   "story_id": "20261231-0641-exclusive-cyberattack-on-it-provider-aff"
+   "last_myt": "2026-12-31T08:12:38+08:00",
+   "secs": 4.6,
+   "action": "Fixed after 1 rewrite",
+   "story_id": "20261231-0810-domyn-leads-italy-s-bid-to-host-eu-ai-gi"
   },
   "publisher": {
    "status": "ok",
@@ -46,62 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-31T01:06:15+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 19.9,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-31T02:06:47+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Weaknesses in Maybank Singapore's authentication process allowed cyberattacker to make una (2 outlet(s), AI: security 4/5)",
-   "secs": 15.1,
-   "story_id": "20261231-0206-weaknesses-in-maybank-singapore-s-authen"
-  },
-  {
-   "at": "2026-12-31T02:07:14+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · 138 名客户被未经授权转账、总额 S$227,000 是最具体的事实。 · 单一海报只陈述 Maybank Singapore 138 名客户损失 S$22.7万这一事实。)",
-   "secs": 22.2,
-   "story_id": "20261231-0206-weaknesses-in-maybank-singapore-s-authen"
-  },
-  {
-   "at": "2026-12-31T02:07:14+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261231-0206-weaknesses-in-maybank-singapore-s-authen"
-  },
-  {
-   "at": "2026-12-31T02:08:49+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 85.1,
-   "story_id": "20261231-0206-weaknesses-in-maybank-singapore-s-authen"
-  },
-  {
-   "at": "2026-12-31T02:08:52+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 3.2,
-   "story_id": "20261231-0206-weaknesses-in-maybank-singapore-s-authen"
-  },
-  {
-   "at": "2026-12-31T02:09:16+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhlQv7fjyia/",
-   "secs": null,
-   "story_id": "20261231-0206-weaknesses-in-maybank-singapore-s-authen"
-  },
   {
    "at": "2026-12-31T02:11:24+08:00",
    "agent": "scout",
@@ -525,6 +469,62 @@
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Domyn leads Italy's bid to host EU : not breaking, deal, fit 2, 3 outlet(s) | SpaceX covertly used An",
    "secs": 14.7,
    "story_id": null
+  },
+  {
+   "at": "2026-12-31T08:11:21+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Domyn leads Italy's bid to host EU AI gigafactory (4 outlet(s), AI: deal 3/5)",
+   "secs": 25.7,
+   "story_id": "20261231-0810-domyn-leads-italy-s-bid-to-host-eu-ai-gi"
+  },
+  {
+   "at": "2026-12-31T08:11:41+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Domyn submitting Italy's bid for an EU AI gigafactory. · One poster states who submitted the I",
+   "secs": 14.5,
+   "story_id": "20261231-0810-domyn-leads-italy-s-bid-to-host-eu-ai-gi"
+  },
+  {
+   "at": "2026-12-31T08:11:41+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261231-0810-domyn-leads-italy-s-bid-to-host-eu-ai-gi"
+  },
+  {
+   "at": "2026-12-31T08:12:09+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 11.7,
+   "story_id": "20261231-0810-domyn-leads-italy-s-bid-to-host-eu-ai-gi"
+  },
+  {
+   "at": "2026-12-31T08:12:14+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The front image is a generic glitchy 'AI' graphic with a partly cut-off, mirrored 'artificial intelli",
+   "secs": 4.4,
+   "story_id": "20261231-0810-domyn-leads-italy-s-bid-to-host-eu-ai-gi"
+  },
+  {
+   "at": "2026-12-31T08:12:22+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261231-0810-domyn-leads-italy-s-bid-to-host-eu-ai-gi"
+  },
+  {
+   "at": "2026-12-31T08:12:38+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Fixed after 1 rewrite",
+   "secs": 4.6,
+   "story_id": "20261231-0810-domyn-leads-italy-s-bid-to-host-eu-ai-gi"
   }
  ]
 }
