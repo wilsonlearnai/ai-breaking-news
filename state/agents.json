@@ -1,13 +1,13 @@
 {
- "generated_myt": "2027-01-01T00:54:03+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53002900906",
+ "generated_myt": "2027-01-01T00:56:10+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53003617340",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2027-01-01T00:51:51+08:00",
-   "secs": 14.4,
-   "action": "Picked: France's ID agency suspends services after data breach (3 outlet(s), AI: security 4/5)",
-   "story_id": "20270101-0051-france-s-id-agency-suspends-services-aft"
+   "status": "skipped",
+   "last_myt": "2027-01-01T00:56:10+08:00",
+   "secs": 14.5,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-31T08:16:34+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 14.5,
-   "story_id": null
-  },
   {
    "at": "2026-12-31T08:56:13+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/Dhns6eBj8Uq/",
    "secs": null,
    "story_id": "20270101-0051-france-s-id-agency-suspends-services-aft"
+  },
+  {
+   "at": "2027-01-01T00:56:10+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 14.5,
+   "story_id": null
   }
  ]
 }
