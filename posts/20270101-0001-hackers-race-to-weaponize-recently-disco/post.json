@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "01 JAN 2027",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "最多3.5亿部\niPhone 未更新\n恐受漏洞影响",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20270101-0001-hackers-race-to-weaponize-recently-disco/web_aedba73b.jpg",
+   "credit": "图片：macworld.com",
+   "_src": "https://www.macworld.com/article/670944/how-to-update-ios-on-your-iphone.html",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20270101-0001-hackers-race-to-weaponize-recently-disco/web_94698ba7.jpg",
+   "bg_credit": "背景：wired.com",
+   "_bg_src": "https://www.wired.com/2017/05/apple-park-new-silicon-valley-campus/",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20270101-0001-hackers-race-to-weaponize-recently-disco/cut_main.png"
+  }
+ ]
+}

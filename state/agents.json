@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-31T12:05:53+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52898570013",
+ "generated_myt": "2027-01-01T00:03:38+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52995441684",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-31T12:05:53+08:00",
-   "secs": 0.0,
-   "action": "Daily cap reached (10 posters today)",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2027-01-01T00:01:54+08:00",
+   "secs": 43.8,
+   "action": "Picked: Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say (4 outlet(s), AI: security 5/5)",
+   "story_id": "20270101-0001-hackers-race-to-weaponize-recently-disco"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-31T12:02:18+08:00",
-   "secs": 11.7,
-   "action": "Wrote 1 poster + caption (numbers · The record US$9.06B in 2026 crypto hack losses is the single striking number. · One poster states DefiLlama's record loss fi",
-   "story_id": "20261231-1201-crypto-hack-losses-more-than-tripled-to"
+   "last_myt": "2027-01-01T00:03:19+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20270101-0001-hackers-race-to-weaponize-recently-disco"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-31T12:02:18+08:00",
+   "last_myt": "2027-01-01T00:02:13+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261231-1201-crypto-hack-losses-more-than-tripled-to"
+   "story_id": "20270101-0001-hackers-race-to-weaponize-recently-disco"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-31T12:02:52+08:00",
-   "secs": 20.7,
+   "last_myt": "2027-01-01T00:03:06+08:00",
+   "secs": 41.0,
    "action": "Rendered 1 slides",
-   "story_id": "20261231-1201-crypto-hack-losses-more-than-tripled-to"
+   "story_id": "20270101-0001-hackers-race-to-weaponize-recently-disco"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-31T12:02:55+08:00",
-   "secs": 3.7,
-   "action": "Looks good",
-   "story_id": "20261231-1201-crypto-hack-losses-more-than-tripled-to"
+   "status": "held",
+   "last_myt": "2027-01-01T00:03:38+08:00",
+   "secs": 5.2,
+   "action": "Held: slide 1 bad_photo: A pale cream and green wedge sits to the left of the phone. It looks like a ghosted or tilted second copy of the phone im",
+   "story_id": "20270101-0001-hackers-race-to-weaponize-recently-disco"
   },
   "publisher": {
    "status": "ok",
@@ -46,62 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-31T04:52:39+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261231-0451-musk-says-he-cut-off-anthropic-at-spacex"
-  },
-  {
-   "at": "2026-12-31T04:52:51+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Fixed after 1 rewrite",
-   "secs": 3.2,
-   "story_id": "20261231-0451-musk-says-he-cut-off-anthropic-at-spacex"
-  },
-  {
-   "at": "2026-12-31T04:53:23+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhljhihI3AS/",
-   "secs": null,
-   "story_id": "20261231-0451-musk-says-he-cut-off-anthropic-at-spacex"
-  },
-  {
-   "at": "2026-12-31T04:56:18+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 15.4,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-31T05:41:17+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | SpaceX covertly used Anthropic AI t: breaking, analysis, fit 4, 2 outlet(s) | Domyn leads Italy's bid",
-   "secs": 15.0,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-31T06:06:15+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | SpaceX covertly used Anthropic AI t: breaking, analysis, fit 4, 2 outlet(s) | Domyn leads Italy's bid",
-   "secs": 20.1,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-31T06:41:27+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources s (2 outlet(s), AI: security 3/5)",
-   "secs": 26.7,
-   "story_id": "20261231-0641-exclusive-cyberattack-on-it-provider-aff"
-  },
   {
    "at": "2026-12-31T06:41:48+08:00",
    "agent": "writer",
@@ -525,6 +469,62 @@
    "action": "Daily cap reached (10 posters today)",
    "secs": 0.0,
    "story_id": null
+  },
+  {
+   "at": "2027-01-01T00:01:54+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say (4 outlet(s), AI: security 5/5)",
+   "secs": 43.8,
+   "story_id": "20270101-0001-hackers-race-to-weaponize-recently-disco"
+  },
+  {
+   "at": "2027-01-01T00:02:13+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single striking number is the 350 million iPhones that iVerify estimates have not been updated. · One poster states iVer",
+   "secs": 14.3,
+   "story_id": "20270101-0001-hackers-race-to-weaponize-recently-disco"
+  },
+  {
+   "at": "2027-01-01T00:02:13+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20270101-0001-hackers-race-to-weaponize-recently-disco"
+  },
+  {
+   "at": "2027-01-01T00:03:06+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 41.0,
+   "story_id": "20270101-0001-hackers-race-to-weaponize-recently-disco"
+  },
+  {
+   "at": "2027-01-01T00:03:10+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The picture is an iPhone box lying on top of a blue tablet on a wooden table. It looks like a casual",
+   "secs": 3.9,
+   "story_id": "20270101-0001-hackers-race-to-weaponize-recently-disco"
+  },
+  {
+   "at": "2027-01-01T00:03:19+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20270101-0001-hackers-race-to-weaponize-recently-disco"
+  },
+  {
+   "at": "2027-01-01T00:03:38+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Held: slide 1 bad_photo: A pale cream and green wedge sits to the left of the phone. It looks like a ghosted or tilted second copy of the phone im",
+   "secs": 5.2,
+   "story_id": "20270101-0001-hackers-race-to-weaponize-recently-disco"
   }
  ]
 }

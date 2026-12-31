@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and has a clear hook. The footer is fine, the layout has no blank areas, and there is no raw English or face problem. The one problem is a ghosted wedge shape beside the phone in the photo.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "A pale cream and green wedge sits to the left of the phone. It looks like a ghosted or tilted second copy of the phone image, which makes the picture look messy. The phone screen also reads \"iOS is up to date\", which sits oddly against a headline about phones that are not updated.",
+   "fix": "Remove the ghost layer behind the phone. Use a clean single phone image, preferably one that shows an update-available prompt instead of \"up to date\"."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

@@ -1,32 +1,4 @@
 {
- "blacklists-commerce-entities-indonesia-megaspeed": {
-  "breaking": true,
-  "type": "policy",
-  "audience_fit": 4,
-  "reason": "US Commerce blacklists Megaspeed Indonesia and dozens more over Nvidia chip diversion to China.",
-  "outlets": 1
- },
- "advancedmd-healthcare-providers-security-software": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 4,
-  "reason": "AdvancedMD took software for 65,000 providers offline over a security concern; the outage disrupts patient records and billing.",
-  "outlets": 2
- },
- "anthropic-average-last-staff-year": {
-  "breaking": true,
-  "type": "analysis",
-  "audience_fit": 3,
-  "reason": "New filing shows Anthropic UK staff averaged £1.2m pay; interesting but mostly a financial detail.",
-  "outlets": 1
- },
- "automations-chatgpt-issues-reviews-webhooks": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 3,
-  "reason": "OpenAI status: Codex reviews, ChatGPT Automations and API webhooks disrupted; partial outage under investigation.",
-  "outlets": 1
- },
  "building-future-glasses-highlights-positive": {
   "breaking": false,
   "type": "pr",
@@ -2097,6 +2069,34 @@
   "type": "security",
   "audience_fit": 4,
   "reason": "Record crypto hack losses in 2026 reported fresh; data breach/hack tech security story with large money impact.",
+  "outlets": 1
+ },
+ "discovered-recently-researchers-vulnerabilities-weaponize": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "Hackers racing to exploit new iOS flaws; affects many iPhone users, widely reported.",
+  "outlets": 4
+ },
+ "billion-center-energy-hyperscaler-invest": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "Xcel signs hyperscaler AI data-center power deal, $8 billion investment.",
+  "outlets": 5
+ },
+ "consent-google-miscalculation-speed-treated": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 3,
+  "reason": "Guardian feature on Google Gemini consent and $1bn miscalculation; not a new event.",
+  "outlets": 1
+ },
+ "invasion-legacy-patagonia.-rewilding-tompkins": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 1,
+  "reason": "Profile feature on Patagonia conservation; little tech angle.",
   "outlets": 1
  }
 }

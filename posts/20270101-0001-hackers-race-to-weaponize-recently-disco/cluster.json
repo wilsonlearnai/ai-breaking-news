@@ -1,0 +1,63 @@
+{
+ "key": "discovered-recently-researchers-vulnerabilities-weaponize",
+ "score": 31.0,
+ "outlets": 4,
+ "tech": 3,
+ "my": false,
+ "age_h": 1.0,
+ "headline": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+ "first_seen": "2026-12-31T15:03:44+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+   "url": "https://www.channelnewsasia.com/business/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-6745016",
+   "date": "2026-12-31T15:03:44+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--vEEra3I6--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-31T150650Z_3_LYNXMPEMBU0QC_RTROPTP_3_APPLE-IPHONE-USA.JPG?itok=07kAWK1X",
+   "readable": true,
+   "rel": 0.91
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM01jdXR0aXUxbGd2bVc2Z21sbG14RmZHM2dtNW9udFQxT1gyLUNYSm9PUUlob0NNS2ZkWTFhTGtFeGhxdXZDT0w3TVhHMzlPSkVqaHpfOTdZSkFCcWFCOVVxY3NQSVVSZ3V5eHdWd0FkR1VkRnlSWFY5blJfUl85UjJFeWRRQUpOZThvRk9GUlhXZG1sZm5uM2tPZzdBQTVIRm5iSzFrcVFSNHdBZzN4b3hMMmU2MURpZXlsTzBSemZsbnM?oc=5",
+   "date": "2026-12-31T15:07:04+00:00",
+   "summary": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.91
+  },
+  {
+   "outlet": "The Edge Malaysia",
+   "title": "Hackers race to weaponise recently discovered iOS vulnerabilities, researchers say",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzS0JIbU5tWk14WUZXV1hpRW5YWFVibzFNQVVGbVlmc3pFbXV0anFjeWlLUHppZy1HTl9idWM2QVd4ZW80OTVvUXp0bUo1Um5p?oc=5",
+   "date": "2026-12-31T15:28:30+00:00",
+   "summary": "Hackers race to weaponise recently discovered iOS vulnerabilities, researchers say The Edge Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.91
+  },
+  {
+   "outlet": "Straits Times Tech",
+   "title": "Hackers race to weaponise recently discovered iOS vulnerabilities, researchers say",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ1dOUVN4ajMwQWZQbTd6NG5MV2N1cGxmVlV5ZXJSaGRUcWJjN0E2M2o2VFNnWFROaDE0d2hIMkhPVjdxbE04OG5KQ25TcjZqV01ZNTV3eTZ0RnYySm10UnJicUpzdjhmaEhTSEM3N1JqRmRiTC1hX3dlbi1KZGxoWUtQZ2U0Z1VwNWZUbi1oYzJJUlRFUE1vZ28zeHRJaXhFVHFWdmZfQUh6bTY3UndLVmd2VlVnTTdZbFlpS0ZnMThwT2FCeXZQNE1B?oc=5",
+   "date": "2026-12-31T15:35:00+00:00",
+   "summary": "Hackers race to weaponise recently discovered iOS vulnerabilities, researchers say The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.91
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "Hackers racing to exploit new iOS flaws; affects many iPhone users, widely reported.",
+  "outlets": 4
+ }
+}

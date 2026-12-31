@@ -1,0 +1,26 @@
+[
+ {
+  "outlet": "CNA Tech",
+  "url": "https://www.channelnewsasia.com/business/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-6745016",
+  "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+  "text": "Dec 31 : Hackers are rapidly developing exploits that could compromise the security of hundreds of millions of iPhones, researchers said on Thursday.\nResearchers at mobile security firm iVerify and browser security firm Report URI said in findings shared with Reuters that an unknown group was rapidly testing and refining malicious code that combines two recently discovered vulnerabilities into a package the researchers dubbed “d0wnp0ur.”\nIf successfully developed, the exploit could steal web traffic data that might allow hackers to log into a target’s accounts without a password or additional authentication, such as an SMS confirmation code or security key, the researchers said.\nThe rapid iteration and development of working iOS exploits highlight the decreasing window for cyber defenders and software vendors, including major players such as Apple, to respond to vulnerabilities and get users to adopt fixes across vast user bases.\nCNA Games Guess Word Crack the word, one row at a time Buzzword Create words using the given letters Mini Sudoku Tiny puzzle, mighty brain teaser Mini Crossword Small grid, big challenge Word Search Spot as many words as you can Show More Show Less “The ability to carry out these campaigns has really been democratized to all level of threat actors,” said Austin Larsen, head of threat intelligence at iVerify.\nCertain large language models, available openly with very few guardrails, allow hackers with a larger range of skill sets to more rapidly identify vulnerabilities or reverse-engineer software patches to successfully attack devices that have not been updated, Larsen said.\nApple did not respond to a request for comment.\niVerify estimates that as many as 350 million iPhones, or about one third of iPhones in use globally, have not been updated to the latest iOS version, 27.3, and could be vulnerable to d0wnp0ur.\nLess than a day after working exploit code was shared on X on December 27, the unidentified hackers were already running live tests, researchers said. By Wednesday morning the hackers had modified their code 433 times, including 40 times in a single hour, and tested the code against real visitors to certain websites, the researchers said, bringing them close to a fully functional exploit package.\nThe exploit, if successfully developed, could be delivered to phones via compromised websites and would not require any downloads or clicks, the researchers said. A similar campaign played out last month after hackers compromised website optimization platform Optimizely to target visitors to some of the world’s most visited websites.\n“If these actors got even just a little bit more sophisticated, I think we’re going to see a really big mass exploitation event in the near future,” Larsen said.\nOur chief editor shares analysis and picks of the week's biggest news every Saturday.\nWe know it's a hassle to switch browsers but we want your experience with CNA to be fast, secure and the best it can possibly be.\nTo continue, upgrade to a supported browser or, for the finest experience, download the mobile app."
+ },
+ {
+  "outlet": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM01jdXR0aXUxbGd2bVc2Z21sbG14RmZHM2dtNW9udFQxT1gyLUNYSm9PUUlob0NNS2ZkWTFhTGtFeGhxdXZDT0w3TVhHMzlPSkVqaHpfOTdZSkFCcWFCOVVxY3NQSVVSZ3V5eHdWd0FkR1VkRnlSWFY5blJfUl85UjJFeWRRQUpOZThvRk9GUlhXZG1sZm5uM2tPZzdBQTVIRm5iSzFrcVFSNHdBZzN4b3hMMmU2MURpZXlsTzBSemZsbnM?oc=5",
+  "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+  "text": "(headline only) Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say Reuters"
+ },
+ {
+  "outlet": "The Edge Malaysia",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzS0JIbU5tWk14WUZXV1hpRW5YWFVibzFNQVVGbVlmc3pFbXV0anFjeWlLUHppZy1HTl9idWM2QVd4ZW80OTVvUXp0bUo1Um5p?oc=5",
+  "title": "Hackers race to weaponise recently discovered iOS vulnerabilities, researchers say",
+  "text": "(headline only) Hackers race to weaponise recently discovered iOS vulnerabilities, researchers say The Edge Malaysia"
+ },
+ {
+  "outlet": "Straits Times Tech",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ1dOUVN4ajMwQWZQbTd6NG5MV2N1cGxmVlV5ZXJSaGRUcWJjN0E2M2o2VFNnWFROaDE0d2hIMkhPVjdxbE04OG5KQ25TcjZqV01ZNTV3eTZ0RnYySm10UnJicUpzdjhmaEhTSEM3N1JqRmRiTC1hX3dlbi1KZGxoWUtQZ2U0Z1VwNWZUbi1oYzJJUlRFUE1vZ28zeHRJaXhFVHFWdmZfQUh6bTY3UndLVmd2VlVnTTdZbFlpS0ZnMThwT2FCeXZQNE1B?oc=5",
+  "title": "Hackers race to weaponise recently discovered iOS vulnerabilities, researchers say",
+  "text": "(headline only) Hackers race to weaponise recently discovered iOS vulnerabilities, researchers say The Straits Times"
+ }
+]

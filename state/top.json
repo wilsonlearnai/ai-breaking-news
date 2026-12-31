@@ -1,13 +1,6 @@
 {
- "generated_myt": "2026-12-31T12:01+08:00",
+ "generated_myt": "2027-01-01T00:01+08:00",
  "top": [
-  {
-   "key": "attacker-gemini-google-models-stole",
-   "headline": "Google Says Attacker Stole Code From Two Gemini A.I. Models",
-   "score": 49,
-   "bar": 12,
-   "outlets": 8
-  },
   {
    "key": "anthropic-dispute-spacex-tainted-tesla",
    "headline": "Musk says he cut off Anthropic at SpaceX, Tesla over ‘tainted data’ dispute",
@@ -16,25 +9,32 @@
    "outlets": 4
   },
   {
-   "key": "altman-congress-others-testify-zuckerberg",
-   "headline": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
-   "score": 36,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
-   "key": "compensation-cyberattacks-losses-pledge-singapore",
-   "headline": "Singapore banks pledge compensation for losses from cyberattacks",
+   "key": "australia-cyberattacks-recovery-underway-woolworths",
+   "headline": "Australia's Woolworths loses $647 million in sales to cyberattacks, recovery underway",
    "score": 34,
    "bar": 12,
    "outlets": 5
   },
   {
-   "key": "anthropic-attempts-exclusive-hacking-unsuccessful",
-   "headline": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
-   "score": 28,
+   "key": "anthropic-backlash-hidden-pulls-tracking",
+   "headline": "Anthropic Pulls Hidden Tracking Code After User Backlash",
+   "score": 31,
+   "bar": 12,
+   "outlets": 5
+  },
+  {
+   "key": "discovered-recently-researchers-vulnerabilities-weaponize",
+   "headline": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+   "score": 31.0,
    "bar": 12,
    "outlets": 4
+  },
+  {
+   "key": "billion-center-energy-hyperscaler-invest",
+   "headline": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
+   "score": 29,
+   "bar": 12,
+   "outlets": 5
   }
  ]
 }

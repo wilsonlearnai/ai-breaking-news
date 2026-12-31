@@ -1,0 +1,83 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single striking number is the 350 million iPhones that iVerify estimates have not been updated.",
+ "slide_plan_reason": "One poster states iVerify's estimate of up to 350 million iPhones exposed to the d0wnp0ur exploit.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "最多3.5亿部\niPhone 未更新\n恐受漏洞影响",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "Reuters / CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Apple iPhone",
+   "bg_query": "Apple Park Cupertino",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月31日 —— 安全公司 iVerify 估计，最多 3.5亿部 iPhone 尚未更新到最新的 iOS 27.3，可能受 d0wnp0ur 漏洞影响。",
+  "这相当于全球使用中 iPhone 的约三分之一。",
+  "iVerify 和 Report URI 的研究员表示，一个身份不明的组织正在快速测试并改进恶意代码，把两个新发现的漏洞组合成名为 “d0wnp0ur” 的攻击包。",
+  "研究员说，12月27日 有人在 X 上分享可运作的攻击代码后不到一天，这些黑客就已开始实时测试。截至周三早上，他们已修改代码 433 次，其中一小时内就改了 40 次。",
+  "研究员表示，该攻击若开发成功，可通过被入侵的网站送达手机，无需下载或点击。",
+  "Apple 没有回应置评请求。",
+  "来源：Reuters / CNA"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#iPhone"
+ ],
+ "facts": [
+  {
+   "claim": "iVerify estimates up to 350 million iPhones, about one third, not updated to iOS 27.3",
+   "verbatim": "iVerify estimates that as many as 350 million iPhones, or about one third of iPhones in use globally, have not been updated to the latest iOS version, 27.3, and could be vulnerable to d0wnp0ur.",
+   "url": "https://www.channelnewsasia.com/business/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-6745016"
+  },
+  {
+   "claim": "Unknown group combining two vulnerabilities into d0wnp0ur",
+   "verbatim": "an unknown group was rapidly testing and refining malicious code that combines two recently discovered vulnerabilities into a package the researchers dubbed “d0wnp0ur.”",
+   "url": "https://www.channelnewsasia.com/business/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-6745016"
+  },
+  {
+   "claim": "Code modified 433 times, 40 in an hour; live tests after December 27 code share",
+   "verbatim": "By Wednesday morning the hackers had modified their code 433 times, including 40 times in a single hour, and tested the code against real visitors to certain websites",
+   "url": "https://www.channelnewsasia.com/business/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-6745016"
+  },
+  {
+   "claim": "Live tests less than a day after code shared on X on December 27",
+   "verbatim": "Less than a day after working exploit code was shared on X on December 27, the unidentified hackers were already running live tests, researchers said.",
+   "url": "https://www.channelnewsasia.com/business/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-6745016"
+  },
+  {
+   "claim": "No downloads or clicks needed",
+   "verbatim": "could be delivered to phones via compromised websites and would not require any downloads or clicks, the researchers said.",
+   "url": "https://www.channelnewsasia.com/business/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-6745016"
+  },
+  {
+   "claim": "Apple did not respond",
+   "verbatim": "Apple did not respond to a request for comment.",
+   "url": "https://www.channelnewsasia.com/business/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-6745016"
+  },
+  {
+   "claim": "Researchers at iVerify and Report URI",
+   "verbatim": "Researchers at mobile security firm iVerify and browser security firm Report URI said in findings shared with Reuters",
+   "url": "https://www.channelnewsasia.com/business/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-6745016"
+  }
+ ]
+}
