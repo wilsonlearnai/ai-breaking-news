@@ -1,40 +1,40 @@
 {
- "generated_myt": "2027-01-01T03:06+08:00",
+ "generated_myt": "2027-01-01T03:26+08:00",
  "top": [
   {
-   "key": "access-anthropic-dispute-restored-spacex",
-   "headline": "Musk Says SpaceX’s Anthropic Access Restored After Dispute",
-   "score": 23,
+   "key": "a.i.-anthropic-caught-copied-elon",
+   "headline": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+   "score": 39,
    "bar": 12,
-   "outlets": 2
+   "outlets": 5
   },
   {
-   "key": "apologises-calling-humans-leaked-stupid",
-   "headline": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-   "score": 18,
+   "key": "discovered-recently-researchers-vulnerabilities-weaponize",
+   "headline": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+   "score": 36,
    "bar": 12,
-   "outlets": 2
+   "outlets": 6
   },
   {
-   "key": "breach-claims-gemini-google-hackers",
-   "headline": "Google Claims Hackers Made Off With Two Gemini 4 AI Codes In Data Breach",
-   "score": 17,
+   "key": "australia-cyberattacks-recovery-underway-woolworths",
+   "headline": "Australia's Woolworths loses $647 million in sales to cyberattacks, recovery underway",
+   "score": 34,
+   "bar": 12,
+   "outlets": 5
+  },
+  {
+   "key": "anthropic-attempts-exclusive-hacking-unsuccessful",
+   "headline": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+   "score": 28,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "breakthroughs-incident-medical-microsoft-predicts",
+   "headline": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
+   "score": 27,
    "bar": 12,
    "outlets": 3
-  },
-  {
-   "key": "billion-broadcom-lines-openai-oracle",
-   "headline": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-   "score": 16,
-   "bar": 12,
-   "outlets": 1
-  },
-  {
-   "key": "authentication-exploited-hacker-maybank-singapore",
-   "headline": "Maybank Singapore Cyber Hacker Exploited Authentication Gaps",
-   "score": 15,
-   "bar": 12,
-   "outlets": 2
   }
  ]
 }

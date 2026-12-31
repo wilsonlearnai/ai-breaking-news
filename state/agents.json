@@ -1,12 +1,12 @@
 {
- "generated_myt": "2027-01-01T03:15:31+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53022229904",
+ "generated_myt": "2027-01-01T03:26:27+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53025001092",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2027-01-01T03:15:31+08:00",
-   "secs": 548.2,
-   "action": "24/32 feeds ok · 4 candidate(s), AI judge: none approved | Some purchases in the Claude iOS ap: not breaking, security, fit 2, 1 outlet(s) | Google treated cons",
+   "last_myt": "2027-01-01T03:26:27+08:00",
+   "secs": 15.2,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Some purchases in the Claude iOS ap: not breaking, security, fit 2, 1 outlet(s) | Google treated cons",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-31T09:41:22+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Australian supermarket giant Woolworths says cyber-attack cost it $647m (1 outlet(s), AI: security 4/5)",
-   "secs": 24.6,
-   "story_id": "20261231-0940-australian-supermarket-giant-woolworths"
-  },
   {
    "at": "2026-12-31T09:41:42+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "24/32 feeds ok · 4 candidate(s), AI judge: none approved | Some purchases in the Claude iOS ap: not breaking, security, fit 2, 1 outlet(s) | Google treated cons",
    "secs": 548.2,
+   "story_id": null
+  },
+  {
+   "at": "2027-01-01T03:26:27+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Some purchases in the Claude iOS ap: not breaking, security, fit 2, 1 outlet(s) | Google treated cons",
+   "secs": 15.2,
    "story_id": null
   }
  ]
