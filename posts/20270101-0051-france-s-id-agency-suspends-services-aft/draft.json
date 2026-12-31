@@ -1,0 +1,49 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The standalone fact is that France's ID agency suspended services after a data breach, per the interior ministry.",
+ "slide_plan_reason": "One poster states the suspension after the breach; the sources give no agency acronym or scale, so none is added.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "法国身份证机构\n数据泄露后\n暂停服务",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / The Star",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "France interior ministry building Paris",
+   "bg_query": "France identity card",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "巴黎，12月31日 —— 法国内政部表示，法国身份证机构在发现数据泄露后暂停服务。",
+  "内政部在声明中说，该机构周四暂停服务，数据泄露在当天上午较晚时间被发现。",
+  "来源：CNA / The Star"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#数据泄露"
+ ],
+ "facts": [
+  {
+   "claim": "France's ID agency suspended services on Thursday after a data breach was identified late in the morning, per interior ministry statement, Paris, Dec 31",
+   "verbatim": "France's ID agency suspended services on Thursday after a data breach was identified late in the morning, the country's interior ministry said in a statement.",
+   "url": "https://www.channelnewsasia.com/business/frances-id-agency-suspends-services-after-data-breach-6745061"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "key": "agency-breach-france-services-suspends",
+ "score": 18.1,
+ "outlets": 3,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.9,
+ "headline": "France's ID agency suspends services after data breach",
+ "first_seen": "2026-12-31T15:57:46+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "France's ID agency suspends services after data breach",
+   "url": "https://www.channelnewsasia.com/business/frances-id-agency-suspends-services-after-data-breach-6745061",
+   "date": "2026-12-31T15:57:46+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--GE1YJebo--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-31T155746Z_2_LYNXMPEMBU0QY_RTROPTP_3_CYBERSECURITY-PHP.JPG?itok=1pGTPry9",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "France's ID agency suspends services after data breach",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeUFUa2pRUmozS2JSU194TnFBaTVEak5lUzJLaGZBMWdCcXhlU2hfT05Mcy1lQ183M2tCSVhWRjRrak5QZy14ekh1UXM3UF9ldWhScFFpaWctX2lCaWhUUUlZTy1iY1pFNlJFUTZ6M3VNQW44cURsUEoycml5S1djZ2Z1NmF2X3pOODVuNXcyMVN4M0dqYkFEZ043bDFPU05MM2txMFRVUzBBQTVWTXpN?oc=5",
+   "date": "2026-12-31T16:02:00+00:00",
+   "summary": "France's ID agency suspends services after data breach The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star",
+   "title": "France's ID agency suspends services after data breach",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeUFUa2pRUmozS2JSU194TnFBaTVEak5lUzJLaGZBMWdCcXhlU2hfT05Mcy1lQ183M2tCSVhWRjRrak5QZy14ekh1UXM3UF9ldWhScFFpaWctX2lCaWhUUUlZTy1iY1pFNlJFUTZ6M3VNQW44cURsUEoycml5S1djZ2Z1NmF2X3pOODVuNXcyMVN4M0dqYkFEZ043bDFPU05MM2txMFRVUzBBQTVWTXpN?oc=5",
+   "date": "2026-12-31T16:02:00+00:00",
+   "summary": "France's ID agency suspends services after data breach The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "French ID agency halts services after data breach, affecting many citizens' personal data.",
+  "outlets": 2
+ }
+}

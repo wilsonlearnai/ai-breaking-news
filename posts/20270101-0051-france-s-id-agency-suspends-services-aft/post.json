@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "01 JAN 2027",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "法国身份证机构\n数据泄露后\n暂停服务",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20270101-0051-france-s-id-agency-suspends-services-aft/web_a27d9440.jpg",
+   "credit": "图片：sortiraparis.com",
+   "_src": "https://www.sortiraparis.com/en/what-to-visit-in-paris/history-heritage/articles/349505-can-you-visit-the-ministry-of-the-interior-the-secrets-of-its-historic-headquarters-at-the-hotel-de-beauvau",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

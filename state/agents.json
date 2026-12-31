@@ -1,41 +1,41 @@
 {
- "generated_myt": "2027-01-01T00:10:30+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52996823708",
+ "generated_myt": "2027-01-01T00:53:26+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53002900906",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2027-01-01T00:10:30+08:00",
-   "secs": 15.7,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "story_id": null
+   "status": "ok",
+   "last_myt": "2027-01-01T00:51:51+08:00",
+   "secs": 14.4,
+   "action": "Picked: France's ID agency suspends services after data breach (3 outlet(s), AI: security 4/5)",
+   "story_id": "20270101-0051-france-s-id-agency-suspends-services-aft"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2027-01-01T00:06:24+08:00",
-   "secs": 9.4,
-   "action": "Wrote 1 poster + caption (numbers · The US$8B investment tied to a 20-year AI data centre power deal is the single striking number. · One poster: Xcel Energy si",
-   "story_id": "20270101-0005-xcel-energy-signs-ai-data-center-power-d"
+   "last_myt": "2027-01-01T00:53:08+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20270101-0051-france-s-id-agency-suspends-services-aft"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2027-01-01T00:06:24+08:00",
+   "last_myt": "2027-01-01T00:52:13+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20270101-0005-xcel-energy-signs-ai-data-center-power-d"
+   "story_id": "20270101-0051-france-s-id-agency-suspends-services-aft"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2027-01-01T00:07:00+08:00",
-   "secs": 14.6,
+   "last_myt": "2027-01-01T00:52:54+08:00",
+   "secs": 32.1,
    "action": "Rendered 1 slides",
-   "story_id": "20270101-0005-xcel-energy-signs-ai-data-center-power-d"
+   "story_id": "20270101-0051-france-s-id-agency-suspends-services-aft"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2027-01-01T00:07:04+08:00",
-   "secs": 4.4,
-   "action": "Looks good",
-   "story_id": "20270101-0005-xcel-energy-signs-ai-data-center-power-d"
+   "last_myt": "2027-01-01T00:53:26+08:00",
+   "secs": 3.0,
+   "action": "Fixed after 1 rewrite",
+   "story_id": "20270101-0051-france-s-id-agency-suspends-services-aft"
   },
   "publisher": {
    "status": "ok",
@@ -46,62 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-31T08:11:21+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Domyn leads Italy's bid to host EU AI gigafactory (4 outlet(s), AI: deal 3/5)",
-   "secs": 25.7,
-   "story_id": "20261231-0810-domyn-leads-italy-s-bid-to-host-eu-ai-gi"
-  },
-  {
-   "at": "2026-12-31T08:11:41+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is Domyn submitting Italy's bid for an EU AI gigafactory. · One poster states who submitted the I",
-   "secs": 14.5,
-   "story_id": "20261231-0810-domyn-leads-italy-s-bid-to-host-eu-ai-gi"
-  },
-  {
-   "at": "2026-12-31T08:11:41+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261231-0810-domyn-leads-italy-s-bid-to-host-eu-ai-gi"
-  },
-  {
-   "at": "2026-12-31T08:12:09+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 11.7,
-   "story_id": "20261231-0810-domyn-leads-italy-s-bid-to-host-eu-ai-gi"
-  },
-  {
-   "at": "2026-12-31T08:12:14+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The front image is a generic glitchy 'AI' graphic with a partly cut-off, mirrored 'artificial intelli",
-   "secs": 4.4,
-   "story_id": "20261231-0810-domyn-leads-italy-s-bid-to-host-eu-ai-gi"
-  },
-  {
-   "at": "2026-12-31T08:12:22+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261231-0810-domyn-leads-italy-s-bid-to-host-eu-ai-gi"
-  },
-  {
-   "at": "2026-12-31T08:12:38+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Fixed after 1 rewrite",
-   "secs": 4.6,
-   "story_id": "20261231-0810-domyn-leads-italy-s-bid-to-host-eu-ai-gi"
-  },
   {
    "at": "2026-12-31T08:12:57+08:00",
    "agent": "publisher",
@@ -525,6 +469,62 @@
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 15.7,
    "story_id": null
+  },
+  {
+   "at": "2027-01-01T00:51:51+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: France's ID agency suspends services after data breach (3 outlet(s), AI: security 4/5)",
+   "secs": 14.4,
+   "story_id": "20270101-0051-france-s-id-agency-suspends-services-aft"
+  },
+  {
+   "at": "2027-01-01T00:52:13+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is that France's ID agency suspended services after a data breach. · One poster states the suspen",
+   "secs": 16.5,
+   "story_id": "20270101-0051-france-s-id-agency-suspends-services-aft"
+  },
+  {
+   "at": "2027-01-01T00:52:13+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20270101-0051-france-s-id-agency-suspends-services-aft"
+  },
+  {
+   "at": "2027-01-01T00:52:54+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 32.1,
+   "story_id": "20270101-0051-france-s-id-agency-suspends-services-aft"
+  },
+  {
+   "at": "2027-01-01T00:52:59+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The picture is the interior of a church (a nave with an altar and pews). It has nothing to do with a",
+   "secs": 5.2,
+   "story_id": "20270101-0051-france-s-id-agency-suspends-services-aft"
+  },
+  {
+   "at": "2027-01-01T00:53:08+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20270101-0051-france-s-id-agency-suspends-services-aft"
+  },
+  {
+   "at": "2027-01-01T00:53:26+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Fixed after 1 rewrite",
+   "secs": 3.0,
+   "story_id": "20270101-0051-france-s-id-agency-suspends-services-aft"
   }
  ]
 }
