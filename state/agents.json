@@ -1,13 +1,13 @@
 {
- "generated_myt": "2027-01-01T06:42:40+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53049947709",
+ "generated_myt": "2027-01-01T06:46:19+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53050536774",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2027-01-01T06:41:08+08:00",
-   "secs": 18.6,
-   "action": "Picked: Datadog says partner network issue resolved after leak of employee's credentials (2 outlet(s), AI: security 3/5)",
-   "story_id": "20270101-0640-datadog-says-partner-network-issue-resol"
+   "status": "skipped",
+   "last_myt": "2027-01-01T06:46:19+08:00",
+   "secs": 19.2,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2027-01-01T00:03:46+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20270101-0001-hackers-race-to-weaponize-recently-disco"
-  },
   {
    "at": "2027-01-01T00:06:10+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhoU1cpGhtC/",
    "secs": null,
    "story_id": "20270101-0640-datadog-says-partner-network-issue-resol"
+  },
+  {
+   "at": "2027-01-01T06:46:19+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 19.2,
+   "story_id": null
   }
  ]
 }
