@@ -1,0 +1,72 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The US$8B investment tied to a 20-year AI data centre power deal is the single striking number.",
+ "slide_plan_reason": "One poster: Xcel Energy signs a 20-year power deal for an AI data centre with about US$8B investment.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Xcel Energy\n签20年供电合约\n投资约US$8B",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Xcel Energy power plant",
+   "bg_query": "Xcel Energy headquarters Minneapolis",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月31日 —— 美国公用事业公司 Xcel Energy 在监管文件中表示，已与一家 hyperscaler 签下 20 年的电力服务合约，供应 AI data center。",
+  "该合约涉及约 US$8B 的新增资本投资。",
+  "合约将由约 4,400 MW 的新发电容量支持，包括 3,000 MW 公司自有资源，以及通过购电协议取得的 1,400 MW。",
+  "Xcel 预计将在 2027 年就该合约及相关发电资源申请监管批准。",
+  "早前，同业 NRG Energy 在周三表示，将向德州一家 cloud 和 AI hyperscaler 供应约 1 GW 电力，支持一项计划中的 US$3.2B 发电项目。",
+  "来源：CNA / Reuters / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#DataCentre"
+ ],
+ "facts": [
+  {
+   "claim": "Xcel signed 20-year agreement with hyperscaler for AI data center, about $8 billion investment",
+   "verbatim": "it had entered into a 20-year electric service agreement with a hyperscaler for an AI data center with an incremental capital investment of about $8 billion",
+   "url": "https://www.channelnewsasia.com/business/xcel-energy-signs-ai-data-center-power-deal-hyperscaler-invest-8-billion-6744761"
+  },
+  {
+   "claim": "4,400 MW capacity with 3,000 MW company-owned and 1,400 MW PPAs",
+   "verbatim": "about 4,400 megawatts of new power-generation capacity that includes 3,000 MW of company-owned resources and 1,400 MW secured through power purchase agreements",
+   "url": "https://www.channelnewsasia.com/business/xcel-energy-signs-ai-data-center-power-deal-hyperscaler-invest-8-billion-6744761"
+  },
+  {
+   "claim": "Regulatory approval sought in 2027",
+   "verbatim": "Xcel expects to seek regulatory approval for the agreement and the associated generation resources in 2027.",
+   "url": "https://www.channelnewsasia.com/business/xcel-energy-signs-ai-data-center-power-deal-hyperscaler-invest-8-billion-6744761"
+  },
+  {
+   "claim": "NRG Energy 1 GW to hyperscaler in Texas, US$3.2B project",
+   "verbatim": "NRG Energy said on Wednesday that it would supply about 1 gigawatt of power to a cloud and AI hyperscaler in Texas, supporting a planned $3.2 billion power generation project.",
+   "url": "https://www.channelnewsasia.com/business/xcel-energy-signs-ai-data-center-power-deal-hyperscaler-invest-8-billion-6744761"
+  },
+  {
+   "claim": "Regulatory filing on Thursday, Dec 31",
+   "verbatim": "US utility Xcel Energy said in a regulatory filing on Thursday that it had entered into a 20-year electric service agreement",
+   "url": "https://www.channelnewsasia.com/business/xcel-energy-signs-ai-data-center-power-deal-hyperscaler-invest-8-billion-6744761"
+  }
+ ]
+}

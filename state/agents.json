@@ -1,41 +1,41 @@
 {
- "generated_myt": "2027-01-01T00:03:46+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52995441684",
+ "generated_myt": "2027-01-01T00:07:04+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52996166551",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2027-01-01T00:01:54+08:00",
-   "secs": 43.8,
-   "action": "Picked: Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say (4 outlet(s), AI: security 5/5)",
-   "story_id": "20270101-0001-hackers-race-to-weaponize-recently-disco"
+   "last_myt": "2027-01-01T00:06:10+08:00",
+   "secs": 20.9,
+   "action": "Picked: Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion (5 outlet(s), AI: deal 4/5)",
+   "story_id": "20270101-0005-xcel-energy-signs-ai-data-center-power-d"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2027-01-01T00:03:19+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20270101-0001-hackers-race-to-weaponize-recently-disco"
+   "last_myt": "2027-01-01T00:06:24+08:00",
+   "secs": 9.4,
+   "action": "Wrote 1 poster + caption (numbers · The US$8B investment tied to a 20-year AI data centre power deal is the single striking number. · One poster: Xcel Energy si",
+   "story_id": "20270101-0005-xcel-energy-signs-ai-data-center-power-d"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2027-01-01T00:02:13+08:00",
+   "last_myt": "2027-01-01T00:06:24+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20270101-0001-hackers-race-to-weaponize-recently-disco"
+   "story_id": "20270101-0005-xcel-energy-signs-ai-data-center-power-d"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2027-01-01T00:03:06+08:00",
-   "secs": 41.0,
+   "last_myt": "2027-01-01T00:07:00+08:00",
+   "secs": 14.6,
    "action": "Rendered 1 slides",
-   "story_id": "20270101-0001-hackers-race-to-weaponize-recently-disco"
+   "story_id": "20270101-0005-xcel-energy-signs-ai-data-center-power-d"
   },
   "reviewer": {
-   "status": "held",
-   "last_myt": "2027-01-01T00:03:38+08:00",
-   "secs": 5.2,
-   "action": "Held: slide 1 bad_photo: A pale cream and green wedge sits to the left of the phone. It looks like a ghosted or tilted second copy of the phone im",
-   "story_id": "20270101-0001-hackers-race-to-weaponize-recently-disco"
+   "status": "ok",
+   "last_myt": "2027-01-01T00:07:04+08:00",
+   "secs": 4.4,
+   "action": "Looks good",
+   "story_id": "20270101-0005-xcel-energy-signs-ai-data-center-power-d"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-31T06:41:48+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261231-0641-exclusive-cyberattack-on-it-provider-aff"
-  },
-  {
-   "at": "2026-12-31T06:42:45+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 46.6,
-   "story_id": "20261231-0641-exclusive-cyberattack-on-it-provider-aff"
-  },
-  {
-   "at": "2026-12-31T06:42:49+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 4.2,
-   "story_id": "20261231-0641-exclusive-cyberattack-on-it-provider-aff"
-  },
-  {
-   "at": "2026-12-31T06:43:14+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhlwGxuGpkx/",
-   "secs": null,
-   "story_id": "20261231-0641-exclusive-cyberattack-on-it-provider-aff"
-  },
-  {
-   "at": "2026-12-31T06:46:20+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 20.3,
-   "story_id": null
-  },
   {
    "at": "2026-12-31T07:26:20+08:00",
    "agent": "scout",
@@ -525,6 +485,46 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20270101-0001-hackers-race-to-weaponize-recently-disco"
+  },
+  {
+   "at": "2027-01-01T00:06:10+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion (5 outlet(s), AI: deal 4/5)",
+   "secs": 20.9,
+   "story_id": "20270101-0005-xcel-energy-signs-ai-data-center-power-d"
+  },
+  {
+   "at": "2027-01-01T00:06:24+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The US$8B investment tied to a 20-year AI data centre power deal is the single striking number. · One poster: Xcel Energy si",
+   "secs": 9.4,
+   "story_id": "20270101-0005-xcel-energy-signs-ai-data-center-power-d"
+  },
+  {
+   "at": "2027-01-01T00:06:24+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20270101-0005-xcel-energy-signs-ai-data-center-power-d"
+  },
+  {
+   "at": "2027-01-01T00:07:00+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 14.6,
+   "story_id": "20270101-0005-xcel-energy-signs-ai-data-center-power-d"
+  },
+  {
+   "at": "2027-01-01T00:07:04+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 4.4,
+   "story_id": "20270101-0005-xcel-energy-signs-ai-data-center-power-d"
   }
  ]
 }

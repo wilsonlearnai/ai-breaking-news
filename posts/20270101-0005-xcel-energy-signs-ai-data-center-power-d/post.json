@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "01 JAN 2027",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Xcel Energy\n签20年供电合约\n投资约US$80亿",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20270101-0005-xcel-energy-signs-ai-data-center-power-d/web_c5503a14.jpg",
+   "credit": "图片：newsroom.xcelenergy.com",
+   "_src": "https://newsroom.xcelenergy.com/news/xcel-energy-gains-approval-for-natural-gas-plant-in-southwest-minnesota",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20270101-0005-xcel-energy-signs-ai-data-center-power-d/web_d2376895.jpg",
+   "bg_credit": "背景：opus-group.com",
+   "_bg_src": "https://www.opus-group.com/Projects/Xcel-Energy-at-401-Nicollet",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20270101-0005-xcel-energy-signs-ai-data-center-power-d/cut_main.png"
+  }
+ ]
+}

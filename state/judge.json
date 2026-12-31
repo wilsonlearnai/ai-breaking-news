@@ -1,11 +1,4 @@
 {
- "building-future-glasses-highlights-positive": {
-  "breaking": false,
-  "type": "pr",
-  "audience_fit": 2,
-  "reason": "Company year-in-review recap from Meta; marketing, not a concrete new event.",
-  "outlets": 1
- },
  "accelerates-cryptography-microsoft-quantum-readiness": {
   "breaking": true,
   "type": "policy",
@@ -2098,5 +2091,12 @@
   "audience_fit": 1,
   "reason": "Profile feature on Patagonia conservation; little tech angle.",
   "outlets": 1
+ },
+ "agency-breach-france-services-suspends": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "French ID agency halts services after data breach, affecting many citizens' personal data.",
+  "outlets": 2
  }
 }

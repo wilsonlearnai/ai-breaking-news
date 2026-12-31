@@ -1,0 +1,73 @@
+{
+ "key": "billion-center-energy-hyperscaler-invest",
+ "score": 29,
+ "outlets": 5,
+ "tech": 5,
+ "my": false,
+ "age_h": 4.4,
+ "headline": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
+ "first_seen": "2026-12-31T11:38:52+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
+   "url": "https://www.channelnewsasia.com/business/xcel-energy-signs-ai-data-center-power-deal-hyperscaler-invest-8-billion-6744761",
+   "date": "2026-12-31T11:38:52+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--P4hQru6t--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-31T141658Z_3_LYNXMPEMBU0IC_RTROPTP_3_USA-TRUMP-TARIFFS-INDONESIA.JPG?itok=O2FOnzqC",
+   "readable": true,
+   "rel": 0.98
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOV0Z1T2JybGpzNmJObDZDLUhjUEIxZUJkLWN0Rk8xMzBSejhLSVg5Z2ludFJjWkQxam1QaFB6Q0FqUWp0b1FNS3ZadHk2YTI0TWpZN3FZYVBKQkNEZVhKR25MY1RKdDNYQWxFZ0dVRl9yUE9EYVhDTXFsM0FBNlBrU0UyeE1ReUs4YmtpMWJpSTFrSG1JZW5uVXh6WHBiWmkzWTh3eC16LWRDOW1zOXhNX2lRX2Nia2RyMk55RGdUcHlHUTZrYkpkdWhfalBGdw?oc=5",
+   "date": "2026-12-31T11:46:00+00:00",
+   "summary": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.98
+  },
+  {
+   "outlet": "The Star",
+   "title": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOV0Z1T2JybGpzNmJObDZDLUhjUEIxZUJkLWN0Rk8xMzBSejhLSVg5Z2ludFJjWkQxam1QaFB6Q0FqUWp0b1FNS3ZadHk2YTI0TWpZN3FZYVBKQkNEZVhKR25MY1RKdDNYQWxFZ0dVRl9yUE9EYVhDTXFsM0FBNlBrU0UyeE1ReUs4YmtpMWJpSTFrSG1JZW5uVXh6WHBiWmkzWTh3eC16LWRDOW1zOXhNX2lRX2Nia2RyMk55RGdUcHlHUTZrYkpkdWhfalBGdw?oc=5",
+   "date": "2026-12-31T11:46:00+00:00",
+   "summary": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.98
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTBBc3NSYUwzdC0tczAwcXdWUVh5TUlaNGRiUGo4LVlSNEIzRUFBSjdCSEktMkVwUzZfYUJSZlo5dEpwSTNHaTc4ckxXWG9NUl9MSXlOd2psMjI1bHQ1SGZYQTV0YUFLYW1BUk9sV2RyN2RoZ3NXOFVZWEdlNVA4NnRnVndSY2xiWEtWZXNuRlRnM05jMTc0cktLRTk4dThpNnMzUm4ycFZiLWpNa0VhT0ppQk14UDd1MzdlelQ1VkI1R0ZEZGFMSmk1Qk5uZw?oc=5",
+   "date": "2026-12-31T14:17:10+00:00",
+   "summary": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.98
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "Xcel Strikes 20-Year Deal to Power Data Center for Hyperscaler",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/xcel-strikes-20-year-deal-to-power-data-center-for-hyperscaler",
+   "date": "2026-12-31T13:49:48+00:00",
+   "summary": "Xcel Energy signed a 20-year deal with an unidentified hyperscaler to provide electricity to a data center, with a capital investment of about $8 billion.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.93
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 4,
+  "reason": "Xcel signs hyperscaler AI data-center power deal, $8 billion investment.",
+  "outlets": 5
+ }
+}
