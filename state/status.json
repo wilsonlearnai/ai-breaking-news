@@ -1,15 +1,15 @@
 {
- "generated_myt": "2026-12-31T11:26+08:00",
+ "generated_myt": "2026-12-31T12:21+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-31T11:25+08:00",
+ "last_run_myt": "2026-12-31T12:20+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 2,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
   "held": 9,
-  "ready": 18
+  "ready": 19
  },
  "stories": [
   {
@@ -172,6 +172,12 @@
    "at": "2026-12-31T11:11+08:00",
    "status": "ready",
    "headline": "Nvidia deepens Taiwan presence with US$45 million office investment",
+   "why": ""
+  },
+  {
+   "at": "2026-12-31T12:01+08:00",
+   "status": "ready",
+   "headline": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
    "why": ""
   }
  ],
