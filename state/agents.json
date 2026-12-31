@@ -1,41 +1,41 @@
 {
- "generated_myt": "2027-01-01T02:01:41+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53013049531",
+ "generated_myt": "2027-01-01T02:13:26+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53014478772",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2027-01-01T02:01:41+08:00",
-   "secs": 19.2,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Some purchases in the Claude iOS ap: not breaking, security, fit 2, 1 outlet(s) | Google treated cons",
-   "story_id": null
+   "last_myt": "2027-01-01T02:11:41+08:00",
+   "secs": 26.1,
+   "action": "Picked: Hackers breached Datadog system and accessed partner data, The Information reports (2 outlet(s), AI: security 4/5)",
+   "story_id": "20270101-0211-hackers-breached-datadog-system-and-acce"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2027-01-01T00:53:08+08:00",
+   "last_myt": "2027-01-01T02:12:59+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20270101-0051-france-s-id-agency-suspends-services-aft"
+   "story_id": "20270101-0211-hackers-breached-datadog-system-and-acce"
   },
   "checker": {
-   "status": "ok",
-   "last_myt": "2027-01-01T00:52:13+08:00",
+   "status": "held",
+   "last_myt": "2027-01-01T02:12:00+08:00",
    "secs": 0.0,
-   "action": "All facts found in sources",
-   "story_id": "20270101-0051-france-s-id-agency-suspends-services-aft"
+   "action": "Held: HOLD: - allegation story with fewer than 2 readable outlets",
+   "story_id": "20270101-0211-hackers-breached-datadog-system-and-acce"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2027-01-01T00:52:54+08:00",
-   "secs": 32.1,
+   "last_myt": "2027-01-01T02:12:45+08:00",
+   "secs": 33.6,
    "action": "Rendered 1 slides",
-   "story_id": "20270101-0051-france-s-id-agency-suspends-services-aft"
+   "story_id": "20270101-0211-hackers-breached-datadog-system-and-acce"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2027-01-01T00:53:26+08:00",
-   "secs": 3.0,
-   "action": "Fixed after 1 rewrite",
-   "story_id": "20270101-0051-france-s-id-agency-suspends-services-aft"
+   "status": "held",
+   "last_myt": "2027-01-01T02:13:26+08:00",
+   "secs": 4.3,
+   "action": "Held: slide 1 bad_photo: The picture shows unnamed people laughing in a meeting room with the Empire State Building outside the window. It is a ge",
+   "story_id": "20270101-0211-hackers-breached-datadog-system-and-acce"
   },
   "publisher": {
    "status": "ok",
@@ -46,62 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-31T09:11:40+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Australia's Woolworths loses $647 million in sales to cyberattacks, recovery underway (4 outlet(s), AI: security 4/5)",
-   "secs": 22.7,
-   "story_id": "20261231-0911-australia-s-woolworths-loses-647-million"
-  },
-  {
-   "at": "2026-12-31T09:12:00+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single striking fact is the A$1 billion sales loss Woolworths attributes to cyberattacks. · One poster: Woolworths says ",
-   "secs": 14.9,
-   "story_id": "20261231-0911-australia-s-woolworths-loses-647-million"
-  },
-  {
-   "at": "2026-12-31T09:12:00+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Inventory management is progressively improving an' (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20261231-0911-australia-s-woolworths-loses-647-million"
-  },
-  {
-   "at": "2026-12-31T09:12:40+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 30.6,
-   "story_id": "20261231-0911-australia-s-woolworths-loses-647-million"
-  },
-  {
-   "at": "2026-12-31T09:12:44+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'Inventory management is progressively improvin",
-   "secs": 4.1,
-   "story_id": "20261231-0911-australia-s-woolworths-loses-647-million"
-  },
-  {
-   "at": "2026-12-31T09:12:52+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261231-0911-australia-s-woolworths-loses-647-million"
-  },
-  {
-   "at": "2026-12-31T09:12:52+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261231-0911-australia-s-woolworths-loses-647-million"
-  },
   {
    "at": "2026-12-31T09:13:17+08:00",
    "agent": "reviewer",
@@ -525,6 +469,62 @@
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Some purchases in the Claude iOS ap: not breaking, security, fit 2, 1 outlet(s) | Google treated cons",
    "secs": 19.2,
    "story_id": null
+  },
+  {
+   "at": "2027-01-01T02:11:41+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Hackers breached Datadog system and accessed partner data, The Information reports (2 outlet(s), AI: security 4/5)",
+   "secs": 26.1,
+   "story_id": "20270101-0211-hackers-breached-datadog-system-and-acce"
+  },
+  {
+   "at": "2027-01-01T02:11:59+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single fact is the reported breach of a Datadog system that exposed partner data. · One poster states the breach report:",
+   "secs": 13.5,
+   "story_id": "20270101-0211-hackers-breached-datadog-system-and-acce"
+  },
+  {
+   "at": "2027-01-01T02:12:00+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - allegation story with fewer than 2 readable outlets",
+   "secs": 0.0,
+   "story_id": "20270101-0211-hackers-breached-datadog-system-and-acce"
+  },
+  {
+   "at": "2027-01-01T02:12:45+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 33.6,
+   "story_id": "20270101-0211-hackers-breached-datadog-system-and-acce"
+  },
+  {
+   "at": "2027-01-01T02:12:49+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The picture is a screenshot of a Datadog DASH conference banner and dashboard UI. It has a ghosted do",
+   "secs": 4.3,
+   "story_id": "20270101-0211-hackers-breached-datadog-system-and-acce"
+  },
+  {
+   "at": "2027-01-01T02:12:59+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20270101-0211-hackers-breached-datadog-system-and-acce"
+  },
+  {
+   "at": "2027-01-01T02:13:26+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Held: slide 1 bad_photo: The picture shows unnamed people laughing in a meeting room with the Empire State Building outside the window. It is a ge",
+   "secs": 4.3,
+   "story_id": "20270101-0211-hackers-breached-datadog-system-and-acce"
   }
  ]
 }

@@ -1,0 +1,43 @@
+{
+ "key": "accessed-breached-datadog-hackers-information",
+ "score": 16.8,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.2,
+ "headline": "Hackers breached Datadog system and accessed partner data, The Information reports",
+ "first_seen": "2026-12-31T17:57:13+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Hackers breached Datadog system and accessed partner data, The Information reports",
+   "url": "https://www.channelnewsasia.com/business/hackers-breached-datadog-system-and-accessed-partner-data-information-reports-6745171",
+   "date": "2026-12-31T17:57:13+00:00",
+   "summary": "",
+   "image_url": "",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Hackers breached Datadog system and accessed partner data, The Information reports",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGl4SGxwNllSZWk1TENmSU1EVGNGbkR5WF9tQVlRalJzdi1ZUUI4SDctV1hKcS1KdnhwaEtuZVJNaGI5SndUYmZkTGdDZlZiRDhoT2dkSml6YVNEMDFJMGM5VmZ2X1gzR2h6eGtyZy0wVHFMYXBoU0VacGZVRElZOWVOSnNuSXBfRV93eHlXdFY5aUxoaDJ3S29CRUJ6SG04UzVlSzJmZ1Vpc2QwcFl3VzY1WTNyZGU4NFNKbA?oc=5",
+   "date": "2026-12-31T17:57:26+00:00",
+   "summary": "Hackers breached Datadog system and accessed partner data, The Information reports Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "New breach at Datadog exposed partner data, reported by Reuters within the hour.",
+  "outlets": 2
+ }
+}

@@ -1,5 +1,5 @@
 {
- "generated_myt": "2027-01-01T02:01+08:00",
+ "generated_myt": "2027-01-01T02:11+08:00",
  "top": [
   {
    "key": "anthropic-dispute-spacex-tainted-tesla",
@@ -11,7 +11,7 @@
   {
    "key": "discovered-recently-researchers-vulnerabilities-weaponize",
    "headline": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
-   "score": 37.0,
+   "score": 36.9,
    "bar": 12,
    "outlets": 6
   },
@@ -23,18 +23,18 @@
    "outlets": 5
   },
   {
-   "key": "anthropic-backlash-hidden-pulls-tracking",
-   "headline": "Anthropic Pulls Hidden Tracking Code After User Backlash",
-   "score": 31,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
    "key": "billion-center-energy-hyperscaler-invest",
    "headline": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
    "score": 29,
    "bar": 12,
    "outlets": 5
+  },
+  {
+   "key": "anthropic-attempts-exclusive-hacking-unsuccessful",
+   "headline": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+   "score": 28,
+   "bar": 12,
+   "outlets": 4
   }
  ]
 }

@@ -1,0 +1,72 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": true,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single fact is the reported breach of a Datadog system that exposed partner data.",
+ "slide_plan_reason": "One poster states the breach report: who was hit and what was accessed.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Datadog 系统\n遭黑客入侵\n伙伴数据外泄",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "指控，未证实",
+   "bg_wiki": "",
+   "front_query": "Datadog headquarters New York",
+   "bg_query": "Datadog dashboard interface",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月31日 —— 据 The Information 报道,企业软件公司 Datadog 的一个系统被未经授权方入侵,并取得敏感信息。",
+  "报道称,受影响的是 Datadog 经销与整合生态内的一家公司,外泄数据包括姓名和 email 地址。",
+  "据报道,入侵者利用一个已存储的 application key,访问了 Datadog 合作伙伴的 API keys、组织设置和用户联系信息。",
+  "消息传出后,Datadog 股价下跌超过 3%。Datadog 未立即回应 Reuters 的置评请求。",
+  "以上内容来自 The Information 引述 Datadog 发给合作伙伴网络公司的安全通知,尚未获 Datadog 证实。",
+  "来源:CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Datadog"
+ ],
+ "facts": [
+  {
+   "claim": "Unauthorized party accessed a Datadog system and obtained sensitive information, per The Information",
+   "verbatim": "An unauthorized party gained access to a Datadog system earlier this week and was able to obtain sensitive information, the Information reported on Thursday",
+   "url": "https://www.channelnewsasia.com/business/hackers-breached-datadog-system-and-accessed-partner-data-information-reports-6745171"
+  },
+  {
+   "claim": "Affected firm in reseller ecosystem; names and email addresses exposed",
+   "verbatim": "The reported breach affected a firm within Datadog's reseller and integration ecosystem, exposing data including names and email addresses",
+   "url": "https://www.channelnewsasia.com/business/hackers-breached-datadog-system-and-accessed-partner-data-information-reports-6745171"
+  },
+  {
+   "claim": "Stored application key used to access partner API keys, organization settings and user contact info",
+   "verbatim": "The unauthorized party used a stored application key to access a Datadog partner's application programming interface (API) keys, organization settings and user contact information",
+   "url": "https://www.channelnewsasia.com/business/hackers-breached-datadog-system-and-accessed-partner-data-information-reports-6745171"
+  },
+  {
+   "claim": "Shares fell more than 3 per cent; Datadog did not respond",
+   "verbatim": "Shares of Datadog fell more than 3 per cent. Datadog did not immediately respond to a Reuters request for comment.",
+   "url": "https://www.channelnewsasia.com/business/hackers-breached-datadog-system-and-accessed-partner-data-information-reports-6745171"
+  },
+  {
+   "claim": "Report cites a security notice sent to a partner network company",
+   "verbatim": "citing a security notice the enterprise software firm sent to a partner network company",
+   "url": "https://www.channelnewsasia.com/business/hackers-breached-datadog-system-and-accessed-partner-data-information-reports-6745171"
+  }
+ ]
+}

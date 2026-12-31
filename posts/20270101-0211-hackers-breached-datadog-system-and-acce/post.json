@@ -1,0 +1,24 @@
+{
+ "meta": {
+  "date": "01 JAN 2027",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Datadog 系统\n遭黑客入侵\n伙伴数据外泄",
+   "sub": "指控，未证实",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20270101-0211-hackers-breached-datadog-system-and-acce/web_12071f40.jpg",
+   "credit": "图片：linkedin.com",
+   "_src": "https://www.linkedin.com/company/datadog/life/americas",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

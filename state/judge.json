@@ -1,11 +1,4 @@
 {
- "above-anthropic-first-market-trillion": {
-  "breaking": true,
-  "type": "market",
-  "audience_fit": 5,
-  "reason": "Anthropic shares surge 12%, closing above $2 trillion market cap for first time.",
-  "outlets": 1
- },
  "expanding-our-research-safeguards": {
   "breaking": false,
   "type": "pr",
@@ -2098,5 +2091,12 @@
   "audience_fit": 3,
   "reason": "Explainer on AI agent risks, not a concrete new event.",
   "outlets": 1
+ },
+ "accessed-breached-datadog-hackers-information": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "New breach at Datadog exposed partner data, reported by Reuters within the hour.",
+  "outlets": 2
  }
 }

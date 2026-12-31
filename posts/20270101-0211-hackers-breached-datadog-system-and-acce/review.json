@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and has a clear hook. The photo is the problem: it shows random people in an office meeting and does not match the Datadog breach story. It needs replacing before posting.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture shows unnamed people laughing in a meeting room with the Empire State Building outside the window. It is a generic office stock-style photo. It does not show Datadog or a hack. The visible people look like the faces of the story, but they have nothing to do with it.",
+   "fix": "Replace it with a Datadog building or logo photo, or a neutral cyber/server-room image with no identifiable people."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
