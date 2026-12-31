@@ -1,29 +1,17 @@
 {
- "generated_myt": "2026-12-31T19:26+08:00",
+ "generated_myt": "2026-12-31T20:26+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-31T19:25+08:00",
+ "last_run_myt": "2026-12-31T20:25+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 1,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "ready": 14,
+  "ready": 12,
   "held": 3
  },
  "stories": [
-  {
-   "at": "2026-12-30T19:31+08:00",
-   "status": "ready",
-   "headline": "Malta's biggest bank partially resumes services after suspected cyber attack",
-   "why": ""
-  },
-  {
-   "at": "2026-12-30T20:16+08:00",
-   "status": "ready",
-   "headline": "Meta drops appeal against €25 million fine for Italy election data collection, regulator says",
-   "why": ""
-  },
   {
    "at": "2026-12-30T20:46+08:00",
    "status": "ready",
