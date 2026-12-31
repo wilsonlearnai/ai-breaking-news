@@ -1,0 +1,43 @@
+{
+ "key": "credentials-datadog-employee-partner-resolved",
+ "score": 12,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 4.7,
+ "headline": "Datadog says partner network issue resolved after leak of employee's credentials",
+ "first_seen": "2026-12-31T17:57:13+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Cybersecurity firm Datadog says partner network issue resolved after leaked employee credentials",
+   "url": "https://www.channelnewsasia.com/business/cybersecurity-firm-datadog-says-partner-network-issue-resolved-after-leaked-employee-credentials-6745171",
+   "date": "2026-12-31T17:57:13+00:00",
+   "summary": "",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.86
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Datadog says partner network issue resolved after leak of employee's credentials",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGl4SGxwNllSZWk1TENmSU1EVGNGbkR5WF9tQVlRalJzdi1ZUUI4SDctV1hKcS1KdnhwaEtuZVJNaGI5SndUYmZkTGdDZlZiRDhoT2dkSml6YVNEMDFJMGM5VmZ2X1gzR2h6eGtyZy0wVHFMYXBoU0VacGZVRElZOWVOSnNuSXBfRV93eHlXdFY5aUxoaDJ3S29CRUJ6SG04UzVlSzJmZ1Vpc2QwcFl3VzY1WTNyZGU4NFNKbA?oc=5",
+   "date": "2026-12-31T20:44:59+00:00",
+   "summary": "Datadog says partner network issue resolved after leak of employee's credentials Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.86
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "Datadog resolved a network issue after an employee's credentials leaked; a security incident at a major tech firm.",
+  "outlets": 2
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is Datadog confirming an employee credentials leak that affected partner network accounts.",
+ "slide_plan_reason": "One poster states Datadog's confirmation of the leak and that the issue is resolved.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Datadog 确认\n员工凭证外泄\n合作账户受影响",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Datadog headquarters",
+   "bg_query": "Datadog dashboard interface",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月31日 —— Datadog 表示，已解决一项因员工凭证外泄而影响部分 partner network 账户的安全问题。",
+  "Datadog 发言人说，公司已通知少数合作伙伴，并称其他系统或客户未受影响。",
+  "「The issue has been identified and remediated, and other systems or customers remain unaffected.」Datadog 发言人在电邮声明中说。",
+  "据 The Information 报道，未经授权的一方使用了一个已储存的 application key，取得某 Datadog 合作伙伴的 API keys、组织设置和用户联系信息。FBI 拒绝置评。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Datadog said it resolved a security issue affecting partner network accounts after an employee's credentials were leaked",
+   "verbatim": "Cybersecurity firm Datadog said on Thursday it had resolved a security issue affecting some partner network accounts after an employee's credentials were leaked.",
+   "url": "https://www.channelnewsasia.com/business/cybersecurity-firm-datadog-says-partner-network-issue-resolved-after-leaked-employee-credentials-6745171"
+  },
+  {
+   "claim": "Datadog spokesperson quote on notifying a small number of partners",
+   "verbatim": "We notified a small number of partners of an issue affecting some accounts related to the Datadog Partner Network as a result of the leak of an employee's credentials",
+   "url": "https://www.channelnewsasia.com/business/cybersecurity-firm-datadog-says-partner-network-issue-resolved-after-leaked-employee-credentials-6745171"
+  },
+  {
+   "claim": "Spokesperson said issue remediated and others unaffected",
+   "verbatim": "The issue has been identified and remediated, and other systems or customers remain unaffected,",
+   "url": "https://www.channelnewsasia.com/business/cybersecurity-firm-datadog-says-partner-network-issue-resolved-after-leaked-employee-credentials-6745171"
+  },
+  {
+   "claim": "The Information report on the unauthorized party's access",
+   "verbatim": "an unauthorized party used a stored application key to access a Datadog partner's application programming interface keys, organization settings and user contact information.",
+   "url": "https://www.channelnewsasia.com/business/cybersecurity-firm-datadog-says-partner-network-issue-resolved-after-leaked-employee-credentials-6745171"
+  },
+  {
+   "claim": "FBI declined to comment",
+   "verbatim": "The FBI declined to comment.",
+   "url": "https://www.channelnewsasia.com/business/cybersecurity-firm-datadog-says-partner-network-issue-resolved-after-leaked-employee-credentials-6745171"
+  }
+ ]
+}

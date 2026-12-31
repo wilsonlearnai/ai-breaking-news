@@ -1,10 +1,5 @@
 [
  {
-  "key": "against-banking-credentials-malaysians-sharing",
-  "headline": "Banks Warn Malaysians Against Sharing Online Banking Credentials With AI Apps",
-  "at": "2026-12-11T13:04+08:00"
- },
- {
   "key": "amodei-anthropic-dario-magazine-person",
   "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
   "at": "2026-12-11T13:17+08:00"
@@ -1498,5 +1493,10 @@
   "key": "declares-emergency-escalating-governor-response",
   "headline": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
   "at": "2027-01-01T05:51+08:00"
+ },
+ {
+  "key": "credentials-datadog-employee-partner-resolved",
+  "headline": "Datadog says partner network issue resolved after leak of employee's credentials",
+  "at": "2027-01-01T06:40+08:00"
  }
 ]

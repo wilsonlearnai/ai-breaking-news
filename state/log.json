@@ -2168,5 +2168,12 @@
   "status": "ready",
   "headline": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'The development of artificial intelligence is mate' (translate it into Chinese) - number 12 not in sources)"
+ },
+ {
+  "id": "20270101-0640-datadog-says-partner-network-issue-resol",
+  "at": "2027-01-01T06:40+08:00",
+  "status": "ready",
+  "headline": "Datadog says partner network issue resolved after leak of employee's credentials",
+  "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'The issue has been identified and remediated, and ' (translate it into Chinese))"
  }
 ]

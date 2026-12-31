@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "01 JAN 2027",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Datadog 确认\n员工凭证外泄\n合作账户受影响",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20270101-0640-datadog-says-partner-network-issue-resol/web_f8d91b7b.jpg",
+   "credit": "图片：curbed.com",
+   "_src": "https://www.curbed.com/article/tech-office-space-nyc-google-apple-meta-twitter.html",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}
