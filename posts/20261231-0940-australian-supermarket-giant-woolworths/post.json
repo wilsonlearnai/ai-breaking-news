@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "31 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Woolworths\n网络攻击损失\nA$10亿",
+   "layout": "poster",
+   "source": "BBC",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261231-0940-australian-supermarket-giant-woolworths/web_7d46e4fd.jpg",
+   "credit": "图片：reuters.com",
+   "_src": "https://www.reuters.com/business/healthcare-pharmaceuticals/australias-api-gets-higher-buyout-offer-613-mln-woolworths-2021-12-01/",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

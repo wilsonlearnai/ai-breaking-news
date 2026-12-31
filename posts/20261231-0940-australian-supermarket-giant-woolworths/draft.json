@@ -1,0 +1,82 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Woolworths 披露网络攻击造成 A$10亿 损失，是最具体的单一数字。",
+ "slide_plan_reason": "一张海报只讲 Woolworths 因网络攻击损失 A$10亿 这一件事。",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Woolworths\n网络攻击损失\nA$10亿",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "BBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Woolworths supermarket Australia",
+   "bg_query": "Woolworths online shopping website",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月31日 —— 澳洲最大超市连锁 Woolworths 披露，12月8日至30日因网络攻击损失 A$10亿。",
+  "Woolworths 表示，这次攻击迫使公司关闭线上业务。其中约 A$8.6亿 与澳洲食品销售有关。",
+  "Big W 百货损失 A$8000万，新西兰食品业务损失 NZ$9000万。",
+  "Woolworths 表示，最严重的影响出现在圣诞节前一周，当时客户需求达到高峰。公司预计线上购物将在1月底前恢复。",
+  "此前，Woolworths 在12月初宣布，一个包含 1400万 名客户资料的数据库遭入侵。数日后，公司关闭了 Woolworths 和 Big W 网站以及 Milkrun 送货服务。",
+  "来源：BBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Woolworths revealed A$1bn in losses after a cyber-attack forced it to shut online operations",
+   "verbatim": "Australian retail giant Woolworths has revealed A$1bn ($647m, £509m) in losses this month after it suffered a cyber-attack that forced it to shut down its online operations.",
+   "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Losses covered 8 to 30 December, worst in week before Christmas",
+   "verbatim": "On Thursday it said the worst impact of its losses, between 8 and 30 December, were in the week before Christmas",
+   "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "A$860m related to food sales in Australia",
+   "verbatim": "Around A$860m of the total figure was related to food sales in Australia, the company's largest source of revenue.",
+   "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Big W lost A$80m and NZ food lost NZ$90m",
+   "verbatim": "The outage also cost the firm's Big W department stores A$80m, while its New Zealand food operations took a NZ$90m",
+   "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Online shopping expected restored by end of January",
+   "verbatim": "The company said it expected online shopping at Woolworths to be restored by the end of January",
+   "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "14 million customer database breached, announced early December",
+   "verbatim": "The country's largest supermarket chain announced in early December that a database containing the information of 14 million customers had been breached.",
+   "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "claim": "Shut Woolworths and Big W websites and Milkrun",
+   "verbatim": "it said it had detected further potential \"unauthorised activity\" and shut the Woolworths and Big W department store websites and Milkrun delivery service.",
+   "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+  }
+ ]
+}

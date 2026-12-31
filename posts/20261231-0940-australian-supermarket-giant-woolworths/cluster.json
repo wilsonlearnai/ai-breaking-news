@@ -1,0 +1,33 @@
+{
+ "key": "attack-australian-giant-supermarket-woolworths",
+ "score": 13.0,
+ "outlets": 1,
+ "tech": 5,
+ "my": false,
+ "age_h": 0.0,
+ "headline": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+ "first_seen": "2026-12-31T01:38:59+00:00",
+ "sources": [
+  {
+   "outlet": "BBC",
+   "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+   "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T01:38:59+00:00",
+   "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Woolworths says cyber-attack cost $647m after hackers breached systems and site shutdown.",
+  "outlets": 1
+ }
+}
