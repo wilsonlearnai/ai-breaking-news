@@ -1,5 +1,5 @@
 {
- "generated_myt": "2027-01-01T02:13:26+08:00",
+ "generated_myt": "2027-01-01T02:13:35+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53014478772",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20270101-0211-hackers-breached-datadog-system-and-acce"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2027-01-01T00:54:03+08:00",
+   "status": "held",
+   "last_myt": "2027-01-01T02:13:35+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/Dhns6eBj8Uq/",
-   "story_id": "20270101-0051-france-s-id-agency-suspends-services-aft"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20270101-0211-hackers-breached-datadog-system-and-acce"
   }
  },
  "history": [
-  {
-   "at": "2026-12-31T09:13:17+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Held: slide 1 bad_photo: The photo shows a \"Woolworths Food\" store with a low-quality, street-view look. This branding is the South African Woolwo",
-   "secs": 5.1,
-   "story_id": "20261231-0911-australia-s-woolworths-loses-647-million"
-  },
   {
    "at": "2026-12-31T09:14:27+08:00",
    "agent": "publisher",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "Held: slide 1 bad_photo: The picture shows unnamed people laughing in a meeting room with the Empire State Building outside the window. It is a ge",
    "secs": 4.3,
+   "story_id": "20270101-0211-hackers-breached-datadog-system-and-acce"
+  },
+  {
+   "at": "2027-01-01T02:13:35+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20270101-0211-hackers-breached-datadog-system-and-acce"
   }
  ]
