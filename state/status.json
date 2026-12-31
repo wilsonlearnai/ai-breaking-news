@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-31T23:16+08:00",
+ "generated_myt": "2026-12-31T23:26+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2026-12-31T23:15+08:00",
+ "last_run_myt": "2026-12-31T23:25+08:00",
  "runs_24h": 291,
  "failed_runs_24h": 1,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 3,
-  "ready": 11
+  "ready": 11,
+  "held": 2
  },
  "stories": [
-  {
-   "at": "2026-12-30T23:16+08:00",
-   "status": "held",
-   "headline": "Explainer: What we know about the hack that hit Google's AI models",
-   "why": "Reviewer: slide 1 bad_photo: The main picture is a cut-out Google-coloured bicycle floating over the data centre background. It looks odd and has nothing to do with the hacking and code theft story. The cut-out is also rough, with a stray line trailing from the front wheel."
-  },
   {
    "at": "2026-12-30T23:45+08:00",
    "status": "ready",
