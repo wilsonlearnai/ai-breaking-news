@@ -1,5 +1,5 @@
 {
- "generated_myt": "2027-01-01T00:53:26+08:00",
+ "generated_myt": "2027-01-01T00:54:03+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53002900906",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "ok",
-   "last_myt": "2027-01-01T00:07:26+08:00",
+   "last_myt": "2027-01-01T00:54:03+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/Dhnnm0Qmj_f/",
-   "story_id": "20270101-0005-xcel-energy-signs-ai-data-center-power-d"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/Dhns6eBj8Uq/",
+   "story_id": "20270101-0051-france-s-id-agency-suspends-services-aft"
   }
  },
  "history": [
-  {
-   "at": "2026-12-31T08:12:57+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/Dhl6YWIjuVe/",
-   "secs": null,
-   "story_id": "20261231-0810-domyn-leads-italy-s-bid-to-host-eu-ai-gi"
-  },
   {
    "at": "2026-12-31T08:16:34+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Fixed after 1 rewrite",
    "secs": 3.0,
+   "story_id": "20270101-0051-france-s-id-agency-suspends-services-aft"
+  },
+  {
+   "at": "2027-01-01T00:54:03+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/Dhns6eBj8Uq/",
+   "secs": null,
    "story_id": "20270101-0051-france-s-id-agency-suspends-services-aft"
   }
  ]
