@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-31T12:02:55+08:00",
+ "generated_myt": "2026-12-31T12:03:14+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52897970198",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "ok",
-   "last_myt": "2026-12-31T11:13:10+08:00",
+   "last_myt": "2026-12-31T12:03:14+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhmPASgDWML/",
-   "story_id": "20261231-1111-nvidia-deepens-taiwan-presence-with-us-4"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhmUu_NmMy8/",
+   "story_id": "20261231-1201-crypto-hack-losses-more-than-tripled-to"
   }
  },
  "history": [
-  {
-   "at": "2026-12-31T04:52:31+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'The dispute with Anthropic was resolved rapidl",
-   "secs": 3.3,
-   "story_id": "20261231-0451-musk-says-he-cut-off-anthropic-at-spacex"
-  },
   {
    "at": "2026-12-31T04:52:39+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 3.7,
+   "story_id": "20261231-1201-crypto-hack-losses-more-than-tripled-to"
+  },
+  {
+   "at": "2026-12-31T12:03:14+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhmUu_NmMy8/",
+   "secs": null,
    "story_id": "20261231-1201-crypto-hack-losses-more-than-tripled-to"
   }
  ]
