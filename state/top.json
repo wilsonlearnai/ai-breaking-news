@@ -1,40 +1,40 @@
 {
- "generated_myt": "2027-01-01T02:11+08:00",
+ "generated_myt": "2027-01-01T03:06+08:00",
  "top": [
   {
-   "key": "anthropic-dispute-spacex-tainted-tesla",
-   "headline": "Musk says he cut off Anthropic at SpaceX, Tesla over ‘tainted data’ dispute",
-   "score": 39,
+   "key": "access-anthropic-dispute-restored-spacex",
+   "headline": "Musk Says SpaceX’s Anthropic Access Restored After Dispute",
+   "score": 23,
    "bar": 12,
-   "outlets": 4
+   "outlets": 2
   },
   {
-   "key": "discovered-recently-researchers-vulnerabilities-weaponize",
-   "headline": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
-   "score": 36.9,
+   "key": "apologises-calling-humans-leaked-stupid",
+   "headline": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "score": 18,
    "bar": 12,
-   "outlets": 6
+   "outlets": 2
   },
   {
-   "key": "australia-cyberattacks-recovery-underway-woolworths",
-   "headline": "Australia's Woolworths loses $647 million in sales to cyberattacks, recovery underway",
-   "score": 34,
+   "key": "breach-claims-gemini-google-hackers",
+   "headline": "Google Claims Hackers Made Off With Two Gemini 4 AI Codes In Data Breach",
+   "score": 17,
    "bar": 12,
-   "outlets": 5
+   "outlets": 3
   },
   {
-   "key": "billion-center-energy-hyperscaler-invest",
-   "headline": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
-   "score": 29,
+   "key": "billion-broadcom-lines-openai-oracle",
+   "headline": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+   "score": 16,
    "bar": 12,
-   "outlets": 5
+   "outlets": 1
   },
   {
-   "key": "anthropic-attempts-exclusive-hacking-unsuccessful",
-   "headline": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
-   "score": 28,
+   "key": "authentication-exploited-hacker-maybank-singapore",
+   "headline": "Maybank Singapore Cyber Hacker Exploited Authentication Gaps",
+   "score": 15,
    "bar": 12,
-   "outlets": 4
+   "outlets": 2
   }
  ]
 }
