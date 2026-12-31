@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-31T09:14:27+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52876414617",
+ "generated_myt": "2026-12-31T09:16:00+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52876993859",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-31T09:11:40+08:00",
-   "secs": 22.7,
-   "action": "Picked: Australia's Woolworths loses $647 million in sales to cyberattacks, recovery underway (4 outlet(s), AI: security 4/5)",
-   "story_id": "20261231-0911-australia-s-woolworths-loses-647-million"
+   "last_myt": "2026-12-31T09:16:00+08:00",
+   "secs": 14.9,
+   "action": "32/32 feeds ok · no story above the bar",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-31T03:56:20+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: SpaceX, Tesla Lose Anthropic AI Access After Reported Covert Model Use (2 outlet(s), AI: deal 4/5)",
-   "secs": 22.4,
-   "story_id": "20261231-0355-spacex-tesla-lose-anthropic-ai-access-af"
-  },
   {
    "at": "2026-12-31T03:56:39+08:00",
    "agent": "writer",
@@ -525,6 +517,14 @@
    "action": "Telegram FAILED; not posted (held)",
    "secs": null,
    "story_id": "20261231-0911-australia-s-woolworths-loses-647-million"
+  },
+  {
+   "at": "2026-12-31T09:16:00+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · no story above the bar",
+   "secs": 14.9,
+   "story_id": null
   }
  ]
 }
