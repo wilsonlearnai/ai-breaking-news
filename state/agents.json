@@ -1,5 +1,5 @@
 {
- "generated_myt": "2027-01-01T03:32:54+08:00",
+ "generated_myt": "2027-01-01T03:33:16+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53025692237",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20270101-0331-faa-finalizes-deal-for-potential-10-stak"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2027-01-01T02:13:35+08:00",
+   "status": "ok",
+   "last_myt": "2027-01-01T03:33:16+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20270101-0211-hackers-breached-datadog-system-and-acce"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/Dhn_KX9jQPL/",
+   "story_id": "20270101-0331-faa-finalizes-deal-for-potential-10-stak"
   }
  },
  "history": [
-  {
-   "at": "2026-12-31T11:11:24+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Nvidia deepens Taiwan presence with US$45 million office investment (2 outlet(s), AI: deal 3/5)",
-   "secs": 22.6,
-   "story_id": "20261231-1111-nvidia-deepens-taiwan-presence-with-us-4"
-  },
   {
    "at": "2026-12-31T11:11:41+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Fixed after 1 rewrite",
    "secs": 3.4,
+   "story_id": "20270101-0331-faa-finalizes-deal-for-potential-10-stak"
+  },
+  {
+   "at": "2027-01-01T03:33:16+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/Dhn_KX9jQPL/",
+   "secs": null,
    "story_id": "20270101-0331-faa-finalizes-deal-for-potential-10-stak"
   }
  ]
