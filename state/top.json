@@ -1,5 +1,5 @@
 {
- "generated_myt": "2027-01-01T06:21+08:00",
+ "generated_myt": "2027-01-01T06:25+08:00",
  "top": [
   {
    "key": "discovered-recently-researchers-vulnerabilities-weaponize",
@@ -9,16 +9,16 @@
    "outlets": 6
   },
   {
+   "key": "australia-cyberattacks-recovery-underway-woolworths",
+   "headline": "Australia's Woolworths loses $647 million in sales to cyberattacks, recovery underway",
+   "score": 34,
+   "bar": 12,
+   "outlets": 5
+  },
+  {
    "key": "anthropic-attempts-exclusive-hacking-unsuccessful",
    "headline": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
    "score": 28,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "australia-cyberattacks-recovery-underway-woolworths",
-   "headline": "Australia's Woolworths loses $647 million in sales to cyberattacks, recovery underway",
-   "score": 27,
    "bar": 12,
    "outlets": 4
   },
