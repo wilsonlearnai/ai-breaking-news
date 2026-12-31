@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-31T09:42:58+08:00",
+ "generated_myt": "2026-12-31T09:43:18+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52880366357",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20261231-0940-australian-supermarket-giant-woolworths"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2026-12-31T09:14:27+08:00",
+   "status": "ok",
+   "last_myt": "2026-12-31T09:43:18+08:00",
    "secs": null,
-   "action": "Telegram FAILED; not posted (held)",
-   "story_id": "20261231-0911-australia-s-woolworths-loses-647-million"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhmEuBKj0fN/",
+   "story_id": "20261231-0940-australian-supermarket-giant-woolworths"
   }
  },
  "history": [
-  {
-   "at": "2026-12-31T03:57:19+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261231-0355-spacex-tesla-lose-anthropic-ai-access-af"
-  },
   {
    "at": "2026-12-31T03:57:32+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 5.3,
+   "story_id": "20261231-0940-australian-supermarket-giant-woolworths"
+  },
+  {
+   "at": "2026-12-31T09:43:18+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhmEuBKj0fN/",
+   "secs": null,
    "story_id": "20261231-0940-australian-supermarket-giant-woolworths"
   }
  ]
