@@ -1,35 +1,17 @@
 {
- "generated_myt": "2026-12-31T15:41+08:00",
+ "generated_myt": "2026-12-31T16:36+08:00",
  "workflow_state": "active",
- "runs_1h": 12,
- "last_run_myt": "2026-12-31T15:40+08:00",
- "runs_24h": 291,
- "failed_runs_24h": 2,
+ "runs_1h": 13,
+ "last_run_myt": "2026-12-31T16:35+08:00",
+ "runs_24h": 292,
+ "failed_runs_24h": 1,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "ready": 19,
-  "held": 7
+  "held": 6,
+  "ready": 17
  },
  "stories": [
-  {
-   "at": "2026-12-30T15:50+08:00",
-   "status": "ready",
-   "headline": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-   "why": ""
-  },
-  {
-   "at": "2026-12-30T16:05+08:00",
-   "status": "ready",
-   "headline": "Meta AI Chief Apologizes for ‘Totally Dumb’ Remarks to Founders",
-   "why": ""
-  },
-  {
-   "at": "2026-12-30T16:31+08:00",
-   "status": "held",
-   "headline": "Singapore banks pledge compensation for losses from cyberattacks",
-   "why": "no real photo found for the poster"
-  },
   {
    "at": "2026-12-30T16:51+08:00",
    "status": "held",
