@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "01 JAN 2027",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Virginia 州长\nSpanberger\n宣布网络紧急状态",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "person",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20270101-0551-virginia-governor-declares-state-of-emer/web_6c92ee80.jpg",
+   "credit": "图片：news.virginia.edu",
+   "_src": "https://news.virginia.edu/content/uva-alumna-abigail-spanberger-makes-political-history",
+   "crop": [
+    100,
+    50,
+    15
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20270101-0551-virginia-governor-declares-state-of-emer/web_02e6787c.jpg",
+   "bg_credit": "背景：en.wikipedia.org",
+   "_bg_src": "https://en.wikipedia.org/wiki/Virginia_State_Capitol",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20270101-0551-virginia-governor-declares-state-of-emer/cut_main.png"
+  }
+ ]
+}

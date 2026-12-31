@@ -1,41 +1,41 @@
 {
- "generated_myt": "2027-01-01T05:36:34+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53042044215",
+ "generated_myt": "2027-01-01T05:53:26+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53043883497",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2027-01-01T05:36:34+08:00",
-   "secs": 20.8,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | US stocks stumble to end 2026, down: breaking, market, fit 3, 2 outlet(s) | Some purchases in the Cla",
-   "story_id": null
+   "last_myt": "2027-01-01T05:51:47+08:00",
+   "secs": 24.3,
+   "action": "Picked: Virginia governor declares state of emergency in response to escalating cyber threats and (3 outlet(s), AI: policy 4/5)",
+   "story_id": "20270101-0551-virginia-governor-declares-state-of-emer"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2027-01-01T03:32:37+08:00",
+   "last_myt": "2027-01-01T05:53:05+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20270101-0331-faa-finalizes-deal-for-potential-10-stak"
+   "story_id": "20270101-0551-virginia-governor-declares-state-of-emer"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2027-01-01T03:31:52+08:00",
+   "last_myt": "2027-01-01T05:53:05+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20270101-0331-faa-finalizes-deal-for-potential-10-stak"
+   "story_id": "20270101-0551-virginia-governor-declares-state-of-emer"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2027-01-01T03:32:25+08:00",
-   "secs": 22.3,
+   "last_myt": "2027-01-01T05:52:47+08:00",
+   "secs": 30.3,
    "action": "Rendered 1 slides",
-   "story_id": "20270101-0331-faa-finalizes-deal-for-potential-10-stak"
+   "story_id": "20270101-0551-virginia-governor-declares-state-of-emer"
   },
   "reviewer": {
    "status": "ok",
-   "last_myt": "2027-01-01T03:32:54+08:00",
-   "secs": 3.4,
+   "last_myt": "2027-01-01T05:53:26+08:00",
+   "secs": 3.3,
    "action": "Fixed after 1 rewrite",
-   "story_id": "20270101-0331-faa-finalizes-deal-for-potential-10-stak"
+   "story_id": "20270101-0551-virginia-governor-declares-state-of-emer"
   },
   "publisher": {
    "status": "ok",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-31T11:12:22+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The background building on the right is smeared and stretched into horizontal streaks. It blends with",
-   "secs": 5.0,
-   "story_id": "20261231-1111-nvidia-deepens-taiwan-presence-with-us-4"
-  },
-  {
-   "at": "2026-12-31T11:12:29+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261231-1111-nvidia-deepens-taiwan-presence-with-us-4"
-  },
-  {
-   "at": "2026-12-31T11:12:51+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Fixed after 1 rewrite",
-   "secs": 3.8,
-   "story_id": "20261231-1111-nvidia-deepens-taiwan-presence-with-us-4"
-  },
-  {
-   "at": "2026-12-31T11:13:10+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhmPASgDWML/",
-   "secs": null,
-   "story_id": "20261231-1111-nvidia-deepens-taiwan-presence-with-us-4"
-  },
-  {
-   "at": "2026-12-31T11:16:42+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 14.8,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-31T12:02:01+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 bi (1 outlet(s), AI: security 4/5)",
-   "secs": 47.8,
-   "story_id": "20261231-1201-crypto-hack-losses-more-than-tripled-to"
-  },
-  {
-   "at": "2026-12-31T12:02:18+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The record US$9.06B in 2026 crypto hack losses is the single striking number. · One poster states DefiLlama's record loss fi",
-   "secs": 11.7,
-   "story_id": "20261231-1201-crypto-hack-losses-more-than-tripled-to"
-  },
-  {
-   "at": "2026-12-31T12:02:18+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261231-1201-crypto-hack-losses-more-than-tripled-to"
-  },
   {
    "at": "2026-12-31T12:02:52+08:00",
    "agent": "designer",
@@ -525,6 +461,70 @@
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | US stocks stumble to end 2026, down: breaking, market, fit 3, 2 outlet(s) | Some purchases in the Cla",
    "secs": 20.8,
    "story_id": null
+  },
+  {
+   "at": "2027-01-01T05:51:47+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Virginia governor declares state of emergency in response to escalating cyber threats and (3 outlet(s), AI: policy 4/5)",
+   "secs": 24.3,
+   "story_id": "20270101-0551-virginia-governor-declares-state-of-emer"
+  },
+  {
+   "at": "2027-01-01T05:52:07+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · Virginia becoming the fifth US state to declare a cyber emergency is the single standalone fact. · One poster states that Vi",
+   "secs": 15.3,
+   "story_id": "20270101-0551-virginia-governor-declares-state-of-emer"
+  },
+  {
+   "at": "2027-01-01T05:52:07+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'The development of artificial intelligence is mate' (translate it into Chinese) - numbe",
+   "secs": 0.0,
+   "story_id": "20270101-0551-virginia-governor-declares-state-of-emer"
+  },
+  {
+   "at": "2027-01-01T05:52:47+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 30.3,
+   "story_id": "20270101-0551-virginia-governor-declares-state-of-emer"
+  },
+  {
+   "at": "2027-01-01T05:52:52+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'The development of artificial intelligence is",
+   "secs": 4.6,
+   "story_id": "20270101-0551-virginia-governor-declares-state-of-emer"
+  },
+  {
+   "at": "2027-01-01T05:53:05+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20270101-0551-virginia-governor-declares-state-of-emer"
+  },
+  {
+   "at": "2027-01-01T05:53:05+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20270101-0551-virginia-governor-declares-state-of-emer"
+  },
+  {
+   "at": "2027-01-01T05:53:26+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Fixed after 1 rewrite",
+   "secs": 3.3,
+   "story_id": "20270101-0551-virginia-governor-declares-state-of-emer"
   }
  ]
 }

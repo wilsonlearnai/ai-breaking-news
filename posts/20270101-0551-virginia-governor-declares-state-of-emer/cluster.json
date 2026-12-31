@@ -1,0 +1,53 @@
+{
+ "key": "declares-emergency-escalating-governor-response",
+ "score": 24.0,
+ "outlets": 3,
+ "tech": 3,
+ "my": false,
+ "age_h": 2.0,
+ "headline": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
+ "first_seen": "2026-12-31T19:53:46+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
+   "url": "https://www.channelnewsasia.com/business/virginia-governor-declares-state-emergency-in-response-escalating-cyber-threats-and-attacks-6745256",
+   "date": "2026-12-31T19:53:46+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--mMH8sbuv--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-31T195519Z_3_LYNXMPEMBU0WQ_RTROPTP_3_USA-TRUMP-DEMOCRATS.JPG?itok=EVFu8ZUy",
+   "readable": true,
+   "rel": 0.82
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVVlEc1ZZTjBnZndfdF9mWFhUdnB6YV94cTJBQ3VLN1lLTlB4VXd6TzFVSERaVTMzRFdYZlNBQ2JzRGx5QWNobWIyLUR0UHU4TUNNZXpYTXNhd1VoQzRrR1FxWmZ4Z1FmelBLMDZKODc2VWF0N0ZQbU5DQnlTQU12TVRGbWJkUzJQcVRCc1czNUo2NFplVE90UzJ3X0otOWRNdGFfcFFpRURNa0VJMFBmTFlPbHJBSjhxWVJ0b3NSeU5TaWF5d0szTg?oc=5",
+   "date": "2026-12-31T20:09:12+00:00",
+   "summary": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.82
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "Virginia Is Fifth State to Declare Emergency After Cyberattacks",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/virginia-is-fifth-state-to-declare-emergency-after-cyberattacks",
+   "date": "2026-12-31T21:43:25+00:00",
+   "summary": "Virginia Governor Abigail Spanberger declared an emergency after cyberattacks on the state’s social services and wildlife agencies, joining four other states that made similar moves earlier this month.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.63
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Virginia governor declares emergency over escalating cyber attacks; reported by multiple major outlets 2 hours ago.",
+  "outlets": 3
+ }
+}

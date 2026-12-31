@@ -1,0 +1,77 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Virginia's governor declaring a cyber emergency, the fifth state this month, is the single standalone fact.",
+ "slide_plan_reason": "One poster states that Governor Spanberger declared a state of emergency over cyberattacks.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Virginia 州长\nSpanberger\n宣布网络紧急状态",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Abigail_Spanberger",
+   "source": "CNA / Reuters / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Abigail Spanberger Virginia governor",
+   "bg_query": "Virginia State Capitol Richmond",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "12月31日 —— 美国 Virginia 州长 Abigail Spanberger 周四宣布州进入紧急状态，应对不断升级的网络威胁和攻击。",
+  "Spanberger 表示已动员 Virginia National Guard 成员，支持网络安全行动。Virginia 成为本月第5个宣布紧急状态的州，其他四个州是 Maryland、Missouri、Kansas 和 Wyoming。",
+  "Spanberger 在行政命令中说，近几周多个 Virginia 系统遭到攻击，包括4个机构的8个系统和一家外部供应商，以及由 Virginia Department of Social Services 和 Virginia Department of Wildlife Resources 管理的系统。",
+  "Spanberger 的办公室周四表示，人工智能的发展正大幅提高攻击的速度、规模和优化程度。",
+  "此前，十多个州的失业系统因本月早些时候的攻击而被入侵或主动下线。",
+  "来源：CNA / Reuters / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Virginia governor declared state of emergency over cyber threats",
+   "verbatim": "Virginia Governor Abigail Spanberger on Thursday declared a state of emergency in response to escalating and ongoing cyber threats and attacks affecting state agencies",
+   "url": "https://www.channelnewsasia.com/business/virginia-governor-declares-state-emergency-in-response-escalating-cyber-threats-and-attacks-6745256"
+  },
+  {
+   "claim": "National Guard activated",
+   "verbatim": "she had activated members of the Virginia National Guard in support of cybersecurity operations",
+   "url": "https://www.channelnewsasia.com/business/virginia-governor-declares-state-emergency-in-response-escalating-cyber-threats-and-attacks-6745256"
+  },
+  {
+   "claim": "Fifth state, other states",
+   "verbatim": "The declaration makes Virginia the fifth state to declare a state of emergency this month in response to cyberattacks and ongoing threats, joining Maryland, Missouri, Kansas and Wyoming.",
+   "url": "https://www.channelnewsasia.com/business/virginia-governor-declares-state-emergency-in-response-escalating-cyber-threats-and-attacks-6745256"
+  },
+  {
+   "claim": "Targeted systems",
+   "verbatim": "including eight systems across four agencies and an external vendor, as well as systems managed by the Virginia Department of Social Services and the Virginia Department of Wildlife Resources",
+   "url": "https://www.channelnewsasia.com/business/virginia-governor-declares-state-emergency-in-response-escalating-cyber-threats-and-attacks-6745256"
+  },
+  {
+   "claim": "AI statement",
+   "verbatim": "The development of artificial intelligence is materially increasing the speed, scale, and optimization of attacks,” Spanberger’s office said on Thursday.",
+   "url": "https://www.channelnewsasia.com/business/virginia-governor-declares-state-emergency-in-response-escalating-cyber-threats-and-attacks-6745256"
+  },
+  {
+   "claim": "Unemployment systems",
+   "verbatim": "More than a dozen states’ unemployment systems were compromised or proactively taken offline as a result of attacks earlier this month",
+   "url": "https://www.channelnewsasia.com/business/virginia-governor-declares-state-emergency-in-response-escalating-cyber-threats-and-attacks-6745256"
+  }
+ ]
+}

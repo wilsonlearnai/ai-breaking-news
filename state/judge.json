@@ -1,11 +1,4 @@
 {
- "apologises-australian-customers-cyberattack-retailer": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 3,
-  "reason": "Kmart Australia customers hit by new cyberattack; company apologises, data breach implications.",
-  "outlets": 3
- },
  "control-duties-officials-privately-traffic": {
   "breaking": false,
   "type": "policy",
@@ -2098,5 +2091,12 @@
   "audience_fit": 3,
   "reason": "Wall Street ends 2026 with a fourth straight daily fall, driven by worries over the AI boom's durability.",
   "outlets": 2
+ },
+ "declares-emergency-escalating-governor-response": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Virginia governor declares emergency over escalating cyber attacks; reported by multiple major outlets 2 hours ago.",
+  "outlets": 3
  }
 }

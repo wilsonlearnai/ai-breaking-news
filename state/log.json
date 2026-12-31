@@ -2161,5 +2161,12 @@
   "status": "ready",
   "headline": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports",
   "why": ""
+ },
+ {
+  "id": "20270101-0551-virginia-governor-declares-state-of-emer",
+  "at": "2027-01-01T05:51+08:00",
+  "status": "ready",
+  "headline": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
+  "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'The development of artificial intelligence is mate' (translate it into Chinese) - number 12 not in sources)"
  }
 ]
