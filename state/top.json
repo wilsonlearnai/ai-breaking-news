@@ -1,5 +1,5 @@
 {
- "generated_myt": "2027-01-01T00:05+08:00",
+ "generated_myt": "2027-01-01T00:16+08:00",
  "top": [
   {
    "key": "access-anthropic-dispute-restored-spacex",
@@ -7,6 +7,13 @@
    "score": 39,
    "bar": 12,
    "outlets": 4
+  },
+  {
+   "key": "discovered-recently-researchers-vulnerabilities-weaponize",
+   "headline": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+   "score": 38.8,
+   "bar": 12,
+   "outlets": 6
   },
   {
    "key": "australia-cyberattacks-recovery-underway-woolworths",
@@ -21,13 +28,6 @@
    "score": 31,
    "bar": 12,
    "outlets": 5
-  },
-  {
-   "key": "discovered-recently-researchers-vulnerabilities-weaponize",
-   "headline": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
-   "score": 31.0,
-   "bar": 12,
-   "outlets": 4
   },
   {
    "key": "billion-center-energy-hyperscaler-invest",
