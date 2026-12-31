@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-31T08:41+08:00",
+ "generated_myt": "2026-12-31T09:36+08:00",
  "workflow_state": "active",
- "runs_1h": 12,
- "last_run_myt": "2026-12-31T08:40+08:00",
- "runs_24h": 291,
+ "runs_1h": 13,
+ "last_run_myt": "2026-12-31T09:35+08:00",
+ "runs_24h": 292,
  "failed_runs_24h": 2,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "held": 10,
-  "ready": 17
+  "ready": 17,
+  "held": 10
  },
  "stories": [
-  {
-   "at": "2026-12-30T09:25+08:00",
-   "status": "held",
-   "headline": "Google says cutting-edge AI code stolen in Christmas hack",
-   "why": "HOLD: - caption has an untranslated English phrase: 'Our products and operations continue to operate no' (translate it into Chinese) | Reviewer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'Our products and operations continue to operate no' (translate it into Chinese); slide 0 bad_photo: The photo shows a Pride parade float with Google/YouTube banners, rainbow flags and shirtless people. It has nothing to do wit"
-  },
   {
    "at": "2026-12-30T10:15+08:00",
    "status": "ready",
@@ -173,6 +167,12 @@
    "status": "ready",
    "headline": "Domyn leads Italy's bid to host EU AI gigafactory",
    "why": ""
+  },
+  {
+   "at": "2026-12-31T09:11+08:00",
+   "status": "held",
+   "headline": "Australia's Woolworths loses $647 million in sales to cyberattacks, recovery underway",
+   "why": "Reviewer: slide 1 bad_photo: The photo shows a \"Woolworths Food\" store with a low-quality, street-view look. This branding is the South African Woolworths chain, not the Australian supermarket group in the story. It looks like a Street View screenshot and is not a clear picture of the company in the news."
   }
  ],
  "failing_feeds": {},
