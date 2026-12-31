@@ -1,13 +1,13 @@
 {
- "generated_myt": "2027-01-01T03:33:16+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53025692237",
+ "generated_myt": "2027-01-01T03:36:08+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53026345677",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2027-01-01T03:31:35+08:00",
-   "secs": 27.4,
-   "action": "Picked: FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ repor (2 outlet(s), AI: deal 3/5)",
-   "story_id": "20270101-0331-faa-finalizes-deal-for-potential-10-stak"
+   "status": "skipped",
+   "last_myt": "2027-01-01T03:36:08+08:00",
+   "secs": 14.7,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-31T11:11:41+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single striking fact is Nvidia's US$45M investment in its Taiwan subsidiary. · One poster states the US$45M capital inje",
-   "secs": 11.9,
-   "story_id": "20261231-1111-nvidia-deepens-taiwan-presence-with-us-4"
-  },
   {
    "at": "2026-12-31T11:11:41+08:00",
    "agent": "checker",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/Dhn_KX9jQPL/",
    "secs": null,
    "story_id": "20270101-0331-faa-finalizes-deal-for-potential-10-stak"
+  },
+  {
+   "at": "2027-01-01T03:36:08+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 14.7,
+   "story_id": null
   }
  ]
 }
