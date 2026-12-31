@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-31T12:03:14+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52897970198",
+ "generated_myt": "2026-12-31T12:05:53+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52898570013",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-31T12:02:01+08:00",
-   "secs": 47.8,
-   "action": "Picked: Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 bi (1 outlet(s), AI: security 4/5)",
-   "story_id": "20261231-1201-crypto-hack-losses-more-than-tripled-to"
+   "status": "skipped",
+   "last_myt": "2026-12-31T12:05:53+08:00",
+   "secs": 0.0,
+   "action": "Daily cap reached (10 posters today)",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-31T04:52:39+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261231-0451-musk-says-he-cut-off-anthropic-at-spacex"
-  },
   {
    "at": "2026-12-31T04:52:39+08:00",
    "agent": "checker",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhmUu_NmMy8/",
    "secs": null,
    "story_id": "20261231-1201-crypto-hack-losses-more-than-tripled-to"
+  },
+  {
+   "at": "2026-12-31T12:05:53+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Daily cap reached (10 posters today)",
+   "secs": 0.0,
+   "story_id": null
   }
  ]
 }
