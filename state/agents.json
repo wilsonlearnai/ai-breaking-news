@@ -1,5 +1,5 @@
 {
- "generated_myt": "2027-01-01T00:03:38+08:00",
+ "generated_myt": "2027-01-01T00:03:46+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52995441684",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20270101-0001-hackers-race-to-weaponize-recently-disco"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2026-12-31T12:03:14+08:00",
+   "status": "held",
+   "last_myt": "2027-01-01T00:03:46+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhmUu_NmMy8/",
-   "story_id": "20261231-1201-crypto-hack-losses-more-than-tripled-to"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20270101-0001-hackers-race-to-weaponize-recently-disco"
   }
  },
  "history": [
-  {
-   "at": "2026-12-31T06:41:48+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single striking fact is that around 30 Italian financial firms were hit by one IT provider breac · One number (约30家) plu",
-   "secs": 16.3,
-   "story_id": "20261231-0641-exclusive-cyberattack-on-it-provider-aff"
-  },
   {
    "at": "2026-12-31T06:41:48+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "Held: slide 1 bad_photo: A pale cream and green wedge sits to the left of the phone. It looks like a ghosted or tilted second copy of the phone im",
    "secs": 5.2,
+   "story_id": "20270101-0001-hackers-race-to-weaponize-recently-disco"
+  },
+  {
+   "at": "2027-01-01T00:03:46+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20270101-0001-hackers-race-to-weaponize-recently-disco"
   }
  ]
