@@ -1,12 +1,12 @@
 {
- "generated_myt": "2026-12-31T08:16:34+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52868797019",
+ "generated_myt": "2026-12-31T08:56:13+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52874390099",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2026-12-31T08:16:34+08:00",
-   "secs": 14.5,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "status": "ok",
+   "last_myt": "2026-12-31T08:56:13+08:00",
+   "secs": 15.0,
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | SpaceX covertly used Anthropic AI t: breaking, analysis, fit 4, 2 outlet(s)",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-31T02:51:48+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The standalone fact is Google's disclosure that code from two Gemini 4 models was stolen on December · One poster states Goo",
-   "secs": 16.5,
-   "story_id": "20261231-0251-anthropic-saw-unsuccessful-hacking-attem"
-  },
   {
    "at": "2026-12-31T02:51:48+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "skipped",
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 14.5,
+   "story_id": null
+  },
+  {
+   "at": "2026-12-31T08:56:13+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | SpaceX covertly used Anthropic AI t: breaking, analysis, fit 4, 2 outlet(s)",
+   "secs": 15.0,
    "story_id": null
   }
  ]
