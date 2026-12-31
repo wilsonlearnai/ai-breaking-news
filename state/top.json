@@ -1,26 +1,19 @@
 {
- "generated_myt": "2027-01-01T07:35+08:00",
+ "generated_myt": "2027-01-01T07:40+08:00",
  "top": [
   {
    "key": "discovered-recently-researchers-vulnerabilities-weaponize",
    "headline": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
-   "score": 36,
-   "bar": 12,
-   "outlets": 6
-  },
-  {
-   "key": "declares-emergency-escalating-governor-response",
-   "headline": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
-   "score": 30.3,
+   "score": 32,
    "bar": 12,
    "outlets": 5
   },
   {
-   "key": "anthropic-attempts-exclusive-hacking-unsuccessful",
-   "headline": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
-   "score": 28,
+   "key": "declares-emergency-escalating-governor-response",
+   "headline": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
+   "score": 30.2,
    "bar": 12,
-   "outlets": 4
+   "outlets": 5
   },
   {
    "key": "australia-cyberattacks-recovery-underway-woolworths",
@@ -35,6 +28,13 @@
    "score": 25,
    "bar": 12,
    "outlets": 4
+  },
+  {
+   "key": "anthropic-downplays-grok-musk-train",
+   "headline": "Musk downplays use of Anthropic's AI to train Grok",
+   "score": 23,
+   "bar": 12,
+   "outlets": 3
   }
  ]
 }
