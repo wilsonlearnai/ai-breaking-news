@@ -1,12 +1,12 @@
 {
- "generated_myt": "2027-01-01T06:46:19+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53050536774",
+ "generated_myt": "2027-01-01T07:26:06+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53055144815",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2027-01-01T06:46:19+08:00",
-   "secs": 19.2,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "status": "ok",
+   "last_myt": "2027-01-01T07:26:06+08:00",
+   "secs": 15.0,
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | US stocks stumble to end 2026, down: breaking, market, fit 3, 3 outlet(s) | Some purchases in the Cla",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2027-01-01T00:06:10+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion (5 outlet(s), AI: deal 4/5)",
-   "secs": 20.9,
-   "story_id": "20270101-0005-xcel-energy-signs-ai-data-center-power-d"
-  },
   {
    "at": "2027-01-01T00:06:24+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "skipped",
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 19.2,
+   "story_id": null
+  },
+  {
+   "at": "2027-01-01T07:26:06+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | US stocks stumble to end 2026, down: breaking, market, fit 3, 3 outlet(s) | Some purchases in the Cla",
+   "secs": 15.0,
    "story_id": null
   }
  ]
