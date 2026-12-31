@@ -1,13 +1,13 @@
 {
- "generated_myt": "2027-01-01T00:07:26+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52996166551",
+ "generated_myt": "2027-01-01T00:10:30+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52996823708",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2027-01-01T00:06:10+08:00",
-   "secs": 20.9,
-   "action": "Picked: Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion (5 outlet(s), AI: deal 4/5)",
-   "story_id": "20270101-0005-xcel-energy-signs-ai-data-center-power-d"
+   "status": "skipped",
+   "last_myt": "2027-01-01T00:10:30+08:00",
+   "secs": 15.7,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-31T08:06:27+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Domyn leads Italy's bid to host EU : not breaking, deal, fit 2, 3 outlet(s) | SpaceX covertly used An",
-   "secs": 14.7,
-   "story_id": null
-  },
   {
    "at": "2026-12-31T08:11:21+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/Dhnnm0Qmj_f/",
    "secs": null,
    "story_id": "20270101-0005-xcel-energy-signs-ai-data-center-power-d"
+  },
+  {
+   "at": "2027-01-01T00:10:30+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 15.7,
+   "story_id": null
   }
  ]
 }
