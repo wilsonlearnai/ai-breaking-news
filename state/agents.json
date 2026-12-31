@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-31T09:43:18+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52880366357",
+ "generated_myt": "2026-12-31T09:46:16+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52881022000",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-31T09:41:22+08:00",
-   "secs": 24.6,
-   "action": "Picked: Australian supermarket giant Woolworths says cyber-attack cost it $647m (1 outlet(s), AI: security 4/5)",
-   "story_id": "20261231-0940-australian-supermarket-giant-woolworths"
+   "status": "skipped",
+   "last_myt": "2026-12-31T09:46:16+08:00",
+   "secs": 15.1,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-31T03:57:32+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Fixed after 1 rewrite",
-   "secs": 3.1,
-   "story_id": "20261231-0355-spacex-tesla-lose-anthropic-ai-access-af"
-  },
   {
    "at": "2026-12-31T03:57:55+08:00",
    "agent": "publisher",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhmEuBKj0fN/",
    "secs": null,
    "story_id": "20261231-0940-australian-supermarket-giant-woolworths"
+  },
+  {
+   "at": "2026-12-31T09:46:16+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 15.1,
+   "story_id": null
   }
  ]
 }
