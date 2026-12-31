@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "01 JAN 2027",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "FAA 敲定协议\n可入股 AI 公司\n最多 10%",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20270101-0331-faa-finalizes-deal-for-potential-10-stak/web_1ebf33f9.jpg",
+   "credit": "图片：bizjournals.com",
+   "_src": "https://www.bizjournals.com/washington/news/2026/12/30/faa-navy-yard-office-dot-hq-orville-wilbur-wright.html",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20270101-0331-faa-finalizes-deal-for-potential-10-stak/web_c585791c.jpg",
+   "bg_credit": "背景：abcnews.com",
+   "_bg_src": "https://abcnews.com/US/new-air-traffic-control-hiring-campaign-targets-gamers/story?id=131926285",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20270101-0331-faa-finalizes-deal-for-potential-10-stak/cut_main.png"
+  }
+ ]
+}

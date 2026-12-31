@@ -1,41 +1,41 @@
 {
- "generated_myt": "2027-01-01T03:26:27+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53025001092",
+ "generated_myt": "2027-01-01T03:32:54+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53025692237",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2027-01-01T03:26:27+08:00",
-   "secs": 15.2,
-   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Some purchases in the Claude iOS ap: not breaking, security, fit 2, 1 outlet(s) | Google treated cons",
-   "story_id": null
+   "last_myt": "2027-01-01T03:31:35+08:00",
+   "secs": 27.4,
+   "action": "Picked: FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ repor (2 outlet(s), AI: deal 3/5)",
+   "story_id": "20270101-0331-faa-finalizes-deal-for-potential-10-stak"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2027-01-01T02:12:59+08:00",
+   "last_myt": "2027-01-01T03:32:37+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20270101-0211-hackers-breached-datadog-system-and-acce"
+   "story_id": "20270101-0331-faa-finalizes-deal-for-potential-10-stak"
   },
   "checker": {
-   "status": "held",
-   "last_myt": "2027-01-01T02:12:00+08:00",
+   "status": "ok",
+   "last_myt": "2027-01-01T03:31:52+08:00",
    "secs": 0.0,
-   "action": "Held: HOLD: - allegation story with fewer than 2 readable outlets",
-   "story_id": "20270101-0211-hackers-breached-datadog-system-and-acce"
+   "action": "All facts found in sources",
+   "story_id": "20270101-0331-faa-finalizes-deal-for-potential-10-stak"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2027-01-01T02:12:45+08:00",
-   "secs": 33.6,
+   "last_myt": "2027-01-01T03:32:25+08:00",
+   "secs": 22.3,
    "action": "Rendered 1 slides",
-   "story_id": "20270101-0211-hackers-breached-datadog-system-and-acce"
+   "story_id": "20270101-0331-faa-finalizes-deal-for-potential-10-stak"
   },
   "reviewer": {
-   "status": "held",
-   "last_myt": "2027-01-01T02:13:26+08:00",
-   "secs": 4.3,
-   "action": "Held: slide 1 bad_photo: The picture shows unnamed people laughing in a meeting room with the Empire State Building outside the window. It is a ge",
-   "story_id": "20270101-0211-hackers-breached-datadog-system-and-acce"
+   "status": "ok",
+   "last_myt": "2027-01-01T03:32:54+08:00",
+   "secs": 3.4,
+   "action": "Fixed after 1 rewrite",
+   "story_id": "20270101-0331-faa-finalizes-deal-for-potential-10-stak"
   },
   "publisher": {
    "status": "held",
@@ -46,62 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-31T09:41:42+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · Woolworths 披露网络攻击造成 A$10亿 损失，是最具体的单一数字。 · 一张海报只讲 Woolworths 因网络攻击损失 A$10亿 这一件事。)",
-   "secs": 14.5,
-   "story_id": "20261231-0940-australian-supermarket-giant-woolworths"
-  },
-  {
-   "at": "2026-12-31T09:41:42+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20261231-0940-australian-supermarket-giant-woolworths"
-  },
-  {
-   "at": "2026-12-31T09:42:53+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 53.9,
-   "story_id": "20261231-0940-australian-supermarket-giant-woolworths"
-  },
-  {
-   "at": "2026-12-31T09:42:58+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 5.3,
-   "story_id": "20261231-0940-australian-supermarket-giant-woolworths"
-  },
-  {
-   "at": "2026-12-31T09:43:18+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhmEuBKj0fN/",
-   "secs": null,
-   "story_id": "20261231-0940-australian-supermarket-giant-woolworths"
-  },
-  {
-   "at": "2026-12-31T09:46:16+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 15.1,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-31T10:26:28+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · no story above the bar",
-   "secs": 14.7,
-   "story_id": null
-  },
   {
    "at": "2026-12-31T11:11:24+08:00",
    "agent": "scout",
@@ -525,6 +469,62 @@
    "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Some purchases in the Claude iOS ap: not breaking, security, fit 2, 1 outlet(s) | Google treated cons",
    "secs": 15.2,
    "story_id": null
+  },
+  {
+   "at": "2027-01-01T03:31:35+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ repor (2 outlet(s), AI: deal 3/5)",
+   "secs": 27.4,
+   "story_id": "20270101-0331-faa-finalizes-deal-for-potential-10-stak"
+  },
+  {
+   "at": "2027-01-01T03:31:52+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single fact is the FAA deal that could give the government up to a 10% stake in Air Space Intell · One poster states the",
+   "secs": 12.0,
+   "story_id": "20270101-0331-faa-finalizes-deal-for-potential-10-stak"
+  },
+  {
+   "at": "2027-01-01T03:31:52+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20270101-0331-faa-finalizes-deal-for-potential-10-stak"
+  },
+  {
+   "at": "2027-01-01T03:32:25+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 22.3,
+   "story_id": "20270101-0331-faa-finalizes-deal-for-potential-10-stak"
+  },
+  {
+   "at": "2027-01-01T03:32:30+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The background is a photo of a wall plaque with the text \"...E INTELLIGEN...\" cut off at the right ed",
+   "secs": 5.7,
+   "story_id": "20270101-0331-faa-finalizes-deal-for-potential-10-stak"
+  },
+  {
+   "at": "2027-01-01T03:32:37+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20270101-0331-faa-finalizes-deal-for-potential-10-stak"
+  },
+  {
+   "at": "2027-01-01T03:32:54+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Fixed after 1 rewrite",
+   "secs": 3.4,
+   "story_id": "20270101-0331-faa-finalizes-deal-for-potential-10-stak"
   }
  ]
 }

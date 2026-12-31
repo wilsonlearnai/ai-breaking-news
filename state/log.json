@@ -2154,5 +2154,12 @@
   "status": "held",
   "headline": "Hackers breached Datadog system and accessed partner data, The Information reports",
   "why": "HOLD: - allegation story with fewer than 2 readable outlets | Reviewer: slide 1 bad_photo: The picture shows unnamed people laughing in a meeting room with the Empire State Building outside the window. It is a generic office stock-style photo. It does not show Datadog or a hack. The visible people look like the faces of the story, but they have nothing to do with it."
+ },
+ {
+  "id": "20270101-0331-faa-finalizes-deal-for-potential-10-stak",
+  "at": "2027-01-01T03:31+08:00",
+  "status": "ready",
+  "headline": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports",
+  "why": ""
  }
 ]

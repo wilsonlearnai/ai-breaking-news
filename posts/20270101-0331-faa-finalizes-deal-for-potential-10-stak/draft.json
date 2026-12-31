@@ -1,0 +1,59 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single fact is that the FAA finalized a deal that could give the government up to a 10% stake in an AI startup.",
+ "slide_plan_reason": "One poster states the FAA deal and the 10% figure, attributed to WSJ.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "FAA 敲定协议\n可入股 AI 公司\n最多 10%",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters / WSJ",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Federal Aviation Administration headquarters Washington",
+   "bg_query": "air traffic control tower aircraft",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月31日 —— 据 WSJ 报道，美国联邦航空局 FAA 已敲定一项协议，政府可取得 AI 初创公司 Air Space Intelligence 最多 10% 的股份。",
+  "Air Space Intelligence 是一款协助管理空中交通的 AI 工具背后的初创公司。",
+  "报道称，FAA 预计最快周四宣布这项协议。",
+  "来源：CNA / Reuters / WSJ"
+ ],
+ "hashtags": [
+  "#AI快讯"
+ ],
+ "facts": [
+  {
+   "claim": "FAA finalized agreement for up to 10% stake in Air Space Intelligence, per WSJ",
+   "verbatim": "US federal aviation officials have finalized an agreement that would allow the government to acquire up to a 10 per cent stake in Air Space Intelligence",
+   "url": "https://www.channelnewsasia.com/business/faa-finalizes-deal-potential-10-stake-in-ai-startup-air-space-intelligence-wsj-reports-6745221"
+  },
+  {
+   "claim": "Air Space Intelligence is a startup behind an AI tool for managing air traffic",
+   "verbatim": "a startup behind an artificial intelligence tool used to help manage air traffic, the Wall Street Journal reported on Thursday",
+   "url": "https://www.channelnewsasia.com/business/faa-finalizes-deal-potential-10-stake-in-ai-startup-air-space-intelligence-wsj-reports-6745221"
+  },
+  {
+   "claim": "FAA expected to announce as soon as Thursday",
+   "verbatim": "The Federal Aviation Administration is expected to announce the agreement as soon as Thursday, the report said.",
+   "url": "https://www.channelnewsasia.com/business/faa-finalizes-deal-potential-10-stake-in-ai-startup-air-space-intelligence-wsj-reports-6745221"
+  }
+ ]
+}

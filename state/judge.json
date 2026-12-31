@@ -1,11 +1,4 @@
 {
- "expanding-our-research-safeguards": {
-  "breaking": false,
-  "type": "pr",
-  "audience_fit": 2,
-  "reason": "Vague company blog post on safeguards; no concrete event or details given.}",
-  "outlets": 1
- },
  "anthropic-expands-pretraining-research-safeguards": {
   "breaking": true,
   "type": "policy",
@@ -2097,6 +2090,13 @@
   "type": "security",
   "audience_fit": 4,
   "reason": "New breach at Datadog exposed partner data, reported by Reuters within the hour.",
+  "outlets": 2
+ },
+ "finalizes-intelligence-potential-space-startup": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 3,
+  "reason": "FAA finalizes deal for possible 10% stake in AI aviation startup, per WSJ.",
   "outlets": 2
  }
 }
