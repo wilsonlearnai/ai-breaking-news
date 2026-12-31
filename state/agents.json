@@ -1,13 +1,13 @@
 {
- "generated_myt": "2027-01-01T02:13:35+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53014478772",
+ "generated_myt": "2027-01-01T02:16:15+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53015206955",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2027-01-01T02:11:41+08:00",
-   "secs": 26.1,
-   "action": "Picked: Hackers breached Datadog system and accessed partner data, The Information reports (2 outlet(s), AI: security 4/5)",
-   "story_id": "20270101-0211-hackers-breached-datadog-system-and-acce"
+   "last_myt": "2027-01-01T02:16:15+08:00",
+   "secs": 14.8,
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Some purchases in the Claude iOS ap: not breaking, security, fit 2, 1 outlet(s) | Google treated cons",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-31T09:14:27+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram FAILED; not posted (held)",
-   "secs": null,
-   "story_id": "20261231-0911-australia-s-woolworths-loses-647-million"
-  },
   {
    "at": "2026-12-31T09:16:00+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20270101-0211-hackers-breached-datadog-system-and-acce"
+  },
+  {
+   "at": "2027-01-01T02:16:15+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 4 candidate(s), AI judge: none approved | Some purchases in the Claude iOS ap: not breaking, security, fit 2, 1 outlet(s) | Google treated cons",
+   "secs": 14.8,
+   "story_id": null
   }
  ]
 }
