@@ -1,5 +1,5 @@
 {
- "generated_myt": "2026-12-31T11:12:51+08:00",
+ "generated_myt": "2026-12-31T11:13:10+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52891789754",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "ok",
-   "last_myt": "2026-12-31T09:43:18+08:00",
+   "last_myt": "2026-12-31T11:13:10+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhmEuBKj0fN/",
-   "story_id": "20261231-0940-australian-supermarket-giant-woolworths"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhmPASgDWML/",
+   "story_id": "20261231-1111-nvidia-deepens-taiwan-presence-with-us-4"
   }
  },
  "history": [
-  {
-   "at": "2026-12-31T04:42:58+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Held: slide 1 bad_photo: The picture looks like a video screenshot. A play-button icon shows in the middle of the street, and a small red figure r",
-   "secs": 5.5,
-   "story_id": "20261231-0440-spain-s-football-federation-says-it-suff"
-  },
   {
    "at": "2026-12-31T04:43:05+08:00",
    "agent": "publisher",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Fixed after 1 rewrite",
    "secs": 3.8,
+   "story_id": "20261231-1111-nvidia-deepens-taiwan-presence-with-us-4"
+  },
+  {
+   "at": "2026-12-31T11:13:10+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhmPASgDWML/",
+   "secs": null,
    "story_id": "20261231-1111-nvidia-deepens-taiwan-presence-with-us-4"
   }
  ]
