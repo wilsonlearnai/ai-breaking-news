@@ -1,0 +1,43 @@
+{
+ "key": "deepens-investment-million-nvidia-presence",
+ "score": 19.6,
+ "outlets": 2,
+ "tech": 8,
+ "my": true,
+ "age_h": 0.4,
+ "headline": "Nvidia deepens Taiwan presence with US$45 million office investment",
+ "first_seen": "2026-12-31T02:45:30+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Nvidia deepens Taiwan presence with US$45 million office investment",
+   "url": "https://www.channelnewsasia.com/east-asia/nvidia-taiwan-investment-headquarters-office-jensen-huang-6744016",
+   "date": "2026-12-31T02:45:30+00:00",
+   "summary": "Company CEO Jensen Huang previously described Taiwan as the epicentre of the AI revolution, with the chip giant’s annual spending on the island expected to reach US$150 billion.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--6x6fuH6C--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-11-17T204814Z_3_LYNXNPEMAG0XA_RTROPTP_3_NVIDIA-CEO.JPG?itok=YHk-JUqt",
+   "readable": true,
+   "rel": 0.84
+  },
+  {
+   "outlet": "BusinessToday",
+   "title": "Nvidia Deepens Taiwan Commitment With US$45 Million Office Investment",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHg4SjZyZUNjblI5QjdTb3g5anhRZ3lDNUxuRGlQMjFLY0xPYUxQNDNwY0w3Y2c2M1lHWTRXTHhNTEV4QTVMSEllY25hSVQ1cmVkQkRULTRzZ1lIZEw3bUVyazlVN2hLZHZITGxzM1dvSVdSYWNFbVZEWExPMWwyXzVXd0ROOUNMVm1ONU0wRkRYaTN2bTBRRVdSb1ZqRW1xQy1nRVNVQS14NU8tZkZRaDU3Yw?oc=5",
+   "date": "2026-12-31T02:53:24+00:00",
+   "summary": "Nvidia Deepens Taiwan Commitment With US$45 Million Office Investment BusinessToday Malaysia",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.84
+  }
+ ],
+ "lane": "multi",
+ "bar": 8,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 3,
+  "reason": "Nvidia invests US$45M in new Taiwan office; fresh, chip giant, moderate scale.",
+  "outlets": 2
+ }
+}

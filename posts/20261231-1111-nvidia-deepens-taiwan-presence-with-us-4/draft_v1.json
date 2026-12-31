@@ -1,0 +1,66 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single striking fact is Nvidia's US$45M investment in its Taiwan subsidiary.",
+ "slide_plan_reason": "One poster states the US$45M capital injection announced by Taiwan's Ministry of Economic Affairs.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Nvidia 增资\n台湾子公司\nUS$45M",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / BusinessToday",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Nvidia Taipei office",
+   "bg_query": "Beitou-Shilin Technology Park Taipei",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "台北，12月30日 —— Nvidia 向台湾子公司注资 NT$15亿（US$45M）。",
+  "台湾经济部宣布，这笔注资将用于取得土地开发权，并支持商业办公大楼的开发。",
+  "Nvidia 正推进其首个海外总部 Nvidia Constellation 的计划，地点在台北北部的北投士林科技园区。",
+  "此前，Nvidia 在1月获批另一笔 NT$33亿 的注资。",
+  "来源：CNA / BusinessToday"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Nvidia"
+ ],
+ "facts": [
+  {
+   "claim": "Nvidia investing NT$1.5 billion (US$45 million) in Taiwan",
+   "verbatim": "Nvidia is deepening its presence in Taiwan with a fresh NT$1.5 billion (US$45 million) investment",
+   "url": "https://www.channelnewsasia.com/east-asia/nvidia-taiwan-investment-headquarters-office-jensen-huang-6744016"
+  },
+  {
+   "claim": "Ministry announcement on Dec 30 and purpose of the injection",
+   "verbatim": "In an announcement on Wednesday (Dec 30), Taiwan’s Ministry of Economic Affairs said the capital injection into Nvidia’s local subsidiary would secure land development rights and support the development of commercial office buildings.",
+   "url": "https://www.channelnewsasia.com/east-asia/nvidia-taiwan-investment-headquarters-office-jensen-huang-6744016"
+  },
+  {
+   "claim": "First overseas headquarters Nvidia Constellation at Beitou-Shilin Technology Park",
+   "verbatim": "It comes as Nvidia advances plans for its first overseas headquarters, dubbed Nvidia Constellation, at the Beitou-Shilin Technology Park in northern Taipei.",
+   "url": "https://www.channelnewsasia.com/east-asia/nvidia-taiwan-investment-headquarters-office-jensen-huang-6744016"
+  },
+  {
+   "claim": "Earlier NT$3.3 billion injection approved in January",
+   "verbatim": "The latest investment follows an earlier NT$3.3 billion capital injection approved in January",
+   "url": "https://www.channelnewsasia.com/east-asia/nvidia-taiwan-investment-headquarters-office-jensen-huang-6744016"
+  }
+ ]
+}

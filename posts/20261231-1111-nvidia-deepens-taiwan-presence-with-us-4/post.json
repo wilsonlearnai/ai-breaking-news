@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "31 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Nvidia 增资\n台湾子公司\nUS$4500万",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261231-1111-nvidia-deepens-taiwan-presence-with-us-4/web_8fbf4d9e.jpg",
+   "credit": "图片：officesnapshots.com",
+   "_src": "https://officesnapshots.com/2018/10/15/nvidia-headquarters-santa-clara/",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261231-1111-nvidia-deepens-taiwan-presence-with-us-4/web_645d2254.jpg",
+   "bg_credit": "背景：tripadvisor.com",
+   "_bg_src": "https://www.tripadvisor.com/Attraction_Review-g13808515-d6554047-Reviews-TAIPEI_101_Observatory-Xinyi_District_Taipei.html",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261231-1111-nvidia-deepens-taiwan-presence-with-us-4/cut_main.png"
+  }
+ ]
+}

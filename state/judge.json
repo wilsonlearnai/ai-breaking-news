@@ -1,11 +1,4 @@
 {
- "encryption-microsoft-overhaul-threats-warning": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 4,
-  "reason": "Microsoft accelerates post-quantum encryption migration after NSA warning on AI threats; reported by Reuters just now.",
-  "outlets": 2
- },
  "congress-democrats-guardrails-putting-schumer": {
   "breaking": false,
   "type": "policy",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "Woolworths says cyber-attack cost $647m after hackers breached systems and site shutdown.",
   "outlets": 1
+ },
+ "deepens-investment-million-nvidia-presence": {
+  "breaking": true,
+  "type": "deal",
+  "audience_fit": 3,
+  "reason": "Nvidia invests US$45M in new Taiwan office; fresh, chip giant, moderate scale.",
+  "outlets": 2
  }
 }
