@@ -1,23 +1,17 @@
 {
- "generated_myt": "2027-01-01T03:26+08:00",
+ "generated_myt": "2027-01-01T04:21+08:00",
  "workflow_state": "active",
- "runs_1h": 11,
- "last_run_myt": "2027-01-01T03:25+08:00",
+ "runs_1h": 12,
+ "last_run_myt": "2027-01-01T04:20+08:00",
  "runs_24h": 291,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 10.0,
  "stories_24h": {
-  "ready": 9,
-  "held": 4
+  "held": 4,
+  "ready": 9
  },
  "stories": [
-  {
-   "at": "2026-12-31T03:55+08:00",
-   "status": "ready",
-   "headline": "SpaceX, Tesla Lose Anthropic AI Access After Reported Covert Model Use",
-   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'The dispute with Anthropic was resolved rapidly in' (translate it into Chinese))"
-  },
   {
    "at": "2026-12-31T04:40+08:00",
    "status": "held",
@@ -89,6 +83,12 @@
    "status": "held",
    "headline": "Hackers breached Datadog system and accessed partner data, The Information reports",
    "why": "HOLD: - allegation story with fewer than 2 readable outlets | Reviewer: slide 1 bad_photo: The picture shows unnamed people laughing in a meeting room with the Empire State Building outside the window. It is a generic office stock-style photo. It does not show Datadog or a hack. The visible people look like the faces of the story, but they have nothing to do with it."
+  },
+  {
+   "at": "2027-01-01T03:31+08:00",
+   "status": "ready",
+   "headline": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports",
+   "why": ""
   }
  ],
  "failing_feeds": {},
