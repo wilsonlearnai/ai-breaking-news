@@ -1,0 +1,82 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single striking fact is the A$1 billion sales loss Woolworths attributes to cyberattacks.",
+ "slide_plan_reason": "One poster: Woolworths says cyberattacks cost about A$1 billion in sales between December 8 and 30.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Woolworths\n遭网攻损失销售\n约A$10亿",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Woolworths supermarket store Australia",
+   "bg_query": "Woolworths Group headquarters Sydney",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月31日 —— 澳洲超市 Woolworths 宣布，网络攻击导致公司在12月8日至30日期间损失约 A$10亿 销售额。",
+  "Woolworths 称，其中约 A$8.6亿 来自旗下收入最大的 Australian Food 业务。公司预计在1月底前恢复澳洲的线上购物服务。",
+  "Woolworths 在声明中表示，库存管理正逐步改善，所有核心零售系统预计在1月底前恢复运作，并已获得强化。",
+  "此前，Woolworths 在12月初表示，黑客已取得1400万名客户的数据，随后因怀疑再度遭入侵而关闭线上购物和 loyalty 服务。",
+  "Woolworths 表示，将在不迟于2月的业绩公布时向投资者说明上半财年的财务影响。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Cyberattacks cost about A$1 billion in sales between December 8 and 30",
+   "verbatim": "cyberattacks had cost it about A$1 billion ($647.20 million) in sales between December 8 and 30",
+   "url": "https://www.channelnewsasia.com/business/australias-woolworths-loses-647-million-in-sales-cyberattacks-recovery-underway-6743896"
+  },
+  {
+   "claim": "Online shopping expected to be restored by end of January",
+   "verbatim": "it expects to restore online shopping services in Australia by the end of January",
+   "url": "https://www.channelnewsasia.com/business/australias-woolworths-loses-647-million-in-sales-cyberattacks-recovery-underway-6743896"
+  },
+  {
+   "claim": "A$860 million from Australian Food",
+   "verbatim": "about A$860 million was attributable to Australian Food, its largest revenue-generating segment",
+   "url": "https://www.channelnewsasia.com/business/australias-woolworths-loses-647-million-in-sales-cyberattacks-recovery-underway-6743896"
+  },
+  {
+   "claim": "Statement on core retail systems",
+   "verbatim": "Inventory management is progressively improving and all core retail systems are expected to be operational by the end of January having been restored and strengthened",
+   "url": "https://www.channelnewsasia.com/business/australias-woolworths-loses-647-million-in-sales-cyberattacks-recovery-underway-6743896"
+  },
+  {
+   "claim": "14 million customers' data accessed",
+   "verbatim": "hackers had accessed the data of 14 million customers, roughly half the country's population",
+   "url": "https://www.channelnewsasia.com/business/australias-woolworths-loses-647-million-in-sales-cyberattacks-recovery-underway-6743896"
+  },
+  {
+   "claim": "Shut down online shopping and loyalty services",
+   "verbatim": "Woolworths subsequently shut down online shopping and loyalty services following further suspected intrusions",
+   "url": "https://www.channelnewsasia.com/business/australias-woolworths-loses-647-million-in-sales-cyberattacks-recovery-underway-6743896"
+  },
+  {
+   "claim": "Update investors no later than February results",
+   "verbatim": "Woolworths said it would update investors on the first-half financial impact no later than its February results",
+   "url": "https://www.channelnewsasia.com/business/australias-woolworths-loses-647-million-in-sales-cyberattacks-recovery-underway-6743896"
+  }
+ ]
+}

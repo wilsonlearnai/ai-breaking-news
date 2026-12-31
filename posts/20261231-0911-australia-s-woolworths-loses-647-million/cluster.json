@@ -1,0 +1,63 @@
+{
+ "key": "australia-cyberattacks-recovery-underway-woolworths",
+ "score": 25.1,
+ "outlets": 4,
+ "tech": 3,
+ "my": false,
+ "age_h": 1.9,
+ "headline": "Australia's Woolworths loses $647 million in sales to cyberattacks, recovery underway",
+ "first_seen": "2026-12-30T23:19:59+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Australia's Woolworths loses $647 million in sales to cyberattacks, recovery underway",
+   "url": "https://www.channelnewsasia.com/business/australias-woolworths-loses-647-million-in-sales-cyberattacks-recovery-underway-6743896",
+   "date": "2026-12-30T23:19:59+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--6oJvPQfo--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-30T231959Z_1_LYNXMPEMBT1DO_RTROPTP_3_AUSTRALIA-CYBER.JPG?itok=BViETmPp",
+   "readable": true,
+   "rel": 0.79
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "Australia's Woolworths says recent cyberattacks hit sales by $647 million",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObGRvWk4xQ2oyYml5eWtxNXlKbWNqX3VSd1JWWW80ZlFnaV91Y3VTMkZFYzh1aF9lWklFYWNjaUVGMmw4LWlxNUJzbnRmTU9zWjBSSGliUjlKTy03TnVJUDZlYV9JYmhWcVNsN092NUQzOTdsMTRFeEpMeWF0NzVHNTBHRWdwWUFmd2dQbTFtSHVTWVlOeUkyWHF2YTVnWDJkSkl3NzZiOG5JSHJ6b3FZZmxaTnpjaGZhRHFnaFIzb0NMMlZRaGc?oc=5",
+   "date": "2026-12-31T00:21:00+00:00",
+   "summary": "Australia's Woolworths says recent cyberattacks hit sales by $647 million The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.78
+  },
+  {
+   "outlet": "The Star",
+   "title": "Australia's Woolworths says recent cyberattacks hit sales by $647 million",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObGRvWk4xQ2oyYml5eWtxNXlKbWNqX3VSd1JWWW80ZlFnaV91Y3VTMkZFYzh1aF9lWklFYWNjaUVGMmw4LWlxNUJzbnRmTU9zWjBSSGliUjlKTy03TnVJUDZlYV9JYmhWcVNsN092NUQzOTdsMTRFeEpMeWF0NzVHNTBHRWdwWUFmd2dQbTFtSHVTWVlOeUkyWHF2YTVnWDJkSkl3NzZiOG5JSHJ6b3FZZmxaTnpjaGZhRHFnaFIzb0NMMlZRaGc?oc=5",
+   "date": "2026-12-31T00:21:00+00:00",
+   "summary": "Australia's Woolworths says recent cyberattacks hit sales by $647 million The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.78
+  },
+  {
+   "outlet": "Straits Times Tech",
+   "title": "Australia’s Woolworths loses $842.9 million in sales to cyberattacks, recovery underway",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPb19VWWt3SmVRUWFVVFRud25qRzFiODBTYnVyaGVMOVAzczBWRkxTTGRFaUZhMVA1WDZjQjRtbktDN1pxYWVDYWFWLWZ4Rk5nYkx0MTJEZEozUjdjSkgtRXhZMzhzSWRWMllyQ0FMck1sTUEyMFRzRG5SVVFkd3M2aDl2Vk9ZQ2pRWGRNdjZNZ3VuQjAzQjBqMzRqNkZCMS1aSEJvUXNGNjhNS3lTUVdwTFJFQVozZWdnQ1VoZWhBMFJiVGhPLWU5Rld3?oc=5",
+   "date": "2026-12-31T01:02:00+00:00",
+   "summary": "Australia’s Woolworths loses $842.9 million in sales to cyberattacks, recovery underway The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.69
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Woolworths says cyberattacks cost $647 million in sales; reported in last two hours, recovery underway.",
+  "outlets": 4
+ }
+}

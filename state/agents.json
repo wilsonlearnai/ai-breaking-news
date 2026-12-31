@@ -1,41 +1,41 @@
 {
- "generated_myt": "2026-12-31T09:01:49+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52875073461",
+ "generated_myt": "2026-12-31T09:13:17+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52876414617",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2026-12-31T09:01:49+08:00",
-   "secs": 37.1,
-   "action": "32/32 feeds ok · no story above the bar",
-   "story_id": null
+   "last_myt": "2026-12-31T09:11:40+08:00",
+   "secs": 22.7,
+   "action": "Picked: Australia's Woolworths loses $647 million in sales to cyberattacks, recovery underway (4 outlet(s), AI: security 4/5)",
+   "story_id": "20261231-0911-australia-s-woolworths-loses-647-million"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2026-12-31T08:12:22+08:00",
+   "last_myt": "2026-12-31T09:12:52+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20261231-0810-domyn-leads-italy-s-bid-to-host-eu-ai-gi"
+   "story_id": "20261231-0911-australia-s-woolworths-loses-647-million"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2026-12-31T08:11:41+08:00",
+   "last_myt": "2026-12-31T09:12:52+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20261231-0810-domyn-leads-italy-s-bid-to-host-eu-ai-gi"
+   "story_id": "20261231-0911-australia-s-woolworths-loses-647-million"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2026-12-31T08:12:09+08:00",
-   "secs": 11.7,
+   "last_myt": "2026-12-31T09:12:40+08:00",
+   "secs": 30.6,
    "action": "Rendered 1 slides",
-   "story_id": "20261231-0810-domyn-leads-italy-s-bid-to-host-eu-ai-gi"
+   "story_id": "20261231-0911-australia-s-woolworths-loses-647-million"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2026-12-31T08:12:38+08:00",
-   "secs": 4.6,
-   "action": "Fixed after 1 rewrite",
-   "story_id": "20261231-0810-domyn-leads-italy-s-bid-to-host-eu-ai-gi"
+   "status": "held",
+   "last_myt": "2026-12-31T09:13:17+08:00",
+   "secs": 5.1,
+   "action": "Held: slide 1 bad_photo: The photo shows a \"Woolworths Food\" store with a low-quality, street-view look. This branding is the South African Woolwo",
+   "story_id": "20261231-0911-australia-s-woolworths-loses-647-million"
   },
   "publisher": {
    "status": "ok",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-31T02:54:45+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 149.7,
-   "story_id": "20261231-0251-anthropic-saw-unsuccessful-hacking-attem"
-  },
-  {
-   "at": "2026-12-31T02:54:50+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 text_cut: The headline's Chinese characters render as empty boxes (missing CJK font). Only 'GOOGLE' and 'AI' can",
-   "secs": 4.3,
-   "story_id": "20261231-0251-anthropic-saw-unsuccessful-hacking-attem"
-  },
-  {
-   "at": "2026-12-31T02:55:00+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20261231-0251-anthropic-saw-unsuccessful-hacking-attem"
-  },
-  {
-   "at": "2026-12-31T02:56:30+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Fixed after 1 rewrite",
-   "secs": 3.5,
-   "story_id": "20261231-0251-anthropic-saw-unsuccessful-hacking-attem"
-  },
-  {
-   "at": "2026-12-31T02:56:50+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhlWNDToS3p/",
-   "secs": null,
-   "story_id": "20261231-0251-anthropic-saw-unsuccessful-hacking-attem"
-  },
-  {
-   "at": "2026-12-31T03:01:43+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 20.2,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-31T03:11:28+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | SpaceX covertly used Anthropic AI t: breaking, analysis, fit 4, 4 outlet(s)",
-   "secs": 19.6,
-   "story_id": null
-  },
-  {
-   "at": "2026-12-31T03:41:26+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 5 candidate(s), AI judge: none approved | SpaceX covertly used Anthropic AI t: breaking, analysis, fit 4, 4 outlet(s) | AI will bring ‘magical’",
-   "secs": 24.3,
-   "story_id": null
-  },
   {
    "at": "2026-12-31T03:51:08+08:00",
    "agent": "scout",
@@ -525,6 +461,70 @@
    "action": "32/32 feeds ok · no story above the bar",
    "secs": 37.1,
    "story_id": null
+  },
+  {
+   "at": "2026-12-31T09:11:40+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Australia's Woolworths loses $647 million in sales to cyberattacks, recovery underway (4 outlet(s), AI: security 4/5)",
+   "secs": 22.7,
+   "story_id": "20261231-0911-australia-s-woolworths-loses-647-million"
+  },
+  {
+   "at": "2026-12-31T09:12:00+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single striking fact is the A$1 billion sales loss Woolworths attributes to cyberattacks. · One poster: Woolworths says ",
+   "secs": 14.9,
+   "story_id": "20261231-0911-australia-s-woolworths-loses-647-million"
+  },
+  {
+   "at": "2026-12-31T09:12:00+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Inventory management is progressively improving an' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20261231-0911-australia-s-woolworths-loses-647-million"
+  },
+  {
+   "at": "2026-12-31T09:12:40+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 30.6,
+   "story_id": "20261231-0911-australia-s-woolworths-loses-647-million"
+  },
+  {
+   "at": "2026-12-31T09:12:44+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'Inventory management is progressively improvin",
+   "secs": 4.1,
+   "story_id": "20261231-0911-australia-s-woolworths-loses-647-million"
+  },
+  {
+   "at": "2026-12-31T09:12:52+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20261231-0911-australia-s-woolworths-loses-647-million"
+  },
+  {
+   "at": "2026-12-31T09:12:52+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20261231-0911-australia-s-woolworths-loses-647-million"
+  },
+  {
+   "at": "2026-12-31T09:13:17+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Held: slide 1 bad_photo: The photo shows a \"Woolworths Food\" store with a low-quality, street-view look. This branding is the South African Woolwo",
+   "secs": 5.1,
+   "story_id": "20261231-0911-australia-s-woolworths-loses-647-million"
   }
  ]
 }

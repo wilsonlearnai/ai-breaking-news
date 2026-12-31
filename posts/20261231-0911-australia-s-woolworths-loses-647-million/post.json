@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "31 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Woolworths\n遭网攻损失销售\n约A$10亿",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261231-0911-australia-s-woolworths-loses-647-million/web_89300ad3.jpg",
+   "credit": "图片：en.wikipedia.org",
+   "_src": "https://en.wikipedia.org/wiki/Woolworths_(South_Africa)",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

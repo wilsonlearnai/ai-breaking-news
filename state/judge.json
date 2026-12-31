@@ -1,11 +1,4 @@
 {
- "earnings-micron-mixed-stocks": {
-  "breaking": true,
-  "type": "market",
-  "audience_fit": 4,
-  "reason": "Micron earnings move US stocks; AI memory demand and price hikes, covered by Malaysian outlet.",
-  "outlets": 2
- },
  "against-challenge-fines-online-safety": {
   "breaking": true,
   "type": "legal",
@@ -2097,6 +2090,13 @@
   "type": "deal",
   "audience_fit": 3,
   "reason": "Italy's Domyn-led bid to host EU AI gigafactory; fresh, data-centre relevant.",
+  "outlets": 4
+ },
+ "australia-cyberattacks-recovery-underway-woolworths": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Woolworths says cyberattacks cost $647 million in sales; reported in last two hours, recovery underway.",
   "outlets": 4
  }
 }

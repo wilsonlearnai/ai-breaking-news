@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and has a clear hook, and there are no layout or text problems. The one problem is the photo. It shows a South African Woolworths Food store, which does not match the Australian Woolworths story, so it must be replaced.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The photo shows a \"Woolworths Food\" store with a low-quality, street-view look. This branding is the South African Woolworths chain, not the Australian supermarket group in the story. It looks like a Street View screenshot and is not a clear picture of the company in the news.",
+   "fix": "Replace it with a clear photo of an Australian Woolworths supermarket or head office, or with a neutral cyberattack or supermarket image. Do not use the South African store."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}
