@@ -1,11 +1,4 @@
 {
- "anthropic-expands-pretraining-research-safeguards": {
-  "breaking": true,
-  "type": "policy",
-  "audience_fit": 3,
-  "reason": "Anthropic newly expands Claude safeguards, blocking pretraining research use; reported by Reuters just now.",
-  "outlets": 2
- },
  "apologises-australian-customers-cyberattack-retailer": {
   "breaking": true,
   "type": "security",
@@ -2097,6 +2090,13 @@
   "type": "deal",
   "audience_fit": 3,
   "reason": "FAA finalizes deal for possible 10% stake in AI aviation startup, per WSJ.",
+  "outlets": 2
+ },
+ "2026-fourth-stocks-straight-stumble": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 3,
+  "reason": "Wall Street ends 2026 with a fourth straight daily fall, driven by worries over the AI boom's durability.",
   "outlets": 2
  }
 }

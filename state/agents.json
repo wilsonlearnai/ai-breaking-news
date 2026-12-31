@@ -1,12 +1,12 @@
 {
- "generated_myt": "2027-01-01T04:16:27+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53031685124",
+ "generated_myt": "2027-01-01T05:36:34+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53042044215",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2027-01-01T04:16:27+08:00",
-   "secs": 23.0,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Some purchases in the Claude iOS ap: not breaking, security, fit 2, 1 outlet(s) | What to know before",
+   "last_myt": "2027-01-01T05:36:34+08:00",
+   "secs": 20.8,
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | US stocks stumble to end 2026, down: breaking, market, fit 3, 2 outlet(s) | Some purchases in the Cla",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-31T11:12:17+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 27.0,
-   "story_id": "20261231-1111-nvidia-deepens-taiwan-presence-with-us-4"
-  },
   {
    "at": "2026-12-31T11:12:22+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Some purchases in the Claude iOS ap: not breaking, security, fit 2, 1 outlet(s) | What to know before",
    "secs": 23.0,
+   "story_id": null
+  },
+  {
+   "at": "2027-01-01T05:36:34+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | US stocks stumble to end 2026, down: breaking, market, fit 3, 2 outlet(s) | Some purchases in the Cla",
+   "secs": 20.8,
    "story_id": null
   }
  ]
