@@ -1,13 +1,13 @@
 {
- "generated_myt": "2027-01-01T05:53:51+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53043883497",
+ "generated_myt": "2027-01-01T06:08:13+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53044478095",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2027-01-01T05:51:47+08:00",
-   "secs": 24.3,
-   "action": "Picked: Virginia governor declares state of emergency in response to escalating cyber threats and (3 outlet(s), AI: policy 4/5)",
-   "story_id": "20270101-0551-virginia-governor-declares-state-of-emer"
+   "status": "skipped",
+   "last_myt": "2027-01-01T06:08:13+08:00",
+   "secs": 561.9,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-31T12:02:55+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 3.7,
-   "story_id": "20261231-1201-crypto-hack-losses-more-than-tripled-to"
-  },
   {
    "at": "2026-12-31T12:03:14+08:00",
    "agent": "publisher",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhoPPt7D1GY/",
    "secs": null,
    "story_id": "20270101-0551-virginia-governor-declares-state-of-emer"
+  },
+  {
+   "at": "2027-01-01T06:08:13+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 561.9,
+   "story_id": null
   }
  ]
 }
