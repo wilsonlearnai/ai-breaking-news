@@ -1,11 +1,4 @@
 {
- "congress-democrats-guardrails-putting-schumer": {
-  "breaking": false,
-  "type": "policy",
-  "audience_fit": 2,
-  "reason": "Political statement of agenda intent, not a concrete new regulation or action.»",
-  "outlets": 2
- },
  "blacklists-commerce-entities-indonesia-megaspeed": {
   "breaking": true,
   "type": "policy",
@@ -2098,5 +2091,12 @@
   "audience_fit": 3,
   "reason": "Nvidia invests US$45M in new Taiwan office; fresh, chip giant, moderate scale.",
   "outlets": 2
+ },
+ "billion-crypto-overall-record-tripled": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Record crypto hack losses in 2026 reported fresh; data breach/hack tech security story with large money impact.",
+  "outlets": 1
  }
 }

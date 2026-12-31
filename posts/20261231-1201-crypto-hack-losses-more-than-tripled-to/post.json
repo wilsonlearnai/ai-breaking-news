@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "31 DEC 2026",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "加密货币黑客\n损失创纪录\nUS$90.6亿",
+   "layout": "poster",
+   "source": "CNBC",
+   "cutout_kind": "object",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261231-1201-crypto-hack-losses-more-than-tripled-to/web_483d01da.jpg",
+   "credit": "图片：amazon.com",
+   "_src": "https://www.amazon.com/innoGadgets-Physical-24-Carat-Collectors-Protective/dp/B093HH45Q9",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261231-1201-crypto-hack-losses-more-than-tripled-to/web_6586a823.jpg",
+   "bg_credit": "背景：binance.com",
+   "_bg_src": "https://www.binance.com/en-GB/desktop-download",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20261231-1201-crypto-hack-losses-more-than-tripled-to/cut_main.png"
+  }
+ ]
+}

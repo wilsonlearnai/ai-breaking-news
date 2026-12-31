@@ -1,0 +1,33 @@
+{
+ "key": "billion-crypto-overall-record-tripled",
+ "score": 12.4,
+ "outlets": 1,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.6,
+ "headline": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+ "first_seen": "2026-12-31T03:26:20+00:00",
+ "sources": [
+  {
+   "outlet": "CNBC",
+   "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+   "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+   "date": "2026-12-31T03:26:20+00:00",
+   "summary": "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
+   "image_url": "",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Record crypto hack losses in 2026 reported fresh; data breach/hack tech security story with large money impact.",
+  "outlets": 1
+ }
+}

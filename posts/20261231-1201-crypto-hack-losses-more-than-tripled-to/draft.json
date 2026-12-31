@@ -1,0 +1,67 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The record US$9.06B in 2026 crypto hack losses is the single striking number.",
+ "slide_plan_reason": "One poster states DefiLlama's record loss figure against 2025.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "加密货币黑客\n损失创纪录\nUS$9.06B",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Bitcoin physical coin",
+   "bg_query": "Binance exchange app",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月31日 —— 据 DefiLlama 数据，2026 年截至 12月31日，加密货币黑客攻击造成的损失达 US$9.06B，创下纪录。",
+  "2025 年全年的损失为 US$2.72B，2026 年的数字超过其三倍。",
+  "Chainalysis 的估计更广，包括个人 wallet 遭攻击的损失，数额为 US$10B。",
+  "TRM Labs 发现，利用软件漏洞的黑客攻击在 2026 年增加超过四倍，每宗事件的损失中位数从 US$640,000 降至 US$125,000。",
+  "10月下旬，Binance 被盗约 US$6.3B，占全年损失的 65% 至 70%。",
+  "来源：CNBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#加密货币"
+ ],
+ "facts": [
+  {
+   "claim": "DefiLlama: record US$9.06B losses in 2026 vs US$2.72B in 2025",
+   "verbatim": "Cryptocurrency hacks caused a record $9.06 billion in losses in 2026 as of Dec. 31, more than triple the $2.72 billion recorded in all of 2025, according to DefiLlama data.",
+   "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html"
+  },
+  {
+   "claim": "Chainalysis US$10B estimate includes personal wallets",
+   "verbatim": "Chainalysis' broader theft estimate, which includes losses from attacks on personal wallets, stands at $10 billion.",
+   "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html"
+  },
+  {
+   "claim": "TRM: software flaw hacks more than quadrupled; median loss fell",
+   "verbatim": "Hacks exploiting software flaws more than quadrupled in 2026, even as the median loss per incident fell to $125,000 from $640,000 a year earlier, said blockchain analytics firm TRM Labs.",
+   "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html"
+  },
+  {
+   "claim": "Binance theft share of losses",
+   "verbatim": "About $6.3 billion stolen from crypto exchange Binance in late October accounted for 65% to 70% of the year's losses",
+   "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html"
+  }
+ ]
+}
