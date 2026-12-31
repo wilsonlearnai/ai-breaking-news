@@ -1,23 +1,17 @@
 {
- "generated_myt": "2026-12-31T23:26+08:00",
+ "generated_myt": "2027-01-01T00:21+08:00",
  "workflow_state": "active",
- "runs_1h": 12,
- "last_run_myt": "2026-12-31T23:25+08:00",
- "runs_24h": 291,
+ "runs_1h": 13,
+ "last_run_myt": "2027-01-01T00:20+08:00",
+ "runs_24h": 292,
  "failed_runs_24h": 1,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
   "ready": 11,
-  "held": 2
+  "held": 3
  },
  "stories": [
-  {
-   "at": "2026-12-30T23:45+08:00",
-   "status": "ready",
-   "headline": "Italy reports surge in cyberattacks on banks, energy and IT firms",
-   "why": ""
-  },
   {
    "at": "2026-12-31T00:56+08:00",
    "status": "ready",
@@ -88,6 +82,18 @@
    "at": "2026-12-31T12:01+08:00",
    "status": "ready",
    "headline": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+   "why": ""
+  },
+  {
+   "at": "2027-01-01T00:01+08:00",
+   "status": "held",
+   "headline": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+   "why": "Reviewer: slide 1 bad_photo: A pale cream and green wedge sits to the left of the phone. It looks like a ghosted or tilted second copy of the phone image, which makes the picture look messy. The phone screen also reads \"iOS is up to date\", which sits oddly against a headline about phones that are not updated."
+  },
+  {
+   "at": "2027-01-01T00:05+08:00",
+   "status": "ready",
+   "headline": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
    "why": ""
   }
  ],
