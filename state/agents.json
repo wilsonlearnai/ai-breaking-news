@@ -1,13 +1,13 @@
 {
- "generated_myt": "2026-12-31T08:12:57+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52868098911",
+ "generated_myt": "2026-12-31T08:16:34+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/52868797019",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2026-12-31T08:11:21+08:00",
-   "secs": 25.7,
-   "action": "Picked: Domyn leads Italy's bid to host EU AI gigafactory (4 outlet(s), AI: deal 3/5)",
-   "story_id": "20261231-0810-domyn-leads-italy-s-bid-to-host-eu-ai-gi"
+   "status": "skipped",
+   "last_myt": "2026-12-31T08:16:34+08:00",
+   "secs": 14.5,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2026-12-31T02:51:26+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source s (2 outlet(s), AI: security 4/5)",
-   "secs": 22.4,
-   "story_id": "20261231-0251-anthropic-saw-unsuccessful-hacking-attem"
-  },
   {
    "at": "2026-12-31T02:51:48+08:00",
    "agent": "writer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/Dhl6YWIjuVe/",
    "secs": null,
    "story_id": "20261231-0810-domyn-leads-italy-s-bid-to-host-eu-ai-gi"
+  },
+  {
+   "at": "2026-12-31T08:16:34+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 14.5,
+   "story_id": null
   }
  ]
 }
