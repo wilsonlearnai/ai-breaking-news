@@ -1,5 +1,5 @@
 {
- "generated_myt": "2027-01-01T22:33:20+08:00",
+ "generated_myt": "2027-01-01T22:33:29+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53152097169",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2027-01-01T19:38:26+08:00",
+   "last_myt": "2027-01-01T22:33:29+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20270101-1935-openai-anthropic-google-meta-and-other-a"
+   "story_id": "20270101-2231-china-proposes-law-to-curb-runaway-ai-mo"
   }
  },
  "history": [
-  {
-   "at": "2027-01-01T08:16:34+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | US stocks stumble to end 2026, down: breaking, market, fit 3, 3 outlet(s) | Some purchases in the Cla",
-   "secs": 14.2,
-   "story_id": null
-  },
   {
    "at": "2027-01-01T09:06:25+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "Held: slide 1 bad_photo: The front image is a generic modern apartment or office building (from constructionspecifier.com) floating over a server-",
    "secs": 4.4,
+   "story_id": "20270101-2231-china-proposes-law-to-curb-runaway-ai-mo"
+  },
+  {
+   "at": "2027-01-01T22:33:29+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20270101-2231-china-proposes-law-to-curb-runaway-ai-mo"
   }
  ]
