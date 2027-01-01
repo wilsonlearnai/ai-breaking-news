@@ -1,41 +1,41 @@
 {
- "generated_myt": "2027-01-01T22:06:02+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53149186251",
+ "generated_myt": "2027-01-01T22:33:20+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53152097169",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2027-01-01T22:06:02+08:00",
-   "secs": 13.8,
-   "action": "32/32 feeds ok · no story above the bar",
-   "story_id": null
+   "last_myt": "2027-01-01T22:31:37+08:00",
+   "secs": 23.8,
+   "action": "Picked: China proposes law to curb runaway AI models, raising hope of US safety pact (1 outlet(s), AI: policy 4/5)",
+   "story_id": "20270101-2231-china-proposes-law-to-curb-runaway-ai-mo"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2027-01-01T19:37:40+08:00",
+   "last_myt": "2027-01-01T22:32:56+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20270101-1935-openai-anthropic-google-meta-and-other-a"
+   "story_id": "20270101-2231-china-proposes-law-to-curb-runaway-ai-mo"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2027-01-01T19:37:40+08:00",
+   "last_myt": "2027-01-01T22:31:53+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20270101-1935-openai-anthropic-google-meta-and-other-a"
+   "story_id": "20270101-2231-china-proposes-law-to-curb-runaway-ai-mo"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2027-01-01T19:37:25+08:00",
-   "secs": 37.2,
+   "last_myt": "2027-01-01T22:32:40+08:00",
+   "secs": 33.5,
    "action": "Rendered 1 slides",
-   "story_id": "20270101-1935-openai-anthropic-google-meta-and-other-a"
+   "story_id": "20270101-2231-china-proposes-law-to-curb-runaway-ai-mo"
   },
   "reviewer": {
    "status": "held",
-   "last_myt": "2027-01-01T19:38:17+08:00",
-   "secs": 5.3,
-   "action": "Held: slide 1 bad_photo: The front image is a futuristic white curved architectural rendering (from archdaily). It is not OpenAI's headquarters an",
-   "story_id": "20270101-1935-openai-anthropic-google-meta-and-other-a"
+   "last_myt": "2027-01-01T22:33:20+08:00",
+   "secs": 4.4,
+   "action": "Held: slide 1 bad_photo: The front image is a generic modern apartment or office building (from constructionspecifier.com) floating over a server-",
+   "story_id": "20270101-2231-china-proposes-law-to-curb-runaway-ai-mo"
   },
   "publisher": {
    "status": "held",
@@ -46,62 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2027-01-01T06:42:01+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20270101-0640-datadog-says-partner-network-issue-resol"
-  },
-  {
-   "at": "2027-01-01T06:42:01+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20270101-0640-datadog-says-partner-network-issue-resol"
-  },
-  {
-   "at": "2027-01-01T06:42:18+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Fixed after 1 rewrite",
-   "secs": 4.1,
-   "story_id": "20270101-0640-datadog-says-partner-network-issue-resol"
-  },
-  {
-   "at": "2027-01-01T06:42:40+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhoU1cpGhtC/",
-   "secs": null,
-   "story_id": "20270101-0640-datadog-says-partner-network-issue-resol"
-  },
-  {
-   "at": "2027-01-01T06:46:19+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 19.2,
-   "story_id": null
-  },
-  {
-   "at": "2027-01-01T07:26:06+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | US stocks stumble to end 2026, down: breaking, market, fit 3, 3 outlet(s) | Some purchases in the Cla",
-   "secs": 15.0,
-   "story_id": null
-  },
-  {
-   "at": "2027-01-01T08:11:39+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "31/32 feeds ok · 3 candidate(s), AI judge: none approved | US stocks stumble to end 2026, down: breaking, market, fit 3, 3 outlet(s) | Some purchases in the Cla",
-   "secs": 14.4,
-   "story_id": null
-  },
   {
    "at": "2027-01-01T08:16:34+08:00",
    "agent": "scout",
@@ -525,6 +469,62 @@
    "action": "32/32 feeds ok · no story above the bar",
    "secs": 13.8,
    "story_id": null
+  },
+  {
+   "at": "2027-01-01T22:31:37+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: China proposes law to curb runaway AI models, raising hope of US safety pact (1 outlet(s), AI: policy 4/5)",
+   "secs": 23.8,
+   "story_id": "20270101-2231-china-proposes-law-to-curb-runaway-ai-mo"
+  },
+  {
+   "at": "2027-01-01T22:31:53+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The 81-article draft AI law is the single concrete, numbered fact. · China's draft 81-article AI law with power to destroy r",
+   "secs": 10.6,
+   "story_id": "20270101-2231-china-proposes-law-to-curb-runaway-ai-mo"
+  },
+  {
+   "at": "2027-01-01T22:31:53+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20270101-2231-china-proposes-law-to-curb-runaway-ai-mo"
+  },
+  {
+   "at": "2027-01-01T22:32:40+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 33.5,
+   "story_id": "20270101-2231-china-proposes-law-to-curb-runaway-ai-mo"
+  },
+  {
+   "at": "2027-01-01T22:32:48+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: 背景是网信办大楼的照片,顶部的楼名招牌(国家互联网信息办公室)被裁掉,字只露出一半,看起来像被切断的文字标志。; slide 1 bad_photo: 人民大会堂是粗糙的抠图,边缘有锯齿,右侧有缺口。它",
+   "secs": 7.3,
+   "story_id": "20270101-2231-china-proposes-law-to-curb-runaway-ai-mo"
+  },
+  {
+   "at": "2027-01-01T22:32:56+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20270101-2231-china-proposes-law-to-curb-runaway-ai-mo"
+  },
+  {
+   "at": "2027-01-01T22:33:20+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Held: slide 1 bad_photo: The front image is a generic modern apartment or office building (from constructionspecifier.com) floating over a server-",
+   "secs": 4.4,
+   "story_id": "20270101-2231-china-proposes-law-to-curb-runaway-ai-mo"
   }
  ]
 }

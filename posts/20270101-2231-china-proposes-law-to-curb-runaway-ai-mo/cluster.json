@@ -1,0 +1,33 @@
+{
+ "key": "models-proposes-raising-runaway-safety",
+ "score": 11.7,
+ "outlets": 1,
+ "tech": 5,
+ "my": false,
+ "age_h": 0.3,
+ "headline": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+ "first_seen": "2027-01-01T14:11:33+00:00",
+ "sources": [
+  {
+   "outlet": "The Guardian",
+   "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+   "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+   "date": "2027-01-01T14:11:33+00:00",
+   "summary": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing China has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape control or cause casualties in a move experts hope could encourage a US-China AI safety pact. The draft 81-article AI law includes measures to prevent extreme risks, including AI models escaping human control, manipulation of people, spreading biological and nucle",
+   "image_url": "https://i.guim.co.uk/img/media/22011b3a86b7ea84b7af025ffded64c9c9f57009/1004_0_5300_4240/master/5300.jpg?width=140&quality=85&auto=format&fit=max&s=3e099255f637154dc7c60d2ab91e10f4",
+   "readable": true,
+   "rel": 1.0
+  }
+ ],
+ "lane": "single",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": true,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "China proposes draft law giving Beijing power to shut down runaway AI models.",
+  "outlets": 1
+ }
+}

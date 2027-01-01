@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "01 JAN 2027",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "中国公布81条\nAI法草案\n可销毁失控模型",
+   "layout": "poster",
+   "source": "The Guardian",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20270101-2231-china-proposes-law-to-curb-runaway-ai-mo/web_ce155698.jpg",
+   "credit": "图片：constructionspecifier.com",
+   "_src": "https://www.constructionspecifier.com/senior-professionals-discuss-current-and-future-potential-for-ai-in-architecture/",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20270101-2231-china-proposes-law-to-curb-runaway-ai-mo/web_1aa61eec.jpg",
+   "bg_credit": "背景：tomshardware.com",
+   "_bg_src": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinas-ai-data-center-boom-goes-bust-rush-leaves-billions-of-dollars-in-idle-infrastructure",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20270101-2231-china-proposes-law-to-curb-runaway-ai-mo/cut_main.png"
+  }
+ ]
+}

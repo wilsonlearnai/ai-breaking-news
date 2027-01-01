@@ -1,11 +1,4 @@
 {
- "cyberattack-operator-rail-renfe-spain": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 4,
-  "reason": "Renfe cyberattack exposed customer emails, phone numbers and loyalty passwords; new data breach.",
-  "outlets": 2
- },
  "francisco-hunger-safety-standards-strike": {
   "breaking": false,
   "type": "analysis",
@@ -2097,6 +2090,13 @@
   "type": "policy",
   "audience_fit": 4,
   "reason": "New York's RAISE Act took effect, imposing safety incident reporting on six major AI labs.",
+  "outlets": 1
+ },
+ "models-proposes-raising-runaway-safety": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "China proposes draft law giving Beijing power to shut down runaway AI models.",
   "outlets": 1
  }
 }

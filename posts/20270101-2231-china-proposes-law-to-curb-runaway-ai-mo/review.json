@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and has a clear hook. The layout has no blank areas or cut-off text. One problem: the front photo is an unrelated apartment building, so the image needs replacing.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The front image is a generic modern apartment or office building (from constructionspecifier.com) floating over a server-room background. It isn't Beijing or anything about China's AI law. It looks like a pasted cut-out and has no link to the story.",
+   "fix": "Replace it with a real Beijing skyline or landmark photo, or drop the cut-out and use a clean China AI or data-centre image."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

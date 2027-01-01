@@ -1,0 +1,87 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The 81-article draft AI law is the single concrete, numbered fact.",
+ "slide_plan_reason": "China's draft 81-article AI law with power to destroy runaway models is the standalone news.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "中国公布81条\nAI法草案\n可销毁失控模型",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Guardian",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Beijing skyline",
+   "bg_query": "China artificial intelligence server room",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "12月31日 —— 中国公布一项共81条的 AI 法律草案，赋予北京销毁失控或造成伤亡的 AI model 的权力。",
+  "草案旨在防范极端风险，包括 AI model 脱离人类控制、操纵人类、传播生物和核武器，以及发动自主网络攻击。",
+  "草案适用于在中国提供或使用的所有 AI 系统。官员在重大安全事故中可中断系统并切断用户。",
+  "草案允许国家通过现场检查、技术测试等方式监督 AI 公司，但不要求独立专家测试新 AI model，而是依赖公司的“自我评估”。未达标的公司和个人员工将面临罚款。",
+  "分析显示，该法律可能在2027年通过，二读最早在4月，终读在两到四个月后。",
+  "来源：The Guardian"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#中国AI"
+ ],
+ "facts": [
+  {
+   "claim": "81-article draft law and power to destroy models",
+   "verbatim": "China has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape control or cause casualties",
+   "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+  },
+  {
+   "claim": "81 articles and risks",
+   "verbatim": "The draft 81-article AI law includes measures to prevent extreme risks, including AI models escaping human control, manipulation of people, spreading biological and nuclear weapons and launching autonomous cyber-attacks.",
+   "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+  },
+  {
+   "claim": "published on New Year's Eve",
+   "verbatim": "Published on New Year’s Eve as China issued fresh warnings about AI-enabled cyber-attacks on banks",
+   "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+  },
+  {
+   "claim": "applies to all AI systems",
+   "verbatim": "will apply to all AI systems provided or used in China",
+   "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+  },
+  {
+   "claim": "oversight and self-assessment",
+   "verbatim": "it does not require independent experts to test new AI models and instead relies on companies’ “self-assessment … of whether their safeguards are effective”, with cash fines for failure for companies and individual staff.",
+   "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+  },
+  {
+   "claim": "site inspections",
+   "verbatim": "Beijing’s proposal allows for state oversight of AI companies, including via site inspections, technical testing, ordering reports and public explanations",
+   "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+  },
+  {
+   "claim": "interrupt systems",
+   "verbatim": "In major safety incidents, it states officials will have powers to interrupt systems and cut users off.",
+   "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+  },
+  {
+   "claim": "timeline",
+   "verbatim": "The law appears likely to pass in 2027, with analysis suggesting a second reading as early as April and the final reading two to four months later.",
+   "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+  }
+ ]
+}
