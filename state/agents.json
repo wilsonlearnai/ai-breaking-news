@@ -1,12 +1,12 @@
 {
- "generated_myt": "2027-01-01T15:46:28+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53108703327",
+ "generated_myt": "2027-01-01T16:26:22+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53112825537",
  "agents": {
   "scout": {
-   "status": "skipped",
-   "last_myt": "2027-01-01T15:46:28+08:00",
-   "secs": 14.2,
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "status": "ok",
+   "last_myt": "2027-01-01T16:26:22+08:00",
+   "secs": 14.1,
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Some purchases in the Claude iOS ap: not breaking, security, fit 2, 1 outlet(s) | Risks for economy a",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2027-01-01T03:15:31+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "24/32 feeds ok · 4 candidate(s), AI judge: none approved | Some purchases in the Claude iOS ap: not breaking, security, fit 2, 1 outlet(s) | Google treated cons",
-   "secs": 548.2,
-   "story_id": null
-  },
   {
    "at": "2027-01-01T03:26:27+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "skipped",
    "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
    "secs": 14.2,
+   "story_id": null
+  },
+  {
+   "at": "2027-01-01T16:26:22+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Some purchases in the Claude iOS ap: not breaking, security, fit 2, 1 outlet(s) | Risks for economy a",
+   "secs": 14.1,
    "story_id": null
   }
  ]
