@@ -1,11 +1,4 @@
 {
- "ahead-disease-forecasting-helping-singapore": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Feature on Singapore disease forecasting; no concrete new event, health focus, little tech angle.",
-  "outlets": 2
- },
  "bootleg-console-running-thanks-version": {
   "breaking": false,
   "type": "analysis",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "Anthropic announces audit of data practices and vendor ties after privacy incidents, reported by Reuters.",
   "outlets": 4
+ },
+ "analysts-landing-predicting-steady-street": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Economic forecast outlook piece; predictions, not a concrete new event; AI only a side mention.",
+  "outlets": 1
  }
 }
