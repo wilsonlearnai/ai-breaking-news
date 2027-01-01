@@ -1,5 +1,5 @@
 {
- "generated_myt": "2027-01-02T05:41+08:00",
+ "generated_myt": "2027-01-02T05:45+08:00",
  "top": [
   {
    "key": "assisted-customer-cyberattack-italian-utility",
@@ -16,23 +16,23 @@
    "outlets": 4
   },
   {
-   "key": "critical-developers-incidents-requiring-safety",
+   "key": "critical-developers-effect-incidents-requiring",
    "headline": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
    "score": 24,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "cyberattacks-declare-emergency-state-virginia",
-   "headline": "Virginia Is Fifth State to Declare Emergency After Cyberattacks",
-   "score": 22,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "house-incoming-jeffries-speaker-urges",
+   "key": "incoming-jeffries-pause-speaker-urges",
    "headline": "Incoming US House speaker Jeffries urges AI pause, FT reports",
    "score": 20,
+   "bar": 12,
+   "outlets": 3
+  },
+  {
+   "key": "credentials-cybersecurity-employee-partner-resolved",
+   "headline": "Cybersecurity firm Datadog says partner network issue resolved after leaked employee credentials",
+   "score": 16,
    "bar": 12,
    "outlets": 3
   }
