@@ -1,12 +1,12 @@
 {
- "generated_myt": "2027-01-01T14:21:52+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53099807211",
+ "generated_myt": "2027-01-01T14:35:35+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53100325633",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2027-01-01T14:21:52+08:00",
-   "secs": 14.3,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Some purchases in the Claude iOS ap: not breaking, security, fit 2, 1 outlet(s) | Risks for economy a",
+   "last_myt": "2027-01-01T14:35:35+08:00",
+   "secs": 570.9,
+   "action": "24/32 feeds ok · 3 candidate(s), AI judge: none approved | Some purchases in the Claude iOS ap: not breaking, security, fit 2, 1 outlet(s) | Risks for economy a",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2027-01-01T02:11:41+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Hackers breached Datadog system and accessed partner data, The Information reports (2 outlet(s), AI: security 4/5)",
-   "secs": 26.1,
-   "story_id": "20270101-0211-hackers-breached-datadog-system-and-acce"
-  },
   {
    "at": "2027-01-01T02:11:59+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Some purchases in the Claude iOS ap: not breaking, security, fit 2, 1 outlet(s) | Risks for economy a",
    "secs": 14.3,
+   "story_id": null
+  },
+  {
+   "at": "2027-01-01T14:35:35+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "24/32 feeds ok · 3 candidate(s), AI judge: none approved | Some purchases in the Claude iOS ap: not breaking, security, fit 2, 1 outlet(s) | Risks for economy a",
+   "secs": 570.9,
    "story_id": null
   }
  ]

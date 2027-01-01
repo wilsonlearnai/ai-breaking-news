@@ -1,40 +1,40 @@
 {
- "generated_myt": "2027-01-01T14:21+08:00",
+ "generated_myt": "2027-01-01T14:26+08:00",
  "top": [
   {
-   "key": "declares-emergency-escalating-response-virginia",
-   "headline": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
-   "score": 34,
+   "key": "apologizes-humans-saying-stupid-superior",
+   "headline": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+   "score": 18,
    "bar": 12,
-   "outlets": 6
+   "outlets": 2
   },
   {
-   "key": "discovered-recently-researchers-vulnerabilities-weaponize",
-   "headline": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
-   "score": 32,
+   "key": "anthropic-caught-copied-elon-musk",
+   "headline": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+   "score": 15,
    "bar": 12,
-   "outlets": 5
+   "outlets": 1
   },
   {
-   "key": "anthropic-incidents-practices-privacy-vendor",
-   "headline": "Anthropic to audit data practices, vendor ties after privacy incidents",
-   "score": 31.9,
+   "key": "banks-cybersecurity-indian-measures-shield",
+   "headline": "RBI Ramps Up Cybersecurity Measures to Shield Indian Banks",
+   "score": 14.2,
    "bar": 12,
-   "outlets": 5
+   "outlets": 1
   },
   {
-   "key": "billion-center-energy-hyperscaler-invest",
-   "headline": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
-   "score": 25,
+   "key": "jensen-nvidia-silence-undoing-warning",
+   "headline": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
+   "score": 14,
    "bar": 12,
-   "outlets": 4
+   "outlets": 1
   },
   {
-   "key": "finalizes-intelligence-potential-stake-startup",
-   "headline": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence",
-   "score": 24,
+   "key": "cyberattacks-declare-emergency-fifth-virginia",
+   "headline": "Virginia Is Fifth State to Declare Emergency After Cyberattacks",
+   "score": 14,
    "bar": 12,
-   "outlets": 5
+   "outlets": 2
   }
  ]
 }
