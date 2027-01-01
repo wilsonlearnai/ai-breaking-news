@@ -1,11 +1,4 @@
 {
- "bootleg-console-running-thanks-version": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 3,
-  "reason": "Explainer-style feature on fan-made PC port; no concrete major event, analysts expect little impact.",
-  "outlets": 1
- },
  "australian-impacted-incident-security-systems": {
   "breaking": true,
   "type": "security",
@@ -2097,6 +2090,13 @@
   "type": "analysis",
   "audience_fit": 2,
   "reason": "Economic forecast outlook piece; predictions, not a concrete new event; AI only a side mention.",
+  "outlets": 1
+ },
+ "bungled-datacentre-economy-environment-rollout": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "MP's warning about UK datacentre policy risks; opinion-style, no concrete new event.",
   "outlets": 1
  }
 }
