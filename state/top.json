@@ -1,40 +1,40 @@
 {
- "generated_myt": "2027-01-01T21:26+08:00",
+ "generated_myt": "2027-01-01T21:41+08:00",
  "top": [
   {
-   "key": "anthropic-companies-effect-openai-regulated",
-   "headline": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
-   "score": 17.6,
+   "key": "discovered-recently-researchers-vulnerabilities-weaponize",
+   "headline": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+   "score": 32,
    "bar": 12,
-   "outlets": 1
+   "outlets": 5
   },
   {
-   "key": "jensen-nvidia-silence-undoing-warning",
-   "headline": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
-   "score": 14,
+   "key": "anthropic-incidents-practices-privacy-vendor",
+   "headline": "Anthropic to audit data practices, vendor ties after privacy incidents",
+   "score": 31,
    "bar": 12,
-   "outlets": 1
+   "outlets": 5
   },
   {
-   "key": "2027-gary-gensler-market-outlook",
-   "headline": "Gary Gensler on IPO Market Outlook for 2027",
-   "score": 14,
+   "key": "declares-emergency-escalating-governor-virginia",
+   "headline": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
+   "score": 30,
    "bar": 12,
-   "outlets": 1
+   "outlets": 5
   },
   {
-   "key": "business-everybody-openai-skydive-worth",
-   "headline": "Everybody’s Business: Is OpenAI’s Skydive Worth the Price Tag?",
-   "score": 13.3,
+   "key": "critical-developers-incidents-requiring-safety",
+   "headline": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+   "score": 29.5,
    "bar": 12,
-   "outlets": 1
+   "outlets": 5
   },
   {
-   "key": "daddies-doomsday-garfield-intimacy-rubble",
-   "headline": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
-   "score": 13,
+   "key": "finalizes-intelligence-potential-space-startup",
+   "headline": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence",
+   "score": 20,
    "bar": 12,
-   "outlets": 1
+   "outlets": 4
   }
  ]
 }
