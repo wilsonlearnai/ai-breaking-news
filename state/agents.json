@@ -1,12 +1,12 @@
 {
- "generated_myt": "2027-01-02T05:06:21+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53199536070",
+ "generated_myt": "2027-01-02T06:06:12+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53206650093",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2027-01-02T05:06:21+08:00",
-   "secs": 14.4,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Black Box: The Chatbots | The Line : not breaking, analysis, fit 2, 1 outlet(s) | Inside the lobbying",
+   "last_myt": "2027-01-02T06:06:12+08:00",
+   "secs": 18.5,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Inside the lobbying war over the US: not breaking, analysis, fit 2, 1 outlet(s) | How to speak AI: ‘m",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2027-01-01T19:21:42+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Responsible AI Safety and Education Act' (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20270101-1920-new-york-s-ai-safety-law-takes-effect-re"
-  },
   {
    "at": "2027-01-01T19:22:08+08:00",
    "agent": "designer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Black Box: The Chatbots | The Line : not breaking, analysis, fit 2, 1 outlet(s) | Inside the lobbying",
    "secs": 14.4,
+   "story_id": null
+  },
+  {
+   "at": "2027-01-02T06:06:12+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Inside the lobbying war over the US: not breaking, analysis, fit 2, 1 outlet(s) | How to speak AI: ‘m",
+   "secs": 18.5,
    "story_id": null
   }
  ]
