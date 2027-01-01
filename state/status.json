@@ -1,23 +1,17 @@
 {
- "generated_myt": "2027-01-02T03:06+08:00",
+ "generated_myt": "2027-01-02T04:00+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2027-01-02T03:05+08:00",
+ "last_run_myt": "2027-01-02T03:55+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 1,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "ready": 4,
+  "ready": 3,
   "held": 5
  },
  "stories": [
-  {
-   "at": "2027-01-01T03:31+08:00",
-   "status": "ready",
-   "headline": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports",
-   "why": ""
-  },
   {
    "at": "2027-01-01T05:51+08:00",
    "status": "ready",
