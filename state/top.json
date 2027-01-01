@@ -1,5 +1,5 @@
 {
- "generated_myt": "2027-01-01T08:25+08:00",
+ "generated_myt": "2027-01-01T08:31+08:00",
  "top": [
   {
    "key": "discovered-recently-researchers-vulnerabilities-weaponize",
@@ -9,7 +9,7 @@
    "outlets": 5
   },
   {
-   "key": "declares-emergency-escalating-response-virginia",
+   "key": "emergency-escalating-governor-response-virginia",
    "headline": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
    "score": 30,
    "bar": 12,
@@ -23,16 +23,16 @@
    "outlets": 4
   },
   {
+   "key": "finalizes-intelligence-potential-stake-startup",
+   "headline": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports",
+   "score": 24,
+   "bar": 12,
+   "outlets": 5
+  },
+  {
    "key": "anthropic-downplays-grok-musk-train",
    "headline": "Musk downplays use of Anthropic's AI to train Grok",
    "score": 23,
-   "bar": 12,
-   "outlets": 3
-  },
-  {
-   "key": "down-fourth-stocks-straight-stumble",
-   "headline": "US stocks stumble to end 2026, down for fourth straight day",
-   "score": 21.0,
    "bar": 12,
    "outlets": 3
   }
