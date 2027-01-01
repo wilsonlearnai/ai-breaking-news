@@ -1,17 +1,10 @@
 {
- "generated_myt": "2027-01-01T08:05+08:00",
+ "generated_myt": "2027-01-01T08:11+08:00",
  "top": [
   {
    "key": "discovered-recently-researchers-vulnerabilities-weaponize",
    "headline": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
    "score": 32,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
-   "key": "declares-emergency-escalating-governor-virginia",
-   "headline": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
-   "score": 30,
    "bar": 12,
    "outlets": 5
   },
@@ -23,18 +16,25 @@
    "outlets": 4
   },
   {
-   "key": "billion-center-energy-hyperscaler-invest",
-   "headline": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
-   "score": 25,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
    "key": "anthropic-downplays-grok-musk-train",
    "headline": "Musk downplays use of Anthropic's AI to train Grok",
    "score": 23,
    "bar": 12,
    "outlets": 3
+  },
+  {
+   "key": "down-fourth-stocks-straight-stumble",
+   "headline": "US stocks stumble to end 2026, down for fourth straight day",
+   "score": 21.3,
+   "bar": 12,
+   "outlets": 3
+  },
+  {
+   "key": "anthropic-attempts-exclusive-hacking-unsuccessful",
+   "headline": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+   "score": 20,
+   "bar": 12,
+   "outlets": 2
   }
  ]
 }
