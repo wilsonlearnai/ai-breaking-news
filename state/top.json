@@ -1,40 +1,40 @@
 {
- "generated_myt": "2027-01-02T01:31+08:00",
+ "generated_myt": "2027-01-02T01:46+08:00",
  "top": [
   {
-   "key": "anthropic-companies-effect-google-regulated",
-   "headline": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
-   "score": 19.8,
+   "key": "assisted-customer-cyberattack-italian-utility",
+   "headline": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
+   "score": 31.2,
    "bar": 12,
-   "outlets": 1
+   "outlets": 5
   },
   {
-   "key": "2027-gary-gensler-market-outlook",
-   "headline": "Gary Gensler on IPO Market Outlook for 2027",
-   "score": 14,
+   "key": "declares-emergency-escalating-response-virginia",
+   "headline": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
+   "score": 30,
    "bar": 12,
-   "outlets": 1
+   "outlets": 5
   },
   {
-   "key": "anthropic-attempt-blocks-cyberattacks-stopping",
-   "headline": "Anthropic blocks hack attempt, but CEO warns stopping cyberattacks still takes luck",
-   "score": 12,
+   "key": "critical-developers-incidents-requiring-safety",
+   "headline": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+   "score": 28,
    "bar": 12,
-   "outlets": 1
+   "outlets": 5
   },
   {
-   "key": "apologizes-chief-colleagues-comments-workers",
-   "headline": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
-   "score": 11.8,
+   "key": "anthropic-incidents-practices-privacy-vendor",
+   "headline": "Anthropic to audit data practices, vendor ties after privacy incidents",
+   "score": 27,
    "bar": 12,
-   "outlets": 1
+   "outlets": 4
   },
   {
-   "key": "allegedly-barely-claude-data-learned",
-   "headline": "Grok allegedly learned from Claude — Musk says the data was barely a blip",
-   "score": 11,
+   "key": "finalizes-intelligence-potential-space-startup",
+   "headline": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence",
+   "score": 20,
    "bar": 12,
-   "outlets": 1
+   "outlets": 4
   }
  ]
 }
