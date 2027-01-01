@@ -1,5 +1,5 @@
 {
- "generated_myt": "2027-01-02T05:20+08:00",
+ "generated_myt": "2027-01-02T05:25+08:00",
  "top": [
   {
    "key": "assisted-customer-cyberattack-italian-utility",
@@ -9,7 +9,7 @@
    "outlets": 5
   },
   {
-   "key": "critical-developers-incidents-requiring-within",
+   "key": "critical-developers-incidents-requiring-safety",
    "headline": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
    "score": 28,
    "bar": 12,
@@ -23,16 +23,16 @@
    "outlets": 4
   },
   {
-   "key": "cyberattacks-declare-emergency-fifth-virginia",
+   "key": "cyberattacks-declare-emergency-state-virginia",
    "headline": "Virginia Is Fifth State to Declare Emergency After Cyberattacks",
    "score": 22,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "house-incoming-jeffries-speaker-urges",
+   "key": "incoming-jeffries-pause-speaker-urges",
    "headline": "Incoming US House speaker Jeffries urges AI pause, FT reports",
-   "score": 20.3,
+   "score": 20.2,
    "bar": 12,
    "outlets": 3
   }
