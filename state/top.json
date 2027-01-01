@@ -1,5 +1,5 @@
 {
- "generated_myt": "2027-01-01T21:05+08:00",
+ "generated_myt": "2027-01-01T21:10+08:00",
  "top": [
   {
    "key": "discovered-recently-researchers-vulnerabilities-weaponize",
@@ -16,21 +16,21 @@
    "outlets": 5
   },
   {
-   "key": "critical-developers-incidents-requiring-within",
-   "headline": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
-   "score": 30.1,
-   "bar": 12,
-   "outlets": 5
-  },
-  {
-   "key": "declares-emergency-escalating-governor-virginia",
+   "key": "declares-emergency-escalating-response-virginia",
    "headline": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
    "score": 30,
    "bar": 12,
    "outlets": 5
   },
   {
-   "key": "finalizes-intelligence-potential-stake-startup",
+   "key": "critical-developers-incidents-requiring-safety",
+   "headline": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+   "score": 30.0,
+   "bar": 12,
+   "outlets": 5
+  },
+  {
+   "key": "finalizes-intelligence-potential-space-startup",
    "headline": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence",
    "score": 20,
    "bar": 12,
