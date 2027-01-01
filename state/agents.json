@@ -1,5 +1,5 @@
 {
- "generated_myt": "2027-01-01T11:28:23+08:00",
+ "generated_myt": "2027-01-01T11:28:30+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53081951248",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20270101-1125-anthropic-to-audit-data-practices-vendor"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2027-01-01T06:42:40+08:00",
+   "status": "held",
+   "last_myt": "2027-01-01T11:28:30+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhoU1cpGhtC/",
-   "story_id": "20270101-0640-datadog-says-partner-network-issue-resol"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20270101-1125-anthropic-to-audit-data-practices-vendor"
   }
  },
  "history": [
-  {
-   "at": "2027-01-01T00:53:08+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20270101-0051-france-s-id-agency-suspends-services-aft"
-  },
   {
    "at": "2027-01-01T00:53:26+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "Held: slide 1 bad_photo: The main picture is the Claude wordmark, and the word is cut off at the right edge so it reads 'Claude' with the last let",
    "secs": 3.9,
+   "story_id": "20270101-1125-anthropic-to-audit-data-practices-vendor"
+  },
+  {
+   "at": "2027-01-01T11:28:30+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20270101-1125-anthropic-to-audit-data-practices-vendor"
   }
  ]
