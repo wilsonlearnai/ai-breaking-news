@@ -1,11 +1,4 @@
 {
- "francisco-hunger-safety-standards-strike": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Feature on activist's hunger strike ending; protest story, not major new AI event.",
-  "outlets": 1
- },
  "apple-claude-sign-unable-users": {
   "breaking": false,
   "type": "security",
@@ -2097,6 +2090,13 @@
   "type": "policy",
   "audience_fit": 4,
   "reason": "China proposes draft law giving Beijing power to shut down runaway AI models.",
+  "outlets": 1
+ },
+ "black-box-chatbots-episode-line": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Podcast/series episode feature about AI chatbots; not a new concrete event.",
   "outlets": 1
  }
 }
