@@ -1,15 +1,15 @@
 {
- "generated_myt": "2027-01-01T14:46+08:00",
+ "generated_myt": "2027-01-01T15:42+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2027-01-01T14:45+08:00",
+ "last_run_myt": "2027-01-01T15:40+08:00",
  "runs_24h": 291,
  "failed_runs_24h": 1,
  "avg_gap_min": 4.9,
  "max_gap_min": 10.0,
  "stories_24h": {
   "held": 3,
-  "ready": 5
+  "ready": 6
  },
  "stories": [
   {
@@ -59,6 +59,12 @@
    "status": "held",
    "headline": "Anthropic to audit data practices, vendor ties after privacy incidents",
    "why": "Reviewer: slide 1 bad_photo: The main picture is the Claude wordmark, and the word is cut off at the right edge so it reads 'Claude' with the last letters missing ('Claud…'). A cropped logo is not acceptable."
+  },
+  {
+   "at": "2027-01-01T15:41+08:00",
+   "status": "ready",
+   "headline": "AI start-up Plaud, which runs note-taking platform, hit by cybersecurity incident in Singapore",
+   "why": ""
   }
  ],
  "failing_feeds": {},
