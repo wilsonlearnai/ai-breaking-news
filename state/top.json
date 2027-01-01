@@ -1,5 +1,5 @@
 {
- "generated_myt": "2027-01-01T22:05+08:00",
+ "generated_myt": "2027-01-01T22:11+08:00",
  "top": [
   {
    "key": "discovered-recently-researchers-vulnerabilities-weaponize",
@@ -23,9 +23,9 @@
    "outlets": 5
   },
   {
-   "key": "critical-developers-incidents-requiring-safety",
+   "key": "critical-developers-effect-incidents-requiring",
    "headline": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
-   "score": 29.1,
+   "score": 29.0,
    "bar": 12,
    "outlets": 5
   },
