@@ -1,5 +1,5 @@
 {
- "generated_myt": "2027-01-01T15:42:33+08:00",
+ "generated_myt": "2027-01-01T15:42:55+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53108198167",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20270101-1541-ai-start-up-plaud-which-runs-note-taking"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2027-01-01T11:28:30+08:00",
+   "status": "ok",
+   "last_myt": "2027-01-01T15:42:55+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20270101-1125-anthropic-to-audit-data-practices-vendor"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhpSqdBD15a/",
+   "story_id": "20270101-1541-ai-start-up-plaud-which-runs-note-taking"
   }
  },
  "history": [
-  {
-   "at": "2027-01-01T02:13:35+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20270101-0211-hackers-breached-datadog-system-and-acce"
-  },
   {
    "at": "2027-01-01T02:16:15+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Looks good",
    "secs": 4.6,
+   "story_id": "20270101-1541-ai-start-up-plaud-which-runs-note-taking"
+  },
+  {
+   "at": "2027-01-01T15:42:55+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhpSqdBD15a/",
+   "secs": null,
    "story_id": "20270101-1541-ai-start-up-plaud-which-runs-note-taking"
   }
  ]
