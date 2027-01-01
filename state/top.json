@@ -1,5 +1,5 @@
 {
- "generated_myt": "2027-01-01T08:16+08:00",
+ "generated_myt": "2027-01-01T08:21+08:00",
  "top": [
   {
    "key": "discovered-recently-researchers-vulnerabilities-weaponize",
@@ -9,18 +9,11 @@
    "outlets": 5
   },
   {
-   "key": "declares-emergency-escalating-response-virginia",
+   "key": "declares-emergency-escalating-governor-response",
    "headline": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
    "score": 30,
    "bar": 12,
    "outlets": 5
-  },
-  {
-   "key": "australia-cyberattacks-recovery-underway-woolworths",
-   "headline": "Australia's Woolworths loses $647 million in sales to cyberattacks, recovery underway",
-   "score": 27,
-   "bar": 12,
-   "outlets": 4
   },
   {
    "key": "billion-center-energy-hyperscaler-invest",
@@ -33,6 +26,13 @@
    "key": "anthropic-downplays-grok-musk-train",
    "headline": "Musk downplays use of Anthropic's AI to train Grok",
    "score": 23,
+   "bar": 12,
+   "outlets": 3
+  },
+  {
+   "key": "down-fourth-stocks-straight-stumble",
+   "headline": "US stocks stumble to end 2026, down for fourth straight day",
+   "score": 21.1,
    "bar": 12,
    "outlets": 3
   }
