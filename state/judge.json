@@ -1,18 +1,4 @@
 {
- "asked-calls.-happened-make-phone": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "First-person feature about AI phone-calling bots; no concrete new event.",
-  "outlets": 1
- },
- "affairs-australia-cyberattack-online-services": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 4,
-  "reason": "Cyberattack on Australian Home Affairs online services, reported by multiple outlets 3 hours ago.",
-  "outlets": 5
- },
  "affairs-attacks-australia-hacked-unit": {
   "breaking": true,
   "type": "security",
@@ -2097,6 +2083,20 @@
   "type": "analysis",
   "audience_fit": 2,
   "reason": "Feature on AI school group planning London branch; not major new event.",
+  "outlets": 1
+ },
+ "inside-laws-lobbying-war": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Feature on US AI lobbying; no concrete new event, US-focused.",
+  "outlets": 1
+ },
+ "agentic-proxy-reality-speak-surviving": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 1,
+  "reason": "Jargon explainer glossary, not news.",
   "outlets": 1
  }
 }

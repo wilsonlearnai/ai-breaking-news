@@ -1,15 +1,15 @@
 {
- "generated_myt": "2027-01-02T00:25+08:00",
+ "generated_myt": "2027-01-02T00:31+08:00",
  "top": [
   {
    "key": "assisted-customer-cyberattack-italian-utility",
    "headline": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
-   "score": 32.5,
+   "score": 32.4,
    "bar": 12,
    "outlets": 5
   },
   {
-   "key": "emergency-escalating-governor-response-virginia",
+   "key": "declares-emergency-escalating-governor-virginia",
    "headline": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
    "score": 30,
    "bar": 12,
@@ -30,7 +30,7 @@
    "outlets": 4
   },
   {
-   "key": "finalizes-intelligence-potential-stake-startup",
+   "key": "finalizes-intelligence-potential-space-startup",
    "headline": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence",
    "score": 20,
    "bar": 12,
