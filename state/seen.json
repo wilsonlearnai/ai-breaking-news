@@ -1,10 +1,5 @@
 [
  {
-  "key": "announces-lukewarm-openai-previous-reception",
-  "headline": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-  "at": "2026-12-12T03:31+08:00"
- },
- {
   "key": "6.3-astra-gpt-introducing",
   "headline": "Introducing GPT‑6.3 Astra",
   "at": "2026-12-12T04:01+08:00"
@@ -1498,5 +1493,10 @@
   "key": "assisted-customer-cyberattack-italian-utility",
   "headline": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
   "at": "2027-01-01T23:06+08:00"
+ },
+ {
+  "key": "anthropic-apologizes-claude-location-sharing",
+  "headline": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+  "at": "2027-01-02T04:20+08:00"
  }
 ]

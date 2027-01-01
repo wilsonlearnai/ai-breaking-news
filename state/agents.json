@@ -1,41 +1,41 @@
 {
- "generated_myt": "2027-01-02T03:01:41+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53184522448",
+ "generated_myt": "2027-01-02T04:22:25+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53194173475",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2027-01-02T03:01:41+08:00",
-   "secs": 31.6,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Black Box: The Chatbots | The Line : not breaking, analysis, fit 2, 1 outlet(s) | Inside the lobbying",
-   "story_id": null
+   "last_myt": "2027-01-02T04:21:28+08:00",
+   "secs": 31.8,
+   "action": "Picked: Anthropic Apologizes for Sharing Claude Chat and Location Data (2 outlet(s), AI: security 5/5)",
+   "story_id": "20270102-0420-anthropic-apologizes-for-sharing-claude"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2027-01-01T23:08:20+08:00",
-   "secs": null,
-   "action": "Rewrote after review",
-   "story_id": "20270101-2306-italian-utility-a2a-says-customer-data-s"
+   "last_myt": "2027-01-02T04:21:49+08:00",
+   "secs": 15.8,
+   "action": "Wrote 1 poster + caption (numbers · Anthropic 自己承认的事实：聊天标题和位置数据传给 Sift 超过两年。 · 单一事实：Anthropic 承认无意中把 Claude 聊天标题传给 Sift 逾2年。)",
+   "story_id": "20270102-0420-anthropic-apologizes-for-sharing-claude"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2027-01-01T23:07:15+08:00",
+   "last_myt": "2027-01-02T04:21:49+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20270101-2306-italian-utility-a2a-says-customer-data-s"
+   "story_id": "20270102-0420-anthropic-apologizes-for-sharing-claude"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2027-01-01T23:08:05+08:00",
-   "secs": 40.6,
+   "last_myt": "2027-01-02T04:22:22+08:00",
+   "secs": 17.8,
    "action": "Rendered 1 slides",
-   "story_id": "20270101-2306-italian-utility-a2a-says-customer-data-s"
+   "story_id": "20270102-0420-anthropic-apologizes-for-sharing-claude"
   },
   "reviewer": {
-   "status": "held",
-   "last_myt": "2027-01-01T23:08:38+08:00",
-   "secs": 4.8,
-   "action": "Held: slide 1 bad_photo: The main picture is a close-up of the a2a logo and wordmark. The wordmark \"Reti Elettr...\" is cut off at the right edge,",
-   "story_id": "20270101-2306-italian-utility-a2a-says-customer-data-s"
+   "status": "ok",
+   "last_myt": "2027-01-02T04:22:25+08:00",
+   "secs": 3.4,
+   "action": "Looks good",
+   "story_id": "20270102-0420-anthropic-apologizes-for-sharing-claude"
   },
   "publisher": {
    "status": "held",
@@ -46,46 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2027-01-01T15:42:28+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 23.8,
-   "story_id": "20270101-1541-ai-start-up-plaud-which-runs-note-taking"
-  },
-  {
-   "at": "2027-01-01T15:42:33+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 4.6,
-   "story_id": "20270101-1541-ai-start-up-plaud-which-runs-note-taking"
-  },
-  {
-   "at": "2027-01-01T15:42:55+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhpSqdBD15a/",
-   "secs": null,
-   "story_id": "20270101-1541-ai-start-up-plaud-which-runs-note-taking"
-  },
-  {
-   "at": "2027-01-01T15:46:28+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 14.2,
-   "story_id": null
-  },
-  {
-   "at": "2027-01-01T16:26:22+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Some purchases in the Claude iOS ap: not breaking, security, fit 2, 1 outlet(s) | Risks for economy a",
-   "secs": 14.1,
-   "story_id": null
-  },
   {
    "at": "2027-01-01T18:01:31+08:00",
    "agent": "scout",
@@ -525,6 +485,46 @@
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Black Box: The Chatbots | The Line : not breaking, analysis, fit 2, 1 outlet(s) | Inside the lobbying",
    "secs": 31.6,
    "story_id": null
+  },
+  {
+   "at": "2027-01-02T04:21:28+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Anthropic Apologizes for Sharing Claude Chat and Location Data (2 outlet(s), AI: security 5/5)",
+   "secs": 31.8,
+   "story_id": "20270102-0420-anthropic-apologizes-for-sharing-claude"
+  },
+  {
+   "at": "2027-01-02T04:21:49+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · Anthropic 自己承认的事实：聊天标题和位置数据传给 Sift 超过两年。 · 单一事实：Anthropic 承认无意中把 Claude 聊天标题传给 Sift 逾2年。)",
+   "secs": 15.8,
+   "story_id": "20270102-0420-anthropic-apologizes-for-sharing-claude"
+  },
+  {
+   "at": "2027-01-02T04:21:49+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20270102-0420-anthropic-apologizes-for-sharing-claude"
+  },
+  {
+   "at": "2027-01-02T04:22:22+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 17.8,
+   "story_id": "20270102-0420-anthropic-apologizes-for-sharing-claude"
+  },
+  {
+   "at": "2027-01-02T04:22:25+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Looks good",
+   "secs": 3.4,
+   "story_id": "20270102-0420-anthropic-apologizes-for-sharing-claude"
   }
  ]
 }

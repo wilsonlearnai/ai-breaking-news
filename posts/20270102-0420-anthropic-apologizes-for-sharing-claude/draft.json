@@ -1,0 +1,87 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "Anthropic 自己承认的事实：聊天标题和位置数据传给 Sift 超过两年。",
+ "slide_plan_reason": "单一事实：Anthropic 承认无意中把 Claude 聊天标题传给 Sift 逾2年。",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Anthropic 承认\n误传聊天标题\n给 Sift 逾2年",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Verge / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Anthropic Claude app",
+   "bg_query": "Sift fraud prevention platform",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "1月2日 —— Anthropic 承认“无意中”把 Claude 的聊天标题和位置数据传送给第三方防欺诈平台 Sift，时间超过两年。",
+  "Anthropic 表示，这项数据共享影响所有方案的用户，时间为 2024年6月至 2026年12月。Claude 手机 app 在获得位置权限的情况下，可能在 2025年9月至 2026年7月期间向 Sift 分享位置信息。",
+  "Anthropic 指，聊天标题常是 Claude 自动生成的简短摘要，但也可能逐字引用 prompt。公司正与 Sift 合作删除这些数据，并称 Sift 已保证不会把数据用于训练。",
+  "Anthropic 首席技术官 Rahul Patil 在 X 发文说，公司将发布一套隐私原则，并审查与供应商的关系及数据收集做法。",
+  "此前，Anthropic 数日前才从 Claude 桌面 app 移除名为“Umber Finch”的模块，该模块在后台收集用户设备信息。Bloomberg 报道，Anthropic 已就此道歉。",
+  "来源：The Verge、Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Anthropic"
+ ],
+ "facts": [
+  {
+   "claim": "Anthropic said it unintentionally sent Claude chat titles and location data to Sift for more than two years",
+   "verbatim": "Anthropic said it “unintentionally” sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+  },
+  {
+   "claim": "Data sharing impacted users on all plans from June 2024 to December 2026",
+   "verbatim": "saying that this data sharing impacted users on all plans from June 2024 to December 2026",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+  },
+  {
+   "claim": "Mobile app may have shared location between September 2025 and July 2026",
+   "verbatim": "Claude’s mobile app may have shared location information with Sift between September 2025 and July 2026 if given location access.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+  },
+  {
+   "claim": "Chat titles can quote prompts word-for-word",
+   "verbatim": "they can also quote prompts word-for-word.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+  },
+  {
+   "claim": "Working with Sift to delete data; Sift assured not using for training",
+   "verbatim": "The company says it’s working with Sift to delete all this information, adding that Sift “assured” Anthropic that it isn’t using the data for training.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+  },
+  {
+   "claim": "Patil said Anthropic will publish privacy principles and audit vendors",
+   "verbatim": "Patil says Anthropic is going to publish a set of privacy principles, as well as audit its relationship with vendors and its data collection practices.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+  },
+  {
+   "claim": "Anthropic removed Umber Finch module",
+   "verbatim": "just days after Anthropic removed a “Umber Finch” module from the Claude desktop app that gathered information about users’ devices in the background.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+  },
+  {
+   "claim": "Anthropic apologized",
+   "verbatim": "Anthropic PBC has apologized for sharing chat and location data with an outside vendor following two privacy incidents disclosed in recent days.",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data"
+  }
+ ]
+}

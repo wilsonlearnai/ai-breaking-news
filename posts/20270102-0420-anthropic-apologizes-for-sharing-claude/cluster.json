@@ -1,0 +1,43 @@
+{
+ "key": "anthropic-apologizes-claude-location-sharing",
+ "score": 15.6,
+ "outlets": 2,
+ "tech": 4,
+ "my": false,
+ "age_h": 3.4,
+ "headline": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+ "first_seen": "2027-01-01T16:56:47+00:00",
+ "sources": [
+  {
+   "outlet": "The Verge",
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "date": "2027-01-01T16:56:47+00:00",
+   "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.66
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+   "date": "2027-01-01T20:12:38+00:00",
+   "summary": "Anthropic PBC has apologized for sharing chat and location data with an outside vendor following two privacy incidents disclosed in recent days.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.66
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 5,
+  "reason": "Anthropic apologizes for leaking Claude chat titles and location data to Sift for two years.",
+  "outlets": 2
+ }
+}

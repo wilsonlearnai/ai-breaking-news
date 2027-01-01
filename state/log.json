@@ -2217,5 +2217,12 @@
   "status": "held",
   "headline": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
   "why": "Reviewer: slide 1 bad_photo: The main picture is a close-up of the a2a logo and wordmark. The wordmark \"Reti Elettr...\" is cut off at the right edge, and the logo graphic is cropped at the left edge. A cropped logo does not work as a story photo."
+ },
+ {
+  "id": "20270102-0420-anthropic-apologizes-for-sharing-claude",
+  "at": "2027-01-02T04:20+08:00",
+  "status": "ready",
+  "headline": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+  "why": ""
  }
 ]

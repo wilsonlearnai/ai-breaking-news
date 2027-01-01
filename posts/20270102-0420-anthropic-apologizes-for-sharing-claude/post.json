@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "02 JAN 2027",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Anthropic 承认\n误传聊天标题\n给 Sift 逾2年",
+   "layout": "poster",
+   "source": "The Verge",
+   "cutout_kind": "object",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20270102-0420-anthropic-apologizes-for-sharing-claude/web_8465c0dc.jpg",
+   "credit": "图片：theverge.com",
+   "_src": "https://www.theverge.com/news/693342/anthropic-claude-ai-apps-artifact",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20270102-0420-anthropic-apologizes-for-sharing-claude/web_9ce54de2.jpg",
+   "bg_credit": "背景：venturebeat.com",
+   "_bg_src": "https://venturebeat.com/business/sift-science-raises-53-million-to-grow-its-fraud-prevention-platform-globally",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20270102-0420-anthropic-apologizes-for-sharing-claude/cut_main.png"
+  }
+ ]
+}
