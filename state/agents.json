@@ -1,13 +1,13 @@
 {
- "generated_myt": "2027-01-02T04:22:43+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53194173475",
+ "generated_myt": "2027-01-02T04:26:14+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53194775691",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2027-01-02T04:21:28+08:00",
-   "secs": 31.8,
-   "action": "Picked: Anthropic Apologizes for Sharing Claude Chat and Location Data (2 outlet(s), AI: security 5/5)",
-   "story_id": "20270102-0420-anthropic-apologizes-for-sharing-claude"
+   "status": "skipped",
+   "last_myt": "2027-01-02T04:26:14+08:00",
+   "secs": 14.4,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2027-01-01T19:21:21+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: New York’s AI safety law takes effect, requiring developers to report critical incidents w (2 outlet(s), AI: policy 4/5)",
-   "secs": 23.3,
-   "story_id": "20270101-1920-new-york-s-ai-safety-law-takes-effect-re"
-  },
   {
    "at": "2027-01-01T19:21:42+08:00",
    "agent": "writer",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/Dhqpn2rDy2N/",
    "secs": null,
    "story_id": "20270102-0420-anthropic-apologizes-for-sharing-claude"
+  },
+  {
+   "at": "2027-01-02T04:26:14+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 14.4,
+   "story_id": null
   }
  ]
 }
