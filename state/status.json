@@ -1,29 +1,17 @@
 {
- "generated_myt": "2027-01-02T05:51+08:00",
+ "generated_myt": "2027-01-02T06:46+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2027-01-02T05:50+08:00",
- "runs_24h": 292,
- "failed_runs_24h": 1,
+ "last_run_myt": "2027-01-02T06:45+08:00",
+ "runs_24h": 291,
+ "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.4,
  "stories_24h": {
-  "ready": 4,
-  "held": 5
+  "held": 5,
+  "ready": 2
  },
  "stories": [
-  {
-   "at": "2027-01-01T05:51+08:00",
-   "status": "ready",
-   "headline": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
-   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'The development of artificial intelligence is mate' (translate it into Chinese) - number 12 not in sources)"
-  },
-  {
-   "at": "2027-01-01T06:40+08:00",
-   "status": "ready",
-   "headline": "Datadog says partner network issue resolved after leak of employee's credentials",
-   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'The issue has been identified and remediated, and ' (translate it into Chinese))"
-  },
   {
    "at": "2027-01-01T11:25+08:00",
    "status": "held",
