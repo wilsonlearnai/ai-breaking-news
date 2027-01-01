@@ -1,14 +1,14 @@
 {
- "generated_myt": "2027-01-01T18:31+08:00",
+ "generated_myt": "2027-01-01T19:23+08:00",
  "workflow_state": "active",
- "runs_1h": 13,
- "last_run_myt": "2027-01-01T18:30+08:00",
+ "runs_1h": 12,
+ "last_run_myt": "2027-01-01T19:20+08:00",
  "runs_24h": 291,
  "failed_runs_24h": 1,
  "avg_gap_min": 4.9,
  "max_gap_min": 10.0,
  "stories_24h": {
-  "held": 3,
+  "held": 4,
   "ready": 6
  },
  "stories": [
@@ -65,8 +65,16 @@
    "status": "ready",
    "headline": "AI start-up Plaud, which runs note-taking platform, hit by cybersecurity incident in Singapore",
    "why": ""
+  },
+  {
+   "at": "2027-01-01T19:20+08:00",
+   "status": "held",
+   "headline": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+   "why": "HOLD: - caption has an untranslated English phrase: 'If you build the most powerful technology on the p' (translate it into Chinese) | Reviewer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'If you build the most powerful technology on the p' (translate it into Chinese)"
   }
  ],
- "failing_feeds": {},
+ "failing_feeds": {
+  "The Star": "HTTP Error 404: Not Found"
+ },
  "open_problems": {}
 }
