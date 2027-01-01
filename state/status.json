@@ -1,14 +1,14 @@
 {
- "generated_myt": "2027-01-01T22:11+08:00",
+ "generated_myt": "2027-01-01T23:08+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2027-01-01T22:10+08:00",
+ "last_run_myt": "2027-01-01T23:05+08:00",
  "runs_24h": 291,
  "failed_runs_24h": 1,
  "avg_gap_min": 4.9,
  "max_gap_min": 10.0,
  "stories_24h": {
-  "held": 5,
+  "held": 7,
   "ready": 6
  },
  "stories": [
@@ -77,6 +77,18 @@
    "status": "held",
    "headline": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
    "why": "Reviewer: slide 1 bad_photo: The front image is a futuristic white curved architectural rendering (from archdaily). It is not OpenAI's headquarters and has nothing to do with the AI safety-reporting story. It is pasted over the Albany Capitol background, so the result looks like a ghosted, cluttered double im"
+  },
+  {
+   "at": "2027-01-01T22:31+08:00",
+   "status": "held",
+   "headline": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+   "why": "Reviewer: slide 1 bad_photo: The front image is a generic modern apartment or office building (from constructionspecifier.com) floating over a server-room background. It isn't Beijing or anything about China's AI law. It looks like a pasted cut-out and has no link to the story."
+  },
+  {
+   "at": "2027-01-01T23:06+08:00",
+   "status": "held",
+   "headline": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
+   "why": "Reviewer: slide 1 bad_photo: The main picture is a close-up of the a2a logo and wordmark. The wordmark \"Reti Elettr...\" is cut off at the right edge, and the logo graphic is cropped at the left edge. A cropped logo does not work as a story photo."
   }
  ],
  "failing_feeds": {},
