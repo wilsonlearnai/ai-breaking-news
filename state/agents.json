@@ -1,13 +1,13 @@
 {
- "generated_myt": "2027-01-01T19:22:45+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53131174321",
+ "generated_myt": "2027-01-01T19:26:06+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53131700651",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2027-01-01T19:21:21+08:00",
-   "secs": 23.3,
-   "action": "Picked: New York’s AI safety law takes effect, requiring developers to report critical incidents w (2 outlet(s), AI: policy 4/5)",
-   "story_id": "20270101-1920-new-york-s-ai-safety-law-takes-effect-re"
+   "last_myt": "2027-01-01T19:26:06+08:00",
+   "secs": 18.4,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Steady growth or rough landing? Wha: not breaking, analysis, fit 2, 1 outlet(s) | Risks for economy a",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2027-01-01T04:16:27+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Some purchases in the Claude iOS ap: not breaking, security, fit 2, 1 outlet(s) | What to know before",
-   "secs": 23.0,
-   "story_id": null
-  },
   {
    "at": "2027-01-01T05:36:34+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20270101-1920-new-york-s-ai-safety-law-takes-effect-re"
+  },
+  {
+   "at": "2027-01-01T19:26:06+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Steady growth or rough landing? Wha: not breaking, analysis, fit 2, 1 outlet(s) | Risks for economy a",
+   "secs": 18.4,
+   "story_id": null
   }
  ]
 }
