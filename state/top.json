@@ -1,10 +1,10 @@
 {
- "generated_myt": "2027-01-01T23:16+08:00",
+ "generated_myt": "2027-01-01T23:21+08:00",
  "top": [
   {
    "key": "assisted-customer-cyberattack-italian-utility",
    "headline": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
-   "score": 33.7,
+   "score": 33.6,
    "bar": 12,
    "outlets": 5
   },
@@ -16,14 +16,14 @@
    "outlets": 5
   },
   {
-   "key": "declares-emergency-escalating-governor-virginia",
+   "key": "declares-emergency-escalating-governor-response",
    "headline": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
    "score": 30,
    "bar": 12,
    "outlets": 5
   },
   {
-   "key": "critical-developers-incidents-requiring-safety",
+   "key": "critical-developers-effect-incidents-requiring",
    "headline": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
    "score": 28,
    "bar": 12,
