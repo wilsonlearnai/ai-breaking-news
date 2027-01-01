@@ -1,23 +1,17 @@
 {
- "generated_myt": "2027-01-02T00:06+08:00",
+ "generated_myt": "2027-01-02T01:16+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2027-01-02T00:05+08:00",
- "runs_24h": 291,
+ "last_run_myt": "2027-01-02T01:15+08:00",
+ "runs_24h": 290,
  "failed_runs_24h": 1,
  "avg_gap_min": 5.0,
  "max_gap_min": 10.0,
  "stories_24h": {
-  "ready": 5,
-  "held": 6
+  "held": 6,
+  "ready": 4
  },
  "stories": [
-  {
-   "at": "2027-01-01T00:51+08:00",
-   "status": "ready",
-   "headline": "France's ID agency suspends services after data breach",
-   "why": ""
-  },
   {
    "at": "2027-01-01T02:11+08:00",
    "status": "held",
