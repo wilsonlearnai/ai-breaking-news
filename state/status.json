@@ -1,23 +1,17 @@
 {
- "generated_myt": "2027-01-01T10:51+08:00",
+ "generated_myt": "2027-01-01T11:46+08:00",
  "workflow_state": "active",
- "runs_1h": 13,
- "last_run_myt": "2027-01-01T10:50+08:00",
+ "runs_1h": 12,
+ "last_run_myt": "2027-01-01T11:45+08:00",
  "runs_24h": 291,
  "failed_runs_24h": 1,
  "avg_gap_min": 4.9,
  "max_gap_min": 10.0,
  "stories_24h": {
-  "ready": 7,
-  "held": 2
+  "ready": 6,
+  "held": 3
  },
  "stories": [
-  {
-   "at": "2026-12-31T11:11+08:00",
-   "status": "ready",
-   "headline": "Nvidia deepens Taiwan presence with US$45 million office investment",
-   "why": ""
-  },
   {
    "at": "2026-12-31T12:01+08:00",
    "status": "ready",
@@ -65,6 +59,12 @@
    "status": "ready",
    "headline": "Datadog says partner network issue resolved after leak of employee's credentials",
    "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'The issue has been identified and remediated, and ' (translate it into Chinese))"
+  },
+  {
+   "at": "2027-01-01T11:25+08:00",
+   "status": "held",
+   "headline": "Anthropic to audit data practices, vendor ties after privacy incidents",
+   "why": "Reviewer: slide 1 bad_photo: The main picture is the Claude wordmark, and the word is cut off at the right edge so it reads 'Claude' with the last letters missing ('Claud…'). A cropped logo is not acceptable."
   }
  ],
  "failing_feeds": {},
