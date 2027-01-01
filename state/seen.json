@@ -1,10 +1,5 @@
 [
  {
-  "key": "amodei-anthropic-dario-magazine-person",
-  "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
-  "at": "2026-12-11T13:17+08:00"
- },
- {
   "key": "approval-blacklisted-centres-msfusion-operate",
   "headline": "US-blacklisted MSFusion has no approval to operate data centres, says Johari Ghani",
   "at": "2026-12-11T18:05+08:00"
@@ -1498,5 +1493,10 @@
   "key": "credentials-datadog-employee-partner-resolved",
   "headline": "Datadog says partner network issue resolved after leak of employee's credentials",
   "at": "2027-01-01T06:40+08:00"
+ },
+ {
+  "key": "anthropic-incidents-practices-privacy-vendor",
+  "headline": "Anthropic to audit data practices, vendor ties after privacy incidents",
+  "at": "2027-01-01T11:25+08:00"
  }
 ]

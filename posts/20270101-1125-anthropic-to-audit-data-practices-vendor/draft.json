@@ -1,0 +1,82 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One concrete action: Anthropic will audit data collection and vendors after two privacy incidents in a week.",
+ "slide_plan_reason": "The poster states only the audit announcement tied to two privacy incidents.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Anthropic 两起\n隐私事件后\n将审查供应商",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Claude Anthropic logo",
+   "bg_query": "Anthropic Claude app interface",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "12月31日 —— Anthropic 宣布，在过去一周披露两起隐私事件后，将审查公司的数据收集做法和供应商关系。",
+  "CTO Rahul Patil 周四在公司 X 账号发文表示，Anthropic 在审查用户隐私做法和 anti-fraud 系统时发现了错误，但没有说明性质。",
+  "Patil 为公司处理事件的方式以及延迟通知用户道歉。他说，Anthropic 将公布一套隐私原则，并报告供应商审查的结果。",
+  "他表示，这家 Claude 开发商将取消不必要的数据收集，并增加人手和基础设施投资，以防类似问题再次发生。",
+  "此前，Google 本周披露两个 Gemini model 的代码被盗，法国 AI 初创公司 Mistral 也通报了另一起安全事件。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Anthropic"
+ ],
+ "facts": [
+  {
+   "claim": "Anthropic will audit data collection practices and vendor relationships after two privacy incidents",
+   "verbatim": "Anthropic will audit its data collection practices and vendor relationships after disclosing two privacy incidents over the past week",
+   "url": "https://www.channelnewsasia.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-6745566"
+  },
+  {
+   "claim": "Patil is CTO and spoke on Thursday",
+   "verbatim": "its Chief Technology Officer Rahul Patil said on Thursday",
+   "url": "https://www.channelnewsasia.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-6745566"
+  },
+  {
+   "claim": "Mistakes found, nature unspecified, posted on X",
+   "verbatim": "Patil said Anthropic had found mistakes while reviewing its user privacy practices and anti-fraud systems, without specifying their nature.",
+   "url": "https://www.channelnewsasia.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-6745566"
+  },
+  {
+   "claim": "Apology for handling and delays",
+   "verbatim": "He apologized for the company's handling of the incidents and delays in informing users.",
+   "url": "https://www.channelnewsasia.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-6745566"
+  },
+  {
+   "claim": "Will publish privacy principles and report vendor review findings",
+   "verbatim": "Anthropic will also publish a set of privacy principles and report findings from its review of vendors, Patil said.",
+   "url": "https://www.channelnewsasia.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-6745566"
+  },
+  {
+   "claim": "Will eliminate unnecessary data collection and increase staffing and infrastructure",
+   "verbatim": "will eliminate unnecessary data collection and increase staffing and infrastructure investments to prevent similar issues, he said.",
+   "url": "https://www.channelnewsasia.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-6745566"
+  },
+  {
+   "claim": "Google and Mistral incidents",
+   "verbatim": "with Google disclosing the theft of code from two of its Gemini models this week and French AI startup Mistral reporting a separate security incident.",
+   "url": "https://www.channelnewsasia.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-6745566"
+  }
+ ]
+}

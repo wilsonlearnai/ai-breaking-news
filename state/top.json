@@ -1,8 +1,8 @@
 {
- "generated_myt": "2027-01-01T11:20+08:00",
+ "generated_myt": "2027-01-01T11:25+08:00",
  "top": [
   {
-   "key": "declares-emergency-escalating-governor-virginia",
+   "key": "declares-emergency-escalating-response-virginia",
    "headline": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
    "score": 34,
    "bar": 12,
@@ -14,6 +14,13 @@
    "score": 32,
    "bar": 12,
    "outlets": 5
+  },
+  {
+   "key": "anthropic-incidents-practices-privacy-vendor",
+   "headline": "Anthropic to audit data practices, vendor ties after privacy incidents",
+   "score": 26.8,
+   "bar": 12,
+   "outlets": 4
   },
   {
    "key": "attacks-cyber-healthcare-minister-singapore",
@@ -28,13 +35,6 @@
    "score": 25,
    "bar": 12,
    "outlets": 4
-  },
-  {
-   "key": "finalizes-intelligence-potential-stake-startup",
-   "headline": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence",
-   "score": 24,
-   "bar": 12,
-   "outlets": 5
   }
  ]
 }

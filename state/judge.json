@@ -1,11 +1,4 @@
 {
- "account-exposed-financial-information-personal": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 3,
-  "reason": "New data breach at Seedly exposing financial account details and personal info; regulator notified.",
-  "outlets": 2
- },
  "ahead-disease-forecasting-helping-singapore": {
   "breaking": false,
   "type": "analysis",
@@ -2097,6 +2090,13 @@
   "type": "market",
   "audience_fit": 3,
   "reason": "Wall Street ends 2026 down four days straight, with AI boom durability worries cited.",
+  "outlets": 4
+ },
+ "anthropic-incidents-practices-privacy-vendor": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Anthropic announces audit of data practices and vendor ties after privacy incidents, reported by Reuters.",
   "outlets": 4
  }
 }

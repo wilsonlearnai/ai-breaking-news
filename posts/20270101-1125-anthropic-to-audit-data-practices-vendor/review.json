@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and gives a clear who and striking fact. The picture is a cropped Claude wordmark with letters cut off at the right edge, which must be fixed before posting.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The main picture is the Claude wordmark, and the word is cut off at the right edge so it reads 'Claude' with the last letters missing ('Claud…'). A cropped logo is not acceptable.",
+   "fix": "Replace it with a photo where the logo or wordmark is fully visible, or use a non-logo image that fits the story, such as an office, data centre or privacy visual. Otherwise re-crop so 'Claude' is complete."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

@@ -1,0 +1,63 @@
+{
+ "key": "anthropic-incidents-practices-privacy-vendor",
+ "score": 26.8,
+ "outlets": 4,
+ "tech": 4,
+ "my": false,
+ "age_h": 0.2,
+ "headline": "Anthropic to audit data practices, vendor ties after privacy incidents",
+ "first_seen": "2027-01-01T03:14:23+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+   "url": "https://www.channelnewsasia.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-6745566",
+   "date": "2027-01-01T03:14:23+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--wqThlcyJ--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2027-01-01T031423Z_1_LYNXMPEN0012U_RTROPTP_3_AI-SAFETY-ANTHROPIC.JPG?itok=nqfmvHA_",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
+   "date": "2027-01-01T03:14:44+00:00",
+   "summary": "Anthropic to audit data practices, vendor ties after privacy incidents Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcTZsZGNoOE1NS0lfcDBlT3BuUnJpRFBmZG5odmh4Z3JrZmFRbFJqeGItdUE5OHYycl92bnJ5cGRnYW1FOHpKUnFoV0JFWEg1eEMtRE5HT01VTXFnUjJTcDlYeDZUak95TVZiNE84NG13bFdjdllYT1ZMOC1neHhrV19fLXV5VnFPLXI5cW1ZcmhISDFhVXFuT3R1aGdCZ2FQN1kzcFlENlpzQ29yOVJTLWhnSnB4ODV2cm93TEEzYw?oc=5",
+   "date": "2027-01-01T03:19:00+00:00",
+   "summary": "Anthropic to audit data practices, vendor ties after privacy incidents The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star",
+   "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcTZsZGNoOE1NS0lfcDBlT3BuUnJpRFBmZG5odmh4Z3JrZmFRbFJqeGItdUE5OHYycl92bnJ5cGRnYW1FOHpKUnFoV0JFWEg1eEMtRE5HT01VTXFnUjJTcDlYeDZUak95TVZiNE84NG13bFdjdllYT1ZMOC1neHhrV19fLXV5VnFPLXI5cW1ZcmhISDFhVXFuT3R1aGdCZ2FQN1kzcFlENlpzQ29yOVJTLWhnSnB4ODV2cm93TEEzYw?oc=5",
+   "date": "2027-01-01T03:19:00+00:00",
+   "summary": "Anthropic to audit data practices, vendor ties after privacy incidents The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "Anthropic announces audit of data practices and vendor ties after privacy incidents, reported by Reuters.",
+  "outlets": 4
+ }
+}

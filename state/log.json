@@ -2175,5 +2175,12 @@
   "status": "ready",
   "headline": "Datadog says partner network issue resolved after leak of employee's credentials",
   "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: 'The issue has been identified and remediated, and ' (translate it into Chinese))"
+ },
+ {
+  "id": "20270101-1125-anthropic-to-audit-data-practices-vendor",
+  "at": "2027-01-01T11:25+08:00",
+  "status": "held",
+  "headline": "Anthropic to audit data practices, vendor ties after privacy incidents",
+  "why": "Reviewer: slide 1 bad_photo: The main picture is the Claude wordmark, and the word is cut off at the right edge so it reads 'Claude' with the last letters missing ('Claud…'). A cropped logo is not acceptable."
  }
 ]

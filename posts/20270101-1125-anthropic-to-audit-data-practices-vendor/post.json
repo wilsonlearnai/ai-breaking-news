@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "01 JAN 2027",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Anthropic 两起\n隐私事件后\n将审查供应商",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "object",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20270101-1125-anthropic-to-audit-data-practices-vendor/web_1ee5ce95.jpg",
+   "credit": "图片：digitalcommerce360.com",
+   "_src": "https://www.digitalcommerce360.com/2026/09/02/anthropic-debuts-claude-features-focused-on-agentic-commerce/",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

@@ -1,41 +1,41 @@
 {
- "generated_myt": "2027-01-01T11:21:32+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53081441483",
+ "generated_myt": "2027-01-01T11:28:23+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53081951248",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2027-01-01T11:21:32+08:00",
-   "secs": 36.8,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Some purchases in the Claude iOS ap: not breaking, security, fit 2, 1 outlet(s) | US stocks stumble t",
-   "story_id": null
+   "last_myt": "2027-01-01T11:26:12+08:00",
+   "secs": 19.7,
+   "action": "Picked: Anthropic to audit data practices, vendor ties after privacy incidents (4 outlet(s), AI: policy 4/5)",
+   "story_id": "20270101-1125-anthropic-to-audit-data-practices-vendor"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2027-01-01T06:42:01+08:00",
+   "last_myt": "2027-01-01T11:27:51+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20270101-0640-datadog-says-partner-network-issue-resol"
+   "story_id": "20270101-1125-anthropic-to-audit-data-practices-vendor"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2027-01-01T06:42:01+08:00",
+   "last_myt": "2027-01-01T11:26:31+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20270101-0640-datadog-says-partner-network-issue-resol"
+   "story_id": "20270101-1125-anthropic-to-audit-data-practices-vendor"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2027-01-01T06:41:48+08:00",
-   "secs": 11.3,
+   "last_myt": "2027-01-01T11:27:38+08:00",
+   "secs": 56.5,
    "action": "Rendered 1 slides",
-   "story_id": "20270101-0640-datadog-says-partner-network-issue-resol"
+   "story_id": "20270101-1125-anthropic-to-audit-data-practices-vendor"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2027-01-01T06:42:18+08:00",
-   "secs": 4.1,
-   "action": "Fixed after 1 rewrite",
-   "story_id": "20270101-0640-datadog-says-partner-network-issue-resol"
+   "status": "held",
+   "last_myt": "2027-01-01T11:28:23+08:00",
+   "secs": 3.9,
+   "action": "Held: slide 1 bad_photo: The main picture is the Claude wordmark, and the word is cut off at the right edge so it reads 'Claude' with the last let",
+   "story_id": "20270101-1125-anthropic-to-audit-data-practices-vendor"
   },
   "publisher": {
    "status": "ok",
@@ -46,62 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2027-01-01T00:07:26+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/Dhnnm0Qmj_f/",
-   "secs": null,
-   "story_id": "20270101-0005-xcel-energy-signs-ai-data-center-power-d"
-  },
-  {
-   "at": "2027-01-01T00:10:30+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 15.7,
-   "story_id": null
-  },
-  {
-   "at": "2027-01-01T00:51:51+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: France's ID agency suspends services after data breach (3 outlet(s), AI: security 4/5)",
-   "secs": 14.4,
-   "story_id": "20270101-0051-france-s-id-agency-suspends-services-aft"
-  },
-  {
-   "at": "2027-01-01T00:52:13+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is that France's ID agency suspended services after a data breach. · One poster states the suspen",
-   "secs": 16.5,
-   "story_id": "20270101-0051-france-s-id-agency-suspends-services-aft"
-  },
-  {
-   "at": "2027-01-01T00:52:13+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20270101-0051-france-s-id-agency-suspends-services-aft"
-  },
-  {
-   "at": "2027-01-01T00:52:54+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 32.1,
-   "story_id": "20270101-0051-france-s-id-agency-suspends-services-aft"
-  },
-  {
-   "at": "2027-01-01T00:52:59+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The picture is the interior of a church (a nave with an altar and pews). It has nothing to do with a",
-   "secs": 5.2,
-   "story_id": "20270101-0051-france-s-id-agency-suspends-services-aft"
-  },
   {
    "at": "2027-01-01T00:53:08+08:00",
    "agent": "writer",
@@ -525,6 +469,62 @@
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Some purchases in the Claude iOS ap: not breaking, security, fit 2, 1 outlet(s) | US stocks stumble t",
    "secs": 36.8,
    "story_id": null
+  },
+  {
+   "at": "2027-01-01T11:26:12+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Anthropic to audit data practices, vendor ties after privacy incidents (4 outlet(s), AI: policy 4/5)",
+   "secs": 19.7,
+   "story_id": "20270101-1125-anthropic-to-audit-data-practices-vendor"
+  },
+  {
+   "at": "2027-01-01T11:26:31+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · One concrete action: Anthropic will audit its data practices and vendor ties after two privacy incid · The poster states onl",
+   "secs": 14.0,
+   "story_id": "20270101-1125-anthropic-to-audit-data-practices-vendor"
+  },
+  {
+   "at": "2027-01-01T11:26:31+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20270101-1125-anthropic-to-audit-data-practices-vendor"
+  },
+  {
+   "at": "2027-01-01T11:27:38+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 56.5,
+   "story_id": "20270101-1125-anthropic-to-audit-data-practices-vendor"
+  },
+  {
+   "at": "2027-01-01T11:27:42+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The photo shows a building with a visible Slack logo on its facade, which has nothing to do with Anth",
+   "secs": 4.5,
+   "story_id": "20270101-1125-anthropic-to-audit-data-practices-vendor"
+  },
+  {
+   "at": "2027-01-01T11:27:51+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20270101-1125-anthropic-to-audit-data-practices-vendor"
+  },
+  {
+   "at": "2027-01-01T11:28:23+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Held: slide 1 bad_photo: The main picture is the Claude wordmark, and the word is cut off at the right edge so it reads 'Claude' with the last let",
+   "secs": 3.9,
+   "story_id": "20270101-1125-anthropic-to-audit-data-practices-vendor"
   }
  ]
 }
