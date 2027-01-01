@@ -1,41 +1,41 @@
 {
- "generated_myt": "2027-01-01T19:26:06+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53131700651",
+ "generated_myt": "2027-01-01T19:38:17+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53132781000",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2027-01-01T19:26:06+08:00",
-   "secs": 18.4,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Steady growth or rough landing? Wha: not breaking, analysis, fit 2, 1 outlet(s) | Risks for economy a",
-   "story_id": null
+   "last_myt": "2027-01-01T19:36:17+08:00",
+   "secs": 20.3,
+   "action": "Picked: OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's (1 outlet(s), AI: policy 4/5)",
+   "story_id": "20270101-1935-openai-anthropic-google-meta-and-other-a"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2027-01-01T19:22:23+08:00",
+   "last_myt": "2027-01-01T19:37:40+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20270101-1920-new-york-s-ai-safety-law-takes-effect-re"
+   "story_id": "20270101-1935-openai-anthropic-google-meta-and-other-a"
   },
   "checker": {
-   "status": "held",
-   "last_myt": "2027-01-01T19:22:23+08:00",
+   "status": "ok",
+   "last_myt": "2027-01-01T19:37:40+08:00",
    "secs": 0.0,
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'If you build the most powerful technology on the p' (translate it into Chinese)",
-   "story_id": "20270101-1920-new-york-s-ai-safety-law-takes-effect-re"
+   "action": "All facts found in sources",
+   "story_id": "20270101-1935-openai-anthropic-google-meta-and-other-a"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2027-01-01T19:22:08+08:00",
-   "secs": 9.4,
+   "last_myt": "2027-01-01T19:37:25+08:00",
+   "secs": 37.2,
    "action": "Rendered 1 slides",
-   "story_id": "20270101-1920-new-york-s-ai-safety-law-takes-effect-re"
+   "story_id": "20270101-1935-openai-anthropic-google-meta-and-other-a"
   },
   "reviewer": {
    "status": "held",
-   "last_myt": "2027-01-01T19:22:37+08:00",
+   "last_myt": "2027-01-01T19:38:17+08:00",
    "secs": 5.3,
-   "action": "Held: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'If you build the most powerful technology on the p' (translate it",
-   "story_id": "20270101-1920-new-york-s-ai-safety-law-takes-effect-re"
+   "action": "Held: slide 1 bad_photo: The front image is a futuristic white curved architectural rendering (from archdaily). It is not OpenAI's headquarters an",
+   "story_id": "20270101-1935-openai-anthropic-google-meta-and-other-a"
   },
   "publisher": {
    "status": "held",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2027-01-01T05:36:34+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | US stocks stumble to end 2026, down: breaking, market, fit 3, 2 outlet(s) | Some purchases in the Cla",
-   "secs": 20.8,
-   "story_id": null
-  },
-  {
-   "at": "2027-01-01T05:51:47+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Virginia governor declares state of emergency in response to escalating cyber threats and (3 outlet(s), AI: policy 4/5)",
-   "secs": 24.3,
-   "story_id": "20270101-0551-virginia-governor-declares-state-of-emer"
-  },
-  {
-   "at": "2027-01-01T05:52:07+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · Virginia becoming the fifth US state to declare a cyber emergency is the single standalone fact. · One poster states that Vi",
-   "secs": 15.3,
-   "story_id": "20270101-0551-virginia-governor-declares-state-of-emer"
-  },
-  {
-   "at": "2027-01-01T05:52:07+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'The development of artificial intelligence is mate' (translate it into Chinese) - numbe",
-   "secs": 0.0,
-   "story_id": "20270101-0551-virginia-governor-declares-state-of-emer"
-  },
-  {
-   "at": "2027-01-01T05:52:47+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 30.3,
-   "story_id": "20270101-0551-virginia-governor-declares-state-of-emer"
-  },
-  {
-   "at": "2027-01-01T05:52:52+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'The development of artificial intelligence is",
-   "secs": 4.6,
-   "story_id": "20270101-0551-virginia-governor-declares-state-of-emer"
-  },
-  {
-   "at": "2027-01-01T05:53:05+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20270101-0551-virginia-governor-declares-state-of-emer"
-  },
-  {
-   "at": "2027-01-01T05:53:05+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20270101-0551-virginia-governor-declares-state-of-emer"
-  },
   {
    "at": "2027-01-01T05:53:26+08:00",
    "agent": "reviewer",
@@ -525,6 +461,70 @@
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Steady growth or rough landing? Wha: not breaking, analysis, fit 2, 1 outlet(s) | Risks for economy a",
    "secs": 18.4,
    "story_id": null
+  },
+  {
+   "at": "2027-01-01T19:36:17+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's (1 outlet(s), AI: policy 4/5)",
+   "secs": 20.3,
+   "story_id": "20270101-1935-openai-anthropic-google-meta-and-other-a"
+  },
+  {
+   "at": "2027-01-01T19:36:36+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · One striking number: 6 AI companies now face a 72-hour incident reporting deadline in New York. · The poster states one fact",
+   "secs": 13.2,
+   "story_id": "20270101-1935-openai-anthropic-google-meta-and-other-a"
+  },
+  {
+   "at": "2027-01-01T19:36:36+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'If you build the most powerful technology on the p' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20270101-1935-openai-anthropic-google-meta-and-other-a"
+  },
+  {
+   "at": "2027-01-01T19:37:25+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 37.2,
+   "story_id": "20270101-1935-openai-anthropic-google-meta-and-other-a"
+  },
+  {
+   "at": "2027-01-01T19:37:31+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'If you build the most powerful technology on t",
+   "secs": 5.8,
+   "story_id": "20270101-1935-openai-anthropic-google-meta-and-other-a"
+  },
+  {
+   "at": "2027-01-01T19:37:40+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20270101-1935-openai-anthropic-google-meta-and-other-a"
+  },
+  {
+   "at": "2027-01-01T19:37:40+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20270101-1935-openai-anthropic-google-meta-and-other-a"
+  },
+  {
+   "at": "2027-01-01T19:38:17+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Held: slide 1 bad_photo: The front image is a futuristic white curved architectural rendering (from archdaily). It is not OpenAI's headquarters an",
+   "secs": 5.3,
+   "story_id": "20270101-1935-openai-anthropic-google-meta-and-other-a"
   }
  ]
 }

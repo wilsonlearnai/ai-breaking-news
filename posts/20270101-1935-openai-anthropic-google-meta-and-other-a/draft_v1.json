@@ -1,0 +1,82 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "One striking number: 6 AI companies now face a 72-hour incident reporting deadline in New York.",
+ "slide_plan_reason": "The poster states one fact: six AI companies registered under the RAISE Act, with a 72-hour reporting rule.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "6家AI公司\n须72小时内\n通报安全事故",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNBC",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "New York State Department of Financial Services building",
+   "bg_query": "OpenAI headquarters San Francisco",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "纽约，1月1日 —— New York 州的 RAISE Act 今日生效，Anthropic、Google、Meta、Microsoft、OpenAI 和 SpaceX Super Intelligence 6 家公司已登记为大型 frontier developer，须受新规管辖。",
+  "该法律要求 AI 公司在发现关键安全事故后 72 小时内向 DIGIT 通报。California 现有的通报期限为 15 天。",
+  "Illinois 通过的类似法律同日生效，并将在 2028 年前加入强制第三方审计和公开风险缓解计划。New York 和 Illinois 与 California 一样，要求在安全事故构成迫在眉睫的人身危险时，于 24 小时内通知公共安全部门。",
+  "「If you build the most powerful technology on the planet, you have the responsibility to keep people safe, and report out when something goes dangerously wrong.」New York 州长 Kathy Hochul 在声明中说。",
+  "据 CNBC，Google、Microsoft 和 SpaceX 未即时回应置评请求，Anthropic 和 Meta 拒绝置评。",
+  "来源：CNBC"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#RAISEAct"
+ ],
+ "facts": [
+  {
+   "claim": "Six companies registered under the law",
+   "verbatim": "Six major AI companies — Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX — have registered with New York State and will be regulated under the new law.",
+   "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+  },
+  {
+   "claim": "72-hour reporting vs California 15 days",
+   "verbatim": "The law requires AI companies to report critical safety incidents to DIGIT within 72 hours after discovery, a much shorter timeline than California's existing 15-day deadline for safety incident reports.",
+   "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+  },
+  {
+   "claim": "SpaceX Super Intelligence registered as large frontier developers",
+   "verbatim": "have already registered as large frontier developers and will be subject to the new regulations",
+   "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+  },
+  {
+   "claim": "Illinois law and 2028 audits",
+   "verbatim": "A similar law passed in Illinois also goes into effect Friday and will also include mandatory third-party audits and published risk-mitigation plans by 2028.",
+   "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+  },
+  {
+   "claim": "24 hours notice",
+   "verbatim": "New York and Illinois, like California, require 24 hours' notice to public safety authorities when a safety incident poses imminent threat of physical danger or injury.",
+   "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+  },
+  {
+   "claim": "Hochul quote",
+   "verbatim": "If you build the most powerful technology on the planet, you have the responsibility to keep people safe, and report out when something goes dangerously wrong,\" New York Gov. Kathy Hochul said in a statement.",
+   "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+  },
+  {
+   "claim": "Company responses",
+   "verbatim": "Google, Microsoft and SpaceX did not immediately respond to request for comment. Anthropic and Meta declined to comment.",
+   "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+  }
+ ]
+}

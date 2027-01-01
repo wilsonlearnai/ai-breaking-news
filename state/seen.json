@@ -1,10 +1,5 @@
 [
  {
-  "key": "backed-billion-financing-scrambling-signed",
-  "headline": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
-  "at": "2026-12-11T20:25+08:00"
- },
- {
   "key": "australia-departments-government-relentless-supermarkets",
   "headline": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber attacks",
   "at": "2026-12-11T22:01+08:00"
@@ -1498,5 +1493,10 @@
   "key": "critical-developers-incidents-requiring-safety",
   "headline": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
   "at": "2027-01-01T19:20+08:00"
+ },
+ {
+  "key": "anthropic-companies-effect-google-regulated",
+  "headline": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+  "at": "2027-01-01T19:35+08:00"
  }
 ]

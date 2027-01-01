@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "01 JAN 2027",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "6家AI公司\n须72小时内\n通报安全事故",
+   "layout": "poster",
+   "source": "CNBC",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20270101-1935-openai-anthropic-google-meta-and-other-a/web_3060da02.jpg",
+   "credit": "图片：archdaily.com",
+   "_src": "https://www.archdaily.com/1000267/in-conversation-with-chatgpt-can-ai-design-a-building",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20270101-1935-openai-anthropic-google-meta-and-other-a/web_94711357.jpg",
+   "bg_credit": "背景：en.wikipedia.org",
+   "_bg_src": "https://en.wikipedia.org/wiki/New_York_State_Capitol",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20270101-1935-openai-anthropic-google-meta-and-other-a/cut_main.png"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and the hook is fine. The picture is the problem: an unrelated architectural rendering sits on top of the Capitol photo, so the poster needs a new image before it goes out.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The front image is a futuristic white curved architectural rendering (from archdaily). It is not OpenAI's headquarters and has nothing to do with the AI safety-reporting story. It is pasted over the Albany Capitol background, so the result looks like a ghosted, cluttered double image.",
+   "fix": "Replace the front image with a real photo of the OpenAI HQ or another relevant AI-company or regulation image. Remove the unrelated rendering and use one clean photo."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

@@ -2196,5 +2196,12 @@
   "status": "held",
   "headline": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
   "why": "HOLD: - caption has an untranslated English phrase: 'If you build the most powerful technology on the p' (translate it into Chinese) | Reviewer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'If you build the most powerful technology on the p' (translate it into Chinese)"
+ },
+ {
+  "id": "20270101-1935-openai-anthropic-google-meta-and-other-a",
+  "at": "2027-01-01T19:35+08:00",
+  "status": "held",
+  "headline": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+  "why": "Reviewer: slide 1 bad_photo: The front image is a futuristic white curved architectural rendering (from archdaily). It is not OpenAI's headquarters and has nothing to do with the AI safety-reporting story. It is pasted over the Albany Capitol background, so the result looks like a ghosted, cluttered double im"
  }
 ]

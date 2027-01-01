@@ -1,11 +1,4 @@
 {
- "agencies-disclose-fashion-generated-modelling": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Feature on agencies urging disclosure of AI models; no concrete major new event.",
-  "outlets": 1
- },
  "cyberattack-operator-rail-renfe-spain": {
   "breaking": true,
   "type": "security",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "New York AI safety law now in effect; developers must report critical incidents within 72 hours.",
   "outlets": 2
+ },
+ "anthropic-companies-effect-google-regulated": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "New York's RAISE Act took effect, imposing safety incident reporting on six major AI labs.",
+  "outlets": 1
  }
 }
