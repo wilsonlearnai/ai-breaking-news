@@ -1,13 +1,13 @@
 {
- "generated_myt": "2027-01-01T19:38:26+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53132781000",
+ "generated_myt": "2027-01-01T19:41:36+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53133315065",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2027-01-01T19:36:17+08:00",
-   "secs": 20.3,
-   "action": "Picked: OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's (1 outlet(s), AI: policy 4/5)",
-   "story_id": "20270101-1935-openai-anthropic-google-meta-and-other-a"
+   "last_myt": "2027-01-01T19:41:36+08:00",
+   "secs": 14.0,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Steady growth or rough landing? Wha: not breaking, analysis, fit 2, 1 outlet(s) | Risks for economy a",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2027-01-01T05:53:51+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhoPPt7D1GY/",
-   "secs": null,
-   "story_id": "20270101-0551-virginia-governor-declares-state-of-emer"
-  },
   {
    "at": "2027-01-01T06:08:13+08:00",
    "agent": "scout",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20270101-1935-openai-anthropic-google-meta-and-other-a"
+  },
+  {
+   "at": "2027-01-01T19:41:36+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Steady growth or rough landing? Wha: not breaking, analysis, fit 2, 1 outlet(s) | Risks for economy a",
+   "secs": 14.0,
+   "story_id": null
   }
  ]
 }
