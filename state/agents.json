@@ -1,13 +1,13 @@
 {
- "generated_myt": "2027-01-01T11:28:30+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53081951248",
+ "generated_myt": "2027-01-01T11:31:21+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53082493404",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2027-01-01T11:26:12+08:00",
-   "secs": 19.7,
-   "action": "Picked: Anthropic to audit data practices, vendor ties after privacy incidents (4 outlet(s), AI: policy 4/5)",
-   "story_id": "20270101-1125-anthropic-to-audit-data-practices-vendor"
+   "last_myt": "2027-01-01T11:31:21+08:00",
+   "secs": 14.9,
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Some purchases in the Claude iOS ap: not breaking, security, fit 2, 1 outlet(s)",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2027-01-01T00:53:26+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Fixed after 1 rewrite",
-   "secs": 3.0,
-   "story_id": "20270101-0051-france-s-id-agency-suspends-services-aft"
-  },
   {
    "at": "2027-01-01T00:54:03+08:00",
    "agent": "publisher",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; not posted (held)",
    "secs": null,
    "story_id": "20270101-1125-anthropic-to-audit-data-practices-vendor"
+  },
+  {
+   "at": "2027-01-01T11:31:21+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Some purchases in the Claude iOS ap: not breaking, security, fit 2, 1 outlet(s)",
+   "secs": 14.9,
+   "story_id": null
   }
  ]
 }
