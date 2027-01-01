@@ -1,0 +1,63 @@
+{
+ "key": "assisted-customer-cyberattack-italian-utility",
+ "score": 25.8,
+ "outlets": 4,
+ "tech": 6,
+ "my": false,
+ "age_h": 0.2,
+ "headline": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
+ "first_seen": "2027-01-01T14:55:36+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
+   "url": "https://www.channelnewsasia.com/business/italian-utility-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack-6745936",
+   "date": "2027-01-01T14:55:36+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--ihDMlTdq--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2027-01-01T145536Z_1_LYNXMPEN001C9_RTROPTP_3_TECH-CYBERSECURITY.JPG?itok=zh27ij0s",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzFhUFNkZlE3clRWVDBFNEs1NFRLaXJlTWhLY0xNYmZybGZFZGFNdzFwVDJOVHp0bVh6Q19lWFAyZmRkdlJ0blFrNzFaRUozX2p3SnRWMkZZMkFLV2hOb0RqNml1VFc3NXVsd2RoWV96cGM3VGpKMS01dHU0d0NuUVd0UWZuUWg5QlNGUzREbWNZdGp6ZDRmTTNkOVdxdGoxejZUc29JcmsxdjlOaXVFUTRmTnc0M0xVaVk2R0VZbw?oc=5",
+   "date": "2027-01-01T14:56:15+00:00",
+   "summary": "Italian utility A2A says customer data stolen in AI-assisted cyberattack Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star",
+   "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV2FqM0VvdGlKUnZMMThJM20zM050V0d6bS1McElpbGpTeGRJUzhlTmFCcFMxa1ZaRDF4UjhTMGdPNDRzWkxKbFlXdl9KR2ZWaV9Ma29jR1RWeXJCTm9iN1JqQnVZV1I4ZnVITVh3d2ljbEYtZTFYOWdnSjlpOUJHM2hablNrNzV6UW9ibGVlX0pDX05PZ0NnN2RqaVQycTBYOU02V2tmVjY3V21QbnlKSlNhV2NQV19yenZsdUhlTkhYdzA?oc=5",
+   "date": "2027-01-01T15:00:00+00:00",
+   "summary": "Italian utility A2A says customer data stolen in AI-assisted cyberattack The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  },
+  {
+   "outlet": "The Star Tech",
+   "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV2FqM0VvdGlKUnZMMThJM20zM050V0d6bS1McElpbGpTeGRJUzhlTmFCcFMxa1ZaRDF4UjhTMGdPNDRzWkxKbFlXdl9KR2ZWaV9Ma29jR1RWeXJCTm9iN1JqQnVZV1I4ZnVITVh3d2ljbEYtZTFYOWdnSjlpOUJHM2hablNrNzV6UW9ibGVlX0pDX05PZ0NnN2RqaVQycTBYOU02V2tmVjY3V21QbnlKSlNhV2NQV19yenZsdUhlTkhYdzA?oc=5",
+   "date": "2027-01-01T15:00:00+00:00",
+   "summary": "Italian utility A2A says customer data stolen in AI-assisted cyberattack The Star",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "New data breach at Italian utility A2A, described as AI-assisted cyberattack, reported by Reuters.",
+  "outlets": 4
+ }
+}

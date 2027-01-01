@@ -1,10 +1,5 @@
 [
  {
-  "key": "astra-natively-openai-understands-video",
-  "headline": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-  "at": "2026-12-12T03:26+08:00"
- },
- {
   "key": "announces-lukewarm-openai-previous-reception",
   "headline": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
   "at": "2026-12-12T03:31+08:00"
@@ -1498,5 +1493,10 @@
   "key": "models-proposes-raising-runaway-safety",
   "headline": "China proposes law to curb runaway AI models, raising hope of US safety pact",
   "at": "2027-01-01T22:31+08:00"
+ },
+ {
+  "key": "assisted-customer-cyberattack-italian-utility",
+  "headline": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
+  "at": "2027-01-01T23:06+08:00"
  }
 ]

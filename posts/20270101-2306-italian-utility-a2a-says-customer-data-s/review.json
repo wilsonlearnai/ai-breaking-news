@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is readable and the hook is fine. The poster fails on the photo: it is a cropped a2a logo with the \\\"Reti Elettr...\\\" wordmark cut off. The photo needs replacing.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The main picture is a close-up of the a2a logo and wordmark. The wordmark \"Reti Elettr...\" is cut off at the right edge, and the logo graphic is cropped at the left edge. A cropped logo does not work as a story photo.",
+   "fix": "Replace it with a photo of an A2A building, a power facility or a hacking-themed image. If a logo has to be used, show the whole logo uncropped."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

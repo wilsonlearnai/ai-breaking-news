@@ -1,0 +1,78 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "A2A 确认客户个人数据在使用 AI 的网络攻击中被窃，是最直接的单一事实。",
+ "slide_plan_reason": "海报只陈述 A2A 客户数据被 AI 辅助攻击窃取这一件事。",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "意大利 A2A\n客户数据遭窃\n黑客使用 AI",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "A2A headquarters Milan",
+   "bg_query": "A2A MyA2A app",
+   "front_kind": "place"
+  }
+ ],
+ "caption_lines": [
+  "米兰，1月1日 —— 意大利公用事业公司 A2A 表示，使用 AI 的黑客在近期网络攻击中窃取了部分客户的个人数据，公司因此暂停线上服务。",
+  "A2A 在声明中说，12月24日的攻击导致姓名、税务识别号码和联络资料外泄，并警告这些资料可能被用于欺诈。",
+  "攻击波及支持 a2a.it 网站、客户门户和 MyA2A app 的多台服务器。",
+  "A2A 没有说明受影响的客户人数，也没有说明攻击中如何使用 AI。",
+  "A2A 表示没有证据显示公司是被特别针对的目标。网站、客户门户和手机 app 仍处于离线状态，预计数日内恢复服务。",
+  "早前，意大利政府本周报告，10月1日至12月28日共发生 1,422 起网络事件，2025年同期为 137 起。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "A2A said hackers using AI stole customer personal data and it suspended online services",
+   "verbatim": "Italian utility A2A said on Friday that hackers using artificial intelligence had stolen personal data belonging to some of its customers in a recent cyberattack, forcing it to suspend online services.",
+   "url": "https://www.channelnewsasia.com/business/italian-utility-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack-6745936"
+  },
+  {
+   "claim": "December 24 attack compromised names, tax ID numbers, contact details; fraud warning",
+   "verbatim": "the December 24 attack had compromised names, tax identification numbers and contact details, warning that the information could be used for fraudulent purposes.",
+   "url": "https://www.channelnewsasia.com/business/italian-utility-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack-6745936"
+  },
+  {
+   "claim": "Attack hit servers supporting website, portal and app",
+   "verbatim": "The attack hit several servers supporting the a2a.it website, the company's customer portal and its MyA2A app.",
+   "url": "https://www.channelnewsasia.com/business/italian-utility-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack-6745936"
+  },
+  {
+   "claim": "Number of customers and AI use not disclosed",
+   "verbatim": "The firm did not say how many customers were affected or how AI was used in the attack.",
+   "url": "https://www.channelnewsasia.com/business/italian-utility-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack-6745936"
+  },
+  {
+   "claim": "No evidence of specific targeting; services offline, expected to resume",
+   "verbatim": "A2A said there was no evidence that it had been specifically targeted. Its website, customer portal and mobile app remained offline, with services expected to resume in the coming days.",
+   "url": "https://www.channelnewsasia.com/business/italian-utility-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack-6745936"
+  },
+  {
+   "claim": "Italy government reported 1,422 cyber incidents vs 137",
+   "verbatim": "the government reporting this week 1,422 cyber incidents between October 1 and December 28, compared with 137 in the same period of 2025.",
+   "url": "https://www.channelnewsasia.com/business/italian-utility-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack-6745936"
+  }
+ ]
+}

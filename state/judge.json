@@ -1,11 +1,4 @@
 {
- "apple-claude-sign-unable-users": {
-  "breaking": false,
-  "type": "security",
-  "audience_fit": 2,
-  "reason": "Minor partial sign-in issue on Claude iOS app; web unaffected, status page notice only.",
-  "outlets": 1
- },
  "cheating-results-sparked-stunning-suspicions": {
   "breaking": false,
   "type": "analysis",
@@ -2098,5 +2091,12 @@
   "audience_fit": 2,
   "reason": "Podcast/series episode feature about AI chatbots; not a new concrete event.",
   "outlets": 1
+ },
+ "assisted-customer-cyberattack-italian-utility": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "New data breach at Italian utility A2A, described as AI-assisted cyberattack, reported by Reuters.",
+  "outlets": 4
  }
 }

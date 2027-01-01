@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "01 JAN 2027",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "意大利 A2A\n客户数据遭窃\n黑客使用 AI",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20270101-2306-italian-utility-a2a-says-customer-data-s/web_fe10678b.jpg",
+   "credit": "图片：reuters.com",
+   "_src": "https://www.reuters.com/sustainability/climate-energy/italian-utility-a2a-starts-scheme-cut-emissions-northern-city-brescia-2024-02-26/",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}
