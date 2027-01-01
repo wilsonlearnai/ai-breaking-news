@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "01 JAN 2027",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Plaud 客户录音\n与转录被未授权\n人士访问",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "object",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20270101-1541-ai-start-up-plaud-which-runs-note-taking/web_38e0923f.jpg",
+   "credit": "图片：plaud.ai",
+   "_src": "https://www.plaud.ai/?srsltid=AY6E961vUp1kXJ1sKTCOHZynCaTIhEBquRuwuLg-wy6EKCLQ9QiDvZ1l",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

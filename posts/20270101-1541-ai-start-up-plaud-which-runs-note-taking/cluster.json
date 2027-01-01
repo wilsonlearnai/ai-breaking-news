@@ -1,0 +1,43 @@
+{
+ "key": "cybersecurity-incident-platform-singapore-taking",
+ "score": 12,
+ "outlets": 2,
+ "tech": 6,
+ "my": false,
+ "age_h": 5.1,
+ "headline": "AI start-up Plaud, which runs note-taking platform, hit by cybersecurity incident in Singapore",
+ "first_seen": "2027-01-01T02:33:00+00:00",
+ "sources": [
+  {
+   "outlet": "Straits Times Tech",
+   "title": "AI start-up Plaud, which runs note-taking platform, hit by cybersecurity incident in Singapore",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZDltaHpvOHRMc250OWtya0dkbkdkbVppYnU0cEl6ZHNRakp2N203QUF1OTJYeFhVSWJEWlpLZlJpYV9fVmliVmh5OG5rZWUxNERwTEhNWE03U2pmSWQzX3ZZOGhCTmZ0VUFJOW53cVJpdWt2RXVPdlVIRjMwRHpyRW1ocy1RNXRkTzVGZXg3TS1qYWdyaUZLcjZDdDVtV2p0TktpQ0wyaDhsX0RyU2tpU091cm55X1hreEdDeTc3OVhkN3lGWDVEWjZ5aHRfc0tkNXJvUkFxMjR0UVJ5N05kejdFQTJIX00?oc=5",
+   "date": "2027-01-01T02:33:00+00:00",
+   "summary": "AI start-up Plaud, which runs note-taking platform, hit by cybersecurity incident in Singapore The Straits Times",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.54
+  },
+  {
+   "outlet": "CNA Tech",
+   "title": "AI note-taking firm Plaud hit by cybersecurity incident; user data including recordings and transcripts accessed",
+   "url": "https://www.channelnewsasia.com/singapore/plaud-ai-start-up-cybersecurity-incident-6745676",
+   "date": "2027-01-01T07:34:00+00:00",
+   "summary": "Recordings, transcriptions and AI summaries belonging to a subset of its customers were accessed by an unauthorised actor, said Plaud.",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--LTPj2-vn--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-31T125535Z_1_LYNXMPEMBU0KY_RTROPTP_3_NETHERLANDS-CYBERSECURITY-COURT.JPG?itok=MkU0Rdeo",
+   "readable": true,
+   "rel": 0.54
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "AI note-taking firm Plaud breached; customer recordings and summaries accessed by unauthorised actor.",
+  "outlets": 2
+ }
+}

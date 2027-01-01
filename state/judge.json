@@ -1,11 +1,4 @@
 {
- "australian-impacted-incident-security-systems": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 3,
-  "reason": "Aldi Australia hit by security incident affecting apps and systems amid cyberattack wave.",
-  "outlets": 2
- },
  "advice-beauty-but-give-good": {
   "breaking": false,
   "type": "analysis",
@@ -2098,5 +2091,12 @@
   "audience_fit": 2,
   "reason": "MP's warning about UK datacentre policy risks; opinion-style, no concrete new event.",
   "outlets": 1
+ },
+ "cybersecurity-incident-platform-singapore-taking": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 3,
+  "reason": "AI note-taking firm Plaud breached; customer recordings and summaries accessed by unauthorised actor.",
+  "outlets": 2
  }
 }

@@ -1,13 +1,6 @@
 {
- "generated_myt": "2027-01-01T15:35+08:00",
+ "generated_myt": "2027-01-01T15:41+08:00",
  "top": [
-  {
-   "key": "emergency-escalating-governor-response-virginia",
-   "headline": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
-   "score": 34,
-   "bar": 12,
-   "outlets": 6
-  },
   {
    "key": "discovered-recently-researchers-vulnerabilities-weaponize",
    "headline": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
@@ -19,6 +12,13 @@
    "key": "anthropic-incidents-practices-privacy-vendor",
    "headline": "Anthropic to audit data practices, vendor ties after privacy incidents",
    "score": 31,
+   "bar": 12,
+   "outlets": 5
+  },
+  {
+   "key": "declares-emergency-escalating-governor-virginia",
+   "headline": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
+   "score": 30,
    "bar": 12,
    "outlets": 5
   },

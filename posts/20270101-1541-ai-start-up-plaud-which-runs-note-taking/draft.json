@@ -1,0 +1,87 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single standalone fact is that Plaud's AWS cloud storage was accessed and customer recordings, transcriptions and summaries were accessed.",
+ "slide_plan_reason": "One fact: Plaud says an unauthorised actor accessed customer recordings, transcriptions and AI summaries.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Plaud 客户录音\n与转录被未授权\n人士访问",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "CNA",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Plaud AI voice recorder",
+   "bg_query": "Plaud Amazon Web Services cloud",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "新加坡，1月1日 —— AI note-taking 公司 Plaud 表示，部分客户的录音、转录和 AI 摘要被未授权人士访问。",
+  "Plaud 在 12月31日的网站通告中说，12月15日在其 Amazon Web Services (AWS) cloud storage 的“有限部分”发现潜在未授权活动。",
+  "Plaud 表示，12月31日发现部分客户 workspace 的文件受到影响。公司称，受影响的信息因人而异，目前没有证据显示这些数据被滥用。",
+  "Plaud 说已展开调查、切断未授权访问、通知执法部门，并聘请独立 cybersecurity 专家。公司称，专家已确认 AWS cloud storage 的未授权访问已修复，Plaud devices 依然安全。",
+  "Plaud 是一家美国 AI note-taking 公司，亚太区总部设在新加坡。",
+  "来源：CNA"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#网络安全"
+ ],
+ "facts": [
+  {
+   "claim": "Plaud said recordings, transcriptions and AI summaries of a subset of customers were accessed by an unauthorised actor",
+   "verbatim": "certain recordings, transcriptions, and AI summaries belonging to a subset of our customers were accessed by the unauthorised actor",
+   "url": "https://www.channelnewsasia.com/singapore/plaud-ai-start-up-cybersecurity-incident-6745676"
+  },
+  {
+   "claim": "Notice on Dec 31 said potential unauthorised activity detected in AWS cloud storage on Dec 15",
+   "verbatim": "In a notice on its website on Thursday (Dec 31), Plaud said it detected potential unauthorised activity in a \"limited portion\" of its Amazon Web Services (AWS) cloud storage on Dec 15.",
+   "url": "https://www.channelnewsasia.com/singapore/plaud-ai-start-up-cybersecurity-incident-6745676"
+  },
+  {
+   "claim": "Certain files of a subset of customer workspaces were affected",
+   "verbatim": "it found that certain files belonging to a subset of its customer workspaces were affected by this incident.",
+   "url": "https://www.channelnewsasia.com/singapore/plaud-ai-start-up-cybersecurity-incident-6745676"
+  },
+  {
+   "claim": "No evidence of misuse",
+   "verbatim": "To date, we have no evidence that the affected data has been misused in any way.",
+   "url": "https://www.channelnewsasia.com/singapore/plaud-ai-start-up-cybersecurity-incident-6745676"
+  },
+  {
+   "claim": "Plaud response actions",
+   "verbatim": "promptly launched an investigation, shut down the unauthorised access, notified law enforcement and hired independent cybersecurity experts",
+   "url": "https://www.channelnewsasia.com/singapore/plaud-ai-start-up-cybersecurity-incident-6745676"
+  },
+  {
+   "claim": "Access remediated and devices secure",
+   "verbatim": "your Plaud devices remain secure and Plaud's global operations have continued without disruption.",
+   "url": "https://www.channelnewsasia.com/singapore/plaud-ai-start-up-cybersecurity-incident-6745676"
+  },
+  {
+   "claim": "Experts confirmed remediation",
+   "verbatim": "Our independent cybersecurity experts have also confirmed that the unauthorised access to our AWS cloud storage has been remediated",
+   "url": "https://www.channelnewsasia.com/singapore/plaud-ai-start-up-cybersecurity-incident-6745676"
+  },
+  {
+   "claim": "Plaud is American with APAC HQ in Singapore",
+   "verbatim": "Plaud, an American AI note-taking company, has its Asia-Pacific headquarters in Singapore.",
+   "url": "https://www.channelnewsasia.com/singapore/plaud-ai-start-up-cybersecurity-incident-6745676"
+  }
+ ]
+}
