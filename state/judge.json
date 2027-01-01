@@ -1,11 +1,4 @@
 {
- "cheating-results-sparked-stunning-suspicions": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Human-interest feature on Korean exam pressure and a death; AI cheating only tangential.",
-  "outlets": 1
- },
  "asked-calls.-happened-make-phone": {
   "breaking": false,
   "type": "analysis",
@@ -2098,5 +2091,12 @@
   "audience_fit": 4,
   "reason": "New data breach at Italian utility A2A, described as AI-assisted cyberattack, reported by Reuters.",
   "outlets": 4
+ },
+ "branch-children-educates-prepares-school": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Feature on AI school group planning London branch; not major new event.",
+  "outlets": 1
  }
 }
