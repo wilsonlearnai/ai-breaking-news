@@ -1,5 +1,5 @@
 {
- "generated_myt": "2027-01-01T19:22:37+08:00",
+ "generated_myt": "2027-01-01T19:22:45+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53131174321",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20270101-1920-new-york-s-ai-safety-law-takes-effect-re"
   },
   "publisher": {
-   "status": "ok",
-   "last_myt": "2027-01-01T15:42:55+08:00",
+   "status": "held",
+   "last_myt": "2027-01-01T19:22:45+08:00",
    "secs": null,
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhpSqdBD15a/",
-   "story_id": "20270101-1541-ai-start-up-plaud-which-runs-note-taking"
+   "action": "Telegram sent; not posted (held)",
+   "story_id": "20270101-1920-new-york-s-ai-safety-law-takes-effect-re"
   }
  },
  "history": [
-  {
-   "at": "2027-01-01T03:36:08+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 14.7,
-   "story_id": null
-  },
   {
    "at": "2027-01-01T04:16:27+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "Held: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'If you build the most powerful technology on the p' (translate it",
    "secs": 5.3,
+   "story_id": "20270101-1920-new-york-s-ai-safety-law-takes-effect-re"
+  },
+  {
+   "at": "2027-01-01T19:22:45+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20270101-1920-new-york-s-ai-safety-law-takes-effect-re"
   }
  ]
