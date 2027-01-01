@@ -1,5 +1,5 @@
 {
- "generated_myt": "2027-01-01T19:41+08:00",
+ "generated_myt": "2027-01-01T19:45+08:00",
  "top": [
   {
    "key": "discovered-recently-researchers-vulnerabilities-weaponize",
@@ -16,23 +16,23 @@
    "outlets": 5
   },
   {
-   "key": "declares-emergency-escalating-governor-response",
+   "key": "emergency-escalating-governor-response-virginia",
    "headline": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
    "score": 30,
    "bar": 12,
    "outlets": 5
   },
   {
-   "key": "billion-center-energy-hyperscaler-invest",
-   "headline": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
-   "score": 25,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
    "key": "critical-developers-incidents-requiring-within",
    "headline": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
-   "score": 23.5,
+   "score": 23.4,
+   "bar": 12,
+   "outlets": 3
+  },
+  {
+   "key": "billion-center-energy-hyperscaler-invest",
+   "headline": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
+   "score": 21,
    "bar": 12,
    "outlets": 3
   }
