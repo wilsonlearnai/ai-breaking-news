@@ -1,23 +1,17 @@
 {
- "generated_myt": "2027-01-01T08:41+08:00",
+ "generated_myt": "2027-01-01T09:36+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2027-01-01T08:40+08:00",
- "runs_24h": 291,
+ "last_run_myt": "2027-01-01T09:35+08:00",
+ "runs_24h": 290,
  "failed_runs_24h": 1,
- "avg_gap_min": 4.9,
+ "avg_gap_min": 5.0,
  "max_gap_min": 10.0,
  "stories_24h": {
-  "held": 3,
-  "ready": 8
+  "ready": 8,
+  "held": 2
  },
  "stories": [
-  {
-   "at": "2026-12-31T09:11+08:00",
-   "status": "held",
-   "headline": "Australia's Woolworths loses $647 million in sales to cyberattacks, recovery underway",
-   "why": "Reviewer: slide 1 bad_photo: The photo shows a \"Woolworths Food\" store with a low-quality, street-view look. This branding is the South African Woolworths chain, not the Australian supermarket group in the story. It looks like a Street View screenshot and is not a clear picture of the company in the news."
-  },
   {
    "at": "2026-12-31T09:40+08:00",
    "status": "ready",
