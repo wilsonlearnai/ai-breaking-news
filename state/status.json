@@ -1,14 +1,14 @@
 {
- "generated_myt": "2027-01-01T19:23+08:00",
+ "generated_myt": "2027-01-01T20:21+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2027-01-01T19:20+08:00",
+ "last_run_myt": "2027-01-01T20:20+08:00",
  "runs_24h": 291,
  "failed_runs_24h": 1,
  "avg_gap_min": 4.9,
  "max_gap_min": 10.0,
  "stories_24h": {
-  "held": 4,
+  "held": 5,
   "ready": 6
  },
  "stories": [
@@ -71,10 +71,14 @@
    "status": "held",
    "headline": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
    "why": "HOLD: - caption has an untranslated English phrase: 'If you build the most powerful technology on the p' (translate it into Chinese) | Reviewer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'If you build the most powerful technology on the p' (translate it into Chinese)"
+  },
+  {
+   "at": "2027-01-01T19:35+08:00",
+   "status": "held",
+   "headline": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "why": "Reviewer: slide 1 bad_photo: The front image is a futuristic white curved architectural rendering (from archdaily). It is not OpenAI's headquarters and has nothing to do with the AI safety-reporting story. It is pasted over the Albany Capitol background, so the result looks like a ghosted, cluttered double im"
   }
  ],
- "failing_feeds": {
-  "The Star": "HTTP Error 404: Not Found"
- },
+ "failing_feeds": {},
  "open_problems": {}
 }
