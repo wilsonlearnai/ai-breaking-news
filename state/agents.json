@@ -1,12 +1,12 @@
 {
- "generated_myt": "2027-01-01T19:41:36+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53133315065",
+ "generated_myt": "2027-01-01T20:16:34+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53137028695",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2027-01-01T19:41:36+08:00",
-   "secs": 14.0,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Steady growth or rough landing? Wha: not breaking, analysis, fit 2, 1 outlet(s) | Risks for economy a",
+   "last_myt": "2027-01-01T20:16:34+08:00",
+   "secs": 22.7,
+   "action": "31/32 feeds ok · 2 candidate(s), AI judge: none approved | Steady growth or rough landing? Wha: not breaking, analysis, fit 2, 1 outlet(s) | Risks for economy a",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2027-01-01T06:08:13+08:00",
-   "agent": "scout",
-   "status": "skipped",
-   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
-   "secs": 561.9,
-   "story_id": null
-  },
   {
    "at": "2027-01-01T06:41:08+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Steady growth or rough landing? Wha: not breaking, analysis, fit 2, 1 outlet(s) | Risks for economy a",
    "secs": 14.0,
+   "story_id": null
+  },
+  {
+   "at": "2027-01-01T20:16:34+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "31/32 feeds ok · 2 candidate(s), AI judge: none approved | Steady growth or rough landing? Wha: not breaking, analysis, fit 2, 1 outlet(s) | Risks for economy a",
+   "secs": 22.7,
    "story_id": null
   }
  ]
