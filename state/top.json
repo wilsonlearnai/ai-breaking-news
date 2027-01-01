@@ -1,8 +1,8 @@
 {
- "generated_myt": "2027-01-01T11:25+08:00",
+ "generated_myt": "2027-01-01T11:35+08:00",
  "top": [
   {
-   "key": "declares-emergency-escalating-response-virginia",
+   "key": "declares-emergency-escalating-governor-response",
    "headline": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
    "score": 34,
    "bar": 12,
@@ -18,7 +18,7 @@
   {
    "key": "anthropic-incidents-practices-privacy-vendor",
    "headline": "Anthropic to audit data practices, vendor ties after privacy incidents",
-   "score": 26.8,
+   "score": 26.6,
    "bar": 12,
    "outlets": 4
   },
