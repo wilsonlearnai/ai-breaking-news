@@ -1,17 +1,17 @@
 {
- "generated_myt": "2027-01-02T07:05+08:00",
+ "generated_myt": "2027-01-02T07:10+08:00",
  "top": [
-  {
-   "key": "assisted-customer-cyberattack-italian-utility",
-   "headline": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
-   "score": 30,
-   "bar": 12,
-   "outlets": 5
-  },
   {
    "key": "anthropic-incidents-practices-privacy-vendor",
    "headline": "Anthropic to audit data practices, vendor ties after privacy incidents",
    "score": 27,
+   "bar": 12,
+   "outlets": 4
+  },
+  {
+   "key": "assisted-customer-cyberattack-italian-utility",
+   "headline": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
+   "score": 26,
    "bar": 12,
    "outlets": 4
   },
@@ -23,7 +23,7 @@
    "outlets": 4
   },
   {
-   "key": "house-incoming-jeffries-pause-speaker",
+   "key": "house-incoming-jeffries-speaker-urges",
    "headline": "Incoming US House speaker Jeffries urges AI pause, FT reports",
    "score": 20,
    "bar": 12,
