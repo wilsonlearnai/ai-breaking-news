@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "01 JAN 2027",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "纽约AI安全法\n正式生效\n事故72小时内报",
+   "layout": "poster",
+   "source": "CNA Tech",
+   "cutout_kind": "person",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20270101-1920-new-york-s-ai-safety-law-takes-effect-re/face_KathyHochul.jpg",
+   "credit": "图片：Wikimedia Commons",
+   "_src": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Kathy_Hochul_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "crop": [
+    100,
+    50,
+    15
+   ]
+  }
+ ]
+}

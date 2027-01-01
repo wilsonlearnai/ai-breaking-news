@@ -1,0 +1,83 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The 72-hour incident reporting requirement is the single concrete fact of the law taking effect.",
+ "slide_plan_reason": "One poster: New York's AI safety law is in force with a 72-hour reporting rule.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "纽约AI安全法\n正式生效\n事故72小时内报",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "Kathy_Hochul",
+   "source": "CNA / Reuters",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Kathy Hochul New York governor",
+   "bg_query": "New York State Capitol Albany",
+   "front_kind": "person"
+  }
+ ],
+ "caption_lines": [
+  "华盛顿，1月1日 —— 纽约州长 Kathy Hochul 表示，在纽约营运的 frontier AI 开发商现须在 72 小时内向州政府机构报告重大安全事故。",
+  "开发商在发布新的或有重大差异的 model 时，也须公布透明度报告。这些要求随纽约州的《负责任 AI 安全与教育法》生效而实施。",
+  "据 Hochul 办公室表示，Anthropic、Alphabet 旗下 Google、Meta、Microsoft、OpenAI 和 SpaceX 已完成注册。",
+  "首次违规的罚款最高 US$1M，之后的违规最高 US$3M。",
+  "「If you build the most powerful technology on the planet, you have the responsibility to keep people safe, and report out when something goes dangerously wrong.」Hochul 在声明中说。",
+  "此前，Hochul 在 2025 年 12 月与议员协商修改后签署了该法案。",
+  "来源：CNA / Reuters"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#AI监管"
+ ],
+ "facts": [
+  {
+   "claim": "Developers must report critical incidents within 72 hours",
+   "verbatim": "Frontier artificial intelligence developers operating in New York are now required to report critical safety incidents to a state agency within 72 hours",
+   "url": "https://www.channelnewsasia.com/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-incidents-within-72-hours-6745791"
+  },
+  {
+   "claim": "Transparency reports for new models; Hochul said it",
+   "verbatim": "and to publish transparency reports when they release new or substantially different models, Governor Kathy Hochul said on Friday.",
+   "url": "https://www.channelnewsasia.com/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-incidents-within-72-hours-6745791"
+  },
+  {
+   "claim": "Companies registered",
+   "verbatim": "Anthropic, Alphabet's Google, Meta , Microsoft , OpenAI and SpaceX have already registered, the governor's office said.",
+   "url": "https://www.channelnewsasia.com/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-incidents-within-72-hours-6745791"
+  },
+  {
+   "claim": "Penalties",
+   "verbatim": "First-violation penalties are up to $1 million and up to $3 million for subsequent violations.",
+   "url": "https://www.channelnewsasia.com/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-incidents-within-72-hours-6745791"
+  },
+  {
+   "claim": "Hochul quote",
+   "verbatim": "If you build the most powerful technology on the planet, you have the responsibility to keep people safe, and report out when something goes dangerously wrong",
+   "url": "https://www.channelnewsasia.com/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-incidents-within-72-hours-6745791"
+  },
+  {
+   "claim": "Signing in December 2025",
+   "verbatim": "Hochul signed the bill in December 2025 after negotiating changes with lawmakers.",
+   "url": "https://www.channelnewsasia.com/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-incidents-within-72-hours-6745791"
+  },
+  {
+   "claim": "Law name and taking effect",
+   "verbatim": "The requirements took effect as the state’s Responsible AI Safety and Education Act went into force.",
+   "url": "https://www.channelnewsasia.com/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-incidents-within-72-hours-6745791"
+  }
+ ]
+}

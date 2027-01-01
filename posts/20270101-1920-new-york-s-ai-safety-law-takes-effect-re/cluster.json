@@ -1,0 +1,43 @@
+{
+ "key": "critical-developers-incidents-requiring-safety",
+ "score": 15.8,
+ "outlets": 2,
+ "tech": 3,
+ "my": false,
+ "age_h": 0.2,
+ "headline": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+ "first_seen": "2027-01-01T11:10:12+00:00",
+ "sources": [
+  {
+   "outlet": "CNA Tech",
+   "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+   "url": "https://www.channelnewsasia.com/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-incidents-within-72-hours-6745791",
+   "date": "2027-01-01T11:10:12+00:00",
+   "summary": "",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--odPNe3gz--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2027-01-01T111012Z_1_LYNXMPEN0018R_RTROPTP_3_ITALY-CYBERSECURITY.JPG?itok=ALkgglSg",
+   "readable": true,
+   "rel": 1.0
+  },
+  {
+   "outlet": "Reuters",
+   "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU5UOW9acFZRLXJWbGl4NGtGWU1haThZUWsyZUJvTnZiUmZQcXA3cjZqcFhycjVqWFpVaE1RbzdLMkpVbXQ3bEt5WXZ6M1dTaXVLS0tXM3MxY3U1Qi01NlkyMzNjTzVHcEk1bEk5YmNsX3F0d0VxUG90ZGRyeEFwTG9ESkxMQkp6N0JsLUZVN0h2aFZsTldfS05hME1icVMyQloxcDJsWVktT3l0RkdLaGFEbGJKZWtyUlhtTkdEZ29mMW40?oc=5",
+   "date": "2027-01-01T11:10:31+00:00",
+   "summary": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours Reuters",
+   "image_url": "",
+   "readable": false,
+   "rel": 1.0
+  }
+ ],
+ "lane": "multi",
+ "bar": 12,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "New York AI safety law now in effect; developers must report critical incidents within 72 hours.",
+  "outlets": 2
+ }
+}

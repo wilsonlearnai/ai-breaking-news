@@ -1,41 +1,41 @@
 {
- "generated_myt": "2027-01-01T18:01:31+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53122706417",
+ "generated_myt": "2027-01-01T19:22:37+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53131174321",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2027-01-01T18:01:31+08:00",
-   "secs": 19.1,
-   "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Some purchases in the Claude iOS ap: not breaking, security, fit 2, 1 outlet(s) | Steady growth or ro",
-   "story_id": null
+   "last_myt": "2027-01-01T19:21:21+08:00",
+   "secs": 23.3,
+   "action": "Picked: New York’s AI safety law takes effect, requiring developers to report critical incidents w (2 outlet(s), AI: policy 4/5)",
+   "story_id": "20270101-1920-new-york-s-ai-safety-law-takes-effect-re"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2027-01-01T15:41:57+08:00",
-   "secs": 10.6,
-   "action": "Wrote 1 poster + caption (numbers · The single standalone fact is that Plaud's AWS cloud storage was accessed and customer recordings, t · One fact: Plaud says ",
-   "story_id": "20270101-1541-ai-start-up-plaud-which-runs-note-taking"
+   "last_myt": "2027-01-01T19:22:23+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20270101-1920-new-york-s-ai-safety-law-takes-effect-re"
   },
   "checker": {
-   "status": "ok",
-   "last_myt": "2027-01-01T15:41:57+08:00",
+   "status": "held",
+   "last_myt": "2027-01-01T19:22:23+08:00",
    "secs": 0.0,
-   "action": "All facts found in sources",
-   "story_id": "20270101-1541-ai-start-up-plaud-which-runs-note-taking"
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'If you build the most powerful technology on the p' (translate it into Chinese)",
+   "story_id": "20270101-1920-new-york-s-ai-safety-law-takes-effect-re"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2027-01-01T15:42:28+08:00",
-   "secs": 23.8,
+   "last_myt": "2027-01-01T19:22:08+08:00",
+   "secs": 9.4,
    "action": "Rendered 1 slides",
-   "story_id": "20270101-1541-ai-start-up-plaud-which-runs-note-taking"
+   "story_id": "20270101-1920-new-york-s-ai-safety-law-takes-effect-re"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2027-01-01T15:42:33+08:00",
-   "secs": 4.6,
-   "action": "Looks good",
-   "story_id": "20270101-1541-ai-start-up-plaud-which-runs-note-taking"
+   "status": "held",
+   "last_myt": "2027-01-01T19:22:37+08:00",
+   "secs": 5.3,
+   "action": "Held: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'If you build the most powerful technology on the p' (translate it",
+   "story_id": "20270101-1920-new-york-s-ai-safety-law-takes-effect-re"
   },
   "publisher": {
    "status": "ok",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2027-01-01T03:31:35+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ repor (2 outlet(s), AI: deal 3/5)",
-   "secs": 27.4,
-   "story_id": "20270101-0331-faa-finalizes-deal-for-potential-10-stak"
-  },
-  {
-   "at": "2027-01-01T03:31:52+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The single fact is the FAA deal that could give the government up to a 10% stake in Air Space Intell · One poster states the",
-   "secs": 12.0,
-   "story_id": "20270101-0331-faa-finalizes-deal-for-potential-10-stak"
-  },
-  {
-   "at": "2027-01-01T03:31:52+08:00",
-   "agent": "checker",
-   "status": "ok",
-   "action": "All facts found in sources",
-   "secs": 0.0,
-   "story_id": "20270101-0331-faa-finalizes-deal-for-potential-10-stak"
-  },
-  {
-   "at": "2027-01-01T03:32:25+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 22.3,
-   "story_id": "20270101-0331-faa-finalizes-deal-for-potential-10-stak"
-  },
-  {
-   "at": "2027-01-01T03:32:30+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: The background is a photo of a wall plaque with the text \"...E INTELLIGEN...\" cut off at the right ed",
-   "secs": 5.7,
-   "story_id": "20270101-0331-faa-finalizes-deal-for-potential-10-stak"
-  },
-  {
-   "at": "2027-01-01T03:32:37+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20270101-0331-faa-finalizes-deal-for-potential-10-stak"
-  },
-  {
-   "at": "2027-01-01T03:32:54+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Fixed after 1 rewrite",
-   "secs": 3.4,
-   "story_id": "20270101-0331-faa-finalizes-deal-for-potential-10-stak"
-  },
-  {
-   "at": "2027-01-01T03:33:16+08:00",
-   "agent": "publisher",
-   "status": "ok",
-   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/Dhn_KX9jQPL/",
-   "secs": null,
-   "story_id": "20270101-0331-faa-finalizes-deal-for-potential-10-stak"
-  },
   {
    "at": "2027-01-01T03:36:08+08:00",
    "agent": "scout",
@@ -525,6 +461,70 @@
    "action": "32/32 feeds ok · 3 candidate(s), AI judge: none approved | Some purchases in the Claude iOS ap: not breaking, security, fit 2, 1 outlet(s) | Steady growth or ro",
    "secs": 19.1,
    "story_id": null
+  },
+  {
+   "at": "2027-01-01T19:21:21+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: New York’s AI safety law takes effect, requiring developers to report critical incidents w (2 outlet(s), AI: policy 4/5)",
+   "secs": 23.3,
+   "story_id": "20270101-1920-new-york-s-ai-safety-law-takes-effect-re"
+  },
+  {
+   "at": "2027-01-01T19:21:42+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The 72-hour incident reporting requirement is the single concrete fact of the law taking effect. · One poster: New York's AI",
+   "secs": 15.9,
+   "story_id": "20270101-1920-new-york-s-ai-safety-law-takes-effect-re"
+  },
+  {
+   "at": "2027-01-01T19:21:42+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'Responsible AI Safety and Education Act' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20270101-1920-new-york-s-ai-safety-law-takes-effect-re"
+  },
+  {
+   "at": "2027-01-01T19:22:08+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 9.4,
+   "story_id": "20270101-1920-new-york-s-ai-safety-law-takes-effect-re"
+  },
+  {
+   "at": "2027-01-01T19:22:14+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'Responsible AI Safety and Education Act' (tran",
+   "secs": 6.2,
+   "story_id": "20270101-1920-new-york-s-ai-safety-law-takes-effect-re"
+  },
+  {
+   "at": "2027-01-01T19:22:23+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20270101-1920-new-york-s-ai-safety-law-takes-effect-re"
+  },
+  {
+   "at": "2027-01-01T19:22:23+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: 'If you build the most powerful technology on the p' (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20270101-1920-new-york-s-ai-safety-law-takes-effect-re"
+  },
+  {
+   "at": "2027-01-01T19:22:37+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Held: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'If you build the most powerful technology on the p' (translate it",
+   "secs": 5.3,
+   "story_id": "20270101-1920-new-york-s-ai-safety-law-takes-effect-re"
   }
  ]
 }

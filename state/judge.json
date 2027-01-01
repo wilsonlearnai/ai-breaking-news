@@ -1,11 +1,4 @@
 {
- "advice-beauty-but-give-good": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 2,
-  "reason": "Feature-style personal experiment with AI chatbots for beauty advice; not a new event.",
-  "outlets": 1
- },
  "agencies-disclose-fashion-generated-modelling": {
   "breaking": false,
   "type": "analysis",
@@ -2097,6 +2090,13 @@
   "type": "security",
   "audience_fit": 3,
   "reason": "AI note-taking firm Plaud breached; customer recordings and summaries accessed by unauthorised actor.",
+  "outlets": 2
+ },
+ "critical-developers-incidents-requiring-safety": {
+  "breaking": true,
+  "type": "policy",
+  "audience_fit": 4,
+  "reason": "New York AI safety law now in effect; developers must report critical incidents within 72 hours.",
   "outlets": 2
  }
 }

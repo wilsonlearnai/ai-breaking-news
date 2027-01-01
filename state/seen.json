@@ -1,10 +1,5 @@
 [
  {
-  "key": "angers-despite-lawmakers-overhaul-testimony",
-  "headline": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-  "at": "2026-12-11T19:20+08:00"
- },
- {
   "key": "backed-billion-financing-scrambling-signed",
   "headline": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
   "at": "2026-12-11T20:25+08:00"
@@ -1498,5 +1493,10 @@
   "key": "cybersecurity-incident-platform-singapore-taking",
   "headline": "AI start-up Plaud, which runs note-taking platform, hit by cybersecurity incident in Singapore",
   "at": "2027-01-01T15:41+08:00"
+ },
+ {
+  "key": "critical-developers-incidents-requiring-safety",
+  "headline": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+  "at": "2027-01-01T19:20+08:00"
  }
 ]

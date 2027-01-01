@@ -2189,5 +2189,12 @@
   "status": "ready",
   "headline": "AI start-up Plaud, which runs note-taking platform, hit by cybersecurity incident in Singapore",
   "why": ""
+ },
+ {
+  "id": "20270101-1920-new-york-s-ai-safety-law-takes-effect-re",
+  "at": "2027-01-01T19:20+08:00",
+  "status": "held",
+  "headline": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+  "why": "HOLD: - caption has an untranslated English phrase: 'If you build the most powerful technology on the p' (translate it into Chinese) | Reviewer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'If you build the most powerful technology on the p' (translate it into Chinese)"
  }
 ]
