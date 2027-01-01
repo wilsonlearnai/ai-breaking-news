@@ -2078,13 +2078,6 @@
   "reason": "FAA finalizes deal for possible 10% stake in AI aviation startup, per WSJ.",
   "outlets": 2
  },
- "2026-fourth-stocks-straight-stumble": {
-  "breaking": true,
-  "type": "market",
-  "audience_fit": 3,
-  "reason": "Wall Street ends 2026 with a fourth straight daily fall, driven by worries over the AI boom's durability.",
-  "outlets": 2
- },
  "declares-emergency-escalating-governor-response": {
   "breaking": true,
   "type": "policy",
@@ -2098,5 +2091,12 @@
   "audience_fit": 3,
   "reason": "Datadog resolved a network issue after an employee's credentials leaked; a security incident at a major tech firm.",
   "outlets": 2
+ },
+ "down-fourth-stocks-straight-stumble": {
+  "breaking": true,
+  "type": "market",
+  "audience_fit": 3,
+  "reason": "Wall Street ends 2026 down four days straight, with AI boom durability worries cited.",
+  "outlets": 4
  }
 }

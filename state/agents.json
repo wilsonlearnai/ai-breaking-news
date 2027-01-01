@@ -1,12 +1,12 @@
 {
- "generated_myt": "2027-01-01T09:06:25+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53066598448",
+ "generated_myt": "2027-01-01T11:21:32+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53081441483",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2027-01-01T09:06:25+08:00",
-   "secs": 31.8,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | US stocks stumble to end 2026, down: breaking, market, fit 3, 3 outlet(s) | Some purchases in the Cla",
+   "last_myt": "2027-01-01T11:21:32+08:00",
+   "secs": 36.8,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Some purchases in the Claude iOS ap: not breaking, security, fit 2, 1 outlet(s) | US stocks stumble t",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2027-01-01T00:07:04+08:00",
-   "agent": "reviewer",
-   "status": "ok",
-   "action": "Looks good",
-   "secs": 4.4,
-   "story_id": "20270101-0005-xcel-energy-signs-ai-data-center-power-d"
-  },
   {
    "at": "2027-01-01T00:07:26+08:00",
    "agent": "publisher",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | US stocks stumble to end 2026, down: breaking, market, fit 3, 3 outlet(s) | Some purchases in the Cla",
    "secs": 31.8,
+   "story_id": null
+  },
+  {
+   "at": "2027-01-01T11:21:32+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Some purchases in the Claude iOS ap: not breaking, security, fit 2, 1 outlet(s) | US stocks stumble t",
+   "secs": 36.8,
    "story_id": null
   }
  ]
