@@ -1,5 +1,5 @@
 {
- "generated_myt": "2027-01-02T03:20+08:00",
+ "generated_myt": "2027-01-02T03:25+08:00",
  "top": [
   {
    "key": "declares-emergency-escalating-governor-response",
@@ -16,7 +16,7 @@
    "outlets": 5
   },
   {
-   "key": "critical-developers-incidents-requiring-within",
+   "key": "critical-developers-effect-incidents-requiring",
    "headline": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
    "score": 28,
    "bar": 12,
@@ -30,9 +30,9 @@
    "outlets": 4
   },
   {
-   "key": "house-incoming-jeffries-speaker-urges",
+   "key": "house-incoming-jeffries-pause-speaker",
    "headline": "Incoming US House speaker Jeffries urges AI pause, FT reports",
-   "score": 22.3,
+   "score": 22.2,
    "bar": 12,
    "outlets": 3
   }
