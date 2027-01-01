@@ -1,12 +1,12 @@
 {
- "generated_myt": "2027-01-01T20:16:34+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53137028695",
+ "generated_myt": "2027-01-01T20:21:21+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53137578774",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2027-01-01T20:16:34+08:00",
-   "secs": 22.7,
-   "action": "31/32 feeds ok · 2 candidate(s), AI judge: none approved | Steady growth or rough landing? Wha: not breaking, analysis, fit 2, 1 outlet(s) | Risks for economy a",
+   "last_myt": "2027-01-01T20:21:21+08:00",
+   "secs": 23.1,
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Steady growth or rough landing? Wha: not breaking, analysis, fit 2, 1 outlet(s) | Risks for economy a",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2027-01-01T06:41:08+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: Datadog says partner network issue resolved after leak of employee's credentials (2 outlet(s), AI: security 3/5)",
-   "secs": 18.6,
-   "story_id": "20270101-0640-datadog-says-partner-network-issue-resol"
-  },
   {
    "at": "2027-01-01T06:41:26+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "31/32 feeds ok · 2 candidate(s), AI judge: none approved | Steady growth or rough landing? Wha: not breaking, analysis, fit 2, 1 outlet(s) | Risks for economy a",
    "secs": 22.7,
+   "story_id": null
+  },
+  {
+   "at": "2027-01-01T20:21:21+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Steady growth or rough landing? Wha: not breaking, analysis, fit 2, 1 outlet(s) | Risks for economy a",
+   "secs": 23.1,
    "story_id": null
   }
  ]
