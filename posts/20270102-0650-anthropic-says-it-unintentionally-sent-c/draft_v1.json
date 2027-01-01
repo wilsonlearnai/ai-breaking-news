@@ -1,0 +1,88 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The single fact is Anthropic admitting it sent Claude chat titles to Sift for more than two years.",
+ "slide_plan_reason": "One poster states Anthropic's admission and the more-than-two-years duration.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Anthropic 承认\n聊天标题误传\nSift 逾两年",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Verge / Engadget / Bloomberg",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Claude app on smartphone",
+   "bg_query": "Sift fraud prevention platform",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "1月2日 —— Anthropic 承认“无意中”将 Claude 的聊天标题和位置数据发送给第三方欺诈防范平台 Sift，时间超过两年。",
+  "Anthropic 表示，这次数据共享影响所有方案的用户，时间为 2024年6月至 2026年12月。受影响的包括 Claude 网页版和桌面版的聊天、project 及 artifact 标题。",
+  "Claude 手机 app 如获授权位置权限，2025年9月至 2026年7月期间可能也向 Sift 分享了位置信息。",
+  "「Sift 不需要所有这些数据，我们不应该发送。」Anthropic 在支持文章中说。",
+  "Anthropic 表示正与 Sift 合作删除相关数据，Sift 向其保证没有使用这些数据做训练。Anthropic 首席技术官 Rahul Patil 说，公司将发布隐私原则，并审查与供应商的关系及数据收集做法。",
+  "此前，Anthropic 刚从 Claude 桌面 app 移除名为“Umber Finch”的模块，该模块在后台收集用户设备信息。",
+  "来源：The Verge / Engadget / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Anthropic"
+ ],
+ "facts": [
+  {
+   "claim": "Anthropic said it unintentionally sent chat titles and location data to Sift for more than two years",
+   "verbatim": "Anthropic said it “unintentionally” sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+  },
+  {
+   "claim": "Quote from Anthropic update",
+   "verbatim": "Sift doesn’t need all this data, and we shouldn’t have sent it,",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+  },
+  {
+   "claim": "Impact on all plans June 2024 to December 2026",
+   "verbatim": "saying that this data sharing impacted users on all plans from June 2024 to December 2026.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+  },
+  {
+   "claim": "Mobile location shared Sept 2025 to July 2026",
+   "verbatim": "Claude’s mobile app may have shared location information with Sift between September 2025 and July 2026 if given location access.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+  },
+  {
+   "claim": "Working with Sift to delete data; Sift assured not used for training",
+   "verbatim": "The company says it’s working with Sift to delete all this information, adding that Sift “assured” Anthropic that it isn’t using the data for training.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+  },
+  {
+   "claim": "Patil to publish privacy principles and audit vendors",
+   "verbatim": "Patil says Anthropic is going to publish a set of privacy principles, as well as audit its relationship with vendors and its data collection practices.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+  },
+  {
+   "claim": "Umber Finch module removed earlier",
+   "verbatim": "The admission comes just days after Anthropic removed a “Umber Finch” module from the Claude desktop app that gathered information about users’ devices in the background.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+  },
+  {
+   "claim": "Titles of chat, project and artifact sent to Sift",
+   "verbatim": "chat, project and artifact titles were \"unintentionally\" sent to Sift, a vendor that it uses for fraud detection.",
+   "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/"
+  }
+ ]
+}

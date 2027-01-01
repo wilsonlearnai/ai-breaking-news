@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "summary": "The headline is fully readable and there are no layout or translation problems. One major problem: the photo uses a cut-off Anthropic wordmark (\\\"P\\\\C\\\") in the background, overlapped by a second logo card.",
+ "issues": [
+  {
+   "slide": 1,
+   "kind": "bad_photo",
+   "severity": "major",
+   "detail": "The picture is Anthropic wordmark signs. The background sign on the right is cut off and shows only a fragment reading \"P\\C\". The front card is a tilted logo overlapping the same sign, so it looks like a doubled or ghosted logo image.",
+   "fix": "Replace the picture with one clean image that has no cropped wordmark. Use a single full, uncropped Anthropic logo or a plain office or building photo, and remove the overlapping background sign."
+  }
+ ],
+ "by": "code+claude-sonnet-5-5"
+}

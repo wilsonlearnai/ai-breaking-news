@@ -1,11 +1,4 @@
 {
- "diplomacy-malaysia-national-resilience-strategy": {
-  "breaking": false,
-  "type": "analysis",
-  "audience_fit": 3,
-  "reason": "Opinion piece on national cyber strategy; refers to an earlier 3 November event, no new development.",
-  "outlets": 2
- },
  "attacks-australia-hackpocalypse-summer-taylor": {
   "breaking": false,
   "type": "analysis",
@@ -2098,5 +2091,12 @@
   "audience_fit": 5,
   "reason": "Anthropic apologizes for leaking Claude chat titles and location data to Sift for two years.",
   "outlets": 2
+ },
+ "anthropic-location-party-third-unintentionally": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Anthropic disclosed Claude chat titles and location data were sent to Sift for two years.",
+  "outlets": 3
  }
 }

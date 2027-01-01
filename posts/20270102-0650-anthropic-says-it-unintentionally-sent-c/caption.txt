@@ -1,0 +1,17 @@
+1月2日 —— Anthropic 承认“无意中”将 Claude 的聊天标题和位置数据发送给第三方欺诈防范平台 Sift，时间超过两年。
+
+Anthropic 表示，这次数据共享影响所有方案的用户，时间为 2024年6月至 2026年12月。受影响的包括 Claude 网页版和桌面版的聊天、project 及 artifact 标题。
+
+Claude 手机 app 如获授权位置权限，2025年9月至 2026年7月期间可能也向 Sift 分享了位置信息。
+
+「Sift 不需要所有这些数据，我们不应该发送。」Anthropic 在支持文章中说。
+
+Anthropic 表示正与 Sift 合作删除相关数据，Sift 向其保证没有使用这些数据做训练。Anthropic 首席技术官 Rahul Patil 说，公司将发布隐私原则，并审查与供应商的关系及数据收集做法。
+
+此前，Anthropic 刚从 Claude 桌面 app 移除名为“Umber Finch”的模块，该模块在后台收集用户设备信息。
+
+来源：The Verge / Engadget / Bloomberg
+
+图片：finance.yahoo.com 背景：Engadget
+
+#AI快讯 #Anthropic

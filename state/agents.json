@@ -1,41 +1,41 @@
 {
- "generated_myt": "2027-01-02T06:06:12+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53206650093",
+ "generated_myt": "2027-01-02T06:53:04+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53211966649",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2027-01-02T06:06:12+08:00",
-   "secs": 18.5,
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Inside the lobbying war over the US: not breaking, analysis, fit 2, 1 outlet(s) | How to speak AI: ‘m",
-   "story_id": null
+   "last_myt": "2027-01-02T06:51:16+08:00",
+   "secs": 20.4,
+   "action": "Picked: Anthropic says it ‘unintentionally’ sent chat and location data to a third party (3 outlet(s), AI: security 4/5)",
+   "story_id": "20270102-0650-anthropic-says-it-unintentionally-sent-c"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2027-01-02T04:21:49+08:00",
-   "secs": 15.8,
-   "action": "Wrote 1 poster + caption (numbers · Anthropic 自己承认的事实：聊天标题和位置数据传给 Sift 超过两年。 · 单一事实：Anthropic 承认无意中把 Claude 聊天标题传给 Sift 逾2年。)",
-   "story_id": "20270102-0420-anthropic-apologizes-for-sharing-claude"
+   "last_myt": "2027-01-02T06:52:28+08:00",
+   "secs": null,
+   "action": "Rewrote after review",
+   "story_id": "20270102-0650-anthropic-says-it-unintentionally-sent-c"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2027-01-02T04:21:49+08:00",
+   "last_myt": "2027-01-02T06:51:37+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20270102-0420-anthropic-apologizes-for-sharing-claude"
+   "story_id": "20270102-0650-anthropic-says-it-unintentionally-sent-c"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2027-01-02T04:22:22+08:00",
-   "secs": 17.8,
+   "last_myt": "2027-01-02T06:52:14+08:00",
+   "secs": 26.6,
    "action": "Rendered 1 slides",
-   "story_id": "20270102-0420-anthropic-apologizes-for-sharing-claude"
+   "story_id": "20270102-0650-anthropic-says-it-unintentionally-sent-c"
   },
   "reviewer": {
-   "status": "ok",
-   "last_myt": "2027-01-02T04:22:25+08:00",
-   "secs": 3.4,
-   "action": "Looks good",
-   "story_id": "20270102-0420-anthropic-apologizes-for-sharing-claude"
+   "status": "held",
+   "last_myt": "2027-01-02T06:53:04+08:00",
+   "secs": 4.9,
+   "action": "Held: slide 1 bad_photo: The picture is Anthropic wordmark signs. The background sign on the right is cut off and shows only a fragment reading \"P",
+   "story_id": "20270102-0650-anthropic-says-it-unintentionally-sent-c"
   },
   "publisher": {
    "status": "ok",
@@ -46,62 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2027-01-01T19:22:08+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 9.4,
-   "story_id": "20270101-1920-new-york-s-ai-safety-law-takes-effect-re"
-  },
-  {
-   "at": "2027-01-01T19:22:14+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'Responsible AI Safety and Education Act' (tran",
-   "secs": 6.2,
-   "story_id": "20270101-1920-new-york-s-ai-safety-law-takes-effect-re"
-  },
-  {
-   "at": "2027-01-01T19:22:23+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20270101-1920-new-york-s-ai-safety-law-takes-effect-re"
-  },
-  {
-   "at": "2027-01-01T19:22:23+08:00",
-   "agent": "checker",
-   "status": "held",
-   "action": "Held: HOLD: - caption has an untranslated English phrase: 'If you build the most powerful technology on the p' (translate it into Chinese)",
-   "secs": 0.0,
-   "story_id": "20270101-1920-new-york-s-ai-safety-law-takes-effect-re"
-  },
-  {
-   "at": "2027-01-01T19:22:37+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Held: slide 0 fact_check: Checker: caption has an untranslated English phrase: 'If you build the most powerful technology on the p' (translate it",
-   "secs": 5.3,
-   "story_id": "20270101-1920-new-york-s-ai-safety-law-takes-effect-re"
-  },
-  {
-   "at": "2027-01-01T19:22:45+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20270101-1920-new-york-s-ai-safety-law-takes-effect-re"
-  },
-  {
-   "at": "2027-01-01T19:26:06+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Steady growth or rough landing? Wha: not breaking, analysis, fit 2, 1 outlet(s) | Risks for economy a",
-   "secs": 18.4,
-   "story_id": null
-  },
   {
    "at": "2027-01-01T19:36:17+08:00",
    "agent": "scout",
@@ -525,6 +469,62 @@
    "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Inside the lobbying war over the US: not breaking, analysis, fit 2, 1 outlet(s) | How to speak AI: ‘m",
    "secs": 18.5,
    "story_id": null
+  },
+  {
+   "at": "2027-01-02T06:51:16+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Anthropic says it ‘unintentionally’ sent chat and location data to a third party (3 outlet(s), AI: security 4/5)",
+   "secs": 20.4,
+   "story_id": "20270102-0650-anthropic-says-it-unintentionally-sent-c"
+  },
+  {
+   "at": "2027-01-02T06:51:37+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The single fact is Anthropic admitting it sent Claude chat titles to Sift for more than two years. · One poster states Anthr",
+   "secs": 15.9,
+   "story_id": "20270102-0650-anthropic-says-it-unintentionally-sent-c"
+  },
+  {
+   "at": "2027-01-02T06:51:37+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20270102-0650-anthropic-says-it-unintentionally-sent-c"
+  },
+  {
+   "at": "2027-01-02T06:52:14+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 26.6,
+   "story_id": "20270102-0650-anthropic-says-it-unintentionally-sent-c"
+  },
+  {
+   "at": "2027-01-02T06:52:18+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 1 bad_photo: The photo is a phone screenshot of a Claude chat about a Notion website launch board. It has nothing",
+   "secs": 4.1,
+   "story_id": "20270102-0650-anthropic-says-it-unintentionally-sent-c"
+  },
+  {
+   "at": "2027-01-02T06:52:28+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20270102-0650-anthropic-says-it-unintentionally-sent-c"
+  },
+  {
+   "at": "2027-01-02T06:53:04+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Held: slide 1 bad_photo: The picture is Anthropic wordmark signs. The background sign on the right is cut off and shows only a fragment reading \"P",
+   "secs": 4.9,
+   "story_id": "20270102-0650-anthropic-says-it-unintentionally-sent-c"
   }
  ]
 }

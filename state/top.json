@@ -1,5 +1,5 @@
 {
- "generated_myt": "2027-01-02T06:46+08:00",
+ "generated_myt": "2027-01-02T06:50+08:00",
  "top": [
   {
    "key": "assisted-customer-cyberattack-italian-utility",
@@ -16,25 +16,25 @@
    "outlets": 4
   },
   {
-   "key": "critical-developers-effect-incidents-requiring",
+   "key": "critical-developers-incidents-requiring-within",
    "headline": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
    "score": 24,
    "bar": 12,
    "outlets": 4
   },
   {
-   "key": "house-incoming-jeffries-speaker-urges",
+   "key": "incoming-jeffries-pause-speaker-urges",
    "headline": "Incoming US House speaker Jeffries urges AI pause, FT reports",
    "score": 20,
    "bar": 12,
    "outlets": 3
   },
   {
-   "key": "attract-capital-funds-investments-sovereign",
-   "headline": "Sovereign funds cut US investments as Asia and AI attract more capital",
-   "score": 16,
+   "key": "anthropic-location-party-third-unintentionally",
+   "headline": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "score": 19,
    "bar": 12,
-   "outlets": 2
+   "outlets": 3
   }
  ]
 }

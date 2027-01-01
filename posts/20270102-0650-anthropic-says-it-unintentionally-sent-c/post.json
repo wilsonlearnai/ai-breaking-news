@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "date": "02 JAN 2027",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Anthropic 承认\n聊天标题误传\nSift 逾两年",
+   "layout": "poster",
+   "source": "The Verge / Engadget",
+   "cutout_kind": "place",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20270102-0650-anthropic-says-it-unintentionally-sent-c/web_ea48bc7f.jpg",
+   "credit": "图片：finance.yahoo.com",
+   "_src": "https://finance.yahoo.com/technology/ai/articles/anthropic-scrambles-win-back-trust-231700530.html",
+   "crop": [
+    100,
+    50,
+    50
+   ],
+   "bg": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20270102-0650-anthropic-says-it-unintentionally-sent-c/photo1.jpg",
+   "bg_credit": "背景：Engadget",
+   "_bg_src": "https://www.engadget.com/img/gallery/anthropic-says-some-user-data-was-unintentionally-sent-to-a-fraud-detection-vendor/l-intro-1798828277.jpg",
+   "cutout": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20270102-0650-anthropic-says-it-unintentionally-sent-c/cut_main.png"
+  }
+ ]
+}
