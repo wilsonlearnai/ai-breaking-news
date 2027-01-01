@@ -1,5 +1,5 @@
 {
- "generated_myt": "2027-01-01T23:08:38+08:00",
+ "generated_myt": "2027-01-01T23:08:49+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53156067371",
  "agents": {
   "scout": {
@@ -39,21 +39,13 @@
   },
   "publisher": {
    "status": "held",
-   "last_myt": "2027-01-01T22:33:29+08:00",
+   "last_myt": "2027-01-01T23:08:49+08:00",
    "secs": null,
    "action": "Telegram sent; not posted (held)",
-   "story_id": "20270101-2231-china-proposes-law-to-curb-runaway-ai-mo"
+   "story_id": "20270101-2306-italian-utility-a2a-says-customer-data-s"
   }
  },
  "history": [
-  {
-   "at": "2027-01-01T11:28:30+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20270101-1125-anthropic-to-audit-data-practices-vendor"
-  },
   {
    "at": "2027-01-01T11:31:21+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "held",
    "action": "Held: slide 1 bad_photo: The main picture is a close-up of the a2a logo and wordmark. The wordmark \"Reti Elettr...\" is cut off at the right edge,",
    "secs": 4.8,
+   "story_id": "20270101-2306-italian-utility-a2a-says-customer-data-s"
+  },
+  {
+   "at": "2027-01-01T23:08:49+08:00",
+   "agent": "publisher",
+   "status": "held",
+   "action": "Telegram sent; not posted (held)",
+   "secs": null,
    "story_id": "20270101-2306-italian-utility-a2a-says-customer-data-s"
   }
  ]
