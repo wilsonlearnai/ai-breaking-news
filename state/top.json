@@ -1,19 +1,12 @@
 {
- "generated_myt": "2027-01-02T12:01+08:00",
+ "generated_myt": "2027-01-02T12:05+08:00",
  "top": [
   {
-   "key": "house-incoming-jeffries-pause-speaker",
+   "key": "incoming-jeffries-pause-speaker-urges",
    "headline": "Incoming US House speaker Jeffries urges AI pause, FT reports",
    "score": 36,
    "bar": 12,
    "outlets": 6
-  },
-  {
-   "key": "anthropic-incidents-practices-privacy-vendor",
-   "headline": "Anthropic to audit data practices, vendor ties after privacy incidents",
-   "score": 26,
-   "bar": 12,
-   "outlets": 3
   },
   {
    "key": "assisted-customer-cyberattack-italian-utility",
@@ -23,7 +16,7 @@
    "outlets": 4
   },
   {
-   "key": "critical-developers-incidents-requiring-within",
+   "key": "critical-developers-effect-incidents-requiring",
    "headline": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
    "score": 24,
    "bar": 12,
@@ -35,6 +28,13 @@
    "score": 19,
    "bar": 12,
    "outlets": 3
+  },
+  {
+   "key": "anthropic-incidents-practices-privacy-vendor",
+   "headline": "Anthropic to audit data practices, vendor ties after privacy incidents",
+   "score": 18,
+   "bar": 12,
+   "outlets": 2
   }
  ]
 }
