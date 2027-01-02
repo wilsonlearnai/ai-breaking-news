@@ -1,41 +1,41 @@
 {
- "generated_myt": "2027-01-02T14:06:05+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53257856730",
+ "generated_myt": "2027-01-02T18:03:00+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53281737291",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2027-01-02T14:06:05+08:00",
-   "secs": 14.3,
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Domain experts: How industry experi: not breaking, analysis, fit 2, 1 outlet(s)",
-   "story_id": null
+   "last_myt": "2027-01-02T18:01:28+08:00",
+   "secs": 13.9,
+   "action": "Picked: Anthropic says it ‘unintentionally’ sent chat and location data to a third party (3 outlet(s), AI: security 4/5)",
+   "story_id": "20270102-1801-anthropic-says-it-unintentionally-sent-c"
   },
   "writer": {
    "status": "ok",
-   "last_myt": "2027-01-02T06:52:28+08:00",
+   "last_myt": "2027-01-02T18:02:43+08:00",
    "secs": null,
    "action": "Rewrote after review",
-   "story_id": "20270102-0650-anthropic-says-it-unintentionally-sent-c"
+   "story_id": "20270102-1801-anthropic-says-it-unintentionally-sent-c"
   },
   "checker": {
    "status": "ok",
-   "last_myt": "2027-01-02T06:51:37+08:00",
+   "last_myt": "2027-01-02T18:02:43+08:00",
    "secs": 0.0,
    "action": "All facts found in sources",
-   "story_id": "20270102-0650-anthropic-says-it-unintentionally-sent-c"
+   "story_id": "20270102-1801-anthropic-says-it-unintentionally-sent-c"
   },
   "designer": {
    "status": "ok",
-   "last_myt": "2027-01-02T06:52:14+08:00",
-   "secs": 26.6,
+   "last_myt": "2027-01-02T18:02:31+08:00",
+   "secs": 28.3,
    "action": "Rendered 1 slides",
-   "story_id": "20270102-0650-anthropic-says-it-unintentionally-sent-c"
+   "story_id": "20270102-1801-anthropic-says-it-unintentionally-sent-c"
   },
   "reviewer": {
-   "status": "held",
-   "last_myt": "2027-01-02T06:53:04+08:00",
-   "secs": 4.9,
-   "action": "Held: slide 1 bad_photo: The picture is Anthropic wordmark signs. The background sign on the right is cut off and shows only a fragment reading \"P",
-   "story_id": "20270102-0650-anthropic-says-it-unintentionally-sent-c"
+   "status": "ok",
+   "last_myt": "2027-01-02T18:03:00+08:00",
+   "secs": 3.6,
+   "action": "Fixed after 1 rewrite",
+   "story_id": "20270102-1801-anthropic-says-it-unintentionally-sent-c"
   },
   "publisher": {
    "status": "held",
@@ -46,70 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2027-01-01T19:38:26+08:00",
-   "agent": "publisher",
-   "status": "held",
-   "action": "Telegram sent; not posted (held)",
-   "secs": null,
-   "story_id": "20270101-1935-openai-anthropic-google-meta-and-other-a"
-  },
-  {
-   "at": "2027-01-01T19:41:36+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Steady growth or rough landing? Wha: not breaking, analysis, fit 2, 1 outlet(s) | Risks for economy a",
-   "secs": 14.0,
-   "story_id": null
-  },
-  {
-   "at": "2027-01-01T20:16:34+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "31/32 feeds ok · 2 candidate(s), AI judge: none approved | Steady growth or rough landing? Wha: not breaking, analysis, fit 2, 1 outlet(s) | Risks for economy a",
-   "secs": 22.7,
-   "story_id": null
-  },
-  {
-   "at": "2027-01-01T20:21:21+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 2 candidate(s), AI judge: none approved | Steady growth or rough landing? Wha: not breaking, analysis, fit 2, 1 outlet(s) | Risks for economy a",
-   "secs": 23.1,
-   "story_id": null
-  },
-  {
-   "at": "2027-01-01T21:06:12+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Risks for economy and environment i: not breaking, analysis, fit 2, 1 outlet(s)",
-   "secs": 14.7,
-   "story_id": null
-  },
-  {
-   "at": "2027-01-01T21:35:35+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "24/32 feeds ok · 1 candidate(s), AI judge: none approved | Risks for economy and environment i: not breaking, analysis, fit 2, 1 outlet(s)",
-   "secs": 543.4,
-   "story_id": null
-  },
-  {
-   "at": "2027-01-01T21:41:44+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Risks for economy and environment i: not breaking, analysis, fit 2, 1 outlet(s)",
-   "secs": 14.1,
-   "story_id": null
-  },
-  {
-   "at": "2027-01-01T22:06:02+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · no story above the bar",
-   "secs": 13.8,
-   "story_id": null
-  },
   {
    "at": "2027-01-01T22:31:37+08:00",
    "agent": "scout",
@@ -525,6 +461,70 @@
    "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Domain experts: How industry experi: not breaking, analysis, fit 2, 1 outlet(s)",
    "secs": 14.3,
    "story_id": null
+  },
+  {
+   "at": "2027-01-02T18:01:28+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "Picked: Anthropic says it ‘unintentionally’ sent chat and location data to a third party (3 outlet(s), AI: security 4/5)",
+   "secs": 13.9,
+   "story_id": "20270102-1801-anthropic-says-it-unintentionally-sent-c"
+  },
+  {
+   "at": "2027-01-02T18:01:48+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Wrote 1 poster + caption (numbers · The poster leads with the two-year span of Claude chat titles sent to Sift, which is a concrete numb · One fact stands on it",
+   "secs": 15.4,
+   "story_id": "20270102-1801-anthropic-says-it-unintentionally-sent-c"
+  },
+  {
+   "at": "2027-01-02T18:01:48+08:00",
+   "agent": "checker",
+   "status": "held",
+   "action": "Held: HOLD: - caption has an untranslated English phrase: \"Sift doesn't need all this data, and we shouldn't \" (translate it into Chinese)",
+   "secs": 0.0,
+   "story_id": "20270102-1801-anthropic-says-it-unintentionally-sent-c"
+  },
+  {
+   "at": "2027-01-02T18:02:31+08:00",
+   "agent": "designer",
+   "status": "ok",
+   "action": "Rendered 1 slides",
+   "secs": 28.3,
+   "story_id": "20270102-1801-anthropic-says-it-unintentionally-sent-c"
+  },
+  {
+   "at": "2027-01-02T18:02:35+08:00",
+   "agent": "reviewer",
+   "status": "held",
+   "action": "Sent back to Writer: slide 0 fact_check: Checker: caption has an untranslated English phrase: \"Sift doesn't need all this data, and we should",
+   "secs": 3.6,
+   "story_id": "20270102-1801-anthropic-says-it-unintentionally-sent-c"
+  },
+  {
+   "at": "2027-01-02T18:02:43+08:00",
+   "agent": "writer",
+   "status": "ok",
+   "action": "Rewrote after review",
+   "secs": null,
+   "story_id": "20270102-1801-anthropic-says-it-unintentionally-sent-c"
+  },
+  {
+   "at": "2027-01-02T18:02:43+08:00",
+   "agent": "checker",
+   "status": "ok",
+   "action": "All facts found in sources",
+   "secs": 0.0,
+   "story_id": "20270102-1801-anthropic-says-it-unintentionally-sent-c"
+  },
+  {
+   "at": "2027-01-02T18:03:00+08:00",
+   "agent": "reviewer",
+   "status": "ok",
+   "action": "Fixed after 1 rewrite",
+   "secs": 3.6,
+   "story_id": "20270102-1801-anthropic-says-it-unintentionally-sent-c"
   }
  ]
 }

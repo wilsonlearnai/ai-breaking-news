@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "date": "02 JAN 2027",
+  "kicker": "AI 快讯 · 全球",
+  "handle": "@news_beyondai"
+ },
+ "slides": [
+  {
+   "headline": "Anthropic 承认\nClaude 聊天标题\n传给 Sift 超2年",
+   "layout": "poster",
+   "source": "The Verge / Engadget",
+   "cutout_kind": "object",
+   "photo": "/home/runner/work/ai-breaking-news/ai-breaking-news/posts/20270102-1801-anthropic-says-it-unintentionally-sent-c/web_8b4d5e35.jpg",
+   "credit": "图片：abcnews.com",
+   "_src": "https://abcnews.com/Business/anthropic-public/story?id=138174650",
+   "crop": [
+    100,
+    50,
+    50
+   ]
+  }
+ ]
+}

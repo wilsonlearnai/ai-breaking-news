@@ -1,0 +1,83 @@
+{
+ "verdict": "post",
+ "skip_reason": "",
+ "region": "GL",
+ "is_allegation": false,
+ "format": "poster",
+ "arc": "numbers",
+ "arc_reason": "The poster leads with the two-year span of Claude chat titles sent to Sift, a concrete number.",
+ "slide_plan_reason": "One fact stands on its own: Anthropic admitted it sent Claude chat titles to Sift for more than two years.",
+ "slides": [
+  {
+   "purpose": "announcement",
+   "kicker": "",
+   "layout": "poster",
+   "headline": "Anthropic 承认\nClaude 聊天标题\n传给 Sift 超2年",
+   "size": 100,
+   "attr": "",
+   "body": [],
+   "rows": [],
+   "cols": [],
+   "events": [],
+   "teaser": "",
+   "face": "",
+   "source": "The Verge / Engadget",
+   "hero": "",
+   "sub": "",
+   "bg_wiki": "",
+   "front_query": "Claude app Anthropic",
+   "bg_query": "Anthropic headquarters San Francisco",
+   "front_kind": "object"
+  }
+ ],
+ "caption_lines": [
+  "1月2日 —— Anthropic 承认，Claude 的聊天标题和位置数据在“无意中”被发送给第三方防欺诈平台 Sift，时间超过两年。",
+  "Anthropic 表示，受影响的是 Claude 网页版和桌面版的 chat、project 和 artifact 标题，所有 plan 的用户都受影响，时间为 2024年6月至2026年12月。",
+  "Claude 手机 app 在用户开启位置权限的情况下，可能在 2025年9月至2026年7月期间向 Sift 分享了位置信息。",
+  "Anthropic 在支持文章中表示，Sift 不需要这么多数据，公司本不该发送这些数据。",
+  "Anthropic 说，Sift 已向公司保证没有用这些数据来训练。公司正与 Sift 一起删除相关数据，并审查与其他 vendor 的数据分享。",
+  "此前，Anthropic 刚从 Claude desktop app 移除一个名为“Umber Finch”的模块，该模块在后台收集用户设备信息。",
+  "来源：The Verge / Engadget / Bloomberg"
+ ],
+ "hashtags": [
+  "#AI快讯",
+  "#Anthropic"
+ ],
+ "facts": [
+  {
+   "claim": "Anthropic said it unintentionally sent chat titles and location data to Sift for more than two years",
+   "verbatim": "Anthropic said it “unintentionally” sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+  },
+  {
+   "claim": "Affected all plans, June 2024 to December 2026",
+   "verbatim": "saying that this data sharing impacted users on all plans from June 2024 to December 2026.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+  },
+  {
+   "claim": "Mobile location may have been shared Sept 2025 to July 2026",
+   "verbatim": "Claude’s mobile app may have shared location information with Sift between September 2025 and July 2026 if given location access.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+  },
+  {
+   "claim": "Anthropic said Sift doesn't need the data and it shouldn't have sent it",
+   "verbatim": "Sift doesn't need all this data, and we shouldn't have sent it,",
+   "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/"
+  },
+  {
+   "claim": "Sift assured no training use; deleting data",
+   "verbatim": "The company says it’s working with Sift to delete all this information, adding that Sift “assured” Anthropic that it isn’t using the data for training.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+  },
+  {
+   "claim": "Audit of vendors",
+   "verbatim": "The company is currently performing an audit on the data it shares will the rest of its vendors, according to the article",
+   "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/"
+  },
+  {
+   "claim": "Earlier removal of Umber Finch module",
+   "verbatim": "Anthropic removed a “Umber Finch” module from the Claude desktop app that gathered information about users’ devices in the background.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+  }
+ ]
+}

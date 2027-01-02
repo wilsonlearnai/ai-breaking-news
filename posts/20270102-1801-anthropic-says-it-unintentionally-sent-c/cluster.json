@@ -1,0 +1,53 @@
+{
+ "key": "anthropic-location-party-third-unintentionally",
+ "score": 19,
+ "outlets": 3,
+ "tech": 4,
+ "my": false,
+ "age_h": 17.1,
+ "headline": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+ "first_seen": "2027-01-01T16:56:47+00:00",
+ "sources": [
+  {
+   "outlet": "The Verge",
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "date": "2027-01-01T16:56:47+00:00",
+   "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]",
+   "image_url": "",
+   "readable": true,
+   "rel": 0.75
+  },
+  {
+   "outlet": "Engadget",
+   "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+   "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+   "date": "2027-01-01T22:36:00+00:00",
+   "summary": "Anthropic said the data includes chat titles, page addresses and device locations from various Claude apps.",
+   "image_url": "https://www.engadget.com/img/gallery/anthropic-says-some-user-data-was-unintentionally-sent-to-a-fraud-detection-vendor/l-intro-1798828277.jpg",
+   "readable": true,
+   "rel": 0.74
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+   "date": "2027-01-01T20:12:38+00:00",
+   "summary": "Anthropic PBC has apologized for sharing chat and location data with an outside vendor following two privacy incidents disclosed in recent days.",
+   "image_url": "",
+   "readable": false,
+   "rel": 0.65
+  }
+ ],
+ "lane": "multi",
+ "bar": 7.199999999999999,
+ "old_fast": false,
+ "fast_lane": false,
+ "judge": {
+  "breaking": true,
+  "type": "security",
+  "audience_fit": 4,
+  "reason": "Anthropic disclosed Claude chat titles and location data were sent to Sift for two years.",
+  "outlets": 3
+ }
+}

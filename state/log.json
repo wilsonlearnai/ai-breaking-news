@@ -2231,5 +2231,12 @@
   "status": "held",
   "headline": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
   "why": "Reviewer: slide 1 bad_photo: The picture is Anthropic wordmark signs. The background sign on the right is cut off and shows only a fragment reading \"P\\C\". The front card is a tilted logo overlapping the same sign, so it looks like a doubled or ghosted logo image."
+ },
+ {
+  "id": "20270102-1801-anthropic-says-it-unintentionally-sent-c",
+  "at": "2027-01-02T18:01+08:00",
+  "status": "ready",
+  "headline": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+  "why": "fixed by rewrite (first pass: HOLD: - caption has an untranslated English phrase: \"Sift doesn't need all this data, and we shouldn't \" (translate it into Chinese))"
  }
 ]
