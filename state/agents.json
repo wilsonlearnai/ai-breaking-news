@@ -1,12 +1,12 @@
 {
- "generated_myt": "2027-01-02T22:06:12+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53307947255",
+ "generated_myt": "2027-01-02T23:02:13+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53314284230",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2027-01-02T22:06:12+08:00",
-   "secs": 19.4,
-   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | The human touch: AI backlash fuels : not breaking, analysis, fit 1, 1 outlet(s)",
+   "last_myt": "2027-01-02T23:02:13+08:00",
+   "secs": 61.4,
+   "action": "31/32 feeds ok · 1 candidate(s), AI judge: none approved | The human touch: AI backlash fuels : not breaking, analysis, fit 1, 1 outlet(s)",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2027-01-01T22:36:50+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "32/32 feeds ok · no story above the bar",
-   "secs": 14.1,
-   "story_id": null
-  },
   {
    "at": "2027-01-01T22:46:28+08:00",
    "agent": "scout",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | The human touch: AI backlash fuels : not breaking, analysis, fit 1, 1 outlet(s)",
    "secs": 19.4,
+   "story_id": null
+  },
+  {
+   "at": "2027-01-02T23:02:13+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "31/32 feeds ok · 1 candidate(s), AI judge: none approved | The human touch: AI backlash fuels : not breaking, analysis, fit 1, 1 outlet(s)",
+   "secs": 61.4,
    "story_id": null
   }
  ]
