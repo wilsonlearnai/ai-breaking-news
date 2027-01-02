@@ -1,12 +1,12 @@
 {
- "generated_myt": "2027-01-02T14:03:14+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53256859734",
+ "generated_myt": "2027-01-02T14:06:05+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53257856730",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2027-01-02T14:03:14+08:00",
-   "secs": 425.0,
-   "action": "27/32 feeds ok · 1 candidate(s), AI judge: none approved | Domain experts: How industry experi: not breaking, analysis, fit 2, 1 outlet(s)",
+   "last_myt": "2027-01-02T14:06:05+08:00",
+   "secs": 14.3,
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Domain experts: How industry experi: not breaking, analysis, fit 2, 1 outlet(s)",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2027-01-01T19:38:17+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Held: slide 1 bad_photo: The front image is a futuristic white curved architectural rendering (from archdaily). It is not OpenAI's headquarters an",
-   "secs": 5.3,
-   "story_id": "20270101-1935-openai-anthropic-google-meta-and-other-a"
-  },
   {
    "at": "2027-01-01T19:38:26+08:00",
    "agent": "publisher",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "27/32 feeds ok · 1 candidate(s), AI judge: none approved | Domain experts: How industry experi: not breaking, analysis, fit 2, 1 outlet(s)",
    "secs": 425.0,
+   "story_id": null
+  },
+  {
+   "at": "2027-01-02T14:06:05+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Domain experts: How industry experi: not breaking, analysis, fit 2, 1 outlet(s)",
+   "secs": 14.3,
    "story_id": null
   }
  ]
