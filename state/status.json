@@ -1,23 +1,17 @@
 {
- "generated_myt": "2027-01-02T11:11+08:00",
+ "generated_myt": "2027-01-02T12:06+08:00",
  "workflow_state": "active",
- "runs_1h": 13,
- "last_run_myt": "2027-01-02T11:10+08:00",
+ "runs_1h": 12,
+ "last_run_myt": "2027-01-02T12:05+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.3,
  "stories_24h": {
-  "held": 6,
-  "ready": 2
+  "ready": 2,
+  "held": 5
  },
  "stories": [
-  {
-   "at": "2027-01-01T11:25+08:00",
-   "status": "held",
-   "headline": "Anthropic to audit data practices, vendor ties after privacy incidents",
-   "why": "Reviewer: slide 1 bad_photo: The main picture is the Claude wordmark, and the word is cut off at the right edge so it reads 'Claude' with the last letters missing ('Claud…'). A cropped logo is not acceptable."
-  },
   {
    "at": "2027-01-01T15:41+08:00",
    "status": "ready",
