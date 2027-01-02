@@ -1,12 +1,12 @@
 {
- "generated_myt": "2027-01-02T13:26:42+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53253931659",
+ "generated_myt": "2027-01-02T13:31:37+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53254438070",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2027-01-02T13:26:42+08:00",
-   "secs": 13.9,
-   "action": "32/32 feeds ok · no story above the bar",
+   "last_myt": "2027-01-02T13:31:37+08:00",
+   "secs": 28.8,
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Domain experts: How industry experi: not breaking, analysis, fit 2, 1 outlet(s)",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2027-01-01T19:37:40+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Rewrote after review",
-   "secs": null,
-   "story_id": "20270101-1935-openai-anthropic-google-meta-and-other-a"
-  },
   {
    "at": "2027-01-01T19:37:40+08:00",
    "agent": "checker",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · no story above the bar",
    "secs": 13.9,
+   "story_id": null
+  },
+  {
+   "at": "2027-01-02T13:31:37+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | Domain experts: How industry experi: not breaking, analysis, fit 2, 1 outlet(s)",
+   "secs": 28.8,
    "story_id": null
   }
  ]
