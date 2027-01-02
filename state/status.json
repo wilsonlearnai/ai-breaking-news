@@ -1,29 +1,17 @@
 {
- "generated_myt": "2027-01-02T22:21+08:00",
+ "generated_myt": "2027-01-02T23:16+08:00",
  "workflow_state": "active",
  "runs_1h": 12,
- "last_run_myt": "2027-01-02T22:20+08:00",
+ "last_run_myt": "2027-01-02T23:15+08:00",
  "runs_24h": 292,
  "failed_runs_24h": 0,
  "avg_gap_min": 4.9,
  "max_gap_min": 5.3,
  "stories_24h": {
-  "held": 3,
-  "ready": 2
+  "ready": 2,
+  "held": 1
  },
  "stories": [
-  {
-   "at": "2027-01-01T22:31+08:00",
-   "status": "held",
-   "headline": "China proposes law to curb runaway AI models, raising hope of US safety pact",
-   "why": "Reviewer: slide 1 bad_photo: The front image is a generic modern apartment or office building (from constructionspecifier.com) floating over a server-room background. It isn't Beijing or anything about China's AI law. It looks like a pasted cut-out and has no link to the story."
-  },
-  {
-   "at": "2027-01-01T23:06+08:00",
-   "status": "held",
-   "headline": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
-   "why": "Reviewer: slide 1 bad_photo: The main picture is a close-up of the a2a logo and wordmark. The wordmark \"Reti Elettr...\" is cut off at the right edge, and the logo graphic is cropped at the left edge. A cropped logo does not work as a story photo."
-  },
   {
    "at": "2027-01-02T04:20+08:00",
    "status": "ready",
