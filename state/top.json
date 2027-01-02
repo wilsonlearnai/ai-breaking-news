@@ -1,38 +1,38 @@
 {
- "generated_myt": "2027-01-02T23:01+08:00",
+ "generated_myt": "2027-01-02T23:05+08:00",
  "top": [
   {
-   "key": "house-incoming-jeffries-pause-speaker",
+   "key": "house-incoming-jeffries-speaker-urges",
    "headline": "Incoming US House speaker Jeffries urges AI pause, FT reports",
    "score": 32,
    "bar": 12,
    "outlets": 5
   },
   {
-   "key": "anthropic-location-party-third-unintentionally",
-   "headline": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-   "score": 19,
+   "key": "anthropic-apologizes-claude-location-sharing",
+   "headline": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+   "score": 26,
    "bar": 12,
-   "outlets": 3
+   "outlets": 4
   },
   {
-   "key": "called-humans-private-retreat-supplant",
+   "key": "called-private-retreat-stupid-supplant",
    "headline": "At private retreat, Meta AI chief called humans 'stupid' whom AI will supplant",
    "score": 18,
    "bar": 12,
    "outlets": 3
   },
   {
+   "key": "access-following-nvidia-restricts-scandal",
+   "headline": "US restricts China's access to AI chips following Nvidia scandal",
+   "score": 18,
+   "bar": 12,
+   "outlets": 2
+  },
+  {
    "key": "anthropic-companies-effect-google-regulated",
    "headline": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
    "score": 16,
-   "bar": 12,
-   "outlets": 1
-  },
-  {
-   "key": "claude-delayed-failed-purchases-some",
-   "headline": "Some purchases in the Claude iOS app failed or were delayed",
-   "score": 11,
    "bar": 12,
    "outlets": 1
   }
