@@ -1,12 +1,12 @@
 {
- "generated_myt": "2027-01-02T21:02:11+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53300826149",
+ "generated_myt": "2027-01-02T21:06:08+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53301361964",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2027-01-02T21:02:11+08:00",
-   "secs": 56.7,
-   "action": "31/32 feeds ok · 2 candidate(s), AI judge: none approved | AI mob bosses and the first kill by: not breaking, analysis, fit 2, 1 outlet(s) | Domain experts: How",
+   "last_myt": "2027-01-02T21:06:08+08:00",
+   "secs": 14.6,
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | AI mob bosses and the first kill by: not breaking, analysis, fit 2, 1 outlet(s)",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2027-01-01T22:32:48+08:00",
-   "agent": "reviewer",
-   "status": "held",
-   "action": "Sent back to Writer: slide 1 bad_photo: 背景是网信办大楼的照片,顶部的楼名招牌(国家互联网信息办公室)被裁掉,字只露出一半,看起来像被切断的文字标志。; slide 1 bad_photo: 人民大会堂是粗糙的抠图,边缘有锯齿,右侧有缺口。它",
-   "secs": 7.3,
-   "story_id": "20270101-2231-china-proposes-law-to-curb-runaway-ai-mo"
-  },
   {
    "at": "2027-01-01T22:32:56+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "31/32 feeds ok · 2 candidate(s), AI judge: none approved | AI mob bosses and the first kill by: not breaking, analysis, fit 2, 1 outlet(s) | Domain experts: How",
    "secs": 56.7,
+   "story_id": null
+  },
+  {
+   "at": "2027-01-02T21:06:08+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "32/32 feeds ok · 1 candidate(s), AI judge: none approved | AI mob bosses and the first kill by: not breaking, analysis, fit 2, 1 outlet(s)",
+   "secs": 14.6,
    "story_id": null
   }
  ]
