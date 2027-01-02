@@ -1,13 +1,13 @@
 {
- "generated_myt": "2027-01-02T18:03:24+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53281737291",
+ "generated_myt": "2027-01-02T18:07:01+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53282249731",
  "agents": {
   "scout": {
-   "status": "ok",
-   "last_myt": "2027-01-02T18:01:28+08:00",
-   "secs": 13.9,
-   "action": "Picked: Anthropic says it ‘unintentionally’ sent chat and location data to a third party (3 outlet(s), AI: security 4/5)",
-   "story_id": "20270102-1801-anthropic-says-it-unintentionally-sent-c"
+   "status": "skipped",
+   "last_myt": "2027-01-02T18:07:01+08:00",
+   "secs": 14.1,
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "story_id": null
   },
   "writer": {
    "status": "ok",
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2027-01-01T22:31:53+08:00",
-   "agent": "writer",
-   "status": "ok",
-   "action": "Wrote 1 poster + caption (numbers · The 81-article draft AI law is the single concrete, numbered fact. · China's draft 81-article AI law with power to destroy r",
-   "secs": 10.6,
-   "story_id": "20270101-2231-china-proposes-law-to-curb-runaway-ai-mo"
-  },
   {
    "at": "2027-01-01T22:31:53+08:00",
    "agent": "checker",
@@ -525,6 +517,14 @@
    "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhsHiLWjU65/",
    "secs": null,
    "story_id": "20270102-1801-anthropic-says-it-unintentionally-sent-c"
+  },
+  {
+   "at": "2027-01-02T18:07:01+08:00",
+   "agent": "scout",
+   "status": "skipped",
+   "action": "Waiting: last post under 45 min ago, nothing big enough to skip the wait",
+   "secs": 14.1,
+   "story_id": null
   }
  ]
 }
