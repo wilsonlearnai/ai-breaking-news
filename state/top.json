@@ -1,8 +1,8 @@
 {
- "generated_myt": "2027-01-02T17:31+08:00",
+ "generated_myt": "2027-01-02T17:35+08:00",
  "top": [
   {
-   "key": "house-incoming-jeffries-speaker-urges",
+   "key": "incoming-jeffries-pause-speaker-urges",
    "headline": "Incoming US House speaker Jeffries urges AI pause, FT reports",
    "score": 32,
    "bar": 12,
@@ -32,7 +32,7 @@
   {
    "key": "access-following-nvidia-restricts-scandal",
    "headline": "US restricts China's access to AI chips following Nvidia scandal",
-   "score": 18.3,
+   "score": 18.2,
    "bar": 12,
    "outlets": 2
   }
