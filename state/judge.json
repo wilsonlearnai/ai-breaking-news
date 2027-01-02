@@ -1,11 +1,4 @@
 {
- "banking-cyberattacks-malaysia-reported-through": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 4,
-  "reason": "Minister denies social media claims of bank thefts via cyberattacks; Malaysia banking security reassurance, concerns many people.",
-  "outlets": 4
- },
  "alberta-canada-cyberattack-people-province": {
   "breaking": true,
   "type": "security",
@@ -2097,6 +2090,13 @@
   "type": "analysis",
   "audience_fit": 2,
   "reason": "Career advice feature about AI hiring; no concrete new event.",
+  "outlets": 1
+ },
+ "bosses-first-predictions-robot-troubling": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Predictions feature about 2027 tech trends, not a concrete new event.",
   "outlets": 1
  }
 }
