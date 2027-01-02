@@ -1,12 +1,12 @@
 {
- "generated_myt": "2027-01-02T07:06:12+08:00",
- "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53213672213",
+ "generated_myt": "2027-01-02T13:20:52+08:00",
+ "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53252407381",
  "agents": {
   "scout": {
    "status": "ok",
-   "last_myt": "2027-01-02T07:06:12+08:00",
-   "secs": 18.7,
-   "action": "32/32 feeds ok · no story above the bar",
+   "last_myt": "2027-01-02T13:20:52+08:00",
+   "secs": 568.4,
+   "action": "24/32 feeds ok · no story above the bar",
    "story_id": null
   },
   "writer": {
@@ -46,14 +46,6 @@
   }
  },
  "history": [
-  {
-   "at": "2027-01-01T19:37:25+08:00",
-   "agent": "designer",
-   "status": "ok",
-   "action": "Rendered 1 slides",
-   "secs": 37.2,
-   "story_id": "20270101-1935-openai-anthropic-google-meta-and-other-a"
-  },
   {
    "at": "2027-01-01T19:37:31+08:00",
    "agent": "reviewer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "32/32 feeds ok · no story above the bar",
    "secs": 18.7,
+   "story_id": null
+  },
+  {
+   "at": "2027-01-02T13:20:52+08:00",
+   "agent": "scout",
+   "status": "ok",
+   "action": "24/32 feeds ok · no story above the bar",
+   "secs": 568.4,
    "story_id": null
   }
  ]

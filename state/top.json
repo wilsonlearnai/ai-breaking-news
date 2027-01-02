@@ -1,27 +1,6 @@
 {
- "generated_myt": "2027-01-02T13:06+08:00",
+ "generated_myt": "2027-01-02T13:11+08:00",
  "top": [
-  {
-   "key": "incoming-jeffries-pause-speaker-urges",
-   "headline": "Incoming US House speaker Jeffries urges AI pause, FT reports",
-   "score": 36,
-   "bar": 12,
-   "outlets": 6
-  },
-  {
-   "key": "assisted-customer-cyberattack-italian-utility",
-   "headline": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
-   "score": 26,
-   "bar": 12,
-   "outlets": 4
-  },
-  {
-   "key": "critical-developers-effect-incidents-requiring",
-   "headline": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
-   "score": 24,
-   "bar": 12,
-   "outlets": 4
-  },
   {
    "key": "anthropic-location-party-third-unintentionally",
    "headline": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
@@ -30,11 +9,32 @@
    "outlets": 3
   },
   {
-   "key": "anthropic-incidents-practices-privacy-vendor",
-   "headline": "Anthropic to audit data practices, vendor ties after privacy incidents",
-   "score": 18,
+   "key": "anthropic-companies-effect-google-regulated",
+   "headline": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "score": 16,
+   "bar": 12,
+   "outlets": 1
+  },
+  {
+   "key": "calls-democrat-development-jeffries-pause",
+   "headline": "Top Democrat Jeffries Calls for AI Development Pause, FT Says",
+   "score": 12,
    "bar": 12,
    "outlets": 2
+  },
+  {
+   "key": "chatgpt-elevated-errors-projects-work",
+   "headline": "Elevated errors with ChatGPT Work and Projects",
+   "score": 11,
+   "bar": 12,
+   "outlets": 1
+  },
+  {
+   "key": "claude-delayed-failed-purchases-some",
+   "headline": "Some purchases in the Claude iOS app failed or were delayed",
+   "score": 11,
+   "bar": 12,
+   "outlets": 1
   }
  ]
 }
