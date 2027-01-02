@@ -1,8 +1,8 @@
 {
- "generated_myt": "2027-01-02T11:01+08:00",
+ "generated_myt": "2027-01-02T11:06+08:00",
  "top": [
   {
-   "key": "house-incoming-jeffries-speaker-urges",
+   "key": "incoming-jeffries-pause-speaker-urges",
    "headline": "Incoming US House speaker Jeffries urges AI pause, FT reports",
    "score": 36,
    "bar": 12,
@@ -23,7 +23,7 @@
    "outlets": 4
   },
   {
-   "key": "critical-developers-incidents-requiring-safety",
+   "key": "critical-developers-incidents-requiring-within",
    "headline": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
    "score": 24,
    "bar": 12,
