@@ -1,5 +1,5 @@
 {
- "generated_myt": "2027-01-02T15:40+08:00",
+ "generated_myt": "2027-01-02T15:46+08:00",
  "top": [
   {
    "key": "incoming-jeffries-pause-speaker-urges",
@@ -16,7 +16,7 @@
    "outlets": 4
   },
   {
-   "key": "critical-developers-effect-incidents-requiring",
+   "key": "critical-developers-incidents-requiring-safety",
    "headline": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
    "score": 24,
    "bar": 12,
@@ -25,7 +25,7 @@
   {
    "key": "access-following-nvidia-restricts-scandal",
    "headline": "US restricts China's access to AI chips following Nvidia scandal",
-   "score": 20.1,
+   "score": 20.0,
    "bar": 12,
    "outlets": 2
   },
