@@ -1,5 +1,5 @@
 {
- "generated_myt": "2027-01-02T14:05+08:00",
+ "generated_myt": "2027-01-02T14:10+08:00",
  "top": [
   {
    "key": "house-incoming-jeffries-pause-speaker",
@@ -23,18 +23,18 @@
    "outlets": 4
   },
   {
+   "key": "access-following-nvidia-restricts-scandal",
+   "headline": "US restricts China's access to AI chips following Nvidia scandal",
+   "score": 21.6,
+   "bar": 12,
+   "outlets": 2
+  },
+  {
    "key": "anthropic-location-party-third-unintentionally",
    "headline": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
    "score": 19,
    "bar": 12,
    "outlets": 3
-  },
-  {
-   "key": "anthropic-incidents-practices-privacy-vendor",
-   "headline": "Anthropic to audit data practices, vendor ties after privacy incidents",
-   "score": 18,
-   "bar": 12,
-   "outlets": 2
   }
  ]
 }
