@@ -1,8 +1,8 @@
 {
- "generated_myt": "2027-01-02T23:20+08:00",
+ "generated_myt": "2027-01-02T23:26+08:00",
  "top": [
   {
-   "key": "incoming-jeffries-pause-speaker-urges",
+   "key": "house-incoming-jeffries-pause-speaker",
    "headline": "Incoming US House speaker Jeffries urges AI pause, FT reports",
    "score": 32,
    "bar": 12,
@@ -30,7 +30,7 @@
    "outlets": 2
   },
   {
-   "key": "anthropic-companies-effect-google-regulated",
+   "key": "anthropic-companies-effect-openai-regulated",
    "headline": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
    "score": 16,
    "bar": 12,
