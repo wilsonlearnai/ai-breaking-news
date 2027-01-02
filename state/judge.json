@@ -1,11 +1,4 @@
 {
- "cyberattacks-due-fahmi-savings-theft": {
-  "breaking": true,
-  "type": "security",
-  "audience_fit": 5,
-  "reason": "Malaysian minister says banking safe amid raised national cyber threat level; Malaysia story.",
-  "outlets": 5
- },
  "breach-customer-exposed-vendor-yotpo": {
   "breaking": true,
   "type": "security",
@@ -2097,6 +2090,13 @@
   "type": "analysis",
   "audience_fit": 1,
   "reason": "Fashion trend feature about AI backlash; not a concrete new event, little tech substance.",
+  "outlets": 1
+ },
+ "companies-decide-decisions-hand-which": {
+  "breaking": false,
+  "type": "analysis",
+  "audience_fit": 2,
+  "reason": "Explainer/feature on corporate AI decision-making; no concrete new event.",
   "outlets": 1
  }
 }
