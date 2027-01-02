@@ -1,5 +1,5 @@
 {
- "generated_myt": "2027-01-02T18:03:00+08:00",
+ "generated_myt": "2027-01-02T18:03:24+08:00",
  "run_url": "https://github.com/wilsonlearnai/ai-breaking-news/actions/runs/53281737291",
  "agents": {
   "scout": {
@@ -38,22 +38,14 @@
    "story_id": "20270102-1801-anthropic-says-it-unintentionally-sent-c"
   },
   "publisher": {
-   "status": "held",
-   "last_myt": "2027-01-02T06:53:11+08:00",
+   "status": "ok",
+   "last_myt": "2027-01-02T18:03:24+08:00",
    "secs": null,
-   "action": "Telegram sent; not posted (held)",
-   "story_id": "20270102-0650-anthropic-says-it-unintentionally-sent-c"
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhsHiLWjU65/",
+   "story_id": "20270102-1801-anthropic-says-it-unintentionally-sent-c"
   }
  },
  "history": [
-  {
-   "at": "2027-01-01T22:31:37+08:00",
-   "agent": "scout",
-   "status": "ok",
-   "action": "Picked: China proposes law to curb runaway AI models, raising hope of US safety pact (1 outlet(s), AI: policy 4/5)",
-   "secs": 23.8,
-   "story_id": "20270101-2231-china-proposes-law-to-curb-runaway-ai-mo"
-  },
   {
    "at": "2027-01-01T22:31:53+08:00",
    "agent": "writer",
@@ -524,6 +516,14 @@
    "status": "ok",
    "action": "Fixed after 1 rewrite",
    "secs": 3.6,
+   "story_id": "20270102-1801-anthropic-says-it-unintentionally-sent-c"
+  },
+  {
+   "at": "2027-01-02T18:03:24+08:00",
+   "agent": "publisher",
+   "status": "ok",
+   "action": "Telegram sent; posted to Instagram https://www.instagram.com/p/DhsHiLWjU65/",
+   "secs": null,
    "story_id": "20270102-1801-anthropic-says-it-unintentionally-sent-c"
   }
  ]
